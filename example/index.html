@@ -144,15 +144,79 @@
            of the card, so every field holds its place as the card scales.
            Vertical percentages are of card height, horizontal of card width;
            the card's 1.586 ratio converts between them where needed. */
+        /* The stage owns the perspective so the card tilts in real depth
+           rather than a flat skew. */
+        .id-card-stage {
+            width: 680px;
+            max-width: 100%;
+            perspective: 1500px;
+            perspective-origin: 50% 45%;
+        }
+
         .id-card {
             position: relative;
             container-type: inline-size;
-            width: 680px;
+            width: 100%;
             aspect-ratio: 1.586;
+            transform-style: preserve-3d;
+            transform: rotateX(var(--card-rx, 0deg)) rotateY(var(--card-ry, 0deg));
+            transition: transform .45s cubic-bezier(.2,.7,.3,1), box-shadow .45s ease;
             border-radius: 16px;
             overflow: hidden;
             box-shadow: 0 20px 60px rgba(0,0,0,0.25), 0 4px 12px rgba(0,0,0,0.1);
             background: #d4d4d4;
+        }
+
+        /* While the pointer is on the card, follow it closely; the slower
+           transition above is for settling back when it leaves. */
+        .id-card.is-tilting { transition: transform .12s linear; }
+
+        .id-card.card-intro {
+            animation: cardIntro 1.2s cubic-bezier(.16,.84,.26,1) both;
+        }
+        @keyframes cardIntro {
+            0% {
+                opacity: 0;
+                transform: translate3d(0, 56px, -460px) rotateX(24deg) rotateY(-36deg) rotateZ(-5deg);
+            }
+            55% { opacity: 1; }
+            78% {
+                transform: translate3d(0, 0, 22px) rotateX(-3.5deg) rotateY(6deg) rotateZ(.7deg);
+            }
+            100% {
+                opacity: 1;
+                transform: translate3d(0, 0, 0) rotateX(0) rotateY(0) rotateZ(0);
+            }
+        }
+
+        .card-sheen {
+            position: absolute;
+            inset: -25%;
+            z-index: 9;
+            pointer-events: none;
+            opacity: 0;
+            background: linear-gradient(105deg,
+                rgba(255,255,255,0) 38%,
+                rgba(255,255,255,.55) 47%,
+                rgba(255,255,255,.18) 53%,
+                rgba(255,255,255,0) 62%);
+            transform: translateX(var(--sheen, -130%));
+            transition: opacity .4s ease;
+        }
+        .id-card.card-intro .card-sheen {
+            animation: sheenSweep 1.2s cubic-bezier(.16,.84,.26,1) .18s both;
+        }
+        @keyframes sheenSweep {
+            0%   { opacity: 0; transform: translateX(-130%); }
+            22%  { opacity: 1; }
+            100% { opacity: 0; transform: translateX(130%); }
+        }
+        .id-card.is-tilting .card-sheen { opacity: .5; }
+
+        /* Anyone who asks for less motion gets the card, no theatre. */
+        @media (prefers-reduced-motion: reduce) {
+            .id-card, .id-card.card-intro { animation: none !important; transition: none !important; transform: none !important; }
+            .card-sheen { display: none; }
         }
 
         .id-card-bg {
@@ -678,6 +742,7 @@
                 <h1>Check out your new student ID cards</h1>
                 <p>Your students tap these everywhere they go; they take attendance and ensure accountability</p>
             </div>
+            <div class="id-card-stage">
             <div class="id-card" id="idCard">
             <div class="id-card-bg" id="cardBg"></div>
 
@@ -715,6 +780,10 @@
                     <span>TAP THIS ID TO YOUR PHONE</span>
                     <img src="/images/moov-logo.png" alt="MOOV">
                 </div>
+            </div>
+
+            <!-- laminate highlight; swept on entry, then tracks the pointer -->
+            <div class="card-sheen" aria-hidden="true"></div>
             </div>
             </div>
         </div>
@@ -1002,6 +1071,67 @@
             pageEl.style.display = 'block';
         })();
     </script>
+    <script>
+        /* ID card: a 3D entrance when it first scrolls into view, then the
+           card tracks the pointer so it reads as a physical object rather
+           than a picture of one. Honours prefers-reduced-motion. */
+        (function () {
+            const card = document.getElementById('idCard');
+            if (!card) return;
+
+            const calm = window.matchMedia('(prefers-reduced-motion: reduce)');
+            if (calm.matches) { card.classList.add('card-ready'); return; }
+
+            // Play the entrance once, when enough of the card is on screen.
+            const io = new IntersectionObserver((entries) => {
+                for (const entry of entries) {
+                    if (!entry.isIntersecting) continue;
+                    io.disconnect();
+                    card.classList.add('card-intro');
+                    card.addEventListener('animationend', function done(e) {
+                        // the sheen animates too, and its event bubbles
+                        if (e.target !== card) return;
+                        card.removeEventListener('animationend', done);
+                        card.classList.remove('card-intro');
+                        card.classList.add('card-ready');
+                    });
+                }
+            }, { threshold: 0.35 });
+            io.observe(card);
+
+            // Pointer tilt. Touch is left alone: there is no hover to track
+            // and the gesture would fight scrolling.
+            const MAX_TILT = 9;
+            let frame = 0;
+
+            card.addEventListener('pointermove', (e) => {
+                if (e.pointerType === 'touch') return;
+                if (!card.classList.contains('card-ready')) return;
+                const r = card.getBoundingClientRect();
+                const px = (e.clientX - r.left) / r.width;
+                const py = (e.clientY - r.top) / r.height;
+                cancelAnimationFrame(frame);
+                frame = requestAnimationFrame(() => {
+                    card.style.setProperty('--card-ry', ((px - 0.5) * 2 * MAX_TILT).toFixed(2) + 'deg');
+                    card.style.setProperty('--card-rx', ((0.5 - py) * 2 * MAX_TILT * 0.7).toFixed(2) + 'deg');
+                    card.style.setProperty('--sheen', (px * 260 - 130).toFixed(1) + '%');
+                });
+            });
+
+            card.addEventListener('pointerenter', (e) => {
+                if (e.pointerType === 'touch') return;
+                card.classList.add('is-tilting');
+            });
+
+            card.addEventListener('pointerleave', () => {
+                cancelAnimationFrame(frame);
+                card.classList.remove('is-tilting');
+                card.style.setProperty('--card-rx', '0deg');
+                card.style.setProperty('--card-ry', '0deg');
+            });
+        })();
+    </script>
+
     <script>
         // Mobile nav toggle
         const mobileToggle = document.getElementById('mobileToggle');
