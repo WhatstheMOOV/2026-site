@@ -1087,19 +1087,20 @@
   "new-britain-high-school": {
     "name": "New Britain High School",
     "abbreviation": "NBHS",
-    "domain": null,
+    "domain": "csdnb.org",
     "colors": {
-      "primary": null,
+      "primary": "#611a33",
       "secondary": null
     },
-    "logo": null,
+    "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fnew-britain-high-school.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fnew-britain-high-school.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImageSource": "https://media.tegna-media.com/assets/WTIC/images/f0c16e8f-4418-4ec2-9e4e-9e1fe22642fb/f0c16e8f-4418-4ec2-9e4e-9e1fe22642fb_1140x641.jpg",
-    "showLogo": false,
-    "showColors": false,
+    "showLogo": true,
+    "showColors": true,
     "nces": "090267000521",
     "state": "CT",
-    "enrollment": 2521
+    "enrollment": 2521,
+    "url": "https://csdnb.org"
   },
   "westhill-high-school": {
     "name": "Westhill High School",
@@ -1158,19 +1159,20 @@
   "norwich-free-academy": {
     "name": "Norwich Free Academy",
     "abbreviation": "NFA",
-    "domain": null,
+    "domain": "nfaschool.org",
     "colors": {
-      "primary": null,
-      "secondary": null
+      "primary": "#c92a39",
+      "secondary": "#fcfcfc"
     },
-    "logo": null,
+    "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fnorwich-free-academy.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fnorwich-free-academy.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImageSource": "https://www.draws.com/wp-content/uploads/2019/05/aerial.jpg",
-    "showLogo": false,
-    "showColors": false,
+    "showLogo": true,
+    "showColors": true,
     "nces": "090537101221",
     "state": "CT",
-    "enrollment": 2020
+    "enrollment": 2020,
+    "url": "https://nfaschool.org"
   },
   "southington-high-school": {
     "name": "Southington High School",
@@ -2198,19 +2200,20 @@
   "hartford-magnet-trinity-college-academy": {
     "name": "Hartford Magnet Trinity College Academy",
     "abbreviation": "HMTCA",
-    "domain": null,
+    "domain": "hartfordschools.org",
     "colors": {
-      "primary": null,
-      "secondary": null
+      "primary": "#662e80",
+      "secondary": "#bc202c"
     },
-    "logo": null,
+    "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fhartford-magnet-trinity-college-academy.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fhartford-magnet-trinity-college-academy.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImageSource": "https://tskp.com/uploads/1800018/1589893262142/3_TSKP_HARTFORD_MAGNET_TRINITY_COLLEGE_ACADEMY_EXTERIOR_NIGHT_ENTRANCE-1400-xxx_q85.jpg",
-    "showLogo": false,
-    "showColors": false,
+    "showLogo": true,
+    "showColors": true,
     "nces": "090192001295",
     "state": "CT",
-    "enrollment": 925
+    "enrollment": 925,
+    "url": "https://hartfordschools.org"
   },
   "east-lyme-high-school": {
     "name": "East Lyme High School",
@@ -2592,19 +2595,20 @@
   "weaver-high-school": {
     "name": "Weaver High School",
     "abbreviation": "WHS",
-    "domain": null,
+    "domain": "hartfordschools.org",
     "colors": {
-      "primary": null,
-      "secondary": null
+      "primary": "#662e80",
+      "secondary": "#bc202c"
     },
-    "logo": null,
+    "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fweaver-high-school.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fweaver-high-school.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImageSource": "https://media.educationsnapshots.com/wp-content/uploads/sites/4/2022/02/weaver-high-school-4.jpg",
-    "showLogo": false,
-    "showColors": false,
+    "showLogo": true,
+    "showColors": true,
     "nces": "090192001939",
     "state": "CT",
-    "enrollment": 721
+    "enrollment": 721,
+    "url": "https://hartfordschools.org"
   },
   "rham-high-school": {
     "name": "RHAM High School",
@@ -2680,19 +2684,20 @@
   "hartford-public-high-school": {
     "name": "Hartford Public High School",
     "abbreviation": "HPHS",
-    "domain": null,
+    "domain": "hartfordschools.org",
     "colors": {
-      "primary": null,
-      "secondary": null
+      "primary": "#662e80",
+      "secondary": "#bc202c"
     },
-    "logo": null,
+    "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fhartford-public-high-school.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fhartford-public-high-school.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImageSource": "https://nccnews.newhouse.syr.edu/wp-content/uploads/IMG_3340_1280x720_acf_cropped.jpg",
-    "showLogo": false,
-    "showColors": false,
+    "showLogo": true,
+    "showColors": true,
     "nces": "090192001925",
     "state": "CT",
-    "enrollment": 698
+    "enrollment": 698,
+    "url": "https://hartfordschools.org"
   },
   "joel-barlow-high-school": {
     "name": "Joel Barlow High School",
@@ -2750,19 +2755,20 @@
   "watertown-high-school": {
     "name": "Watertown High School",
     "abbreviation": "WHS",
-    "domain": null,
+    "domain": "watertownps.org",
     "colors": {
-      "primary": null,
-      "secondary": null
+      "primary": "#8c8c8c",
+      "secondary": "#221f1f"
     },
-    "logo": null,
+    "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fwatertown-high-school.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fwatertown-high-school.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImageSource": "https://files.smartsites.parentsquare.com/13394/fgak7sbfa6jraolhppb.png",
-    "showLogo": false,
-    "showColors": false,
+    "showLogo": true,
+    "showColors": true,
     "nces": "090489001008",
     "state": "CT",
-    "enrollment": 693
+    "enrollment": 693,
+    "url": "https://watertownps.org"
   },
   "weston-high-school": {
     "name": "Weston High School",
