@@ -178,7 +178,9 @@
             flex-direction: column;
             align-items: center;
             pointer-events: none;
-            z-index: 1;
+            /* behind the card: the card taps the reader's face, so it has to
+               pass in front of it */
+            z-index: 0;
         }
         .reader-body {
             position: relative;
@@ -225,12 +227,55 @@
             filter: invert(1) drop-shadow(0 0 6px rgba(150,205,255,0.85));
             transition: opacity .3s ease;
         }
+        /* Hung off the body rather than stacked under it, so the body itself
+           stays centred on the card. */
+        .reader-tail {
+            position: absolute;
+            top: 100%;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
         .reader-cable {
-            width: 5%;
-            height: 0;
-            padding-bottom: 38%;
+            width: 5.5%;
+            aspect-ratio: 1 / 6;
+            /* overlap the body's rounded corner so there is no seam */
+            margin-top: -2%;
+            border-radius: 0 0 2px 2px;
+            background: linear-gradient(90deg, #0f0f13 0%, #35353e 45%, #0f0f13 100%);
+        }
+        /* USB-C: moulded housing, then the metal oval and its slot. The cable
+           terminates in something rather than fading out into nothing. */
+        .usb-plug {
+            position: relative;
+            width: 15%;
+            aspect-ratio: 1 / 1.05;
+            border-radius: 3px;
+            background: linear-gradient(180deg, #3c3f46 0%, #24272c 100%);
+            box-shadow: 0 3px 9px rgba(0,0,0,0.28), inset 0 1px 0 rgba(255,255,255,0.18);
+        }
+        .usb-shell {
+            position: absolute;
+            top: 96%;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 72%;
+            aspect-ratio: 1 / 0.44;
             border-radius: 999px;
-            background: linear-gradient(180deg, #1b1b1f 0%, rgba(27,27,31,0) 100%);
+            background: linear-gradient(180deg, #eef1f4 0%, #b9bfc7 55%, #8e959e 100%);
+            box-shadow: 0 2px 5px rgba(0,0,0,0.26);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .usb-tongue {
+            width: 62%;
+            height: 34%;
+            border-radius: 999px;
+            background: #2a2d33;
         }
 
         /* Card accepted. */
@@ -251,6 +296,7 @@
 
         .id-card {
             position: relative;
+            z-index: 1;
             container-type: inline-size;
             width: 100%;
             aspect-ratio: 1.586;
@@ -864,8 +910,11 @@
                     <span class="reader-glow"></span>
                     <span class="reader-ping"></span>
                     <img class="reader-mark" src="/images/moov-logo.png" alt="">
+                    <span class="reader-tail">
+                        <span class="reader-cable"></span>
+                        <span class="usb-plug"><span class="usb-shell"><span class="usb-tongue"></span></span></span>
+                    </span>
                 </div>
-                <span class="reader-cable"></span>
             </div>
             <div class="id-card" id="idCard">
             <div class="id-card-bg" id="cardBg"></div>
