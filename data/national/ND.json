@@ -4,7 +4,7 @@
  "count": 224,
  "schools": [
   {
-   "slug": "alexander-high-school-nd",
+   "slug": "alexander-hs-nd",
    "name": "Alexander High School",
    "nces": "380176000004",
    "state": "ND",
@@ -17,7 +17,7 @@
    "level": "high"
   },
   {
-   "slug": "ashley-high-school-nd",
+   "slug": "ashley-hs-nd",
    "name": "Ashley High School",
    "nces": "380217000014",
    "state": "ND",
@@ -30,7 +30,7 @@
    "level": "high"
   },
   {
-   "slug": "barnes-county-north-high-school",
+   "slug": "barnes-co-n-hs",
    "name": "Barnes County North High School",
    "nces": "380006000702",
    "state": "ND",
@@ -43,20 +43,7 @@
    "level": "high"
   },
   {
-   "slug": "beach-high-school-nd",
-   "name": "Beach High School",
-   "nces": "380238000023",
-   "state": "ND",
-   "city": "Beach",
-   "district": "Beach 3",
-   "leaid": "3802380",
-   "zip": "58621",
-   "phone": "(701)872-4161",
-   "enrollment": 111,
-   "level": "high"
-  },
-  {
-   "slug": "beach-high-virtual-academy",
+   "slug": "beach-high-virtual-acad",
    "name": "Beach High Virtual Academy",
    "nces": "380238000969",
    "state": "ND",
@@ -69,7 +56,20 @@
    "level": "high"
   },
   {
-   "slug": "belfield-high-school",
+   "slug": "beach-hs-nd",
+   "name": "Beach High School",
+   "nces": "380238000023",
+   "state": "ND",
+   "city": "Beach",
+   "district": "Beach 3",
+   "leaid": "3802380",
+   "zip": "58621",
+   "phone": "(701)872-4161",
+   "enrollment": 111,
+   "level": "high"
+  },
+  {
+   "slug": "belfield-hs",
    "name": "Belfield High School",
    "nces": "380621000181",
    "state": "ND",
@@ -82,7 +82,7 @@
    "level": "high"
   },
   {
-   "slug": "ben-franklin-middle-school-nd",
+   "slug": "ben-franklin-ms-nd",
    "name": "Ben Franklin Middle School",
    "nces": "380678000193",
    "state": "ND",
@@ -95,7 +95,7 @@
    "level": "middle"
   },
   {
-   "slug": "berthold-high-school",
+   "slug": "berthold-hs",
    "name": "Berthold High School",
    "nces": "380005800030",
    "state": "ND",
@@ -108,7 +108,7 @@
    "level": "high"
   },
   {
-   "slug": "beulah-high-school-nd",
+   "slug": "beulah-hs-nd",
    "name": "Beulah High School",
    "nces": "380003200032",
    "state": "ND",
@@ -121,7 +121,7 @@
    "level": "high"
   },
   {
-   "slug": "beulah-middle-school-nd",
+   "slug": "beulah-ms-nd",
    "name": "Beulah Middle School",
    "nces": "380003200738",
    "state": "ND",
@@ -134,20 +134,7 @@
    "level": "middle"
   },
   {
-   "slug": "bismarck-high-school-nd",
-   "name": "Bismarck High School",
-   "nces": "380001400045",
-   "state": "ND",
-   "city": "Bismarck",
-   "district": "Bismarck 1",
-   "leaid": "3800014",
-   "zip": "58501",
-   "phone": "(701)323-4800",
-   "enrollment": 1367,
-   "level": "high"
-  },
-  {
-   "slug": "bismarck-high-virtual-academy",
+   "slug": "bismarck-high-virtual-acad",
    "name": "Bismarck High Virtual Academy",
    "nces": "380001400927",
    "state": "ND",
@@ -160,7 +147,20 @@
    "level": "high"
   },
   {
-   "slug": "bismarck-middle-virtual-academy",
+   "slug": "bismarck-hs-nd",
+   "name": "Bismarck High School",
+   "nces": "380001400045",
+   "state": "ND",
+   "city": "Bismarck",
+   "district": "Bismarck 1",
+   "leaid": "3800014",
+   "zip": "58501",
+   "phone": "(701)323-4800",
+   "enrollment": 1367,
+   "level": "high"
+  },
+  {
+   "slug": "bismarck-middle-virtual-acad",
    "name": "Bismarck Middle Virtual Academy",
    "nces": "380001400929",
    "state": "ND",
@@ -173,7 +173,7 @@
    "level": "middle"
   },
   {
-   "slug": "bottineau-junior-senior-high-school",
+   "slug": "bottineau-jr-shs",
    "name": "Bottineau Junior-Senior High School",
    "nces": "380306000068",
    "state": "ND",
@@ -186,7 +186,7 @@
    "level": "high"
   },
   {
-   "slug": "bowbells-high-school",
+   "slug": "bowbells-hs",
    "name": "Bowbells High School",
    "nces": "380309000070",
    "state": "ND",
@@ -199,7 +199,7 @@
    "level": "high"
   },
   {
-   "slug": "bowman-co-high-school",
+   "slug": "bowman-co-hs",
    "name": "Bowman Co High School",
    "nces": "380320000075",
    "state": "ND",
@@ -212,7 +212,7 @@
    "level": "high"
   },
   {
-   "slug": "brave-center-academy",
+   "slug": "brave-ctr-acad",
    "name": "Brave Center Academy",
    "nces": "381182000858",
    "state": "ND",
@@ -225,7 +225,7 @@
    "level": "high"
   },
   {
-   "slug": "burke-central-high-school",
+   "slug": "burke-central-hs",
    "name": "Burke Central High School",
    "nces": "380359000082",
    "state": "ND",
@@ -238,7 +238,7 @@
    "level": "high"
   },
   {
-   "slug": "carl-ben-eielson-middle-school",
+   "slug": "carl-ben-eielson-ms",
    "name": "Carl Ben Eielson Middle School",
    "nces": "380678000186",
    "state": "ND",
@@ -251,7 +251,7 @@
    "level": "middle"
   },
   {
-   "slug": "carrington-high-school",
+   "slug": "carrington-hs",
    "name": "Carrington High School",
    "nces": "380005300088",
    "state": "ND",
@@ -264,7 +264,7 @@
    "level": "high"
   },
   {
-   "slug": "cavalier-high-school",
+   "slug": "cavalier-hs",
    "name": "Cavalier High School",
    "nces": "380001800089",
    "state": "ND",
@@ -277,20 +277,7 @@
    "level": "high"
   },
   {
-   "slug": "center-stanton-high-school",
-   "name": "Center-Stanton High School",
-   "nces": "380005200097",
-   "state": "ND",
-   "city": "Center",
-   "district": "Center-Stanton 1",
-   "leaid": "3800052",
-   "zip": "58530",
-   "phone": "(701)794-8778",
-   "enrollment": 119,
-   "level": "high"
-  },
-  {
-   "slug": "central-cass-high-school",
+   "slug": "central-cass-hs",
    "name": "Central Cass High School",
    "nces": "380409000100",
    "state": "ND",
@@ -303,7 +290,7 @@
    "level": "high"
   },
   {
-   "slug": "central-cass-middle-school",
+   "slug": "central-cass-ms",
    "name": "Central Cass Middle School",
    "nces": "380409000163",
    "state": "ND",
@@ -316,7 +303,7 @@
    "level": "middle"
   },
   {
-   "slug": "central-high-school-nd",
+   "slug": "central-hs-nd",
    "name": "Central High School",
    "nces": "380813000254",
    "state": "ND",
@@ -329,7 +316,7 @@
    "level": "high"
   },
   {
-   "slug": "central-middle-school-devils-lake-nd",
+   "slug": "central-ms-devils-lake-nd",
    "name": "Central Middle School",
    "nces": "380504000127",
    "state": "ND",
@@ -342,7 +329,7 @@
    "level": "middle"
   },
   {
-   "slug": "central-middle-school-minot-nd",
+   "slug": "central-ms-minot-nd",
    "name": "Central Middle School",
    "nces": "381303000960",
    "state": "ND",
@@ -355,7 +342,7 @@
    "level": "middle"
   },
   {
-   "slug": "central-valley-high-school-nd",
+   "slug": "central-valley-hs-nd",
    "name": "Central Valley High School",
    "nces": "380414000104",
    "state": "ND",
@@ -368,7 +355,7 @@
    "level": "high"
   },
   {
-   "slug": "century-high-school-nd",
+   "slug": "century-hs-nd",
    "name": "Century High School",
    "nces": "380001400047",
    "state": "ND",
@@ -381,7 +368,7 @@
    "level": "high"
   },
   {
-   "slug": "cheney-middle-school-nd",
+   "slug": "cheney-ms-nd",
    "name": "Cheney Middle School",
    "nces": "381941000680",
    "state": "ND",
@@ -394,7 +381,7 @@
    "level": "middle"
   },
   {
-   "slug": "community-alternative-high-school",
+   "slug": "comm-alternative-hs",
    "name": "Community Alternative High School",
    "nces": "380813000755",
    "state": "ND",
@@ -407,7 +394,20 @@
    "level": "high"
   },
   {
-   "slug": "dakota-high-school-nd",
+   "slug": "ctr-stanton-hs",
+   "name": "Center-Stanton High School",
+   "nces": "380005200097",
+   "state": "ND",
+   "city": "Center",
+   "district": "Center-Stanton 1",
+   "leaid": "3800052",
+   "zip": "58530",
+   "phone": "(701)794-8778",
+   "enrollment": 119,
+   "level": "high"
+  },
+  {
+   "slug": "dakota-hs-nd",
    "name": "Dakota High School",
    "nces": "380678000211",
    "state": "ND",
@@ -420,7 +420,7 @@
    "level": "high"
   },
   {
-   "slug": "dakota-prairie-high-school",
+   "slug": "dakota-prairie-hs",
    "name": "Dakota Prairie High School",
    "nces": "380004000649",
    "state": "ND",
@@ -433,7 +433,7 @@
    "level": "high"
   },
   {
-   "slug": "del-easton-alternative-high-school",
+   "slug": "del-easton-alternative-hs",
    "name": "Del Easton Alternative High School",
    "nces": "380040500915",
    "state": "ND",
@@ -446,7 +446,7 @@
    "level": "high"
   },
   {
-   "slug": "des-lacs-burlington-high-school",
+   "slug": "des-lacs-burlington-hs",
    "name": "Des Lacs-Burlington High School",
    "nces": "381873000647",
    "state": "ND",
@@ -459,7 +459,7 @@
    "level": "high"
   },
   {
-   "slug": "devils-lake-high-school",
+   "slug": "devils-lake-hs",
    "name": "Devils Lake High School",
    "nces": "380504000126",
    "state": "ND",
@@ -472,7 +472,7 @@
    "level": "high"
   },
   {
-   "slug": "dickinson-high-school",
+   "slug": "dickinson-hs",
    "name": "Dickinson High School",
    "nces": "380003800132",
    "state": "ND",
@@ -485,7 +485,7 @@
    "level": "high"
   },
   {
-   "slug": "dickinson-middle-school",
+   "slug": "dickinson-ms",
    "name": "Dickinson Middle School",
    "nces": "380003800887",
    "state": "ND",
@@ -498,7 +498,7 @@
    "level": "middle"
   },
   {
-   "slug": "discovery-middle-school-nd",
+   "slug": "discovery-ms-nd",
    "name": "Discovery Middle School",
    "nces": "380678000079",
    "state": "ND",
@@ -511,7 +511,7 @@
    "level": "middle"
   },
   {
-   "slug": "divide-county-high-school",
+   "slug": "divide-county-hs",
    "name": "Divide County High School",
    "nces": "380516000140",
    "state": "ND",
@@ -524,7 +524,7 @@
    "level": "high"
   },
   {
-   "slug": "drake-high-school",
+   "slug": "drake-hs",
    "name": "Drake High School",
    "nces": "380002900149",
    "state": "ND",
@@ -537,7 +537,7 @@
    "level": "high"
   },
   {
-   "slug": "drayton-high-school",
+   "slug": "drayton-hs",
    "name": "Drayton High School",
    "nces": "380534000151",
    "state": "ND",
@@ -550,7 +550,7 @@
    "level": "high"
   },
   {
-   "slug": "dunseith-high-school",
+   "slug": "dunseith-hs",
    "name": "Dunseith High School",
    "nces": "380546000157",
    "state": "ND",
@@ -563,7 +563,7 @@
    "level": "high"
   },
   {
-   "slug": "edgeley-high-school",
+   "slug": "edgeley-hs",
    "name": "Edgeley High School",
    "nces": "380585000166",
    "state": "ND",
@@ -576,7 +576,7 @@
    "level": "high"
   },
   {
-   "slug": "eight-mile-high-school",
+   "slug": "eight-mile-hs",
    "name": "Eight Mile High School",
    "nces": "380601000172",
    "state": "ND",
@@ -589,7 +589,7 @@
    "level": "high"
   },
   {
-   "slug": "elgin-new-leipzig-high-school",
+   "slug": "elgin-new-leipzig-hs",
    "name": "Elgin-New Leipzig High School",
    "nces": "380004500175",
    "state": "ND",
@@ -602,20 +602,7 @@
    "level": "high"
   },
   {
-   "slug": "ellendale-high-school",
-   "name": "Ellendale High School",
-   "nces": "380609000178",
-   "state": "ND",
-   "city": "Ellendale",
-   "district": "Ellendale 40",
-   "leaid": "3806090",
-   "zip": "58436",
-   "phone": "(701)349-3232",
-   "enrollment": 79,
-   "level": "high"
-  },
-  {
-   "slug": "ellendale-high-virtual-academy",
+   "slug": "ellendale-high-virtual-acad",
    "name": "Ellendale High Virtual Academy",
    "nces": "380609000939",
    "state": "ND",
@@ -628,7 +615,20 @@
    "level": "high"
   },
   {
-   "slug": "ellendale-middle-school",
+   "slug": "ellendale-hs",
+   "name": "Ellendale High School",
+   "nces": "380609000178",
+   "state": "ND",
+   "city": "Ellendale",
+   "district": "Ellendale 40",
+   "leaid": "3806090",
+   "zip": "58436",
+   "phone": "(701)349-3232",
+   "enrollment": 79,
+   "level": "high"
+  },
+  {
+   "slug": "ellendale-ms",
    "name": "Ellendale Middle School",
    "nces": "380609000955",
    "state": "ND",
@@ -641,7 +641,7 @@
    "level": "middle"
   },
   {
-   "slug": "enderlin-area-high-school",
+   "slug": "enderlin-area-hs",
    "name": "Enderlin Area High School",
    "nces": "380006100184",
    "state": "ND",
@@ -654,7 +654,7 @@
    "level": "high"
   },
   {
-   "slug": "erik-ramstad-middle-school",
+   "slug": "erik-ramstad-ms",
    "name": "Erik Ramstad Middle School",
    "nces": "381303000436",
    "state": "ND",
@@ -667,7 +667,7 @@
    "level": "middle"
   },
   {
-   "slug": "fairmount-high-school",
+   "slug": "fairmount-hs",
    "name": "Fairmount High School",
    "nces": "380669000191",
    "state": "ND",
@@ -680,7 +680,7 @@
    "level": "high"
   },
   {
-   "slug": "fargo-9-12-virtual-academy",
+   "slug": "fargo-9-12-virtual-acad",
    "name": "Fargo 9-12 Virtual Academy",
    "nces": "380678000928",
    "state": "ND",
@@ -693,7 +693,7 @@
    "level": "high"
   },
   {
-   "slug": "fargo-davies-high-school",
+   "slug": "fargo-davies-hs",
    "name": "Fargo Davies High School",
    "nces": "380678000855",
    "state": "ND",
@@ -706,7 +706,7 @@
    "level": "high"
   },
   {
-   "slug": "fessenden-bowdon-high-school",
+   "slug": "fessenden-bowdon-hs",
    "name": "Fessenden-Bowdon High School",
    "nces": "380004900213",
    "state": "ND",
@@ -719,7 +719,7 @@
    "level": "high"
   },
   {
-   "slug": "finley-sharon-high-school",
+   "slug": "finley-sharon-hs",
    "name": "Finley-Sharon High School",
    "nces": "380691000217",
    "state": "ND",
@@ -732,7 +732,7 @@
    "level": "high"
   },
   {
-   "slug": "flasher-high-school",
+   "slug": "flasher-hs",
    "name": "Flasher High School",
    "nces": "380693000219",
    "state": "ND",
@@ -745,7 +745,7 @@
    "level": "high"
   },
   {
-   "slug": "fordville-lankin-high-school",
+   "slug": "fordville-lankin-hs",
    "name": "Fordville-Lankin High School",
    "nces": "380005600225",
    "state": "ND",
@@ -758,7 +758,7 @@
    "level": "high"
   },
   {
-   "slug": "fort-yates-middle-school",
+   "slug": "fort-yates-ms",
    "name": "Fort Yates Middle School",
    "nces": "380720000744",
    "state": "ND",
@@ -771,7 +771,7 @@
    "level": "middle"
   },
   {
-   "slug": "four-winds-community-high-school",
+   "slug": "four-winds-comm-hs",
    "name": "Four Winds Community High School",
    "nces": "380717000227",
    "state": "ND",
@@ -784,7 +784,7 @@
    "level": "high"
   },
   {
-   "slug": "gackle-streeter-high-school",
+   "slug": "gackle-streeter-hs",
    "name": "Gackle-Streeter High School",
    "nces": "380004300231",
    "state": "ND",
@@ -797,7 +797,7 @@
    "level": "high"
   },
   {
-   "slug": "garrison-high-school",
+   "slug": "garrison-hs",
    "name": "Garrison High School",
    "nces": "380759000234",
    "state": "ND",
@@ -810,7 +810,7 @@
    "level": "high"
   },
   {
-   "slug": "glen-ullin-high-school",
+   "slug": "glen-ullin-hs",
    "name": "Glen Ullin High School",
    "nces": "380783000236",
    "state": "ND",
@@ -823,7 +823,7 @@
    "level": "high"
   },
   {
-   "slug": "glenburn-high-school",
+   "slug": "glenburn-hs",
    "name": "Glenburn High School",
    "nces": "380785000238",
    "state": "ND",
@@ -836,7 +836,7 @@
    "level": "high"
   },
   {
-   "slug": "grafton-high-school-nd",
+   "slug": "grafton-hs-nd",
    "name": "Grafton High School",
    "nces": "380040600924",
    "state": "ND",
@@ -849,7 +849,7 @@
    "level": "high"
   },
   {
-   "slug": "grafton-junior-high-school",
+   "slug": "grafton-jhs",
    "name": "Grafton Junior High School",
    "nces": "380040600925",
    "state": "ND",
@@ -862,7 +862,7 @@
    "level": "middle"
   },
   {
-   "slug": "grenora-high-school",
+   "slug": "grenora-hs",
    "name": "Grenora High School",
    "nces": "380846000274",
    "state": "ND",
@@ -875,7 +875,7 @@
    "level": "high"
   },
   {
-   "slug": "griggs-county-central-high-school",
+   "slug": "griggs-co-central-hs",
    "name": "Griggs County Central High School",
    "nces": "380456000116",
    "state": "ND",
@@ -888,7 +888,7 @@
    "level": "high"
   },
   {
-   "slug": "hankinson-high-school",
+   "slug": "hankinson-hs",
    "name": "Hankinson High School",
    "nces": "380871000283",
    "state": "ND",
@@ -901,7 +901,7 @@
    "level": "high"
   },
   {
-   "slug": "harvey-high-school-nd",
+   "slug": "harvey-hs-nd",
    "name": "Harvey High School",
    "nces": "380889000288",
    "state": "ND",
@@ -914,7 +914,7 @@
    "level": "high"
   },
   {
-   "slug": "hatton-eielson-high-school",
+   "slug": "hatton-eielson-hs",
    "name": "Hatton Eielson High School",
    "nces": "380900000290",
    "state": "ND",
@@ -927,7 +927,7 @@
    "level": "high"
   },
   {
-   "slug": "hazelton-moffit-braddock-high-school",
+   "slug": "hazelton-moffit-braddock-hs",
    "name": "Hazelton-Moffit-Braddock High School",
    "nces": "380913000141",
    "state": "ND",
@@ -940,7 +940,7 @@
    "level": "high"
   },
   {
-   "slug": "hazen-high-school-nd",
+   "slug": "hazen-hs-nd",
    "name": "Hazen High School",
    "nces": "380003100294",
    "state": "ND",
@@ -953,7 +953,7 @@
    "level": "high"
   },
   {
-   "slug": "hazen-middle-school",
+   "slug": "hazen-ms",
    "name": "Hazen Middle School",
    "nces": "380003100863",
    "state": "ND",
@@ -966,7 +966,7 @@
    "level": "middle"
   },
   {
-   "slug": "hebron-high-school-nd",
+   "slug": "hebron-hs-nd",
    "name": "Hebron High School",
    "nces": "380918000296",
    "state": "ND",
@@ -979,7 +979,7 @@
    "level": "high"
   },
   {
-   "slug": "heritage-middle-school-nd",
+   "slug": "heritage-ms-nd",
    "name": "Heritage Middle School",
    "nces": "381941000899",
    "state": "ND",
@@ -992,7 +992,7 @@
    "level": "middle"
   },
   {
-   "slug": "hettinger-high-school",
+   "slug": "hettinger-hs",
    "name": "Hettinger High School",
    "nces": "380941000299",
    "state": "ND",
@@ -1005,7 +1005,7 @@
    "level": "high"
   },
   {
-   "slug": "hillsboro-high-school-nd",
+   "slug": "hillsboro-hs-nd",
    "name": "Hillsboro High School",
    "nces": "380957000302",
    "state": "ND",
@@ -1018,7 +1018,7 @@
    "level": "high"
   },
   {
-   "slug": "hope-page-high-school",
+   "slug": "hope-page-hs",
    "name": "Hope Page High School",
    "nces": "380040400901",
    "state": "ND",
@@ -1031,7 +1031,7 @@
    "level": "high"
   },
   {
-   "slug": "horace-high-school",
+   "slug": "horace-hs",
    "name": "Horace High School",
    "nces": "381941000902",
    "state": "ND",
@@ -1044,7 +1044,7 @@
    "level": "high"
   },
   {
-   "slug": "horizon-middle-school-nd",
+   "slug": "horizon-ms-nd",
    "name": "Horizon Middle School",
    "nces": "380001400051",
    "state": "ND",
@@ -1057,7 +1057,7 @@
    "level": "middle"
   },
   {
-   "slug": "jamestown-high-school-nd",
+   "slug": "jamestown-hs-nd",
    "name": "Jamestown High School",
    "nces": "380002100310",
    "state": "ND",
@@ -1070,7 +1070,7 @@
    "level": "high"
   },
   {
-   "slug": "jamestown-middle-school",
+   "slug": "jamestown-ms",
    "name": "Jamestown Middle School",
    "nces": "380002100311",
    "state": "ND",
@@ -1083,7 +1083,7 @@
    "level": "middle"
   },
   {
-   "slug": "jim-hill-middle-school",
+   "slug": "jim-hill-ms",
    "name": "Jim Hill Middle School",
    "nces": "381303000439",
    "state": "ND",
@@ -1096,7 +1096,7 @@
    "level": "middle"
   },
   {
-   "slug": "kenmare-high-school",
+   "slug": "kenmare-hs",
    "name": "Kenmare High School",
    "nces": "381018000326",
    "state": "ND",
@@ -1109,7 +1109,7 @@
    "level": "high"
   },
   {
-   "slug": "kensal-high-school",
+   "slug": "kensal-hs",
    "name": "Kensal High School",
    "nces": "381026000330",
    "state": "ND",
@@ -1122,7 +1122,7 @@
    "level": "high"
   },
   {
-   "slug": "kidder-county-high-school",
+   "slug": "kidder-county-hs",
    "name": "Kidder County High School",
    "nces": "380038900612",
    "state": "ND",
@@ -1135,7 +1135,7 @@
    "level": "high"
   },
   {
-   "slug": "killdeer-high-school",
+   "slug": "killdeer-hs",
    "name": "Killdeer High School",
    "nces": "381027000332",
    "state": "ND",
@@ -1148,7 +1148,7 @@
    "level": "high"
   },
   {
-   "slug": "kindred-high-school",
+   "slug": "kindred-hs",
    "name": "Kindred High School",
    "nces": "380002500335",
    "state": "ND",
@@ -1161,7 +1161,7 @@
    "level": "high"
   },
   {
-   "slug": "kindred-middle-school",
+   "slug": "kindred-ms",
    "name": "Kindred Middle School",
    "nces": "380002500965",
    "state": "ND",
@@ -1187,7 +1187,7 @@
    "level": "high"
   },
   {
-   "slug": "lakota-high-school-nd",
+   "slug": "lakota-hs-nd",
    "name": "Lakota High School",
    "nces": "381060000342",
    "state": "ND",
@@ -1200,7 +1200,7 @@
    "level": "high"
   },
   {
-   "slug": "lamoure-high-school",
+   "slug": "lamoure-hs",
    "name": "Lamoure High School",
    "nces": "381074000345",
    "state": "ND",
@@ -1213,7 +1213,7 @@
    "level": "high"
   },
   {
-   "slug": "langdon-area-high-school",
+   "slug": "langdon-area-hs",
    "name": "Langdon Area High School",
    "nces": "381081000348",
    "state": "ND",
@@ -1226,7 +1226,7 @@
    "level": "high"
   },
   {
-   "slug": "larimore-high-school",
+   "slug": "larimore-hs",
    "name": "Larimore High School",
    "nces": "381086000355",
    "state": "ND",
@@ -1239,7 +1239,7 @@
    "level": "high"
   },
   {
-   "slug": "leeds-high-school-nd",
+   "slug": "leeds-hs-nd",
    "name": "Leeds High School",
    "nces": "381098000358",
    "state": "ND",
@@ -1252,7 +1252,7 @@
    "level": "high"
   },
   {
-   "slug": "legacy-high-school-nd",
+   "slug": "legacy-hs-nd",
    "name": "Legacy High School",
    "nces": "380001400866",
    "state": "ND",
@@ -1265,7 +1265,7 @@
    "level": "high"
   },
   {
-   "slug": "lewis-and-clark-virtual-high-school",
+   "slug": "lewis-clark-virtual-hs",
    "name": "Lewis and Clark Virtual High School",
    "nces": "380005800963",
    "state": "ND",
@@ -1278,7 +1278,7 @@
    "level": "high"
   },
   {
-   "slug": "liberty-middle-school-nd",
+   "slug": "liberty-ms-nd",
    "name": "Liberty Middle School",
    "nces": "381941000859",
    "state": "ND",
@@ -1291,7 +1291,7 @@
    "level": "middle"
   },
   {
-   "slug": "lidgerwood-high-school",
+   "slug": "lidgerwood-hs",
    "name": "Lidgerwood High School",
    "nces": "381114000366",
    "state": "ND",
@@ -1304,7 +1304,7 @@
    "level": "high"
   },
   {
-   "slug": "linton-high-school",
+   "slug": "linton-hs",
    "name": "Linton High School",
    "nces": "380001700371",
    "state": "ND",
@@ -1317,7 +1317,7 @@
    "level": "high"
   },
   {
-   "slug": "lisbon-high-school-nd",
+   "slug": "lisbon-hs-nd",
    "name": "Lisbon High School",
    "nces": "381143000374",
    "state": "ND",
@@ -1330,7 +1330,7 @@
    "level": "high"
   },
   {
-   "slug": "lisbon-middle-school",
+   "slug": "lisbon-ms",
    "name": "Lisbon Middle School",
    "nces": "381143000375",
    "state": "ND",
@@ -1343,7 +1343,7 @@
    "level": "middle"
   },
   {
-   "slug": "litchville-marion-high-school",
+   "slug": "litchville-marion-hs",
    "name": "Litchville-Marion High School",
    "nces": "380005700399",
    "state": "ND",
@@ -1356,7 +1356,7 @@
    "level": "high"
   },
   {
-   "slug": "maddock-high-school",
+   "slug": "maddock-hs",
    "name": "Maddock High School",
    "nces": "381170000382",
    "state": "ND",
@@ -1369,7 +1369,7 @@
    "level": "high"
   },
   {
-   "slug": "mandan-high-school",
+   "slug": "mandan-hs",
    "name": "Mandan High School",
    "nces": "381182000387",
    "state": "ND",
@@ -1382,7 +1382,7 @@
    "level": "high"
   },
   {
-   "slug": "mandan-middle-school",
+   "slug": "mandan-ms",
    "name": "Mandan Middle School",
    "nces": "381182000388",
    "state": "ND",
@@ -1395,7 +1395,7 @@
    "level": "middle"
   },
   {
-   "slug": "mandan-virtual-high-school",
+   "slug": "mandan-virtual-hs",
    "name": "Mandan Virtual High School",
    "nces": "381182000919",
    "state": "ND",
@@ -1408,7 +1408,7 @@
    "level": "high"
   },
   {
-   "slug": "mandaree-high-school",
+   "slug": "mandaree-hs",
    "name": "Mandaree High School",
    "nces": "381185000006",
    "state": "ND",
@@ -1421,7 +1421,7 @@
    "level": "high"
   },
   {
-   "slug": "maple-valley-high-school",
+   "slug": "maple-valley-hs",
    "name": "Maple Valley High School",
    "nces": "381202000395",
    "state": "ND",
@@ -1434,7 +1434,7 @@
    "level": "high"
   },
   {
-   "slug": "marmot-school-6-12",
+   "slug": "marmot-6-12",
    "name": "Marmot School 6-12",
    "nces": "380000500797",
    "state": "ND",
@@ -1460,7 +1460,7 @@
    "level": "high"
   },
   {
-   "slug": "may-port-cg-high-school",
+   "slug": "may-port-cg-hs",
    "name": "May-Port Cg High School",
    "nces": "380004100406",
    "state": "ND",
@@ -1473,7 +1473,7 @@
    "level": "high"
   },
   {
-   "slug": "may-port-cg-middle-school",
+   "slug": "may-port-cg-ms",
    "name": "May-Port Cg Middle School",
    "nces": "380004100019",
    "state": "ND",
@@ -1486,7 +1486,7 @@
    "level": "middle"
   },
   {
-   "slug": "mcclusky-goodrich-high-school",
+   "slug": "mcclusky-goodrich-hs",
    "name": "Mcclusky-Goodrich High School",
    "nces": "388078300958",
    "state": "ND",
@@ -1499,7 +1499,7 @@
    "level": "high"
   },
   {
-   "slug": "medina-high-school-nd",
+   "slug": "medina-hs-nd",
    "name": "Medina High School",
    "nces": "381266000419",
    "state": "ND",
@@ -1512,7 +1512,7 @@
    "level": "high"
   },
   {
-   "slug": "memorial-middle-school-nd",
+   "slug": "memorial-ms-nd",
    "name": "Memorial Middle School",
    "nces": "381303000444",
    "state": "ND",
@@ -1525,7 +1525,7 @@
    "level": "middle"
   },
   {
-   "slug": "midkota-high-school",
+   "slug": "midkota-hs",
    "name": "Midkota High School",
    "nces": "380004200239",
    "state": "ND",
@@ -1538,7 +1538,7 @@
    "level": "high"
   },
   {
-   "slug": "midway-high-school-nd",
+   "slug": "midway-hs-nd",
    "name": "Midway High School",
    "nces": "381292000110",
    "state": "ND",
@@ -1551,7 +1551,7 @@
    "level": "high"
   },
   {
-   "slug": "milnor-high-school",
+   "slug": "milnor-hs",
    "name": "Milnor High School",
    "nces": "381293000427",
    "state": "ND",
@@ -1564,7 +1564,7 @@
    "level": "high"
   },
   {
-   "slug": "minnewaukan-high-school",
+   "slug": "minnewaukan-hs",
    "name": "Minnewaukan High School",
    "nces": "381299000431",
    "state": "ND",
@@ -1577,33 +1577,7 @@
    "level": "high"
   },
   {
-   "slug": "minot-high-school",
-   "name": "Minot High School",
-   "nces": "381303000442",
-   "state": "ND",
-   "city": "Minot",
-   "district": "Minot 1",
-   "leaid": "3813030",
-   "zip": "58701",
-   "phone": "(701)857-4500",
-   "enrollment": 1086,
-   "level": "high"
-  },
-  {
-   "slug": "minot-north-high-school",
-   "name": "Minot North High School",
-   "nces": "381303000961",
-   "state": "ND",
-   "city": "Minot",
-   "district": "Minot 1",
-   "leaid": "3813030",
-   "zip": "58703",
-   "phone": "(701)418-1700",
-   "enrollment": 1021,
-   "level": "high"
-  },
-  {
-   "slug": "minot-public-schools-6-8-virtual-academy",
+   "slug": "minot-6-8-virtual-acad",
    "name": "Minot Public Schools 6-8 Virtual Academy",
    "nces": "381303000944",
    "state": "ND",
@@ -1616,7 +1590,7 @@
    "level": "middle"
   },
   {
-   "slug": "minot-public-schools-9-12-virtual-academy",
+   "slug": "minot-9-12-virtual-acad",
    "name": "Minot Public Schools 9-12 Virtual Academy",
    "nces": "381303000945",
    "state": "ND",
@@ -1629,7 +1603,33 @@
    "level": "high"
   },
   {
-   "slug": "minto-high-school",
+   "slug": "minot-hs",
+   "name": "Minot High School",
+   "nces": "381303000442",
+   "state": "ND",
+   "city": "Minot",
+   "district": "Minot 1",
+   "leaid": "3813030",
+   "zip": "58701",
+   "phone": "(701)857-4500",
+   "enrollment": 1086,
+   "level": "high"
+  },
+  {
+   "slug": "minot-north-hs",
+   "name": "Minot North High School",
+   "nces": "381303000961",
+   "state": "ND",
+   "city": "Minot",
+   "district": "Minot 1",
+   "leaid": "3813030",
+   "zip": "58703",
+   "phone": "(701)418-1700",
+   "enrollment": 1021,
+   "level": "high"
+  },
+  {
+   "slug": "minto-hs",
    "name": "Minto High School",
    "nces": "381305000452",
    "state": "ND",
@@ -1642,7 +1642,7 @@
    "level": "high"
   },
   {
-   "slug": "mls-mohall-high-school",
+   "slug": "mls-mohall-hs",
    "name": "Mls-Mohall High School",
    "nces": "380005000454",
    "state": "ND",
@@ -1655,7 +1655,7 @@
    "level": "high"
   },
   {
-   "slug": "montpelier-high-school-nd",
+   "slug": "montpelier-hs-nd",
    "name": "Montpelier High School",
    "nces": "381323000459",
    "state": "ND",
@@ -1668,7 +1668,7 @@
    "level": "high"
   },
   {
-   "slug": "mott-regent-high-school",
+   "slug": "mott-regent-hs",
    "name": "Mott-Regent High School",
    "nces": "380004600461",
    "state": "ND",
@@ -1681,7 +1681,7 @@
    "level": "high"
   },
   {
-   "slug": "mt-pleasant-high-school-nd",
+   "slug": "mt-pleasant-hs-nd",
    "name": "Mt Pleasant High School",
    "nces": "381340000464",
    "state": "ND",
@@ -1694,7 +1694,7 @@
    "level": "high"
   },
   {
-   "slug": "munich-high-school",
+   "slug": "munich-hs",
    "name": "Munich High School",
    "nces": "381344000467",
    "state": "ND",
@@ -1707,137 +1707,7 @@
    "level": "high"
   },
   {
-   "slug": "napoleon-high-school-nd",
-   "name": "Napoleon High School",
-   "nces": "381351000469",
-   "state": "ND",
-   "city": "Napoleon",
-   "district": "Napoleon 2",
-   "leaid": "3813510",
-   "zip": "58561",
-   "phone": "(701)754-2244",
-   "enrollment": 107,
-   "level": "high"
-  },
-  {
-   "slug": "nathan-twining-middle-school",
-   "name": "Nathan Twining Middle School",
-   "nces": "380813000814",
-   "state": "ND",
-   "city": "Grand Forks AFB",
-   "district": "Grand Forks 1",
-   "leaid": "3808130",
-   "zip": "58204",
-   "phone": "(701)787-5100",
-   "enrollment": 69,
-   "level": "middle"
-  },
-  {
-   "slug": "nedrose-high-school",
-   "name": "Nedrose High School",
-   "nces": "381366000877",
-   "state": "ND",
-   "city": "Minot",
-   "district": "Nedrose 4",
-   "leaid": "3813660",
-   "zip": "58701",
-   "phone": "(701)838-5550",
-   "enrollment": 292,
-   "level": "high"
-  },
-  {
-   "slug": "new-england-high-school",
-   "name": "New England High School",
-   "nces": "380002700487",
-   "state": "ND",
-   "city": "New England",
-   "district": "New England 9",
-   "leaid": "3800027",
-   "zip": "58647",
-   "phone": "(701)579-4160",
-   "enrollment": 122,
-   "level": "high"
-  },
-  {
-   "slug": "new-england-public-virtual-high-school",
-   "name": "New England Public Virtual High School",
-   "nces": "380002700970",
-   "state": "ND",
-   "city": "New England",
-   "district": "New England 9",
-   "leaid": "3800027",
-   "zip": "58647",
-   "phone": "(701)579-4160",
-   "enrollment": 3,
-   "level": "high"
-  },
-  {
-   "slug": "new-rockford-sheyenne-high-school",
-   "name": "New Rockford-Sheyenne High School",
-   "nces": "380005900491",
-   "state": "ND",
-   "city": "New Rockford",
-   "district": "New Rockford-Sheyenne 2",
-   "leaid": "3800059",
-   "zip": "58356",
-   "phone": "(701)947-5036",
-   "enrollment": 161,
-   "level": "high"
-  },
-  {
-   "slug": "new-salem-almont-high-school",
-   "name": "New Salem-Almont High School",
-   "nces": "380039200493",
-   "state": "ND",
-   "city": "New Salem",
-   "district": "New Salem-Almont 49",
-   "leaid": "3800392",
-   "zip": "58563",
-   "phone": "(701)843-7610",
-   "enrollment": 165,
-   "level": "high"
-  },
-  {
-   "slug": "new-town-high-school",
-   "name": "New Town High School",
-   "nces": "381392000015",
-   "state": "ND",
-   "city": "New Town",
-   "district": "New Town 1",
-   "leaid": "3813920",
-   "zip": "58763",
-   "phone": "(701)627-3658",
-   "enrollment": 259,
-   "level": "high"
-  },
-  {
-   "slug": "new-town-middle-school",
-   "name": "New Town Middle School",
-   "nces": "381392000496",
-   "state": "ND",
-   "city": "New Town",
-   "district": "New Town 1",
-   "leaid": "3813920",
-   "zip": "58763",
-   "phone": "(701)627-3658",
-   "enrollment": 126,
-   "level": "middle"
-  },
-  {
-   "slug": "newburg-united-high-school",
-   "name": "Newburg-United High School",
-   "nces": "380082500834",
-   "state": "ND",
-   "city": "Newburg",
-   "district": "Newburg-United 54",
-   "leaid": "3800825",
-   "zip": "58762",
-   "phone": "(701)272-6151",
-   "enrollment": 35,
-   "level": "high"
-  },
-  {
-   "slug": "north-border-pembina-high-school",
+   "slug": "n-border-pembina-hs",
    "name": "North Border-Pembina High School",
    "nces": "380005400530",
    "state": "ND",
@@ -1850,7 +1720,7 @@
    "level": "high"
   },
   {
-   "slug": "north-border-walhalla-high-school",
+   "slug": "n-border-walhalla-hs",
    "name": "North Border-Walhalla High School",
    "nces": "380005400670",
    "state": "ND",
@@ -1863,33 +1733,7 @@
    "level": "high"
   },
   {
-   "slug": "north-high-school-nd",
-   "name": "North High School",
-   "nces": "380678000205",
-   "state": "ND",
-   "city": "Fargo",
-   "district": "Fargo 1",
-   "leaid": "3806780",
-   "zip": "58102",
-   "phone": "(701)446-2400",
-   "enrollment": 1110,
-   "level": "high"
-  },
-  {
-   "slug": "north-sargent-high-school",
-   "name": "North Sargent High School",
-   "nces": "381429000505",
-   "state": "ND",
-   "city": "Gwinner",
-   "district": "North Sargent 3",
-   "leaid": "3814290",
-   "zip": "58040",
-   "phone": "(701)678-2492",
-   "enrollment": 64,
-   "level": "high"
-  },
-  {
-   "slug": "north-shore-plaza-high-school",
+   "slug": "n-shore-plaza-hs",
    "name": "North Shore Plaza High School",
    "nces": "380005800507",
    "state": "ND",
@@ -1902,7 +1746,163 @@
    "level": "high"
   },
   {
-   "slug": "north-star-high-school-nd",
+   "slug": "napoleon-hs-nd",
+   "name": "Napoleon High School",
+   "nces": "381351000469",
+   "state": "ND",
+   "city": "Napoleon",
+   "district": "Napoleon 2",
+   "leaid": "3813510",
+   "zip": "58561",
+   "phone": "(701)754-2244",
+   "enrollment": 107,
+   "level": "high"
+  },
+  {
+   "slug": "nathan-twining-ms",
+   "name": "Nathan Twining Middle School",
+   "nces": "380813000814",
+   "state": "ND",
+   "city": "Grand Forks AFB",
+   "district": "Grand Forks 1",
+   "leaid": "3808130",
+   "zip": "58204",
+   "phone": "(701)787-5100",
+   "enrollment": 69,
+   "level": "middle"
+  },
+  {
+   "slug": "nedrose-hs",
+   "name": "Nedrose High School",
+   "nces": "381366000877",
+   "state": "ND",
+   "city": "Minot",
+   "district": "Nedrose 4",
+   "leaid": "3813660",
+   "zip": "58701",
+   "phone": "(701)838-5550",
+   "enrollment": 292,
+   "level": "high"
+  },
+  {
+   "slug": "new-england-hs",
+   "name": "New England High School",
+   "nces": "380002700487",
+   "state": "ND",
+   "city": "New England",
+   "district": "New England 9",
+   "leaid": "3800027",
+   "zip": "58647",
+   "phone": "(701)579-4160",
+   "enrollment": 122,
+   "level": "high"
+  },
+  {
+   "slug": "new-england-public-virtual-hs",
+   "name": "New England Public Virtual High School",
+   "nces": "380002700970",
+   "state": "ND",
+   "city": "New England",
+   "district": "New England 9",
+   "leaid": "3800027",
+   "zip": "58647",
+   "phone": "(701)579-4160",
+   "enrollment": 3,
+   "level": "high"
+  },
+  {
+   "slug": "new-rockford-sheyenne-hs",
+   "name": "New Rockford-Sheyenne High School",
+   "nces": "380005900491",
+   "state": "ND",
+   "city": "New Rockford",
+   "district": "New Rockford-Sheyenne 2",
+   "leaid": "3800059",
+   "zip": "58356",
+   "phone": "(701)947-5036",
+   "enrollment": 161,
+   "level": "high"
+  },
+  {
+   "slug": "new-salem-almont-hs",
+   "name": "New Salem-Almont High School",
+   "nces": "380039200493",
+   "state": "ND",
+   "city": "New Salem",
+   "district": "New Salem-Almont 49",
+   "leaid": "3800392",
+   "zip": "58563",
+   "phone": "(701)843-7610",
+   "enrollment": 165,
+   "level": "high"
+  },
+  {
+   "slug": "new-town-hs",
+   "name": "New Town High School",
+   "nces": "381392000015",
+   "state": "ND",
+   "city": "New Town",
+   "district": "New Town 1",
+   "leaid": "3813920",
+   "zip": "58763",
+   "phone": "(701)627-3658",
+   "enrollment": 259,
+   "level": "high"
+  },
+  {
+   "slug": "new-town-ms",
+   "name": "New Town Middle School",
+   "nces": "381392000496",
+   "state": "ND",
+   "city": "New Town",
+   "district": "New Town 1",
+   "leaid": "3813920",
+   "zip": "58763",
+   "phone": "(701)627-3658",
+   "enrollment": 126,
+   "level": "middle"
+  },
+  {
+   "slug": "newburg-united-hs",
+   "name": "Newburg-United High School",
+   "nces": "380082500834",
+   "state": "ND",
+   "city": "Newburg",
+   "district": "Newburg-United 54",
+   "leaid": "3800825",
+   "zip": "58762",
+   "phone": "(701)272-6151",
+   "enrollment": 35,
+   "level": "high"
+  },
+  {
+   "slug": "north-hs-nd",
+   "name": "North High School",
+   "nces": "380678000205",
+   "state": "ND",
+   "city": "Fargo",
+   "district": "Fargo 1",
+   "leaid": "3806780",
+   "zip": "58102",
+   "phone": "(701)446-2400",
+   "enrollment": 1110,
+   "level": "high"
+  },
+  {
+   "slug": "north-sargent-hs",
+   "name": "North Sargent High School",
+   "nces": "381429000505",
+   "state": "ND",
+   "city": "Gwinner",
+   "district": "North Sargent 3",
+   "leaid": "3814290",
+   "zip": "58040",
+   "phone": "(701)678-2492",
+   "enrollment": 64,
+   "level": "high"
+  },
+  {
+   "slug": "north-star-hs-nd",
    "name": "North Star High School",
    "nces": "380039000596",
    "state": "ND",
@@ -1915,7 +1915,7 @@
    "level": "high"
   },
   {
-   "slug": "northern-cass-high-school",
+   "slug": "northern-cass-hs",
    "name": "Northern Cass High School",
    "nces": "380004400138",
    "state": "ND",
@@ -1928,7 +1928,7 @@
    "level": "high"
   },
   {
-   "slug": "northern-cass-middle-school",
+   "slug": "northern-cass-ms",
    "name": "Northern Cass Middle School",
    "nces": "380004400120",
    "state": "ND",
@@ -1941,7 +1941,7 @@
    "level": "middle"
   },
   {
-   "slug": "northwood-high-school-nd",
+   "slug": "northwood-hs-nd",
    "name": "Northwood High School",
    "nces": "381434000509",
    "state": "ND",
@@ -1954,7 +1954,7 @@
    "level": "high"
   },
   {
-   "slug": "oakes-high-school",
+   "slug": "oakes-hs",
    "name": "Oakes High School",
    "nces": "381450000514",
    "state": "ND",
@@ -1967,7 +1967,7 @@
    "level": "high"
   },
   {
-   "slug": "park-river-area-high-school",
+   "slug": "park-river-area-hs",
    "name": "Park River Area High School",
    "nces": "380040100526",
    "state": "ND",
@@ -1980,7 +1980,7 @@
    "level": "high"
   },
   {
-   "slug": "parshall-high-school",
+   "slug": "parshall-hs",
    "name": "Parshall High School",
    "nces": "381494000528",
    "state": "ND",
@@ -1993,7 +1993,7 @@
    "level": "high"
   },
   {
-   "slug": "pingree-buchanan-high-school",
+   "slug": "pingree-buchanan-hs",
    "name": "Pingree-Buchanan High School",
    "nces": "381515000534",
    "state": "ND",
@@ -2006,7 +2006,7 @@
    "level": "high"
   },
   {
-   "slug": "powers-lake-high-school",
+   "slug": "powers-lake-hs",
    "name": "Powers Lake High School",
    "nces": "380002400542",
    "state": "ND",
@@ -2032,7 +2032,7 @@
    "level": "high"
   },
   {
-   "slug": "red-river-high-school-nd",
+   "slug": "red-river-hs-nd",
    "name": "Red River High School",
    "nces": "380813000261",
    "state": "ND",
@@ -2045,7 +2045,7 @@
    "level": "high"
   },
   {
-   "slug": "red-river-valley-high-virtual-academy",
+   "slug": "red-river-valley-high-virtual-acad",
    "name": "Red River Valley High Virtual Academy",
    "nces": "380001800973",
    "state": "ND",
@@ -2058,7 +2058,7 @@
    "level": "high"
   },
   {
-   "slug": "richardton-taylor-elementary-school",
+   "slug": "richardton-taylor-es",
    "name": "Richardton-Taylor Elementary School",
    "nces": "380004800893",
    "state": "ND",
@@ -2071,7 +2071,7 @@
    "level": "middle"
   },
   {
-   "slug": "richardton-taylor-high-school",
+   "slug": "richardton-taylor-hs",
    "name": "Richardton-Taylor High School",
    "nces": "380004800551",
    "state": "ND",
@@ -2084,7 +2084,7 @@
    "level": "high"
   },
   {
-   "slug": "richland-junior-senior-high-school",
+   "slug": "richland-jr-shs",
    "name": "Richland Junior-Senior High School",
    "nces": "380003600553",
    "state": "ND",
@@ -2097,7 +2097,7 @@
    "level": "high"
   },
   {
-   "slug": "rolette-high-school",
+   "slug": "rolette-hs",
    "name": "Rolette High School",
    "nces": "381605000559",
    "state": "ND",
@@ -2110,7 +2110,7 @@
    "level": "high"
   },
   {
-   "slug": "roughrider-high-virtual-academy",
+   "slug": "roughrider-high-virtual-acad",
    "name": "Roughrider High Virtual Academy",
    "nces": "380003800932",
    "state": "ND",
@@ -2123,7 +2123,7 @@
    "level": "high"
   },
   {
-   "slug": "rugby-high-school",
+   "slug": "rugby-hs",
    "name": "Rugby High School",
    "nces": "381613000563",
    "state": "ND",
@@ -2136,137 +2136,7 @@
    "level": "high"
   },
   {
-   "slug": "saint-john-high-school",
-   "name": "Saint John High School",
-   "nces": "381746000600",
-   "state": "ND",
-   "city": "Saint John",
-   "district": "St John 3",
-   "leaid": "3817460",
-   "zip": "58369",
-   "phone": "(701)477-5651",
-   "enrollment": 137,
-   "level": "high"
-  },
-  {
-   "slug": "sargent-central-high-school",
-   "name": "Sargent Central High School",
-   "nces": "381643000568",
-   "state": "ND",
-   "city": "Forman",
-   "district": "Sargent Central 6",
-   "leaid": "3816430",
-   "zip": "58032",
-   "phone": "(701)724-3205",
-   "enrollment": 74,
-   "level": "high"
-  },
-  {
-   "slug": "sawyer-high-school",
-   "name": "Sawyer High School",
-   "nces": "381647000570",
-   "state": "ND",
-   "city": "Sawyer",
-   "district": "Sawyer 16",
-   "leaid": "3816470",
-   "zip": "58781",
-   "phone": "(701)624-5167",
-   "enrollment": 20,
-   "level": "high"
-  },
-  {
-   "slug": "schroeder-middle-school",
-   "name": "Schroeder Middle School",
-   "nces": "380813000263",
-   "state": "ND",
-   "city": "Grand Forks",
-   "district": "Grand Forks 1",
-   "leaid": "3808130",
-   "zip": "58201",
-   "phone": "(701)746-2330",
-   "enrollment": 569,
-   "level": "middle"
-  },
-  {
-   "slug": "scranton-high-school-nd",
-   "name": "Scranton High School",
-   "nces": "380002300572",
-   "state": "ND",
-   "city": "Scranton",
-   "district": "Scranton 33",
-   "leaid": "3800023",
-   "zip": "58653",
-   "phone": "(701)275-8266",
-   "enrollment": 62,
-   "level": "high"
-  },
-  {
-   "slug": "self-directed-academy",
-   "name": "Self-Directed Academy",
-   "nces": "380678000964",
-   "state": "ND",
-   "city": "Fargo",
-   "district": "Fargo 1",
-   "leaid": "3806780",
-   "zip": "58103",
-   "phone": "(701)446-3000",
-   "enrollment": 16,
-   "level": "middle"
-  },
-  {
-   "slug": "selfridge-high-school",
-   "name": "Selfridge High School",
-   "nces": "381651000574",
-   "state": "ND",
-   "city": "Selfridge",
-   "district": "Selfridge 8",
-   "leaid": "3816510",
-   "zip": "58568",
-   "phone": "(701)422-3353",
-   "enrollment": 30,
-   "level": "high"
-  },
-  {
-   "slug": "simle-middle-school",
-   "name": "Simle Middle School",
-   "nces": "380001400060",
-   "state": "ND",
-   "city": "Bismarck",
-   "district": "Bismarck 1",
-   "leaid": "3800014",
-   "zip": "58501",
-   "phone": "(701)323-4600",
-   "enrollment": 1053,
-   "level": "middle"
-  },
-  {
-   "slug": "solen-high-school",
-   "name": "Solen High School",
-   "nces": "381698000587",
-   "state": "ND",
-   "city": "Solen",
-   "district": "Solen 3",
-   "leaid": "3816980",
-   "zip": "58570",
-   "phone": "(701)445-3331",
-   "enrollment": 99,
-   "level": "high"
-  },
-  {
-   "slug": "souris-river-campus-alternative-high-school",
-   "name": "Souris River Campus Alternative High School",
-   "nces": "381303000066",
-   "state": "ND",
-   "city": "Minot",
-   "district": "Minot 1",
-   "leaid": "3813030",
-   "zip": "58703",
-   "phone": "(701)857-4496",
-   "enrollment": 50,
-   "level": "high"
-  },
-  {
-   "slug": "south-central-alternative-high-school",
+   "slug": "s-central-alternative-hs",
    "name": "South Central Alternative High School",
    "nces": "380001400739",
    "state": "ND",
@@ -2279,7 +2149,137 @@
    "level": "high"
   },
   {
-   "slug": "south-heart-high-school",
+   "slug": "saint-john-hs",
+   "name": "Saint John High School",
+   "nces": "381746000600",
+   "state": "ND",
+   "city": "Saint John",
+   "district": "St John 3",
+   "leaid": "3817460",
+   "zip": "58369",
+   "phone": "(701)477-5651",
+   "enrollment": 137,
+   "level": "high"
+  },
+  {
+   "slug": "sargent-central-hs",
+   "name": "Sargent Central High School",
+   "nces": "381643000568",
+   "state": "ND",
+   "city": "Forman",
+   "district": "Sargent Central 6",
+   "leaid": "3816430",
+   "zip": "58032",
+   "phone": "(701)724-3205",
+   "enrollment": 74,
+   "level": "high"
+  },
+  {
+   "slug": "sawyer-hs",
+   "name": "Sawyer High School",
+   "nces": "381647000570",
+   "state": "ND",
+   "city": "Sawyer",
+   "district": "Sawyer 16",
+   "leaid": "3816470",
+   "zip": "58781",
+   "phone": "(701)624-5167",
+   "enrollment": 20,
+   "level": "high"
+  },
+  {
+   "slug": "schroeder-ms",
+   "name": "Schroeder Middle School",
+   "nces": "380813000263",
+   "state": "ND",
+   "city": "Grand Forks",
+   "district": "Grand Forks 1",
+   "leaid": "3808130",
+   "zip": "58201",
+   "phone": "(701)746-2330",
+   "enrollment": 569,
+   "level": "middle"
+  },
+  {
+   "slug": "scranton-hs-nd",
+   "name": "Scranton High School",
+   "nces": "380002300572",
+   "state": "ND",
+   "city": "Scranton",
+   "district": "Scranton 33",
+   "leaid": "3800023",
+   "zip": "58653",
+   "phone": "(701)275-8266",
+   "enrollment": 62,
+   "level": "high"
+  },
+  {
+   "slug": "self-directed-acad",
+   "name": "Self-Directed Academy",
+   "nces": "380678000964",
+   "state": "ND",
+   "city": "Fargo",
+   "district": "Fargo 1",
+   "leaid": "3806780",
+   "zip": "58103",
+   "phone": "(701)446-3000",
+   "enrollment": 16,
+   "level": "middle"
+  },
+  {
+   "slug": "selfridge-hs",
+   "name": "Selfridge High School",
+   "nces": "381651000574",
+   "state": "ND",
+   "city": "Selfridge",
+   "district": "Selfridge 8",
+   "leaid": "3816510",
+   "zip": "58568",
+   "phone": "(701)422-3353",
+   "enrollment": 30,
+   "level": "high"
+  },
+  {
+   "slug": "simle-ms",
+   "name": "Simle Middle School",
+   "nces": "380001400060",
+   "state": "ND",
+   "city": "Bismarck",
+   "district": "Bismarck 1",
+   "leaid": "3800014",
+   "zip": "58501",
+   "phone": "(701)323-4600",
+   "enrollment": 1053,
+   "level": "middle"
+  },
+  {
+   "slug": "solen-hs",
+   "name": "Solen High School",
+   "nces": "381698000587",
+   "state": "ND",
+   "city": "Solen",
+   "district": "Solen 3",
+   "leaid": "3816980",
+   "zip": "58570",
+   "phone": "(701)445-3331",
+   "enrollment": 99,
+   "level": "high"
+  },
+  {
+   "slug": "souris-river-alternative-hs",
+   "name": "Souris River Campus Alternative High School",
+   "nces": "381303000066",
+   "state": "ND",
+   "city": "Minot",
+   "district": "Minot 1",
+   "leaid": "3813030",
+   "zip": "58703",
+   "phone": "(701)857-4496",
+   "enrollment": 50,
+   "level": "high"
+  },
+  {
+   "slug": "south-heart-hs",
    "name": "South Heart High School",
    "nces": "381713000593",
    "state": "ND",
@@ -2292,7 +2292,7 @@
    "level": "high"
   },
   {
-   "slug": "south-high-school-nd",
+   "slug": "south-hs-nd",
    "name": "South High School",
    "nces": "380678000208",
    "state": "ND",
@@ -2305,7 +2305,7 @@
    "level": "high"
   },
   {
-   "slug": "south-middle-school-nd",
+   "slug": "south-ms-nd",
    "name": "South Middle School",
    "nces": "380813000264",
    "state": "ND",
@@ -2318,7 +2318,7 @@
    "level": "middle"
   },
   {
-   "slug": "south-prairie-high-school",
+   "slug": "south-prairie-hs",
    "name": "South Prairie High School",
    "nces": "381717000875",
    "state": "ND",
@@ -2331,20 +2331,7 @@
    "level": "high"
   },
   {
-   "slug": "southwest-community-high-school",
-   "name": "Southwest Community High School",
-   "nces": "380003800156",
-   "state": "ND",
-   "city": "Dickinson",
-   "district": "Dickinson 1",
-   "leaid": "3800038",
-   "zip": "58601",
-   "phone": "(701)456-0042",
-   "enrollment": 48,
-   "level": "high"
-  },
-  {
-   "slug": "stanley-high-school",
+   "slug": "stanley-hs",
    "name": "Stanley High School",
    "nces": "381757000605",
    "state": "ND",
@@ -2357,7 +2344,7 @@
    "level": "high"
   },
   {
-   "slug": "starkweather-high-school",
+   "slug": "starkweather-hs",
    "name": "Starkweather High School",
    "nces": "381767000609",
    "state": "ND",
@@ -2370,7 +2357,7 @@
    "level": "high"
   },
   {
-   "slug": "strasburg-high-school-nd",
+   "slug": "strasburg-hs-nd",
    "name": "Strasburg High School",
    "nces": "380001600615",
    "state": "ND",
@@ -2383,7 +2370,7 @@
    "level": "high"
   },
   {
-   "slug": "sundale-colony-high-school",
+   "slug": "sundale-colony-hs",
    "name": "Sundale Colony High School",
    "nces": "381293000896",
    "state": "ND",
@@ -2396,7 +2383,7 @@
    "level": "high"
   },
   {
-   "slug": "surrey-high-school",
+   "slug": "surrey-hs",
    "name": "Surrey High School",
    "nces": "381791000619",
    "state": "ND",
@@ -2409,7 +2396,20 @@
    "level": "high"
   },
   {
-   "slug": "tgu-granville-high-school",
+   "slug": "sw-comm-hs",
+   "name": "Southwest Community High School",
+   "nces": "380003800156",
+   "state": "ND",
+   "city": "Dickinson",
+   "district": "Dickinson 1",
+   "leaid": "3800038",
+   "zip": "58601",
+   "phone": "(701)456-0042",
+   "enrollment": 48,
+   "level": "high"
+  },
+  {
+   "slug": "tgu-granville-hs",
    "name": "Tgu-Granville High School",
    "nces": "380004700271",
    "state": "ND",
@@ -2422,7 +2422,7 @@
    "level": "high"
   },
   {
-   "slug": "tgu-towner-high-school",
+   "slug": "tgu-towner-hs",
    "name": "Tgu-Towner High School",
    "nces": "380004700499",
    "state": "ND",
@@ -2435,7 +2435,7 @@
    "level": "high"
   },
   {
-   "slug": "tgu-virtual-high-school",
+   "slug": "tgu-virtual-hs",
    "name": "Tgu Virtual High School",
    "nces": "380004700936",
    "state": "ND",
@@ -2448,7 +2448,7 @@
    "level": "high"
   },
   {
-   "slug": "thompson-high-school-nd",
+   "slug": "thompson-hs-nd",
    "name": "Thompson High School",
    "nces": "381828000630",
    "state": "ND",
@@ -2461,7 +2461,7 @@
    "level": "high"
   },
   {
-   "slug": "tioga-high-school-nd",
+   "slug": "tioga-hs-nd",
    "name": "Tioga High School",
    "nces": "380003900635",
    "state": "ND",
@@ -2474,7 +2474,7 @@
    "level": "high"
   },
   {
-   "slug": "turtle-lake-mercer-high-school",
+   "slug": "turtle-lake-mercer-hs",
    "name": "Turtle Lake-Mercer High School",
    "nces": "381850000641",
    "state": "ND",
@@ -2487,7 +2487,7 @@
    "level": "high"
   },
   {
-   "slug": "turtle-mountain-community-high-school",
+   "slug": "turtle-mountain-comm-hs",
    "name": "Turtle Mountain Community High School",
    "nces": "380253000752",
    "state": "ND",
@@ -2500,7 +2500,7 @@
    "level": "high"
   },
   {
-   "slug": "turtle-mountain-community-middle-school",
+   "slug": "turtle-mountain-comm-ms",
    "name": "Turtle Mountain Community Middle School",
    "nces": "380253000751",
    "state": "ND",
@@ -2513,7 +2513,7 @@
    "level": "middle"
   },
   {
-   "slug": "underwood-high-school-nd",
+   "slug": "underwood-hs-nd",
    "name": "Underwood High School",
    "nces": "381866000645",
    "state": "ND",
@@ -2526,7 +2526,7 @@
    "level": "high"
   },
   {
-   "slug": "valley-city-high-school",
+   "slug": "valley-city-hs",
    "name": "Valley City High School",
    "nces": "381885000655",
    "state": "ND",
@@ -2539,7 +2539,7 @@
    "level": "high"
   },
   {
-   "slug": "valley-city-junior-high-school",
+   "slug": "valley-city-jhs",
    "name": "Valley City Junior High School",
    "nces": "381885000656",
    "state": "ND",
@@ -2552,7 +2552,7 @@
    "level": "middle"
   },
   {
-   "slug": "valley-edinburg-high-school",
+   "slug": "valley-edinburg-hs",
    "name": "Valley-Edinburg High School",
    "nces": "380039700168",
    "state": "ND",
@@ -2565,7 +2565,7 @@
    "level": "high"
   },
   {
-   "slug": "valley-middle-school-nd",
+   "slug": "valley-ms-nd",
    "name": "Valley Middle School",
    "nces": "380813000265",
    "state": "ND",
@@ -2578,7 +2578,7 @@
    "level": "middle"
   },
   {
-   "slug": "velva-high-school",
+   "slug": "velva-hs",
    "name": "Velva High School",
    "nces": "381704000591",
    "state": "ND",
@@ -2591,137 +2591,7 @@
    "level": "high"
   },
   {
-   "slug": "wachter-middle-school",
-   "name": "Wachter Middle School",
-   "nces": "380001400061",
-   "state": "ND",
-   "city": "Bismarck",
-   "district": "Bismarck 1",
-   "leaid": "3800014",
-   "zip": "58504",
-   "phone": "(701)323-4650",
-   "enrollment": 1012,
-   "level": "middle"
-  },
-  {
-   "slug": "wahpeton-high-school",
-   "name": "Wahpeton High School",
-   "nces": "381902000666",
-   "state": "ND",
-   "city": "Wahpeton",
-   "district": "Wahpeton 37",
-   "leaid": "3819020",
-   "zip": "58075",
-   "phone": "(701)642-2604",
-   "enrollment": 364,
-   "level": "high"
-  },
-  {
-   "slug": "wahpeton-middle-school",
-   "name": "Wahpeton Middle School",
-   "nces": "381902000749",
-   "state": "ND",
-   "city": "Wahpeton",
-   "district": "Wahpeton 37",
-   "leaid": "3819020",
-   "zip": "58075",
-   "phone": "(701)642-6687",
-   "enrollment": 272,
-   "level": "middle"
-  },
-  {
-   "slug": "warwick-high-school",
-   "name": "Warwick High School",
-   "nces": "381926000672",
-   "state": "ND",
-   "city": "Warwick",
-   "district": "Warwick 29",
-   "leaid": "3819260",
-   "zip": "58381",
-   "phone": "(701)294-2561",
-   "enrollment": 48,
-   "level": "high"
-  },
-  {
-   "slug": "warwick-middle-school",
-   "name": "Warwick Middle School",
-   "nces": "381926000890",
-   "state": "ND",
-   "city": "Warwick",
-   "district": "Warwick 29",
-   "leaid": "3819260",
-   "zip": "58381",
-   "phone": "(701)294-2561",
-   "enrollment": 52,
-   "level": "middle"
-  },
-  {
-   "slug": "washburn-high-school",
-   "name": "Washburn High School",
-   "nces": "381929000674",
-   "state": "ND",
-   "city": "Washburn",
-   "district": "Washburn 4",
-   "leaid": "3819290",
-   "zip": "58577",
-   "phone": "(701)462-3221",
-   "enrollment": 142,
-   "level": "high"
-  },
-  {
-   "slug": "washington-elementary-school",
-   "name": "Washington Elementary School",
-   "nces": "381885000657",
-   "state": "ND",
-   "city": "Valley City",
-   "district": "Valley City 2",
-   "leaid": "3818850",
-   "zip": "58072",
-   "phone": "(701)845-0849",
-   "enrollment": 209,
-   "level": "middle"
-  },
-  {
-   "slug": "watford-city-high-school",
-   "name": "Watford City High School",
-   "nces": "381254000415",
-   "state": "ND",
-   "city": "Watford City",
-   "district": "Mckenzie Co 1",
-   "leaid": "3812540",
-   "zip": "58854",
-   "phone": "(701)444-3626",
-   "enrollment": 566,
-   "level": "high"
-  },
-  {
-   "slug": "watford-city-middle-school",
-   "name": "Watford City Middle School",
-   "nces": "381254000886",
-   "state": "ND",
-   "city": "Watford City",
-   "district": "Mckenzie Co 1",
-   "leaid": "3812540",
-   "zip": "58854",
-   "phone": "(701)444-3626",
-   "enrollment": 509,
-   "level": "middle"
-  },
-  {
-   "slug": "watford-city-virtual-academy-high-school",
-   "name": "Watford City Virtual Academy High School",
-   "nces": "381254000967",
-   "state": "ND",
-   "city": "Watford City",
-   "district": "Mckenzie Co 1",
-   "leaid": "3812540",
-   "zip": "58854",
-   "phone": "(701)444-3626",
-   "enrollment": 34,
-   "level": "high"
-  },
-  {
-   "slug": "west-fargo-community-high-school",
+   "slug": "w-fargo-comm-hs",
    "name": "West Fargo Community High School",
    "nces": "381941000952",
    "state": "ND",
@@ -2734,20 +2604,7 @@
    "level": "high"
   },
   {
-   "slug": "west-fargo-high-school",
-   "name": "West Fargo High School",
-   "nces": "381941000683",
-   "state": "ND",
-   "city": "West Fargo",
-   "district": "West Fargo 6",
-   "leaid": "3819410",
-   "zip": "58078",
-   "phone": "(701)356-2050",
-   "enrollment": 1380,
-   "level": "high"
-  },
-  {
-   "slug": "west-fargo-high-virtual-academy",
+   "slug": "w-fargo-high-virtual-acad",
    "name": "West Fargo High Virtual Academy",
    "nces": "381941000937",
    "state": "ND",
@@ -2760,7 +2617,7 @@
    "level": "high"
   },
   {
-   "slug": "west-fargo-middle-virtual-academy",
+   "slug": "w-fargo-middle-virtual-acad",
    "name": "West Fargo Middle Virtual Academy",
    "nces": "381941000946",
    "state": "ND",
@@ -2773,7 +2630,7 @@
    "level": "middle"
   },
   {
-   "slug": "west-fargo-sheyenne-high-school",
+   "slug": "w-fargo-sheyenne-hs",
    "name": "West Fargo Sheyenne High School",
    "nces": "381941000838",
    "state": "ND",
@@ -2786,7 +2643,150 @@
    "level": "high"
   },
   {
-   "slug": "westhope-high-school",
+   "slug": "wachter-ms",
+   "name": "Wachter Middle School",
+   "nces": "380001400061",
+   "state": "ND",
+   "city": "Bismarck",
+   "district": "Bismarck 1",
+   "leaid": "3800014",
+   "zip": "58504",
+   "phone": "(701)323-4650",
+   "enrollment": 1012,
+   "level": "middle"
+  },
+  {
+   "slug": "wahpeton-hs",
+   "name": "Wahpeton High School",
+   "nces": "381902000666",
+   "state": "ND",
+   "city": "Wahpeton",
+   "district": "Wahpeton 37",
+   "leaid": "3819020",
+   "zip": "58075",
+   "phone": "(701)642-2604",
+   "enrollment": 364,
+   "level": "high"
+  },
+  {
+   "slug": "wahpeton-ms",
+   "name": "Wahpeton Middle School",
+   "nces": "381902000749",
+   "state": "ND",
+   "city": "Wahpeton",
+   "district": "Wahpeton 37",
+   "leaid": "3819020",
+   "zip": "58075",
+   "phone": "(701)642-6687",
+   "enrollment": 272,
+   "level": "middle"
+  },
+  {
+   "slug": "warwick-hs",
+   "name": "Warwick High School",
+   "nces": "381926000672",
+   "state": "ND",
+   "city": "Warwick",
+   "district": "Warwick 29",
+   "leaid": "3819260",
+   "zip": "58381",
+   "phone": "(701)294-2561",
+   "enrollment": 48,
+   "level": "high"
+  },
+  {
+   "slug": "warwick-ms-nd",
+   "name": "Warwick Middle School",
+   "nces": "381926000890",
+   "state": "ND",
+   "city": "Warwick",
+   "district": "Warwick 29",
+   "leaid": "3819260",
+   "zip": "58381",
+   "phone": "(701)294-2561",
+   "enrollment": 52,
+   "level": "middle"
+  },
+  {
+   "slug": "washburn-hs-nd",
+   "name": "Washburn High School",
+   "nces": "381929000674",
+   "state": "ND",
+   "city": "Washburn",
+   "district": "Washburn 4",
+   "leaid": "3819290",
+   "zip": "58577",
+   "phone": "(701)462-3221",
+   "enrollment": 142,
+   "level": "high"
+  },
+  {
+   "slug": "washington-es-nd",
+   "name": "Washington Elementary School",
+   "nces": "381885000657",
+   "state": "ND",
+   "city": "Valley City",
+   "district": "Valley City 2",
+   "leaid": "3818850",
+   "zip": "58072",
+   "phone": "(701)845-0849",
+   "enrollment": 209,
+   "level": "middle"
+  },
+  {
+   "slug": "watford-city-hs",
+   "name": "Watford City High School",
+   "nces": "381254000415",
+   "state": "ND",
+   "city": "Watford City",
+   "district": "Mckenzie Co 1",
+   "leaid": "3812540",
+   "zip": "58854",
+   "phone": "(701)444-3626",
+   "enrollment": 566,
+   "level": "high"
+  },
+  {
+   "slug": "watford-city-ms",
+   "name": "Watford City Middle School",
+   "nces": "381254000886",
+   "state": "ND",
+   "city": "Watford City",
+   "district": "Mckenzie Co 1",
+   "leaid": "3812540",
+   "zip": "58854",
+   "phone": "(701)444-3626",
+   "enrollment": 509,
+   "level": "middle"
+  },
+  {
+   "slug": "watford-city-virtual-acad-hs",
+   "name": "Watford City Virtual Academy High School",
+   "nces": "381254000967",
+   "state": "ND",
+   "city": "Watford City",
+   "district": "Mckenzie Co 1",
+   "leaid": "3812540",
+   "zip": "58854",
+   "phone": "(701)444-3626",
+   "enrollment": 34,
+   "level": "high"
+  },
+  {
+   "slug": "west-fargo-hs",
+   "name": "West Fargo High School",
+   "nces": "381941000683",
+   "state": "ND",
+   "city": "West Fargo",
+   "district": "West Fargo 6",
+   "leaid": "3819410",
+   "zip": "58078",
+   "phone": "(701)356-2050",
+   "enrollment": 1380,
+   "level": "high"
+  },
+  {
+   "slug": "westhope-hs",
    "name": "Westhope High School",
    "nces": "381947000686",
    "state": "ND",
@@ -2799,7 +2799,7 @@
    "level": "high"
   },
   {
-   "slug": "white-shield-high-school",
+   "slug": "white-shield-hs",
    "name": "White Shield High School",
    "nces": "381968000808",
    "state": "ND",
@@ -2812,7 +2812,7 @@
    "level": "high"
   },
   {
-   "slug": "williston-high-school",
+   "slug": "williston-hs",
    "name": "Williston High School",
    "nces": "380040500914",
    "state": "ND",
@@ -2825,7 +2825,7 @@
    "level": "high"
   },
   {
-   "slug": "williston-middle-school-central-campus",
+   "slug": "williston-middle-central",
    "name": "Williston Middle School Central Campus",
    "nces": "380040500956",
    "state": "ND",
@@ -2838,7 +2838,7 @@
    "level": "middle"
   },
   {
-   "slug": "wilton-high-school-nd",
+   "slug": "wilton-hs-nd",
    "name": "Wilton High School",
    "nces": "381320000457",
    "state": "ND",
@@ -2864,7 +2864,7 @@
    "level": "high"
   },
   {
-   "slug": "wishek-high-school",
+   "slug": "wishek-hs",
    "name": "Wishek High School",
    "nces": "382019000707",
    "state": "ND",
@@ -2877,7 +2877,7 @@
    "level": "high"
   },
   {
-   "slug": "wolves-center-academy",
+   "slug": "wolves-ctr-acad",
    "name": "Wolves Center Academy",
    "nces": "381254000905",
    "state": "ND",
@@ -2890,7 +2890,7 @@
    "level": "high"
   },
   {
-   "slug": "wyndmere-high-school",
+   "slug": "wyndmere-hs",
    "name": "Wyndmere High School",
    "nces": "382031000713",
    "state": "ND",
@@ -2903,7 +2903,7 @@
    "level": "high"
   },
   {
-   "slug": "zeeland-high-school",
+   "slug": "zeeland-hs",
    "name": "Zeeland High School",
    "nces": "382040000718",
    "state": "ND",

@@ -23,7 +23,19 @@
 const fs = require('fs');
 const path = require('path');
 const { YEAR, LEVELS, LIVE_STATUS, STATES, CACHE_DIR, fetchStateLevel } = require('./ccd');
-const { slugify } = require('../lib/slug');
+const { slugify, abbreviate } = require('../lib/slug');
+
+/**
+ * How long a slug may be.
+ *
+ * An NFC chip is confirmed to hold https://joinmoov.com/example/west-hempstead-high,
+ * 48 characters; the /example/ prefix takes 29, leaving 19. The base is
+ * abbreviated to 3 short of that so a rung-2 "-ct" suffix still fits. Rungs 3
+ * and 4 append a town or an id and will overrun -- they are the small minority
+ * and there is nowhere left to take the characters from.
+ */
+const SLUG_BUDGET = 'https://joinmoov.com/example/west-hempstead-high'.length
+  - 'https://joinmoov.com/example/'.length;
 const { shardFor, SHARD_COUNT } = require('../lib/shard');
 
 const ROOT = path.join(__dirname, '..');
@@ -108,7 +120,7 @@ async function main() {
   const byNameState = new Map();                 // base|ST -> count
   const byNameCity = new Map();                  // base|ST|city -> count
   for (const r of rows) {
-    r.base = slugify(r.name);
+    r.base = abbreviate(slugify(r.name), SLUG_BUDGET - 3);
     byName.set(r.base, (byName.get(r.base) || 0) + 1);
     const ks = `${r.base}|${r.state}`;
     byNameState.set(ks, (byNameState.get(ks) || 0) + 1);
@@ -238,6 +250,7 @@ async function main() {
     total,
     shardCount: SHARD_COUNT,
     shardBytes: { min: Math.min(...sizes), max: Math.max(...sizes), total: sizes.reduce((a, b) => a + b, 0) },
+    slugBudget: SLUG_BUDGET,
     slugLadder: stats,
     byState: summary,
   };

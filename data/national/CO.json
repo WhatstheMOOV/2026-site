@@ -4,7 +4,7 @@
  "count": 725,
  "schools": [
   {
-   "slug": "27j-online-academy",
+   "slug": "27j-online-acad",
    "name": "27J Online Academy",
    "nces": "080258006836",
    "state": "CO",
@@ -30,7 +30,7 @@
    "level": "high"
   },
   {
-   "slug": "abraham-lincoln-high-school-co",
+   "slug": "abraham-lincoln-hs-co",
    "name": "Abraham Lincoln High School",
    "nces": "080336000305",
    "state": "CO",
@@ -43,20 +43,7 @@
    "level": "high"
   },
   {
-   "slug": "academy-high-school",
-   "name": "Academy High School",
-   "nces": "080555001872",
-   "state": "CO",
-   "city": "Thornton",
-   "district": "Mapleton School District No. 1 in the county of Adams & St",
-   "leaid": "0805550",
-   "zip": "80229",
-   "phone": "(303)853-1900",
-   "enrollment": 399,
-   "level": "high"
-  },
-  {
-   "slug": "academy-of-las-animas-online-school",
+   "slug": "acad-las-animas-online",
    "name": "Academy of Las Animas Online School",
    "nces": "080525006678",
    "state": "CO",
@@ -66,6 +53,32 @@
    "zip": "81004",
    "phone": "(800)808-0718",
    "enrollment": 474,
+   "level": "high"
+  },
+  {
+   "slug": "academic-recovery-ctr-san-luis-valley",
+   "name": "The Academic Recovery Center of San Luis Valley",
+   "nces": "080285002008",
+   "state": "CO",
+   "city": "Center",
+   "district": "Center Consolidated School District No. 26 Jt. of the count",
+   "leaid": "0802850",
+   "zip": "81125",
+   "phone": "(719)754-2859",
+   "enrollment": 16,
+   "level": "high"
+  },
+  {
+   "slug": "academy-hs",
+   "name": "Academy High School",
+   "nces": "080555001872",
+   "state": "CO",
+   "city": "Thornton",
+   "district": "Mapleton School District No. 1 in the county of Adams & St",
+   "leaid": "0805550",
+   "zip": "80229",
+   "phone": "(303)853-1900",
+   "enrollment": 399,
    "level": "high"
   },
   {
@@ -82,7 +95,7 @@
    "level": "high"
   },
   {
-   "slug": "adams-city-high-school",
+   "slug": "adams-city-hs",
    "name": "Adams City High School",
    "nces": "080195000010",
    "state": "CO",
@@ -95,7 +108,7 @@
    "level": "high"
   },
   {
-   "slug": "adams-city-middle-school",
+   "slug": "adams-city-ms",
    "name": "Adams City Middle School",
    "nces": "080195000009",
    "state": "CO",
@@ -108,7 +121,7 @@
    "level": "middle"
   },
   {
-   "slug": "addenbrooke-classical-academy",
+   "slug": "addenbrooke-classical-acad",
    "name": "Addenbrooke Classical Academy",
    "nces": "080480006587",
    "state": "CO",
@@ -121,7 +134,7 @@
    "level": "high"
   },
   {
-   "slug": "agate-junior-senior-high-school",
+   "slug": "agate-junior-shs",
    "name": "Agate Junior Senior High School",
    "nces": "080198000021",
    "state": "CO",
@@ -134,7 +147,7 @@
    "level": "high"
   },
   {
-   "slug": "aguilar-junior-senior-high-school",
+   "slug": "aguilar-jr-shs",
    "name": "Aguilar Junior-Senior High School",
    "nces": "080201000023",
    "state": "CO",
@@ -147,7 +160,7 @@
    "level": "high"
   },
   {
-   "slug": "air-academy-high-school",
+   "slug": "air-academy-hs",
    "name": "Air Academy High School",
    "nces": "080192000002",
    "state": "CO",
@@ -160,7 +173,7 @@
    "level": "high"
   },
   {
-   "slug": "akron-high-school-co",
+   "slug": "akron-hs-co",
    "name": "Akron High School",
    "nces": "080204000025",
    "state": "CO",
@@ -173,7 +186,7 @@
    "level": "high"
   },
   {
-   "slug": "alameda-international-junior-senior-high-school",
+   "slug": "alameda-intl-jr-shs",
    "name": "Alameda International Junior/Senior High School",
    "nces": "080480000691",
    "state": "CO",
@@ -186,7 +199,7 @@
    "level": "high"
   },
   {
-   "slug": "alamosa-alternative-education-school",
+   "slug": "alamosa-alternative-education",
    "name": "Alamosa Alternative Education School",
    "nces": "080207006851",
    "state": "CO",
@@ -199,7 +212,7 @@
    "level": "high"
   },
   {
-   "slug": "alamosa-high-school",
+   "slug": "alamosa-hs",
    "name": "Alamosa High School",
    "nces": "080207000027",
    "state": "CO",
@@ -225,7 +238,7 @@
    "level": "high"
   },
   {
-   "slug": "altona-middle-school",
+   "slug": "altona-ms",
    "name": "Altona Middle School",
    "nces": "080537001886",
    "state": "CO",
@@ -238,7 +251,7 @@
    "level": "middle"
   },
   {
-   "slug": "angevine-middle-school",
+   "slug": "angevine-ms",
    "name": "Angevine Middle School",
    "nces": "080249000122",
    "state": "CO",
@@ -251,7 +264,7 @@
    "level": "middle"
   },
   {
-   "slug": "animas-high-school",
+   "slug": "animas-hs",
    "name": "Animas High School",
    "nces": "080002006418",
    "state": "CO",
@@ -264,7 +277,7 @@
    "level": "high"
   },
   {
-   "slug": "antonito-high-school",
+   "slug": "antonito-hs",
    "name": "Antonito High School",
    "nces": "080213000035",
    "state": "CO",
@@ -277,7 +290,7 @@
    "level": "high"
   },
   {
-   "slug": "antonito-middle-school",
+   "slug": "antonito-ms",
    "name": "Antonito Middle School",
    "nces": "080213001464",
    "state": "CO",
@@ -290,7 +303,7 @@
    "level": "middle"
   },
   {
-   "slug": "arapahoe-high-school-co",
+   "slug": "arapahoe-hs-co",
    "name": "Arapahoe High School",
    "nces": "080531000873",
    "state": "CO",
@@ -303,7 +316,7 @@
    "level": "high"
   },
   {
-   "slug": "arapahoe-ridge-high-school",
+   "slug": "arapahoe-ridge-hs",
    "name": "Arapahoe Ridge High School",
    "nces": "080249001219",
    "state": "CO",
@@ -316,7 +329,7 @@
    "level": "high"
   },
   {
-   "slug": "arickaree-undivided-high-school",
+   "slug": "arickaree-undivided-hs",
    "name": "Arickaree Undivided High School",
    "nces": "080222000042",
    "state": "CO",
@@ -329,7 +342,7 @@
    "level": "high"
   },
   {
-   "slug": "arvada-high-school",
+   "slug": "arvada-hs",
    "name": "Arvada High School",
    "nces": "080480000694",
    "state": "CO",
@@ -342,7 +355,7 @@
    "level": "high"
   },
   {
-   "slug": "arvada-west-high-school",
+   "slug": "arvada-west-hs",
    "name": "Arvada West High School",
    "nces": "080480000695",
    "state": "CO",
@@ -368,7 +381,7 @@
    "level": "high"
   },
   {
-   "slug": "aspen-high-school",
+   "slug": "aspen-hs",
    "name": "Aspen High School",
    "nces": "080228000047",
    "state": "CO",
@@ -381,7 +394,7 @@
    "level": "high"
   },
   {
-   "slug": "aspen-middle-school",
+   "slug": "aspen-ms",
    "name": "Aspen Middle School",
    "nces": "080228000046",
    "state": "CO",
@@ -394,7 +407,7 @@
    "level": "middle"
   },
   {
-   "slug": "aspen-valley-high-school",
+   "slug": "aspen-valley-hs",
    "name": "Aspen Valley High School",
    "nces": "080192000858",
    "state": "CO",
@@ -407,7 +420,7 @@
    "level": "high"
   },
   {
-   "slug": "astravo-online-academy-high-school",
+   "slug": "astravo-online-acad-hs",
    "name": "Astravo Online Academy High School",
    "nces": "080270006548",
    "state": "CO",
@@ -420,7 +433,7 @@
    "level": "high"
   },
   {
-   "slug": "astravo-online-academy-middle-school",
+   "slug": "astravo-online-acad-ms",
    "name": "Astravo Online Academy Middle School",
    "nces": "080270006755",
    "state": "CO",
@@ -433,7 +446,7 @@
    "level": "middle"
   },
   {
-   "slug": "atlas-preparatory-high-school",
+   "slug": "atlas-prep-hs",
    "name": "Atlas Preparatory High School",
    "nces": "080453006425",
    "state": "CO",
@@ -446,7 +459,7 @@
    "level": "high"
   },
   {
-   "slug": "atlas-preparatory-middle-school",
+   "slug": "atlas-prep-ms",
    "name": "Atlas Preparatory Middle School",
    "nces": "080453006691",
    "state": "CO",
@@ -472,33 +485,7 @@
    "level": "high"
   },
   {
-   "slug": "aurora-hills-middle-school",
-   "name": "Aurora Hills Middle School",
-   "nces": "080234000054",
-   "state": "CO",
-   "city": "Aurora",
-   "district": "Aurora Joint District No. 28 of the counties of Adams and A",
-   "leaid": "0802340",
-   "zip": "80012",
-   "phone": "(303)341-7450",
-   "enrollment": 821,
-   "level": "middle"
-  },
-  {
-   "slug": "aurora-science-and-tech-middle-school",
-   "name": "Aurora Science & Tech Middle School",
-   "nces": "080234006787",
-   "state": "CO",
-   "city": "Aurora",
-   "district": "Aurora Joint District No. 28 of the counties of Adams and A",
-   "leaid": "0802340",
-   "zip": "80010",
-   "phone": "(303)524-6397",
-   "enrollment": 448,
-   "level": "middle"
-  },
-  {
-   "slug": "aurora-west-college-preparatory-academy",
+   "slug": "aurora-college-prep-acad",
    "name": "Aurora West College Preparatory Academy",
    "nces": "080234000082",
    "state": "CO",
@@ -511,7 +498,33 @@
    "level": "high"
   },
   {
-   "slug": "barone-middle-school",
+   "slug": "aurora-hills-ms",
+   "name": "Aurora Hills Middle School",
+   "nces": "080234000054",
+   "state": "CO",
+   "city": "Aurora",
+   "district": "Aurora Joint District No. 28 of the counties of Adams and A",
+   "leaid": "0802340",
+   "zip": "80012",
+   "phone": "(303)341-7450",
+   "enrollment": 821,
+   "level": "middle"
+  },
+  {
+   "slug": "aurora-sci-tech-ms",
+   "name": "Aurora Science & Tech Middle School",
+   "nces": "080234006787",
+   "state": "CO",
+   "city": "Aurora",
+   "district": "Aurora Joint District No. 28 of the counties of Adams and A",
+   "leaid": "0802340",
+   "zip": "80010",
+   "phone": "(303)524-6397",
+   "enrollment": 448,
+   "level": "middle"
+  },
+  {
+   "slug": "barone-ms",
    "name": "Barone Middle School",
    "nces": "080561000966",
    "state": "CO",
@@ -524,7 +537,7 @@
    "level": "middle"
   },
   {
-   "slug": "basalt-high-school",
+   "slug": "basalt-hs",
    "name": "Basalt High School",
    "nces": "080426000584",
    "state": "CO",
@@ -537,7 +550,7 @@
    "level": "high"
   },
   {
-   "slug": "basalt-middle-school",
+   "slug": "basalt-ms",
    "name": "Basalt Middle School",
    "nces": "080426000133",
    "state": "CO",
@@ -550,7 +563,7 @@
    "level": "middle"
   },
   {
-   "slug": "battle-mountain-high-school-co",
+   "slug": "battle-mountain-hs-co",
    "name": "Battle Mountain High School",
    "nces": "080354000461",
    "state": "CO",
@@ -563,7 +576,7 @@
    "level": "high"
   },
   {
-   "slug": "bayfield-high-school",
+   "slug": "bayfield-hs",
    "name": "Bayfield High School",
    "nces": "080240000090",
    "state": "CO",
@@ -576,7 +589,7 @@
    "level": "high"
   },
   {
-   "slug": "bayfield-middle-school",
+   "slug": "bayfield-ms",
    "name": "Bayfield Middle School",
    "nces": "080240000089",
    "state": "CO",
@@ -589,7 +602,7 @@
    "level": "middle"
   },
   {
-   "slug": "bear-creek-high-school",
+   "slug": "bear-creek-hs",
    "name": "Bear Creek High School",
    "nces": "080480000697",
    "state": "CO",
@@ -602,7 +615,7 @@
    "level": "high"
   },
   {
-   "slug": "bear-valley-international-school",
+   "slug": "bear-valley-intl",
    "name": "Bear Valley International School",
    "nces": "080336006682",
    "state": "CO",
@@ -615,7 +628,7 @@
    "level": "middle"
   },
   {
-   "slug": "bell-middle-school",
+   "slug": "bell-ms",
    "name": "Bell Middle School",
    "nces": "080480000698",
    "state": "CO",
@@ -628,7 +641,7 @@
    "level": "middle"
   },
   {
-   "slug": "bennett-high-school",
+   "slug": "bennett-hs",
    "name": "Bennett High School",
    "nces": "080243000092",
    "state": "CO",
@@ -641,7 +654,7 @@
    "level": "high"
   },
   {
-   "slug": "bennett-middle-school",
+   "slug": "bennett-ms",
    "name": "Bennett Middle School",
    "nces": "080243000093",
    "state": "CO",
@@ -654,7 +667,7 @@
    "level": "middle"
   },
   {
-   "slug": "berry-creek-middle-school",
+   "slug": "berry-creek-ms",
    "name": "Berry Creek Middle School",
    "nces": "080354001531",
    "state": "CO",
@@ -667,7 +680,7 @@
    "level": "middle"
   },
   {
-   "slug": "berthoud-high-school",
+   "slug": "berthoud-hs",
    "name": "Berthoud High School",
    "nces": "080540000927",
    "state": "CO",
@@ -680,7 +693,7 @@
    "level": "high"
   },
   {
-   "slug": "betty-k-marler-youth-services-center",
+   "slug": "betty-marler-youth-services-ctr",
    "name": "Betty K Marler Youth Services Center",
    "nces": "080028606742",
    "state": "CO",
@@ -693,7 +706,7 @@
    "level": "high"
   },
   {
-   "slug": "beulah-middle-school-co",
+   "slug": "beulah-ms-co",
    "name": "Beulah Middle School",
    "nces": "080615001072",
    "state": "CO",
@@ -706,7 +719,7 @@
    "level": "middle"
   },
   {
-   "slug": "bill-reed-middle-school",
+   "slug": "bill-reed-ms",
    "name": "Bill Reed Middle School",
    "nces": "080540000929",
    "state": "CO",
@@ -719,7 +732,7 @@
    "level": "middle"
   },
   {
-   "slug": "black-canyon-high-school",
+   "slug": "black-canyon-hs",
    "name": "Black Canyon High School",
    "nces": "080579006855",
    "state": "CO",
@@ -732,7 +745,7 @@
    "level": "high"
   },
   {
-   "slug": "blevins-middle-school",
+   "slug": "blevins-ms",
    "name": "Blevins Middle School",
    "nces": "080399000522",
    "state": "CO",
@@ -745,7 +758,7 @@
    "level": "middle"
   },
   {
-   "slug": "boltz-middle-school",
+   "slug": "boltz-ms",
    "name": "Boltz Middle School",
    "nces": "080399000523",
    "state": "CO",
@@ -758,7 +771,7 @@
    "level": "middle"
   },
   {
-   "slug": "bookcliff-middle-school",
+   "slug": "bookcliff-ms",
    "name": "Bookcliff Middle School",
    "nces": "080435000598",
    "state": "CO",
@@ -771,7 +784,7 @@
    "level": "middle"
   },
   {
-   "slug": "boulder-high-school",
+   "slug": "boulder-hs",
    "name": "Boulder High School",
    "nces": "080249000101",
    "state": "CO",
@@ -784,7 +797,7 @@
    "level": "high"
   },
   {
-   "slug": "boulder-prep-charter-high-school",
+   "slug": "boulder-prep-ch-hs",
    "name": "Boulder Prep Charter High School",
    "nces": "080249001631",
    "state": "CO",
@@ -797,7 +810,7 @@
    "level": "high"
   },
   {
-   "slug": "bradford-k8-north",
+   "slug": "bradford-k8-n",
    "name": "Bradford K8 North",
    "nces": "080480000913",
    "state": "CO",
@@ -810,7 +823,7 @@
    "level": "middle"
   },
   {
-   "slug": "brady-exploration-school",
+   "slug": "brady-exploration",
    "name": "Brady Exploration School",
    "nces": "080480001907",
    "state": "CO",
@@ -823,7 +836,7 @@
    "level": "high"
   },
   {
-   "slug": "brentwood-middle-school-co",
+   "slug": "brentwood-ms-co",
    "name": "Brentwood Middle School",
    "nces": "080441000634",
    "state": "CO",
@@ -849,7 +862,7 @@
    "level": "high"
   },
   {
-   "slug": "briggsdale-undivided-high-school",
+   "slug": "briggsdale-undivided-hs",
    "name": "Briggsdale Undivided High School",
    "nces": "080255000143",
    "state": "CO",
@@ -862,7 +875,7 @@
    "level": "high"
   },
   {
-   "slug": "brighton-high-school-co",
+   "slug": "brighton-hs-co",
    "name": "Brighton High School",
    "nces": "080258000144",
    "state": "CO",
@@ -875,7 +888,7 @@
    "level": "high"
   },
   {
-   "slug": "broomfield-heights-middle-school",
+   "slug": "broomfield-heights-ms",
    "name": "Broomfield Heights Middle School",
    "nces": "080249000102",
    "state": "CO",
@@ -888,7 +901,7 @@
    "level": "middle"
   },
   {
-   "slug": "broomfield-high-school",
+   "slug": "broomfield-hs",
    "name": "Broomfield High School",
    "nces": "080249000103",
    "state": "CO",
@@ -901,7 +914,7 @@
    "level": "high"
   },
   {
-   "slug": "bruce-randolph-school",
+   "slug": "bruce-randolph",
    "name": "Bruce Randolph School",
    "nces": "080336001869",
    "state": "CO",
@@ -914,7 +927,7 @@
    "level": "high"
   },
   {
-   "slug": "brush-high-school-co",
+   "slug": "brush-hs-co",
    "name": "Brush High School",
    "nces": "080261000154",
    "state": "CO",
@@ -927,7 +940,7 @@
    "level": "high"
   },
   {
-   "slug": "brush-middle-school",
+   "slug": "brush-ms",
    "name": "Brush Middle School",
    "nces": "080261000153",
    "state": "CO",
@@ -940,7 +953,7 @@
    "level": "middle"
   },
   {
-   "slug": "buena-vista-high-school-co",
+   "slug": "buena-vista-hs-co",
    "name": "Buena Vista High School",
    "nces": "080264000157",
    "state": "CO",
@@ -953,7 +966,7 @@
    "level": "high"
   },
   {
-   "slug": "buena-vista-middle-school",
+   "slug": "buena-vista-ms-co",
    "name": "Buena Vista Middle School",
    "nces": "080264000158",
    "state": "CO",
@@ -966,7 +979,7 @@
    "level": "middle"
   },
   {
-   "slug": "burlington-high-school-co",
+   "slug": "burlington-hs-co",
    "name": "Burlington High School",
    "nces": "080267000162",
    "state": "CO",
@@ -979,7 +992,7 @@
    "level": "high"
   },
   {
-   "slug": "burlington-middle-school-co",
+   "slug": "burlington-ms-co",
    "name": "Burlington Middle School",
    "nces": "080267000161",
    "state": "CO",
@@ -992,7 +1005,7 @@
    "level": "middle"
   },
   {
-   "slug": "byers-junior-senior-high-school",
+   "slug": "byers-junior-shs",
    "name": "Byers Junior-Senior High School",
    "nces": "080270000164",
    "state": "CO",
@@ -1005,7 +1018,7 @@
    "level": "high"
   },
   {
-   "slug": "byron-syring-delta-center",
+   "slug": "byron-syring-delta-ctr",
    "name": "Byron Syring Delta Center",
    "nces": "080576000984",
    "state": "CO",
@@ -1018,7 +1031,7 @@
    "level": "high"
   },
   {
-   "slug": "cache-la-poudre-middle-school",
+   "slug": "cache-la-poudre-ms",
    "name": "Cache La Poudre Middle School",
    "nces": "080399000524",
    "state": "CO",
@@ -1031,7 +1044,7 @@
    "level": "middle"
   },
   {
-   "slug": "calhan-secondary-school",
+   "slug": "calhan-secondary",
    "name": "Calhan Secondary School",
    "nces": "080273000168",
    "state": "CO",
@@ -1044,7 +1057,7 @@
    "level": "high"
   },
   {
-   "slug": "caliche-junior-senior-high-school",
+   "slug": "caliche-jr-shs",
    "name": "Caliche Junior-Senior High School",
    "nces": "080669001147",
    "state": "CO",
@@ -1057,7 +1070,7 @@
    "level": "high"
   },
   {
-   "slug": "campo-undivided-high-school",
+   "slug": "campo-undivided-hs",
    "name": "Campo Undivided High School",
    "nces": "080276000170",
    "state": "CO",
@@ -1070,7 +1083,7 @@
    "level": "high"
   },
   {
-   "slug": "campus-middle-school",
+   "slug": "campus-ms",
    "name": "Campus Middle School",
    "nces": "080291000185",
    "state": "CO",
@@ -1083,7 +1096,7 @@
    "level": "middle"
   },
   {
-   "slug": "canon-city-high-school",
+   "slug": "canon-city-hs",
    "name": "Canon City High School",
    "nces": "080279000172",
    "state": "CO",
@@ -1096,7 +1109,7 @@
    "level": "high"
   },
   {
-   "slug": "canon-city-middle-school",
+   "slug": "canon-city-ms",
    "name": "Canon City Middle School",
    "nces": "080279000171",
    "state": "CO",
@@ -1109,7 +1122,7 @@
    "level": "middle"
   },
   {
-   "slug": "carbondale-middle-school-co",
+   "slug": "carbondale-ms-co",
    "name": "Carbondale Middle School",
    "nces": "080426000586",
    "state": "CO",
@@ -1122,7 +1135,7 @@
    "level": "middle"
   },
   {
-   "slug": "career-education-center-early-college",
+   "slug": "career-education-ctr-early-college",
    "name": "Career Education Center Early College",
    "nces": "080336000322",
    "state": "CO",
@@ -1135,7 +1148,7 @@
    "level": "high"
   },
   {
-   "slug": "career-readiness-academy",
+   "slug": "career-readiness-acad",
    "name": "Career Readiness Academy",
    "nces": "080453006535",
    "state": "CO",
@@ -1148,7 +1161,7 @@
    "level": "high"
   },
   {
-   "slug": "carmody-middle-school",
+   "slug": "carmody-ms",
    "name": "Carmody Middle School",
    "nces": "080480000703",
    "state": "CO",
@@ -1161,7 +1174,7 @@
    "level": "middle"
   },
   {
-   "slug": "carson-middle-school-co",
+   "slug": "carson-ms-co",
    "name": "Carson Middle School",
    "nces": "080408000561",
    "state": "CO",
@@ -1174,7 +1187,7 @@
    "level": "middle"
   },
   {
-   "slug": "casey-middle-school-co",
+   "slug": "casey-ms-co",
    "name": "Casey Middle School",
    "nces": "080249000106",
    "state": "CO",
@@ -1187,7 +1200,7 @@
    "level": "middle"
   },
   {
-   "slug": "castle-rock-middle-school-co",
+   "slug": "castle-rock-ms-co",
    "name": "Castle Rock Middle School",
    "nces": "080345000438",
    "state": "CO",
@@ -1200,7 +1213,7 @@
    "level": "middle"
   },
   {
-   "slug": "castle-view-high-school",
+   "slug": "castle-view-hs",
    "name": "Castle View High School",
    "nces": "080345001918",
    "state": "CO",
@@ -1213,7 +1226,7 @@
    "level": "high"
   },
   {
-   "slug": "cedaredge-high-school",
+   "slug": "cedaredge-hs",
    "name": "Cedaredge High School",
    "nces": "080333001335",
    "state": "CO",
@@ -1226,7 +1239,7 @@
    "level": "high"
   },
   {
-   "slug": "cedaredge-middle-school",
+   "slug": "cedaredge-ms",
    "name": "Cedaredge Middle School",
    "nces": "080333001334",
    "state": "CO",
@@ -1239,7 +1252,7 @@
    "level": "middle"
   },
   {
-   "slug": "centauri-high-school",
+   "slug": "centauri-hs",
    "name": "Centauri High School",
    "nces": "080510000843",
    "state": "CO",
@@ -1252,7 +1265,7 @@
    "level": "high"
   },
   {
-   "slug": "centauri-middle-school",
+   "slug": "centauri-ms",
    "name": "Centauri Middle School",
    "nces": "080510000842",
    "state": "CO",
@@ -1265,7 +1278,7 @@
    "level": "middle"
   },
   {
-   "slug": "centaurus-high-school",
+   "slug": "centaurus-hs",
    "name": "Centaurus High School",
    "nces": "080249000107",
    "state": "CO",
@@ -1278,7 +1291,7 @@
    "level": "high"
   },
   {
-   "slug": "centennial-boces-high-school",
+   "slug": "centennial-boces-hs",
    "name": "Centennial BOCES High School",
    "nces": "089920006526",
    "state": "CO",
@@ -1291,7 +1304,7 @@
    "level": "high"
   },
   {
-   "slug": "centennial-high-school-fort-collins-co",
+   "slug": "centennial-hs-fort-collins-co",
    "name": "Centennial High School",
    "nces": "080399000517",
    "state": "CO",
@@ -1304,7 +1317,7 @@
    "level": "high"
   },
   {
-   "slug": "centennial-high-school-pueblo-co",
+   "slug": "centennial-hs-pueblo-co",
    "name": "Centennial High School",
    "nces": "080612001035",
    "state": "CO",
@@ -1317,7 +1330,7 @@
    "level": "high"
   },
   {
-   "slug": "centennial-middle-school-boulder-co",
+   "slug": "centennial-ms-boulder-co",
    "name": "Centennial Middle School",
    "nces": "080249000108",
    "state": "CO",
@@ -1330,7 +1343,7 @@
    "level": "middle"
   },
   {
-   "slug": "centennial-middle-school-montrose-co",
+   "slug": "centennial-ms-montrose-co",
    "name": "Centennial Middle School",
    "nces": "080579000987",
    "state": "CO",
@@ -1343,7 +1356,7 @@
    "level": "middle"
   },
   {
-   "slug": "center-high-school",
+   "slug": "center-hs",
    "name": "Center High School",
    "nces": "080285000179",
    "state": "CO",
@@ -1356,20 +1369,7 @@
    "level": "high"
   },
   {
-   "slug": "center-virtual-academy",
-   "name": "Center Virtual Academy",
-   "nces": "080285006513",
-   "state": "CO",
-   "city": "Center",
-   "district": "Center Consolidated School District No. 26 Jt. of the count",
-   "leaid": "0802850",
-   "zip": "81125",
-   "phone": "(719)754-3442",
-   "enrollment": 23,
-   "level": "high"
-  },
-  {
-   "slug": "central-high-school-grand-junction-co",
+   "slug": "central-hs-grand-junction-co",
    "name": "Central High School",
    "nces": "080435000600",
    "state": "CO",
@@ -1382,7 +1382,7 @@
    "level": "high"
   },
   {
-   "slug": "central-high-school-pueblo-co",
+   "slug": "central-hs-pueblo-co",
    "name": "Central High School",
    "nces": "080612001037",
    "state": "CO",
@@ -1395,7 +1395,7 @@
    "level": "high"
   },
   {
-   "slug": "century-middle-school-co",
+   "slug": "century-ms-co",
    "name": "Century Middle School",
    "nces": "080690001620",
    "state": "CO",
@@ -1408,7 +1408,7 @@
    "level": "middle"
   },
   {
-   "slug": "chaffee-county-high-school",
+   "slug": "chaffee-co-hs",
    "name": "Chaffee County High School",
    "nces": "080264006155",
    "state": "CO",
@@ -1421,7 +1421,7 @@
    "level": "high"
   },
   {
-   "slug": "challenger-middle-school-co",
+   "slug": "challenger-ms-co",
    "name": "Challenger Middle School",
    "nces": "080192000001",
    "state": "CO",
@@ -1434,7 +1434,7 @@
    "level": "middle"
   },
   {
-   "slug": "chaparral-high-school-co",
+   "slug": "chaparral-hs-co",
    "name": "Chaparral High School",
    "nces": "080345001578",
    "state": "CO",
@@ -1447,7 +1447,7 @@
    "level": "high"
   },
   {
-   "slug": "chatfield-high-school",
+   "slug": "chatfield-hs",
    "name": "Chatfield High School",
    "nces": "080480001383",
    "state": "CO",
@@ -1460,7 +1460,7 @@
    "level": "high"
   },
   {
-   "slug": "cherokee-trail-high-school",
+   "slug": "cherokee-trail-hs",
    "name": "Cherokee Trail High School",
    "nces": "080291001951",
    "state": "CO",
@@ -1486,7 +1486,7 @@
    "level": "high"
   },
   {
-   "slug": "cherry-creek-high-school",
+   "slug": "cherry-creek-hs",
    "name": "Cherry Creek High School",
    "nces": "080291000186",
    "state": "CO",
@@ -1499,7 +1499,7 @@
    "level": "high"
   },
   {
-   "slug": "cheyenne-mountain-high-school",
+   "slug": "cheyenne-mountain-hs",
    "name": "Cheyenne Mountain High School",
    "nces": "080294000211",
    "state": "CO",
@@ -1512,7 +1512,7 @@
    "level": "high"
   },
   {
-   "slug": "cheyenne-mountain-junior-high-school",
+   "slug": "cheyenne-mountain-jhs",
    "name": "Cheyenne Mountain Junior High School",
    "nces": "080294000209",
    "state": "CO",
@@ -1525,7 +1525,7 @@
    "level": "middle"
   },
   {
-   "slug": "cheyenne-wells-junior-high-school",
+   "slug": "cheyenne-wells-jhs",
    "name": "Cheyenne Wells Junior/High School",
    "nces": "080000100215",
    "state": "CO",
@@ -1538,7 +1538,7 @@
    "level": "high"
   },
   {
-   "slug": "chinook-trail-middle-school",
+   "slug": "chinook-trail-ms",
    "name": "Chinook Trail Middle School",
    "nces": "080192006788",
    "state": "CO",
@@ -1564,7 +1564,7 @@
    "level": "middle"
   },
   {
-   "slug": "civa-charter-academy",
+   "slug": "civa-ch-acad",
    "name": "CIVA Charter Academy",
    "nces": "080306001589",
    "state": "CO",
@@ -1590,7 +1590,33 @@
    "level": "high"
   },
   {
-   "slug": "clear-creek-high-school",
+   "slug": "classical-acad-hs-co",
+   "name": "The Classical Academy High School",
+   "nces": "080192001943",
+   "state": "CO",
+   "city": "Colorado Springs",
+   "district": "Academy School District No. 20 in the county of El Paso an",
+   "leaid": "0801920",
+   "zip": "80921",
+   "phone": "(719)484-0091",
+   "enrollment": 616,
+   "level": "high"
+  },
+  {
+   "slug": "classical-acad-ms",
+   "name": "The Classical Academy Middle School",
+   "nces": "080192001931",
+   "state": "CO",
+   "city": "Colorado Springs",
+   "district": "Academy School District No. 20 in the county of El Paso an",
+   "leaid": "0801920",
+   "zip": "80921",
+   "phone": "(719)484-0091",
+   "enrollment": 445,
+   "level": "middle"
+  },
+  {
+   "slug": "clear-creek-hs",
    "name": "Clear Creek High School",
    "nces": "080300000217",
    "state": "CO",
@@ -1603,7 +1629,7 @@
    "level": "high"
   },
   {
-   "slug": "clear-creek-middle-school-co",
+   "slug": "clear-creek-ms-co",
    "name": "Clear Creek Middle School",
    "nces": "080300006157",
    "state": "CO",
@@ -1616,7 +1642,7 @@
    "level": "middle"
   },
   {
-   "slug": "cloud-city-high-school",
+   "slug": "cloud-city-hs",
    "name": "Cloud City High School",
    "nces": "080519006802",
    "state": "CO",
@@ -1629,7 +1655,7 @@
    "level": "high"
   },
   {
-   "slug": "coal-ridge-high-school",
+   "slug": "coal-ridge-hs",
    "name": "Coal Ridge High School",
    "nces": "080624001906",
    "state": "CO",
@@ -1642,7 +1668,7 @@
    "level": "high"
   },
   {
-   "slug": "coal-ridge-middle-school",
+   "slug": "coal-ridge-ms",
    "name": "Coal Ridge Middle School",
    "nces": "080537001774",
    "state": "CO",
@@ -1681,7 +1707,7 @@
    "level": "high"
   },
   {
-   "slug": "colorado-early-colleges-douglas-county",
+   "slug": "colorado-early-colleges-douglas-co",
    "name": "Colorado Early Colleges Douglas County",
    "nces": "080002006634",
    "state": "CO",
@@ -1694,7 +1720,7 @@
    "level": "high"
   },
   {
-   "slug": "colorado-early-colleges-fort-collins",
+   "slug": "colorado-early-colleges-ft-collins",
    "name": "Colorado Early Colleges Fort Collins",
    "nces": "080002006542",
    "state": "CO",
@@ -1707,7 +1733,7 @@
    "level": "high"
   },
   {
-   "slug": "colorado-early-colleges-online-campus",
+   "slug": "colorado-early-colleges-online",
    "name": "Colorado Early Colleges Online Campus",
    "nces": "080002006867",
    "state": "CO",
@@ -1733,85 +1759,7 @@
    "level": "high"
   },
   {
-   "slug": "colorado-high-school-charter",
-   "name": "Colorado High School Charter",
-   "nces": "080336001862",
-   "state": "CO",
-   "city": "Denver",
-   "district": "School District No. 1 in the county of Denver and State of C",
-   "leaid": "0803360",
-   "zip": "80204",
-   "phone": "(303)892-8475",
-   "enrollment": 206,
-   "level": "high"
-  },
-  {
-   "slug": "colorado-high-school-charter-ges",
-   "name": "Colorado High School Charter - GES",
-   "nces": "080336006735",
-   "state": "CO",
-   "city": "Denver",
-   "district": "School District No. 1 in the county of Denver and State of C",
-   "leaid": "0803360",
-   "zip": "80216",
-   "phone": "(720)524-8664",
-   "enrollment": 209,
-   "level": "high"
-  },
-  {
-   "slug": "colorado-online-high-school",
-   "name": "Colorado Online High School",
-   "nces": "080270006605",
-   "state": "CO",
-   "city": "Byers",
-   "district": "Byers School District No. 32J",
-   "leaid": "0802700",
-   "zip": "80103",
-   "phone": "(720)713-1943",
-   "enrollment": 539,
-   "level": "high"
-  },
-  {
-   "slug": "colorado-online-middle-school",
-   "name": "Colorado Online Middle School",
-   "nces": "080270006759",
-   "state": "CO",
-   "city": "Byers",
-   "district": "Byers School District No. 32J",
-   "leaid": "0802700",
-   "zip": "80103",
-   "phone": "(720)713-1943",
-   "enrollment": 211,
-   "level": "middle"
-  },
-  {
-   "slug": "colorado-preparatory-academy-high-school",
-   "name": "Colorado Preparatory Academy High School",
-   "nces": "080028206600",
-   "state": "CO",
-   "city": "Westminster",
-   "district": "Education Reenvisioned Boces",
-   "leaid": "0800282",
-   "zip": "80031",
-   "phone": "(720)381-2047",
-   "enrollment": 823,
-   "level": "high"
-  },
-  {
-   "slug": "colorado-preparatory-academy-middle-school",
-   "name": "Colorado Preparatory Academy Middle School",
-   "nces": "080028206764",
-   "state": "CO",
-   "city": "Westminster",
-   "district": "Education Reenvisioned Boces",
-   "leaid": "0800282",
-   "zip": "80031",
-   "phone": "(720)381-2047",
-   "enrollment": 681,
-   "level": "middle"
-  },
-  {
-   "slug": "colorado-s-finest-high-school-of-choice",
+   "slug": "colorado-finest-high-choice",
    "name": "Colorado's Finest High School of Choice",
    "nces": "080378001310",
    "state": "CO",
@@ -1824,7 +1772,85 @@
    "level": "high"
   },
   {
-   "slug": "colorado-skies-academy",
+   "slug": "colorado-high-ch",
+   "name": "Colorado High School Charter",
+   "nces": "080336001862",
+   "state": "CO",
+   "city": "Denver",
+   "district": "School District No. 1 in the county of Denver and State of C",
+   "leaid": "0803360",
+   "zip": "80204",
+   "phone": "(303)892-8475",
+   "enrollment": 206,
+   "level": "high"
+  },
+  {
+   "slug": "colorado-high-ch-ges",
+   "name": "Colorado High School Charter - GES",
+   "nces": "080336006735",
+   "state": "CO",
+   "city": "Denver",
+   "district": "School District No. 1 in the county of Denver and State of C",
+   "leaid": "0803360",
+   "zip": "80216",
+   "phone": "(720)524-8664",
+   "enrollment": 209,
+   "level": "high"
+  },
+  {
+   "slug": "colorado-online-hs",
+   "name": "Colorado Online High School",
+   "nces": "080270006605",
+   "state": "CO",
+   "city": "Byers",
+   "district": "Byers School District No. 32J",
+   "leaid": "0802700",
+   "zip": "80103",
+   "phone": "(720)713-1943",
+   "enrollment": 539,
+   "level": "high"
+  },
+  {
+   "slug": "colorado-online-ms",
+   "name": "Colorado Online Middle School",
+   "nces": "080270006759",
+   "state": "CO",
+   "city": "Byers",
+   "district": "Byers School District No. 32J",
+   "leaid": "0802700",
+   "zip": "80103",
+   "phone": "(720)713-1943",
+   "enrollment": 211,
+   "level": "middle"
+  },
+  {
+   "slug": "colorado-prep-acad-hs",
+   "name": "Colorado Preparatory Academy High School",
+   "nces": "080028206600",
+   "state": "CO",
+   "city": "Westminster",
+   "district": "Education Reenvisioned Boces",
+   "leaid": "0800282",
+   "zip": "80031",
+   "phone": "(720)381-2047",
+   "enrollment": 823,
+   "level": "high"
+  },
+  {
+   "slug": "colorado-prep-acad-ms",
+   "name": "Colorado Preparatory Academy Middle School",
+   "nces": "080028206764",
+   "state": "CO",
+   "city": "Westminster",
+   "district": "Education Reenvisioned Boces",
+   "leaid": "0800282",
+   "zip": "80031",
+   "phone": "(720)381-2047",
+   "enrollment": 681,
+   "level": "middle"
+  },
+  {
+   "slug": "colorado-skies-acad",
    "name": "Colorado Skies Academy",
    "nces": "080002006770",
    "state": "CO",
@@ -1837,7 +1863,7 @@
    "level": "middle"
   },
   {
-   "slug": "colorado-virtual-academy-high-school",
+   "slug": "colorado-virtual-acad-hs",
    "name": "Colorado Virtual Academy High School",
    "nces": "080270001944",
    "state": "CO",
@@ -1850,7 +1876,7 @@
    "level": "high"
   },
   {
-   "slug": "colorado-virtual-academy-middle-school",
+   "slug": "colorado-virtual-acad-ms",
    "name": "Colorado Virtual Academy Middle School",
    "nces": "080270006620",
    "state": "CO",
@@ -1863,7 +1889,7 @@
    "level": "middle"
   },
   {
-   "slug": "columbia-middle-school-co",
+   "slug": "columbia-ms-co",
    "name": "Columbia Middle School",
    "nces": "080234001322",
    "state": "CO",
@@ -1876,7 +1902,7 @@
    "level": "middle"
   },
   {
-   "slug": "columbine-high-school",
+   "slug": "columbine-hs",
    "name": "Columbine High School",
    "nces": "080480000707",
    "state": "CO",
@@ -1889,7 +1915,7 @@
    "level": "high"
   },
   {
-   "slug": "columbine-middle-school",
+   "slug": "columbine-ms",
    "name": "Columbine Middle School",
    "nces": "080579000989",
    "state": "CO",
@@ -1902,7 +1928,7 @@
    "level": "middle"
   },
   {
-   "slug": "community-prep-charter-school",
+   "slug": "comm-prep-ch",
    "name": "Community Prep Charter School",
    "nces": "080306001299",
    "state": "CO",
@@ -1928,7 +1954,7 @@
    "level": "middle"
   },
   {
-   "slug": "compass-community-collaborative-school",
+   "slug": "compass-comm-collaborative",
    "name": "Compass Community Collaborative School",
    "nces": "080399006762",
    "state": "CO",
@@ -1941,7 +1967,7 @@
    "level": "high"
   },
   {
-   "slug": "compassion-road-academy",
+   "slug": "compassion-road-acad",
    "name": "Compassion Road Academy",
    "nces": "080336006583",
    "state": "CO",
@@ -1954,7 +1980,7 @@
    "level": "high"
   },
   {
-   "slug": "conifer-senior-high-school",
+   "slug": "conifer-shs",
    "name": "Conifer Senior High School",
    "nces": "080480001542",
    "state": "CO",
@@ -1967,7 +1993,20 @@
    "level": "high"
   },
   {
-   "slug": "connections-learning-center-on-the-earle-johnson-campus",
+   "slug": "connect-charter",
+   "name": "The Connect Charter School",
+   "nces": "080615000632",
+   "state": "CO",
+   "city": "Pueblo",
+   "district": "Pueblo County School District 70",
+   "leaid": "0806150",
+   "zip": "81003",
+   "phone": "(719)542-0224",
+   "enrollment": 252,
+   "level": "middle"
+  },
+  {
+   "slug": "connections-learning-ctr-on-earle-johnson",
    "name": "Connections Learning Center on the Earle Johnson Campus",
    "nces": "080480006306",
    "state": "CO",
@@ -1980,7 +2019,7 @@
    "level": "middle"
   },
   {
-   "slug": "contemporary-learning-academy",
+   "slug": "contemporary-learning-acad",
    "name": "Contemporary Learning Academy",
    "nces": "080336000380",
    "state": "CO",
@@ -1993,7 +2032,7 @@
    "level": "high"
   },
   {
-   "slug": "coronado-high-school-co",
+   "slug": "coronado-hs-co",
    "name": "Coronado High School",
    "nces": "080306000228",
    "state": "CO",
@@ -2006,7 +2045,7 @@
    "level": "high"
   },
   {
-   "slug": "corwin-international-magnet-school",
+   "slug": "corwin-intl-magnet",
    "name": "Corwin International Magnet School",
    "nces": "080612006361",
    "state": "CO",
@@ -2019,7 +2058,7 @@
    "level": "middle"
   },
   {
-   "slug": "cotopaxi-junior-senior-high-school",
+   "slug": "cotopaxi-jr-shs",
    "name": "Cotopaxi Junior-Senior High School",
    "nces": "080312000277",
    "state": "CO",
@@ -2032,7 +2071,7 @@
    "level": "high"
   },
   {
-   "slug": "craig-middle-school-co",
+   "slug": "craig-ms-co",
    "name": "Craig Middle School",
    "nces": "080573000977",
    "state": "CO",
@@ -2045,7 +2084,7 @@
    "level": "middle"
   },
   {
-   "slug": "craver-middle-school",
+   "slug": "craver-ms",
    "name": "Craver Middle School",
    "nces": "080615001074",
    "state": "CO",
@@ -2058,7 +2097,7 @@
    "level": "middle"
   },
   {
-   "slug": "creighton-middle-school",
+   "slug": "creighton-ms",
    "name": "Creighton Middle School",
    "nces": "080480000708",
    "state": "CO",
@@ -2084,7 +2123,7 @@
    "level": "middle"
   },
   {
-   "slug": "crested-butte-secondary-school",
+   "slug": "crested-butte-secondary",
    "name": "Crested Butte Secondary School",
    "nces": "080447000655",
    "state": "CO",
@@ -2097,7 +2136,7 @@
    "level": "high"
   },
   {
-   "slug": "cresthill-middle-school",
+   "slug": "cresthill-ms",
    "name": "Cresthill Middle School",
    "nces": "080345006219",
    "state": "CO",
@@ -2110,7 +2149,7 @@
    "level": "middle"
   },
   {
-   "slug": "cripple-creek-victor-junior-senior-high-school",
+   "slug": "cripple-creek-victor-jr-shs",
    "name": "Cripple Creek-Victor Junior-Senior High School",
    "nces": "080318000281",
    "state": "CO",
@@ -2123,7 +2162,7 @@
    "level": "high"
   },
   {
-   "slug": "crowley-county-junior-and-senior-high-school",
+   "slug": "crowley-co-jr-shs",
    "name": "Crowley County Junior and Senior High School",
    "nces": "080321000282",
    "state": "CO",
@@ -2136,7 +2175,20 @@
    "level": "high"
   },
   {
-   "slug": "custer-county-high-school",
+   "slug": "ctr-virtual-acad",
+   "name": "Center Virtual Academy",
+   "nces": "080285006513",
+   "state": "CO",
+   "city": "Center",
+   "district": "Center Consolidated School District No. 26 Jt. of the count",
+   "leaid": "0802850",
+   "zip": "81125",
+   "phone": "(719)754-3442",
+   "enrollment": 23,
+   "level": "high"
+  },
+  {
+   "slug": "custer-county-hs",
    "name": "Custer County High School",
    "nces": "080720001225",
    "state": "CO",
@@ -2149,7 +2201,7 @@
    "level": "high"
   },
   {
-   "slug": "custer-middle-school",
+   "slug": "custer-ms",
    "name": "Custer Middle School",
    "nces": "080720001732",
    "state": "CO",
@@ -2162,7 +2214,7 @@
    "level": "middle"
   },
   {
-   "slug": "d-evelyn-junior-senior-high-school",
+   "slug": "d-evelyn-jr-shs",
    "name": "D'Evelyn Junior/Senior High School",
    "nces": "080480000964",
    "state": "CO",
@@ -2175,7 +2227,7 @@
    "level": "high"
   },
   {
-   "slug": "d60-online-school",
+   "slug": "d60-online",
    "name": "D60 Online School",
    "nces": "080612006843",
    "state": "CO",
@@ -2188,7 +2240,7 @@
    "level": "middle"
   },
   {
-   "slug": "dakota-ridge-senior-high-school",
+   "slug": "dakota-ridge-shs",
    "name": "Dakota Ridge Senior High School",
    "nces": "080480001543",
    "state": "CO",
@@ -2201,7 +2253,7 @@
    "level": "high"
   },
   {
-   "slug": "daniel-c-oakes-high-school-castle-rock",
+   "slug": "daniel-oakes-high-castle-rock",
    "name": "Daniel C Oakes High School--Castle Rock",
    "nces": "080345006218",
    "state": "CO",
@@ -2214,7 +2266,7 @@
    "level": "high"
   },
   {
-   "slug": "deer-creek-middle-school",
+   "slug": "deer-creek-ms-co",
    "name": "Deer Creek Middle School",
    "nces": "080480001315",
    "state": "CO",
@@ -2227,7 +2279,7 @@
    "level": "middle"
   },
   {
-   "slug": "deer-trail-junior-senior-high-school",
+   "slug": "deer-trail-jr-shs",
    "name": "Deer Trail Junior-Senior High School",
    "nces": "080327000288",
    "state": "CO",
@@ -2240,7 +2292,7 @@
    "level": "high"
   },
   {
-   "slug": "del-norte-high-jr-sr-high-school",
+   "slug": "del-norte-high-jr-sr-hs",
    "name": "Del Norte High Jr./Sr. High School",
    "nces": "080330000290",
    "state": "CO",
@@ -2253,7 +2305,7 @@
    "level": "high"
   },
   {
-   "slug": "delta-academy-of-applied-learning",
+   "slug": "delta-acad-applied-learning",
    "name": "Delta Academy of Applied Learning",
    "nces": "080333002001",
    "state": "CO",
@@ -2266,7 +2318,7 @@
    "level": "middle"
   },
   {
-   "slug": "delta-high-school-delta-co",
+   "slug": "delta-hs-delta-co",
    "name": "Delta High School",
    "nces": "080333000297",
    "state": "CO",
@@ -2279,7 +2331,7 @@
    "level": "high"
   },
   {
-   "slug": "delta-high-school-denver-co",
+   "slug": "delta-hs-denver-co",
    "name": "Delta High School",
    "nces": "080336006731",
    "state": "CO",
@@ -2292,7 +2344,7 @@
    "level": "high"
   },
   {
-   "slug": "delta-middle-school-co",
+   "slug": "delta-ms-co",
    "name": "Delta Middle School",
    "nces": "080333000296",
    "state": "CO",
@@ -2305,7 +2357,20 @@
    "level": "middle"
   },
   {
-   "slug": "denver-center-for-21st-century-learning-at-wyman",
+   "slug": "denver-arts",
+   "name": "Denver School of the Arts",
+   "nces": "080336001574",
+   "state": "CO",
+   "city": "Denver",
+   "district": "School District No. 1 in the county of Denver and State of C",
+   "leaid": "0803360",
+   "zip": "80220",
+   "phone": "(720)424-1700",
+   "enrollment": 1044,
+   "level": "high"
+  },
+  {
+   "slug": "denver-ctr-21st-century-learning-at-wyman",
    "name": "Denver Center for 21st-Century Learning at Wyman",
    "nces": "080336006516",
    "state": "CO",
@@ -2318,7 +2383,7 @@
    "level": "high"
   },
   {
-   "slug": "denver-center-for-international-studies",
+   "slug": "denver-ctr-intl-studies",
    "name": "Denver Center for International Studies",
    "nces": "080336001917",
    "state": "CO",
@@ -2331,7 +2396,7 @@
    "level": "high"
   },
   {
-   "slug": "denver-green-school-northfield",
+   "slug": "denver-green-northfield",
    "name": "Denver Green School Northfield",
    "nces": "080336006790",
    "state": "CO",
@@ -2344,7 +2409,20 @@
    "level": "middle"
   },
   {
-   "slug": "denver-justice-high-school",
+   "slug": "denver-innovation-sustainable-design",
+   "name": "Denver School of Innovation and Sustainable Design",
+   "nces": "080336006640",
+   "state": "CO",
+   "city": "Denver",
+   "district": "School District No. 1 in the county of Denver and State of C",
+   "leaid": "0803360",
+   "zip": "80218",
+   "phone": "(720)424-2000",
+   "enrollment": 60,
+   "level": "high"
+  },
+  {
+   "slug": "denver-justice-hs",
    "name": "Denver Justice High School",
    "nces": "080336006443",
    "state": "CO",
@@ -2357,7 +2435,7 @@
    "level": "high"
   },
   {
-   "slug": "denver-montessori-junior-senior-high-school",
+   "slug": "denver-montessori-jr-shs",
    "name": "Denver Montessori Junior/Senior High School",
    "nces": "080336006568",
    "state": "CO",
@@ -2383,33 +2461,7 @@
    "level": "high"
   },
   {
-   "slug": "denver-school-of-innovation-and-sustainable-design",
-   "name": "Denver School of Innovation and Sustainable Design",
-   "nces": "080336006640",
-   "state": "CO",
-   "city": "Denver",
-   "district": "School District No. 1 in the county of Denver and State of C",
-   "leaid": "0803360",
-   "zip": "80218",
-   "phone": "(720)424-2000",
-   "enrollment": 60,
-   "level": "high"
-  },
-  {
-   "slug": "denver-school-of-the-arts",
-   "name": "Denver School of the Arts",
-   "nces": "080336001574",
-   "state": "CO",
-   "city": "Denver",
-   "district": "School District No. 1 in the county of Denver and State of C",
-   "leaid": "0803360",
-   "zip": "80220",
-   "phone": "(720)424-1700",
-   "enrollment": 1044,
-   "level": "high"
-  },
-  {
-   "slug": "discovery-canyon-campus-high-school",
+   "slug": "discovery-canyon-hs",
    "name": "Discovery Canyon Campus High School",
    "nces": "080192001905",
    "state": "CO",
@@ -2422,7 +2474,7 @@
    "level": "high"
   },
   {
-   "slug": "discovery-canyon-campus-middle-school",
+   "slug": "discovery-canyon-ms",
    "name": "Discovery Canyon Campus Middle School",
    "nces": "080192006616",
    "state": "CO",
@@ -2435,7 +2487,7 @@
    "level": "middle"
   },
   {
-   "slug": "discovery-high-school-co",
+   "slug": "discovery-hs-co",
    "name": "Discovery High School",
    "nces": "080648000051",
    "state": "CO",
@@ -2448,7 +2500,7 @@
    "level": "high"
   },
   {
-   "slug": "doherty-high-school",
+   "slug": "doherty-hs",
    "name": "Doherty High School",
    "nces": "080306000268",
    "state": "CO",
@@ -2461,7 +2513,7 @@
    "level": "high"
   },
   {
-   "slug": "dolores-high-school",
+   "slug": "dolores-hs",
    "name": "Dolores High School",
    "nces": "080339000432",
    "state": "CO",
@@ -2474,7 +2526,7 @@
    "level": "high"
   },
   {
-   "slug": "dolores-middle-school",
+   "slug": "dolores-ms",
    "name": "Dolores Middle School",
    "nces": "080339006823",
    "state": "CO",
@@ -2487,7 +2539,7 @@
    "level": "middle"
   },
   {
-   "slug": "douglas-county-high-school-co",
+   "slug": "douglas-co-hs-co",
    "name": "Douglas County High School",
    "nces": "080345000440",
    "state": "CO",
@@ -2500,7 +2552,7 @@
    "level": "high"
   },
   {
-   "slug": "dove-creek-high-school",
+   "slug": "dove-creek-hs",
    "name": "Dove Creek High School",
    "nces": "080342000429",
    "state": "CO",
@@ -2526,7 +2578,7 @@
    "level": "high"
   },
   {
-   "slug": "drake-junior-high-school",
+   "slug": "drake-jhs",
    "name": "Drake Junior High School",
    "nces": "080480000712",
    "state": "CO",
@@ -2539,7 +2591,7 @@
    "level": "middle"
   },
   {
-   "slug": "dsst-cedar-high-school",
+   "slug": "dsst-cedar-hs",
    "name": "DSST: Cedar High School",
    "nces": "080336006684",
    "state": "CO",
@@ -2552,7 +2604,7 @@
    "level": "high"
   },
   {
-   "slug": "dsst-cedar-middle-school",
+   "slug": "dsst-cedar-ms",
    "name": "DSST: Cedar Middle School",
    "nces": "080336006572",
    "state": "CO",
@@ -2565,7 +2617,7 @@
    "level": "middle"
   },
   {
-   "slug": "dsst-cole-high-school",
+   "slug": "dsst-cole-hs",
    "name": "DSST: Cole High School",
    "nces": "080336006636",
    "state": "CO",
@@ -2578,7 +2630,7 @@
    "level": "high"
   },
   {
-   "slug": "dsst-cole-middle-school",
+   "slug": "dsst-cole-ms",
    "name": "DSST: Cole Middle School",
    "nces": "080336006523",
    "state": "CO",
@@ -2591,7 +2643,7 @@
    "level": "middle"
   },
   {
-   "slug": "dsst-college-view-high-school",
+   "slug": "dsst-college-view-hs",
    "name": "DSST: College View High School",
    "nces": "080336006658",
    "state": "CO",
@@ -2604,7 +2656,7 @@
    "level": "high"
   },
   {
-   "slug": "dsst-college-view-middle-school",
+   "slug": "dsst-college-view-ms",
    "name": "DSST: College View Middle School",
    "nces": "080336006554",
    "state": "CO",
@@ -2617,7 +2669,7 @@
    "level": "middle"
   },
   {
-   "slug": "dsst-conservatory-green-high-school",
+   "slug": "dsst-conservatory-green-hs",
    "name": "DSST: Conservatory Green High School",
    "nces": "080336006730",
    "state": "CO",
@@ -2630,7 +2682,7 @@
    "level": "high"
   },
   {
-   "slug": "dsst-conservatory-green-middle-school",
+   "slug": "dsst-conservatory-green-ms",
    "name": "DSST: Conservatory Green Middle School",
    "nces": "080336006618",
    "state": "CO",
@@ -2643,7 +2695,7 @@
    "level": "middle"
   },
   {
-   "slug": "dsst-elevate-northeast-high-school",
+   "slug": "dsst-elevate-ne-hs",
    "name": "DSST: Elevate Northeast High School",
    "nces": "080336006822",
    "state": "CO",
@@ -2656,7 +2708,7 @@
    "level": "high"
   },
   {
-   "slug": "dsst-elevate-northeast-middle-school",
+   "slug": "dsst-elevate-ne-ms",
    "name": "DSST: Elevate Northeast Middle School",
    "nces": "080336006746",
    "state": "CO",
@@ -2669,7 +2721,7 @@
    "level": "middle"
   },
   {
-   "slug": "dsst-green-valley-ranch-high-school",
+   "slug": "dsst-green-valley-ranch-hs",
    "name": "DSST: Green Valley Ranch High School",
    "nces": "080336006450",
    "state": "CO",
@@ -2682,7 +2734,7 @@
    "level": "high"
   },
   {
-   "slug": "dsst-green-valley-ranch-middle-school",
+   "slug": "dsst-green-valley-ranch-ms",
    "name": "DSST: Green Valley Ranch Middle School",
    "nces": "080336006546",
    "state": "CO",
@@ -2695,7 +2747,7 @@
    "level": "middle"
   },
   {
-   "slug": "dsst-montview-high-school",
+   "slug": "dsst-montview-hs",
    "name": "DSST: Montview High School",
    "nces": "080336001833",
    "state": "CO",
@@ -2708,7 +2760,7 @@
    "level": "high"
   },
   {
-   "slug": "dsst-montview-middle-school",
+   "slug": "dsst-montview-ms",
    "name": "DSST: Montview Middle School",
    "nces": "080336006566",
    "state": "CO",
@@ -2721,7 +2773,7 @@
    "level": "middle"
   },
   {
-   "slug": "dunstan-middle-school",
+   "slug": "dunstan-ms",
    "name": "Dunstan Middle School",
    "nces": "080480000713",
    "state": "CO",
@@ -2734,7 +2786,7 @@
    "level": "middle"
   },
   {
-   "slug": "durango-big-picture-high-school",
+   "slug": "durango-big-picture-hs",
    "name": "Durango Big Picture High School",
    "nces": "080348006597",
    "state": "CO",
@@ -2747,7 +2799,7 @@
    "level": "high"
   },
   {
-   "slug": "durango-high-school",
+   "slug": "durango-hs-co",
    "name": "Durango High School",
    "nces": "080348000448",
    "state": "CO",
@@ -2773,7 +2825,7 @@
    "level": "high"
   },
   {
-   "slug": "eads-middle-school",
+   "slug": "eads-ms",
    "name": "Eads Middle School",
    "nces": "080351001277",
    "state": "CO",
@@ -2799,7 +2851,7 @@
    "level": "high"
   },
   {
-   "slug": "eagle-ridge-academy",
+   "slug": "eagle-ridge-acad",
    "name": "Eagle Ridge Academy",
    "nces": "080258006474",
    "state": "CO",
@@ -2812,7 +2864,7 @@
    "level": "high"
   },
   {
-   "slug": "eagle-valley-high-school",
+   "slug": "eagle-valley-hs",
    "name": "Eagle Valley High School",
    "nces": "080354000463",
    "state": "CO",
@@ -2825,7 +2877,7 @@
    "level": "high"
   },
   {
-   "slug": "eagle-valley-middle-school-co",
+   "slug": "eagle-valley-ms-co",
    "name": "Eagle Valley Middle School",
    "nces": "080354001309",
    "state": "CO",
@@ -2838,7 +2890,7 @@
    "level": "middle"
   },
   {
-   "slug": "eaglecrest-high-school",
+   "slug": "eaglecrest-hs",
    "name": "Eaglecrest High School",
    "nces": "080291006156",
    "state": "CO",
@@ -2851,7 +2903,7 @@
    "level": "high"
   },
   {
-   "slug": "eagleview-middle-school",
+   "slug": "eagleview-ms",
    "name": "Eagleview Middle School",
    "nces": "080192001402",
    "state": "CO",
@@ -2864,7 +2916,7 @@
    "level": "middle"
   },
   {
-   "slug": "early-college-academy-co",
+   "slug": "early-college-acad-co",
    "name": "Early College Academy",
    "nces": "080441006657",
    "state": "CO",
@@ -2877,7 +2929,7 @@
    "level": "high"
   },
   {
-   "slug": "east-grand-middle-school",
+   "slug": "east-grand-ms",
    "name": "East Grand Middle School",
    "nces": "080432001343",
    "state": "CO",
@@ -2916,7 +2968,7 @@
    "level": "high"
   },
   {
-   "slug": "east-middle-school-co",
+   "slug": "east-ms-co",
    "name": "East Middle School",
    "nces": "080234000060",
    "state": "CO",
@@ -2929,7 +2981,7 @@
    "level": "middle"
   },
   {
-   "slug": "eastlake-high-school-of-colorado-springs",
+   "slug": "eastlake-high-colorado-springs",
    "name": "Eastlake High School of Colorado Springs",
    "nces": "080306001841",
    "state": "CO",
@@ -2942,7 +2994,7 @@
    "level": "high"
   },
   {
-   "slug": "eaton-high-school-co",
+   "slug": "eaton-hs-co",
    "name": "Eaton High School",
    "nces": "080360000476",
    "state": "CO",
@@ -2955,7 +3007,7 @@
    "level": "high"
   },
   {
-   "slug": "eaton-middle-school-co",
+   "slug": "eaton-ms-co",
    "name": "Eaton Middle School",
    "nces": "080360000475",
    "state": "CO",
@@ -2981,7 +3033,7 @@
    "level": "high"
   },
   {
-   "slug": "edison-junior-senior-high-school",
+   "slug": "edison-jr-shs",
    "name": "Edison Junior-Senior High School",
    "nces": "080363001278",
    "state": "CO",
@@ -3007,7 +3059,7 @@
    "level": "high"
   },
   {
-   "slug": "elbert-junior-senior-high-school",
+   "slug": "elbert-jr-shs",
    "name": "Elbert Junior-Senior High School",
    "nces": "080369000481",
    "state": "CO",
@@ -3020,7 +3072,7 @@
    "level": "high"
   },
   {
-   "slug": "elizabeth-high-school",
+   "slug": "elizabeth-hs",
    "name": "Elizabeth High School",
    "nces": "080372000483",
    "state": "CO",
@@ -3033,7 +3085,7 @@
    "level": "high"
   },
   {
-   "slug": "elizabeth-middle-school",
+   "slug": "elizabeth-ms",
    "name": "Elizabeth Middle School",
    "nces": "080372000482",
    "state": "CO",
@@ -3046,7 +3098,7 @@
    "level": "middle"
   },
   {
-   "slug": "ellicott-middle-school",
+   "slug": "ellicott-ms",
    "name": "Ellicott Middle School",
    "nces": "080375001735",
    "state": "CO",
@@ -3059,7 +3111,7 @@
    "level": "middle"
   },
   {
-   "slug": "ellicott-senior-high-school",
+   "slug": "ellicott-shs",
    "name": "Ellicott Senior High School",
    "nces": "080375000485",
    "state": "CO",
@@ -3072,7 +3124,7 @@
    "level": "high"
   },
   {
-   "slug": "emily-griffith-high-school",
+   "slug": "emily-griffith-hs",
    "name": "Emily Griffith High School",
    "nces": "080336000345",
    "state": "CO",
@@ -3098,7 +3150,7 @@
    "level": "high"
   },
   {
-   "slug": "englewood-high-school-co",
+   "slug": "englewood-hs-co",
    "name": "Englewood High School",
    "nces": "080378000491",
    "state": "CO",
@@ -3111,7 +3163,7 @@
    "level": "high"
   },
   {
-   "slug": "englewood-leadership-academy",
+   "slug": "englewood-leadership-acad",
    "name": "Englewood Leadership Academy",
    "nces": "080378001772",
    "state": "CO",
@@ -3124,7 +3176,7 @@
    "level": "middle"
   },
   {
-   "slug": "englewood-middle-school",
+   "slug": "englewood-ms",
    "name": "Englewood Middle School",
    "nces": "080378006331",
    "state": "CO",
@@ -3150,7 +3202,7 @@
    "level": "high"
   },
   {
-   "slug": "erie-middle-school-co",
+   "slug": "erie-ms-co",
    "name": "Erie Middle School",
    "nces": "080537000900",
    "state": "CO",
@@ -3163,7 +3215,7 @@
    "level": "middle"
   },
   {
-   "slug": "escalante-middle-school",
+   "slug": "escalante-ms",
    "name": "Escalante Middle School",
    "nces": "080348000456",
    "state": "CO",
@@ -3176,7 +3228,7 @@
    "level": "middle"
   },
   {
-   "slug": "estes-park-high-school",
+   "slug": "estes-park-hs",
    "name": "Estes Park High School",
    "nces": "080381000500",
    "state": "CO",
@@ -3189,7 +3241,7 @@
    "level": "high"
   },
   {
-   "slug": "estes-park-middle-school",
+   "slug": "estes-park-ms",
    "name": "Estes Park Middle School",
    "nces": "080381000499",
    "state": "CO",
@@ -3202,7 +3254,7 @@
    "level": "middle"
   },
   {
-   "slug": "euclid-middle-school-co",
+   "slug": "euclid-ms-co",
    "name": "Euclid Middle School",
    "nces": "080531000876",
    "state": "CO",
@@ -3215,7 +3267,7 @@
    "level": "middle"
   },
   {
-   "slug": "evergreen-high-school-co",
+   "slug": "evergreen-hs-co",
    "name": "Evergreen High School",
    "nces": "080480000719",
    "state": "CO",
@@ -3228,7 +3280,7 @@
    "level": "high"
   },
   {
-   "slug": "evergreen-middle-school-co",
+   "slug": "evergreen-ms-co",
    "name": "Evergreen Middle School",
    "nces": "080480000718",
    "state": "CO",
@@ -3241,7 +3293,7 @@
    "level": "middle"
   },
   {
-   "slug": "everitt-middle-school",
+   "slug": "everitt-ms",
    "name": "Everitt Middle School",
    "nces": "080480000720",
    "state": "CO",
@@ -3267,7 +3319,7 @@
    "level": "high"
   },
   {
-   "slug": "fairview-high-school-co",
+   "slug": "fairview-hs-co",
    "name": "Fairview High School",
    "nces": "080249000114",
    "state": "CO",
@@ -3280,7 +3332,7 @@
    "level": "high"
   },
   {
-   "slug": "falcon-bluffs-middle-school",
+   "slug": "falcon-bluffs-ms",
    "name": "Falcon Bluffs Middle School",
    "nces": "080480001970",
    "state": "CO",
@@ -3293,7 +3345,7 @@
    "level": "middle"
   },
   {
-   "slug": "falcon-creek-middle-school",
+   "slug": "falcon-creek-ms",
    "name": "Falcon Creek Middle School",
    "nces": "080291001672",
    "state": "CO",
@@ -3306,7 +3358,7 @@
    "level": "middle"
   },
   {
-   "slug": "falcon-high-school",
+   "slug": "falcon-hs",
    "name": "Falcon High School",
    "nces": "080387000507",
    "state": "CO",
@@ -3319,7 +3371,7 @@
    "level": "high"
   },
   {
-   "slug": "falcon-middle-school",
+   "slug": "falcon-ms",
    "name": "Falcon Middle School",
    "nces": "080387000506",
    "state": "CO",
@@ -3332,7 +3384,7 @@
    "level": "middle"
   },
   {
-   "slug": "fitzsimmons-middle-school",
+   "slug": "fitzsimmons-ms",
    "name": "Fitzsimmons Middle School",
    "nces": "080237001325",
    "state": "CO",
@@ -3345,7 +3397,7 @@
    "level": "middle"
   },
   {
-   "slug": "fleming-high-school",
+   "slug": "fleming-hs",
    "name": "Fleming High School",
    "nces": "080393000512",
    "state": "CO",
@@ -3358,7 +3410,7 @@
    "level": "high"
   },
   {
-   "slug": "florence-crittenton-high-school",
+   "slug": "florence-crittenton-hs",
    "name": "Florence Crittenton High School",
    "nces": "080336001575",
    "state": "CO",
@@ -3371,7 +3423,7 @@
    "level": "high"
   },
   {
-   "slug": "florence-jr-sr-high-school",
+   "slug": "florence-jr-sr-hs",
    "name": "Florence Jr./Sr. High School",
    "nces": "080396000514",
    "state": "CO",
@@ -3384,7 +3436,7 @@
    "level": "high"
   },
   {
-   "slug": "fort-collins-high-school",
+   "slug": "fort-collins-hs",
    "name": "Fort Collins High School",
    "nces": "080399000528",
    "state": "CO",
@@ -3397,20 +3449,7 @@
    "level": "high"
   },
   {
-   "slug": "fort-logan-northgate",
-   "name": "Fort Logan Northgate",
-   "nces": "080654001135",
-   "state": "CO",
-   "city": "Denver",
-   "district": "Sheridan School District No. 2",
-   "leaid": "0806540",
-   "zip": "80236",
-   "phone": "(720)833-6850",
-   "enrollment": 338,
-   "level": "middle"
-  },
-  {
-   "slug": "fort-lupton-high-school",
+   "slug": "fort-lupton-hs",
    "name": "Fort Lupton High School",
    "nces": "080402000552",
    "state": "CO",
@@ -3423,7 +3462,7 @@
    "level": "high"
   },
   {
-   "slug": "fort-lupton-middle-school",
+   "slug": "fort-lupton-ms",
    "name": "Fort Lupton Middle School",
    "nces": "080402000553",
    "state": "CO",
@@ -3436,7 +3475,7 @@
    "level": "middle"
   },
   {
-   "slug": "fort-morgan-high-school",
+   "slug": "fort-morgan-hs",
    "name": "Fort Morgan High School",
    "nces": "080405000557",
    "state": "CO",
@@ -3449,7 +3488,7 @@
    "level": "high"
   },
   {
-   "slug": "fort-morgan-middle-school",
+   "slug": "fort-morgan-ms",
    "name": "Fort Morgan Middle School",
    "nces": "080405001281",
    "state": "CO",
@@ -3462,7 +3501,7 @@
    "level": "middle"
   },
   {
-   "slug": "fossil-ridge-high-school",
+   "slug": "fossil-ridge-hs",
    "name": "Fossil Ridge High School",
    "nces": "080399001848",
    "state": "CO",
@@ -3475,7 +3514,7 @@
    "level": "high"
   },
   {
-   "slug": "fountain-fort-carson-high-school",
+   "slug": "fountain-ft-carson-hs",
    "name": "Fountain-Fort Carson High School",
    "nces": "080408000562",
    "state": "CO",
@@ -3488,7 +3527,7 @@
    "level": "high"
   },
   {
-   "slug": "fountain-middle-school",
+   "slug": "fountain-ms",
    "name": "Fountain Middle School",
    "nces": "080408000563",
    "state": "CO",
@@ -3501,7 +3540,7 @@
    "level": "middle"
   },
   {
-   "slug": "fowler-high-school-co",
+   "slug": "fowler-hs-co",
    "name": "Fowler High School",
    "nces": "080411000568",
    "state": "CO",
@@ -3514,7 +3553,7 @@
    "level": "high"
   },
   {
-   "slug": "fowler-junior-high-school",
+   "slug": "fowler-jhs",
    "name": "Fowler Junior High School",
    "nces": "080411000567",
    "state": "CO",
@@ -3527,7 +3566,7 @@
    "level": "middle"
   },
   {
-   "slug": "fox-meadow-middle-school",
+   "slug": "fox-meadow-ms",
    "name": "Fox Meadow Middle School",
    "nces": "080453000666",
    "state": "CO",
@@ -3540,7 +3579,7 @@
    "level": "middle"
   },
   {
-   "slug": "fox-ridge-middle-school",
+   "slug": "fox-ridge-ms",
    "name": "Fox Ridge Middle School",
    "nces": "080291006367",
    "state": "CO",
@@ -3553,7 +3592,7 @@
    "level": "middle"
   },
   {
-   "slug": "franklin-middle-school-co",
+   "slug": "franklin-ms-co",
    "name": "Franklin Middle School",
    "nces": "080441000639",
    "state": "CO",
@@ -3566,7 +3605,7 @@
    "level": "middle"
   },
   {
-   "slug": "frederick-senior-high-school",
+   "slug": "frederick-shs",
    "name": "Frederick Senior High School",
    "nces": "080537000902",
    "state": "CO",
@@ -3579,20 +3618,7 @@
    "level": "high"
   },
   {
-   "slug": "fruita-middle-school",
-   "name": "Fruita Middle School",
-   "nces": "080435000608",
-   "state": "CO",
-   "city": "Fruita",
-   "district": "Mesa County Valley School District No. 51",
-   "leaid": "0804350",
-   "zip": "81521",
-   "phone": "(970)254-6570",
-   "enrollment": 690,
-   "level": "middle"
-  },
-  {
-   "slug": "fruita-monument-high-school",
+   "slug": "fruita-monument-hs",
    "name": "Fruita Monument High School",
    "nces": "080435000609",
    "state": "CO",
@@ -3605,7 +3631,33 @@
    "level": "high"
   },
   {
-   "slug": "galileo-middle-school",
+   "slug": "fruita-ms",
+   "name": "Fruita Middle School",
+   "nces": "080435000608",
+   "state": "CO",
+   "city": "Fruita",
+   "district": "Mesa County Valley School District No. 51",
+   "leaid": "0804350",
+   "zip": "81521",
+   "phone": "(970)254-6570",
+   "enrollment": 690,
+   "level": "middle"
+  },
+  {
+   "slug": "ft-logan-northgate",
+   "name": "Fort Logan Northgate",
+   "nces": "080654001135",
+   "state": "CO",
+   "city": "Denver",
+   "district": "Sheridan School District No. 2",
+   "leaid": "0806540",
+   "zip": "80236",
+   "phone": "(720)833-6850",
+   "enrollment": 338,
+   "level": "middle"
+  },
+  {
+   "slug": "galileo-ms",
    "name": "Galileo Middle School",
    "nces": "080306006379",
    "state": "CO",
@@ -3618,7 +3670,7 @@
    "level": "middle"
   },
   {
-   "slug": "gateway-high-school-co",
+   "slug": "gateway-hs-co",
    "name": "Gateway High School",
    "nces": "080234000063",
    "state": "CO",
@@ -3631,7 +3683,7 @@
    "level": "high"
   },
   {
-   "slug": "george-washington-high-school-co",
+   "slug": "george-washington-hs-co",
    "name": "George Washington High School",
    "nces": "080336000352",
    "state": "CO",
@@ -3644,7 +3696,7 @@
    "level": "high"
   },
   {
-   "slug": "gilliam-youth-services-center",
+   "slug": "gilliam-youth-services-ctr",
    "name": "Gilliam Youth Services Center",
    "nces": "080336006345",
    "state": "CO",
@@ -3657,7 +3709,7 @@
    "level": "high"
   },
   {
-   "slug": "gilpin-county-undivided-high-school",
+   "slug": "gilpin-co-undivided-hs",
    "name": "Gilpin County Undivided High School",
    "nces": "080423001298",
    "state": "CO",
@@ -3670,7 +3722,7 @@
    "level": "high"
   },
   {
-   "slug": "girls-athletic-leadership-school-high-school",
+   "slug": "girls-athletic-leadership-hs",
    "name": "Girls Athletic Leadership School High School",
    "nces": "080336006626",
    "state": "CO",
@@ -3683,7 +3735,7 @@
    "level": "high"
   },
   {
-   "slug": "girls-athletic-leadership-school-middle-school",
+   "slug": "girls-athletic-leadership-ms",
    "name": "Girls Athletic Leadership School Middle School",
    "nces": "080336006473",
    "state": "CO",
@@ -3696,7 +3748,7 @@
    "level": "middle"
   },
   {
-   "slug": "glenwood-springs-high-school",
+   "slug": "glenwood-springs-hs",
    "name": "Glenwood Springs High School",
    "nces": "080426000588",
    "state": "CO",
@@ -3709,7 +3761,7 @@
    "level": "high"
   },
   {
-   "slug": "glenwood-springs-middle-school",
+   "slug": "glenwood-springs-ms",
    "name": "Glenwood Springs Middle School",
    "nces": "080426000587",
    "state": "CO",
@@ -3722,7 +3774,7 @@
    "level": "middle"
   },
   {
-   "slug": "global-intermediate-academy",
+   "slug": "global-intermediate-acad",
    "name": "Global Intermediate Academy",
    "nces": "080555006672",
    "state": "CO",
@@ -3735,7 +3787,7 @@
    "level": "middle"
   },
   {
-   "slug": "global-leadership-academy",
+   "slug": "global-leadership-acad",
    "name": "Global Leadership Academy",
    "nces": "080555001860",
    "state": "CO",
@@ -3761,7 +3813,7 @@
    "level": "high"
   },
   {
-   "slug": "goddard-middle-school-co",
+   "slug": "goddard-ms-co",
    "name": "Goddard Middle School",
    "nces": "080531000879",
    "state": "CO",
@@ -3774,7 +3826,7 @@
    "level": "middle"
   },
   {
-   "slug": "golden-high-school",
+   "slug": "golden-hs",
    "name": "Golden High School",
    "nces": "080480000733",
    "state": "CO",
@@ -3787,7 +3839,7 @@
    "level": "high"
   },
   {
-   "slug": "granada-undivided-high-school",
+   "slug": "granada-undivided-hs",
    "name": "Granada Undivided High School",
    "nces": "080429000593",
    "state": "CO",
@@ -3800,7 +3852,7 @@
    "level": "high"
   },
   {
-   "slug": "grand-junction-high-school",
+   "slug": "grand-junction-hs",
    "name": "Grand Junction High School",
    "nces": "080435000612",
    "state": "CO",
@@ -3813,7 +3865,7 @@
    "level": "high"
   },
   {
-   "slug": "grand-mesa-choice-academy",
+   "slug": "grand-mesa-choice-acad",
    "name": "Grand Mesa Choice Academy",
    "nces": "080333001953",
    "state": "CO",
@@ -3826,7 +3878,7 @@
    "level": "high"
   },
   {
-   "slug": "grand-mesa-high-school",
+   "slug": "grand-mesa-hs",
    "name": "Grand Mesa High School",
    "nces": "080303001434",
    "state": "CO",
@@ -3839,7 +3891,7 @@
    "level": "high"
   },
   {
-   "slug": "grand-mesa-middle-school",
+   "slug": "grand-mesa-ms",
    "name": "Grand Mesa Middle School",
    "nces": "080435001656",
    "state": "CO",
@@ -3852,7 +3904,7 @@
    "level": "middle"
   },
   {
-   "slug": "grand-mesa-youth-services-center-grand-junction-co-6346",
+   "slug": "grand-mesa-youth-services-ctr-grand-junction-co-6346",
    "name": "Grand Mesa Youth Services Center",
    "nces": "080435006346",
    "state": "CO",
@@ -3865,7 +3917,7 @@
    "level": "high"
   },
   {
-   "slug": "grand-mesa-youth-services-center-grand-junction-co-6702",
+   "slug": "grand-mesa-youth-services-ctr-grand-junction-co-6702",
    "name": "Grand Mesa Youth Services Center",
    "nces": "080028606702",
    "state": "CO",
@@ -3878,7 +3930,7 @@
    "level": "high"
   },
   {
-   "slug": "grand-valley-high-school-co",
+   "slug": "grand-valley-hs-co",
    "name": "Grand Valley High School",
    "nces": "080438000631",
    "state": "CO",
@@ -3891,7 +3943,7 @@
    "level": "high"
   },
   {
-   "slug": "grand-valley-middle-school-co",
+   "slug": "grand-valley-ms-co",
    "name": "Grand Valley Middle School",
    "nces": "080438001368",
    "state": "CO",
@@ -3904,7 +3956,7 @@
    "level": "middle"
   },
   {
-   "slug": "grandview-high-school-co",
+   "slug": "grandview-hs-co",
    "name": "Grandview High School",
    "nces": "080291001625",
    "state": "CO",
@@ -3917,7 +3969,7 @@
    "level": "high"
   },
   {
-   "slug": "grant-beacon-middle-school",
+   "slug": "grant-beacon-ms",
    "name": "Grant Beacon Middle School",
    "nces": "080336000357",
    "state": "CO",
@@ -3930,7 +3982,7 @@
    "level": "middle"
   },
   {
-   "slug": "greeley-central-high-school",
+   "slug": "greeley-central-hs",
    "name": "Greeley Central High School",
    "nces": "080441000641",
    "state": "CO",
@@ -3943,7 +3995,7 @@
    "level": "high"
   },
   {
-   "slug": "greeley-west-high-school",
+   "slug": "greeley-west-hs",
    "name": "Greeley West High School",
    "nces": "080441000640",
    "state": "CO",
@@ -3956,7 +4008,7 @@
    "level": "high"
   },
   {
-   "slug": "green-mountain-high-school",
+   "slug": "green-mountain-hs",
    "name": "Green Mountain High School",
    "nces": "080480000736",
    "state": "CO",
@@ -3969,7 +4021,7 @@
    "level": "high"
   },
   {
-   "slug": "gunnison-high-school",
+   "slug": "gunnison-hs",
    "name": "Gunnison High School",
    "nces": "080447000656",
    "state": "CO",
@@ -3982,7 +4034,7 @@
    "level": "high"
   },
   {
-   "slug": "gunnison-middle-school",
+   "slug": "gunnison-ms",
    "name": "Gunnison Middle School",
    "nces": "080447001600",
    "state": "CO",
@@ -3995,7 +4047,7 @@
    "level": "middle"
   },
   {
-   "slug": "gypsum-creek-middle-school",
+   "slug": "gypsum-creek-ms",
    "name": "Gypsum Creek Middle School",
    "nces": "080354001723",
    "state": "CO",
@@ -4008,7 +4060,7 @@
    "level": "middle"
   },
   {
-   "slug": "hamilton-middle-school-co",
+   "slug": "hamilton-ms-co",
    "name": "Hamilton Middle School",
    "nces": "080336000361",
    "state": "CO",
@@ -4021,7 +4073,7 @@
    "level": "middle"
   },
   {
-   "slug": "hanover-junior-senior-high-school",
+   "slug": "hanover-jr-shs",
    "name": "Hanover Junior-Senior High School",
    "nces": "080450000661",
    "state": "CO",
@@ -4034,7 +4086,7 @@
    "level": "high"
   },
   {
-   "slug": "harold-ferguson-high-school",
+   "slug": "harold-ferguson-hs",
    "name": "Harold Ferguson High School",
    "nces": "080540000941",
    "state": "CO",
@@ -4047,7 +4099,7 @@
    "level": "high"
   },
   {
-   "slug": "harrison-high-school-co",
+   "slug": "harrison-hs-co",
    "name": "Harrison High School",
    "nces": "080453000667",
    "state": "CO",
@@ -4060,7 +4112,7 @@
    "level": "high"
   },
   {
-   "slug": "haxtun-jr-sr-high-school",
+   "slug": "haxtun-jr-sr-hs",
    "name": "Haxtun Jr/Sr High School",
    "nces": "080456000674",
    "state": "CO",
@@ -4073,7 +4125,7 @@
    "level": "high"
   },
   {
-   "slug": "hayden-high-school-co",
+   "slug": "hayden-hs-co",
    "name": "Hayden High School",
    "nces": "080459001348",
    "state": "CO",
@@ -4086,7 +4138,7 @@
    "level": "high"
   },
   {
-   "slug": "hayden-middle-school-co",
+   "slug": "hayden-ms-co",
    "name": "Hayden Middle School",
    "nces": "080459000676",
    "state": "CO",
@@ -4099,7 +4151,7 @@
    "level": "middle"
   },
   {
-   "slug": "heath-middle-school-co",
+   "slug": "heath-ms-co",
    "name": "Heath Middle School",
    "nces": "080441000642",
    "state": "CO",
@@ -4112,7 +4164,7 @@
    "level": "middle"
   },
   {
-   "slug": "hemphill-middle-school",
+   "slug": "hemphill-ms",
    "name": "Hemphill Middle School",
    "nces": "080675001160",
    "state": "CO",
@@ -4125,7 +4177,7 @@
    "level": "middle"
   },
   {
-   "slug": "heritage-high-school-co",
+   "slug": "heritage-hs-co",
    "name": "Heritage High School",
    "nces": "080531000881",
    "state": "CO",
@@ -4151,7 +4203,7 @@
    "level": "high"
   },
   {
-   "slug": "highland-high-school-co",
+   "slug": "highland-hs-co",
    "name": "Highland High School",
    "nces": "080231000050",
    "state": "CO",
@@ -4164,7 +4216,7 @@
    "level": "high"
   },
   {
-   "slug": "highland-middle-school-co",
+   "slug": "highland-ms-co",
    "name": "Highland Middle School",
    "nces": "080231001466",
    "state": "CO",
@@ -4177,7 +4229,7 @@
    "level": "middle"
   },
   {
-   "slug": "highlands-ranch-high-school",
+   "slug": "highlands-ranch-hs",
    "name": "Highlands Ranch High School",
    "nces": "080345001437",
    "state": "CO",
@@ -4190,7 +4242,7 @@
    "level": "high"
   },
   {
-   "slug": "hill-campus-of-arts-and-sciences",
+   "slug": "hill-arts-sci",
    "name": "Hill Campus of Arts and Sciences",
    "nces": "080336000364",
    "state": "CO",
@@ -4203,7 +4255,7 @@
    "level": "middle"
   },
   {
-   "slug": "hinkley-high-school",
+   "slug": "hinkley-hs",
    "name": "Hinkley High School",
    "nces": "080234000064",
    "state": "CO",
@@ -4216,7 +4268,7 @@
    "level": "high"
   },
   {
-   "slug": "holmes-middle-school-co",
+   "slug": "holmes-ms-co",
    "name": "Holmes Middle School",
    "nces": "080306000241",
    "state": "CO",
@@ -4229,7 +4281,7 @@
    "level": "middle"
   },
   {
-   "slug": "holyoke-alternative-school",
+   "slug": "holyoke-alternative",
    "name": "Holyoke Alternative School",
    "nces": "080471006610",
    "state": "CO",
@@ -4242,7 +4294,7 @@
    "level": "high"
   },
   {
-   "slug": "holyoke-senior-high-school",
+   "slug": "holyoke-shs",
    "name": "Holyoke Senior High School",
    "nces": "080471000684",
    "state": "CO",
@@ -4255,7 +4307,7 @@
    "level": "high"
   },
   {
-   "slug": "hope-online-learning-academy-co-op",
+   "slug": "hope-online-learning-acad-co-op",
    "name": "Hope Online Learning Academy Co-Op",
    "nces": "080345006391",
    "state": "CO",
@@ -4268,7 +4320,7 @@
    "level": "high"
   },
   {
-   "slug": "horizon-high-school-co",
+   "slug": "horizon-hs-co",
    "name": "Horizon High School",
    "nces": "080690001491",
    "state": "CO",
@@ -4281,7 +4333,7 @@
    "level": "high"
   },
   {
-   "slug": "horizon-middle-school-aurora-co",
+   "slug": "horizon-ms-aurora-co",
    "name": "Horizon Middle School",
    "nces": "080291001328",
    "state": "CO",
@@ -4294,7 +4346,7 @@
    "level": "middle"
   },
   {
-   "slug": "horizon-middle-school-colorado-springs-co",
+   "slug": "horizon-ms-colorado-springs-co",
    "name": "Horizon Middle School",
    "nces": "080387001393",
    "state": "CO",
@@ -4307,7 +4359,7 @@
    "level": "middle"
   },
   {
-   "slug": "horizons-exploratory-academy",
+   "slug": "horizons-exploratory-acad",
    "name": "Horizons Exploratory Academy",
    "nces": "080633006413",
    "state": "CO",
@@ -4320,7 +4372,7 @@
    "level": "high"
   },
   {
-   "slug": "idalia-junior-senior-high-school",
+   "slug": "idalia-jr-shs",
    "name": "Idalia Junior-Senior High School",
    "nces": "080001801742",
    "state": "CO",
@@ -4333,7 +4385,7 @@
    "level": "high"
   },
   {
-   "slug": "ignacio-high-school",
+   "slug": "ignacio-hs",
    "name": "Ignacio High School",
    "nces": "080477000689",
    "state": "CO",
@@ -4346,7 +4398,7 @@
    "level": "high"
   },
   {
-   "slug": "ignacio-middle-school",
+   "slug": "ignacio-ms",
    "name": "Ignacio Middle School",
    "nces": "080477000688",
    "state": "CO",
@@ -4359,7 +4411,7 @@
    "level": "middle"
   },
   {
-   "slug": "infinity-middle-school",
+   "slug": "infinity-ms",
    "name": "Infinity Middle School",
    "nces": "080291006728",
    "state": "CO",
@@ -4372,7 +4424,7 @@
    "level": "middle"
   },
   {
-   "slug": "innovations-and-options",
+   "slug": "innovations-options",
    "name": "Innovations & Options",
    "nces": "080258000729",
    "state": "CO",
@@ -4385,7 +4437,7 @@
    "level": "high"
   },
   {
-   "slug": "innovative-connections-high-school",
+   "slug": "innovative-connections-hs",
    "name": "Innovative Connections High School",
    "nces": "089920006560",
    "state": "CO",
@@ -4398,7 +4450,7 @@
    "level": "high"
   },
   {
-   "slug": "jack-swigert-middle-school",
+   "slug": "jack-swigert-ms",
    "name": "Jack Swigert Middle School",
    "nces": "080306006421",
    "state": "CO",
@@ -4411,7 +4463,7 @@
    "level": "middle"
   },
   {
-   "slug": "james-irwin-charter-high-school",
+   "slug": "james-irwin-ch-hs",
    "name": "James Irwin Charter High School",
    "nces": "080453001781",
    "state": "CO",
@@ -4424,7 +4476,7 @@
    "level": "high"
   },
   {
-   "slug": "james-irwin-charter-middle-school",
+   "slug": "james-irwin-ch-ms",
    "name": "James Irwin Charter Middle School",
    "nces": "080453001964",
    "state": "CO",
@@ -4437,7 +4489,7 @@
    "level": "middle"
   },
   {
-   "slug": "janitell-junior-high-school",
+   "slug": "janitell-jhs",
    "name": "Janitell Junior High School",
    "nces": "080648001120",
    "state": "CO",
@@ -4450,7 +4502,7 @@
    "level": "middle"
   },
   {
-   "slug": "jeffco-transition-services-school",
+   "slug": "jeffco-transition-services",
    "name": "Jeffco Transition Services School",
    "nces": "080480006814",
    "state": "CO",
@@ -4463,7 +4515,7 @@
    "level": "high"
   },
   {
-   "slug": "jeffco-virtual-academy",
+   "slug": "jeffco-virtual-acad",
    "name": "Jeffco Virtual Academy",
    "nces": "080480006439",
    "state": "CO",
@@ -4476,7 +4528,7 @@
    "level": "high"
   },
   {
-   "slug": "jefferson-academy-secondary",
+   "slug": "jefferson-acad-secondary",
    "name": "Jefferson Academy Secondary",
    "nces": "080480001922",
    "state": "CO",
@@ -4489,7 +4541,7 @@
    "level": "high"
   },
   {
-   "slug": "jefferson-county-open-secondary",
+   "slug": "jefferson-co-open-secondary",
    "name": "Jefferson County Open Secondary",
    "nces": "080480000765",
    "state": "CO",
@@ -4502,20 +4554,7 @@
    "level": "high"
   },
   {
-   "slug": "jefferson-junior-senior-high",
-   "name": "Jefferson Junior/Senior High",
-   "nces": "080441006461",
-   "state": "CO",
-   "city": "Greeley",
-   "district": "GreeleySchool District No. 6 in the county of Weld and Sta",
-   "leaid": "0804410",
-   "zip": "80631",
-   "phone": "(970)348-1600",
-   "enrollment": 614,
-   "level": "high"
-  },
-  {
-   "slug": "jefferson-junior-senior-high-school",
+   "slug": "jefferson-jr-shs-edgewater-co",
    "name": "Jefferson Junior/Senior High School",
    "nces": "080480000739",
    "state": "CO",
@@ -4528,7 +4567,20 @@
    "level": "high"
   },
   {
-   "slug": "jenkins-middle-school",
+   "slug": "jefferson-jr-shs-greeley-co",
+   "name": "Jefferson Junior/Senior High",
+   "nces": "080441006461",
+   "state": "CO",
+   "city": "Greeley",
+   "district": "GreeleySchool District No. 6 in the county of Weld and Sta",
+   "leaid": "0804410",
+   "zip": "80631",
+   "phone": "(970)348-1600",
+   "enrollment": 614,
+   "level": "high"
+  },
+  {
+   "slug": "jenkins-ms",
    "name": "Jenkins Middle School",
    "nces": "080306001683",
    "state": "CO",
@@ -4541,7 +4593,7 @@
    "level": "middle"
   },
   {
-   "slug": "john-f-kennedy-high-school-co",
+   "slug": "john-kennedy-hs-co",
    "name": "John F Kennedy High School",
    "nces": "080336000367",
    "state": "CO",
@@ -4554,7 +4606,7 @@
    "level": "high"
   },
   {
-   "slug": "john-wesley-powell-middle-school",
+   "slug": "john-wesley-powell-ms",
    "name": "John Wesley Powell Middle School",
    "nces": "080531001351",
    "state": "CO",
@@ -4567,7 +4619,7 @@
    "level": "middle"
   },
   {
-   "slug": "julesburg-high-school",
+   "slug": "julesburg-hs",
    "name": "Julesburg High School",
    "nces": "080486000813",
    "state": "CO",
@@ -4580,7 +4632,7 @@
    "level": "high"
   },
   {
-   "slug": "justice-high-charter-school",
+   "slug": "justice-high-ch",
    "name": "Justice High Charter School",
    "nces": "080249002013",
    "state": "CO",
@@ -4593,7 +4645,7 @@
    "level": "high"
   },
   {
-   "slug": "karval-junior-senior-high-school",
+   "slug": "karval-jr-shs",
    "name": "Karval Junior-Senior High School",
    "nces": "080489000815",
    "state": "CO",
@@ -4606,7 +4658,7 @@
    "level": "high"
   },
   {
-   "slug": "kearney-middle-school",
+   "slug": "kearney-ms",
    "name": "Kearney Middle School",
    "nces": "080195000015",
    "state": "CO",
@@ -4619,7 +4671,7 @@
    "level": "middle"
   },
   {
-   "slug": "ken-caryl-middle-school",
+   "slug": "ken-caryl-ms",
    "name": "Ken Caryl Middle School",
    "nces": "080480000742",
    "state": "CO",
@@ -4632,7 +4684,7 @@
    "level": "middle"
   },
   {
-   "slug": "kepner-beacon-middle-school",
+   "slug": "kepner-beacon-ms",
    "name": "Kepner Beacon Middle School",
    "nces": "080336006686",
    "state": "CO",
@@ -4645,7 +4697,7 @@
    "level": "middle"
   },
   {
-   "slug": "kim-undivided-high-school",
+   "slug": "kim-undivided-hs",
    "name": "Kim Undivided High School",
    "nces": "080498000823",
    "state": "CO",
@@ -4658,7 +4710,7 @@
    "level": "high"
   },
   {
-   "slug": "kinard-core-knowledge-middle-school",
+   "slug": "kinard-core-knowledge-ms",
    "name": "Kinard Core Knowledge Middle School",
    "nces": "080399001849",
    "state": "CO",
@@ -4671,7 +4723,7 @@
    "level": "middle"
   },
   {
-   "slug": "kiowa-high-school",
+   "slug": "kiowa-hs-co",
    "name": "Kiowa High School",
    "nces": "080501000825",
    "state": "CO",
@@ -4684,7 +4736,7 @@
    "level": "high"
   },
   {
-   "slug": "kiowa-middle-school",
+   "slug": "kiowa-ms",
    "name": "Kiowa Middle School",
    "nces": "080501001587",
    "state": "CO",
@@ -4697,7 +4749,7 @@
    "level": "middle"
   },
   {
-   "slug": "kipp-denver-collegiate-high-school",
+   "slug": "kipp-denver-collegiate-hs",
    "name": "KIPP Denver Collegiate High School",
    "nces": "080336006448",
    "state": "CO",
@@ -4710,7 +4762,7 @@
    "level": "high"
   },
   {
-   "slug": "kipp-northeast-denver-leadership-academy",
+   "slug": "kipp-ne-denver-leadership-acad",
    "name": "KIPP Northeast Denver Leadership Academy",
    "nces": "080336006670",
    "state": "CO",
@@ -4723,7 +4775,7 @@
    "level": "high"
   },
   {
-   "slug": "kipp-northeast-denver-middle-school",
+   "slug": "kipp-ne-denver-ms",
    "name": "KIPP Northeast Denver Middle School",
    "nces": "080336006519",
    "state": "CO",
@@ -4736,7 +4788,7 @@
    "level": "middle"
   },
   {
-   "slug": "kipp-sunshine-peak-academy",
+   "slug": "kipp-sunshine-peak-acad",
    "name": "KIPP Sunshine Peak Academy",
    "nces": "080336001865",
    "state": "CO",
@@ -4749,7 +4801,7 @@
    "level": "middle"
   },
   {
-   "slug": "kit-carson-junior-senior-high-school",
+   "slug": "kit-carson-jr-shs",
    "name": "Kit Carson Junior-Senior High School",
    "nces": "080504000826",
    "state": "CO",
@@ -4762,7 +4814,7 @@
    "level": "high"
   },
   {
-   "slug": "la-junta-jr-sr-high-school",
+   "slug": "la-junta-jr-sr-hs",
    "name": "La Junta Jr/Sr High School",
    "nces": "080513006484",
    "state": "CO",
@@ -4775,7 +4827,7 @@
    "level": "high"
   },
   {
-   "slug": "la-veta-junior-senior-high-school",
+   "slug": "la-veta-jr-shs",
    "name": "La Veta Junior-Senior High School",
    "nces": "080516000854",
    "state": "CO",
@@ -4788,7 +4840,7 @@
    "level": "high"
   },
   {
-   "slug": "lake-county-high-school",
+   "slug": "lake-county-hs",
    "name": "Lake County High School",
    "nces": "080519000857",
    "state": "CO",
@@ -4801,7 +4853,7 @@
    "level": "high"
   },
   {
-   "slug": "lake-middle-school-co",
+   "slug": "lake-ms-co",
    "name": "Lake Middle School",
    "nces": "080336006490",
    "state": "CO",
@@ -4814,7 +4866,7 @@
    "level": "middle"
   },
   {
-   "slug": "lakewood-high-school-co",
+   "slug": "lakewood-hs-co",
    "name": "Lakewood High School",
    "nces": "080480000747",
    "state": "CO",
@@ -4827,7 +4879,7 @@
    "level": "high"
   },
   {
-   "slug": "lamar-high-school-co",
+   "slug": "lamar-hs-co",
    "name": "Lamar High School",
    "nces": "080522000862",
    "state": "CO",
@@ -4840,7 +4892,7 @@
    "level": "high"
   },
   {
-   "slug": "lamar-middle-school-co",
+   "slug": "lamar-ms-co",
    "name": "Lamar Middle School",
    "nces": "080522000861",
    "state": "CO",
@@ -4853,7 +4905,7 @@
    "level": "middle"
   },
   {
-   "slug": "laredo-middle-school",
+   "slug": "laredo-ms",
    "name": "Laredo Middle School",
    "nces": "080291000197",
    "state": "CO",
@@ -4866,7 +4918,7 @@
    "level": "middle"
   },
   {
-   "slug": "las-animas-high-school",
+   "slug": "las-animas-hs",
    "name": "Las Animas High School",
    "nces": "080525000868",
    "state": "CO",
@@ -4879,7 +4931,7 @@
    "level": "high"
   },
   {
-   "slug": "las-animas-junior-high-school",
+   "slug": "las-animas-jhs",
    "name": "Las Animas Junior High School",
    "nces": "080525000867",
    "state": "CO",
@@ -4892,7 +4944,7 @@
    "level": "middle"
   },
   {
-   "slug": "legacy-high-school-co",
+   "slug": "legacy-hs-co",
    "name": "Legacy High School",
    "nces": "080690001784",
    "state": "CO",
@@ -4905,7 +4957,7 @@
    "level": "high"
   },
   {
-   "slug": "legacy-options-high-school",
+   "slug": "legacy-options-hs",
    "name": "Legacy Options High School",
    "nces": "080336006669",
    "state": "CO",
@@ -4918,7 +4970,7 @@
    "level": "high"
   },
   {
-   "slug": "legend-high-school",
+   "slug": "legend-hs",
    "name": "Legend High School",
    "nces": "080345006400",
    "state": "CO",
@@ -4931,7 +4983,7 @@
    "level": "high"
   },
   {
-   "slug": "lesher-middle-school",
+   "slug": "lesher-ms",
    "name": "Lesher Middle School",
    "nces": "080399001408",
    "state": "CO",
@@ -4944,7 +4996,7 @@
    "level": "middle"
   },
   {
-   "slug": "lester-r-arnold-high-school",
+   "slug": "lester-arnold-hs",
    "name": "Lester R Arnold High School",
    "nces": "080195001307",
    "state": "CO",
@@ -4957,7 +5009,7 @@
    "level": "high"
   },
   {
-   "slug": "lewis-palmer-high-school",
+   "slug": "lewis-palmer-hs",
    "name": "Lewis-Palmer High School",
    "nces": "080582001003",
    "state": "CO",
@@ -4970,7 +5022,7 @@
    "level": "high"
   },
   {
-   "slug": "lewis-palmer-middle-school",
+   "slug": "lewis-palmer-ms",
    "name": "Lewis-Palmer Middle School",
    "nces": "080582001002",
    "state": "CO",
@@ -4983,7 +5035,7 @@
    "level": "middle"
   },
   {
-   "slug": "liberty-high-school-co",
+   "slug": "liberty-hs-co",
    "name": "Liberty High School",
    "nces": "080192001429",
    "state": "CO",
@@ -4996,7 +5048,7 @@
    "level": "high"
   },
   {
-   "slug": "liberty-middle-school-co",
+   "slug": "liberty-ms-co",
    "name": "Liberty Middle School",
    "nces": "080291001711",
    "state": "CO",
@@ -5009,7 +5061,7 @@
    "level": "middle"
   },
   {
-   "slug": "liberty-point-international-school",
+   "slug": "liberty-point-intl",
    "name": "Liberty Point International School",
    "nces": "080615001357",
    "state": "CO",
@@ -5022,7 +5074,7 @@
    "level": "middle"
   },
   {
-   "slug": "limon-junior-senior-high-school",
+   "slug": "limon-junior-shs",
    "name": "Limon Junior-Senior High School",
    "nces": "080528000871",
    "state": "CO",
@@ -5035,7 +5087,7 @@
    "level": "high"
   },
   {
-   "slug": "lincoln-high-school-co",
+   "slug": "lincoln-hs-co",
    "name": "Lincoln High School",
    "nces": "080405001611",
    "state": "CO",
@@ -5048,7 +5100,7 @@
    "level": "high"
   },
   {
-   "slug": "lincoln-middle-school-co",
+   "slug": "lincoln-ms-co",
    "name": "Lincoln Middle School",
    "nces": "080399000536",
    "state": "CO",
@@ -5061,7 +5113,7 @@
    "level": "middle"
   },
   {
-   "slug": "littleton-high-school-co",
+   "slug": "littleton-hs-co",
    "name": "Littleton High School",
    "nces": "080531000884",
    "state": "CO",
@@ -5074,7 +5126,7 @@
    "level": "high"
   },
   {
-   "slug": "lochbuie-elementary-school",
+   "slug": "lochbuie-es",
    "name": "Lochbuie Elementary School",
    "nces": "080492002025",
    "state": "CO",
@@ -5087,7 +5139,7 @@
    "level": "middle"
   },
   {
-   "slug": "lone-star-middle-school-co",
+   "slug": "lone-star-ms-co",
    "name": "Lone Star Middle School",
    "nces": "080534006376",
    "state": "CO",
@@ -5100,7 +5152,7 @@
    "level": "middle"
   },
   {
-   "slug": "lone-star-undivided-high-school",
+   "slug": "lone-star-undivided-hs",
    "name": "Lone Star Undivided High School",
    "nces": "080534000895",
    "state": "CO",
@@ -5113,7 +5165,7 @@
    "level": "high"
   },
   {
-   "slug": "longmont-high-school",
+   "slug": "longmont-hs",
    "name": "Longmont High School",
    "nces": "080537000909",
    "state": "CO",
@@ -5126,7 +5178,7 @@
    "level": "high"
   },
   {
-   "slug": "longs-peak-middle-school",
+   "slug": "longs-peak-ms",
    "name": "Longs Peak Middle School",
    "nces": "080537000910",
    "state": "CO",
@@ -5139,7 +5191,7 @@
    "level": "middle"
   },
   {
-   "slug": "longview-high-school",
+   "slug": "longview-hs",
    "name": "Longview High School",
    "nces": "080480000988",
    "state": "CO",
@@ -5165,7 +5217,7 @@
    "level": "high"
   },
   {
-   "slug": "louisville-middle-school-co",
+   "slug": "louisville-ms-co",
    "name": "Louisville Middle School",
    "nces": "080249000125",
    "state": "CO",
@@ -5178,7 +5230,7 @@
    "level": "middle"
   },
   {
-   "slug": "loveland-high-school-co",
+   "slug": "loveland-hs-co",
    "name": "Loveland High School",
    "nces": "080540000935",
    "state": "CO",
@@ -5191,7 +5243,7 @@
    "level": "high"
   },
   {
-   "slug": "lucile-erwin-middle-school",
+   "slug": "lucile-erwin-ms",
    "name": "Lucile Erwin Middle School",
    "nces": "080540001655",
    "state": "CO",
@@ -5204,7 +5256,7 @@
    "level": "middle"
   },
   {
-   "slug": "lyons-middle-senior-high-school",
+   "slug": "lyons-middle-shs",
    "name": "Lyons Middle/Senior High School",
    "nces": "080537000912",
    "state": "CO",
@@ -5217,7 +5269,7 @@
    "level": "high"
   },
   {
-   "slug": "mancos-high-school",
+   "slug": "mancos-hs",
    "name": "Mancos High School",
    "nces": "080546000944",
    "state": "CO",
@@ -5230,7 +5282,7 @@
    "level": "high"
   },
   {
-   "slug": "mancos-middle-school",
+   "slug": "mancos-ms",
    "name": "Mancos Middle School",
    "nces": "080546001287",
    "state": "CO",
@@ -5243,7 +5295,7 @@
    "level": "middle"
   },
   {
-   "slug": "mandalay-middle-school",
+   "slug": "mandalay-ms",
    "name": "Mandalay Middle School",
    "nces": "080480001384",
    "state": "CO",
@@ -5256,7 +5308,7 @@
    "level": "middle"
   },
   {
-   "slug": "manhattan-middle-school-of-the-arts-and-academics",
+   "slug": "manhattan-middle-arts-academics",
    "name": "Manhattan Middle School of the Arts and Academics",
    "nces": "080249000104",
    "state": "CO",
@@ -5269,7 +5321,7 @@
    "level": "middle"
   },
   {
-   "slug": "manitou-springs-high-school",
+   "slug": "manitou-springs-hs",
    "name": "Manitou Springs High School",
    "nces": "080549000946",
    "state": "CO",
@@ -5282,7 +5334,7 @@
    "level": "high"
   },
   {
-   "slug": "manitou-springs-middle-school",
+   "slug": "manitou-springs-ms",
    "name": "Manitou Springs Middle School",
    "nces": "080549000945",
    "state": "CO",
@@ -5295,7 +5347,7 @@
    "level": "middle"
   },
   {
-   "slug": "mann-middle-school-co",
+   "slug": "mann-ms-co",
    "name": "Mann Middle School",
    "nces": "080306000242",
    "state": "CO",
@@ -5308,7 +5360,7 @@
    "level": "middle"
   },
   {
-   "slug": "manning-options-school",
+   "slug": "manning-options",
    "name": "Manning Options School",
    "nces": "080480001746",
    "state": "CO",
@@ -5321,7 +5373,7 @@
    "level": "middle"
   },
   {
-   "slug": "manual-high-school-co",
+   "slug": "manual-hs-co",
    "name": "Manual High School",
    "nces": "080336006328",
    "state": "CO",
@@ -5334,7 +5386,7 @@
    "level": "high"
   },
   {
-   "slug": "manual-middle-school",
+   "slug": "manual-ms",
    "name": "Manual Middle School",
    "nces": "080336006687",
    "state": "CO",
@@ -5347,7 +5399,7 @@
    "level": "middle"
   },
   {
-   "slug": "manzanola-junior-senior-high-school",
+   "slug": "manzanola-jr-shs",
    "name": "Manzanola Junior-Senior High School",
    "nces": "080552001375",
    "state": "CO",
@@ -5373,7 +5425,7 @@
    "level": "high"
   },
   {
-   "slug": "mapleton-expeditionary-school-of-the-arts",
+   "slug": "mapleton-expeditionary-arts",
    "name": "Mapleton Expeditionary School of the Arts",
    "nces": "080555001857",
    "state": "CO",
@@ -5386,7 +5438,7 @@
    "level": "high"
   },
   {
-   "slug": "marvin-w-foote-youth-services-center",
+   "slug": "marvin-foote-youth-services-ctr",
    "name": "Marvin W Foote Youth Services Center",
    "nces": "080291006344",
    "state": "CO",
@@ -5399,7 +5451,7 @@
    "level": "high"
   },
   {
-   "slug": "mcauliffe-international-school",
+   "slug": "mcauliffe-intl",
    "name": "McAuliffe International School",
    "nces": "080336006562",
    "state": "CO",
@@ -5412,7 +5464,7 @@
    "level": "middle"
   },
   {
-   "slug": "mcclave-undivided-high-school",
+   "slug": "mcclave-undivided-hs",
    "name": "McClave Undivided High School",
    "nces": "080558000963",
    "state": "CO",
@@ -5425,7 +5477,7 @@
    "level": "high"
   },
   {
-   "slug": "mclain-community-high-school",
+   "slug": "mclain-comm-hs",
    "name": "McLain Community High School",
    "nces": "080480006163",
    "state": "CO",
@@ -5451,7 +5503,7 @@
    "level": "high"
   },
   {
-   "slug": "mead-middle-school-co",
+   "slug": "mead-ms-co",
    "name": "Mead Middle School",
    "nces": "080537000915",
    "state": "CO",
@@ -5464,7 +5516,7 @@
    "level": "middle"
   },
   {
-   "slug": "meeker-high-school",
+   "slug": "meeker-hs-co",
    "name": "Meeker High School",
    "nces": "080561000967",
    "state": "CO",
@@ -5477,7 +5529,7 @@
    "level": "high"
   },
   {
-   "slug": "merino-junior-senior-high-school",
+   "slug": "merino-jr-shs",
    "name": "Merino Junior Senior High School",
    "nces": "080564000970",
    "state": "CO",
@@ -5490,7 +5542,7 @@
    "level": "high"
   },
   {
-   "slug": "merrill-middle-school-co",
+   "slug": "merrill-ms-co",
    "name": "Merrill Middle School",
    "nces": "080336000379",
    "state": "CO",
@@ -5503,7 +5555,7 @@
    "level": "middle"
   },
   {
-   "slug": "mesa-middle-school",
+   "slug": "mesa-ms",
    "name": "Mesa Middle School",
    "nces": "080345006371",
    "state": "CO",
@@ -5516,7 +5568,7 @@
    "level": "middle"
   },
   {
-   "slug": "mesa-ridge-high-school",
+   "slug": "mesa-ridge-hs",
    "name": "Mesa Ridge High School",
    "nces": "080648001588",
    "state": "CO",
@@ -5529,7 +5581,7 @@
    "level": "high"
   },
   {
-   "slug": "mesa-valley-community-school",
+   "slug": "mesa-valley-comm",
    "name": "Mesa Valley Community School",
    "nces": "080435006384",
    "state": "CO",
@@ -5542,7 +5594,7 @@
    "level": "high"
   },
   {
-   "slug": "miami-yoder-middle-high-school",
+   "slug": "miami-yoder-mhs",
    "name": "Miami-Yoder Middle/High School",
    "nces": "080567000972",
    "state": "CO",
@@ -5555,7 +5607,7 @@
    "level": "high"
   },
   {
-   "slug": "miami-yoder-preparatory-academy",
+   "slug": "miami-yoder-prep-acad",
    "name": "Miami Yoder Preparatory Academy",
    "nces": "080567006881",
    "state": "CO",
@@ -5568,7 +5620,7 @@
    "level": "high"
   },
   {
-   "slug": "middle-park-high-school",
+   "slug": "middle-park-hs",
    "name": "Middle Park High School",
    "nces": "080432000596",
    "state": "CO",
@@ -5581,7 +5633,7 @@
    "level": "high"
   },
   {
-   "slug": "miller-middle-school",
+   "slug": "miller-ms",
    "name": "Miller Middle School",
    "nces": "080348000452",
    "state": "CO",
@@ -5594,7 +5646,7 @@
    "level": "middle"
   },
   {
-   "slug": "mitchell-high-school-co",
+   "slug": "mitchell-hs-co",
    "name": "Mitchell High School",
    "nces": "080306000254",
    "state": "CO",
@@ -5607,7 +5659,7 @@
    "level": "high"
   },
   {
-   "slug": "moffat-county-high-school",
+   "slug": "moffat-county-hs",
    "name": "Moffat County High School",
    "nces": "080573000981",
    "state": "CO",
@@ -5620,7 +5672,7 @@
    "level": "high"
   },
   {
-   "slug": "monarch-high-school-co",
+   "slug": "monarch-hs-co",
    "name": "Monarch High School",
    "nces": "080249001632",
    "state": "CO",
@@ -5633,7 +5685,7 @@
    "level": "high"
   },
   {
-   "slug": "montbello-career-and-technical-high-school",
+   "slug": "montbello-career-tech-hs",
    "name": "Montbello Career and Technical High School",
    "nces": "080336006591",
    "state": "CO",
@@ -5646,7 +5698,7 @@
    "level": "high"
   },
   {
-   "slug": "montbello-high-school",
+   "slug": "montbello-hs",
    "name": "Montbello High School",
    "nces": "080336006528",
    "state": "CO",
@@ -5659,7 +5711,7 @@
    "level": "high"
   },
   {
-   "slug": "montbello-middle-school",
+   "slug": "montbello-ms",
    "name": "Montbello Middle School",
    "nces": "080336006849",
    "state": "CO",
@@ -5672,7 +5724,7 @@
    "level": "middle"
   },
   {
-   "slug": "monte-vista-middle-school",
+   "slug": "monte-vista-ms-co",
    "name": "Monte Vista Middle School",
    "nces": "080576000986",
    "state": "CO",
@@ -5685,7 +5737,7 @@
    "level": "middle"
   },
   {
-   "slug": "monte-vista-on-line-academy",
+   "slug": "monte-vista-on-line-acad",
    "name": "Monte Vista on-Line Academy",
    "nces": "080576001560",
    "state": "CO",
@@ -5698,7 +5750,7 @@
    "level": "high"
   },
   {
-   "slug": "monte-vista-senior-high-school",
+   "slug": "monte-vista-shs",
    "name": "Monte Vista Senior High School",
    "nces": "080576001356",
    "state": "CO",
@@ -5711,7 +5763,7 @@
    "level": "high"
   },
   {
-   "slug": "montezuma-cortez-high-school",
+   "slug": "montezuma-cortez-hs",
    "name": "Montezuma-Cortez High School",
    "nces": "080309000840",
    "state": "CO",
@@ -5724,7 +5776,7 @@
    "level": "high"
   },
   {
-   "slug": "montezuma-cortez-middle-school",
+   "slug": "montezuma-cortez-ms",
    "name": "Montezuma-Cortez Middle School",
    "nces": "080309000833",
    "state": "CO",
@@ -5737,7 +5789,7 @@
    "level": "middle"
   },
   {
-   "slug": "montrose-high-school",
+   "slug": "montrose-hs",
    "name": "Montrose High School",
    "nces": "080579000992",
    "state": "CO",
@@ -5750,7 +5802,7 @@
    "level": "high"
   },
   {
-   "slug": "monument-charter-academy-secondary-school",
+   "slug": "monument-ch-acad-secondary",
    "name": "Monument Charter Academy Secondary School",
    "nces": "080582001536",
    "state": "CO",
@@ -5763,7 +5815,7 @@
    "level": "high"
   },
   {
-   "slug": "morey-middle-school",
+   "slug": "morey-ms",
    "name": "Morey Middle School",
    "nces": "080336000386",
    "state": "CO",
@@ -5776,33 +5828,7 @@
    "level": "middle"
   },
   {
-   "slug": "mount-garfield-middle-school",
-   "name": "Mount Garfield Middle School",
-   "nces": "080435001345",
-   "state": "CO",
-   "city": "Clifton",
-   "district": "Mesa County Valley School District No. 51",
-   "leaid": "0804350",
-   "zip": "81520",
-   "phone": "(970)254-4720",
-   "enrollment": 569,
-   "level": "middle"
-  },
-  {
-   "slug": "mount-view-youth-services-center",
-   "name": "Mount View Youth Services Center",
-   "nces": "080028606703",
-   "state": "CO",
-   "city": "Denver",
-   "district": "Division of Youth Services",
-   "leaid": "0800286",
-   "zip": "80235",
-   "phone": "(303)987-4525",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "mountain-middle-school",
+   "slug": "mountain-ms",
    "name": "Mountain Middle School",
    "nces": "080002006502",
    "state": "CO",
@@ -5815,7 +5841,7 @@
    "level": "middle"
   },
   {
-   "slug": "mountain-range-high-school",
+   "slug": "mountain-range-hs",
    "name": "Mountain Range High School",
    "nces": "080690001996",
    "state": "CO",
@@ -5828,7 +5854,7 @@
    "level": "high"
   },
   {
-   "slug": "mountain-ridge-middle-school-colorado-springs-co",
+   "slug": "mountain-ridge-ms-colorado-springs-co",
    "name": "Mountain Ridge Middle School",
    "nces": "080192001593",
    "state": "CO",
@@ -5841,7 +5867,7 @@
    "level": "middle"
   },
   {
-   "slug": "mountain-ridge-middle-school-highlands-ranch-co",
+   "slug": "mountain-ridge-ms-highlands-ranch-co",
    "name": "Mountain Ridge Middle School",
    "nces": "080345001747",
    "state": "CO",
@@ -5854,7 +5880,7 @@
    "level": "middle"
   },
   {
-   "slug": "mountain-view-high-school-co",
+   "slug": "mountain-view-hs-co",
    "name": "Mountain View High School",
    "nces": "080540001786",
    "state": "CO",
@@ -5867,7 +5893,7 @@
    "level": "high"
   },
   {
-   "slug": "mountain-vista-high-school",
+   "slug": "mountain-vista-hs-co",
    "name": "Mountain Vista High School",
    "nces": "080345001748",
    "state": "CO",
@@ -5880,7 +5906,7 @@
    "level": "high"
   },
   {
-   "slug": "mrachek-middle-school",
+   "slug": "mrachek-ms",
    "name": "Mrachek Middle School",
    "nces": "080234000073",
    "state": "CO",
@@ -5893,189 +5919,33 @@
    "level": "middle"
   },
   {
-   "slug": "nederland-middle-senior-high-school",
-   "name": "Nederland Middle-Senior High School",
-   "nces": "080249000131",
+   "slug": "mt-garfield-ms",
+   "name": "Mount Garfield Middle School",
+   "nces": "080435001345",
    "state": "CO",
-   "city": "Nederland",
-   "district": "Boulder Valley School District No. Re2",
-   "leaid": "0802490",
-   "zip": "80466",
-   "phone": "(720)561-4900",
-   "enrollment": 235,
-   "level": "high"
-  },
-  {
-   "slug": "nevin-platt-middle-school",
-   "name": "Nevin Platt Middle School",
-   "nces": "080249000132",
-   "state": "CO",
-   "city": "Boulder",
-   "district": "Boulder Valley School District No. Re2",
-   "leaid": "0802490",
-   "zip": "80303",
-   "phone": "(720)561-5536",
-   "enrollment": 483,
+   "city": "Clifton",
+   "district": "Mesa County Valley School District No. 51",
+   "leaid": "0804350",
+   "zip": "81520",
+   "phone": "(970)254-4720",
+   "enrollment": 569,
    "level": "middle"
   },
   {
-   "slug": "new-america-school-aurora",
-   "name": "New America School - Aurora",
-   "nces": "080002001882",
+   "slug": "mt-view-youth-services-ctr",
+   "name": "Mount View Youth Services Center",
+   "nces": "080028606703",
    "state": "CO",
    "city": "Denver",
-   "district": "State Charter School Institute",
-   "leaid": "0800020",
-   "zip": "80230",
-   "phone": "(303)320-9854",
-   "enrollment": 82,
+   "district": "Division of Youth Services",
+   "leaid": "0800286",
+   "zip": "80235",
+   "phone": "(303)987-4525",
+   "enrollment": null,
    "level": "high"
   },
   {
-   "slug": "new-america-school-co",
-   "name": "New America School",
-   "nces": "080480002014",
-   "state": "CO",
-   "city": "Lakewood",
-   "district": "Jefferson County School District No. R-1",
-   "leaid": "0804800",
-   "zip": "80226",
-   "phone": "(303)894-3171",
-   "enrollment": 74,
-   "level": "high"
-  },
-  {
-   "slug": "new-america-school-thornton",
-   "name": "New America School - Thornton",
-   "nces": "080690006480",
-   "state": "CO",
-   "city": "Thornton",
-   "district": "Adams 12 Five Star Schools",
-   "leaid": "0806900",
-   "zip": "80229",
-   "phone": "(303)991-0130",
-   "enrollment": 190,
-   "level": "high"
-  },
-  {
-   "slug": "new-legacy-charter-school",
-   "name": "New Legacy Charter School",
-   "nces": "080002006661",
-   "state": "CO",
-   "city": "Aurora",
-   "district": "State Charter School Institute",
-   "leaid": "0800020",
-   "zip": "80010",
-   "phone": "(303)340-7880",
-   "enrollment": 96,
-   "level": "high"
-  },
-  {
-   "slug": "new-meridian-high-school",
-   "name": "New Meridian High School",
-   "nces": "080537001374",
-   "state": "CO",
-   "city": "Longmont",
-   "district": "St. Vrain Valley School District No. Re1J",
-   "leaid": "0805370",
-   "zip": "80501",
-   "phone": "(720)494-3961",
-   "enrollment": 95,
-   "level": "high"
-  },
-  {
-   "slug": "new-vista-high-school",
-   "name": "New Vista High School",
-   "nces": "080249000465",
-   "state": "CO",
-   "city": "Boulder",
-   "district": "Boulder Valley School District No. Re2",
-   "leaid": "0802490",
-   "zip": "80302",
-   "phone": "(720)561-8700",
-   "enrollment": 327,
-   "level": "high"
-  },
-  {
-   "slug": "newton-middle-school",
-   "name": "Newton Middle School",
-   "nces": "080531000885",
-   "state": "CO",
-   "city": "Centennial",
-   "district": "Littleton School District No. 6 in the county of Arapahoe",
-   "leaid": "0805310",
-   "zip": "80122",
-   "phone": "(303)347-7900",
-   "enrollment": 781,
-   "level": "middle"
-  },
-  {
-   "slug": "nikola-tesla-education-opportunity-center",
-   "name": "Nikola Tesla Education Opportunity Center",
-   "nces": "080306000232",
-   "state": "CO",
-   "city": "Colorado Springs",
-   "district": "Colorado Springs School District No. 11 in the county of E",
-   "leaid": "0803060",
-   "zip": "80909",
-   "phone": "(719)328-3100",
-   "enrollment": 291,
-   "level": "high"
-  },
-  {
-   "slug": "niwot-high-school",
-   "name": "Niwot High School",
-   "nces": "080537000918",
-   "state": "CO",
-   "city": "Niwot",
-   "district": "St. Vrain Valley School District No. Re1J",
-   "leaid": "0805370",
-   "zip": "80503",
-   "phone": "(303)652-2550",
-   "enrollment": 1509,
-   "level": "high"
-  },
-  {
-   "slug": "north-arvada-middle-school",
-   "name": "North Arvada Middle School",
-   "nces": "080480000760",
-   "state": "CO",
-   "city": "Arvada",
-   "district": "Jefferson County School District No. R-1",
-   "leaid": "0804800",
-   "zip": "80003",
-   "phone": "(303)982-0528",
-   "enrollment": 464,
-   "level": "middle"
-  },
-  {
-   "slug": "north-fork-high-school",
-   "name": "North Fork High School",
-   "nces": "080333000300",
-   "state": "CO",
-   "city": "Hotchkiss",
-   "district": "Delta County Joint District No. 50",
-   "leaid": "0803330",
-   "zip": "81419",
-   "phone": "(970)872-3882",
-   "enrollment": 265,
-   "level": "high"
-  },
-  {
-   "slug": "north-high-school-co",
-   "name": "North High School",
-   "nces": "080336000389",
-   "state": "CO",
-   "city": "Denver",
-   "district": "School District No. 1 in the county of Denver and State of C",
-   "leaid": "0803360",
-   "zip": "80211",
-   "phone": "(720)423-2700",
-   "enrollment": 1653,
-   "level": "high"
-  },
-  {
-   "slug": "north-high-school-engagement-center",
+   "slug": "n-high-engagement-ctr",
    "name": "North High School Engagement Center",
    "nces": "080336006569",
    "state": "CO",
@@ -6088,20 +5958,7 @@
    "level": "high"
   },
   {
-   "slug": "north-middle-school-co",
-   "name": "North Middle School",
-   "nces": "080306000256",
-   "state": "CO",
-   "city": "Colorado Springs",
-   "district": "Colorado Springs School District No. 11 in the county of E",
-   "leaid": "0803060",
-   "zip": "80903",
-   "phone": "(719)328-2400",
-   "enrollment": 636,
-   "level": "middle"
-  },
-  {
-   "slug": "north-middle-school-health-sciences-and-technology-campus",
+   "slug": "n-middle-health-sci-technology",
    "name": "North Middle School Health Sciences and Technology Campus",
    "nces": "080234000074",
    "state": "CO",
@@ -6114,20 +5971,7 @@
    "level": "middle"
   },
   {
-   "slug": "north-valley-middle-school",
-   "name": "North Valley Middle School",
-   "nces": "080420000577",
-   "state": "CO",
-   "city": "Gilcrest",
-   "district": "Weld County Reorganized School District No. Re-1",
-   "leaid": "0804200",
-   "zip": "80623",
-   "phone": "(970)350-4201",
-   "enrollment": 248,
-   "level": "middle"
-  },
-  {
-   "slug": "north-valley-school-for-young-adults",
+   "slug": "n-valley-young-adults",
    "name": "North Valley School for Young Adults",
    "nces": "080555006433",
    "state": "CO",
@@ -6140,7 +5984,7 @@
    "level": "high"
   },
   {
-   "slug": "northeast-early-college",
+   "slug": "ne-early-college",
    "name": "Northeast Early College",
    "nces": "080336006527",
    "state": "CO",
@@ -6153,7 +5997,215 @@
    "level": "high"
   },
   {
-   "slug": "northfield-high-school",
+   "slug": "nederland-middle-shs",
+   "name": "Nederland Middle-Senior High School",
+   "nces": "080249000131",
+   "state": "CO",
+   "city": "Nederland",
+   "district": "Boulder Valley School District No. Re2",
+   "leaid": "0802490",
+   "zip": "80466",
+   "phone": "(720)561-4900",
+   "enrollment": 235,
+   "level": "high"
+  },
+  {
+   "slug": "nevin-platt-ms",
+   "name": "Nevin Platt Middle School",
+   "nces": "080249000132",
+   "state": "CO",
+   "city": "Boulder",
+   "district": "Boulder Valley School District No. Re2",
+   "leaid": "0802490",
+   "zip": "80303",
+   "phone": "(720)561-5536",
+   "enrollment": 483,
+   "level": "middle"
+  },
+  {
+   "slug": "new-america-aurora",
+   "name": "New America School - Aurora",
+   "nces": "080002001882",
+   "state": "CO",
+   "city": "Denver",
+   "district": "State Charter School Institute",
+   "leaid": "0800020",
+   "zip": "80230",
+   "phone": "(303)320-9854",
+   "enrollment": 82,
+   "level": "high"
+  },
+  {
+   "slug": "new-america-co",
+   "name": "New America School",
+   "nces": "080480002014",
+   "state": "CO",
+   "city": "Lakewood",
+   "district": "Jefferson County School District No. R-1",
+   "leaid": "0804800",
+   "zip": "80226",
+   "phone": "(303)894-3171",
+   "enrollment": 74,
+   "level": "high"
+  },
+  {
+   "slug": "new-america-thornton",
+   "name": "New America School - Thornton",
+   "nces": "080690006480",
+   "state": "CO",
+   "city": "Thornton",
+   "district": "Adams 12 Five Star Schools",
+   "leaid": "0806900",
+   "zip": "80229",
+   "phone": "(303)991-0130",
+   "enrollment": 190,
+   "level": "high"
+  },
+  {
+   "slug": "new-legacy-ch",
+   "name": "New Legacy Charter School",
+   "nces": "080002006661",
+   "state": "CO",
+   "city": "Aurora",
+   "district": "State Charter School Institute",
+   "leaid": "0800020",
+   "zip": "80010",
+   "phone": "(303)340-7880",
+   "enrollment": 96,
+   "level": "high"
+  },
+  {
+   "slug": "new-meridian-hs",
+   "name": "New Meridian High School",
+   "nces": "080537001374",
+   "state": "CO",
+   "city": "Longmont",
+   "district": "St. Vrain Valley School District No. Re1J",
+   "leaid": "0805370",
+   "zip": "80501",
+   "phone": "(720)494-3961",
+   "enrollment": 95,
+   "level": "high"
+  },
+  {
+   "slug": "new-vista-hs",
+   "name": "New Vista High School",
+   "nces": "080249000465",
+   "state": "CO",
+   "city": "Boulder",
+   "district": "Boulder Valley School District No. Re2",
+   "leaid": "0802490",
+   "zip": "80302",
+   "phone": "(720)561-8700",
+   "enrollment": 327,
+   "level": "high"
+  },
+  {
+   "slug": "newton-ms",
+   "name": "Newton Middle School",
+   "nces": "080531000885",
+   "state": "CO",
+   "city": "Centennial",
+   "district": "Littleton School District No. 6 in the county of Arapahoe",
+   "leaid": "0805310",
+   "zip": "80122",
+   "phone": "(303)347-7900",
+   "enrollment": 781,
+   "level": "middle"
+  },
+  {
+   "slug": "nikola-tesla-education-opportunity-ctr",
+   "name": "Nikola Tesla Education Opportunity Center",
+   "nces": "080306000232",
+   "state": "CO",
+   "city": "Colorado Springs",
+   "district": "Colorado Springs School District No. 11 in the county of E",
+   "leaid": "0803060",
+   "zip": "80909",
+   "phone": "(719)328-3100",
+   "enrollment": 291,
+   "level": "high"
+  },
+  {
+   "slug": "niwot-hs",
+   "name": "Niwot High School",
+   "nces": "080537000918",
+   "state": "CO",
+   "city": "Niwot",
+   "district": "St. Vrain Valley School District No. Re1J",
+   "leaid": "0805370",
+   "zip": "80503",
+   "phone": "(303)652-2550",
+   "enrollment": 1509,
+   "level": "high"
+  },
+  {
+   "slug": "north-arvada-ms",
+   "name": "North Arvada Middle School",
+   "nces": "080480000760",
+   "state": "CO",
+   "city": "Arvada",
+   "district": "Jefferson County School District No. R-1",
+   "leaid": "0804800",
+   "zip": "80003",
+   "phone": "(303)982-0528",
+   "enrollment": 464,
+   "level": "middle"
+  },
+  {
+   "slug": "north-fork-hs",
+   "name": "North Fork High School",
+   "nces": "080333000300",
+   "state": "CO",
+   "city": "Hotchkiss",
+   "district": "Delta County Joint District No. 50",
+   "leaid": "0803330",
+   "zip": "81419",
+   "phone": "(970)872-3882",
+   "enrollment": 265,
+   "level": "high"
+  },
+  {
+   "slug": "north-hs-co",
+   "name": "North High School",
+   "nces": "080336000389",
+   "state": "CO",
+   "city": "Denver",
+   "district": "School District No. 1 in the county of Denver and State of C",
+   "leaid": "0803360",
+   "zip": "80211",
+   "phone": "(720)423-2700",
+   "enrollment": 1653,
+   "level": "high"
+  },
+  {
+   "slug": "north-ms-co",
+   "name": "North Middle School",
+   "nces": "080306000256",
+   "state": "CO",
+   "city": "Colorado Springs",
+   "district": "Colorado Springs School District No. 11 in the county of E",
+   "leaid": "0803060",
+   "zip": "80903",
+   "phone": "(719)328-2400",
+   "enrollment": 636,
+   "level": "middle"
+  },
+  {
+   "slug": "north-valley-ms",
+   "name": "North Valley Middle School",
+   "nces": "080420000577",
+   "state": "CO",
+   "city": "Gilcrest",
+   "district": "Weld County Reorganized School District No. Re-1",
+   "leaid": "0804200",
+   "zip": "80623",
+   "phone": "(970)350-4201",
+   "enrollment": 248,
+   "level": "middle"
+  },
+  {
+   "slug": "northfield-hs",
    "name": "Northfield High School",
    "nces": "080336006660",
    "state": "CO",
@@ -6166,7 +6218,7 @@
    "level": "high"
   },
   {
-   "slug": "northglenn-high-school",
+   "slug": "northglenn-hs",
    "name": "Northglenn High School",
    "nces": "080690001188",
    "state": "CO",
@@ -6179,7 +6231,7 @@
    "level": "high"
   },
   {
-   "slug": "northglenn-middle-school",
+   "slug": "northglenn-ms",
    "name": "Northglenn Middle School",
    "nces": "080690001187",
    "state": "CO",
@@ -6192,7 +6244,7 @@
    "level": "middle"
   },
   {
-   "slug": "northridge-high-school-co",
+   "slug": "northridge-hs-co",
    "name": "Northridge High School",
    "nces": "080441001788",
    "state": "CO",
@@ -6205,7 +6257,7 @@
    "level": "high"
   },
   {
-   "slug": "nucla-high-school",
+   "slug": "nucla-hs",
    "name": "Nucla High School",
    "nces": "080585001007",
    "state": "CO",
@@ -6218,7 +6270,7 @@
    "level": "high"
   },
   {
-   "slug": "nucla-middle-school",
+   "slug": "nucla-ms",
    "name": "Nucla Middle School",
    "nces": "080585006727",
    "state": "CO",
@@ -6231,7 +6283,7 @@
    "level": "middle"
   },
   {
-   "slug": "oberon-middle-school",
+   "slug": "oberon-ms",
    "name": "Oberon Middle School",
    "nces": "080480001283",
    "state": "CO",
@@ -6244,7 +6296,7 @@
    "level": "middle"
   },
   {
-   "slug": "odyssey-early-college-and-career-options",
+   "slug": "odyssey-early-college-career-options",
    "name": "Odyssey Early College and Career Options",
    "nces": "080306006580",
    "state": "CO",
@@ -6257,7 +6309,7 @@
    "level": "high"
   },
   {
-   "slug": "olathe-middle-high-school",
+   "slug": "olathe-mhs",
    "name": "Olathe Middle/High School",
    "nces": "080579000998",
    "state": "CO",
@@ -6270,7 +6322,7 @@
    "level": "high"
   },
   {
-   "slug": "orchard-mesa-middle-school",
+   "slug": "orchard-mesa-ms",
    "name": "Orchard Mesa Middle School",
    "nces": "080435000619",
    "state": "CO",
@@ -6283,7 +6335,7 @@
    "level": "middle"
   },
   {
-   "slug": "ortega-middle-school",
+   "slug": "ortega-ms",
    "name": "Ortega Middle School",
    "nces": "080207000026",
    "state": "CO",
@@ -6309,7 +6361,7 @@
    "level": "middle"
   },
   {
-   "slug": "otho-e-stuart-middle-school",
+   "slug": "otho-e-stuart-ms",
    "name": "Otho E Stuart Middle School",
    "nces": "080258006420",
    "state": "CO",
@@ -6322,7 +6374,7 @@
    "level": "middle"
   },
   {
-   "slug": "otis-junior-senior-high-school",
+   "slug": "otis-junior-shs",
    "name": "Otis Junior-Senior High School",
    "nces": "080594001017",
    "state": "CO",
@@ -6335,7 +6387,7 @@
    "level": "high"
   },
   {
-   "slug": "ouray-middle-school",
+   "slug": "ouray-ms",
    "name": "Ouray Middle School",
    "nces": "080597001662",
    "state": "CO",
@@ -6348,7 +6400,7 @@
    "level": "middle"
   },
   {
-   "slug": "ouray-senior-high-school",
+   "slug": "ouray-shs",
    "name": "Ouray Senior High School",
    "nces": "080597001019",
    "state": "CO",
@@ -6361,7 +6413,7 @@
    "level": "high"
   },
   {
-   "slug": "overland-high-school",
+   "slug": "overland-hs",
    "name": "Overland High School",
    "nces": "080291001272",
    "state": "CO",
@@ -6374,7 +6426,7 @@
    "level": "high"
   },
   {
-   "slug": "overland-trail-middle-school",
+   "slug": "overland-trail-ms-co",
    "name": "Overland Trail Middle School",
    "nces": "080258001377",
    "state": "CO",
@@ -6387,7 +6439,7 @@
    "level": "middle"
   },
   {
-   "slug": "pagosa-springs-high-school",
+   "slug": "pagosa-springs-hs",
    "name": "Pagosa Springs High School",
    "nces": "080219000039",
    "state": "CO",
@@ -6400,7 +6452,7 @@
    "level": "high"
   },
   {
-   "slug": "pagosa-springs-middle-school",
+   "slug": "pagosa-springs-ms",
    "name": "Pagosa Springs Middle School",
    "nces": "080219000040",
    "state": "CO",
@@ -6413,7 +6465,7 @@
    "level": "middle"
   },
   {
-   "slug": "palisade-high-school",
+   "slug": "palisade-hs",
    "name": "Palisade High School",
    "nces": "080435000620",
    "state": "CO",
@@ -6426,7 +6478,7 @@
    "level": "high"
   },
   {
-   "slug": "palmer-high-school-co",
+   "slug": "palmer-hs-co",
    "name": "Palmer High School",
    "nces": "080306000257",
    "state": "CO",
@@ -6439,7 +6491,7 @@
    "level": "high"
   },
   {
-   "slug": "palmer-ridge-high-school",
+   "slug": "palmer-ridge-hs",
    "name": "Palmer Ridge High School",
    "nces": "080582006369",
    "state": "CO",
@@ -6452,7 +6504,7 @@
    "level": "high"
   },
   {
-   "slug": "panorama-middle-school-co",
+   "slug": "panorama-ms-co",
    "name": "Panorama Middle School",
    "nces": "080453000669",
    "state": "CO",
@@ -6465,7 +6517,7 @@
    "level": "middle"
   },
   {
-   "slug": "paragon-learning-center",
+   "slug": "paragon-learning-ctr",
    "name": "Paragon Learning Center",
    "nces": "080612006713",
    "state": "CO",
@@ -6478,7 +6530,7 @@
    "level": "high"
   },
   {
-   "slug": "pathways-future-center",
+   "slug": "pathways-future-ctr",
    "name": "Pathways Future Center",
    "nces": "080690006550",
    "state": "CO",
@@ -6491,7 +6543,7 @@
    "level": "high"
   },
   {
-   "slug": "patriot-high-school",
+   "slug": "patriot-hs",
    "name": "Patriot High School",
    "nces": "080387006403",
    "state": "CO",
@@ -6504,7 +6556,7 @@
    "level": "high"
   },
   {
-   "slug": "peetz-junior-senior-high-school",
+   "slug": "peetz-junior-shs",
    "name": "Peetz Junior-Senior High School",
    "nces": "080603001023",
    "state": "CO",
@@ -6517,7 +6569,7 @@
    "level": "high"
   },
   {
-   "slug": "performing-arts-school-on-broadway",
+   "slug": "performing-arts-on-broadway",
    "name": "Performing Arts School on Broadway",
    "nces": "080555006862",
    "state": "CO",
@@ -6530,7 +6582,7 @@
    "level": "high"
   },
   {
-   "slug": "peyton-junior-high-school",
+   "slug": "peyton-jhs",
    "name": "Peyton Junior High School",
    "nces": "080606001399",
    "state": "CO",
@@ -6543,7 +6595,7 @@
    "level": "middle"
   },
   {
-   "slug": "peyton-senior-high-school",
+   "slug": "peyton-shs",
    "name": "Peyton Senior High School",
    "nces": "080606001025",
    "state": "CO",
@@ -6569,7 +6621,7 @@
    "level": "high"
   },
   {
-   "slug": "pikes-peak-online-school",
+   "slug": "pikes-peak-online",
    "name": "Pikes Peak Online School",
    "nces": "080028206664",
    "state": "CO",
@@ -6582,7 +6634,7 @@
    "level": "high"
   },
   {
-   "slug": "pine-creek-high-school",
+   "slug": "pine-creek-hs",
    "name": "Pine Creek High School",
    "nces": "080192001645",
    "state": "CO",
@@ -6595,7 +6647,7 @@
    "level": "high"
   },
   {
-   "slug": "plainview-junior-senior-high-school",
+   "slug": "plainview-jr-shs",
    "name": "Plainview Junior-Senior High School",
    "nces": "080693001199",
    "state": "CO",
@@ -6608,7 +6660,7 @@
    "level": "high"
   },
   {
-   "slug": "plateau-valley-high-school",
+   "slug": "plateau-valley-hs",
    "name": "Plateau Valley High School",
    "nces": "080303000220",
    "state": "CO",
@@ -6621,7 +6673,7 @@
    "level": "high"
   },
   {
-   "slug": "plateau-valley-junior-high-school",
+   "slug": "plateau-valley-jhs",
    "name": "Plateau Valley Junior High School",
    "nces": "080303006288",
    "state": "CO",
@@ -6634,7 +6686,7 @@
    "level": "middle"
   },
   {
-   "slug": "platte-canyon-high-school",
+   "slug": "platte-canyon-hs",
    "name": "Platte Canyon High School",
    "nces": "080237000087",
    "state": "CO",
@@ -6647,7 +6699,7 @@
    "level": "high"
   },
   {
-   "slug": "platte-valley-high-school",
+   "slug": "platte-valley-hs",
    "name": "Platte Valley High School",
    "nces": "080495000821",
    "state": "CO",
@@ -6660,7 +6712,7 @@
    "level": "high"
   },
   {
-   "slug": "platte-valley-middle-school",
+   "slug": "platte-valley-ms",
    "name": "Platte Valley Middle School",
    "nces": "080495001697",
    "state": "CO",
@@ -6673,7 +6725,7 @@
    "level": "middle"
   },
   {
-   "slug": "platte-valley-youth-services-center-greeley-co-6355",
+   "slug": "platte-valley-youth-services-ctr-greeley-co-6355",
    "name": "Platte Valley Youth Services Center",
    "nces": "080441006355",
    "state": "CO",
@@ -6686,7 +6738,7 @@
    "level": "high"
   },
   {
-   "slug": "platte-valley-youth-services-center-greeley-co-6704",
+   "slug": "platte-valley-youth-services-ctr-greeley-co-6704",
    "name": "Platte Valley Youth Services Center",
    "nces": "080028606704",
    "state": "CO",
@@ -6699,7 +6751,7 @@
    "level": "high"
   },
   {
-   "slug": "pleasant-view-middle-school-co",
+   "slug": "pleasant-view-ms-co",
    "name": "Pleasant View Middle School",
    "nces": "080615001078",
    "state": "CO",
@@ -6712,7 +6764,7 @@
    "level": "middle"
   },
   {
-   "slug": "pomona-junior-senior-high-school",
+   "slug": "pomona-jr-shs",
    "name": "Pomona Junior/Senior High School",
    "nces": "080480000775",
    "state": "CO",
@@ -6725,7 +6777,7 @@
    "level": "high"
   },
   {
-   "slug": "ponderosa-high-school-co",
+   "slug": "ponderosa-hs-co",
    "name": "Ponderosa High School",
    "nces": "080345001341",
    "state": "CO",
@@ -6738,7 +6790,7 @@
    "level": "high"
   },
   {
-   "slug": "poudre-community-academy",
+   "slug": "poudre-comm-acad",
    "name": "Poudre Community Academy",
    "nces": "080399001938",
    "state": "CO",
@@ -6751,7 +6803,7 @@
    "level": "high"
   },
   {
-   "slug": "poudre-high-school",
+   "slug": "poudre-hs",
    "name": "Poudre High School",
    "nces": "080399000541",
    "state": "CO",
@@ -6777,7 +6829,7 @@
    "level": "high"
   },
   {
-   "slug": "prairie-creek-high-school",
+   "slug": "prairie-creek-hs",
    "name": "Prairie Creek High School",
    "nces": "080675001669",
    "state": "CO",
@@ -6790,7 +6842,7 @@
    "level": "high"
   },
   {
-   "slug": "prairie-heights-middle-school-co",
+   "slug": "prairie-heights-ms-co",
    "name": "Prairie Heights Middle School",
    "nces": "080441000645",
    "state": "CO",
@@ -6803,7 +6855,7 @@
    "level": "middle"
   },
   {
-   "slug": "prairie-junior-senior-high-school",
+   "slug": "prairie-jr-shs",
    "name": "Prairie Junior-Senior High School",
    "nces": "080672001158",
    "state": "CO",
@@ -6816,7 +6868,7 @@
    "level": "high"
   },
   {
-   "slug": "prairie-middle-school",
+   "slug": "prairie-ms",
    "name": "Prairie Middle School",
    "nces": "080291000201",
    "state": "CO",
@@ -6829,7 +6881,7 @@
    "level": "middle"
   },
   {
-   "slug": "prairie-view-high-school",
+   "slug": "prairie-view-hs-co",
    "name": "Prairie View High School",
    "nces": "080258002003",
    "state": "CO",
@@ -6842,7 +6894,7 @@
    "level": "high"
   },
   {
-   "slug": "prairie-view-middle-school-co",
+   "slug": "prairie-view-ms-co",
    "name": "Prairie View Middle School",
    "nces": "080258006362",
    "state": "CO",
@@ -6868,7 +6920,7 @@
    "level": "high"
   },
   {
-   "slug": "preston-middle-school",
+   "slug": "preston-ms",
    "name": "Preston Middle School",
    "nces": "080399001091",
    "state": "CO",
@@ -6881,7 +6933,7 @@
    "level": "middle"
   },
   {
-   "slug": "primero-junior-senior-high-school",
+   "slug": "primero-jr-shs",
    "name": "Primero Junior-Senior High School",
    "nces": "080726001255",
    "state": "CO",
@@ -6894,7 +6946,7 @@
    "level": "high"
   },
   {
-   "slug": "pritchett-high-school",
+   "slug": "pritchett-hs",
    "name": "Pritchett High School",
    "nces": "080609001027",
    "state": "CO",
@@ -6907,7 +6959,7 @@
    "level": "high"
   },
   {
-   "slug": "pritchett-middle-school",
+   "slug": "pritchett-ms",
    "name": "Pritchett Middle School",
    "nces": "080609001952",
    "state": "CO",
@@ -6933,7 +6985,7 @@
    "level": "middle"
   },
   {
-   "slug": "pueblo-academy-of-arts",
+   "slug": "pueblo-acad-arts",
    "name": "Pueblo Academy of Arts",
    "nces": "080612001055",
    "state": "CO",
@@ -6946,7 +6998,7 @@
    "level": "middle"
   },
   {
-   "slug": "pueblo-county-high-school",
+   "slug": "pueblo-county-hs",
    "name": "Pueblo County High School",
    "nces": "080615001079",
    "state": "CO",
@@ -6959,7 +7011,7 @@
    "level": "high"
   },
   {
-   "slug": "pueblo-west-high-school",
+   "slug": "pueblo-west-hs",
    "name": "Pueblo West High School",
    "nces": "080615001613",
    "state": "CO",
@@ -6985,7 +7037,7 @@
    "level": "high"
   },
   {
-   "slug": "ralston-valley-senior-high-school",
+   "slug": "ralston-valley-shs",
    "name": "Ralston Valley Senior High School",
    "nces": "080480001797",
    "state": "CO",
@@ -6998,7 +7050,7 @@
    "level": "high"
   },
   {
-   "slug": "rampart-high-school",
+   "slug": "rampart-hs",
    "name": "Rampart High School",
    "nces": "080192001321",
    "state": "CO",
@@ -7011,7 +7063,7 @@
    "level": "high"
   },
   {
-   "slug": "ranch-view-middle-school",
+   "slug": "ranch-view-ms",
    "name": "Ranch View Middle School",
    "nces": "080345001528",
    "state": "CO",
@@ -7024,7 +7076,7 @@
    "level": "middle"
   },
   {
-   "slug": "rangely-junior-senior-high-school",
+   "slug": "rangely-jr-shs",
    "name": "Rangely Junior/Senior High School",
    "nces": "080618001088",
    "state": "CO",
@@ -7037,7 +7089,7 @@
    "level": "high"
   },
   {
-   "slug": "rangeview-high-school",
+   "slug": "rangeview-hs",
    "name": "Rangeview High School",
    "nces": "080234001389",
    "state": "CO",
@@ -7050,7 +7102,7 @@
    "level": "high"
   },
   {
-   "slug": "red-canyon-high-school",
+   "slug": "red-canyon-hs",
    "name": "Red Canyon High School",
    "nces": "080354001756",
    "state": "CO",
@@ -7063,7 +7115,7 @@
    "level": "high"
   },
   {
-   "slug": "redlands-middle-school",
+   "slug": "redlands-ms",
    "name": "Redlands Middle School",
    "nces": "080435000205",
    "state": "CO",
@@ -7076,7 +7128,7 @@
    "level": "middle"
   },
   {
-   "slug": "renaissance-secondary-school",
+   "slug": "renaissance-secondary",
    "name": "Renaissance Secondary School",
    "nces": "080345006714",
    "state": "CO",
@@ -7102,7 +7154,7 @@
    "level": "high"
   },
   {
-   "slug": "revere-junior-senior-high-school",
+   "slug": "revere-jr-shs",
    "name": "Revere Junior-Senior High School",
    "nces": "080600001021",
    "state": "CO",
@@ -7115,7 +7167,7 @@
    "level": "high"
   },
   {
-   "slug": "ridgway-high-school",
+   "slug": "ridgway-hs",
    "name": "Ridgway High School",
    "nces": "080621001090",
    "state": "CO",
@@ -7128,7 +7180,7 @@
    "level": "high"
   },
   {
-   "slug": "ridgway-middle-school",
+   "slug": "ridgway-ms",
    "name": "Ridgway Middle School",
    "nces": "080621006166",
    "state": "CO",
@@ -7141,7 +7193,7 @@
    "level": "middle"
   },
   {
-   "slug": "rifle-high-school",
+   "slug": "rifle-hs",
    "name": "Rifle High School",
    "nces": "080624001097",
    "state": "CO",
@@ -7154,7 +7206,7 @@
    "level": "high"
   },
   {
-   "slug": "rifle-middle-school",
+   "slug": "rifle-ms",
    "name": "Rifle Middle School",
    "nces": "080624001096",
    "state": "CO",
@@ -7167,7 +7219,7 @@
    "level": "middle"
   },
   {
-   "slug": "riseup-community-school",
+   "slug": "riseup-community",
    "name": "RiseUp Community School",
    "nces": "080336006647",
    "state": "CO",
@@ -7180,7 +7232,7 @@
    "level": "high"
   },
   {
-   "slug": "risley-international-academy-of-innovation",
+   "slug": "risley-intl-acad-innovation",
    "name": "Risley International Academy of Innovation",
    "nces": "080612001051",
    "state": "CO",
@@ -7193,7 +7245,7 @@
    "level": "middle"
   },
   {
-   "slug": "riverdale-ridge-high-school",
+   "slug": "riverdale-ridge-hs",
    "name": "Riverdale Ridge High School",
    "nces": "080258006738",
    "state": "CO",
@@ -7219,7 +7271,7 @@
    "level": "middle"
   },
   {
-   "slug": "roaring-fork-high-school",
+   "slug": "roaring-fork-hs",
    "name": "Roaring Fork High School",
    "nces": "080426000590",
    "state": "CO",
@@ -7232,7 +7284,7 @@
    "level": "high"
   },
   {
-   "slug": "robert-f-smith-steam-academy",
+   "slug": "robert-smith-steam-acad",
    "name": "Robert F. Smith STEAM Academy",
    "nces": "080336006821",
    "state": "CO",
@@ -7245,7 +7297,7 @@
    "level": "high"
   },
   {
-   "slug": "rock-canyon-high-school",
+   "slug": "rock-canyon-hs",
    "name": "Rock Canyon High School",
    "nces": "080345001961",
    "state": "CO",
@@ -7258,7 +7310,7 @@
    "level": "high"
   },
   {
-   "slug": "rocky-ford-junior-senior-high-school",
+   "slug": "rocky-ford-jr-shs",
    "name": "Rocky Ford Junior/Senior High School",
    "nces": "080627001103",
    "state": "CO",
@@ -7271,7 +7323,7 @@
    "level": "high"
   },
   {
-   "slug": "rocky-heights-middle-school",
+   "slug": "rocky-heights-ms",
    "name": "Rocky Heights Middle School",
    "nces": "080345001962",
    "state": "CO",
@@ -7284,7 +7336,7 @@
    "level": "middle"
   },
   {
-   "slug": "rocky-mountain-high-school-co",
+   "slug": "rocky-mountain-hs-co",
    "name": "Rocky Mountain High School",
    "nces": "080399000545",
    "state": "CO",
@@ -7388,7 +7440,7 @@
    "level": "middle"
   },
   {
-   "slug": "rocky-mountain-youth-services-center",
+   "slug": "rocky-mountain-youth-services-ctr",
    "name": "Rocky Mountain Youth Services Center",
    "nces": "080480006347",
    "state": "CO",
@@ -7401,7 +7453,7 @@
    "level": "high"
   },
   {
-   "slug": "rocky-top-middle-school",
+   "slug": "rocky-top-ms",
    "name": "Rocky Top Middle School",
    "nces": "080690001726",
    "state": "CO",
@@ -7414,7 +7466,7 @@
    "level": "middle"
   },
   {
-   "slug": "rodger-quist-middle-school",
+   "slug": "rodger-quist-ms",
    "name": "Rodger Quist Middle School",
    "nces": "080258006753",
    "state": "CO",
@@ -7427,7 +7479,7 @@
    "level": "middle"
   },
   {
-   "slug": "roosevelt-high-school-co",
+   "slug": "roosevelt-hs-co",
    "name": "Roosevelt High School",
    "nces": "080483000810",
    "state": "CO",
@@ -7440,7 +7492,7 @@
    "level": "high"
   },
   {
-   "slug": "roosevelt-middle-school-co",
+   "slug": "roosevelt-ms-co",
    "name": "Roosevelt Middle School",
    "nces": "080483000809",
    "state": "CO",
@@ -7453,7 +7505,7 @@
    "level": "middle"
   },
   {
-   "slug": "russell-middle-school-co",
+   "slug": "russell-ms-co",
    "name": "Russell Middle School",
    "nces": "080306000263",
    "state": "CO",
@@ -7479,7 +7531,7 @@
    "level": "high"
   },
   {
-   "slug": "sabin-middle-school",
+   "slug": "sabin-ms",
    "name": "Sabin Middle School",
    "nces": "080306000234",
    "state": "CO",
@@ -7492,7 +7544,7 @@
    "level": "middle"
   },
   {
-   "slug": "sagewood-middle-school",
+   "slug": "sagewood-ms",
    "name": "Sagewood Middle School",
    "nces": "080345000443",
    "state": "CO",
@@ -7505,7 +7557,7 @@
    "level": "middle"
   },
   {
-   "slug": "salida-high-school",
+   "slug": "salida-hs",
    "name": "Salida High School",
    "nces": "080633001109",
    "state": "CO",
@@ -7518,7 +7570,7 @@
    "level": "high"
   },
   {
-   "slug": "salida-middle-school",
+   "slug": "salida-ms",
    "name": "Salida Middle School",
    "nces": "080633001107",
    "state": "CO",
@@ -7531,7 +7583,7 @@
    "level": "middle"
   },
   {
-   "slug": "san-juan-mountain-school",
+   "slug": "san-juan-mountain",
    "name": "San Juan Mountain School",
    "nces": "080219006806",
    "state": "CO",
@@ -7544,7 +7596,7 @@
    "level": "high"
   },
   {
-   "slug": "sand-creek-high-school-co",
+   "slug": "sand-creek-hs-co",
    "name": "Sand Creek High School",
    "nces": "080387001594",
    "state": "CO",
@@ -7557,7 +7609,7 @@
    "level": "high"
   },
   {
-   "slug": "sanford-junior-senior-high-school",
+   "slug": "sanford-jr-shs",
    "name": "Sanford Junior/Senior High School",
    "nces": "080639001114",
    "state": "CO",
@@ -7570,7 +7622,7 @@
    "level": "high"
   },
   {
-   "slug": "sangre-de-cristo-undivided-high-school",
+   "slug": "sangre-de-cristo-undivided-hs",
    "name": "Sangre de Cristo Undivided High School",
    "nces": "080642001116",
    "state": "CO",
@@ -7583,7 +7635,7 @@
    "level": "high"
   },
   {
-   "slug": "sargent-middle-school",
+   "slug": "sargent-ms",
    "name": "Sargent Middle School",
    "nces": "080645002015",
    "state": "CO",
@@ -7596,7 +7648,7 @@
    "level": "middle"
   },
   {
-   "slug": "sargent-senior-high-school",
+   "slug": "sargent-shs",
    "name": "Sargent Senior High School",
    "nces": "080645001118",
    "state": "CO",
@@ -7609,7 +7661,7 @@
    "level": "high"
   },
   {
-   "slug": "severance-high-school",
+   "slug": "severance-hs",
    "name": "Severance High School",
    "nces": "080735006783",
    "state": "CO",
@@ -7622,7 +7674,7 @@
    "level": "high"
   },
   {
-   "slug": "severance-middle-school",
+   "slug": "severance-ms",
    "name": "Severance Middle School",
    "nces": "080735006427",
    "state": "CO",
@@ -7635,7 +7687,7 @@
    "level": "middle"
   },
   {
-   "slug": "shadow-ridge-middle-school",
+   "slug": "shadow-ridge-ms-co",
    "name": "Shadow Ridge Middle School",
    "nces": "080690001186",
    "state": "CO",
@@ -7648,7 +7700,7 @@
    "level": "middle"
   },
   {
-   "slug": "shaw-heights-middle-school",
+   "slug": "shaw-heights-ms",
    "name": "Shaw Heights Middle School",
    "nces": "080723001244",
    "state": "CO",
@@ -7661,7 +7713,7 @@
    "level": "middle"
   },
   {
-   "slug": "sheridan-high-school-co",
+   "slug": "sheridan-hs-co",
    "name": "Sheridan High School",
    "nces": "080654001134",
    "state": "CO",
@@ -7674,7 +7726,7 @@
    "level": "high"
   },
   {
-   "slug": "sierra-high-school",
+   "slug": "sierra-hs",
    "name": "Sierra High School",
    "nces": "080453001382",
    "state": "CO",
@@ -7687,7 +7739,7 @@
    "level": "high"
   },
   {
-   "slug": "sierra-middle-school",
+   "slug": "sierra-ms",
    "name": "Sierra Middle School",
    "nces": "080345001582",
    "state": "CO",
@@ -7700,7 +7752,7 @@
    "level": "middle"
   },
   {
-   "slug": "silver-creek-high-school-co",
+   "slug": "silver-creek-hs-co",
    "name": "Silver Creek High School",
    "nces": "080537001814",
    "state": "CO",
@@ -7713,7 +7765,7 @@
    "level": "high"
   },
   {
-   "slug": "silver-hills-middle-school",
+   "slug": "silver-hills-ms",
    "name": "Silver Hills Middle School",
    "nces": "080690001179",
    "state": "CO",
@@ -7726,7 +7778,7 @@
    "level": "middle"
   },
   {
-   "slug": "silverton-high-school-co",
+   "slug": "silverton-hs-co",
    "name": "Silverton High School",
    "nces": "080657001137",
    "state": "CO",
@@ -7739,7 +7791,7 @@
    "level": "high"
   },
   {
-   "slug": "silverton-middle-school-co",
+   "slug": "silverton-ms-co",
    "name": "Silverton Middle School",
    "nces": "080657001985",
    "state": "CO",
@@ -7752,7 +7804,7 @@
    "level": "middle"
   },
   {
-   "slug": "simla-high-school",
+   "slug": "simla-hs",
    "name": "Simla High School",
    "nces": "080660001139",
    "state": "CO",
@@ -7765,7 +7817,7 @@
    "level": "high"
   },
   {
-   "slug": "simla-junior-high-school",
+   "slug": "simla-jhs",
    "name": "Simla Junior High School",
    "nces": "080660001140",
    "state": "CO",
@@ -7778,7 +7830,7 @@
    "level": "middle"
   },
   {
-   "slug": "skinner-middle-school",
+   "slug": "skinner-ms",
    "name": "Skinner Middle School",
    "nces": "080336000403",
    "state": "CO",
@@ -7791,7 +7843,7 @@
    "level": "middle"
   },
   {
-   "slug": "skoglund-middle-school",
+   "slug": "skoglund-ms",
    "name": "Skoglund Middle School",
    "nces": "080285000178",
    "state": "CO",
@@ -7804,7 +7856,7 @@
    "level": "middle"
   },
   {
-   "slug": "sky-view-middle-school-co",
+   "slug": "sky-view-ms-co",
    "name": "Sky View Middle School",
    "nces": "080615001714",
    "state": "CO",
@@ -7817,7 +7869,7 @@
    "level": "middle"
   },
   {
-   "slug": "sky-vista-middle-school",
+   "slug": "sky-vista-ms",
    "name": "Sky Vista Middle School",
    "nces": "080291001878",
    "state": "CO",
@@ -7830,7 +7882,7 @@
    "level": "middle"
   },
   {
-   "slug": "skyline-high-school-co",
+   "slug": "skyline-hs-co",
    "name": "Skyline High School",
    "nces": "080537001284",
    "state": "CO",
@@ -7843,7 +7895,7 @@
    "level": "high"
   },
   {
-   "slug": "skyview-middle-school-co",
+   "slug": "skyview-ms-co",
    "name": "Skyview Middle School",
    "nces": "080387001799",
    "state": "CO",
@@ -7856,7 +7908,7 @@
    "level": "middle"
   },
   {
-   "slug": "smoky-hill-high-school",
+   "slug": "smoky-hill-hs",
    "name": "Smoky Hill High School",
    "nces": "080291000203",
    "state": "CO",
@@ -7869,7 +7921,7 @@
    "level": "high"
   },
   {
-   "slug": "snowy-peaks-junior-senior-high-school",
+   "slug": "snowy-peaks-jr-shs",
    "name": "Snowy Peaks Junior/Senior High School",
    "nces": "080681006464",
    "state": "CO",
@@ -7895,7 +7947,7 @@
    "level": "high"
   },
   {
-   "slug": "soroco-high-school",
+   "slug": "soroco-hs",
    "name": "Soroco High School",
    "nces": "080591001014",
    "state": "CO",
@@ -7908,7 +7960,7 @@
    "level": "high"
   },
   {
-   "slug": "soroco-middle-school",
+   "slug": "soroco-ms",
    "name": "Soroco Middle School",
    "nces": "080591001013",
    "state": "CO",
@@ -7921,7 +7973,7 @@
    "level": "middle"
   },
   {
-   "slug": "south-high-school-denver-co",
+   "slug": "south-hs-denver-co",
    "name": "South High School",
    "nces": "080336000408",
    "state": "CO",
@@ -7934,7 +7986,7 @@
    "level": "high"
   },
   {
-   "slug": "south-high-school-pueblo-co",
+   "slug": "south-hs-pueblo-co",
    "name": "South High School",
    "nces": "080612001064",
    "state": "CO",
@@ -7947,7 +7999,7 @@
    "level": "high"
   },
   {
-   "slug": "south-park-high-school-co",
+   "slug": "south-park-hs-co",
    "name": "South Park High School",
    "nces": "080384000503",
    "state": "CO",
@@ -7960,7 +8012,7 @@
    "level": "high"
   },
   {
-   "slug": "south-park-middle-school",
+   "slug": "south-park-ms-co",
    "name": "South Park Middle School",
    "nces": "080384000622",
    "state": "CO",
@@ -7973,7 +8025,7 @@
    "level": "middle"
   },
   {
-   "slug": "south-valley-middle-school",
+   "slug": "south-valley-ms-co",
    "name": "South Valley Middle School",
    "nces": "080420000579",
    "state": "CO",
@@ -7986,7 +8038,7 @@
    "level": "middle"
   },
   {
-   "slug": "southern-hills-middle-school",
+   "slug": "southern-hills-ms",
    "name": "Southern Hills Middle School",
    "nces": "080249000134",
    "state": "CO",
@@ -7999,33 +8051,7 @@
    "level": "middle"
   },
   {
-   "slug": "southwest-colorado-eschool",
-   "name": "Southwest Colorado eSchool",
-   "nces": "089930006497",
-   "state": "CO",
-   "city": "Durango",
-   "district": "San Juan BOCES",
-   "leaid": "0899300",
-   "zip": "81301",
-   "phone": "(970)403-0946",
-   "enrollment": 48,
-   "level": "high"
-  },
-  {
-   "slug": "southwest-open-charter-school",
-   "name": "Southwest Open Charter School",
-   "nces": "080309001692",
-   "state": "CO",
-   "city": "Cortez",
-   "district": "Montezuma-Cortez School District No. Re-1",
-   "leaid": "0803090",
-   "zip": "81321",
-   "phone": "(970)565-1150",
-   "enrollment": 131,
-   "level": "high"
-  },
-  {
-   "slug": "spring-creek-youth-services-center",
+   "slug": "spring-creek-youth-services-ctr",
    "name": "Spring Creek Youth Services Center",
    "nces": "080028606659",
    "state": "CO",
@@ -8038,7 +8064,7 @@
    "level": "high"
   },
   {
-   "slug": "springfield-junior-senior-high-school-co",
+   "slug": "springfield-jr-shs-co",
    "name": "Springfield Junior/Senior High School",
    "nces": "080663001142",
    "state": "CO",
@@ -8051,7 +8077,7 @@
    "level": "high"
   },
   {
-   "slug": "springs-studio-for-academic-excellence",
+   "slug": "springs-studio-academic-excellence",
    "name": "Springs Studio for Academic Excellence",
    "nces": "080387006462",
    "state": "CO",
@@ -8064,7 +8090,7 @@
    "level": "high"
   },
   {
-   "slug": "sproul-junior-high-school",
+   "slug": "sproul-jhs",
    "name": "Sproul Junior High School",
    "nces": "080648001125",
    "state": "CO",
@@ -8077,7 +8103,7 @@
    "level": "middle"
   },
   {
-   "slug": "st-vrain-virtual-high-school",
+   "slug": "st-vrain-virtual-hs",
    "name": "St. Vrain Virtual High School",
    "nces": "080537006532",
    "state": "CO",
@@ -8090,7 +8116,7 @@
    "level": "high"
   },
   {
-   "slug": "standley-lake-high-school",
+   "slug": "standley-lake-hs",
    "name": "Standley Lake High School",
    "nces": "080480001487",
    "state": "CO",
@@ -8103,7 +8129,7 @@
    "level": "high"
   },
   {
-   "slug": "steamboat-springs-high-school",
+   "slug": "steamboat-springs-hs",
    "name": "Steamboat Springs High School",
    "nces": "080666001144",
    "state": "CO",
@@ -8116,7 +8142,7 @@
    "level": "high"
   },
   {
-   "slug": "steamboat-springs-middle-school",
+   "slug": "steamboat-springs-ms",
    "name": "Steamboat Springs Middle School",
    "nces": "080666001146",
    "state": "CO",
@@ -8129,7 +8155,7 @@
    "level": "middle"
   },
   {
-   "slug": "sterling-high-school-co",
+   "slug": "sterling-hs-co",
    "name": "Sterling High School",
    "nces": "080669001155",
    "state": "CO",
@@ -8142,7 +8168,7 @@
    "level": "high"
   },
   {
-   "slug": "sterling-middle-school-co",
+   "slug": "sterling-ms-co",
    "name": "Sterling Middle School",
    "nces": "080669001154",
    "state": "CO",
@@ -8155,7 +8181,7 @@
    "level": "middle"
   },
   {
-   "slug": "strasburg-high-school-co",
+   "slug": "strasburg-hs-co",
    "name": "Strasburg High School",
    "nces": "080675001161",
    "state": "CO",
@@ -8168,7 +8194,7 @@
    "level": "high"
   },
   {
-   "slug": "stratton-middle-school",
+   "slug": "stratton-ms",
    "name": "Stratton Middle School",
    "nces": "080678000138",
    "state": "CO",
@@ -8181,7 +8207,7 @@
    "level": "middle"
   },
   {
-   "slug": "stratton-senior-high-school",
+   "slug": "stratton-shs",
    "name": "Stratton Senior High School",
    "nces": "080678001163",
    "state": "CO",
@@ -8220,7 +8246,7 @@
    "level": "high"
   },
   {
-   "slug": "summit-high-school-co",
+   "slug": "summit-hs-co",
    "name": "Summit High School",
    "nces": "080681001164",
    "state": "CO",
@@ -8233,7 +8259,7 @@
    "level": "high"
   },
   {
-   "slug": "summit-middle-charter-school",
+   "slug": "summit-middle-ch",
    "name": "Summit Middle Charter School",
    "nces": "080249001517",
    "state": "CO",
@@ -8246,7 +8272,7 @@
    "level": "middle"
   },
   {
-   "slug": "summit-middle-school-co",
+   "slug": "summit-ms-co",
    "name": "Summit Middle School",
    "nces": "080681001400",
    "state": "CO",
@@ -8259,7 +8285,7 @@
    "level": "middle"
   },
   {
-   "slug": "summit-ridge-middle-school",
+   "slug": "summit-ridge-ms",
    "name": "Summit Ridge Middle School",
    "nces": "080480001054",
    "state": "CO",
@@ -8272,7 +8298,7 @@
    "level": "middle"
   },
   {
-   "slug": "sunset-middle-school-co",
+   "slug": "sunset-ms-co",
    "name": "Sunset Middle School",
    "nces": "080537000908",
    "state": "CO",
@@ -8285,7 +8311,33 @@
    "level": "middle"
   },
   {
-   "slug": "swallows-charter-academy-high-school",
+   "slug": "sw-colorado-eschool",
+   "name": "Southwest Colorado eSchool",
+   "nces": "089930006497",
+   "state": "CO",
+   "city": "Durango",
+   "district": "San Juan BOCES",
+   "leaid": "0899300",
+   "zip": "81301",
+   "phone": "(970)403-0946",
+   "enrollment": 48,
+   "level": "high"
+  },
+  {
+   "slug": "sw-open-ch",
+   "name": "Southwest Open Charter School",
+   "nces": "080309001692",
+   "state": "CO",
+   "city": "Cortez",
+   "district": "Montezuma-Cortez School District No. Re-1",
+   "leaid": "0803090",
+   "zip": "81321",
+   "phone": "(970)565-1150",
+   "enrollment": 131,
+   "level": "high"
+  },
+  {
+   "slug": "swallows-ch-acad-hs",
    "name": "Swallows Charter Academy High School",
    "nces": "080615006360",
    "state": "CO",
@@ -8298,7 +8350,7 @@
    "level": "high"
   },
   {
-   "slug": "swink-junior-senior-high-school",
+   "slug": "swink-junior-shs",
    "name": "Swink Junior-Senior High School",
    "nces": "080684001169",
    "state": "CO",
@@ -8324,7 +8376,7 @@
    "level": "high"
   },
   {
-   "slug": "telluride-high-school",
+   "slug": "telluride-hs",
    "name": "Telluride High School",
    "nces": "080687001171",
    "state": "CO",
@@ -8337,7 +8389,7 @@
    "level": "high"
   },
   {
-   "slug": "telluride-middle-school",
+   "slug": "telluride-ms",
    "name": "Telluride Middle School",
    "nces": "080687001304",
    "state": "CO",
@@ -8348,19 +8400,6 @@
    "phone": "(970)369-4719",
    "enrollment": 124,
    "level": "middle"
-  },
-  {
-   "slug": "the-academic-recovery-center-of-san-luis-valley",
-   "name": "The Academic Recovery Center of San Luis Valley",
-   "nces": "080285002008",
-   "state": "CO",
-   "city": "Center",
-   "district": "Center Consolidated School District No. 26 Jt. of the count",
-   "leaid": "0802850",
-   "zip": "81125",
-   "phone": "(719)754-2859",
-   "enrollment": 16,
-   "level": "high"
   },
   {
    "slug": "the-bijou-school",
@@ -8376,45 +8415,6 @@
    "level": "high"
   },
   {
-   "slug": "the-classical-academy-high-school",
-   "name": "The Classical Academy High School",
-   "nces": "080192001943",
-   "state": "CO",
-   "city": "Colorado Springs",
-   "district": "Academy School District No. 20 in the county of El Paso an",
-   "leaid": "0801920",
-   "zip": "80921",
-   "phone": "(719)484-0091",
-   "enrollment": 616,
-   "level": "high"
-  },
-  {
-   "slug": "the-classical-academy-middle-school",
-   "name": "The Classical Academy Middle School",
-   "nces": "080192001931",
-   "state": "CO",
-   "city": "Colorado Springs",
-   "district": "Academy School District No. 20 in the county of El Paso an",
-   "leaid": "0801920",
-   "zip": "80921",
-   "phone": "(719)484-0091",
-   "enrollment": 445,
-   "level": "middle"
-  },
-  {
-   "slug": "the-connect-charter-school",
-   "name": "The Connect Charter School",
-   "nces": "080615000632",
-   "state": "CO",
-   "city": "Pueblo",
-   "district": "Pueblo County School District 70",
-   "leaid": "0806150",
-   "zip": "81003",
-   "phone": "(719)542-0224",
-   "enrollment": 252,
-   "level": "middle"
-  },
-  {
    "slug": "the-stead-school",
    "name": "The STEAD School",
    "nces": "080258006832",
@@ -8428,33 +8428,7 @@
    "level": "high"
   },
   {
-   "slug": "the-vanguard-school-high",
-   "name": "The Vanguard School (High)",
-   "nces": "080453006370",
-   "state": "CO",
-   "city": "Colorado Springs",
-   "district": "Harrison School District No. 2 in the county of El Paso an",
-   "leaid": "0804530",
-   "zip": "80906",
-   "phone": "(719)471-1999",
-   "enrollment": 303,
-   "level": "high"
-  },
-  {
-   "slug": "the-vanguard-school-middle",
-   "name": "The Vanguard School (Middle)",
-   "nces": "080453006402",
-   "state": "CO",
-   "city": "Colorado Springs",
-   "district": "Harrison School District No. 2 in the county of El Paso an",
-   "leaid": "0804530",
-   "zip": "80906",
-   "phone": "(719)471-1999",
-   "enrollment": 243,
-   "level": "middle"
-  },
-  {
-   "slug": "thomas-jefferson-high-school-co",
+   "slug": "thomas-jefferson-hs-co",
    "name": "Thomas Jefferson High School",
    "nces": "080336000417",
    "state": "CO",
@@ -8467,7 +8441,7 @@
    "level": "high"
   },
   {
-   "slug": "thompson-valley-high-school",
+   "slug": "thompson-valley-hs",
    "name": "Thompson Valley High School",
    "nces": "080540000938",
    "state": "CO",
@@ -8480,7 +8454,7 @@
    "level": "high"
   },
   {
-   "slug": "thornton-high-school",
+   "slug": "thornton-hs",
    "name": "Thornton High School",
    "nces": "080690001192",
    "state": "CO",
@@ -8493,7 +8467,7 @@
    "level": "high"
   },
   {
-   "slug": "thornton-middle-school",
+   "slug": "thornton-ms",
    "name": "Thornton Middle School",
    "nces": "080690001183",
    "state": "CO",
@@ -8506,7 +8480,7 @@
    "level": "middle"
   },
   {
-   "slug": "thunder-ridge-middle-school-co",
+   "slug": "thunder-ridge-ms-co",
    "name": "Thunder Ridge Middle School",
    "nces": "080291000034",
    "state": "CO",
@@ -8519,7 +8493,7 @@
    "level": "middle"
   },
   {
-   "slug": "thunderridge-high-school",
+   "slug": "thunderridge-hs",
    "name": "Thunderridge High School",
    "nces": "080345001529",
    "state": "CO",
@@ -8532,7 +8506,7 @@
    "level": "high"
   },
   {
-   "slug": "tiger-trades-academy",
+   "slug": "tiger-trades-acad",
    "name": "Tiger Trades Academy",
    "nces": "080513006809",
    "state": "CO",
@@ -8545,7 +8519,7 @@
    "level": "high"
   },
   {
-   "slug": "timberview-middle-school",
+   "slug": "timberview-ms-co",
    "name": "Timberview Middle School",
    "nces": "080192001462",
    "state": "CO",
@@ -8558,7 +8532,7 @@
    "level": "middle"
   },
   {
-   "slug": "timnath-middle-high-school",
+   "slug": "timnath-mhs",
    "name": "Timnath Middle-High School",
    "nces": "080399006866",
    "state": "CO",
@@ -8571,7 +8545,7 @@
    "level": "high"
   },
   {
-   "slug": "trail-ridge-middle-school-co",
+   "slug": "trail-ridge-ms-co",
    "name": "Trail Ridge Middle School",
    "nces": "080537001891",
    "state": "CO",
@@ -8584,7 +8558,7 @@
    "level": "middle"
   },
   {
-   "slug": "trinidad-high-school",
+   "slug": "trinidad-hs",
    "name": "Trinidad High School",
    "nces": "080696001205",
    "state": "CO",
@@ -8597,7 +8571,7 @@
    "level": "high"
   },
   {
-   "slug": "trinidad-middle-school",
+   "slug": "trinidad-ms",
    "name": "Trinidad Middle School",
    "nces": "080696001204",
    "state": "CO",
@@ -8610,7 +8584,7 @@
    "level": "middle"
   },
   {
-   "slug": "turner-middle-school-co",
+   "slug": "turner-ms-co",
    "name": "Turner Middle School",
    "nces": "080540001354",
    "state": "CO",
@@ -8623,7 +8597,7 @@
    "level": "middle"
   },
   {
-   "slug": "union-colony-preparatory-school",
+   "slug": "union-colony-prep",
    "name": "Union Colony Preparatory School",
    "nces": "080441001615",
    "state": "CO",
@@ -8636,7 +8610,7 @@
    "level": "high"
   },
   {
-   "slug": "vail-ski-and-snowboard-academy-vssa",
+   "slug": "vail-ski-snowboard-acad-vssa",
    "name": "Vail Ski and Snowboard Academy (VSSA)",
    "nces": "080354006422",
    "state": "CO",
@@ -8649,7 +8623,7 @@
    "level": "high"
   },
   {
-   "slug": "valley-high-school-co",
+   "slug": "valley-hs-co",
    "name": "Valley High School",
    "nces": "080420000580",
    "state": "CO",
@@ -8660,6 +8634,32 @@
    "phone": "(970)350-4201",
    "enrollment": 483,
    "level": "high"
+  },
+  {
+   "slug": "vanguard-hs-co",
+   "name": "The Vanguard School (High)",
+   "nces": "080453006370",
+   "state": "CO",
+   "city": "Colorado Springs",
+   "district": "Harrison School District No. 2 in the county of El Paso an",
+   "leaid": "0804530",
+   "zip": "80906",
+   "phone": "(719)471-1999",
+   "enrollment": 303,
+   "level": "high"
+  },
+  {
+   "slug": "vanguard-ms",
+   "name": "The Vanguard School (Middle)",
+   "nces": "080453006402",
+   "state": "CO",
+   "city": "Colorado Springs",
+   "district": "Harrison School District No. 2 in the county of El Paso an",
+   "leaid": "0804530",
+   "zip": "80906",
+   "phone": "(719)471-1999",
+   "enrollment": 243,
+   "level": "middle"
   },
   {
    "slug": "vantage-point",
@@ -8675,7 +8675,7 @@
    "level": "high"
   },
   {
-   "slug": "venture-academy-of-leadership-and-entrepreneurship",
+   "slug": "venture-acad-leadership-entrepreneurship",
    "name": "Venture Academy of Leadership and Entrepreneurship",
    "nces": "080345006873",
    "state": "CO",
@@ -8688,7 +8688,7 @@
    "level": "high"
   },
   {
-   "slug": "victory-preparatory-academy-high-state-charter-school",
+   "slug": "victory-prep-acad-high-state-ch",
    "name": "Victory Preparatory Academy High State Charter School",
    "nces": "080002006585",
    "state": "CO",
@@ -8701,7 +8701,7 @@
    "level": "high"
   },
   {
-   "slug": "victory-preparatory-academy-middle-state-charter-school",
+   "slug": "victory-prep-acad-middle-state-ch",
    "name": "Victory Preparatory Academy Middle State Charter School",
    "nces": "080002006579",
    "state": "CO",
@@ -8714,7 +8714,7 @@
    "level": "middle"
   },
   {
-   "slug": "vikan-middle-school",
+   "slug": "vikan-ms",
    "name": "Vikan Middle School",
    "nces": "080258000152",
    "state": "CO",
@@ -8727,7 +8727,7 @@
    "level": "middle"
   },
   {
-   "slug": "vilas-undivided-high-school",
+   "slug": "vilas-undivided-hs",
    "name": "Vilas Undivided High School",
    "nces": "080699001207",
    "state": "CO",
@@ -8740,7 +8740,7 @@
    "level": "high"
   },
   {
-   "slug": "villa-bella-expeditionary-middle-school",
+   "slug": "villa-bella-expeditionary-ms",
    "name": "Villa Bella Expeditionary Middle School",
    "nces": "080615006856",
    "state": "CO",
@@ -8753,7 +8753,7 @@
    "level": "middle"
   },
   {
-   "slug": "village-high-school",
+   "slug": "village-hs",
    "name": "Village High School",
    "nces": "080192006434",
    "state": "CO",
@@ -8766,7 +8766,7 @@
    "level": "high"
   },
   {
-   "slug": "village-middle-school",
+   "slug": "village-ms",
    "name": "Village Middle School",
    "nces": "080192006478",
    "state": "CO",
@@ -8779,7 +8779,7 @@
    "level": "middle"
   },
   {
-   "slug": "vineland-middle-school",
+   "slug": "vineland-ms",
    "name": "Vineland Middle School",
    "nces": "080615001085",
    "state": "CO",
@@ -8805,7 +8805,7 @@
    "level": "high"
   },
   {
-   "slug": "vista-charter-school",
+   "slug": "vista-charter",
    "name": "Vista Charter School",
    "nces": "080579001852",
    "state": "CO",
@@ -8818,7 +8818,7 @@
    "level": "high"
   },
   {
-   "slug": "vista-peak-9-12-preparatory",
+   "slug": "vista-peak-9-12-prep",
    "name": "Vista Peak 9-12 Preparatory",
    "nces": "080234006451",
    "state": "CO",
@@ -8831,7 +8831,7 @@
    "level": "high"
   },
   {
-   "slug": "vista-ridge-high-school",
+   "slug": "vista-ridge-hs",
    "name": "Vista Ridge High School",
    "nces": "080387006408",
    "state": "CO",
@@ -8844,7 +8844,7 @@
    "level": "high"
   },
   {
-   "slug": "w-h-heaton-middle-school",
+   "slug": "w-h-heaton-ms",
    "name": "W H Heaton Middle School",
    "nces": "080612001067",
    "state": "CO",
@@ -8857,7 +8857,20 @@
    "level": "middle"
   },
   {
-   "slug": "walsenburg-jr-sr-high-school",
+   "slug": "w-jefferson-ms-co",
+   "name": "West Jefferson Middle School",
+   "nces": "080480000795",
+   "state": "CO",
+   "city": "Conifer",
+   "district": "Jefferson County School District No. R-1",
+   "leaid": "0804800",
+   "zip": "80433",
+   "phone": "(303)982-3056",
+   "enrollment": 499,
+   "level": "middle"
+  },
+  {
+   "slug": "walsenburg-jr-sr-hs",
    "name": "Walsenburg Jr. Sr. High School",
    "nces": "080708001212",
    "state": "CO",
@@ -8870,7 +8883,7 @@
    "level": "high"
   },
   {
-   "slug": "walsh-high-school",
+   "slug": "walsh-hs",
    "name": "Walsh High School",
    "nces": "080711001216",
    "state": "CO",
@@ -8883,7 +8896,7 @@
    "level": "high"
   },
   {
-   "slug": "walt-clark-middle-school",
+   "slug": "walt-clark-ms",
    "name": "Walt Clark Middle School",
    "nces": "080540001286",
    "state": "CO",
@@ -8909,7 +8922,7 @@
    "level": "high"
   },
   {
-   "slug": "watson-junior-high-school",
+   "slug": "watson-jhs",
    "name": "Watson Junior High School",
    "nces": "080648001126",
    "state": "CO",
@@ -8922,7 +8935,7 @@
    "level": "middle"
   },
   {
-   "slug": "wayne-carle-middle-school",
+   "slug": "wayne-carle-ms",
    "name": "Wayne Carle Middle School",
    "nces": "080480002036",
    "state": "CO",
@@ -8935,7 +8948,7 @@
    "level": "middle"
   },
   {
-   "slug": "webber-middle-school",
+   "slug": "webber-ms",
    "name": "Webber Middle School",
    "nces": "080399006162",
    "state": "CO",
@@ -8948,7 +8961,7 @@
    "level": "middle"
   },
   {
-   "slug": "weld-central-middle-school",
+   "slug": "weld-central-ms",
    "name": "Weld Central Middle School",
    "nces": "080492002026",
    "state": "CO",
@@ -8961,7 +8974,7 @@
    "level": "middle"
   },
   {
-   "slug": "weld-central-senior-high-school",
+   "slug": "weld-central-shs",
    "name": "Weld Central Senior High School",
    "nces": "080492000819",
    "state": "CO",
@@ -8974,7 +8987,7 @@
    "level": "high"
   },
   {
-   "slug": "weldon-valley-jr-sr-high-school",
+   "slug": "weldon-valley-jr-sr-hs",
    "name": "Weldon Valley Jr/Sr High School",
    "nces": "080714001218",
    "state": "CO",
@@ -8987,7 +9000,7 @@
    "level": "high"
   },
   {
-   "slug": "wellington-middle-high-school",
+   "slug": "wellington-mhs",
    "name": "Wellington Middle-High School",
    "nces": "080399000551",
    "state": "CO",
@@ -9000,7 +9013,7 @@
    "level": "high"
   },
   {
-   "slug": "welte-education-center",
+   "slug": "welte-education-ctr",
    "name": "Welte Education Center",
    "nces": "080408000096",
    "state": "CO",
@@ -9013,7 +9026,7 @@
    "level": "high"
   },
   {
-   "slug": "west-grand-high-school",
+   "slug": "west-grand-hs",
    "name": "West Grand High School",
    "nces": "080507000830",
    "state": "CO",
@@ -9039,20 +9052,7 @@
    "level": "high"
   },
   {
-   "slug": "west-jefferson-middle-school-co",
-   "name": "West Jefferson Middle School",
-   "nces": "080480000795",
-   "state": "CO",
-   "city": "Conifer",
-   "district": "Jefferson County School District No. R-1",
-   "leaid": "0804800",
-   "zip": "80433",
-   "phone": "(303)982-3056",
-   "enrollment": 499,
-   "level": "middle"
-  },
-  {
-   "slug": "west-middle-school-colorado-springs-co",
+   "slug": "west-ms-colorado-springs-co",
    "name": "West Middle School",
    "nces": "080306000272",
    "state": "CO",
@@ -9065,7 +9065,7 @@
    "level": "middle"
   },
   {
-   "slug": "west-middle-school-denver-co",
+   "slug": "west-ms-denver-co",
    "name": "West Middle School",
    "nces": "080336006547",
    "state": "CO",
@@ -9078,7 +9078,7 @@
    "level": "middle"
   },
   {
-   "slug": "west-middle-school-grand-junction-co",
+   "slug": "west-ms-grand-junction-co",
    "name": "West Middle School",
    "nces": "080435000629",
    "state": "CO",
@@ -9091,7 +9091,7 @@
    "level": "middle"
   },
   {
-   "slug": "west-middle-school-greenwood-village-co",
+   "slug": "west-ms-greenwood-village-co",
    "name": "West Middle School",
    "nces": "080291000207",
    "state": "CO",
@@ -9104,7 +9104,7 @@
    "level": "middle"
   },
   {
-   "slug": "westlake-middle-school-co",
+   "slug": "westlake-ms-co",
    "name": "Westlake Middle School",
    "nces": "080690001194",
    "state": "CO",
@@ -9117,7 +9117,7 @@
    "level": "middle"
   },
   {
-   "slug": "westminster-high-school",
+   "slug": "westminster-hs",
    "name": "Westminster High School",
    "nces": "080723001254",
    "state": "CO",
@@ -9130,7 +9130,7 @@
    "level": "high"
   },
   {
-   "slug": "westview-middle-school-co",
+   "slug": "westview-ms-co",
    "name": "Westview Middle School",
    "nces": "080537006198",
    "state": "CO",
@@ -9143,7 +9143,7 @@
    "level": "middle"
   },
   {
-   "slug": "wheat-ridge-high-school",
+   "slug": "wheat-ridge-hs",
    "name": "Wheat Ridge High School",
    "nces": "080480000803",
    "state": "CO",
@@ -9156,7 +9156,7 @@
    "level": "high"
   },
   {
-   "slug": "widefield-high-school",
+   "slug": "widefield-hs",
    "name": "Widefield High School",
    "nces": "080648001129",
    "state": "CO",
@@ -9169,7 +9169,7 @@
    "level": "high"
   },
   {
-   "slug": "wiggins-elementary-school",
+   "slug": "wiggins-es",
    "name": "Wiggins Elementary School",
    "nces": "080729001257",
    "state": "CO",
@@ -9182,7 +9182,7 @@
    "level": "middle"
   },
   {
-   "slug": "wiggins-high-school",
+   "slug": "wiggins-hs",
    "name": "Wiggins High School",
    "nces": "080729001258",
    "state": "CO",
@@ -9195,7 +9195,7 @@
    "level": "high"
   },
   {
-   "slug": "wiggins-middle-school",
+   "slug": "wiggins-ms",
    "name": "Wiggins Middle School",
    "nces": "080729006394",
    "state": "CO",
@@ -9208,7 +9208,7 @@
    "level": "middle"
   },
   {
-   "slug": "wiley-junior-senior-high-school",
+   "slug": "wiley-junior-shs",
    "name": "Wiley Junior-Senior High School",
    "nces": "080732001261",
    "state": "CO",
@@ -9221,7 +9221,7 @@
    "level": "high"
   },
   {
-   "slug": "william-smith-high-school",
+   "slug": "william-smith-hs",
    "name": "William Smith High School",
    "nces": "080234000084",
    "state": "CO",
@@ -9234,7 +9234,7 @@
    "level": "high"
   },
   {
-   "slug": "williamsburg-academy-of-colorado",
+   "slug": "williamsburg-acad-colorado",
    "name": "Williamsburg Academy of Colorado",
    "nces": "080028206846",
    "state": "CO",
@@ -9247,7 +9247,7 @@
    "level": "high"
   },
   {
-   "slug": "windsor-charter-academy-early-college-high-school",
+   "slug": "windsor-ch-acad-early-college-hs",
    "name": "Windsor Charter Academy Early College High School",
    "nces": "080735006650",
    "state": "CO",
@@ -9260,7 +9260,7 @@
    "level": "high"
   },
   {
-   "slug": "windsor-charter-academy-middle-school",
+   "slug": "windsor-ch-acad-ms",
    "name": "Windsor Charter Academy Middle School",
    "nces": "080735006782",
    "state": "CO",
@@ -9273,7 +9273,7 @@
    "level": "middle"
   },
   {
-   "slug": "windsor-high-school-co",
+   "slug": "windsor-hs-co",
    "name": "Windsor High School",
    "nces": "080735001264",
    "state": "CO",
@@ -9286,7 +9286,7 @@
    "level": "high"
   },
   {
-   "slug": "windsor-middle-school",
+   "slug": "windsor-ms",
    "name": "Windsor Middle School",
    "nces": "080735001265",
    "state": "CO",
@@ -9299,7 +9299,7 @@
    "level": "middle"
   },
   {
-   "slug": "woodland-park-high-school",
+   "slug": "woodland-park-hs",
    "name": "Woodland Park High School",
    "nces": "080738001267",
    "state": "CO",
@@ -9312,7 +9312,7 @@
    "level": "high"
   },
   {
-   "slug": "woodland-park-middle-school",
+   "slug": "woodland-park-ms-co",
    "name": "Woodland Park Middle School",
    "nces": "080738001268",
    "state": "CO",
@@ -9325,7 +9325,7 @@
    "level": "middle"
   },
   {
-   "slug": "woodlin-undivided-high-school",
+   "slug": "woodlin-undivided-hs",
    "name": "Woodlin Undivided High School",
    "nces": "080741001271",
    "state": "CO",
@@ -9338,7 +9338,7 @@
    "level": "high"
   },
   {
-   "slug": "world-academy-high-school",
+   "slug": "world-academy-hs",
    "name": "World Academy High School",
    "nces": "080354006533",
    "state": "CO",
@@ -9351,7 +9351,7 @@
    "level": "high"
   },
   {
-   "slug": "world-academy-middle-school",
+   "slug": "world-academy-ms",
    "name": "World Academy Middle School",
    "nces": "080354006869",
    "state": "CO",
@@ -9364,7 +9364,7 @@
    "level": "middle"
   },
   {
-   "slug": "wray-junior-senior-high-school",
+   "slug": "wray-junior-shs",
    "name": "Wray Junior Senior High School",
    "nces": "080001701818",
    "state": "CO",
@@ -9377,7 +9377,7 @@
    "level": "high"
   },
   {
-   "slug": "yampa-valley-high-school",
+   "slug": "yampa-valley-hs",
    "name": "Yampa Valley High School",
    "nces": "080666001924",
    "state": "CO",
@@ -9390,7 +9390,7 @@
    "level": "high"
   },
   {
-   "slug": "yampah-mountain-school",
+   "slug": "yampah-mountain",
    "name": "Yampah Mountain School",
    "nces": "080029201503",
    "state": "CO",
@@ -9416,7 +9416,7 @@
    "level": "high"
   },
   {
-   "slug": "yuma-middle-school",
+   "slug": "yuma-ms",
    "name": "Yuma Middle School",
    "nces": "080001601819",
    "state": "CO",

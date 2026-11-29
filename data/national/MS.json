@@ -4,7 +4,7 @@
  "count": 497,
  "schools": [
   {
-   "slug": "aberdeen-high-school-ms",
+   "slug": "aberdeen-hs-ms",
    "name": "Aberdeen High School",
    "nces": "280036000009",
    "state": "MS",
@@ -17,7 +17,7 @@
    "level": "high"
   },
   {
-   "slug": "alcorn-alternative-school",
+   "slug": "alcorn-alternative",
    "name": "Alcorn ALTERNATIVE SCHOOL",
    "nces": "280039000837",
    "state": "MS",
@@ -30,7 +30,7 @@
    "level": "high"
   },
   {
-   "slug": "alcorn-central-high-school",
+   "slug": "alcorn-central-hs",
    "name": "Alcorn Central High School",
    "nces": "280039000018",
    "state": "MS",
@@ -43,7 +43,7 @@
    "level": "high"
   },
   {
-   "slug": "alcorn-central-middle-school",
+   "slug": "alcorn-central-ms",
    "name": "Alcorn Central Middle School",
    "nces": "280039001188",
    "state": "MS",
@@ -69,7 +69,7 @@
    "level": "high"
   },
   {
-   "slug": "alexander-junior-high",
+   "slug": "alexander-jhs",
    "name": "Alexander Junior High",
    "nces": "280084000090",
    "state": "MS",
@@ -82,7 +82,7 @@
    "level": "middle"
   },
   {
-   "slug": "alternative-school-ms",
+   "slug": "alternative-ms",
    "name": "Alternative School",
    "nces": "280075000930",
    "state": "MS",
@@ -95,7 +95,7 @@
    "level": "high"
   },
   {
-   "slug": "amanda-elzy-high-school",
+   "slug": "amanda-elzy-hs",
    "name": "Amanda Elzy High School",
    "nces": "280019801512",
    "state": "MS",
@@ -108,7 +108,7 @@
    "level": "high"
   },
   {
-   "slug": "amanda-elzy-junior-high-school",
+   "slug": "amanda-elzy-jhs",
    "name": "Amanda Elzy Junior High School",
    "nces": "280019801513",
    "state": "MS",
@@ -121,33 +121,7 @@
    "level": "middle"
   },
   {
-   "slug": "amite-county-high-school",
-   "name": "Amite County High School",
-   "nces": "280042000027",
-   "state": "MS",
-   "city": "Liberty",
-   "district": "Amite County School District",
-   "leaid": "2800420",
-   "zip": "39645",
-   "phone": "(601)657-8920",
-   "enrollment": 284,
-   "level": "high"
-  },
-  {
-   "slug": "amite-county-middle-school",
-   "name": "Amite County Middle School",
-   "nces": "280042001584",
-   "state": "MS",
-   "city": "Liberty",
-   "district": "Amite County School District",
-   "leaid": "2800420",
-   "zip": "39645",
-   "phone": "(601)657-8920",
-   "enrollment": 144,
-   "level": "middle"
-  },
-  {
-   "slug": "amite-county-voc-complex",
+   "slug": "amite-co-voc-complex",
    "name": "Amite County Voc Complex",
    "nces": "280042001100",
    "state": "MS",
@@ -160,7 +134,33 @@
    "level": "high"
   },
   {
-   "slug": "amory-career-technical-center",
+   "slug": "amite-county-hs",
+   "name": "Amite County High School",
+   "nces": "280042000027",
+   "state": "MS",
+   "city": "Liberty",
+   "district": "Amite County School District",
+   "leaid": "2800420",
+   "zip": "39645",
+   "phone": "(601)657-8920",
+   "enrollment": 284,
+   "level": "high"
+  },
+  {
+   "slug": "amite-county-ms",
+   "name": "Amite County Middle School",
+   "nces": "280042001584",
+   "state": "MS",
+   "city": "Liberty",
+   "district": "Amite County School District",
+   "leaid": "2800420",
+   "zip": "39645",
+   "phone": "(601)657-8920",
+   "enrollment": 144,
+   "level": "middle"
+  },
+  {
+   "slug": "amory-career-tech-ctr",
    "name": "Amory Career Technical Center",
    "nces": "280045000031",
    "state": "MS",
@@ -173,7 +173,7 @@
    "level": "high"
   },
   {
-   "slug": "amory-high-school",
+   "slug": "amory-hs",
    "name": "Amory High School",
    "nces": "280045000029",
    "state": "MS",
@@ -186,7 +186,7 @@
    "level": "high"
   },
   {
-   "slug": "amory-middle-school",
+   "slug": "amory-ms",
    "name": "Amory Middle School",
    "nces": "280045000030",
    "state": "MS",
@@ -199,7 +199,7 @@
    "level": "middle"
   },
   {
-   "slug": "armstrong-junior-high-school",
+   "slug": "armstrong-jhs",
    "name": "Armstrong Junior High School",
    "nces": "280018901453",
    "state": "MS",
@@ -212,7 +212,7 @@
    "level": "middle"
   },
   {
-   "slug": "ashland-high-school-ms",
+   "slug": "ashland-hs-ms",
    "name": "Ashland High School",
    "nces": "280060000049",
    "state": "MS",
@@ -225,7 +225,7 @@
    "level": "high"
   },
   {
-   "slug": "b-f-liddell-middle",
+   "slug": "b-f-liddell-ms",
    "name": "B F Liddell Middle",
    "nces": "280330000643",
    "state": "MS",
@@ -238,7 +238,7 @@
    "level": "middle"
   },
   {
-   "slug": "bailey-apac-middle-school",
+   "slug": "bailey-apac-ms",
    "name": "Bailey APAC Middle School",
    "nces": "280219001385",
    "state": "MS",
@@ -251,7 +251,7 @@
    "level": "middle"
   },
   {
-   "slug": "baldwyn-career-advancement-center",
+   "slug": "baldwyn-career-advancement-ctr",
    "name": "Baldwyn Career Advancement Center",
    "nces": "280054001481",
    "state": "MS",
@@ -264,7 +264,7 @@
    "level": "high"
   },
   {
-   "slug": "baldwyn-high-school",
+   "slug": "baldwyn-hs",
    "name": "Baldwyn High School",
    "nces": "280054000042",
    "state": "MS",
@@ -277,7 +277,7 @@
    "level": "high"
   },
   {
-   "slug": "batesville-junior-high-school",
+   "slug": "batesville-jhs",
    "name": "Batesville Junior High School",
    "nces": "280405000764",
    "state": "MS",
@@ -303,7 +303,7 @@
    "level": "high"
   },
   {
-   "slug": "bay-springs-high-school",
+   "slug": "bay-springs-hs",
    "name": "Bay Springs High School",
    "nces": "280459000857",
    "state": "MS",
@@ -316,7 +316,7 @@
    "level": "high"
   },
   {
-   "slug": "bay-springs-middle-school-ms",
+   "slug": "bay-springs-ms-ms",
    "name": "Bay Springs Middle School",
    "nces": "280459000899",
    "state": "MS",
@@ -329,7 +329,7 @@
    "level": "middle"
   },
   {
-   "slug": "bay-waveland-middle-school",
+   "slug": "bay-waveland-ms",
    "name": "Bay Waveland Middle School",
    "nces": "280057001233",
    "state": "MS",
@@ -342,7 +342,7 @@
    "level": "middle"
   },
   {
-   "slug": "bayou-view-middle",
+   "slug": "bayou-view-ms",
    "name": "Bayou View Middle",
    "nces": "280171000270",
    "state": "MS",
@@ -355,7 +355,7 @@
    "level": "middle"
   },
   {
-   "slug": "belle-shivers-middle-school",
+   "slug": "belle-shivers-ms",
    "name": "Belle-Shivers Middle School",
    "nces": "280036001467",
    "state": "MS",
@@ -368,7 +368,7 @@
    "level": "middle"
   },
   {
-   "slug": "benton-co-regional-vocational-cen",
+   "slug": "benton-co-reg-voc-cen",
    "name": "Benton Co Regional Vocational Cen",
    "nces": "280060000929",
    "state": "MS",
@@ -381,7 +381,7 @@
    "level": "high"
   },
   {
-   "slug": "bettye-mae-jack-middle-school",
+   "slug": "bettye-mae-jack-ms",
    "name": "Bettye Mae Jack Middle School",
    "nces": "280390001145",
    "state": "MS",
@@ -394,7 +394,7 @@
    "level": "middle"
   },
   {
-   "slug": "biggersville-high-school",
+   "slug": "biggersville-hs",
    "name": "Biggersville High School",
    "nces": "280039001152",
    "state": "MS",
@@ -407,7 +407,7 @@
    "level": "high"
   },
   {
-   "slug": "biloxi-high-school",
+   "slug": "biloxi-hs",
    "name": "Biloxi High School",
    "nces": "280063000053",
    "state": "MS",
@@ -420,7 +420,7 @@
    "level": "high"
   },
   {
-   "slug": "biloxi-junior-high-school",
+   "slug": "biloxi-jhs",
    "name": "Biloxi Junior High School",
    "nces": "280063001107",
    "state": "MS",
@@ -433,7 +433,7 @@
    "level": "middle"
   },
   {
-   "slug": "biloxi-upper-elementary-school",
+   "slug": "biloxi-upper-es",
    "name": "Biloxi Upper Elementary School",
    "nces": "280063001478",
    "state": "MS",
@@ -446,7 +446,7 @@
    "level": "middle"
   },
   {
-   "slug": "blackburn-middle-school",
+   "slug": "blackburn-ms",
    "name": "Blackburn Middle School",
    "nces": "280219000372",
    "state": "MS",
@@ -459,7 +459,7 @@
    "level": "middle"
   },
   {
-   "slug": "booneville-high-school-ms",
+   "slug": "booneville-hs-ms",
    "name": "Booneville High School",
    "nces": "280082001024",
    "state": "MS",
@@ -472,7 +472,7 @@
    "level": "high"
   },
   {
-   "slug": "brandon-high-school-ms",
+   "slug": "brandon-hs-ms",
    "name": "Brandon High School",
    "nces": "280383001074",
    "state": "MS",
@@ -485,7 +485,7 @@
    "level": "high"
   },
   {
-   "slug": "brandon-middle-school-ms",
+   "slug": "brandon-ms-ms",
    "name": "Brandon Middle School",
    "nces": "280383000737",
    "state": "MS",
@@ -498,7 +498,7 @@
    "level": "middle"
   },
   {
-   "slug": "brookhaven-high-school",
+   "slug": "brookhaven-hs",
    "name": "Brookhaven High School",
    "nces": "280084000092",
    "state": "MS",
@@ -511,7 +511,7 @@
    "level": "high"
   },
   {
-   "slug": "brookhaven-technical-center",
+   "slug": "brookhaven-tech-ctr",
    "name": "Brookhaven Technical Center",
    "nces": "280084000093",
    "state": "MS",
@@ -524,7 +524,7 @@
    "level": "high"
   },
   {
-   "slug": "bruce-high-school",
+   "slug": "bruce-hs",
    "name": "Bruce High School",
    "nces": "280087000097",
    "state": "MS",
@@ -537,7 +537,7 @@
    "level": "high"
   },
   {
-   "slug": "business-and-technology-complex",
+   "slug": "business-technology-complex",
    "name": "Business & Technology Complex",
    "nces": "280288000557",
    "state": "MS",
@@ -550,7 +550,7 @@
    "level": "high"
   },
   {
-   "slug": "byhalia-high-school",
+   "slug": "byhalia-hs",
    "name": "Byhalia High School",
    "nces": "280285000548",
    "state": "MS",
@@ -563,7 +563,7 @@
    "level": "high"
   },
   {
-   "slug": "byhalia-middle-school",
+   "slug": "byhalia-ms",
    "name": "Byhalia Middle School",
    "nces": "280285001291",
    "state": "MS",
@@ -576,7 +576,7 @@
    "level": "middle"
   },
   {
-   "slug": "byram-middle-school",
+   "slug": "byram-ms",
    "name": "Byram Middle School",
    "nces": "280186000321",
    "state": "MS",
@@ -589,7 +589,7 @@
    "level": "middle"
   },
   {
-   "slug": "caledonia-high-school-ms",
+   "slug": "caledonia-hs-ms",
    "name": "Caledonia High School",
    "nces": "280273001125",
    "state": "MS",
@@ -602,7 +602,7 @@
    "level": "high"
   },
   {
-   "slug": "caledonia-middle-school",
+   "slug": "caledonia-ms",
    "name": "Caledonia Middle School",
    "nces": "280273001126",
    "state": "MS",
@@ -615,7 +615,7 @@
    "level": "middle"
   },
   {
-   "slug": "calhoun-city-high-school",
+   "slug": "calhoun-city-hs",
    "name": "Calhoun City High School",
    "nces": "280087000098",
    "state": "MS",
@@ -628,7 +628,7 @@
    "level": "high"
   },
   {
-   "slug": "calhoun-co-career-and-tech-ctr",
+   "slug": "calhoun-co-career-tech-ctr-ms",
    "name": "Calhoun Co Career & Tech Ctr",
    "nces": "280087001340",
    "state": "MS",
@@ -641,7 +641,7 @@
    "level": "high"
   },
   {
-   "slug": "callaway-high-school-ms",
+   "slug": "callaway-hs-ms",
    "name": "Callaway High School",
    "nces": "280219000377",
    "state": "MS",
@@ -654,7 +654,7 @@
    "level": "high"
   },
   {
-   "slug": "canton-career-center",
+   "slug": "canton-career-ctr",
    "name": "Canton Career Center",
    "nces": "280090001026",
    "state": "MS",
@@ -667,7 +667,7 @@
    "level": "high"
   },
   {
-   "slug": "canton-high-school-ms",
+   "slug": "canton-hs-ms",
    "name": "Canton High School",
    "nces": "280090000101",
    "state": "MS",
@@ -680,7 +680,7 @@
    "level": "high"
   },
   {
-   "slug": "cardozo-middle-school",
+   "slug": "cardozo-ms",
    "name": "Cardozo Middle School",
    "nces": "280219001370",
    "state": "MS",
@@ -693,33 +693,7 @@
    "level": "middle"
   },
   {
-   "slug": "career-and-technical-center-ms",
-   "name": "Career and Technical Center",
-   "nces": "280019801523",
-   "state": "MS",
-   "city": "Greenwood",
-   "district": "Greenwood-Leflore Consolidated School District",
-   "leaid": "2800198",
-   "zip": "38930",
-   "phone": "(662)455-7414",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "career-and-technology-center",
-   "name": "Career and Technology Center",
-   "nces": "280303000605",
-   "state": "MS",
-   "city": "Natchez",
-   "district": "Natchez-Adams School District",
-   "leaid": "2803030",
-   "zip": "39120",
-   "phone": "(601)445-2902",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "career-development-center",
+   "slug": "career-development-ctr",
    "name": "Career Development Center",
    "nces": "280219000378",
    "state": "MS",
@@ -732,7 +706,20 @@
    "level": "high"
   },
   {
-   "slug": "career-technical-education-shs",
+   "slug": "career-tech-ctr-ms",
+   "name": "Career and Technical Center",
+   "nces": "280019801523",
+   "state": "MS",
+   "city": "Greenwood",
+   "district": "Greenwood-Leflore Consolidated School District",
+   "leaid": "2800198",
+   "zip": "38930",
+   "phone": "(662)455-7414",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "career-tech-education-shs",
    "name": "Career Technical Education-Shs",
    "nces": "280417001615",
    "state": "MS",
@@ -741,6 +728,19 @@
    "leaid": "2804170",
    "zip": "39577",
    "phone": "(601)928-5492",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "career-technology-ctr",
+   "name": "Career and Technology Center",
+   "nces": "280303000605",
+   "state": "MS",
+   "city": "Natchez",
+   "district": "Natchez-Adams School District",
+   "leaid": "2803030",
+   "zip": "39120",
+   "phone": "(601)445-2902",
    "enrollment": null,
    "level": "high"
   },
@@ -758,7 +758,7 @@
    "level": "high"
   },
   {
-   "slug": "carver-elementary",
+   "slug": "carver-elem",
    "name": "Carver Elementary",
    "nces": "280018701433",
    "state": "MS",
@@ -771,33 +771,7 @@
    "level": "middle"
   },
   {
-   "slug": "center-for-alternative-education-carriere-ms",
-   "name": "Center for Alternative Education",
-   "nces": "280354001359",
-   "state": "MS",
-   "city": "Carriere",
-   "district": "Pearl River County School District",
-   "leaid": "2803540",
-   "zip": "39426",
-   "phone": "(601)798-6852",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "center-for-alternative-education-picayune-ms",
-   "name": "Center for Alternative Education",
-   "nces": "280363000688",
-   "state": "MS",
-   "city": "Picayune",
-   "district": "Picayune School District",
-   "leaid": "2803630",
-   "zip": "39466",
-   "phone": "(601)799-0684",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "center-hill-high-school",
+   "slug": "center-hill-hs",
    "name": "Center Hill High School",
    "nces": "280132001289",
    "state": "MS",
@@ -810,7 +784,7 @@
    "level": "high"
   },
   {
-   "slug": "center-hill-middle-school",
+   "slug": "center-hill-ms",
    "name": "Center Hill Middle School",
    "nces": "280132001358",
    "state": "MS",
@@ -836,7 +810,7 @@
    "level": "high"
   },
   {
-   "slug": "charleston-high-school-ms",
+   "slug": "charleston-hs-ms",
    "name": "Charleston High School",
    "nces": "280141000207",
    "state": "MS",
@@ -849,7 +823,7 @@
    "level": "high"
   },
   {
-   "slug": "charleston-middle-school-ms",
+   "slug": "charleston-ms-ms",
    "name": "Charleston Middle School",
    "nces": "280141000208",
    "state": "MS",
@@ -862,20 +836,7 @@
    "level": "middle"
   },
   {
-   "slug": "choctaw-co-vocational-complex",
-   "name": "Choctaw Co Vocational Complex",
-   "nces": "280099000112",
-   "state": "MS",
-   "city": "Ackerman",
-   "district": "Choctaw County Schools",
-   "leaid": "2800990",
-   "zip": "39735",
-   "phone": "(662)285-4152",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "choctaw-county-high-school-ms",
+   "slug": "choctaw-co-hs-ms",
    "name": "Choctaw County High School",
    "nces": "280099000111",
    "state": "MS",
@@ -888,7 +849,20 @@
    "level": "high"
   },
   {
-   "slug": "claiborne-county-voc-complex",
+   "slug": "choctaw-co-voc-complex",
+   "name": "Choctaw Co Vocational Complex",
+   "nces": "280099000112",
+   "state": "MS",
+   "city": "Ackerman",
+   "district": "Choctaw County Schools",
+   "leaid": "2800990",
+   "zip": "39735",
+   "phone": "(662)285-4152",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "claiborne-co-voc-complex",
    "name": "Claiborne County Voc Complex",
    "nces": "280102000082",
    "state": "MS",
@@ -901,7 +875,7 @@
    "level": "high"
   },
   {
-   "slug": "clarkdale-high-school",
+   "slug": "clarkdale-hs",
    "name": "Clarkdale High School",
    "nces": "280243001348",
    "state": "MS",
@@ -914,7 +888,7 @@
    "level": "high"
   },
   {
-   "slug": "clarke-co-career-and-technology-ctr",
+   "slug": "clarke-co-career-technology-ctr",
    "name": "Clarke Co Career & Technology Ctr",
    "nces": "280378001182",
    "state": "MS",
@@ -927,7 +901,7 @@
    "level": "high"
   },
   {
-   "slug": "clarksdale-high-school",
+   "slug": "clarksdale-hs",
    "name": "Clarksdale High School",
    "nces": "280105000118",
    "state": "MS",
@@ -940,7 +914,7 @@
    "level": "high"
   },
   {
-   "slug": "cleveland-central-high-school",
+   "slug": "cleveland-central-hs",
    "name": "Cleveland Central High School",
    "nces": "280075001477",
    "state": "MS",
@@ -953,7 +927,7 @@
    "level": "high"
   },
   {
-   "slug": "cleveland-central-middle-school",
+   "slug": "cleveland-central-ms",
    "name": "Cleveland Central Middle School",
    "nces": "280075001475",
    "state": "MS",
@@ -979,7 +953,7 @@
    "level": "high"
   },
   {
-   "slug": "clinton-high-school-ms",
+   "slug": "clinton-hs-ms",
    "name": "Clinton High School",
    "nces": "280109000131",
    "state": "MS",
@@ -992,7 +966,7 @@
    "level": "high"
   },
   {
-   "slug": "clinton-junior-high-school",
+   "slug": "clinton-jhs-ms",
    "name": "Clinton Junior High School",
    "nces": "280109000132",
    "state": "MS",
@@ -1018,7 +992,7 @@
    "level": "high"
   },
   {
-   "slug": "coahoma-county-high-school",
+   "slug": "coahoma-co-hs",
    "name": "Coahoma County High School",
    "nces": "280111000139",
    "state": "MS",
@@ -1031,7 +1005,7 @@
    "level": "high"
   },
   {
-   "slug": "coahoma-county-jr-high-school",
+   "slug": "coahoma-co-jr-hs",
    "name": "Coahoma County Jr High School",
    "nces": "280111001017",
    "state": "MS",
@@ -1044,7 +1018,7 @@
    "level": "middle"
   },
   {
-   "slug": "coffeeville-high-school",
+   "slug": "coffeeville-hs",
    "name": "Coffeeville High School",
    "nces": "280114000146",
    "state": "MS",
@@ -1057,7 +1031,7 @@
    "level": "high"
   },
   {
-   "slug": "coleman-middle-school-ms",
+   "slug": "coleman-ms-ms",
    "name": "Coleman Middle School",
    "nces": "280162000240",
    "state": "MS",
@@ -1070,7 +1044,7 @@
    "level": "middle"
   },
   {
-   "slug": "college-and-career-technical-inst",
+   "slug": "college-career-tech-inst",
    "name": "College & Career Technical Inst.",
    "nces": "280348001141",
    "state": "MS",
@@ -1083,7 +1057,7 @@
    "level": "high"
   },
   {
-   "slug": "collins-high-school",
+   "slug": "collins-hs",
    "name": "Collins High School",
    "nces": "280129000177",
    "state": "MS",
@@ -1096,7 +1070,7 @@
    "level": "high"
   },
   {
-   "slug": "columbia-high-school-ms",
+   "slug": "columbia-hs-ms",
    "name": "Columbia High School",
    "nces": "280117000149",
    "state": "MS",
@@ -1109,7 +1083,7 @@
    "level": "high"
   },
   {
-   "slug": "columbus-high-school-ms",
+   "slug": "columbus-hs-ms",
    "name": "Columbus High School",
    "nces": "280120000154",
    "state": "MS",
@@ -1122,7 +1096,7 @@
    "level": "high"
   },
   {
-   "slug": "columbus-middle-school-ms",
+   "slug": "columbus-ms-ms",
    "name": "Columbus Middle School",
    "nces": "280120001380",
    "state": "MS",
@@ -1135,7 +1109,7 @@
    "level": "middle"
   },
   {
-   "slug": "corinth-high-school-ms",
+   "slug": "corinth-hs-ms",
    "name": "Corinth High School",
    "nces": "280126000171",
    "state": "MS",
@@ -1148,7 +1122,7 @@
    "level": "high"
   },
   {
-   "slug": "corinth-middle-school-ms",
+   "slug": "corinth-ms-ms",
    "name": "Corinth Middle School",
    "nces": "280126000006",
    "state": "MS",
@@ -1161,7 +1135,7 @@
    "level": "middle"
   },
   {
-   "slug": "covington-co-vocational-technical",
+   "slug": "covington-co-voc-tech",
    "name": "Covington Co Vocational Technical",
    "nces": "280129000179",
    "state": "MS",
@@ -1174,7 +1148,7 @@
    "level": "high"
   },
   {
-   "slug": "crystal-springs-high-school",
+   "slug": "crystal-springs-hs",
    "name": "Crystal Springs High School",
    "nces": "280122000168",
    "state": "MS",
@@ -1187,7 +1161,7 @@
    "level": "high"
   },
   {
-   "slug": "crystal-springs-middle-school",
+   "slug": "crystal-springs-ms",
    "name": "Crystal Springs Middle School",
    "nces": "280122000167",
    "state": "MS",
@@ -1198,6 +1172,32 @@
    "phone": "(601)892-2722",
    "enrollment": 365,
    "level": "middle"
+  },
+  {
+   "slug": "ctr-alternative-education-carriere-ms",
+   "name": "Center for Alternative Education",
+   "nces": "280354001359",
+   "state": "MS",
+   "city": "Carriere",
+   "district": "Pearl River County School District",
+   "leaid": "2803540",
+   "zip": "39426",
+   "phone": "(601)798-6852",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "ctr-alternative-education-picayune-ms",
+   "name": "Center for Alternative Education",
+   "nces": "280363000688",
+   "state": "MS",
+   "city": "Picayune",
+   "district": "Picayune School District",
+   "leaid": "2803630",
+   "zip": "39466",
+   "phone": "(601)799-0684",
+   "enrollment": null,
+   "level": "high"
   },
   {
    "slug": "d-iberville-high",
@@ -1213,7 +1213,7 @@
    "level": "high"
   },
   {
-   "slug": "d-iberville-middle-school",
+   "slug": "d-iberville-ms",
    "name": "D'Iberville Middle School",
    "nces": "280177000286",
    "state": "MS",
@@ -1226,7 +1226,7 @@
    "level": "middle"
   },
   {
-   "slug": "david-williams-jr-career-and-tech-cnt",
+   "slug": "david-williams-jr-career-tech-cnt",
    "name": "David Williams Jr Career &Tech Cnt",
    "nces": "280429001147",
    "state": "MS",
@@ -1239,7 +1239,7 @@
    "level": "high"
   },
   {
-   "slug": "denman-junior-high-school",
+   "slug": "denman-jhs",
    "name": "Denman Junior High School",
    "nces": "280288000972",
    "state": "MS",
@@ -1252,7 +1252,7 @@
    "level": "middle"
   },
   {
-   "slug": "desoto-central-high-school",
+   "slug": "desoto-central-hs",
    "name": "DeSoto Central High School",
    "nces": "280132001569",
    "state": "MS",
@@ -1265,7 +1265,7 @@
    "level": "high"
   },
   {
-   "slug": "desoto-central-middle-school",
+   "slug": "desoto-central-ms",
    "name": "DeSoto Central Middle School",
    "nces": "280132000979",
    "state": "MS",
@@ -1278,7 +1278,7 @@
    "level": "middle"
   },
   {
-   "slug": "desoto-co-career-center-east",
+   "slug": "desoto-co-career-ctr-e",
    "name": "DeSoto Co. Career Center East",
    "nces": "280132001391",
    "state": "MS",
@@ -1291,7 +1291,7 @@
    "level": "high"
   },
   {
-   "slug": "desoto-co-career-center-west",
+   "slug": "desoto-co-career-ctr-w",
    "name": "DeSoto Co. Career Center West",
    "nces": "280132000183",
    "state": "MS",
@@ -1304,7 +1304,7 @@
    "level": "high"
   },
   {
-   "slug": "drew-hunter-middle",
+   "slug": "drew-hunter-ms",
    "name": "Drew Hunter Middle",
    "nces": "280018701403",
    "state": "MS",
@@ -1317,7 +1317,7 @@
    "level": "middle"
   },
   {
-   "slug": "e-tallahatchie-voc-center",
+   "slug": "e-tallahatchie-voc-ctr",
    "name": "E Tallahatchie Voc Center",
    "nces": "280141000973",
    "state": "MS",
@@ -1330,7 +1330,7 @@
    "level": "high"
   },
   {
-   "slug": "east-central-high-school-ms",
+   "slug": "east-central-hs-ms",
    "name": "East Central High School",
    "nces": "280216001045",
    "state": "MS",
@@ -1343,7 +1343,7 @@
    "level": "high"
   },
   {
-   "slug": "east-central-middle-school-ms",
+   "slug": "east-central-ms-ms",
    "name": "East Central Middle School",
    "nces": "280216000364",
    "state": "MS",
@@ -1356,7 +1356,7 @@
    "level": "middle"
   },
   {
-   "slug": "east-marion-high-school",
+   "slug": "east-marion-hs",
    "name": "East Marion High School",
    "nces": "280282000545",
    "state": "MS",
@@ -1369,7 +1369,7 @@
    "level": "high"
   },
   {
-   "slug": "east-marion-middle-school",
+   "slug": "east-marion-ms",
    "name": "East Marion Middle School",
    "nces": "280282001244",
    "state": "MS",
@@ -1382,7 +1382,7 @@
    "level": "middle"
   },
   {
-   "slug": "east-webster-high-school",
+   "slug": "east-webster-hs",
    "name": "East Webster High School",
    "nces": "280456000852",
    "state": "MS",
@@ -1408,7 +1408,7 @@
    "level": "middle"
   },
   {
-   "slug": "enterprise-high-school-ms",
+   "slug": "enterprise-hs-ms",
    "name": "Enterprise High School",
    "nces": "280144000211",
    "state": "MS",
@@ -1421,7 +1421,7 @@
    "level": "high"
   },
   {
-   "slug": "enterprise-middle-school-ms",
+   "slug": "enterprise-ms-ms",
    "name": "Enterprise Middle School",
    "nces": "280144000977",
    "state": "MS",
@@ -1434,7 +1434,7 @@
    "level": "middle"
   },
   {
-   "slug": "ethel-attendance-center",
+   "slug": "ethel-attendance-ctr",
    "name": "Ethel Attendance Center",
    "nces": "280051000036",
    "state": "MS",
@@ -1447,7 +1447,7 @@
    "level": "high"
   },
   {
-   "slug": "eupora-high-school",
+   "slug": "eupora-hs",
    "name": "Eupora High School",
    "nces": "280456001097",
    "state": "MS",
@@ -1460,7 +1460,7 @@
    "level": "high"
   },
   {
-   "slug": "eva-gordon-upper-elementary-school",
+   "slug": "eva-gordon-upper-es",
    "name": "Eva Gordon Upper Elementary School",
    "nces": "280408000769",
    "state": "MS",
@@ -1473,7 +1473,7 @@
    "level": "middle"
   },
   {
-   "slug": "fayette-voc-center",
+   "slug": "fayette-voc-ctr",
    "name": "Fayette Voc Center",
    "nces": "280222000425",
    "state": "MS",
@@ -1486,7 +1486,7 @@
    "level": "high"
   },
   {
-   "slug": "fifth-street-school",
+   "slug": "fifth-street",
    "name": "Fifth Street School",
    "nces": "280019101445",
    "state": "MS",
@@ -1499,7 +1499,7 @@
    "level": "middle"
   },
   {
-   "slug": "florence-high-school-ms",
+   "slug": "florence-hs-ms",
    "name": "Florence High School",
    "nces": "280383001075",
    "state": "MS",
@@ -1512,7 +1512,7 @@
    "level": "high"
   },
   {
-   "slug": "florence-middle-school-ms",
+   "slug": "florence-ms-ms",
    "name": "Florence Middle School",
    "nces": "280383000738",
    "state": "MS",
@@ -1525,20 +1525,7 @@
    "level": "middle"
   },
   {
-   "slug": "forest-high-school-ms",
-   "name": "Forest High School",
-   "nces": "280147000213",
-   "state": "MS",
-   "city": "Forest",
-   "district": "Forest Municipal School District",
-   "leaid": "2801470",
-   "zip": "39074",
-   "phone": "(601)469-3255",
-   "enrollment": 438,
-   "level": "high"
-  },
-  {
-   "slug": "forest-hill-high-school",
+   "slug": "forest-hill-hs",
    "name": "Forest Hill High School",
    "nces": "280219000384",
    "state": "MS",
@@ -1551,7 +1538,20 @@
    "level": "high"
   },
   {
-   "slug": "forest-scott-co-voc-tech-center",
+   "slug": "forest-hs-ms",
+   "name": "Forest High School",
+   "nces": "280147000213",
+   "state": "MS",
+   "city": "Forest",
+   "district": "Forest Municipal School District",
+   "leaid": "2801470",
+   "zip": "39074",
+   "phone": "(601)469-3255",
+   "enrollment": 438,
+   "level": "high"
+  },
+  {
+   "slug": "forest-scott-co-voc-tech-ctr",
    "name": "Forest Scott Co Voc Tech Center",
    "nces": "280390000745",
    "state": "MS",
@@ -1564,7 +1564,7 @@
    "level": "high"
   },
   {
-   "slug": "forrest-county-agricultural-high-school",
+   "slug": "forrest-co-ag-hs",
    "name": "Forrest County Agricultural High School",
    "nces": "280151000222",
    "state": "MS",
@@ -1577,7 +1577,7 @@
    "level": "high"
   },
   {
-   "slug": "franklin-career-and-technical-center",
+   "slug": "franklin-career-tech-ctr",
    "name": "Franklin Career & Technical Center",
    "nces": "280153000225",
    "state": "MS",
@@ -1590,7 +1590,7 @@
    "level": "high"
   },
   {
-   "slug": "franklin-high-school-ms",
+   "slug": "franklin-hs-ms",
    "name": "Franklin High School",
    "nces": "280153000224",
    "state": "MS",
@@ -1603,7 +1603,7 @@
    "level": "high"
   },
   {
-   "slug": "franklin-middle-school-ms",
+   "slug": "franklin-ms-ms",
    "name": "Franklin Middle School",
    "nces": "280153001111",
    "state": "MS",
@@ -1616,7 +1616,7 @@
    "level": "middle"
   },
   {
-   "slug": "franklin-upper-elementary",
+   "slug": "franklin-upper-elem",
    "name": "Franklin Upper Elementary",
    "nces": "280153001110",
    "state": "MS",
@@ -1655,7 +1655,7 @@
    "level": "middle"
   },
   {
-   "slug": "gentry-high-school-ms",
+   "slug": "gentry-hs-ms",
    "name": "Gentry High School",
    "nces": "280018701425",
    "state": "MS",
@@ -1668,7 +1668,7 @@
    "level": "high"
   },
   {
-   "slug": "george-county-alternative",
+   "slug": "george-co-alternative",
    "name": "George County Alternative",
    "nces": "280156001474",
    "state": "MS",
@@ -1681,7 +1681,7 @@
    "level": "high"
   },
   {
-   "slug": "george-county-high-school",
+   "slug": "george-county-hs",
    "name": "George County High School",
    "nces": "280156000228",
    "state": "MS",
@@ -1694,7 +1694,7 @@
    "level": "high"
   },
   {
-   "slug": "george-county-middle-school",
+   "slug": "george-county-ms",
    "name": "George County Middle School",
    "nces": "280156000840",
    "state": "MS",
@@ -1707,7 +1707,7 @@
    "level": "middle"
   },
   {
-   "slug": "germantown-high-school",
+   "slug": "germantown-hs",
    "name": "Germantown High School",
    "nces": "280279001381",
    "state": "MS",
@@ -1720,7 +1720,7 @@
    "level": "high"
   },
   {
-   "slug": "germantown-middle-ms",
+   "slug": "germantown-ms-ms",
    "name": "Germantown Middle",
    "nces": "280279001283",
    "state": "MS",
@@ -1733,7 +1733,7 @@
    "level": "middle"
   },
   {
-   "slug": "graduates-within-reach-academy",
+   "slug": "graduates-within-reach-acad",
    "name": "Graduates Within Reach Academy",
    "nces": "280019501490",
    "state": "MS",
@@ -1746,20 +1746,7 @@
    "level": "high"
   },
   {
-   "slug": "greene-county-high-school-ms",
-   "name": "Greene County High School",
-   "nces": "280159000232",
-   "state": "MS",
-   "city": "Leakesville",
-   "district": "Greene County Schools",
-   "leaid": "2801590",
-   "zip": "39451",
-   "phone": "(601)394-5290",
-   "enrollment": 446,
-   "level": "high"
-  },
-  {
-   "slug": "greene-county-vocational-technical",
+   "slug": "greene-co-voc-tech",
    "name": "Greene County Vocational Technical",
    "nces": "280159001032",
    "state": "MS",
@@ -1772,7 +1759,20 @@
    "level": "high"
   },
   {
-   "slug": "greenville-high-school-ms",
+   "slug": "greene-county-hs-ms",
+   "name": "Greene County High School",
+   "nces": "280159000232",
+   "state": "MS",
+   "city": "Leakesville",
+   "district": "Greene County Schools",
+   "leaid": "2801590",
+   "zip": "39451",
+   "phone": "(601)394-5290",
+   "enrollment": 446,
+   "level": "high"
+  },
+  {
+   "slug": "greenville-hs-ms",
    "name": "Greenville High School",
    "nces": "280162000244",
    "state": "MS",
@@ -1785,7 +1785,7 @@
    "level": "high"
   },
   {
-   "slug": "greenville-technical-center",
+   "slug": "greenville-tech-ctr",
    "name": "Greenville Technical Center",
    "nces": "280162000243",
    "state": "MS",
@@ -1798,7 +1798,7 @@
    "level": "high"
   },
   {
-   "slug": "greenwood-high-school-votech",
+   "slug": "greenwood-high-votech",
    "name": "Greenwood High School/Votech",
    "nces": "280019801516",
    "state": "MS",
@@ -1811,7 +1811,7 @@
    "level": "high"
   },
   {
-   "slug": "greenwood-middle-school-ms",
+   "slug": "greenwood-ms-ms",
    "name": "Greenwood Middle School",
    "nces": "280019801522",
    "state": "MS",
@@ -1824,7 +1824,7 @@
    "level": "middle"
   },
   {
-   "slug": "grenada-enrichment-and-transition-cen",
+   "slug": "grenada-enrichment-transition-cen",
    "name": "Grenada Enrichment & Transition Cen",
    "nces": "280168000266",
    "state": "MS",
@@ -1837,7 +1837,7 @@
    "level": "high"
   },
   {
-   "slug": "grenada-high-school",
+   "slug": "grenada-hs",
    "name": "Grenada High School",
    "nces": "280168000262",
    "state": "MS",
@@ -1850,7 +1850,7 @@
    "level": "high"
   },
   {
-   "slug": "grenada-middle-school",
+   "slug": "grenada-ms",
    "name": "Grenada Middle School",
    "nces": "280168000264",
    "state": "MS",
@@ -1876,7 +1876,7 @@
    "level": "high"
   },
   {
-   "slug": "gulfport-central-middle",
+   "slug": "gulfport-central-ms",
    "name": "Gulfport Central Middle",
    "nces": "280171000272",
    "state": "MS",
@@ -1889,7 +1889,7 @@
    "level": "middle"
   },
   {
-   "slug": "gulfport-high-school",
+   "slug": "gulfport-hs",
    "name": "Gulfport High School",
    "nces": "280171000276",
    "state": "MS",
@@ -1902,7 +1902,7 @@
    "level": "high"
   },
   {
-   "slug": "gulfport-vocational-annex",
+   "slug": "gulfport-voc-annex",
    "name": "Gulfport Vocational Annex",
    "nces": "280171001113",
    "state": "MS",
@@ -1915,7 +1915,7 @@
    "level": "high"
   },
   {
-   "slug": "guntown-middle-school",
+   "slug": "guntown-ms",
    "name": "Guntown Middle School",
    "nces": "280255000492",
    "state": "MS",
@@ -1928,7 +1928,7 @@
    "level": "middle"
   },
   {
-   "slug": "h-w-byers-high-school",
+   "slug": "h-w-byers-hs",
    "name": "H. W. Byers High School",
    "nces": "280285000553",
    "state": "MS",
@@ -1941,7 +1941,7 @@
    "level": "high"
   },
   {
-   "slug": "hancock-county-career-technical-cen",
+   "slug": "hancock-co-career-tech-cen",
    "name": "Hancock County Career Technical Cen",
    "nces": "280174001215",
    "state": "MS",
@@ -1954,7 +1954,7 @@
    "level": "high"
   },
   {
-   "slug": "hancock-high-school-ms",
+   "slug": "hancock-hs-ms",
    "name": "Hancock High School",
    "nces": "280174001153",
    "state": "MS",
@@ -1967,7 +1967,7 @@
    "level": "high"
   },
   {
-   "slug": "hancock-middle-school-ms",
+   "slug": "hancock-ms-ms",
    "name": "Hancock Middle School",
    "nces": "280174001232",
    "state": "MS",
@@ -1980,7 +1980,7 @@
    "level": "middle"
   },
   {
-   "slug": "harper-mccaughan-elementary",
+   "slug": "harper-mccaughan-elem",
    "name": "Harper McCaughan Elementary",
    "nces": "280267000517",
    "state": "MS",
@@ -1993,7 +1993,7 @@
    "level": "middle"
   },
   {
-   "slug": "harrison-central-high",
+   "slug": "harrison-central-hs",
    "name": "Harrison Central High",
    "nces": "280177000288",
    "state": "MS",
@@ -2006,7 +2006,7 @@
    "level": "high"
   },
   {
-   "slug": "harrison-county-alternative-school",
+   "slug": "harrison-co-alternative",
    "name": "Harrison County Alternative School",
    "nces": "280177000960",
    "state": "MS",
@@ -2019,7 +2019,7 @@
    "level": "high"
   },
   {
-   "slug": "harrison-county-career-and-technical-center",
+   "slug": "harrison-co-career-tech-ctr",
    "name": "Harrison County Career and Technical Center",
    "nces": "280177000290",
    "state": "MS",
@@ -2032,7 +2032,7 @@
    "level": "high"
   },
   {
-   "slug": "hattiesburg-high-school",
+   "slug": "hattiesburg-hs",
    "name": "Hattiesburg High School",
    "nces": "280180000310",
    "state": "MS",
@@ -2045,7 +2045,7 @@
    "level": "high"
   },
   {
-   "slug": "hattiesburg-steam-academy",
+   "slug": "hattiesburg-steam-acad",
    "name": "Hattiesburg STEAM Academy",
    "nces": "280180001444",
    "state": "MS",
@@ -2058,7 +2058,7 @@
    "level": "middle"
   },
   {
-   "slug": "hawkins-middle-school-ms",
+   "slug": "hawkins-ms-ms",
    "name": "Hawkins Middle School",
    "nces": "280147000214",
    "state": "MS",
@@ -2071,7 +2071,7 @@
    "level": "middle"
   },
   {
-   "slug": "hazlehurst-high-school",
+   "slug": "hazlehurst-hs",
    "name": "Hazlehurst High School",
    "nces": "280183000315",
    "state": "MS",
@@ -2084,7 +2084,7 @@
    "level": "high"
   },
   {
-   "slug": "hazlehurst-middle-school",
+   "slug": "hazlehurst-ms",
    "name": "Hazlehurst Middle School",
    "nces": "280183000316",
    "state": "MS",
@@ -2097,7 +2097,7 @@
    "level": "middle"
   },
   {
-   "slug": "heidelberg-high-school",
+   "slug": "heidelberg-hs",
    "name": "Heidelberg High School",
    "nces": "280138000204",
    "state": "MS",
@@ -2110,7 +2110,7 @@
    "level": "high"
   },
   {
-   "slug": "heidelberg-jr-high-school",
+   "slug": "heidelberg-jr-hs",
    "name": "Heidelberg Jr. High School",
    "nces": "280138001315",
    "state": "MS",
@@ -2123,7 +2123,7 @@
    "level": "middle"
   },
   {
-   "slug": "hernando-high-school-ms",
+   "slug": "hernando-hs-ms",
    "name": "Hernando High School",
    "nces": "280132000187",
    "state": "MS",
@@ -2136,7 +2136,7 @@
    "level": "high"
   },
   {
-   "slug": "hernando-middle-school",
+   "slug": "hernando-ms",
    "name": "Hernando Middle School",
    "nces": "280132000140",
    "state": "MS",
@@ -2149,7 +2149,7 @@
    "level": "middle"
   },
   {
-   "slug": "higgins-middle-school",
+   "slug": "higgins-ms",
    "name": "Higgins Middle School",
    "nces": "280288000554",
    "state": "MS",
@@ -2162,7 +2162,7 @@
    "level": "middle"
   },
   {
-   "slug": "hinds-co-career-technical-center",
+   "slug": "hinds-co-career-tech-ctr",
    "name": "Hinds Co Career/Technical Center",
    "nces": "280186000324",
    "state": "MS",
@@ -2175,7 +2175,7 @@
    "level": "high"
   },
   {
-   "slug": "hinds-community-vicksburg-center",
+   "slug": "hinds-comm-vicksburg-ctr",
    "name": "Hinds Community Vicksburg Center",
    "nces": "280447001016",
    "state": "MS",
@@ -2188,7 +2188,7 @@
    "level": "high"
   },
   {
-   "slug": "holly-springs-career-and-tech-center",
+   "slug": "holly-springs-career-tech-ctr",
    "name": "Holly Springs Career & Tech Center",
    "nces": "280195000338",
    "state": "MS",
@@ -2201,7 +2201,7 @@
    "level": "high"
   },
   {
-   "slug": "holly-springs-high-school",
+   "slug": "holly-springs-hs-ms",
    "name": "Holly Springs High School",
    "nces": "280195000335",
    "state": "MS",
@@ -2214,7 +2214,7 @@
    "level": "high"
   },
   {
-   "slug": "holly-springs-intermediate-school",
+   "slug": "holly-springs-is",
    "name": "Holly Springs Intermediate School",
    "nces": "280195000336",
    "state": "MS",
@@ -2227,7 +2227,7 @@
    "level": "middle"
   },
   {
-   "slug": "holly-springs-junior-high-school",
+   "slug": "holly-springs-jhs",
    "name": "Holly Springs Junior High School",
    "nces": "280195001248",
    "state": "MS",
@@ -2240,7 +2240,7 @@
    "level": "middle"
   },
   {
-   "slug": "holmes-co-career-technical-center",
+   "slug": "holmes-co-career-tech-ctr",
    "name": "Holmes Co Career Technical Center",
    "nces": "280019501505",
    "state": "MS",
@@ -2253,7 +2253,7 @@
    "level": "high"
   },
   {
-   "slug": "holmes-county-central-high-school",
+   "slug": "holmes-co-central-hs",
    "name": "Holmes County Central High School",
    "nces": "280019501488",
    "state": "MS",
@@ -2266,7 +2266,7 @@
    "level": "high"
   },
   {
-   "slug": "horn-lake-high-school",
+   "slug": "horn-lake-hs",
    "name": "Horn Lake High School",
    "nces": "280132000190",
    "state": "MS",
@@ -2279,7 +2279,7 @@
    "level": "high"
   },
   {
-   "slug": "horn-lake-middle-school",
+   "slug": "horn-lake-ms",
    "name": "Horn Lake Middle School",
    "nces": "280132000191",
    "state": "MS",
@@ -2292,7 +2292,7 @@
    "level": "middle"
   },
   {
-   "slug": "houston-alternative-school",
+   "slug": "houston-alternative",
    "name": "Houston Alternative School",
    "nces": "280020001541",
    "state": "MS",
@@ -2305,7 +2305,7 @@
    "level": "high"
   },
   {
-   "slug": "houston-career-and-technology-ed",
+   "slug": "houston-career-technology-ed",
    "name": "Houston Career & Technology Ed.",
    "nces": "280020001540",
    "state": "MS",
@@ -2318,7 +2318,7 @@
    "level": "high"
   },
   {
-   "slug": "houston-high-school-ms",
+   "slug": "houston-hs-ms",
    "name": "Houston High School",
    "nces": "280020001536",
    "state": "MS",
@@ -2331,7 +2331,7 @@
    "level": "high"
   },
   {
-   "slug": "houston-middle-school-ms",
+   "slug": "houston-ms-ms",
    "name": "Houston Middle School",
    "nces": "280020001538",
    "state": "MS",
@@ -2344,7 +2344,7 @@
    "level": "middle"
   },
   {
-   "slug": "huey-l-porter-middle",
+   "slug": "huey-l-porter-ms",
    "name": "Huey L Porter Middle",
    "nces": "280090001394",
    "state": "MS",
@@ -2357,20 +2357,7 @@
    "level": "middle"
   },
   {
-   "slug": "humphreys-co-voc-center",
-   "name": "Humphreys Co Voc Center",
-   "nces": "280204000348",
-   "state": "MS",
-   "city": "Belzoni",
-   "district": "MS Achievement SD of Humphreys County",
-   "leaid": "2802040",
-   "zip": "39038",
-   "phone": "(662)247-6030",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "humphreys-county-high-school",
+   "slug": "humphreys-co-hs",
    "name": "Humphreys County High School",
    "nces": "280204001041",
    "state": "MS",
@@ -2383,7 +2370,20 @@
    "level": "high"
   },
   {
-   "slug": "independence-high-school-ms",
+   "slug": "humphreys-co-voc-ctr",
+   "name": "Humphreys Co Voc Center",
+   "nces": "280204000348",
+   "state": "MS",
+   "city": "Belzoni",
+   "district": "MS Achievement SD of Humphreys County",
+   "leaid": "2802040",
+   "zip": "39038",
+   "phone": "(662)247-6030",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "independence-hs-ms",
    "name": "Independence High School",
    "nces": "280423000800",
    "state": "MS",
@@ -2396,7 +2396,7 @@
    "level": "high"
   },
   {
-   "slug": "indianola-career-and-tech-center",
+   "slug": "indianola-career-tech-ctr",
    "name": "Indianola Career & Tech Center",
    "nces": "280018701427",
    "state": "MS",
@@ -2409,7 +2409,7 @@
    "level": "high"
   },
   {
-   "slug": "itawamba-agricultural-high-school",
+   "slug": "itawamba-ag-hs",
    "name": "Itawamba Agricultural High School",
    "nces": "280210000949",
    "state": "MS",
@@ -2422,7 +2422,7 @@
    "level": "high"
   },
   {
-   "slug": "itawamba-career-and-technical-center",
+   "slug": "itawamba-career-tech-ctr",
    "name": "Itawamba Career & Technical Center",
    "nces": "280210000360",
    "state": "MS",
@@ -2435,7 +2435,7 @@
    "level": "high"
   },
   {
-   "slug": "iuka-middle-school",
+   "slug": "iuka-ms",
    "name": "Iuka Middle School",
    "nces": "280426001226",
    "state": "MS",
@@ -2448,7 +2448,7 @@
    "level": "middle"
   },
   {
-   "slug": "j-z-george-high-school",
+   "slug": "j-z-george-hs",
    "name": "J.Z. George High School",
    "nces": "280093000104",
    "state": "MS",
@@ -2461,7 +2461,7 @@
    "level": "high"
   },
   {
-   "slug": "jackson-county-vocational-center",
+   "slug": "jackson-co-voc-ctr",
    "name": "Jackson County Vocational Center",
    "nces": "280216001051",
    "state": "MS",
@@ -2474,20 +2474,7 @@
    "level": "high"
   },
   {
-   "slug": "jeff-davis-co-voc-tech-center",
-   "name": "Jeff Davis Co Voc Tech Center",
-   "nces": "280225000431",
-   "state": "MS",
-   "city": "Carson",
-   "district": "Jeff Davis County School District",
-   "leaid": "2802250",
-   "zip": "39427",
-   "phone": "(601)792-5005",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "jeff-davis-county-middle-school",
+   "slug": "jeff-davis-co-ms",
    "name": "Jeff Davis County Middle School",
    "nces": "280225001587",
    "state": "MS",
@@ -2500,7 +2487,20 @@
    "level": "middle"
   },
   {
-   "slug": "jefferson-county-high",
+   "slug": "jeff-davis-co-voc-tech-ctr",
+   "name": "Jeff Davis Co Voc Tech Center",
+   "nces": "280225000431",
+   "state": "MS",
+   "city": "Carson",
+   "district": "Jeff Davis County School District",
+   "leaid": "2802250",
+   "zip": "39427",
+   "phone": "(601)792-5005",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "jefferson-co-hs-ms",
    "name": "Jefferson County High",
    "nces": "280222000427",
    "state": "MS",
@@ -2513,7 +2513,7 @@
    "level": "high"
   },
   {
-   "slug": "jefferson-county-middle-school-ms",
+   "slug": "jefferson-co-ms-ms",
    "name": "Jefferson County Middle School",
    "nces": "280222001609",
    "state": "MS",
@@ -2526,7 +2526,7 @@
    "level": "middle"
   },
   {
-   "slug": "jefferson-davis-county-high-school",
+   "slug": "jefferson-davis-co-hs",
    "name": "Jefferson Davis County High School",
    "nces": "280225000429",
    "state": "MS",
@@ -2539,7 +2539,7 @@
    "level": "high"
   },
   {
-   "slug": "jefferson-middle-school-ms",
+   "slug": "jefferson-ms-ms",
    "name": "Jefferson Middle School",
    "nces": "280117000151",
    "state": "MS",
@@ -2552,7 +2552,7 @@
    "level": "middle"
   },
   {
-   "slug": "jim-hill-high-school",
+   "slug": "jim-hill-hs",
    "name": "Jim Hill High School",
    "nces": "280219000390",
    "state": "MS",
@@ -2565,7 +2565,7 @@
    "level": "high"
   },
   {
-   "slug": "joe-barnes-vocational-center",
+   "slug": "joe-barnes-voc-ctr",
    "name": "Joe Barnes Vocational Center",
    "nces": "280018501420",
    "state": "MS",
@@ -2578,7 +2578,7 @@
    "level": "high"
   },
   {
-   "slug": "jones-co-career-and-technical-education-ctr",
+   "slug": "jones-co-career-tech-education-ctr",
    "name": "Jones Co Career & Technical Education Ctr",
    "nces": "280228000436",
    "state": "MS",
@@ -2591,7 +2591,7 @@
    "level": "high"
   },
   {
-   "slug": "kemper-county-high-school",
+   "slug": "kemper-county-hs",
    "name": "Kemper County High School",
    "nces": "280231001116",
    "state": "MS",
@@ -2604,7 +2604,7 @@
    "level": "high"
   },
   {
-   "slug": "kemper-county-middle-school",
+   "slug": "kemper-county-ms",
    "name": "Kemper County Middle School",
    "nces": "280231001489",
    "state": "MS",
@@ -2630,7 +2630,7 @@
    "level": "high"
   },
   {
-   "slug": "kirksey-middle-school-ms",
+   "slug": "kirksey-ms-ms",
    "name": "Kirksey Middle School",
    "nces": "280219001365",
    "state": "MS",
@@ -2643,7 +2643,7 @@
    "level": "middle"
   },
   {
-   "slug": "kosciusko-attala-career-technical-c",
+   "slug": "kosciusko-attala-career-tech-c",
    "name": "Kosciusko Attala Career Technical C",
    "nces": "280051001020",
    "state": "MS",
@@ -2656,7 +2656,7 @@
    "level": "high"
   },
   {
-   "slug": "kosciusko-jr-high-school",
+   "slug": "kosciusko-jr-hs",
    "name": "Kosciusko Jr High School",
    "nces": "280234000457",
    "state": "MS",
@@ -2669,7 +2669,7 @@
    "level": "middle"
   },
   {
-   "slug": "kosciusko-senior-high-school",
+   "slug": "kosciusko-shs",
    "name": "Kosciusko Senior High School",
    "nces": "280234000460",
    "state": "MS",
@@ -2682,7 +2682,7 @@
    "level": "high"
   },
   {
-   "slug": "kossuth-high-school",
+   "slug": "kossuth-hs",
    "name": "Kossuth High School",
    "nces": "280039000020",
    "state": "MS",
@@ -2695,7 +2695,7 @@
    "level": "high"
   },
   {
-   "slug": "kossuth-middle-school",
+   "slug": "kossuth-ms",
    "name": "Kossuth Middle School",
    "nces": "280039001566",
    "state": "MS",
@@ -2708,7 +2708,7 @@
    "level": "middle"
   },
   {
-   "slug": "lafayette-high-school-ms",
+   "slug": "lafayette-hs-ms",
    "name": "Lafayette High School",
    "nces": "280237000463",
    "state": "MS",
@@ -2721,7 +2721,7 @@
    "level": "high"
   },
   {
-   "slug": "lafayette-middle-school-ms",
+   "slug": "lafayette-ms-ms",
    "name": "Lafayette Middle School",
    "nces": "280237000967",
    "state": "MS",
@@ -2734,7 +2734,7 @@
    "level": "middle"
   },
   {
-   "slug": "lake-cormorant-high-school",
+   "slug": "lake-cormorant-hs",
    "name": "Lake Cormorant High School",
    "nces": "280132001357",
    "state": "MS",
@@ -2747,7 +2747,7 @@
    "level": "high"
   },
   {
-   "slug": "lake-cormorant-middle-school",
+   "slug": "lake-cormorant-ms",
    "name": "Lake Cormorant Middle School",
    "nces": "280132001282",
    "state": "MS",
@@ -2773,7 +2773,7 @@
    "level": "high"
   },
   {
-   "slug": "lake-middle-school-ms",
+   "slug": "lake-ms-ms",
    "name": "Lake Middle School",
    "nces": "280390001144",
    "state": "MS",
@@ -2786,7 +2786,7 @@
    "level": "middle"
   },
   {
-   "slug": "lamar-co-voc-tech-center",
+   "slug": "lamar-co-voc-tech-ctr",
    "name": "Lamar Co Voc Tech Center",
    "nces": "280240001200",
    "state": "MS",
@@ -2799,7 +2799,7 @@
    "level": "high"
   },
   {
-   "slug": "lanier-junior-senior-high-school",
+   "slug": "lanier-jr-shs",
    "name": "Lanier Junior/Senior High School",
    "nces": "280219000396",
    "state": "MS",
@@ -2812,20 +2812,7 @@
    "level": "high"
   },
   {
-   "slug": "laurel-high-school-ms",
-   "name": "Laurel High School",
-   "nces": "280246000479",
-   "state": "MS",
-   "city": "Laurel",
-   "district": "Laurel School District",
-   "leaid": "2802460",
-   "zip": "39440",
-   "phone": "(601)649-4145",
-   "enrollment": 732,
-   "level": "high"
-  },
-  {
-   "slug": "laurel-high-school-voc-complex",
+   "slug": "laurel-high-voc-complex",
    "name": "Laurel High School Voc Complex",
    "nces": "280246001058",
    "state": "MS",
@@ -2838,7 +2825,20 @@
    "level": "high"
   },
   {
-   "slug": "laurel-middle-school-ms",
+   "slug": "laurel-hs-ms",
+   "name": "Laurel High School",
+   "nces": "280246000479",
+   "state": "MS",
+   "city": "Laurel",
+   "district": "Laurel School District",
+   "leaid": "2802460",
+   "zip": "39440",
+   "phone": "(601)649-4145",
+   "enrollment": 732,
+   "level": "high"
+  },
+  {
+   "slug": "laurel-ms-ms",
    "name": "Laurel Middle School",
    "nces": "280246001345",
    "state": "MS",
@@ -2851,7 +2851,7 @@
    "level": "middle"
   },
   {
-   "slug": "laurel-upper-elementary",
+   "slug": "laurel-upper-elem",
    "name": "Laurel Upper Elementary",
    "nces": "280246001374",
    "state": "MS",
@@ -2864,20 +2864,7 @@
    "level": "middle"
   },
   {
-   "slug": "lawrence-co-tech-and-career-center",
-   "name": "Lawrence Co Tech & Career Center",
-   "nces": "280249001117",
-   "state": "MS",
-   "city": "Monticello",
-   "district": "Lawrence County School District",
-   "leaid": "2802490",
-   "zip": "39654",
-   "phone": "(601)587-9346",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "lawrence-county-high-school-ms",
+   "slug": "lawrence-co-hs-ms",
    "name": "Lawrence County High School",
    "nces": "280249000482",
    "state": "MS",
@@ -2890,7 +2877,20 @@
    "level": "high"
   },
   {
-   "slug": "leake-central-high-school",
+   "slug": "lawrence-co-tech-career-ctr",
+   "name": "Lawrence Co Tech & Career Center",
+   "nces": "280249001117",
+   "state": "MS",
+   "city": "Monticello",
+   "district": "Lawrence County School District",
+   "leaid": "2802490",
+   "zip": "39654",
+   "phone": "(601)587-9346",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "leake-central-hs",
    "name": "Leake Central High School",
    "nces": "280252000487",
    "state": "MS",
@@ -2903,7 +2903,7 @@
    "level": "high"
   },
   {
-   "slug": "leake-central-junior-high-school",
+   "slug": "leake-central-jhs",
    "name": "Leake Central Junior High School",
    "nces": "280252001119",
    "state": "MS",
@@ -2916,7 +2916,7 @@
    "level": "middle"
   },
   {
-   "slug": "leake-co-career-and-technical-center",
+   "slug": "leake-co-career-tech-ctr",
    "name": "Leake Co Career & Technical Center",
    "nces": "280252000238",
    "state": "MS",
@@ -2929,7 +2929,7 @@
    "level": "high"
   },
   {
-   "slug": "leake-county-high-school",
+   "slug": "leake-county-hs",
    "name": "Leake County High School",
    "nces": "280252000490",
    "state": "MS",
@@ -2942,7 +2942,7 @@
    "level": "high"
   },
   {
-   "slug": "leakesville-jr-high",
+   "slug": "leakesville-jr-hs",
    "name": "Leakesville Jr. High",
    "nces": "280159001134",
    "state": "MS",
@@ -2955,7 +2955,20 @@
    "level": "middle"
   },
   {
-   "slug": "lee-co-career-and-technical-school",
+   "slug": "learning-ctr-alternative",
+   "name": "The Learning Center Alternative",
+   "nces": "280018901459",
+   "state": "MS",
+   "city": "Starkville",
+   "district": "Starkville Oktibbeha Consolidated School District",
+   "leaid": "2800189",
+   "zip": "39759",
+   "phone": "(662)323-1462",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "lee-co-career-tech",
    "name": "Lee Co. Career & Technical School",
    "nces": "280255001545",
    "state": "MS",
@@ -2968,7 +2981,7 @@
    "level": "high"
   },
   {
-   "slug": "leflore-county-high-school",
+   "slug": "leflore-co-hs",
    "name": "Leflore County High School",
    "nces": "280019801518",
    "state": "MS",
@@ -2981,7 +2994,7 @@
    "level": "high"
   },
   {
-   "slug": "leflore-legacy-academy",
+   "slug": "leflore-legacy-acad",
    "name": "Leflore Legacy Academy",
    "nces": "280019901531",
    "state": "MS",
@@ -2994,7 +3007,7 @@
    "level": "middle"
   },
   {
-   "slug": "leland-career-and-technical-center",
+   "slug": "leland-career-tech-ctr",
    "name": "Leland Career & Technical Center",
    "nces": "280261000510",
    "state": "MS",
@@ -3007,7 +3020,7 @@
    "level": "high"
   },
   {
-   "slug": "leland-high-school-ms",
+   "slug": "leland-hs-ms",
    "name": "Leland High School",
    "nces": "280261001059",
    "state": "MS",
@@ -3020,7 +3033,7 @@
    "level": "high"
   },
   {
-   "slug": "leland-school-park",
+   "slug": "leland-park",
    "name": "Leland School Park",
    "nces": "280261001472",
    "state": "MS",
@@ -3033,7 +3046,7 @@
    "level": "middle"
   },
   {
-   "slug": "lewisburg-high-school",
+   "slug": "lewisburg-hs-ms",
    "name": "Lewisburg High School",
    "nces": "280132001288",
    "state": "MS",
@@ -3046,7 +3059,7 @@
    "level": "high"
   },
   {
-   "slug": "lewisburg-middle-school-ms",
+   "slug": "lewisburg-ms-ms",
    "name": "Lewisburg Middle School",
    "nces": "280132001343",
    "state": "MS",
@@ -3059,7 +3072,7 @@
    "level": "middle"
   },
   {
-   "slug": "lipsey-middle-school",
+   "slug": "lipsey-ms",
    "name": "Lipsey Middle School",
    "nces": "280084000094",
    "state": "MS",
@@ -3072,7 +3085,7 @@
    "level": "middle"
   },
   {
-   "slug": "long-beach-high-school-ms",
+   "slug": "long-beach-hs-ms",
    "name": "Long Beach High School",
    "nces": "280267000520",
    "state": "MS",
@@ -3085,7 +3098,7 @@
    "level": "high"
   },
   {
-   "slug": "long-beach-middle-school-ms",
+   "slug": "long-beach-ms-ms",
    "name": "Long Beach Middle School",
    "nces": "280267000519",
    "state": "MS",
@@ -3111,7 +3124,7 @@
    "level": "high"
   },
   {
-   "slug": "lovett-elementary-school",
+   "slug": "lovett-es",
    "name": "Lovett Elementary School",
    "nces": "280109001028",
    "state": "MS",
@@ -3137,7 +3150,7 @@
    "level": "high"
   },
   {
-   "slug": "lumberton-high-school",
+   "slug": "lumberton-hs",
    "name": "Lumberton High School",
    "nces": "280240001484",
    "state": "MS",
@@ -3150,7 +3163,7 @@
    "level": "high"
   },
   {
-   "slug": "madison-central-high-school-ms",
+   "slug": "madison-central-hs-ms",
    "name": "Madison Central High School",
    "nces": "280279001220",
    "state": "MS",
@@ -3176,7 +3189,7 @@
    "level": "high"
   },
   {
-   "slug": "madison-middle-school-ms",
+   "slug": "madison-ms-ms",
    "name": "Madison Middle School",
    "nces": "280279001082",
    "state": "MS",
@@ -3189,7 +3202,7 @@
    "level": "middle"
   },
   {
-   "slug": "madison-palmer-high-school",
+   "slug": "madison-palmer-hs",
    "name": "Madison Palmer High School",
    "nces": "280381000730",
    "state": "MS",
@@ -3202,7 +3215,7 @@
    "level": "high"
   },
   {
-   "slug": "magee-high-school",
+   "slug": "magee-hs",
    "name": "Magee High School",
    "nces": "280399000755",
    "state": "MS",
@@ -3215,7 +3228,7 @@
    "level": "high"
   },
   {
-   "slug": "magee-middle-school-ms",
+   "slug": "magee-ms-ms",
    "name": "Magee Middle School",
    "nces": "280399001085",
    "state": "MS",
@@ -3228,7 +3241,7 @@
    "level": "middle"
   },
   {
-   "slug": "magnolia-middle-school-meridian-ms",
+   "slug": "magnolia-ms-meridian-ms",
    "name": "Magnolia Middle School",
    "nces": "280291000564",
    "state": "MS",
@@ -3241,7 +3254,7 @@
    "level": "middle"
   },
   {
-   "slug": "magnolia-middle-school-moss-point-ms",
+   "slug": "magnolia-ms-moss-point-ms",
    "name": "Magnolia Middle School",
    "nces": "280300000592",
    "state": "MS",
@@ -3254,7 +3267,7 @@
    "level": "middle"
   },
   {
-   "slug": "main-street-alternative-school",
+   "slug": "main-street-alternative",
    "name": "Main Street Alternative School",
    "nces": "280186000914",
    "state": "MS",
@@ -3267,7 +3280,7 @@
    "level": "high"
   },
   {
-   "slug": "manning-restart-center",
+   "slug": "manning-restart-ctr",
    "name": "Manning Restart Center",
    "nces": "280162000246",
    "state": "MS",
@@ -3293,7 +3306,7 @@
    "level": "high"
   },
   {
-   "slug": "marshall-co-cte-center",
+   "slug": "marshall-co-cte-ctr",
    "name": "Marshall Co Cte Center",
    "nces": "280285001546",
    "state": "MS",
@@ -3306,7 +3319,7 @@
    "level": "high"
   },
   {
-   "slug": "martin-l-king-career-technology",
+   "slug": "martin-king-career-technology",
    "name": "Martin L King Career Technology",
    "nces": "280471000878",
    "state": "MS",
@@ -3319,7 +3332,7 @@
    "level": "high"
   },
   {
-   "slug": "mcadams-attendance-center",
+   "slug": "mcadams-attendance-ctr",
    "name": "McAdams Attendance Center",
    "nces": "280051000039",
    "state": "MS",
@@ -3332,7 +3345,7 @@
    "level": "high"
   },
   {
-   "slug": "mccomb-high-school",
+   "slug": "mccomb-hs",
    "name": "McComb High School",
    "nces": "280288000556",
    "state": "MS",
@@ -3345,7 +3358,7 @@
    "level": "high"
   },
   {
-   "slug": "mckellar-vocational-center",
+   "slug": "mckellar-voc-ctr",
    "name": "Mckellar Vocational Center",
    "nces": "280120000166",
    "state": "MS",
@@ -3358,7 +3371,7 @@
    "level": "high"
   },
   {
-   "slug": "mclaurin-high-school",
+   "slug": "mclaurin-hs",
    "name": "McLaurin High School",
    "nces": "280383000739",
    "state": "MS",
@@ -3371,7 +3384,7 @@
    "level": "high"
   },
   {
-   "slug": "mendenhall-high-school",
+   "slug": "mendenhall-hs",
    "name": "Mendenhall High School",
    "nces": "280399001086",
    "state": "MS",
@@ -3384,7 +3397,7 @@
    "level": "high"
   },
   {
-   "slug": "meridian-high-school-ms",
+   "slug": "meridian-hs-ms",
    "name": "Meridian High School",
    "nces": "280291000567",
    "state": "MS",
@@ -3397,7 +3410,7 @@
    "level": "high"
   },
   {
-   "slug": "middle-school-of-poplarville",
+   "slug": "middle-poplarville",
    "name": "Middle School of Poplarville",
    "nces": "280372000992",
    "state": "MS",
@@ -3410,7 +3423,7 @@
    "level": "middle"
   },
   {
-   "slug": "midtown-public-charter-school",
+   "slug": "midtown-public-ch",
    "name": "Midtown Public Charter School",
    "nces": "280019001448",
    "state": "MS",
@@ -3423,7 +3436,7 @@
    "level": "middle"
   },
   {
-   "slug": "milam-elementary-school",
+   "slug": "milam-es",
    "name": "Milam Elementary School",
    "nces": "280432001003",
    "state": "MS",
@@ -3436,7 +3449,7 @@
    "level": "middle"
   },
   {
-   "slug": "millsaps-career-and-tech-center",
+   "slug": "millsaps-career-tech-ctr",
    "name": "Millsaps Career & Tech Center",
    "nces": "280018901458",
    "state": "MS",
@@ -3449,7 +3462,7 @@
    "level": "high"
   },
   {
-   "slug": "monroe-co-advanced-learning-center",
+   "slug": "monroe-co-advanced-learning-ctr",
    "name": "Monroe Co Advanced Learning Center",
    "nces": "280294001293",
    "state": "MS",
@@ -3475,7 +3488,7 @@
    "level": "high"
   },
   {
-   "slug": "mooreville-high-school",
+   "slug": "mooreville-hs",
    "name": "Mooreville High School",
    "nces": "280255000494",
    "state": "MS",
@@ -3488,7 +3501,7 @@
    "level": "high"
   },
   {
-   "slug": "mooreville-middle-school",
+   "slug": "mooreville-ms",
    "name": "Mooreville Middle School",
    "nces": "280255001276",
    "state": "MS",
@@ -3501,7 +3514,7 @@
    "level": "middle"
   },
   {
-   "slug": "morgantown-elementary",
+   "slug": "morgantown-elem",
    "name": "Morgantown Elementary",
    "nces": "280303001582",
    "state": "MS",
@@ -3514,7 +3527,7 @@
    "level": "middle"
   },
   {
-   "slug": "morton-high-school-ms",
+   "slug": "morton-hs-ms",
    "name": "Morton High School",
    "nces": "280390001184",
    "state": "MS",
@@ -3527,7 +3540,7 @@
    "level": "high"
   },
   {
-   "slug": "moss-point-career-and-technical-educa",
+   "slug": "moss-point-career-tech-educa",
    "name": "Moss Point Career & Technical Educa",
    "nces": "280300001133",
    "state": "MS",
@@ -3540,7 +3553,7 @@
    "level": "high"
   },
   {
-   "slug": "moss-point-high-school",
+   "slug": "moss-point-hs",
    "name": "Moss Point High School",
    "nces": "280300000587",
    "state": "MS",
@@ -3553,20 +3566,7 @@
    "level": "high"
   },
   {
-   "slug": "ms-school-for-math-and-science",
-   "name": "Ms School for Math and Science",
-   "nces": "280119401201",
-   "state": "MS",
-   "city": "Columbus",
-   "district": "Mississippi School for Mathematics and Science",
-   "leaid": "2801194",
-   "zip": "39701",
-   "phone": "(662)329-7672",
-   "enrollment": 240,
-   "level": "high"
-  },
-  {
-   "slug": "ms-school-of-the-arts",
+   "slug": "ms-arts",
    "name": "MS School of the Arts",
    "nces": "280003101574",
    "state": "MS",
@@ -3579,7 +3579,20 @@
    "level": "high"
   },
   {
-   "slug": "murrah-high-school",
+   "slug": "ms-math-science",
+   "name": "Ms School for Math and Science",
+   "nces": "280119401201",
+   "state": "MS",
+   "city": "Columbus",
+   "district": "Mississippi School for Mathematics and Science",
+   "leaid": "2801194",
+   "zip": "39701",
+   "phone": "(662)329-7672",
+   "enrollment": 240,
+   "level": "high"
+  },
+  {
+   "slug": "murrah-hs",
    "name": "Murrah High School",
    "nces": "280219000403",
    "state": "MS",
@@ -3592,7 +3605,20 @@
    "level": "high"
   },
   {
-   "slug": "n-h-pilate-middle-school",
+   "slug": "n-delta-alternative",
+   "name": "North Delta Alternative School",
+   "nces": "280465000729",
+   "state": "MS",
+   "city": "Webb",
+   "district": "West Tallahatchie School District",
+   "leaid": "2804650",
+   "zip": "38966",
+   "phone": "(662)375-8829",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "n-h-pilate-ms",
    "name": "N H Pilate Middle School",
    "nces": "280318001179",
    "state": "MS",
@@ -3605,7 +3631,85 @@
    "level": "middle"
   },
   {
-   "slug": "n-r-burger-middle",
+   "slug": "n-panola-voc-comp",
+   "name": "North Panola Voc Comp",
+   "nces": "280321000631",
+   "state": "MS",
+   "city": "Como",
+   "district": "North Panola",
+   "leaid": "2803210",
+   "zip": "38619",
+   "phone": "(662)526-5804",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "n-pike-career-tech-cente",
+   "name": "North Pike Career & Technical Cente",
+   "nces": "280324001436",
+   "state": "MS",
+   "city": "Summit",
+   "district": "North Pike Schools",
+   "leaid": "2803240",
+   "zip": "39666",
+   "phone": "(601)276-3594",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "n-pike-upper-es",
+   "name": "North Pike Upper Elementary School",
+   "nces": "280324001509",
+   "state": "MS",
+   "city": "Summit",
+   "district": "North Pike Schools",
+   "leaid": "2803240",
+   "zip": "39666",
+   "phone": "(601)465-0100",
+   "enrollment": 317,
+   "level": "middle"
+  },
+  {
+   "slug": "n-pontotoc-hs",
+   "name": "North Pontotoc High School",
+   "nces": "280366000701",
+   "state": "MS",
+   "city": "Ecru",
+   "district": "Pontotoc County School District",
+   "leaid": "2803660",
+   "zip": "38841",
+   "phone": "(662)489-5612",
+   "enrollment": 488,
+   "level": "high"
+  },
+  {
+   "slug": "n-pontotoc-ms",
+   "name": "North Pontotoc Middle School",
+   "nces": "280366001009",
+   "state": "MS",
+   "city": "Ecru",
+   "district": "Pontotoc County School District",
+   "leaid": "2803660",
+   "zip": "38841",
+   "phone": "(662)662-2479",
+   "enrollment": 308,
+   "level": "middle"
+  },
+  {
+   "slug": "n-pontotoc-upper-elem",
+   "name": "North Pontotoc Upper Elem",
+   "nces": "280366001384",
+   "state": "MS",
+   "city": "Ecru",
+   "district": "Pontotoc County School District",
+   "leaid": "2803660",
+   "zip": "38841",
+   "phone": "(662)489-2295",
+   "enrollment": 297,
+   "level": "middle"
+  },
+  {
+   "slug": "n-r-burger-ms",
    "name": "N R Burger Middle",
    "nces": "280180000980",
    "state": "MS",
@@ -3616,6 +3720,19 @@
    "phone": "(601)582-0536",
    "enrollment": 525,
    "level": "middle"
+  },
+  {
+   "slug": "n-tippah-voc-tech-ctr",
+   "name": "North South Tippah Voc Tech Center",
+   "nces": "280411001090",
+   "state": "MS",
+   "city": "Ripley",
+   "district": "South Tippah School District",
+   "leaid": "2804110",
+   "zip": "38663",
+   "phone": "(662)837-9798",
+   "enrollment": null,
+   "level": "high"
   },
   {
    "slug": "natchez-early-college-co-lin",
@@ -3631,7 +3748,7 @@
    "level": "high"
   },
   {
-   "slug": "natchez-high-school",
+   "slug": "natchez-hs",
    "name": "Natchez High School",
    "nces": "280303000608",
    "state": "MS",
@@ -3657,358 +3774,7 @@
    "level": "middle"
   },
   {
-   "slug": "neshoba-central-high-school",
-   "name": "Neshoba Central High School",
-   "nces": "280306000612",
-   "state": "MS",
-   "city": "Philadelphia",
-   "district": "Neshoba County Schools",
-   "leaid": "2803060",
-   "zip": "39350",
-   "phone": "(601)656-3654",
-   "enrollment": 908,
-   "level": "high"
-  },
-  {
-   "slug": "neshoba-central-middle-school",
-   "name": "Neshoba Central Middle School",
-   "nces": "280306000990",
-   "state": "MS",
-   "city": "Philadelphia",
-   "district": "Neshoba County Schools",
-   "leaid": "2803060",
-   "zip": "39350",
-   "phone": "(601)656-4636",
-   "enrollment": 645,
-   "level": "middle"
-  },
-  {
-   "slug": "nettleton-high-school-ms",
-   "name": "Nettleton High School",
-   "nces": "280309000613",
-   "state": "MS",
-   "city": "Nettleton",
-   "district": "Nettleton School District",
-   "leaid": "2803090",
-   "zip": "38858",
-   "phone": "(662)963-2306",
-   "enrollment": 316,
-   "level": "high"
-  },
-  {
-   "slug": "nettleton-junior-high",
-   "name": "Nettleton Junior High",
-   "nces": "280309001159",
-   "state": "MS",
-   "city": "Nettleton",
-   "district": "Nettleton School District",
-   "leaid": "2803090",
-   "zip": "38858",
-   "phone": "(662)963-7400",
-   "enrollment": 243,
-   "level": "middle"
-  },
-  {
-   "slug": "new-albany-high-school-ms",
-   "name": "New Albany High School",
-   "nces": "280312000615",
-   "state": "MS",
-   "city": "New Albany",
-   "district": "New Albany Public Schools",
-   "leaid": "2803120",
-   "zip": "38652",
-   "phone": "(662)534-1805",
-   "enrollment": 605,
-   "level": "high"
-  },
-  {
-   "slug": "new-albany-middle-school-ms",
-   "name": "New Albany Middle School",
-   "nces": "280312000618",
-   "state": "MS",
-   "city": "New Albany",
-   "district": "New Albany Public Schools",
-   "leaid": "2803120",
-   "zip": "38652",
-   "phone": "(662)534-1820",
-   "enrollment": 470,
-   "level": "middle"
-  },
-  {
-   "slug": "new-hope-high-school-ms",
-   "name": "New Hope High School",
-   "nces": "280273001127",
-   "state": "MS",
-   "city": "Columbus",
-   "district": "Lowndes County School District",
-   "leaid": "2802730",
-   "zip": "39702",
-   "phone": "(662)244-4701",
-   "enrollment": 787,
-   "level": "high"
-  },
-  {
-   "slug": "new-hope-middle-school-ms",
-   "name": "New Hope Middle School",
-   "nces": "280273001128",
-   "state": "MS",
-   "city": "Columbus",
-   "district": "Lowndes County School District",
-   "leaid": "2802730",
-   "zip": "39702",
-   "phone": "(662)244-4740",
-   "enrollment": 604,
-   "level": "middle"
-  },
-  {
-   "slug": "new-site-high-school",
-   "name": "New Site High School",
-   "nces": "280375000719",
-   "state": "MS",
-   "city": "New Site",
-   "district": "Prentiss County School District",
-   "leaid": "2803750",
-   "zip": "38859",
-   "phone": "(662)728-5205",
-   "enrollment": 239,
-   "level": "high"
-  },
-  {
-   "slug": "newton-county-high-school",
-   "name": "Newton County High School",
-   "nces": "280315001135",
-   "state": "MS",
-   "city": "Decatur",
-   "district": "Newton County School District",
-   "leaid": "2803150",
-   "zip": "39327",
-   "phone": "(601)635-4261",
-   "enrollment": 768,
-   "level": "high"
-  },
-  {
-   "slug": "newton-high-school-ms",
-   "name": "Newton High School",
-   "nces": "280318000626",
-   "state": "MS",
-   "city": "Newton",
-   "district": "Newton Municipal School District",
-   "leaid": "2803180",
-   "zip": "39345",
-   "phone": "(601)683-2232",
-   "enrollment": 237,
-   "level": "high"
-  },
-  {
-   "slug": "newton-municipal-career-center",
-   "name": "Newton Municipal Career Center",
-   "nces": "280318001138",
-   "state": "MS",
-   "city": "Newton",
-   "district": "Newton Municipal School District",
-   "leaid": "2803180",
-   "zip": "39345",
-   "phone": "(601)683-6338",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "nichols-middle-school-ms",
-   "name": "Nichols Middle School",
-   "nces": "280090000103",
-   "state": "MS",
-   "city": "Canton",
-   "district": "Canton Public Schools",
-   "leaid": "2800900",
-   "zip": "39046",
-   "phone": "(601)859-3741",
-   "enrollment": 362,
-   "level": "middle"
-  },
-  {
-   "slug": "north-delta-alternative-school",
-   "name": "North Delta Alternative School",
-   "nces": "280465000729",
-   "state": "MS",
-   "city": "Webb",
-   "district": "West Tallahatchie School District",
-   "leaid": "2804650",
-   "zip": "38966",
-   "phone": "(662)375-8829",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "north-forrest-high-school",
-   "name": "North Forrest High School",
-   "nces": "280149000218",
-   "state": "MS",
-   "city": "Hattiesburg",
-   "district": "Forrest County School District",
-   "leaid": "2801490",
-   "zip": "39401",
-   "phone": "(601)545-9304",
-   "enrollment": 349,
-   "level": "high"
-  },
-  {
-   "slug": "north-panola-high-school",
-   "name": "North Panola High School",
-   "nces": "280321000630",
-   "state": "MS",
-   "city": "Sardis",
-   "district": "North Panola",
-   "leaid": "2803210",
-   "zip": "38666",
-   "phone": "(662)487-1070",
-   "enrollment": 329,
-   "level": "high"
-  },
-  {
-   "slug": "north-panola-middle-school",
-   "name": "North Panola Middle School",
-   "nces": "280321001339",
-   "state": "MS",
-   "city": "Como",
-   "district": "North Panola",
-   "leaid": "2803210",
-   "zip": "38619",
-   "phone": "(662)526-5938",
-   "enrollment": 243,
-   "level": "middle"
-  },
-  {
-   "slug": "north-panola-voc-comp",
-   "name": "North Panola Voc Comp",
-   "nces": "280321000631",
-   "state": "MS",
-   "city": "Como",
-   "district": "North Panola",
-   "leaid": "2803210",
-   "zip": "38619",
-   "phone": "(662)526-5804",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "north-pike-career-and-technical-cente",
-   "name": "North Pike Career & Technical Cente",
-   "nces": "280324001436",
-   "state": "MS",
-   "city": "Summit",
-   "district": "North Pike Schools",
-   "leaid": "2803240",
-   "zip": "39666",
-   "phone": "(601)276-3594",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "north-pike-high-school",
-   "name": "North Pike High School",
-   "nces": "280324000636",
-   "state": "MS",
-   "city": "Summit",
-   "district": "North Pike Schools",
-   "leaid": "2803240",
-   "zip": "39666",
-   "phone": "(601)276-2175",
-   "enrollment": 687,
-   "level": "high"
-  },
-  {
-   "slug": "north-pike-junior-high",
-   "name": "North Pike Junior High",
-   "nces": "280324000635",
-   "state": "MS",
-   "city": "Summit",
-   "district": "North Pike Schools",
-   "leaid": "2803240",
-   "zip": "39666",
-   "phone": "(601)684-3283",
-   "enrollment": 350,
-   "level": "middle"
-  },
-  {
-   "slug": "north-pike-upper-elementary-school",
-   "name": "North Pike Upper Elementary School",
-   "nces": "280324001509",
-   "state": "MS",
-   "city": "Summit",
-   "district": "North Pike Schools",
-   "leaid": "2803240",
-   "zip": "39666",
-   "phone": "(601)465-0100",
-   "enrollment": 317,
-   "level": "middle"
-  },
-  {
-   "slug": "north-pontotoc-high-school",
-   "name": "North Pontotoc High School",
-   "nces": "280366000701",
-   "state": "MS",
-   "city": "Ecru",
-   "district": "Pontotoc County School District",
-   "leaid": "2803660",
-   "zip": "38841",
-   "phone": "(662)489-5612",
-   "enrollment": 488,
-   "level": "high"
-  },
-  {
-   "slug": "north-pontotoc-middle-school",
-   "name": "North Pontotoc Middle School",
-   "nces": "280366001009",
-   "state": "MS",
-   "city": "Ecru",
-   "district": "Pontotoc County School District",
-   "leaid": "2803660",
-   "zip": "38841",
-   "phone": "(662)662-2479",
-   "enrollment": 308,
-   "level": "middle"
-  },
-  {
-   "slug": "north-pontotoc-upper-elem",
-   "name": "North Pontotoc Upper Elem",
-   "nces": "280366001384",
-   "state": "MS",
-   "city": "Ecru",
-   "district": "Pontotoc County School District",
-   "leaid": "2803660",
-   "zip": "38841",
-   "phone": "(662)489-2295",
-   "enrollment": 297,
-   "level": "middle"
-  },
-  {
-   "slug": "north-south-tippah-voc-tech-center",
-   "name": "North South Tippah Voc Tech Center",
-   "nces": "280411001090",
-   "state": "MS",
-   "city": "Ripley",
-   "district": "South Tippah School District",
-   "leaid": "2804110",
-   "zip": "38663",
-   "phone": "(662)837-9798",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "northeast-high-school-ms",
-   "name": "Northeast High School",
-   "nces": "280243000469",
-   "state": "MS",
-   "city": "Meridian",
-   "district": "Lauderdale County School District",
-   "leaid": "2802430",
-   "zip": "39305",
-   "phone": "(601)679-8523",
-   "enrollment": 608,
-   "level": "high"
-  },
-  {
-   "slug": "northeast-jones-high-school",
+   "slug": "ne-jones-hs",
    "name": "Northeast Jones High School",
    "nces": "280228000443",
    "state": "MS",
@@ -4021,20 +3787,7 @@
    "level": "high"
   },
   {
-   "slug": "northeast-middle-school-ms",
-   "name": "Northeast Middle School",
-   "nces": "280243000568",
-   "state": "MS",
-   "city": "Meridian",
-   "district": "Lauderdale County School District",
-   "leaid": "2802430",
-   "zip": "39305",
-   "phone": "(601)483-3532",
-   "enrollment": 520,
-   "level": "middle"
-  },
-  {
-   "slug": "northeast-ms-regional-alternative",
+   "slug": "ne-ms-reg-alternative",
    "name": "Northeast Ms Regional Alternative",
    "nces": "280082000911",
    "state": "MS",
@@ -4047,7 +3800,267 @@
    "level": "high"
   },
   {
-   "slug": "northside-high-school-ms",
+   "slug": "neshoba-central-hs",
+   "name": "Neshoba Central High School",
+   "nces": "280306000612",
+   "state": "MS",
+   "city": "Philadelphia",
+   "district": "Neshoba County Schools",
+   "leaid": "2803060",
+   "zip": "39350",
+   "phone": "(601)656-3654",
+   "enrollment": 908,
+   "level": "high"
+  },
+  {
+   "slug": "neshoba-central-ms",
+   "name": "Neshoba Central Middle School",
+   "nces": "280306000990",
+   "state": "MS",
+   "city": "Philadelphia",
+   "district": "Neshoba County Schools",
+   "leaid": "2803060",
+   "zip": "39350",
+   "phone": "(601)656-4636",
+   "enrollment": 645,
+   "level": "middle"
+  },
+  {
+   "slug": "nettleton-hs-ms",
+   "name": "Nettleton High School",
+   "nces": "280309000613",
+   "state": "MS",
+   "city": "Nettleton",
+   "district": "Nettleton School District",
+   "leaid": "2803090",
+   "zip": "38858",
+   "phone": "(662)963-2306",
+   "enrollment": 316,
+   "level": "high"
+  },
+  {
+   "slug": "nettleton-jhs-ms",
+   "name": "Nettleton Junior High",
+   "nces": "280309001159",
+   "state": "MS",
+   "city": "Nettleton",
+   "district": "Nettleton School District",
+   "leaid": "2803090",
+   "zip": "38858",
+   "phone": "(662)963-7400",
+   "enrollment": 243,
+   "level": "middle"
+  },
+  {
+   "slug": "new-albany-hs-ms",
+   "name": "New Albany High School",
+   "nces": "280312000615",
+   "state": "MS",
+   "city": "New Albany",
+   "district": "New Albany Public Schools",
+   "leaid": "2803120",
+   "zip": "38652",
+   "phone": "(662)534-1805",
+   "enrollment": 605,
+   "level": "high"
+  },
+  {
+   "slug": "new-albany-ms-ms",
+   "name": "New Albany Middle School",
+   "nces": "280312000618",
+   "state": "MS",
+   "city": "New Albany",
+   "district": "New Albany Public Schools",
+   "leaid": "2803120",
+   "zip": "38652",
+   "phone": "(662)534-1820",
+   "enrollment": 470,
+   "level": "middle"
+  },
+  {
+   "slug": "new-hope-hs-ms",
+   "name": "New Hope High School",
+   "nces": "280273001127",
+   "state": "MS",
+   "city": "Columbus",
+   "district": "Lowndes County School District",
+   "leaid": "2802730",
+   "zip": "39702",
+   "phone": "(662)244-4701",
+   "enrollment": 787,
+   "level": "high"
+  },
+  {
+   "slug": "new-hope-ms-ms",
+   "name": "New Hope Middle School",
+   "nces": "280273001128",
+   "state": "MS",
+   "city": "Columbus",
+   "district": "Lowndes County School District",
+   "leaid": "2802730",
+   "zip": "39702",
+   "phone": "(662)244-4740",
+   "enrollment": 604,
+   "level": "middle"
+  },
+  {
+   "slug": "new-site-hs",
+   "name": "New Site High School",
+   "nces": "280375000719",
+   "state": "MS",
+   "city": "New Site",
+   "district": "Prentiss County School District",
+   "leaid": "2803750",
+   "zip": "38859",
+   "phone": "(662)728-5205",
+   "enrollment": 239,
+   "level": "high"
+  },
+  {
+   "slug": "newton-county-hs",
+   "name": "Newton County High School",
+   "nces": "280315001135",
+   "state": "MS",
+   "city": "Decatur",
+   "district": "Newton County School District",
+   "leaid": "2803150",
+   "zip": "39327",
+   "phone": "(601)635-4261",
+   "enrollment": 768,
+   "level": "high"
+  },
+  {
+   "slug": "newton-hs-ms",
+   "name": "Newton High School",
+   "nces": "280318000626",
+   "state": "MS",
+   "city": "Newton",
+   "district": "Newton Municipal School District",
+   "leaid": "2803180",
+   "zip": "39345",
+   "phone": "(601)683-2232",
+   "enrollment": 237,
+   "level": "high"
+  },
+  {
+   "slug": "newton-municipal-career-ctr",
+   "name": "Newton Municipal Career Center",
+   "nces": "280318001138",
+   "state": "MS",
+   "city": "Newton",
+   "district": "Newton Municipal School District",
+   "leaid": "2803180",
+   "zip": "39345",
+   "phone": "(601)683-6338",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "nichols-ms-ms",
+   "name": "Nichols Middle School",
+   "nces": "280090000103",
+   "state": "MS",
+   "city": "Canton",
+   "district": "Canton Public Schools",
+   "leaid": "2800900",
+   "zip": "39046",
+   "phone": "(601)859-3741",
+   "enrollment": 362,
+   "level": "middle"
+  },
+  {
+   "slug": "north-forrest-hs",
+   "name": "North Forrest High School",
+   "nces": "280149000218",
+   "state": "MS",
+   "city": "Hattiesburg",
+   "district": "Forrest County School District",
+   "leaid": "2801490",
+   "zip": "39401",
+   "phone": "(601)545-9304",
+   "enrollment": 349,
+   "level": "high"
+  },
+  {
+   "slug": "north-panola-hs",
+   "name": "North Panola High School",
+   "nces": "280321000630",
+   "state": "MS",
+   "city": "Sardis",
+   "district": "North Panola",
+   "leaid": "2803210",
+   "zip": "38666",
+   "phone": "(662)487-1070",
+   "enrollment": 329,
+   "level": "high"
+  },
+  {
+   "slug": "north-panola-ms",
+   "name": "North Panola Middle School",
+   "nces": "280321001339",
+   "state": "MS",
+   "city": "Como",
+   "district": "North Panola",
+   "leaid": "2803210",
+   "zip": "38619",
+   "phone": "(662)526-5938",
+   "enrollment": 243,
+   "level": "middle"
+  },
+  {
+   "slug": "north-pike-hs",
+   "name": "North Pike High School",
+   "nces": "280324000636",
+   "state": "MS",
+   "city": "Summit",
+   "district": "North Pike Schools",
+   "leaid": "2803240",
+   "zip": "39666",
+   "phone": "(601)276-2175",
+   "enrollment": 687,
+   "level": "high"
+  },
+  {
+   "slug": "north-pike-jhs",
+   "name": "North Pike Junior High",
+   "nces": "280324000635",
+   "state": "MS",
+   "city": "Summit",
+   "district": "North Pike Schools",
+   "leaid": "2803240",
+   "zip": "39666",
+   "phone": "(601)684-3283",
+   "enrollment": 350,
+   "level": "middle"
+  },
+  {
+   "slug": "northeast-hs-ms",
+   "name": "Northeast High School",
+   "nces": "280243000469",
+   "state": "MS",
+   "city": "Meridian",
+   "district": "Lauderdale County School District",
+   "leaid": "2802430",
+   "zip": "39305",
+   "phone": "(601)679-8523",
+   "enrollment": 608,
+   "level": "high"
+  },
+  {
+   "slug": "northeast-ms-ms",
+   "name": "Northeast Middle School",
+   "nces": "280243000568",
+   "state": "MS",
+   "city": "Meridian",
+   "district": "Lauderdale County School District",
+   "leaid": "2802430",
+   "zip": "39305",
+   "phone": "(601)483-3532",
+   "enrollment": 520,
+   "level": "middle"
+  },
+  {
+   "slug": "northside-hs-ms",
    "name": "Northside High School",
    "nces": "280018601411",
    "state": "MS",
@@ -4060,7 +4073,7 @@
    "level": "high"
   },
   {
-   "slug": "northwest-high-school-ms",
+   "slug": "northwest-hs-ms",
    "name": "Northwest High School",
    "nces": "280383001076",
    "state": "MS",
@@ -4073,7 +4086,7 @@
    "level": "high"
   },
   {
-   "slug": "northwest-middle-school-flowood-ms",
+   "slug": "northwest-ms-flowood-ms",
    "name": "Northwest Middle School",
    "nces": "280383000955",
    "state": "MS",
@@ -4086,7 +4099,7 @@
    "level": "middle"
   },
   {
-   "slug": "northwest-middle-school-jackson-ms",
+   "slug": "northwest-ms-jackson-ms",
    "name": "Northwest Middle School",
    "nces": "280219001155",
    "state": "MS",
@@ -4099,7 +4112,7 @@
    "level": "middle"
   },
   {
-   "slug": "northwest-middle-school-meridian-ms",
+   "slug": "northwest-ms-meridian-ms",
    "name": "Northwest Middle School",
    "nces": "280291000569",
    "state": "MS",
@@ -4110,6 +4123,19 @@
    "phone": "(601)484-4094",
    "enrollment": 484,
    "level": "middle"
+  },
+  {
+   "slug": "noxubee-co-hs",
+   "name": "Noxubee County High",
+   "nces": "280330000642",
+   "state": "MS",
+   "city": "Macon",
+   "district": "Noxubee County School District",
+   "leaid": "2803300",
+   "zip": "39341",
+   "phone": "(662)726-4428",
+   "enrollment": 405,
+   "level": "high"
   },
   {
    "slug": "noxubee-co-voc-tech",
@@ -4125,20 +4151,7 @@
    "level": "high"
   },
   {
-   "slug": "noxubee-county-high",
-   "name": "Noxubee County High",
-   "nces": "280330000642",
-   "state": "MS",
-   "city": "Macon",
-   "district": "Noxubee County School District",
-   "leaid": "2803300",
-   "zip": "39341",
-   "phone": "(662)726-4428",
-   "enrollment": 405,
-   "level": "high"
-  },
-  {
-   "slug": "o-bannon-high-school",
+   "slug": "o-bannon-hs",
    "name": "O'Bannon High School",
    "nces": "280468000975",
    "state": "MS",
@@ -4151,7 +4164,7 @@
    "level": "high"
   },
   {
-   "slug": "o-m-mcnair-middle-school",
+   "slug": "o-m-mcnair-ms",
    "name": "O.M. McNair Middle School",
    "nces": "280204001039",
    "state": "MS",
@@ -4164,7 +4177,7 @@
    "level": "middle"
   },
   {
-   "slug": "oak-grove-high-school-ms",
+   "slug": "oak-grove-hs-ms",
    "name": "Oak Grove High School",
    "nces": "280240001171",
    "state": "MS",
@@ -4177,7 +4190,7 @@
    "level": "high"
   },
   {
-   "slug": "oak-grove-middle-school-ms",
+   "slug": "oak-grove-ms-ms",
    "name": "Oak Grove Middle School",
    "nces": "280240001253",
    "state": "MS",
@@ -4190,7 +4203,7 @@
    "level": "middle"
   },
   {
-   "slug": "oakhurst-intermediate-school",
+   "slug": "oakhurst-is",
    "name": "Oakhurst Intermediate School",
    "nces": "280105000123",
    "state": "MS",
@@ -4203,7 +4216,7 @@
    "level": "middle"
   },
   {
-   "slug": "ocean-springs-high-school",
+   "slug": "ocean-springs-hs",
    "name": "Ocean Springs High School",
    "nces": "280336000650",
    "state": "MS",
@@ -4216,7 +4229,7 @@
    "level": "high"
   },
   {
-   "slug": "ocean-springs-middle-school",
+   "slug": "ocean-springs-ms",
    "name": "Ocean Springs Middle School",
    "nces": "280336000934",
    "state": "MS",
@@ -4229,7 +4242,7 @@
    "level": "middle"
   },
   {
-   "slug": "ocean-springs-upper-elementary",
+   "slug": "ocean-springs-upper-elem",
    "name": "Ocean Springs Upper Elementary",
    "nces": "280336001392",
    "state": "MS",
@@ -4242,7 +4255,7 @@
    "level": "middle"
   },
   {
-   "slug": "okolona-high-school",
+   "slug": "okolona-hs",
    "name": "Okolona High School",
    "nces": "280339000654",
    "state": "MS",
@@ -4255,7 +4268,7 @@
    "level": "high"
   },
   {
-   "slug": "okolona-middle-school",
+   "slug": "okolona-ms",
    "name": "Okolona Middle School",
    "nces": "280339001482",
    "state": "MS",
@@ -4281,7 +4294,7 @@
    "level": "high"
   },
   {
-   "slug": "old-town-middle-school",
+   "slug": "old-town-ms",
    "name": "Old Town Middle School",
    "nces": "280279000938",
    "state": "MS",
@@ -4294,7 +4307,7 @@
    "level": "middle"
   },
   {
-   "slug": "olive-branch-high-school",
+   "slug": "olive-branch-hs",
    "name": "Olive Branch High School",
    "nces": "280132000193",
    "state": "MS",
@@ -4307,7 +4320,7 @@
    "level": "high"
   },
   {
-   "slug": "olive-branch-middle-school",
+   "slug": "olive-branch-ms",
    "name": "Olive Branch Middle School",
    "nces": "280132000194",
    "state": "MS",
@@ -4320,7 +4333,7 @@
    "level": "middle"
   },
   {
-   "slug": "orange-grove-elementary",
+   "slug": "orange-grove-elem",
    "name": "Orange Grove Elementary",
    "nces": "280177000295",
    "state": "MS",
@@ -4333,7 +4346,7 @@
    "level": "middle"
   },
   {
-   "slug": "overstreet-elementary-school",
+   "slug": "overstreet-es",
    "name": "Overstreet Elementary School",
    "nces": "280018901468",
    "state": "MS",
@@ -4346,7 +4359,7 @@
    "level": "middle"
   },
   {
-   "slug": "oxf-laf-school-of-applied-tech",
+   "slug": "oxf-laf-applied-tech",
    "name": "Oxf/Laf School of Applied Tech",
    "nces": "280237000936",
    "state": "MS",
@@ -4359,7 +4372,7 @@
    "level": "high"
   },
   {
-   "slug": "oxford-high-school-ms",
+   "slug": "oxford-hs-ms",
    "name": "Oxford High School",
    "nces": "280345000663",
    "state": "MS",
@@ -4372,7 +4385,7 @@
    "level": "high"
   },
   {
-   "slug": "oxford-intermediate-school",
+   "slug": "oxford-is",
    "name": "Oxford Intermediate School",
    "nces": "280345001407",
    "state": "MS",
@@ -4385,7 +4398,7 @@
    "level": "middle"
   },
   {
-   "slug": "oxford-middle-school-ms",
+   "slug": "oxford-ms-ms",
    "name": "Oxford Middle School",
    "nces": "280345000664",
    "state": "MS",
@@ -4411,7 +4424,7 @@
    "level": "high"
   },
   {
-   "slug": "pass-christian-high-school",
+   "slug": "pass-christian-hs",
    "name": "Pass Christian High School",
    "nces": "280351000684",
    "state": "MS",
@@ -4424,7 +4437,7 @@
    "level": "high"
   },
   {
-   "slug": "pass-christian-middle-school",
+   "slug": "pass-christian-ms",
    "name": "Pass Christian Middle School",
    "nces": "280351000685",
    "state": "MS",
@@ -4437,7 +4450,7 @@
    "level": "middle"
   },
   {
-   "slug": "pearl-high-school",
+   "slug": "pearl-hs",
    "name": "Pearl High School",
    "nces": "280352000003",
    "state": "MS",
@@ -4450,7 +4463,7 @@
    "level": "high"
   },
   {
-   "slug": "pearl-jr-high-school",
+   "slug": "pearl-jr-hs",
    "name": "Pearl Jr High School",
    "nces": "280352001354",
    "state": "MS",
@@ -4463,7 +4476,7 @@
    "level": "middle"
   },
   {
-   "slug": "pearl-river-central-high-school",
+   "slug": "pearl-river-central-hs",
    "name": "Pearl River Central High School",
    "nces": "280354001070",
    "state": "MS",
@@ -4476,7 +4489,7 @@
    "level": "high"
   },
   {
-   "slug": "pearl-river-central-junior-high",
+   "slug": "pearl-river-central-jhs",
    "name": "Pearl River Central Junior High",
    "nces": "280354001069",
    "state": "MS",
@@ -4489,7 +4502,7 @@
    "level": "middle"
   },
   {
-   "slug": "peeples-middle-school",
+   "slug": "peeples-ms",
    "name": "Peeples Middle School",
    "nces": "280219000405",
    "state": "MS",
@@ -4502,7 +4515,7 @@
    "level": "middle"
   },
   {
-   "slug": "pelahatchie-high-school",
+   "slug": "pelahatchie-hs",
    "name": "Pelahatchie High School",
    "nces": "280383000740",
    "state": "MS",
@@ -4515,7 +4528,7 @@
    "level": "high"
   },
   {
-   "slug": "perry-central-high-school",
+   "slug": "perry-central-hs",
    "name": "Perry Central High School",
    "nces": "280357001071",
    "state": "MS",
@@ -4528,7 +4541,7 @@
    "level": "high"
   },
   {
-   "slug": "perry-central-middle-school",
+   "slug": "perry-central-ms",
    "name": "Perry Central Middle School",
    "nces": "280357000689",
    "state": "MS",
@@ -4539,6 +4552,19 @@
    "phone": "(601)964-3226",
    "enrollment": 178,
    "level": "middle"
+  },
+  {
+   "slug": "perry-co-alternative-ctr",
+   "name": "Perry County Alternative Center",
+   "nces": "280357000941",
+   "state": "MS",
+   "city": "New Augusta",
+   "district": "Perry County School District",
+   "leaid": "2803570",
+   "zip": "39462",
+   "phone": "(601)964-3235",
+   "enrollment": null,
+   "level": "high"
   },
   {
    "slug": "perry-co-voc-complex",
@@ -4554,20 +4580,7 @@
    "level": "high"
   },
   {
-   "slug": "perry-county-alternative-center",
-   "name": "Perry County Alternative Center",
-   "nces": "280357000941",
-   "state": "MS",
-   "city": "New Augusta",
-   "district": "Perry County School District",
-   "leaid": "2803570",
-   "zip": "39462",
-   "phone": "(601)964-3235",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "petal-high-school",
+   "slug": "petal-hs",
    "name": "Petal High School",
    "nces": "280353001068",
    "state": "MS",
@@ -4580,7 +4593,7 @@
    "level": "high"
   },
   {
-   "slug": "petal-middle-school",
+   "slug": "petal-ms",
    "name": "Petal Middle School",
    "nces": "280353000005",
    "state": "MS",
@@ -4593,7 +4606,7 @@
    "level": "middle"
   },
   {
-   "slug": "petal-upper-elementary",
+   "slug": "petal-upper-elem",
    "name": "Petal Upper Elementary",
    "nces": "280353000007",
    "state": "MS",
@@ -4606,7 +4619,7 @@
    "level": "middle"
   },
   {
-   "slug": "philadelphia-high-school",
+   "slug": "philadelphia-hs",
    "name": "Philadelphia High School",
    "nces": "280360000692",
    "state": "MS",
@@ -4632,7 +4645,7 @@
    "level": "high"
   },
   {
-   "slug": "picayune-junior-high-school",
+   "slug": "picayune-jhs",
    "name": "Picayune Junior High School",
    "nces": "280363000697",
    "state": "MS",
@@ -4645,7 +4658,7 @@
    "level": "middle"
   },
   {
-   "slug": "picayune-memorial-high-school",
+   "slug": "picayune-mem-hs",
    "name": "Picayune Memorial High School",
    "nces": "280363000695",
    "state": "MS",
@@ -4658,7 +4671,7 @@
    "level": "high"
   },
   {
-   "slug": "pisgah-high-school",
+   "slug": "pisgah-hs",
    "name": "Pisgah High School",
    "nces": "280383001079",
    "state": "MS",
@@ -4671,7 +4684,7 @@
    "level": "high"
   },
   {
-   "slug": "plantersville-middle-school",
+   "slug": "plantersville-ms",
    "name": "Plantersville Middle School",
    "nces": "280255000495",
    "state": "MS",
@@ -4684,7 +4697,7 @@
    "level": "middle"
   },
   {
-   "slug": "pmhs-career-and-technology-center",
+   "slug": "pmhs-career-technology-ctr",
    "name": "Pmhs Career & Technology Center",
    "nces": "280363000696",
    "state": "MS",
@@ -4710,7 +4723,7 @@
    "level": "high"
   },
   {
-   "slug": "pontotoc-high-school",
+   "slug": "pontotoc-hs",
    "name": "Pontotoc High School",
    "nces": "280369000706",
    "state": "MS",
@@ -4723,7 +4736,7 @@
    "level": "high"
   },
   {
-   "slug": "pontotoc-jr-high-school",
+   "slug": "pontotoc-jr-hs",
    "name": "Pontotoc Jr High School",
    "nces": "280369001162",
    "state": "MS",
@@ -4736,7 +4749,7 @@
    "level": "middle"
   },
   {
-   "slug": "pontotoc-middle-school",
+   "slug": "pontotoc-ms",
    "name": "Pontotoc Middle School",
    "nces": "280369001355",
    "state": "MS",
@@ -4749,7 +4762,7 @@
    "level": "middle"
   },
   {
-   "slug": "pontotoc-ridge-career-and-tech-cnt",
+   "slug": "pontotoc-ridge-career-tech-cnt",
    "name": "Pontotoc Ridge Career & Tech. Cnt.",
    "nces": "280366000702",
    "state": "MS",
@@ -4775,7 +4788,7 @@
    "level": "high"
   },
   {
-   "slug": "poplarville-high-school",
+   "slug": "poplarville-hs",
    "name": "Poplarville High School",
    "nces": "280372000708",
    "state": "MS",
@@ -4788,7 +4801,7 @@
    "level": "high"
   },
   {
-   "slug": "port-gibson-high-school",
+   "slug": "port-gibson-hs",
    "name": "Port Gibson High School",
    "nces": "280102000116",
    "state": "MS",
@@ -4801,7 +4814,7 @@
    "level": "high"
   },
   {
-   "slug": "port-gibson-middle-school",
+   "slug": "port-gibson-ms",
    "name": "Port Gibson Middle School",
    "nces": "280102000115",
    "state": "MS",
@@ -4814,7 +4827,7 @@
    "level": "middle"
   },
   {
-   "slug": "potts-camp-high-school",
+   "slug": "potts-camp-hs",
    "name": "Potts Camp High School",
    "nces": "280285000551",
    "state": "MS",
@@ -4827,7 +4840,7 @@
    "level": "high"
   },
   {
-   "slug": "powell-middle-school-ms",
+   "slug": "powell-ms-ms",
    "name": "Powell Middle School",
    "nces": "280219000407",
    "state": "MS",
@@ -4853,7 +4866,7 @@
    "level": "high"
   },
   {
-   "slug": "provine-high-school",
+   "slug": "provine-hs",
    "name": "Provine High School",
    "nces": "280219000409",
    "state": "MS",
@@ -4866,7 +4879,7 @@
    "level": "high"
   },
   {
-   "slug": "puckett-high-school",
+   "slug": "puckett-hs",
    "name": "Puckett High School",
    "nces": "280383000742",
    "state": "MS",
@@ -4879,7 +4892,7 @@
    "level": "high"
   },
   {
-   "slug": "purvis-high-school",
+   "slug": "purvis-hs",
    "name": "Purvis High School",
    "nces": "280240001172",
    "state": "MS",
@@ -4892,7 +4905,7 @@
    "level": "high"
   },
   {
-   "slug": "purvis-middle-school",
+   "slug": "purvis-ms",
    "name": "Purvis Middle School",
    "nces": "280240001254",
    "state": "MS",
@@ -4905,20 +4918,7 @@
    "level": "middle"
   },
   {
-   "slug": "quitman-co-vocational-complex",
-   "name": "Quitman Co Vocational Complex",
-   "nces": "280381000731",
-   "state": "MS",
-   "city": "Marks",
-   "district": "Quitman County School District",
-   "leaid": "2803810",
-   "zip": "38646",
-   "phone": "(662)326-8427",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "quitman-county-middle-school",
+   "slug": "quitman-co-ms",
    "name": "Quitman County Middle School",
    "nces": "280381000734",
    "state": "MS",
@@ -4931,7 +4931,20 @@
    "level": "middle"
   },
   {
-   "slug": "quitman-high-school-ms",
+   "slug": "quitman-co-voc-complex",
+   "name": "Quitman Co Vocational Complex",
+   "nces": "280381000731",
+   "state": "MS",
+   "city": "Marks",
+   "district": "Quitman County School District",
+   "leaid": "2803810",
+   "zip": "38646",
+   "phone": "(662)326-8427",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "quitman-hs-ms",
    "name": "Quitman High School",
    "nces": "280378000725",
    "state": "MS",
@@ -4944,7 +4957,7 @@
    "level": "high"
   },
   {
-   "slug": "quitman-junior-high-school",
+   "slug": "quitman-jhs",
    "name": "Quitman Junior High School",
    "nces": "280378000723",
    "state": "MS",
@@ -4957,7 +4970,7 @@
    "level": "middle"
   },
   {
-   "slug": "r-d-brown-voc-center",
+   "slug": "r-brown-voc-ctr",
    "name": "R D Brown Voc Center",
    "nces": "280063000901",
    "state": "MS",
@@ -4970,7 +4983,7 @@
    "level": "high"
   },
   {
-   "slug": "r-h-long-booneville-middle-school",
+   "slug": "r-long-booneville-ms",
    "name": "R.H. Long Booneville Middle School",
    "nces": "280082001329",
    "state": "MS",
@@ -4983,7 +4996,7 @@
    "level": "middle"
   },
   {
-   "slug": "raleigh-high-school",
+   "slug": "raleigh-hs",
    "name": "Raleigh High School",
    "nces": "280402000759",
    "state": "MS",
@@ -4996,7 +5009,7 @@
    "level": "high"
   },
   {
-   "slug": "raymond-high-school-ms",
+   "slug": "raymond-hs-ms",
    "name": "Raymond High School",
    "nces": "280186000328",
    "state": "MS",
@@ -5022,7 +5035,7 @@
    "level": "middle"
   },
   {
-   "slug": "richland-high-school-ms",
+   "slug": "richland-hs-ms",
    "name": "Richland High School",
    "nces": "280383000743",
    "state": "MS",
@@ -5035,7 +5048,7 @@
    "level": "high"
   },
   {
-   "slug": "richton-high-school",
+   "slug": "richton-hs",
    "name": "Richton High School",
    "nces": "280387000744",
    "state": "MS",
@@ -5048,7 +5061,7 @@
    "level": "high"
   },
   {
-   "slug": "ridgeland-high-school-ms",
+   "slug": "ridgeland-hs-ms",
    "name": "Ridgeland High School",
    "nces": "280279001257",
    "state": "MS",
@@ -5061,7 +5074,7 @@
    "level": "high"
   },
   {
-   "slug": "ripley-high-school-ms",
+   "slug": "ripley-hs-ms",
    "name": "Ripley High School",
    "nces": "280411000778",
    "state": "MS",
@@ -5074,7 +5087,7 @@
    "level": "high"
   },
   {
-   "slug": "ripley-middle-school-ms",
+   "slug": "ripley-ms-ms",
    "name": "Ripley Middle School",
    "nces": "280411000779",
    "state": "MS",
@@ -5087,7 +5100,7 @@
    "level": "middle"
   },
   {
-   "slug": "riverside-high-school-ms",
+   "slug": "riverside-hs-ms",
    "name": "Riverside High School",
    "nces": "280468000976",
    "state": "MS",
@@ -5100,7 +5113,7 @@
    "level": "high"
   },
   {
-   "slug": "robert-l-merritt-junior-high",
+   "slug": "robert-merritt-jhs",
    "name": "Robert L Merritt Junior High",
    "nces": "280018701421",
    "state": "MS",
@@ -5113,7 +5126,7 @@
    "level": "middle"
   },
   {
-   "slug": "rod-paige-middle-school",
+   "slug": "rod-paige-ms",
    "name": "Rod Paige Middle School",
    "nces": "280249000480",
    "state": "MS",
@@ -5139,7 +5152,7 @@
    "level": "high"
   },
   {
-   "slug": "ross-collins-voc-center",
+   "slug": "ross-collins-voc-ctr",
    "name": "Ross Collins Voc Center",
    "nces": "280291001132",
    "state": "MS",
@@ -5152,7 +5165,7 @@
    "level": "high"
   },
   {
-   "slug": "ruleville-middle-school",
+   "slug": "ruleville-ms",
    "name": "Ruleville Middle School",
    "nces": "280018701398",
    "state": "MS",
@@ -5165,7 +5178,72 @@
    "level": "middle"
   },
   {
-   "slug": "s-v-marshall-middle-school",
+   "slug": "s-delta-voc-complex",
+   "name": "South Delta Vocational Complex",
+   "nces": "280396000754",
+   "state": "MS",
+   "city": "Rolling Fork",
+   "district": "South Delta School District",
+   "leaid": "2803960",
+   "zip": "39159",
+   "phone": "(662)873-2029",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "s-pike-alternative",
+   "name": "South Pike Alternative School",
+   "nces": "280408000910",
+   "state": "MS",
+   "city": "Magnolia",
+   "district": "South Pike School District",
+   "leaid": "2804080",
+   "zip": "39652",
+   "phone": "(601)783-0430",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "s-pike-career-tech-cente",
+   "name": "South Pike Career & Technical Cente",
+   "nces": "280408000369",
+   "state": "MS",
+   "city": "Magnolia",
+   "district": "South Pike School District",
+   "leaid": "2804080",
+   "zip": "39652",
+   "phone": "(601)783-0438",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "s-pontotoc-hs",
+   "name": "South Pontotoc High School",
+   "nces": "280366000703",
+   "state": "MS",
+   "city": "Pontotoc",
+   "district": "Pontotoc County School District",
+   "leaid": "2803660",
+   "zip": "38863",
+   "phone": "(662)489-5925",
+   "enrollment": 455,
+   "level": "high"
+  },
+  {
+   "slug": "s-pontotoc-ms",
+   "name": "South Pontotoc Middle School",
+   "nces": "280366001011",
+   "state": "MS",
+   "city": "Pontotoc",
+   "district": "Pontotoc County School District",
+   "leaid": "2803660",
+   "zip": "38863",
+   "phone": "(662)489-3476",
+   "enrollment": 379,
+   "level": "middle"
+  },
+  {
+   "slug": "s-v-marshall-ms",
    "name": "S.V. Marshall Middle School",
    "nces": "280019501528",
    "state": "MS",
@@ -5178,7 +5256,7 @@
    "level": "middle"
   },
   {
-   "slug": "saltillo-high-school",
+   "slug": "saltillo-hs",
    "name": "Saltillo High School",
    "nces": "280255000496",
    "state": "MS",
@@ -5191,7 +5269,7 @@
    "level": "high"
   },
   {
-   "slug": "school-of-career-and-technical-ed",
+   "slug": "school-career-tech-ed",
    "name": "School of Career and Technical Ed",
    "nces": "280312000620",
    "state": "MS",
@@ -5201,6 +5279,19 @@
    "zip": "38652",
    "phone": "(662)534-1810",
    "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "se-lauderdale-hs",
+   "name": "Southeast Lauderdale High School",
+   "nces": "280243000470",
+   "state": "MS",
+   "city": "Meridian",
+   "district": "Lauderdale County School District",
+   "leaid": "2802430",
+   "zip": "39301",
+   "phone": "(601)483-5501",
+   "enrollment": 367,
    "level": "high"
   },
   {
@@ -5230,7 +5321,7 @@
    "level": "middle"
   },
   {
-   "slug": "senatobia-high-school",
+   "slug": "senatobia-hs",
    "name": "Senatobia High School",
    "nces": "280393000751",
    "state": "MS",
@@ -5243,7 +5334,7 @@
    "level": "high"
   },
   {
-   "slug": "senatobia-middle-school",
+   "slug": "senatobia-ms",
    "name": "Senatobia Middle School",
    "nces": "280393001083",
    "state": "MS",
@@ -5256,7 +5347,7 @@
    "level": "middle"
   },
   {
-   "slug": "senatobia-tate-career-technical-center",
+   "slug": "senatobia-tate-career-tech-ctr",
    "name": "Senatobia-Tate Career Technical Center",
    "nces": "280423001091",
    "state": "MS",
@@ -5269,7 +5360,7 @@
    "level": "high"
   },
   {
-   "slug": "shannon-high-school",
+   "slug": "shannon-hs",
    "name": "Shannon High School",
    "nces": "280255000497",
    "state": "MS",
@@ -5282,7 +5373,7 @@
    "level": "high"
   },
   {
-   "slug": "shannon-middle-school",
+   "slug": "shannon-ms",
    "name": "Shannon Middle School",
    "nces": "280255001325",
    "state": "MS",
@@ -5308,7 +5399,7 @@
    "level": "high"
   },
   {
-   "slug": "shirley-d-simmons-middle-school",
+   "slug": "shirley-simmons-ms",
    "name": "Shirley D. Simmons Middle School",
    "nces": "280279000989",
    "state": "MS",
@@ -5321,7 +5412,7 @@
    "level": "middle"
   },
   {
-   "slug": "simmons-high-school",
+   "slug": "simmons-hs",
    "name": "Simmons High School",
    "nces": "280189001037",
    "state": "MS",
@@ -5334,7 +5425,7 @@
    "level": "high"
   },
   {
-   "slug": "simmons-jr-high-school",
+   "slug": "simmons-jr-hs",
    "name": "Simmons Jr. High School",
    "nces": "280189000332",
    "state": "MS",
@@ -5347,7 +5438,7 @@
    "level": "middle"
   },
   {
-   "slug": "simpson-county-career-and-technical-center",
+   "slug": "simpson-co-career-tech-ctr",
    "name": "Simpson County Career and Technical Center",
    "nces": "280399001088",
    "state": "MS",
@@ -5386,7 +5477,7 @@
    "level": "middle"
   },
   {
-   "slug": "smith-county-career-center",
+   "slug": "smith-co-career-ctr",
    "name": "Smith County Career Center",
    "nces": "280402000761",
    "state": "MS",
@@ -5399,7 +5490,7 @@
    "level": "high"
   },
   {
-   "slug": "socsd-msu-partnership-middle-school",
+   "slug": "socsd-msu-partnership-ms",
    "name": "SOCSD/MSU Partnership Middle School",
    "nces": "280018901532",
    "state": "MS",
@@ -5412,7 +5503,7 @@
    "level": "middle"
   },
   {
-   "slug": "south-delta-high-school",
+   "slug": "south-delta-hs",
    "name": "South Delta High School",
    "nces": "280396000753",
    "state": "MS",
@@ -5425,7 +5516,7 @@
    "level": "high"
   },
   {
-   "slug": "south-delta-middle-school",
+   "slug": "south-delta-ms",
    "name": "South Delta Middle School",
    "nces": "280396000383",
    "state": "MS",
@@ -5438,20 +5529,7 @@
    "level": "middle"
   },
   {
-   "slug": "south-delta-vocational-complex",
-   "name": "South Delta Vocational Complex",
-   "nces": "280396000754",
-   "state": "MS",
-   "city": "Rolling Fork",
-   "district": "South Delta School District",
-   "leaid": "2803960",
-   "zip": "39159",
-   "phone": "(662)873-2029",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "south-jones-high-school",
+   "slug": "south-jones-hs",
    "name": "South Jones High School",
    "nces": "280228000450",
    "state": "MS",
@@ -5464,7 +5542,7 @@
    "level": "high"
   },
   {
-   "slug": "south-panola-high-school",
+   "slug": "south-panola-hs",
    "name": "South Panola High School",
    "nces": "280405000766",
    "state": "MS",
@@ -5477,33 +5555,7 @@
    "level": "high"
   },
   {
-   "slug": "south-pike-alternative-school",
-   "name": "South Pike Alternative School",
-   "nces": "280408000910",
-   "state": "MS",
-   "city": "Magnolia",
-   "district": "South Pike School District",
-   "leaid": "2804080",
-   "zip": "39652",
-   "phone": "(601)783-0430",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "south-pike-career-and-technical-cente",
-   "name": "South Pike Career & Technical Cente",
-   "nces": "280408000369",
-   "state": "MS",
-   "city": "Magnolia",
-   "district": "South Pike School District",
-   "leaid": "2804080",
-   "zip": "39652",
-   "phone": "(601)783-0438",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "south-pike-high-school",
+   "slug": "south-pike-hs",
    "name": "South Pike High School",
    "nces": "280408000773",
    "state": "MS",
@@ -5516,7 +5568,7 @@
    "level": "high"
   },
   {
-   "slug": "south-pike-junior-high",
+   "slug": "south-pike-jhs",
    "name": "South Pike Junior High",
    "nces": "280408000772",
    "state": "MS",
@@ -5529,33 +5581,7 @@
    "level": "middle"
   },
   {
-   "slug": "south-pontotoc-high-school",
-   "name": "South Pontotoc High School",
-   "nces": "280366000703",
-   "state": "MS",
-   "city": "Pontotoc",
-   "district": "Pontotoc County School District",
-   "leaid": "2803660",
-   "zip": "38863",
-   "phone": "(662)489-5925",
-   "enrollment": 455,
-   "level": "high"
-  },
-  {
-   "slug": "south-pontotoc-middle-school",
-   "name": "South Pontotoc Middle School",
-   "nces": "280366001011",
-   "state": "MS",
-   "city": "Pontotoc",
-   "district": "Pontotoc County School District",
-   "leaid": "2803660",
-   "zip": "38863",
-   "phone": "(662)489-3476",
-   "enrollment": 379,
-   "level": "middle"
-  },
-  {
-   "slug": "southaven-high-school",
+   "slug": "southaven-hs",
    "name": "Southaven High School",
    "nces": "280132000196",
    "state": "MS",
@@ -5568,7 +5594,7 @@
    "level": "high"
   },
   {
-   "slug": "southaven-middle-school",
+   "slug": "southaven-ms",
    "name": "Southaven Middle School",
    "nces": "280132000933",
    "state": "MS",
@@ -5581,20 +5607,7 @@
    "level": "middle"
   },
   {
-   "slug": "southeast-lauderdale-high-school",
-   "name": "Southeast Lauderdale High School",
-   "nces": "280243000470",
-   "state": "MS",
-   "city": "Meridian",
-   "district": "Lauderdale County School District",
-   "leaid": "2802430",
-   "zip": "39301",
-   "phone": "(601)483-5501",
-   "enrollment": 367,
-   "level": "high"
-  },
-  {
-   "slug": "southeast-middle-school-ms",
+   "slug": "southeast-ms-ms",
    "name": "Southeast Middle School",
    "nces": "280243001174",
    "state": "MS",
@@ -5607,7 +5620,7 @@
    "level": "middle"
   },
   {
-   "slug": "st-martin-high-school",
+   "slug": "st-martin-hs",
    "name": "St. Martin High School",
    "nces": "280216001046",
    "state": "MS",
@@ -5620,7 +5633,7 @@
    "level": "high"
   },
   {
-   "slug": "st-martin-middle-school",
+   "slug": "st-martin-ms",
    "name": "St. Martin Middle School",
    "nces": "280216000963",
    "state": "MS",
@@ -5633,7 +5646,7 @@
    "level": "middle"
   },
   {
-   "slug": "starkville-high-school",
+   "slug": "starkville-hs",
    "name": "Starkville High School",
    "nces": "280018901451",
    "state": "MS",
@@ -5659,7 +5672,7 @@
    "level": "high"
   },
   {
-   "slug": "stone-high-school",
+   "slug": "stone-hs",
    "name": "Stone High School",
    "nces": "280417000790",
    "state": "MS",
@@ -5672,7 +5685,7 @@
    "level": "high"
   },
   {
-   "slug": "stone-middle-school",
+   "slug": "stone-ms",
    "name": "Stone Middle School",
    "nces": "280417000791",
    "state": "MS",
@@ -5685,7 +5698,7 @@
    "level": "middle"
   },
   {
-   "slug": "strayhorn-high-school",
+   "slug": "strayhorn-hs",
    "name": "Strayhorn High School",
    "nces": "280423001295",
    "state": "MS",
@@ -5698,7 +5711,7 @@
    "level": "high"
   },
   {
-   "slug": "sumrall-high-school",
+   "slug": "sumrall-hs",
    "name": "Sumrall High School",
    "nces": "280240001173",
    "state": "MS",
@@ -5711,7 +5724,7 @@
    "level": "high"
   },
   {
-   "slug": "sumrall-middle-school",
+   "slug": "sumrall-ms",
    "name": "Sumrall Middle School",
    "nces": "280240001316",
    "state": "MS",
@@ -5724,7 +5737,7 @@
    "level": "middle"
   },
   {
-   "slug": "t-l-weston-middle-school",
+   "slug": "t-l-weston-ms",
    "name": "T.L. Weston Middle School",
    "nces": "280162001361",
    "state": "MS",
@@ -5737,7 +5750,7 @@
    "level": "middle"
   },
   {
-   "slug": "tac-alternative-school",
+   "slug": "tac-alternative",
    "name": "Tac Alternative School",
    "nces": "280288001463",
    "state": "MS",
@@ -5750,7 +5763,7 @@
    "level": "high"
   },
   {
-   "slug": "tcs-alternative-school",
+   "slug": "tcs-alternative",
    "name": "Tcs Alternative School",
    "nces": "280429001579",
    "state": "MS",
@@ -5763,7 +5776,7 @@
    "level": "high"
   },
   {
-   "slug": "terry-high-school-ms",
+   "slug": "terry-hs-ms",
    "name": "Terry High School",
    "nces": "280186000902",
    "state": "MS",
@@ -5776,20 +5789,7 @@
    "level": "high"
   },
   {
-   "slug": "the-learning-center-alternative",
-   "name": "The Learning Center Alternative",
-   "nces": "280018901459",
-   "state": "MS",
-   "city": "Starkville",
-   "district": "Starkville Oktibbeha Consolidated School District",
-   "leaid": "2800189",
-   "zip": "39759",
-   "phone": "(662)323-1462",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "thomas-e-edwards-sr-high-school",
+   "slug": "thomas-edwards-sr-hs",
    "name": "Thomas E. Edwards Sr. High School",
    "nces": "280018701422",
    "state": "MS",
@@ -5802,7 +5802,7 @@
    "level": "high"
   },
   {
-   "slug": "tish-co-career-and-technical-cent",
+   "slug": "tish-co-career-tech-cent",
    "name": "Tish. Co. Career and Technical Cent",
    "nces": "280426000806",
    "state": "MS",
@@ -5815,7 +5815,7 @@
    "level": "high"
   },
   {
-   "slug": "tishomingo-co-alternative-school",
+   "slug": "tishomingo-co-alternative",
    "name": "Tishomingo Co Alternative School",
    "nces": "280426000927",
    "state": "MS",
@@ -5828,7 +5828,7 @@
    "level": "high"
   },
   {
-   "slug": "tishomingo-co-high-school",
+   "slug": "tishomingo-co-hs",
    "name": "Tishomingo Co. High School",
    "nces": "280426001227",
    "state": "MS",
@@ -5854,7 +5854,7 @@
    "level": "middle"
   },
   {
-   "slug": "tunica-middle-school",
+   "slug": "tunica-ms",
    "name": "Tunica Middle School",
    "nces": "280429000809",
    "state": "MS",
@@ -5867,7 +5867,7 @@
    "level": "middle"
   },
   {
-   "slug": "tupelo-high-school",
+   "slug": "tupelo-hs-ms",
    "name": "Tupelo High School",
    "nces": "280432000819",
    "state": "MS",
@@ -5880,7 +5880,7 @@
    "level": "high"
   },
   {
-   "slug": "tupelo-lee-co-voc-tech-school",
+   "slug": "tupelo-lee-co-voc-tech",
    "name": "Tupelo Lee Co Voc Tech School",
    "nces": "280432000820",
    "state": "MS",
@@ -5893,7 +5893,7 @@
    "level": "high"
   },
   {
-   "slug": "tupelo-middle-school",
+   "slug": "tupelo-ms",
    "name": "Tupelo Middle School",
    "nces": "280432000293",
    "state": "MS",
@@ -5906,7 +5906,7 @@
    "level": "middle"
   },
   {
-   "slug": "tylertown-elementary-school",
+   "slug": "tylertown-es",
    "name": "Tylertown Elementary School",
    "nces": "280444000835",
    "state": "MS",
@@ -5919,7 +5919,7 @@
    "level": "middle"
   },
   {
-   "slug": "tylertown-high-school",
+   "slug": "tylertown-hs",
    "name": "Tylertown High School",
    "nces": "280444000836",
    "state": "MS",
@@ -5932,7 +5932,7 @@
    "level": "high"
   },
   {
-   "slug": "union-high-school-ms",
+   "slug": "union-hs-ms",
    "name": "Union High School",
    "nces": "280438000825",
    "state": "MS",
@@ -5945,7 +5945,7 @@
    "level": "high"
   },
   {
-   "slug": "union-middle-school-ms",
+   "slug": "union-ms-ms",
    "name": "Union Middle School",
    "nces": "280438001327",
    "state": "MS",
@@ -5958,7 +5958,7 @@
    "level": "middle"
   },
   {
-   "slug": "vancleave-high-school",
+   "slug": "vancleave-hs",
    "name": "Vancleave High School",
    "nces": "280216001050",
    "state": "MS",
@@ -5971,7 +5971,7 @@
    "level": "high"
   },
   {
-   "slug": "vancleave-middle-school",
+   "slug": "vancleave-ms",
    "name": "Vancleave Middle School",
    "nces": "280216001049",
    "state": "MS",
@@ -5984,7 +5984,7 @@
    "level": "middle"
   },
   {
-   "slug": "velma-jackson-high-school",
+   "slug": "velma-jackson-hs",
    "name": "Velma Jackson High School",
    "nces": "280279000541",
    "state": "MS",
@@ -5997,7 +5997,7 @@
    "level": "high"
   },
   {
-   "slug": "vicksburg-high-school-ms",
+   "slug": "vicksburg-hs-ms",
    "name": "Vicksburg High School",
    "nces": "280447000830",
    "state": "MS",
@@ -6010,7 +6010,7 @@
    "level": "high"
   },
   {
-   "slug": "vicksburg-junior-high",
+   "slug": "vicksburg-jhs",
    "name": "Vicksburg Junior High",
    "nces": "280447000831",
    "state": "MS",
@@ -6023,7 +6023,7 @@
    "level": "middle"
   },
   {
-   "slug": "w-a-higgins-academy-of-arts-international-studies",
+   "slug": "w-higgins-acad-arts-intl-studies",
    "name": "W.A. Higgins Academy of Arts/International Studies",
    "nces": "280105000119",
    "state": "MS",
@@ -6036,163 +6036,7 @@
    "level": "middle"
   },
   {
-   "slug": "walthall-co-career-and-tech-center",
-   "name": "Walthall Co Career and Tech Center",
-   "nces": "280444001015",
-   "state": "MS",
-   "city": "Tylertown",
-   "district": "Walthall County School District",
-   "leaid": "2804440",
-   "zip": "39667",
-   "phone": "(601)222-1500",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "warren-central-high",
-   "name": "Warren Central High",
-   "nces": "280447000842",
-   "state": "MS",
-   "city": "Vicksburg",
-   "district": "Vicksburg Warren School District",
-   "leaid": "2804470",
-   "zip": "39180",
-   "phone": "(601)638-3372",
-   "enrollment": 1145,
-   "level": "high"
-  },
-  {
-   "slug": "warren-central-junior-high",
-   "name": "Warren Central Junior High",
-   "nces": "280447000843",
-   "state": "MS",
-   "city": "Vicksburg",
-   "district": "Vicksburg Warren School District",
-   "leaid": "2804470",
-   "zip": "39180",
-   "phone": "(601)638-3981",
-   "enrollment": 525,
-   "level": "middle"
-  },
-  {
-   "slug": "water-valley-high-school",
-   "name": "Water Valley High School",
-   "nces": "280450000845",
-   "state": "MS",
-   "city": "Water Valley",
-   "district": "Water Valley School District",
-   "leaid": "2804500",
-   "zip": "38965",
-   "phone": "(662)473-2468",
-   "enrollment": 398,
-   "level": "high"
-  },
-  {
-   "slug": "wayne-county-alternative-school",
-   "name": "Wayne County Alternative School",
-   "nces": "280453000997",
-   "state": "MS",
-   "city": "Waynesboro",
-   "district": "Wayne County School District",
-   "leaid": "2804530",
-   "zip": "39367",
-   "phone": "(601)735-2851",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "wayne-county-career-and-technical",
-   "name": "Wayne County Career and Technical",
-   "nces": "280453001096",
-   "state": "MS",
-   "city": "Waynesboro",
-   "district": "Wayne County School District",
-   "leaid": "2804530",
-   "zip": "39367",
-   "phone": "(601)735-5036",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "wayne-county-high-school-ms",
-   "name": "Wayne County High School",
-   "nces": "280453000850",
-   "state": "MS",
-   "city": "Waynesboro",
-   "district": "Wayne County School District",
-   "leaid": "2804530",
-   "zip": "39367",
-   "phone": "(601)735-2851",
-   "enrollment": 775,
-   "level": "high"
-  },
-  {
-   "slug": "webster-co-career-and-technol-ctr",
-   "name": "Webster Co Career & Technol Ctr",
-   "nces": "280456000856",
-   "state": "MS",
-   "city": "Eupora",
-   "district": "Webster County Schools",
-   "leaid": "2804560",
-   "zip": "39744",
-   "phone": "(662)258-8206",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "west-bolivar-high-school",
-   "name": "West Bolivar High School",
-   "nces": "280018501526",
-   "state": "MS",
-   "city": "Rosedale",
-   "district": "West Bolivar Consolidated School District",
-   "leaid": "2800185",
-   "zip": "38769",
-   "phone": "(662)759-3743",
-   "enrollment": 227,
-   "level": "high"
-  },
-  {
-   "slug": "west-harrison-high",
-   "name": "West Harrison High",
-   "nces": "280177001347",
-   "state": "MS",
-   "city": "Gulfport",
-   "district": "Harrison County School District",
-   "leaid": "2801770",
-   "zip": "39503",
-   "phone": "(228)539-8900",
-   "enrollment": 1216,
-   "level": "high"
-  },
-  {
-   "slug": "west-harrison-middle",
-   "name": "West Harrison Middle",
-   "nces": "280177001544",
-   "state": "MS",
-   "city": "Gulfport",
-   "district": "Harrison County School District",
-   "leaid": "2801770",
-   "zip": "39503",
-   "phone": "(228)831-8808",
-   "enrollment": 650,
-   "level": "middle"
-  },
-  {
-   "slug": "west-jones-high-school",
-   "name": "West Jones High School",
-   "nces": "280228000451",
-   "state": "MS",
-   "city": "Laurel",
-   "district": "Jones County School District",
-   "leaid": "2802280",
-   "zip": "39443",
-   "phone": "(601)729-8144",
-   "enrollment": 1587,
-   "level": "high"
-  },
-  {
-   "slug": "west-lauderdale-high-school",
+   "slug": "w-lauderdale-hs",
    "name": "West Lauderdale High School",
    "nces": "280243001344",
    "state": "MS",
@@ -6205,7 +6049,7 @@
    "level": "high"
   },
   {
-   "slug": "west-lauderdale-middle-school",
+   "slug": "w-lauderdale-ms",
    "name": "West Lauderdale Middle School",
    "nces": "280243000471",
    "state": "MS",
@@ -6218,59 +6062,7 @@
    "level": "middle"
   },
   {
-   "slug": "west-lowndes-high-school",
-   "name": "West Lowndes High School",
-   "nces": "280273000531",
-   "state": "MS",
-   "city": "Columbus",
-   "district": "Lowndes County School District",
-   "leaid": "2802730",
-   "zip": "39701",
-   "phone": "(662)244-5070",
-   "enrollment": 206,
-   "level": "high"
-  },
-  {
-   "slug": "west-marion-high-school",
-   "name": "West Marion High School",
-   "nces": "280282001247",
-   "state": "MS",
-   "city": "Foxworth",
-   "district": "Marion County School District",
-   "leaid": "2802820",
-   "zip": "39483",
-   "phone": "(601)736-6381",
-   "enrollment": 347,
-   "level": "high"
-  },
-  {
-   "slug": "west-marion-middle-school",
-   "name": "West Marion Middle School",
-   "nces": "280282000547",
-   "state": "MS",
-   "city": "Foxworth",
-   "district": "Marion County School District",
-   "leaid": "2802820",
-   "zip": "39483",
-   "phone": "(601)731-2076",
-   "enrollment": 355,
-   "level": "middle"
-  },
-  {
-   "slug": "west-point-high-school-ms",
-   "name": "West Point High School",
-   "nces": "280019101441",
-   "state": "MS",
-   "city": "West Point",
-   "district": "West Point Consolidated School District",
-   "leaid": "2800191",
-   "zip": "39773",
-   "phone": "(662)494-5083",
-   "enrollment": 1010,
-   "level": "high"
-  },
-  {
-   "slug": "west-point-voc-comp",
+   "slug": "w-point-voc-comp",
    "name": "West Point Voc Comp",
    "nces": "280019101457",
    "state": "MS",
@@ -6283,7 +6075,7 @@
    "level": "high"
   },
   {
-   "slug": "west-tallahatchie-high-school",
+   "slug": "w-tallahatchie-hs",
    "name": "West Tallahatchie High School",
    "nces": "280465000873",
    "state": "MS",
@@ -6296,7 +6088,215 @@
    "level": "high"
   },
   {
-   "slug": "wilkinson-county-high-school-ms",
+   "slug": "walthall-co-career-tech-ctr",
+   "name": "Walthall Co Career and Tech Center",
+   "nces": "280444001015",
+   "state": "MS",
+   "city": "Tylertown",
+   "district": "Walthall County School District",
+   "leaid": "2804440",
+   "zip": "39667",
+   "phone": "(601)222-1500",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "warren-central-hs-ms",
+   "name": "Warren Central High",
+   "nces": "280447000842",
+   "state": "MS",
+   "city": "Vicksburg",
+   "district": "Vicksburg Warren School District",
+   "leaid": "2804470",
+   "zip": "39180",
+   "phone": "(601)638-3372",
+   "enrollment": 1145,
+   "level": "high"
+  },
+  {
+   "slug": "warren-central-jhs",
+   "name": "Warren Central Junior High",
+   "nces": "280447000843",
+   "state": "MS",
+   "city": "Vicksburg",
+   "district": "Vicksburg Warren School District",
+   "leaid": "2804470",
+   "zip": "39180",
+   "phone": "(601)638-3981",
+   "enrollment": 525,
+   "level": "middle"
+  },
+  {
+   "slug": "water-valley-hs",
+   "name": "Water Valley High School",
+   "nces": "280450000845",
+   "state": "MS",
+   "city": "Water Valley",
+   "district": "Water Valley School District",
+   "leaid": "2804500",
+   "zip": "38965",
+   "phone": "(662)473-2468",
+   "enrollment": 398,
+   "level": "high"
+  },
+  {
+   "slug": "wayne-co-alternative",
+   "name": "Wayne County Alternative School",
+   "nces": "280453000997",
+   "state": "MS",
+   "city": "Waynesboro",
+   "district": "Wayne County School District",
+   "leaid": "2804530",
+   "zip": "39367",
+   "phone": "(601)735-2851",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "wayne-co-career-tech",
+   "name": "Wayne County Career and Technical",
+   "nces": "280453001096",
+   "state": "MS",
+   "city": "Waynesboro",
+   "district": "Wayne County School District",
+   "leaid": "2804530",
+   "zip": "39367",
+   "phone": "(601)735-5036",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "wayne-county-hs-ms",
+   "name": "Wayne County High School",
+   "nces": "280453000850",
+   "state": "MS",
+   "city": "Waynesboro",
+   "district": "Wayne County School District",
+   "leaid": "2804530",
+   "zip": "39367",
+   "phone": "(601)735-2851",
+   "enrollment": 775,
+   "level": "high"
+  },
+  {
+   "slug": "webster-co-career-technol-ctr",
+   "name": "Webster Co Career & Technol Ctr",
+   "nces": "280456000856",
+   "state": "MS",
+   "city": "Eupora",
+   "district": "Webster County Schools",
+   "leaid": "2804560",
+   "zip": "39744",
+   "phone": "(662)258-8206",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "west-bolivar-hs",
+   "name": "West Bolivar High School",
+   "nces": "280018501526",
+   "state": "MS",
+   "city": "Rosedale",
+   "district": "West Bolivar Consolidated School District",
+   "leaid": "2800185",
+   "zip": "38769",
+   "phone": "(662)759-3743",
+   "enrollment": 227,
+   "level": "high"
+  },
+  {
+   "slug": "west-harrison-hs",
+   "name": "West Harrison High",
+   "nces": "280177001347",
+   "state": "MS",
+   "city": "Gulfport",
+   "district": "Harrison County School District",
+   "leaid": "2801770",
+   "zip": "39503",
+   "phone": "(228)539-8900",
+   "enrollment": 1216,
+   "level": "high"
+  },
+  {
+   "slug": "west-harrison-ms",
+   "name": "West Harrison Middle",
+   "nces": "280177001544",
+   "state": "MS",
+   "city": "Gulfport",
+   "district": "Harrison County School District",
+   "leaid": "2801770",
+   "zip": "39503",
+   "phone": "(228)831-8808",
+   "enrollment": 650,
+   "level": "middle"
+  },
+  {
+   "slug": "west-jones-hs",
+   "name": "West Jones High School",
+   "nces": "280228000451",
+   "state": "MS",
+   "city": "Laurel",
+   "district": "Jones County School District",
+   "leaid": "2802280",
+   "zip": "39443",
+   "phone": "(601)729-8144",
+   "enrollment": 1587,
+   "level": "high"
+  },
+  {
+   "slug": "west-lowndes-hs",
+   "name": "West Lowndes High School",
+   "nces": "280273000531",
+   "state": "MS",
+   "city": "Columbus",
+   "district": "Lowndes County School District",
+   "leaid": "2802730",
+   "zip": "39701",
+   "phone": "(662)244-5070",
+   "enrollment": 206,
+   "level": "high"
+  },
+  {
+   "slug": "west-marion-hs",
+   "name": "West Marion High School",
+   "nces": "280282001247",
+   "state": "MS",
+   "city": "Foxworth",
+   "district": "Marion County School District",
+   "leaid": "2802820",
+   "zip": "39483",
+   "phone": "(601)736-6381",
+   "enrollment": 347,
+   "level": "high"
+  },
+  {
+   "slug": "west-marion-ms",
+   "name": "West Marion Middle School",
+   "nces": "280282000547",
+   "state": "MS",
+   "city": "Foxworth",
+   "district": "Marion County School District",
+   "leaid": "2802820",
+   "zip": "39483",
+   "phone": "(601)731-2076",
+   "enrollment": 355,
+   "level": "middle"
+  },
+  {
+   "slug": "west-point-hs-ms",
+   "name": "West Point High School",
+   "nces": "280019101441",
+   "state": "MS",
+   "city": "West Point",
+   "district": "West Point Consolidated School District",
+   "leaid": "2800191",
+   "zip": "39773",
+   "phone": "(662)494-5083",
+   "enrollment": 1010,
+   "level": "high"
+  },
+  {
+   "slug": "wilkinson-co-hs-ms",
    "name": "Wilkinson County High School",
    "nces": "280471000879",
    "state": "MS",
@@ -6309,7 +6309,7 @@
    "level": "high"
   },
   {
-   "slug": "william-m-colmer-middle",
+   "slug": "william-colmer-ms",
    "name": "William M Colmer Middle",
    "nces": "280348000671",
    "state": "MS",
@@ -6322,7 +6322,7 @@
    "level": "middle"
   },
   {
-   "slug": "william-winans-middle-school",
+   "slug": "william-winans-ms",
    "name": "William Winans Middle School",
    "nces": "280471001580",
    "state": "MS",
@@ -6348,7 +6348,7 @@
    "level": "high"
   },
   {
-   "slug": "williams-sullivan-middle-school",
+   "slug": "williams-sullivan-ms",
    "name": "Williams-Sullivan Middle School",
    "nces": "280019501491",
    "state": "MS",
@@ -6361,7 +6361,7 @@
    "level": "middle"
   },
   {
-   "slug": "winona-secondary-school",
+   "slug": "winona-secondary",
    "name": "Winona Secondary School",
    "nces": "280019601485",
    "state": "MS",
@@ -6387,7 +6387,7 @@
    "level": "high"
   },
   {
-   "slug": "winston-louisville-voc-center",
+   "slug": "winston-louisville-voc-ctr",
    "name": "Winston Louisville Voc Center",
    "nces": "280270000525",
    "state": "MS",
@@ -6400,7 +6400,7 @@
    "level": "high"
   },
   {
-   "slug": "woolfolk-middle-school",
+   "slug": "woolfolk-ms",
    "name": "Woolfolk Middle School",
    "nces": "280477000887",
    "state": "MS",
@@ -6413,7 +6413,7 @@
    "level": "middle"
   },
   {
-   "slug": "yazoo-city-high-school",
+   "slug": "yazoo-city-hs",
    "name": "Yazoo City High School",
    "nces": "280477000888",
    "state": "MS",
@@ -6439,7 +6439,7 @@
    "level": "high"
   },
   {
-   "slug": "yazoo-county-high-school",
+   "slug": "yazoo-county-hs",
    "name": "Yazoo County High School",
    "nces": "280480000890",
    "state": "MS",
@@ -6452,7 +6452,7 @@
    "level": "high"
   },
   {
-   "slug": "yazoo-county-middle-school",
+   "slug": "yazoo-county-ms",
    "name": "Yazoo County Middle School",
    "nces": "280480001581",
    "state": "MS",
