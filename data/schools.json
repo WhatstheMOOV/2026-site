@@ -1336,20 +1336,21 @@
     "abbreviation": "SHS",
     "domain": null,
     "colors": {
-      "primary": null,
-      "secondary": null
+      "primary": "#000000",
+      "secondary": "#ffffff"
     },
-    "logo": null,
+    "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fct-southington.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImage": null,
     "backgroundImageSource": "/public/school-bg/southington-high-school.jpg",
-    "showLogo": false,
-    "showColors": false,
+    "showLogo": true,
+    "showColors": true,
     "nces": "090423000838",
     "state": "CT",
     "enrollment": 1905,
     "reviewNote": "photo rejected: sign and shrubbery, building not visible",
     "district": "Southington Public Schools",
-    "sis": "PowerSchool"
+    "sis": "PowerSchool",
+    "brandSource": "district-enrichment"
   },
   "west-haven-high-school": {
     "name": "West Haven High School",
@@ -1437,19 +1438,20 @@
     "abbreviation": "BMHS",
     "domain": null,
     "colors": {
-      "primary": null,
-      "secondary": null
+      "primary": "#0057b8",
+      "secondary": "#108bca"
     },
-    "logo": null,
+    "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fct-norwalk.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fbrien-mcmahon-high-school.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImageSource": "https://s.hdnux.com/photos/47/21/14/10294060/6/ratio4x3_1920.jpg",
-    "showLogo": false,
-    "showColors": false,
+    "showLogo": true,
+    "showColors": true,
     "nces": "090309000638",
     "state": "CT",
     "enrollment": 1739,
     "district": "Norwalk Public Schools",
-    "sis": "PowerSchool"
+    "sis": "PowerSchool",
+    "brandSource": "district-enrichment"
   },
   "glastonbury-high-school": {
     "name": "Glastonbury High School",
@@ -1536,19 +1538,20 @@
     "abbreviation": "NHS",
     "domain": null,
     "colors": {
-      "primary": null,
-      "secondary": null
+      "primary": "#0057b8",
+      "secondary": "#108bca"
     },
-    "logo": null,
+    "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fct-norwalk.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fnorwalk-high-school.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImageSource": "https://s.hdnux.com/photos/01/31/25/46/23419271/5/1920x0.jpg",
-    "showLogo": false,
-    "showColors": false,
+    "showLogo": true,
+    "showColors": true,
     "nces": "090309000655",
     "state": "CT",
     "enrollment": 1494,
     "district": "Norwalk Public Schools",
-    "sis": "PowerSchool"
+    "sis": "PowerSchool",
+    "brandSource": "district-enrichment"
   },
   "crosby-high-school": {
     "name": "Crosby High School",
@@ -1859,19 +1862,20 @@
     "abbreviation": "NCHS",
     "domain": null,
     "colors": {
-      "primary": null,
-      "secondary": null
+      "primary": "#a22d2e",
+      "secondary": "#e3c1c1"
     },
-    "logo": null,
+    "logo": "https://media.brand.dev/5d722d21-c74c-4fe2-8ef3-17689730ba0f.png",
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fnew-canaan-high-school.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImageSource": "https://cmsv2-assets.apptegy.net/uploads/9105/file/2708980/px1600_caf8d1cc-772d-49fd-84d4-ee7e9a607eb4.png",
-    "showLogo": false,
-    "showColors": false,
+    "showLogo": true,
+    "showColors": true,
     "nces": "090270000531",
     "state": "CT",
     "enrollment": 1257,
     "district": "New Canaan Public Schools",
-    "sis": "PowerSchool"
+    "sis": "PowerSchool",
+    "brandSource": "district-enrichment"
   },
   "newington-high-school": {
     "name": "Newington High School",
@@ -1961,19 +1965,20 @@
     "abbreviation": "WHS",
     "domain": null,
     "colors": {
-      "primary": null,
-      "secondary": null
+      "primary": "#262854",
+      "secondary": "#8c94a4"
     },
-    "logo": null,
+    "logo": "https://media.brand.dev/6308bac3-92ee-4a4b-aa9d-9eefcbaa6506.png",
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fwilton-high-school.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImageSource": "https://www.rdaep.com/wp-content/uploads/elementor/thumbs/Wilton-High-School-Wilton-CT-1-r0aiqxl4jjj5k0qfme8xnlnpa3uyizkqnh3hiv0sg0.jpg",
-    "showLogo": false,
-    "showColors": false,
+    "showLogo": true,
+    "showColors": true,
     "nces": "090513001076",
     "state": "CT",
     "enrollment": 1202,
     "district": "Wilton Public Schools",
-    "sis": "PowerSchool"
+    "sis": "PowerSchool",
+    "brandSource": "district-enrichment"
   },
   "wilby-high-school": {
     "name": "Wilby High School",
@@ -2508,19 +2513,20 @@
     "abbreviation": "ELHS",
     "domain": null,
     "colors": {
-      "primary": null,
-      "secondary": null
+      "primary": "#007bff",
+      "secondary": "#d3242c"
     },
-    "logo": null,
+    "logo": "https://media.brand.dev/1cb74481-e0da-495f-b089-701fed1d2ae5.png",
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Feast-lyme-high-school.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImageSource": "https://ncarchitects.com/wp-content/uploads/2023/07/Lyme-Old-Lyme-main-entrance-dusk-NO-firelane.jpg",
-    "showLogo": false,
-    "showColors": false,
+    "showLogo": true,
+    "showColors": true,
     "nces": "090132000223",
     "state": "CT",
     "enrollment": 890,
     "district": "East Lyme Public Schools",
-    "sis": "Infinite Campus"
+    "sis": "Infinite Campus",
+    "brandSource": "district-enrichment"
   },
   "east-haven-high-school": {
     "name": "East Haven High School",
@@ -2833,19 +2839,20 @@
     "abbreviation": "RHHS",
     "domain": null,
     "colors": {
-      "primary": null,
+      "primary": "#900404",
       "secondary": null
     },
     "logo": null,
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Frocky-hill-high-school.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImageSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Rocky_Hill_High_School%2C_Rocky_Hill_CT.jpg/1280px-Rocky_Hill_High_School%2C_Rocky_Hill_CT.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
     "showLogo": false,
-    "showColors": false,
+    "showColors": true,
     "nces": "090384000785",
     "state": "CT",
     "enrollment": 738,
     "district": "Rocky Hill Public Schools",
-    "sis": "PowerSchool"
+    "sis": "PowerSchool",
+    "brandSource": "district-enrichment"
   },
   "ledyard-high-school": {
     "name": "Ledyard High School",
@@ -2975,19 +2982,20 @@
     "abbreviation": "WHS",
     "domain": null,
     "colors": {
-      "primary": null,
-      "secondary": null
+      "primary": "#073763",
+      "secondary": "#eebb58"
     },
     "logo": null,
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fwaterford-high-school.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImageSource": "https://www.jcj.com/wp-content/uploads/2025/05/H07078_01_N151.jpg.jpeg",
     "showLogo": false,
-    "showColors": false,
+    "showColors": true,
     "nces": "090486001001",
     "state": "CT",
     "enrollment": 713,
     "district": "Waterford Public Schools",
-    "sis": "PowerSchool"
+    "sis": "PowerSchool",
+    "brandSource": "district-enrichment"
   },
   "waterbury-career-academy": {
     "name": "Waterbury Career Academy",
@@ -3056,19 +3064,20 @@
     "abbreviation": "JBHS",
     "domain": null,
     "colors": {
-      "primary": null,
-      "secondary": null
+      "primary": "#580804",
+      "secondary": "#eebb58"
     },
     "logo": null,
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fjoel-barlow-high-school.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImageSource": "https://s.hdnux.com/photos/01/17/26/34/20801321/12/ratio3x2_1920.jpg",
     "showLogo": false,
-    "showColors": false,
+    "showColors": true,
     "nces": "090378000773",
     "state": "CT",
     "enrollment": 698,
     "district": "Regional School District 09",
-    "sis": "PowerSchool"
+    "sis": "PowerSchool",
+    "brandSource": "district-enrichment"
   },
   "academy-of-international-studies-6-12": {
     "name": "Academy of International Studies 6-12",
@@ -3199,18 +3208,19 @@
     "abbreviation": "PHS",
     "domain": null,
     "colors": {
-      "primary": null,
-      "secondary": null
+      "primary": "#047c9e",
+      "secondary": "#2e4ea2"
     },
-    "logo": null,
+    "logo": "https://media.brand.dev/76fd7b8f-8fc3-4a4c-bb83-1c268ba3090f.png",
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fplainville-high-school.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImageSource": "https://s.hdnux.com/photos/01/66/03/61/30948433/5/1920x0.jpg",
-    "showLogo": false,
-    "showColors": false,
+    "showLogo": true,
+    "showColors": true,
     "nces": "090330000703",
     "state": "CT",
     "enrollment": 674,
     "district": "Plainville Public Schools",
-    "sis": "PowerSchool"
+    "sis": "PowerSchool",
+    "brandSource": "district-enrichment"
   }
 }
