@@ -223,8 +223,8 @@
         .id-card.is-tilting .card-sheen { opacity: .5; }
 
         /* NFC mark — bottom right, where the barcode used to be. Three arcs
-           breathe outward in sequence under a soft halo, so the card reads as
-           something you tap rather than something you scan. */
+           under a soft halo, so the card reads as something you tap rather
+           than something you scan. */
         .card-nfc {
             position: absolute;
             right: 4.2%;
@@ -245,7 +245,7 @@
                 rgba(255,255,255,0.60) 0%,
                 rgba(255,255,255,0.16) 42%,
                 rgba(255,255,255,0) 70%);
-            animation: nfcHalo 2.8s ease-in-out infinite;
+            opacity: 0.4;
         }
         .nfc-glyph {
             position: relative;
@@ -261,30 +261,13 @@
             stroke: #fff;
             stroke-width: 2.1;
             stroke-linecap: round;
-            transform-origin: 3.4px 12px;
-            animation: nfcWave 2.8s ease-in-out infinite;
         }
         .nfc-glyph .nfc-dot { fill: #fff; }
-        .nfc-wave-1 { animation-delay: 0s; }
-        .nfc-wave-2 { animation-delay: 0.22s; }
-        .nfc-wave-3 { animation-delay: 0.44s; }
-
-        @keyframes nfcWave {
-            0%, 100% { opacity: 0.28; transform: scale(0.93); }
-            45%      { opacity: 1;    transform: scale(1.05); }
-        }
-        @keyframes nfcHalo {
-            0%, 100% { opacity: 0.16; transform: scale(0.80); }
-            50%      { opacity: 0.52; transform: scale(1.20); }
-        }
 
         /* Anyone who asks for less motion gets the card, no theatre. */
         @media (prefers-reduced-motion: reduce) {
             .id-card, .id-card.card-intro { animation: none !important; transition: none !important; transform: none !important; }
             .card-sheen { display: none; }
-            .nfc-halo, .nfc-glyph .nfc-wave { animation: none !important; }
-            .nfc-glyph .nfc-wave { opacity: 1; }
-            .nfc-halo { opacity: 0.3; }
         }
 
         .id-card-bg {
@@ -803,9 +786,9 @@
                     <span class="nfc-halo"></span>
                     <svg class="nfc-glyph" viewBox="0 0 24 24">
                         <circle class="nfc-dot" cx="3.4" cy="12" r="1.5"/>
-                        <path class="nfc-wave nfc-wave-1" d="M5.77 8.45 A4.5 4.5 0 0 1 5.77 15.55"/>
-                        <path class="nfc-wave nfc-wave-2" d="M8.54 4.91 A9 9 0 0 1 8.54 19.09"/>
-                        <path class="nfc-wave nfc-wave-3" d="M11.31 1.36 A13.5 13.5 0 0 1 11.31 22.64"/>
+                        <path class="nfc-wave" d="M5.77 8.45 A4.5 4.5 0 0 1 5.77 15.55"/>
+                        <path class="nfc-wave" d="M8.54 4.91 A9 9 0 0 1 8.54 19.09"/>
+                        <path class="nfc-wave" d="M11.31 1.36 A13.5 13.5 0 0 1 11.31 22.64"/>
                     </svg>
                 </div>
 
