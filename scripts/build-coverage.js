@@ -16,6 +16,14 @@ const DIS = path.join(ROOT, 'data', 'districts');
 const CREDITS_PER_DISTRICT = 8.1;         // measured over Connecticut's 145
 
 const enriched = require('../data/schools.json');
+let promoted = {};
+try { promoted = require('../data/schools-district.json').schools || {}; } catch (_) {}
+
+const tier05ByState = {};
+for (const r of Object.values(promoted)) {
+  const st = (r.state || '').toUpperCase();
+  if (st) tier05ByState[st] = (tier05ByState[st] || 0) + 1;
+}
 const meta = JSON.parse(fs.readFileSync(path.join(NAT, 'meta.json'), 'utf8'));
 
 const tier1ByState = {};
@@ -30,6 +38,8 @@ let totals = {
   schools: 0, districts: 0, tier1Schools: Object.keys(enriched).length,
   resolvedDistricts: 0, accepted: 0, review: 0, blocked: 0, unresolved: 0,
   withColors: 0, creditsSpent: 0,
+  tier05Schools: Object.keys(promoted).length,
+  brandedSchools: 0,
 };
 
 for (const f of fs.readdirSync(NAT).filter((x) => /^[A-Z]{2}\.json$/.test(x))) {
@@ -42,6 +52,7 @@ for (const f of fs.readdirSync(NAT).filter((x) => /^[A-Z]{2}\.json$/.test(x))) {
     schools: nat.count,
     districts: districtIds.size,
     tier1Schools: tier1ByState[st] || 0,
+    tier05Schools: tier05ByState[st] || 0,
     resolved: 0, accepted: 0, review: 0, blocked: 0, unresolved: 0,
     withColors: 0, withLogo: 0, credits: 0,
     status: 'not started',
@@ -73,6 +84,7 @@ for (const f of fs.readdirSync(NAT).filter((x) => /^[A-Z]{2}\.json$/.test(x))) {
   totals.blocked += row.blocked;
   totals.unresolved += row.unresolved;
   totals.withColors += row.withColors;
+
 }
 
 // Credits actually spent are recorded per run, but a cached re-run reports 0,
@@ -85,6 +97,10 @@ const SPEND_LOG = [
   { what: 'Connecticut, re-runs after rule changes', credits: 13 },
 ];
 totals.creditsSpent = SPEND_LOG.reduce((a, b) => a + b.credits, 0);
+// Counted globally, not as a sum over states: the 74 hand-made Long Island
+// records carry no `state` field, so a per-state sum silently loses them.
+// promote-districts.js never shadows a hand-made record, so there is no overlap.
+totals.brandedSchools = Object.keys(enriched).length + Object.keys(promoted).length;
 totals.estCreditsRemaining = states
   .filter((s) => s.status !== 'resolved')
   .reduce((a, s) => a + s.estCreditsToDo, 0);
