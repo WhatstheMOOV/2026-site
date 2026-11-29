@@ -703,23 +703,6 @@
    ],
    "source": "search"
   },
-  "0901320": {
-   "district": "East Lyme School District",
-   "state": "CT",
-   "domain": "eastlymeschools.community.highbond.com",
-   "url": "https://eastlymeschools.community.highbond.com/portal/",
-   "colors": {
-    "primary": "#007bff",
-    "secondary": "#d3242c"
-   },
-   "logo": "https://media.brand.dev/1cb74481-e0da-495f-b089-701fed1d2ae5.png",
-   "schools": 2,
-   "evidence": [
-    "own-zip:06333",
-    "town+postal:East Lyme"
-   ],
-   "source": "search"
-  },
   "0902820": {
    "district": "New London School District",
    "state": "CT",
@@ -2474,6 +2457,12 @@
     "page: Hampton 06247 (HQ), 860; indexed: 896 Main Street, Willimantic, CT 06226 (own ZIP)"
    ],
    "source": "followup-agent"
+  }
+ },
+ "rejected": {
+  "0901320": {
+   "domain": "eastlymeschools.community.highbond.com",
+   "why": "resolved to a HighBond board-documents portal; logo and colours were HighBond's. Real site: eastlymeschools.org (maroon #650707 / gold #a9956a)."
   }
  }
 }
