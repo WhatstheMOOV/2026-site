@@ -438,6 +438,7 @@
             top: 34%;
             left: 34.93%;
             width: 15.88%;
+            overflow: hidden;
             height: 24%;
             display: flex;
             flex-direction: column;
@@ -451,13 +452,21 @@
         .class-of-label { font-size: 3.01cqw; font-weight: 700; }
         .year-text      { font-size: 6.32cqw; font-weight: 900; margin-top: 0.25cqw; }
 
+        /* A box with a hard left edge just past the seal (seal centre 63.53%
+           + half of 16.54% = 71.8%), and the text is shrunk to fit it in JS.
+           It used to be pinned to the right edge only, so it grew leftwards:
+           in Safari, where SF Pro Rounded sets wider than Inter, JOINMOOV.COM
+           ran under the seal and lost its J. */
         .card-site {
             position: absolute;
             top: 34%;
+            left: 73.3%;
             right: 2.94%;
             height: 24%;
             display: flex;
             align-items: center;
+            justify-content: center;
+            overflow: hidden;
             z-index: 3;
             color: #fff;
             font-size: 3.09cqw;
@@ -915,7 +924,7 @@
                     <span class="class-of-label">Class of</span>
                     <span class="year-text" id="yearRight">2029</span>
                 </div>
-                <div class="card-site" id="cardSite">JOINMOOV.COM</div>
+                <div class="card-site" id="cardSite"><span id="cardSiteText">JOINMOOV.COM</span></div>
 
                 <!-- Seal — overlaps the band, so it sits outside it -->
                 <div class="card-logo-circle" id="logoCircle">
@@ -1216,6 +1225,13 @@
             function fitCardText() {
                 if (!cardEl.clientWidth) return;
                 fitText(titleText, titleEl, 11.35, 2.2, 3);
+                // The band's two text blocks each fit their own box, so the
+                // seal between them can never be overlapped, whatever font the
+                // device sets them in.
+                fitText(document.getElementById('cardSiteText'),
+                        document.getElementById('cardSite'), 3.09, 1.6);
+                fitText(document.getElementById('yearRight'),
+                        document.getElementById('classBlock'), 6.32, 3.0);
                 const nameBox = { clientWidth: cardEl.clientWidth * 0.55, clientHeight: 1e9 };
                 fitText(nameEl, nameBox, 7.35, 3.0);
             }
