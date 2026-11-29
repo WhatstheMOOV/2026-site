@@ -34,10 +34,10 @@
   ],
   "functions": {
     "api/example.js": {
-      "includeFiles": "{example/index.html,data/national/index/*.json,data/national/by-nces/*.json}"
+      "includeFiles": "{example/index.html,data/national/index/*.json,data/national/by-nces/*.json,data/national/legacy/*.json}"
     },
     "api/og.js": {
-      "includeFiles": "{assets/fonts/*.woff,public/logos/bart.png,images/moov-logo.png,data/national/index/*.json,data/national/by-nces/*.json}"
+      "includeFiles": "{assets/fonts/*.woff,public/logos/bart.png,images/moov-logo.png,data/national/index/*.json,data/national/by-nces/*.json,data/national/legacy/*.json}"
     }
   }
 }
