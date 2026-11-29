@@ -4,7 +4,7 @@
  "count": 126,
  "schools": [
   {
-   "slug": "achievement-first-providence-h",
+   "slug": "achievement-firs-ri",
    "name": "Achievement First Providence H",
    "nces": "440002100538",
    "state": "RI",
@@ -17,7 +17,7 @@
    "level": "high"
   },
   {
-   "slug": "af-iluminar-mayoral-middle-sch",
+   "slug": "af-iluminar-mayo-ri",
    "name": "AF Iluminar Mayoral Middle Sch",
    "nces": "440002100527",
    "state": "RI",
@@ -30,7 +30,7 @@
    "level": "middle"
   },
   {
-   "slug": "af-providence-mayoral-middle",
+   "slug": "af-providence-ma-ri",
    "name": "AF Providence Mayoral Middle",
    "nces": "440002100515",
    "state": "RI",
@@ -43,7 +43,7 @@
    "level": "middle"
   },
   {
-   "slug": "alan-shawn-feinstein-ms-of-cov",
+   "slug": "alan-shawn-feins-ri",
    "name": "Alan Shawn Feinstein MS of Cov",
    "nces": "440021000465",
    "state": "RI",
@@ -56,7 +56,7 @@
    "level": "middle"
   },
   {
-   "slug": "apprenticeship-exploration-sch",
+   "slug": "apprenticeship-e-ri",
    "name": "Apprenticeship Exploration Sch",
    "nces": "440024000229",
    "state": "RI",
@@ -95,7 +95,7 @@
    "level": "high"
   },
   {
-   "slug": "barrington-high-school-ri",
+   "slug": "barrington-hs-ri",
    "name": "Barrington High School",
    "nces": "440003000001",
    "state": "RI",
@@ -108,7 +108,7 @@
    "level": "high"
   },
   {
-   "slug": "barrington-middle-school-ri",
+   "slug": "barrington-ms-ri",
    "name": "Barrington Middle School",
    "nces": "440003000002",
    "state": "RI",
@@ -121,7 +121,7 @@
    "level": "middle"
   },
   {
-   "slug": "beacon-charter-school",
+   "slug": "beacon-charter",
    "name": "BEACON Charter School",
    "nces": "440000800297",
    "state": "RI",
@@ -134,7 +134,7 @@
    "level": "high"
   },
   {
-   "slug": "birchwood-middle-school",
+   "slug": "birchwood-ms",
    "name": "Birchwood Middle School",
    "nces": "440078000173",
    "state": "RI",
@@ -147,33 +147,7 @@
    "level": "middle"
   },
   {
-   "slug": "blackstone-academy-charter",
-   "name": "Blackstone Academy Charter",
-   "nces": "440003600246",
-   "state": "RI",
-   "city": "Pawtucket",
-   "district": "Blackstone Academy",
-   "leaid": "4400036",
-   "zip": "02860",
-   "phone": "(401)726-1750",
-   "enrollment": 357,
-   "level": "high"
-  },
-  {
-   "slug": "blackstone-valley-prep-high",
-   "name": "Blackstone Valley Prep High",
-   "nces": "440001500488",
-   "state": "RI",
-   "city": "Cumberland",
-   "district": "Blackstone Valley Prep A RI Mayoral Academy",
-   "leaid": "4400015",
-   "zip": "02864",
-   "phone": "(401)405-0320",
-   "enrollment": 405,
-   "level": "high"
-  },
-  {
-   "slug": "blackstone-valley-prep-jr-high",
+   "slug": "blackston-centra-ri",
    "name": "Blackstone Valley Prep Jr High",
    "nces": "440001500475",
    "state": "RI",
@@ -186,7 +160,7 @@
    "level": "middle"
   },
   {
-   "slug": "blackstone-valley-prep-upper-e",
+   "slug": "blackston-lincol-ri",
    "name": "Blackstone Valley Prep Upper E",
    "nces": "440001500513",
    "state": "RI",
@@ -197,6 +171,32 @@
    "phone": "(401)649-0481",
    "enrollment": 380,
    "level": "middle"
+  },
+  {
+   "slug": "blackstone-acad-ch",
+   "name": "Blackstone Academy Charter",
+   "nces": "440003600246",
+   "state": "RI",
+   "city": "Pawtucket",
+   "district": "Blackstone Academy",
+   "leaid": "4400036",
+   "zip": "02860",
+   "phone": "(401)726-1750",
+   "enrollment": 357,
+   "level": "high"
+  },
+  {
+   "slug": "blackstone-valle-ri",
+   "name": "Blackstone Valley Prep High",
+   "nces": "440001500488",
+   "state": "RI",
+   "city": "Cumberland",
+   "district": "Blackstone Valley Prep A RI Mayoral Academy",
+   "leaid": "4400015",
+   "zip": "02864",
+   "phone": "(401)405-0320",
+   "enrollment": 405,
+   "level": "high"
   },
   {
    "slug": "bridge-academy-ri",
@@ -212,7 +212,7 @@
    "level": "high"
   },
   {
-   "slug": "broad-rock-middle-school",
+   "slug": "broad-rock-ms",
    "name": "Broad Rock Middle School",
    "nces": "440102000210",
    "state": "RI",
@@ -225,7 +225,7 @@
    "level": "middle"
   },
   {
-   "slug": "burrillville-high-school",
+   "slug": "burrillville-hs",
    "name": "Burrillville High School",
    "nces": "440009000019",
    "state": "RI",
@@ -238,7 +238,7 @@
    "level": "high"
   },
   {
-   "slug": "burrillville-middle-school",
+   "slug": "burrillville-ms",
    "name": "Burrillville Middle School",
    "nces": "440009000383",
    "state": "RI",
@@ -251,7 +251,7 @@
    "level": "middle"
   },
   {
-   "slug": "calcutt-middle-school",
+   "slug": "calcutt-ms",
    "name": "Calcutt Middle School",
    "nces": "440012000024",
    "state": "RI",
@@ -264,7 +264,7 @@
    "level": "middle"
   },
   {
-   "slug": "central-falls-sr-high",
+   "slug": "central-falls-sr-hs",
    "name": "Central Falls Sr High",
    "nces": "440012000026",
    "state": "RI",
@@ -277,7 +277,7 @@
    "level": "high"
   },
   {
-   "slug": "central-high-school-ri",
+   "slug": "central-hs-ri",
    "name": "Central High School",
    "nces": "440090000217",
    "state": "RI",
@@ -290,7 +290,7 @@
    "level": "high"
   },
   {
-   "slug": "charette-charter-school",
+   "slug": "charette-charter",
    "name": "Charette Charter School",
    "nces": "440003700519",
    "state": "RI",
@@ -303,7 +303,7 @@
    "level": "high"
   },
   {
-   "slug": "chariho-career-and-tech-center",
+   "slug": "chariho-career-t-ri",
    "name": "Chariho Career and Tech Center",
    "nces": "440015000457",
    "state": "RI",
@@ -316,7 +316,7 @@
    "level": "high"
   },
   {
-   "slug": "chariho-high-school",
+   "slug": "chariho-hs",
    "name": "Chariho High School",
    "nces": "440015000029",
    "state": "RI",
@@ -329,7 +329,7 @@
    "level": "high"
   },
   {
-   "slug": "chariho-regional-middle-school",
+   "slug": "chariho-reg-ms",
    "name": "Chariho Regional Middle School",
    "nces": "440015000386",
    "state": "RI",
@@ -342,7 +342,7 @@
    "level": "middle"
   },
   {
-   "slug": "charles-e-shea-high-school",
+   "slug": "charles-shea-hs",
    "name": "Charles E. Shea High School",
    "nces": "440084000201",
    "state": "RI",
@@ -355,7 +355,7 @@
    "level": "high"
   },
   {
-   "slug": "classical-high-school",
+   "slug": "classical-hs",
    "name": "Classical High School",
    "nces": "440090000218",
    "state": "RI",
@@ -368,7 +368,7 @@
    "level": "high"
   },
   {
-   "slug": "coventry-high-school-ri",
+   "slug": "coventry-hs-ri",
    "name": "Coventry High School",
    "nces": "440021000032",
    "state": "RI",
@@ -381,7 +381,7 @@
    "level": "high"
   },
   {
-   "slug": "cranston-career-and-tech-center",
+   "slug": "cranston-career-ri",
    "name": "Cranston Career & Tech Center",
    "nces": "440024000458",
    "state": "RI",
@@ -394,7 +394,7 @@
    "level": "high"
   },
   {
-   "slug": "cranston-high-school-east",
+   "slug": "cranston-high-e",
    "name": "Cranston High School East",
    "nces": "440024000044",
    "state": "RI",
@@ -407,7 +407,7 @@
    "level": "high"
   },
   {
-   "slug": "cranston-high-school-west",
+   "slug": "cranston-high-w",
    "name": "Cranston High School West",
    "nces": "440024000045",
    "state": "RI",
@@ -420,7 +420,7 @@
    "level": "high"
   },
   {
-   "slug": "cumberland-high-school-ri",
+   "slug": "cumberland-hs-ri",
    "name": "Cumberland High School",
    "nces": "440027000076",
    "state": "RI",
@@ -433,7 +433,7 @@
    "level": "high"
   },
   {
-   "slug": "davies-career-tech-high-school",
+   "slug": "davies-career-te-ri",
    "name": "Davies Career-Tech High School",
    "nces": "440000400379",
    "state": "RI",
@@ -446,7 +446,7 @@
    "level": "high"
   },
   {
-   "slug": "davisville-middle-school",
+   "slug": "davisville-ms",
    "name": "Davisville Middle School",
    "nces": "440075000165",
    "state": "RI",
@@ -459,7 +459,7 @@
    "level": "middle"
   },
   {
-   "slug": "dr-edward-ricci-school",
+   "slug": "dr-edward-ricci",
    "name": "Dr. Edward Ricci School",
    "nces": "440078000178",
    "state": "RI",
@@ -498,7 +498,7 @@
    "level": "high"
   },
   {
-   "slug": "east-greenwich-high",
+   "slug": "e-greenwich-hs",
    "name": "East Greenwich High",
    "nces": "440030000086",
    "state": "RI",
@@ -511,7 +511,7 @@
    "level": "high"
   },
   {
-   "slug": "east-providence-career-tech",
+   "slug": "e-providence-car-ri",
    "name": "East Providence Career Tech",
    "nces": "440033000459",
    "state": "RI",
@@ -524,7 +524,7 @@
    "level": "high"
   },
   {
-   "slug": "east-providence-high",
+   "slug": "e-providence-hs",
    "name": "East Providence High",
    "nces": "440033000097",
    "state": "RI",
@@ -537,7 +537,7 @@
    "level": "high"
   },
   {
-   "slug": "edward-martin-middle",
+   "slug": "edward-martin-ms",
    "name": "Edward Martin Middle",
    "nces": "440033000348",
    "state": "RI",
@@ -550,7 +550,7 @@
    "level": "middle"
   },
   {
-   "slug": "esek-hopkins-middle",
+   "slug": "esek-hopkins-ms",
    "name": "Esek Hopkins Middle",
    "nces": "440090000401",
    "state": "RI",
@@ -563,7 +563,7 @@
    "level": "middle"
   },
   {
-   "slug": "excel-academy-rhode-island",
+   "slug": "excel-acad-rhode-ri",
    "name": "Excel Academy Rhode Island",
    "nces": "440120100543",
    "state": "RI",
@@ -576,7 +576,7 @@
    "level": "middle"
   },
   {
-   "slug": "exeter-west-greenwich-reg-jr",
+   "slug": "exeter-gr-west-g-ri",
    "name": "Exeter-West Greenwich Reg. Jr.",
    "nces": "440036000390",
    "state": "RI",
@@ -589,7 +589,7 @@
    "level": "middle"
   },
   {
-   "slug": "exeter-west-greenwich-regional",
+   "slug": "exeter-greenwich-ri",
    "name": "Exeter-West Greenwich Regional",
    "nces": "440036000391",
    "state": "RI",
@@ -615,7 +615,7 @@
    "level": "middle"
   },
   {
-   "slug": "frank-e-thompson-middle",
+   "slug": "frank-thompson-ms",
    "name": "Frank E. Thompson Middle",
    "nces": "440072000155",
    "state": "RI",
@@ -628,7 +628,7 @@
    "level": "middle"
   },
   {
-   "slug": "gaudet-middle-school",
+   "slug": "gaudet-ms",
    "name": "Gaudet Middle School",
    "nces": "440063000144",
    "state": "RI",
@@ -641,7 +641,7 @@
    "level": "middle"
   },
   {
-   "slug": "governor-christopher-delsesto",
+   "slug": "governor-christo-ri",
    "name": "Governor Christopher DelSesto",
    "nces": "440090000175",
    "state": "RI",
@@ -654,7 +654,20 @@
    "level": "middle"
   },
   {
-   "slug": "highlander-secondary-charter-s",
+   "slug": "greene",
+   "name": "The Greene School",
+   "nces": "440001700477",
+   "state": "RI",
+   "city": "West Greenwich",
+   "district": "The Greene School",
+   "leaid": "4400017",
+   "zip": "02817",
+   "phone": "(401)397-8600",
+   "enrollment": 189,
+   "level": "high"
+  },
+  {
+   "slug": "highlander-secon-ri",
    "name": "Highlander Secondary Charter S",
    "nces": "440003100521",
    "state": "RI",
@@ -680,7 +693,7 @@
    "level": "high"
   },
   {
-   "slug": "hope-highlands-middle-school",
+   "slug": "hope-highlands-ms",
    "name": "Hope Highlands Middle School",
    "nces": "440024000504",
    "state": "RI",
@@ -693,7 +706,7 @@
    "level": "middle"
   },
   {
-   "slug": "hugh-b-bain-middle-school",
+   "slug": "hugh-b-bain-ms",
    "name": "Hugh B. Bain Middle School",
    "nces": "440024000053",
    "state": "RI",
@@ -706,7 +719,7 @@
    "level": "middle"
   },
   {
-   "slug": "jacqueline-m-walsh-school",
+   "slug": "jacqueline-walsh",
    "name": "Jacqueline M. Walsh School",
    "nces": "440084000466",
    "state": "RI",
@@ -719,7 +732,7 @@
    "level": "high"
   },
   {
-   "slug": "jamestown-school-lawn",
+   "slug": "jamestown-lawn",
    "name": "Jamestown School-Lawn",
    "nces": "440051000123",
    "state": "RI",
@@ -732,7 +745,7 @@
    "level": "middle"
   },
   {
-   "slug": "john-f-deering-middle",
+   "slug": "john-deering-ms",
    "name": "John F. Deering Middle",
    "nces": "440114000313",
    "state": "RI",
@@ -745,7 +758,7 @@
    "level": "middle"
   },
   {
-   "slug": "johnston-senior-high",
+   "slug": "johnston-shs-ri",
    "name": "Johnston Senior High",
    "nces": "440054000128",
    "state": "RI",
@@ -758,7 +771,7 @@
    "level": "high"
   },
   {
-   "slug": "joseph-jenks-middle-school",
+   "slug": "joseph-jenks-ms",
    "name": "Joseph Jenks Middle School",
    "nces": "440084000197",
    "state": "RI",
@@ -771,7 +784,7 @@
    "level": "middle"
   },
   {
-   "slug": "joseph-l-mccourt-ms",
+   "slug": "joseph-mccourt-ms",
    "name": "Joseph L. McCourt MS",
    "nces": "440027000078",
    "state": "RI",
@@ -784,7 +797,7 @@
    "level": "middle"
   },
   {
-   "slug": "kickemuit-middle-school",
+   "slug": "kickemuit-ms",
    "name": "Kickemuit Middle School",
    "nces": "440006500282",
    "state": "RI",
@@ -797,7 +810,7 @@
    "level": "middle"
   },
   {
-   "slug": "lincoln-middle-school-ri",
+   "slug": "lincoln-ms-ri",
    "name": "Lincoln Middle School",
    "nces": "440057000062",
    "state": "RI",
@@ -810,7 +823,7 @@
    "level": "middle"
   },
   {
-   "slug": "lincoln-senior-high-school-ri",
+   "slug": "lincoln-shs-ri",
    "name": "Lincoln Senior High School",
    "nces": "440057000135",
    "state": "RI",
@@ -823,7 +836,7 @@
    "level": "high"
   },
   {
-   "slug": "lyman-b-goff-middle-school",
+   "slug": "lyman-b-goff-ms",
    "name": "Lyman B. Goff Middle School",
    "nces": "440084000198",
    "state": "RI",
@@ -836,7 +849,7 @@
    "level": "middle"
   },
   {
-   "slug": "metropolitan-career-tech-ctr",
+   "slug": "metropolitan-car-ri",
    "name": "Metropolitan Career Tech Ctr",
    "nces": "440000300121",
    "state": "RI",
@@ -849,7 +862,7 @@
    "level": "high"
   },
   {
-   "slug": "middletown-high-school-ri",
+   "slug": "middletown-hs-ri",
    "name": "Middletown High School",
    "nces": "440063000147",
    "state": "RI",
@@ -862,20 +875,7 @@
    "level": "high"
   },
   {
-   "slug": "mount-pleasant-high-ri",
-   "name": "Mount Pleasant High",
-   "nces": "440090000232",
-   "state": "RI",
-   "city": "Providence",
-   "district": "Providence",
-   "leaid": "4400900",
-   "zip": "02908",
-   "phone": "(401)456-9181",
-   "enrollment": 997,
-   "level": "high"
-  },
-  {
-   "slug": "mt-hope-high-school",
+   "slug": "mt-hope-hs",
    "name": "Mt. Hope High School",
    "nces": "440006500009",
    "state": "RI",
@@ -888,85 +888,20 @@
    "level": "high"
   },
   {
-   "slug": "narragansett-high-school",
-   "name": "Narragansett High School",
-   "nces": "440066000151",
-   "state": "RI",
-   "city": "Narragansett",
-   "district": "Narragansett",
-   "leaid": "4400660",
-   "zip": "02882",
-   "phone": "(401)792-9400",
-   "enrollment": 372,
-   "level": "high"
-  },
-  {
-   "slug": "narragansett-pier-school",
-   "name": "Narragansett Pier School",
-   "nces": "440066000396",
-   "state": "RI",
-   "city": "Narragansett",
-   "district": "Narragansett",
-   "leaid": "4400660",
-   "zip": "02882",
-   "phone": "(401)792-9430",
-   "enrollment": 263,
-   "level": "middle"
-  },
-  {
-   "slug": "nathan-bishop-middle",
-   "name": "Nathan Bishop Middle",
-   "nces": "440090000474",
-   "state": "RI",
-   "city": "Providence",
-   "district": "Providence",
-   "leaid": "4400900",
-   "zip": "02906",
-   "phone": "(401)456-9344",
-   "enrollment": 719,
-   "level": "middle"
-  },
-  {
-   "slug": "nathanael-greene-middle",
-   "name": "Nathanael Greene Middle",
-   "nces": "440090000234",
+   "slug": "mt-pleasant-hs-ri",
+   "name": "Mount Pleasant High",
+   "nces": "440090000232",
    "state": "RI",
    "city": "Providence",
    "district": "Providence",
    "leaid": "4400900",
    "zip": "02908",
-   "phone": "(401)456-9347",
-   "enrollment": 815,
-   "level": "middle"
-  },
-  {
-   "slug": "newport-area-career-tech-ctr",
-   "name": "Newport Area Career Tech Ctr",
-   "nces": "440072000460",
-   "state": "RI",
-   "city": "Newport",
-   "district": "Newport",
-   "leaid": "4400720",
-   "zip": "02840",
-   "phone": "(401)847-2100",
-   "enrollment": null,
+   "phone": "(401)456-9181",
+   "enrollment": 997,
    "level": "high"
   },
   {
-   "slug": "nicholas-a-ferri-middle",
-   "name": "Nicholas A. Ferri Middle",
-   "nces": "440054000129",
-   "state": "RI",
-   "city": "Johnston",
-   "district": "Johnston",
-   "leaid": "4400540",
-   "zip": "02919",
-   "phone": "(401)233-1930",
-   "enrollment": 720,
-   "level": "middle"
-  },
-  {
-   "slug": "north-cumberland-middle",
+   "slug": "n-cumberland-ms",
    "name": "North Cumberland Middle",
    "nces": "440027000082",
    "state": "RI",
@@ -979,7 +914,7 @@
    "level": "middle"
   },
   {
-   "slug": "north-kingstown-sr-high",
+   "slug": "n-kingstown-sr-hs",
    "name": "North Kingstown Sr. High",
    "nces": "440075000168",
    "state": "RI",
@@ -992,7 +927,7 @@
    "level": "high"
   },
   {
-   "slug": "north-providence-high",
+   "slug": "n-providence-hs",
    "name": "North Providence High",
    "nces": "440078000180",
    "state": "RI",
@@ -1005,7 +940,7 @@
    "level": "high"
   },
   {
-   "slug": "north-smitfield-hs",
+   "slug": "n-smitfield-hs",
    "name": "North Smitfield HS",
    "nces": "440081000186",
    "state": "RI",
@@ -1018,7 +953,7 @@
    "level": "high"
   },
   {
-   "slug": "north-smithfield-ms",
+   "slug": "n-smithfield-ms",
    "name": "North Smithfield MS",
    "nces": "440081000469",
    "state": "RI",
@@ -1031,7 +966,85 @@
    "level": "middle"
   },
   {
-   "slug": "park-view-middle-school",
+   "slug": "narragansett-hs",
+   "name": "Narragansett High School",
+   "nces": "440066000151",
+   "state": "RI",
+   "city": "Narragansett",
+   "district": "Narragansett",
+   "leaid": "4400660",
+   "zip": "02882",
+   "phone": "(401)792-9400",
+   "enrollment": 372,
+   "level": "high"
+  },
+  {
+   "slug": "narragansett-pier",
+   "name": "Narragansett Pier School",
+   "nces": "440066000396",
+   "state": "RI",
+   "city": "Narragansett",
+   "district": "Narragansett",
+   "leaid": "4400660",
+   "zip": "02882",
+   "phone": "(401)792-9430",
+   "enrollment": 263,
+   "level": "middle"
+  },
+  {
+   "slug": "nathan-bishop-ms",
+   "name": "Nathan Bishop Middle",
+   "nces": "440090000474",
+   "state": "RI",
+   "city": "Providence",
+   "district": "Providence",
+   "leaid": "4400900",
+   "zip": "02906",
+   "phone": "(401)456-9344",
+   "enrollment": 719,
+   "level": "middle"
+  },
+  {
+   "slug": "nathanael-greene-ms",
+   "name": "Nathanael Greene Middle",
+   "nces": "440090000234",
+   "state": "RI",
+   "city": "Providence",
+   "district": "Providence",
+   "leaid": "4400900",
+   "zip": "02908",
+   "phone": "(401)456-9347",
+   "enrollment": 815,
+   "level": "middle"
+  },
+  {
+   "slug": "newport-area-car-ri",
+   "name": "Newport Area Career Tech Ctr",
+   "nces": "440072000460",
+   "state": "RI",
+   "city": "Newport",
+   "district": "Newport",
+   "leaid": "4400720",
+   "zip": "02840",
+   "phone": "(401)847-2100",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "nicholas-ferri-ms",
+   "name": "Nicholas A. Ferri Middle",
+   "nces": "440054000129",
+   "state": "RI",
+   "city": "Johnston",
+   "district": "Johnston",
+   "leaid": "4400540",
+   "zip": "02919",
+   "phone": "(401)233-1930",
+   "enrollment": 720,
+   "level": "middle"
+  },
+  {
+   "slug": "park-view-ms",
    "name": "Park View Middle School",
    "nces": "440024000060",
    "state": "RI",
@@ -1044,7 +1057,7 @@
    "level": "middle"
   },
   {
-   "slug": "paul-cuffee-middle-school",
+   "slug": "paul-cuffee-ms",
    "name": "Paul Cuffee Middle School",
    "nces": "440003200525",
    "state": "RI",
@@ -1057,7 +1070,7 @@
    "level": "middle"
   },
   {
-   "slug": "paul-cuffee-upper-school",
+   "slug": "paul-cuffee-upper",
    "name": "Paul Cuffee Upper School",
    "nces": "440003200526",
    "state": "RI",
@@ -1070,7 +1083,7 @@
    "level": "high"
   },
   {
-   "slug": "pilgrim-high-school",
+   "slug": "pilgrim-hs",
    "name": "Pilgrim High School",
    "nces": "440111000301",
    "state": "RI",
@@ -1083,7 +1096,7 @@
    "level": "high"
   },
   {
-   "slug": "ponaganset-high-school",
+   "slug": "ponaganset-hs",
    "name": "Ponaganset High School",
    "nces": "440042000116",
    "state": "RI",
@@ -1096,7 +1109,7 @@
    "level": "high"
   },
   {
-   "slug": "ponaganset-middle-school",
+   "slug": "ponaganset-ms",
    "name": "Ponaganset Middle School",
    "nces": "440042000117",
    "state": "RI",
@@ -1109,7 +1122,7 @@
    "level": "middle"
   },
   {
-   "slug": "portsmouth-high-school-ri",
+   "slug": "portsmouth-hs-ri",
    "name": "Portsmouth High School",
    "nces": "440087000207",
    "state": "RI",
@@ -1122,7 +1135,7 @@
    "level": "high"
   },
   {
-   "slug": "portsmouth-middle-school-ri",
+   "slug": "portsmouth-ms-ri",
    "name": "Portsmouth Middle School",
    "nces": "440087000208",
    "state": "RI",
@@ -1135,7 +1148,7 @@
    "level": "middle"
   },
   {
-   "slug": "providence-career-technical",
+   "slug": "providence-caree-ri",
    "name": "Providence Career Technical",
    "nces": "440090000467",
    "state": "RI",
@@ -1148,7 +1161,7 @@
    "level": "high"
   },
   {
-   "slug": "providence-preparatory-charter",
+   "slug": "providence-prep-ch",
    "name": "Providence Preparatory Charter",
    "nces": "440003900541",
    "state": "RI",
@@ -1161,7 +1174,7 @@
    "level": "middle"
   },
   {
-   "slug": "raices-upper-dual-language-acd",
+   "slug": "raices-upper-dua-ri",
    "name": "Raices Upper Dual Language Acd",
    "nces": "440012000542",
    "state": "RI",
@@ -1172,6 +1185,19 @@
    "phone": "(401)727-7733",
    "enrollment": 63,
    "level": "middle"
+  },
+  {
+   "slug": "reg-career-tech",
+   "name": "The Regional Career and Tech",
+   "nces": "440021000355",
+   "state": "RI",
+   "city": "Coventry",
+   "district": "Coventry",
+   "leaid": "4400210",
+   "zip": "02816",
+   "phone": "(401)822-9499",
+   "enrollment": null,
+   "level": "high"
   },
   {
    "slug": "rini-middle-college",
@@ -1187,7 +1213,7 @@
    "level": "high"
   },
   {
-   "slug": "riverside-middle-school-ri",
+   "slug": "riverside-ms-ri",
    "name": "Riverside Middle School",
    "nces": "440033000105",
    "state": "RI",
@@ -1200,7 +1226,7 @@
    "level": "middle"
   },
   {
-   "slug": "roger-williams-middle",
+   "slug": "roger-williams-ms",
    "name": "Roger Williams Middle",
    "nces": "440090000242",
    "state": "RI",
@@ -1213,7 +1239,7 @@
    "level": "middle"
   },
   {
-   "slug": "rogers-high-school-ri",
+   "slug": "rogers-hs-ri",
    "name": "Rogers High School",
    "nces": "440072000159",
    "state": "RI",
@@ -1226,7 +1252,20 @@
    "level": "high"
   },
   {
-   "slug": "samuel-slater-middle-school",
+   "slug": "s-kingstown-hs",
+   "name": "South Kingstown High",
+   "nces": "440102000265",
+   "state": "RI",
+   "city": "Wakefield",
+   "district": "South Kingstown",
+   "leaid": "4401020",
+   "zip": "02879",
+   "phone": "(401)360-1000",
+   "enrollment": 688,
+   "level": "high"
+  },
+  {
+   "slug": "samuel-slater-ms",
    "name": "Samuel Slater Middle School",
    "nces": "440084000200",
    "state": "RI",
@@ -1239,7 +1278,7 @@
    "level": "middle"
   },
   {
-   "slug": "scituate-high-school-ri",
+   "slug": "scituate-hs-ri",
    "name": "Scituate High School",
    "nces": "440096000255",
    "state": "RI",
@@ -1252,7 +1291,7 @@
    "level": "high"
   },
   {
-   "slug": "scituate-middle-school",
+   "slug": "scituate-ms",
    "name": "Scituate Middle School",
    "nces": "440096000036",
    "state": "RI",
@@ -1278,7 +1317,7 @@
    "level": "high"
   },
   {
-   "slug": "smithfield-high-school",
+   "slug": "smithfield-hs",
    "name": "Smithfield High School",
    "nces": "440099000259",
    "state": "RI",
@@ -1291,46 +1330,7 @@
    "level": "high"
   },
   {
-   "slug": "south-kingstown-high",
-   "name": "South Kingstown High",
-   "nces": "440102000265",
-   "state": "RI",
-   "city": "Wakefield",
-   "district": "South Kingstown",
-   "leaid": "4401020",
-   "zip": "02879",
-   "phone": "(401)360-1000",
-   "enrollment": 688,
-   "level": "high"
-  },
-  {
-   "slug": "the-greene-school",
-   "name": "The Greene School",
-   "nces": "440001700477",
-   "state": "RI",
-   "city": "West Greenwich",
-   "district": "The Greene School",
-   "leaid": "4400017",
-   "zip": "02817",
-   "phone": "(401)397-8600",
-   "enrollment": 189,
-   "level": "high"
-  },
-  {
-   "slug": "the-regional-career-and-tech",
-   "name": "The Regional Career and Tech",
-   "nces": "440021000355",
-   "state": "RI",
-   "city": "Coventry",
-   "district": "Coventry",
-   "leaid": "4400210",
-   "zip": "02816",
-   "phone": "(401)822-9499",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "times2-middle-high-school",
+   "slug": "times2-mhs",
    "name": "Times2 Middle/High School",
    "nces": "440090000530",
    "state": "RI",
@@ -1343,7 +1343,7 @@
    "level": "high"
   },
   {
-   "slug": "tiverton-high-school",
+   "slug": "tiverton-hs",
    "name": "Tiverton High School",
    "nces": "440105000274",
    "state": "RI",
@@ -1356,7 +1356,7 @@
    "level": "high"
   },
   {
-   "slug": "tiverton-middle-school",
+   "slug": "tiverton-ms",
    "name": "Tiverton Middle School",
    "nces": "440105000275",
    "state": "RI",
@@ -1369,7 +1369,7 @@
    "level": "middle"
   },
   {
-   "slug": "toll-gate-high-school",
+   "slug": "toll-gate-hs",
    "name": "Toll Gate High School",
    "nces": "440111000307",
    "state": "RI",
@@ -1382,7 +1382,7 @@
    "level": "high"
   },
   {
-   "slug": "trinity-academy-performing-art",
+   "slug": "trinity-acad-per-ri",
    "name": "Trinity Academy Performing Art",
    "nces": "440001800478",
    "state": "RI",
@@ -1395,7 +1395,7 @@
    "level": "high"
   },
   {
-   "slug": "urban-collaborative-program",
+   "slug": "urban-collaborat-ri",
    "name": "Urban Collaborative Program",
    "nces": "440000500271",
    "state": "RI",
@@ -1408,7 +1408,7 @@
    "level": "middle"
   },
   {
-   "slug": "village-green-virtual",
+   "slug": "village-green-vi-ri",
    "name": "Village Green Virtual",
    "nces": "440002500487",
    "state": "RI",
@@ -1421,7 +1421,7 @@
    "level": "high"
   },
   {
-   "slug": "vincent-j-gallagher-middle",
+   "slug": "vincent-gallaghe-ri",
    "name": "Vincent J. Gallagher Middle",
    "nces": "440099000260",
    "state": "RI",
@@ -1434,7 +1434,7 @@
    "level": "middle"
   },
   {
-   "slug": "w-b-cooley-and-acad-internationa",
+   "slug": "w-cooley-acad-in-ri",
    "name": "W B Cooley & Acad Internationa",
    "nces": "440090000209",
    "state": "RI",
@@ -1447,7 +1447,7 @@
    "level": "high"
   },
   {
-   "slug": "warwick-career-and-tech-center",
+   "slug": "warwick-career-t-ri",
    "name": "Warwick Career and Tech Center",
    "nces": "440111000462",
    "state": "RI",
@@ -1460,7 +1460,7 @@
    "level": "high"
   },
   {
-   "slug": "warwick-veterans-middle-school",
+   "slug": "warwick-veterans-ms",
    "name": "Warwick Veterans Middle School",
    "nces": "440111000512",
    "state": "RI",
@@ -1473,7 +1473,7 @@
    "level": "middle"
   },
   {
-   "slug": "west-broadway-middle-school",
+   "slug": "west-broadway-ms",
    "name": "West Broadway Middle School",
    "nces": "440090000491",
    "state": "RI",
@@ -1486,7 +1486,7 @@
    "level": "middle"
   },
   {
-   "slug": "west-warwick-high-school",
+   "slug": "west-warwick-hs",
    "name": "West Warwick High School",
    "nces": "440114000318",
    "state": "RI",
@@ -1499,7 +1499,7 @@
    "level": "high"
   },
   {
-   "slug": "westerly-high-school",
+   "slug": "westerly-hs",
    "name": "Westerly High School",
    "nces": "440117000325",
    "state": "RI",
@@ -1512,7 +1512,7 @@
    "level": "high"
   },
   {
-   "slug": "westerly-middle-school",
+   "slug": "westerly-ms",
    "name": "Westerly Middle School",
    "nces": "440117000319",
    "state": "RI",
@@ -1525,7 +1525,7 @@
    "level": "middle"
   },
   {
-   "slug": "western-hills-middle-school",
+   "slug": "western-hills-ms",
    "name": "Western Hills Middle School",
    "nces": "440024000067",
    "state": "RI",
@@ -1538,7 +1538,7 @@
    "level": "middle"
   },
   {
-   "slug": "wickford-middle-school",
+   "slug": "wickford-ms",
    "name": "Wickford Middle School",
    "nces": "440075000172",
    "state": "RI",
@@ -1551,7 +1551,7 @@
    "level": "middle"
   },
   {
-   "slug": "william-e-tolman-high",
+   "slug": "william-tolman-hs",
    "name": "William E. Tolman High",
    "nces": "440084000202",
    "state": "RI",
@@ -1564,7 +1564,7 @@
    "level": "high"
   },
   {
-   "slug": "winman-middle-school",
+   "slug": "winman-ms",
    "name": "Winman Middle School",
    "nces": "440111000311",
    "state": "RI",
@@ -1577,46 +1577,7 @@
    "level": "middle"
   },
   {
-   "slug": "woonsocket-career-an-tech-ctr",
-   "name": "Woonsocket Career an Tech Ctr.",
-   "nces": "440120000464",
-   "state": "RI",
-   "city": "Woonsocket",
-   "district": "Woonsocket",
-   "leaid": "4401200",
-   "zip": "02895",
-   "phone": "(401)767-4662",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "woonsocket-high-school",
-   "name": "Woonsocket High School",
-   "nces": "440120000345",
-   "state": "RI",
-   "city": "Woonsocket",
-   "district": "Woonsocket",
-   "leaid": "4401200",
-   "zip": "02895",
-   "phone": "(401)767-4703",
-   "enrollment": 1646,
-   "level": "high"
-  },
-  {
-   "slug": "woonsocket-middle-at-hamlet",
-   "name": "Woonsocket Middle at Hamlet",
-   "nces": "440120000516",
-   "state": "RI",
-   "city": "Woonsocket",
-   "district": "Woonsocket",
-   "leaid": "4401200",
-   "zip": "02895",
-   "phone": "(401)235-6110",
-   "enrollment": 537,
-   "level": "middle"
-  },
-  {
-   "slug": "woonsocket-middle-villa-nova",
+   "slug": "woonsocke-woonso-ri",
    "name": "Woonsocket Middle @ Villa Nova",
    "nces": "440120000517",
    "state": "RI",
@@ -1629,7 +1590,46 @@
    "level": "middle"
   },
   {
-   "slug": "youthbuild-preparatory-academy",
+   "slug": "woonsocket-caree-ri",
+   "name": "Woonsocket Career an Tech Ctr.",
+   "nces": "440120000464",
+   "state": "RI",
+   "city": "Woonsocket",
+   "district": "Woonsocket",
+   "leaid": "4401200",
+   "zip": "02895",
+   "phone": "(401)767-4662",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "woonsocket-hs",
+   "name": "Woonsocket High School",
+   "nces": "440120000345",
+   "state": "RI",
+   "city": "Woonsocket",
+   "district": "Woonsocket",
+   "leaid": "4401200",
+   "zip": "02895",
+   "phone": "(401)767-4703",
+   "enrollment": 1646,
+   "level": "high"
+  },
+  {
+   "slug": "woonsocket-middl-ri",
+   "name": "Woonsocket Middle at Hamlet",
+   "nces": "440120000516",
+   "state": "RI",
+   "city": "Woonsocket",
+   "district": "Woonsocket",
+   "leaid": "4401200",
+   "zip": "02895",
+   "phone": "(401)235-6110",
+   "enrollment": 537,
+   "level": "middle"
+  },
+  {
+   "slug": "youthbuild-prep-ri",
    "name": "YouthBuild Preparatory Academy",
    "nces": "440120200544",
    "state": "RI",

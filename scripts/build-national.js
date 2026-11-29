@@ -23,7 +23,19 @@
 const fs = require('fs');
 const path = require('path');
 const { YEAR, LEVELS, LIVE_STATUS, STATES, CACHE_DIR, fetchStateLevel } = require('./ccd');
-const { slugify } = require('../lib/slug');
+const { slugify, abbreviate } = require('../lib/slug');
+
+/**
+ * How long a slug may be.
+ *
+ * An NFC chip is confirmed to hold https://joinmoov.com/example/west-hempstead-high,
+ * 48 characters; the /example/ prefix takes 29, leaving 19. The base is
+ * abbreviated to 3 short of that so a rung-2 "-ct" suffix still fits. Rungs 3
+ * and 4 append a town or an id and will overrun -- they are the small minority
+ * and there is nowhere left to take the characters from.
+ */
+const SLUG_BUDGET = 'https://joinmoov.com/example/west-hempstead-high'.length
+  - 'https://joinmoov.com/example/'.length;
 const { shardFor, SHARD_COUNT } = require('../lib/shard');
 
 const ROOT = path.join(__dirname, '..');
@@ -108,7 +120,7 @@ async function main() {
   const byNameState = new Map();                 // base|ST -> count
   const byNameCity = new Map();                  // base|ST|city -> count
   for (const r of rows) {
-    r.base = slugify(r.name);
+    r.base = abbreviate(slugify(r.name), SLUG_BUDGET - 3);
     byName.set(r.base, (byName.get(r.base) || 0) + 1);
     const ks = `${r.base}|${r.state}`;
     byNameState.set(ks, (byNameState.get(ks) || 0) + 1);
@@ -124,43 +136,61 @@ async function main() {
   const ordered = rows.slice().sort((a, b) =>
     a.base.localeCompare(b.base) || a.state.localeCompare(b.state) || a.nces.localeCompare(b.nces));
 
+  /** base36 of the NCES id, right-most `n` chars: short, stable, collision-rare. */
+  const idTag = (nces, n) => {
+    let v = 0n;
+    for (const ch of String(nces)) v = v * 10n + BigInt(ch.charCodeAt(0) - 48);
+    return v.toString(36).slice(-n).padStart(n, '0');
+  };
+
   for (const r of ordered) {
     const st = r.state.toLowerCase();
     const city = slugify(r.city);
+
+    // Every rung is built to land inside SLUG_BUDGET. The last one is not a
+    // heuristic: it truncates the name and appends a tag derived from the
+    // NCES id, widening the tag until the slug is free. That is what makes
+    // "every slug fits" a guarantee rather than an aspiration.
+    const withSuffix = (suffix) => {
+      const room = SLUG_BUDGET - suffix.length - 1;
+      const head = abbreviate(r.base, room).slice(0, Math.max(1, room))
+        .replace(/-+$/, '');
+      return slugify(`${head}-${suffix}`);
+    };
+
     const ladder = [
-      [r.base, byName.get(r.base) === 1, 'rung1'],
-      [`${r.base}-${st}`, byNameState.get(`${r.base}|${r.state}`) === 1, 'rung2'],
-      [slugify(`${r.base}-${city}-${st}`), byNameCity.get(`${r.base}|${r.state}|${city}`) === 1, 'rung3'],
-      [slugify(`${r.base}-${city}-${st}-${r.nces.slice(-4)}`), true, 'rung4'],
+      [abbreviate(r.base, SLUG_BUDGET), byName.get(r.base) === 1, 'rung1'],
+      [withSuffix(st), byNameState.get(`${r.base}|${r.state}`) === 1, 'rung2'],
+      [withSuffix(`${city.slice(0, 6).replace(/-+$/, '')}-${st}`),
+        byNameCity.get(`${r.base}|${r.state}|${city}`) === 1, 'rung3'],
     ];
 
     let assigned = null;
     for (const [slug, unique, rung] of ladder) {
-      if (!slug) continue;
+      if (!slug || slug.length > SLUG_BUDGET) continue;
       const holder = taken.get(slug);
       if (holder) {
-        // An enriched record for the same school is not a conflict: it is this
-        // school, wearing better clothes. That slug is already in sent mail, so
-        // it wins even if the bare name is not nationally unique.
         if (holder.reserved && sameSchool(r, holder)) {
-          assigned = slug;
-          stats[rung]++;
-          stats.kept++;
-          break;
+          assigned = slug; stats[rung]++; stats.kept++; break;
         }
-        continue;                    // somebody else owns this rung
+        continue;
       }
-      // Otherwise only take a rung that is genuinely unique for this school.
       if (!unique) continue;
-      assigned = slug;
-      stats[rung]++;
-      break;
+      assigned = slug; stats[rung]++; break;
     }
+
     if (!assigned) {
-      // Should not happen: rung 4 carries the NCES id. Belt and braces.
-      assigned = slugify(`${r.base}-${city}-${st}-${r.nces}`);
+      // Guaranteed rung: widen the id tag until something is free. Four
+      // base36 characters give 1.7m values against 39,715 schools, so this
+      // settles at 3 or 4 in practice.
+      for (let n = 3; n <= 8 && !assigned; n++) {
+        const cand = withSuffix(idTag(r.nces, n));
+        if (cand.length <= SLUG_BUDGET && !taken.has(cand)) assigned = cand;
+      }
       stats.rung4++;
     }
+    if (!assigned) throw new Error(`could not fit a unique slug for ${r.nces} ${r.name}`);
+
     taken.set(assigned, r);
     r.slug = assigned;
   }
@@ -170,6 +200,11 @@ async function main() {
   fs.mkdirSync(INDEX_OUT, { recursive: true });
 
   const shards = Array.from({ length: SHARD_COUNT }, () => ({}));
+  // A second index keyed by NCES id, for the short URL the NFC chips carry.
+  // A slug cannot be made short enough: 68% of them exceed the 19 characters
+  // a chip leaves after https://joinmoov.com/example/. An NCES id is always
+  // 12 digits, so https://joinmoov.com/e/<nces> is a fixed 35 characters.
+  const ncesShards = Array.from({ length: SHARD_COUNT }, () => ({}));
   let total = 0;
 
   const summary = {};
@@ -208,12 +243,20 @@ async function main() {
         level: r.level,
         tier: 0,
       };
+      ncesShards[shardFor(r.nces)][r.nces] = r.slug;
     }
   }
 
   shards.forEach((shard, i) => {
     const file = path.join(INDEX_OUT, String(i).padStart(2, '0') + '.json');
     fs.writeFileSync(file, JSON.stringify(shard) + '\n');
+  });
+
+  const NCES_OUT = path.join(OUT, 'by-nces');
+  fs.mkdirSync(NCES_OUT, { recursive: true });
+  ncesShards.forEach((shard, i) => {
+    fs.writeFileSync(path.join(NCES_OUT, String(i).padStart(2, '0') + '.json'),
+      JSON.stringify(shard) + '\n');
   });
 
   const sizes = fs.readdirSync(INDEX_OUT).map((f) => fs.statSync(path.join(INDEX_OUT, f)).size);
@@ -225,6 +268,7 @@ async function main() {
     total,
     shardCount: SHARD_COUNT,
     shardBytes: { min: Math.min(...sizes), max: Math.max(...sizes), total: sizes.reduce((a, b) => a + b, 0) },
+    slugBudget: SLUG_BUDGET,
     slugLadder: stats,
     byState: summary,
   };

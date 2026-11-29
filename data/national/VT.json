@@ -4,7 +4,7 @@
  "count": 92,
  "schools": [
   {
-   "slug": "albert-d-lawton-school",
+   "slug": "albert-d-lawton",
    "name": "Albert D. Lawton School",
    "nces": "500039500115",
    "state": "VT",
@@ -17,7 +17,7 @@
    "level": "middle"
   },
   {
-   "slug": "arlington-memorial",
+   "slug": "arlington-mem",
    "name": "Arlington Memorial",
    "nces": "500183000005",
    "state": "VT",
@@ -30,7 +30,7 @@
    "level": "high"
   },
   {
-   "slug": "bellows-falls-middle-school",
+   "slug": "bellows-falls-ms",
    "name": "Bellows Falls Middle School",
    "nces": "500693000262",
    "state": "VT",
@@ -43,7 +43,7 @@
    "level": "middle"
   },
   {
-   "slug": "bellows-falls-union-high-school",
+   "slug": "bellows-falls-un-vt",
    "name": "Bellows Falls Union High School",
    "nces": "500824600346",
    "state": "VT",
@@ -56,20 +56,7 @@
    "level": "high"
   },
   {
-   "slug": "bellows-free-academy-middle-high-school-fairfax",
-   "name": "Bellows Free Academy Middle/High School (Fairfax)",
-   "nces": "500393000204",
-   "state": "VT",
-   "city": "Fairfax",
-   "district": "Fairfax School District",
-   "leaid": "5003930",
-   "zip": "05454",
-   "phone": "(802)849-6711",
-   "enrollment": 393,
-   "level": "high"
-  },
-  {
-   "slug": "bellows-free-academy-st-albans",
+   "slug": "bellows-fr-saint-vt",
    "name": "Bellows Free Academy (St. Albans)",
    "nces": "500039900205",
    "state": "VT",
@@ -82,7 +69,20 @@
    "level": "high"
   },
   {
-   "slug": "brattleboro-area-middle-school",
+   "slug": "bellows-free-aca-vt",
+   "name": "Bellows Free Academy Middle/High School (Fairfax)",
+   "nces": "500393000204",
+   "state": "VT",
+   "city": "Fairfax",
+   "district": "Fairfax School District",
+   "leaid": "5003930",
+   "zip": "05454",
+   "phone": "(802)849-6711",
+   "enrollment": 393,
+   "level": "high"
+  },
+  {
+   "slug": "brattleboro-area-ms",
    "name": "Brattleboro Area Middle School",
    "nces": "500043100485",
    "state": "VT",
@@ -95,7 +95,7 @@
    "level": "middle"
   },
   {
-   "slug": "brattleboro-union-high-school",
+   "slug": "brattleboro-unio-vt",
    "name": "Brattleboro Union High School",
    "nces": "500043100051",
    "state": "VT",
@@ -108,7 +108,7 @@
    "level": "high"
   },
   {
-   "slug": "browns-river-middle-school",
+   "slug": "browns-river-ms",
    "name": "Browns River Middle School",
    "nces": "500044300398",
    "state": "VT",
@@ -121,7 +121,7 @@
    "level": "middle"
   },
   {
-   "slug": "burlington-high-school-vt",
+   "slug": "burlington-hs-vt",
    "name": "Burlington High School",
    "nces": "500282000063",
    "state": "VT",
@@ -134,7 +134,7 @@
    "level": "high"
   },
   {
-   "slug": "burlington-technical-center",
+   "slug": "burlington-tech-ctr",
    "name": "Burlington Technical Center",
    "nces": "500282000080",
    "state": "VT",
@@ -147,7 +147,7 @@
    "level": "high"
   },
   {
-   "slug": "camels-hump-middle-school",
+   "slug": "camels-hump-ms",
    "name": "Camels Hump Middle School",
    "nces": "500044300399",
    "state": "VT",
@@ -160,7 +160,7 @@
    "level": "middle"
   },
   {
-   "slug": "canaan-high-school-cte-program",
+   "slug": "canaan-high-cte-vt",
    "name": "Canaan High School CTE Program",
    "nces": "500294009275",
    "state": "VT",
@@ -173,7 +173,7 @@
    "level": "high"
   },
   {
-   "slug": "central-vermont-career-center",
+   "slug": "central-vermont-vt",
    "name": "Central Vermont Career Center",
    "nces": "509996200119",
    "state": "VT",
@@ -186,7 +186,7 @@
    "level": "high"
   },
   {
-   "slug": "champlain-valley-union-high-school",
+   "slug": "champlain-valley-vt",
    "name": "Champlain Valley Union High School",
    "nces": "500039600082",
    "state": "VT",
@@ -199,7 +199,7 @@
    "level": "high"
   },
   {
-   "slug": "colchester-high-school",
+   "slug": "colchester-hs",
    "name": "Colchester High School",
    "nces": "500324000087",
    "state": "VT",
@@ -212,7 +212,7 @@
    "level": "high"
   },
   {
-   "slug": "colchester-middle-school",
+   "slug": "colchester-ms",
    "name": "Colchester Middle School",
    "nces": "500324000088",
    "state": "VT",
@@ -225,7 +225,7 @@
    "level": "middle"
   },
   {
-   "slug": "cold-hollow-career-center",
+   "slug": "cold-hollow-care-vt",
    "name": "Cold Hollow Career Center",
    "nces": "500044400089",
    "state": "VT",
@@ -238,7 +238,7 @@
    "level": "high"
   },
   {
-   "slug": "crossett-brook-middle-school",
+   "slug": "crossett-brook-ms",
    "name": "Crossett Brook Middle School",
    "nces": "500040300146",
    "state": "VT",
@@ -251,7 +251,20 @@
    "level": "middle"
   },
   {
-   "slug": "edmunds-middle-school",
+   "slug": "ctr-technology-e-vt",
+   "name": "The Center for Technology - Essex",
+   "nces": "500039500122",
+   "state": "VT",
+   "city": "Essex Junction",
+   "district": "Essex Westford Educational Community Unified Union SD #51",
+   "leaid": "5000395",
+   "zip": "05452",
+   "phone": "(802)879-5558",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "edmunds-ms",
    "name": "Edmunds Middle School",
    "nces": "500282000066",
    "state": "VT",
@@ -264,7 +277,7 @@
    "level": "middle"
   },
   {
-   "slug": "enosburg-falls-middle-high-school",
+   "slug": "enosburg-falls-mhs",
    "name": "Enosburg Falls Middle/High School",
    "nces": "500044400022",
    "state": "VT",
@@ -277,7 +290,7 @@
    "level": "high"
   },
   {
-   "slug": "essex-high-school-vt",
+   "slug": "essex-hs-vt",
    "name": "Essex High School",
    "nces": "500039500120",
    "state": "VT",
@@ -290,7 +303,7 @@
    "level": "high"
   },
   {
-   "slug": "essex-middle-school",
+   "slug": "essex-ms",
    "name": "Essex Middle School",
    "nces": "500039500121",
    "state": "VT",
@@ -303,7 +316,7 @@
    "level": "middle"
   },
   {
-   "slug": "fair-haven-union-middle-and-high-school",
+   "slug": "fair-haven-union-vt",
    "name": "Fair Haven Union Middle and High School",
    "nces": "500044000127",
    "state": "VT",
@@ -316,7 +329,7 @@
    "level": "high"
   },
   {
-   "slug": "first-branch-middle-school",
+   "slug": "first-branch-ms",
    "name": "First Branch Middle School",
    "nces": "500042900550",
    "state": "VT",
@@ -329,7 +342,7 @@
    "level": "middle"
   },
   {
-   "slug": "frederick-h-tuttle-middle-school",
+   "slug": "frederick-tuttle-ms",
    "name": "Frederick H. Tuttle Middle School",
    "nces": "500747000295",
    "state": "VT",
@@ -342,7 +355,7 @@
    "level": "middle"
   },
   {
-   "slug": "green-mountain-technology-and-career-center",
+   "slug": "green-mountain-t-vt",
    "name": "Green Mountain Technology and Career Center",
    "nces": "500039700106",
    "state": "VT",
@@ -355,7 +368,7 @@
    "level": "high"
   },
   {
-   "slug": "green-mountain-union-high-school",
+   "slug": "green-mountain-u-vt",
    "name": "Green Mountain Union High School",
    "nces": "500042700348",
    "state": "VT",
@@ -368,7 +381,7 @@
    "level": "high"
   },
   {
-   "slug": "hartford-area-career-and-technology-center",
+   "slug": "hartford-area-ca-vt",
    "name": "Hartford Area Career & Technology Center",
    "nces": "500459000093",
    "state": "VT",
@@ -381,7 +394,7 @@
    "level": "high"
   },
   {
-   "slug": "hartford-high-school-vt",
+   "slug": "hartford-hs-vt",
    "name": "Hartford High School",
    "nces": "500459000151",
    "state": "VT",
@@ -394,7 +407,7 @@
    "level": "high"
   },
   {
-   "slug": "hartford-memorial-middle-school",
+   "slug": "hartford-mem-ms",
    "name": "Hartford Memorial Middle School",
    "nces": "500459000150",
    "state": "VT",
@@ -407,7 +420,7 @@
    "level": "middle"
   },
   {
-   "slug": "harwood-union-middle-high-school",
+   "slug": "harwood-union-mhs",
    "name": "Harwood Union Middle/High School",
    "nces": "500040300148",
    "state": "VT",
@@ -420,7 +433,7 @@
    "level": "high"
   },
   {
-   "slug": "hazen-union-high-school",
+   "slug": "hazen-union-hs",
    "name": "Hazen Union High School",
    "nces": "500824300343",
    "state": "VT",
@@ -433,7 +446,7 @@
    "level": "high"
   },
   {
-   "slug": "lake-region-union-high-school",
+   "slug": "lake-region-unio-vt",
    "name": "Lake Region Union High School",
    "nces": "500505000170",
    "state": "VT",
@@ -446,7 +459,7 @@
    "level": "high"
   },
   {
-   "slug": "lamoille-union-high-school",
+   "slug": "lamoille-union-hs",
    "name": "Lamoille Union High School",
    "nces": "500039700171",
    "state": "VT",
@@ -459,7 +472,7 @@
    "level": "high"
   },
   {
-   "slug": "lamoille-union-middle-school",
+   "slug": "lamoille-union-ms",
    "name": "Lamoille Union Middle School",
    "nces": "500039700198",
    "state": "VT",
@@ -472,7 +485,7 @@
    "level": "middle"
   },
   {
-   "slug": "leland-and-gray-union-middle-and-high-school",
+   "slug": "leland-gray-unio-vt",
    "name": "Leland & Gray Union Middle & High School",
    "nces": "500043200173",
    "state": "VT",
@@ -485,7 +498,7 @@
    "level": "high"
   },
   {
-   "slug": "lyman-c-hunt-middle-school",
+   "slug": "lyman-c-hunt-ms",
    "name": "Lyman C. Hunt Middle School",
    "nces": "500282000070",
    "state": "VT",
@@ -498,7 +511,7 @@
    "level": "middle"
   },
   {
-   "slug": "main-street-middle-school",
+   "slug": "main-street-ms-vt",
    "name": "Main Street Middle School",
    "nces": "500041000200",
    "state": "VT",
@@ -511,7 +524,7 @@
    "level": "middle"
   },
   {
-   "slug": "middlebury-union-high-school",
+   "slug": "middlebury-union-hs",
    "name": "Middlebury Union High School",
    "nces": "500040200189",
    "state": "VT",
@@ -524,7 +537,7 @@
    "level": "high"
   },
   {
-   "slug": "middlebury-union-middle-school",
+   "slug": "middlebury-union-ms",
    "name": "Middlebury Union Middle School",
    "nces": "500040200469",
    "state": "VT",
@@ -537,7 +550,7 @@
    "level": "middle"
   },
   {
-   "slug": "mill-river-union-high-school",
+   "slug": "mill-river-union-hs",
    "name": "Mill River Union High School",
    "nces": "500039300344",
    "state": "VT",
@@ -550,7 +563,7 @@
    "level": "high"
   },
   {
-   "slug": "milton-middle-school-vt",
+   "slug": "milton-ms-vt",
    "name": "Milton Middle School",
    "nces": "500561000193",
    "state": "VT",
@@ -563,7 +576,7 @@
    "level": "middle"
   },
   {
-   "slug": "milton-senior-high-school",
+   "slug": "milton-shs",
    "name": "Milton Senior High School",
    "nces": "500561000125",
    "state": "VT",
@@ -576,7 +589,7 @@
    "level": "high"
   },
   {
-   "slug": "missisquoi-valley-union-high-school",
+   "slug": "missisquoi-valle-vt",
    "name": "Missisquoi Valley Union High School",
    "nces": "500043300195",
    "state": "VT",
@@ -589,7 +602,7 @@
    "level": "high"
   },
   {
-   "slug": "montpelier-high-school-vt",
+   "slug": "montpelier-hs-vt",
    "name": "Montpelier High School",
    "nces": "500041000199",
    "state": "VT",
@@ -602,7 +615,7 @@
    "level": "high"
   },
   {
-   "slug": "mt-abraham-union-high-school",
+   "slug": "mt-abraham-union-hs",
    "name": "Mt. Abraham Union High School",
    "nces": "500042500338",
    "state": "VT",
@@ -615,7 +628,7 @@
    "level": "high"
   },
   {
-   "slug": "mt-anthony-senior-union-high-school",
+   "slug": "mt-anthony-sr-un-vt",
    "name": "Mt. Anthony Senior Union High School",
    "nces": "500581000208",
    "state": "VT",
@@ -628,7 +641,7 @@
    "level": "high"
   },
   {
-   "slug": "mt-anthony-union-middle-school",
+   "slug": "mt-anthony-union-ms",
    "name": "Mt. Anthony Union Middle School",
    "nces": "500581000463",
    "state": "VT",
@@ -641,7 +654,7 @@
    "level": "middle"
   },
   {
-   "slug": "mt-mansfield-union-high-school",
+   "slug": "mt-mansfield-uni-vt",
    "name": "Mt. Mansfield Union High School",
    "nces": "500044300210",
    "state": "VT",
@@ -654,7 +667,7 @@
    "level": "high"
   },
   {
-   "slug": "north-country-career-center",
+   "slug": "n-country-career-vt",
    "name": "North Country Career Center",
    "nces": "500960000107",
    "state": "VT",
@@ -667,7 +680,7 @@
    "level": "high"
   },
   {
-   "slug": "north-country-union-high-school",
+   "slug": "n-country-union-hs",
    "name": "North Country Union High School",
    "nces": "500960000220",
    "state": "VT",
@@ -680,7 +693,7 @@
    "level": "high"
   },
   {
-   "slug": "north-country-union-junior-high-school",
+   "slug": "n-country-union-jhs",
    "name": "North Country Union Junior High School",
    "nces": "500957000470",
    "state": "VT",
@@ -693,7 +706,7 @@
    "level": "middle"
   },
   {
-   "slug": "northfield-middle-high-school",
+   "slug": "northfield-mhs",
    "name": "Northfield Middle/High School",
    "nces": "500040800227",
    "state": "VT",
@@ -706,7 +719,7 @@
    "level": "high"
   },
   {
-   "slug": "northwest-technical-center",
+   "slug": "nw-tech-ctr",
    "name": "Northwest Technical Center",
    "nces": "500039900215",
    "state": "VT",
@@ -719,7 +732,7 @@
    "level": "high"
   },
   {
-   "slug": "orange-center-school",
+   "slug": "orange-center",
    "name": "Orange Center School",
    "nces": "500043000551",
    "state": "VT",
@@ -732,7 +745,7 @@
    "level": "middle"
   },
   {
-   "slug": "otter-valley-union-high-school",
+   "slug": "otter-valley-uni-vt",
    "name": "Otter Valley Union High School",
    "nces": "500039200234",
    "state": "VT",
@@ -745,7 +758,7 @@
    "level": "high"
   },
   {
-   "slug": "oxbow-union-high-school",
+   "slug": "oxbow-union-hs",
    "name": "Oxbow Union High School",
    "nces": "500043709272",
    "state": "VT",
@@ -758,7 +771,7 @@
    "level": "high"
   },
   {
-   "slug": "patricia-a-hannaford-career-center",
+   "slug": "patricia-hannafo-vt",
    "name": "Patricia A. Hannaford Career Center",
    "nces": "500002100099",
    "state": "VT",
@@ -769,6 +782,19 @@
    "phone": "(802)382-1012",
    "enrollment": null,
    "level": "high"
+  },
+  {
+   "slug": "peoples-acad-ms",
+   "name": "Peoples Academy Middle School",
+   "nces": "500044800157",
+   "state": "VT",
+   "city": "Morrisville",
+   "district": "Elmore-Morristown Unified Union School District #90",
+   "leaid": "5000448",
+   "zip": "05661",
+   "phone": "(802)888-1401",
+   "enrollment": 229,
+   "level": "middle"
   },
   {
    "slug": "peoples-academy",
@@ -784,20 +810,7 @@
    "level": "high"
   },
   {
-   "slug": "peoples-academy-middle-school",
-   "name": "Peoples Academy Middle School",
-   "nces": "500044800157",
-   "state": "VT",
-   "city": "Morrisville",
-   "district": "Elmore-Morristown Unified Union School District #90",
-   "leaid": "5000448",
-   "zip": "05661",
-   "phone": "(802)888-1401",
-   "enrollment": 229,
-   "level": "middle"
-  },
-  {
-   "slug": "poultney-high-school",
+   "slug": "poultney-hs",
    "name": "Poultney High School",
    "nces": "500041100245",
    "state": "VT",
@@ -810,7 +823,7 @@
    "level": "high"
   },
   {
-   "slug": "proctor-junior-senior-high-school",
+   "slug": "proctor-jr-shs",
    "name": "Proctor Junior/Senior High School",
    "nces": "500041100248",
    "state": "VT",
@@ -823,7 +836,7 @@
    "level": "high"
   },
   {
-   "slug": "prosper-valley-school",
+   "slug": "prosper-valley",
    "name": "Prosper Valley School",
    "nces": "500045000538",
    "state": "VT",
@@ -836,7 +849,7 @@
    "level": "middle"
   },
   {
-   "slug": "randolph-technical-career-center",
+   "slug": "randolph-tech-ca-vt",
    "name": "Randolph Technical Career Center",
    "nces": "500040000098",
    "state": "VT",
@@ -849,7 +862,7 @@
    "level": "high"
   },
   {
-   "slug": "randolph-union-high-school",
+   "slug": "randolph-union-hs",
    "name": "Randolph Union High School",
    "nces": "500040000042",
    "state": "VT",
@@ -862,7 +875,7 @@
    "level": "high"
   },
   {
-   "slug": "richford-junior-senior-high-school",
+   "slug": "richford-jr-shs",
    "name": "Richford Junior/Senior High School",
    "nces": "500044400256",
    "state": "VT",
@@ -875,7 +888,7 @@
    "level": "high"
   },
   {
-   "slug": "rivendell-academy",
+   "slug": "rivendell-acad",
    "name": "Rivendell Academy",
    "nces": "500002400180",
    "state": "VT",
@@ -888,7 +901,7 @@
    "level": "high"
   },
   {
-   "slug": "river-bend-career-and-technical-center",
+   "slug": "river-bend-caree-vt",
    "name": "River Bend Career & Technical Center",
    "nces": "500043700118",
    "state": "VT",
@@ -901,7 +914,7 @@
    "level": "high"
   },
   {
-   "slug": "river-valley-technical-center",
+   "slug": "river-valley-tec-vt",
    "name": "River Valley Technical Center",
    "nces": "500037100097",
    "state": "VT",
@@ -914,7 +927,7 @@
    "level": "high"
   },
   {
-   "slug": "riverside-middle-school-vt",
+   "slug": "riverside-ms-vt",
    "name": "Riverside Middle School",
    "nces": "500753000298",
    "state": "VT",
@@ -927,7 +940,7 @@
    "level": "middle"
   },
   {
-   "slug": "rutland-middle-school-vt",
+   "slug": "rutland-ms-vt",
    "name": "Rutland Middle School",
    "nces": "500705000468",
    "state": "VT",
@@ -940,7 +953,7 @@
    "level": "middle"
   },
   {
-   "slug": "rutland-senior-high-school",
+   "slug": "rutland-shs",
    "name": "Rutland Senior High School",
    "nces": "500705000271",
    "state": "VT",
@@ -953,7 +966,7 @@
    "level": "high"
   },
   {
-   "slug": "south-burlington-high-school",
+   "slug": "s-burlington-hs",
    "name": "South Burlington High School",
    "nces": "500747000294",
    "state": "VT",
@@ -979,7 +992,7 @@
    "level": "high"
   },
   {
-   "slug": "spaulding-union-high-school",
+   "slug": "spaulding-union-hs",
    "name": "Spaulding Union High School",
    "nces": "500044500419",
    "state": "VT",
@@ -992,7 +1005,7 @@
    "level": "high"
   },
   {
-   "slug": "springfield-high-school-vt",
+   "slug": "springfield-hs-vt",
    "name": "Springfield High School",
    "nces": "500753000300",
    "state": "VT",
@@ -1005,7 +1018,7 @@
    "level": "high"
   },
   {
-   "slug": "stafford-technical-center",
+   "slug": "stafford-tech-ctr",
    "name": "Stafford Technical Center",
    "nces": "500705000094",
    "state": "VT",
@@ -1018,7 +1031,7 @@
    "level": "high"
   },
   {
-   "slug": "stowe-high-school",
+   "slug": "stowe-hs",
    "name": "Stowe High School",
    "nces": "500780000553",
    "state": "VT",
@@ -1031,7 +1044,7 @@
    "level": "high"
   },
   {
-   "slug": "stowe-middle-school",
+   "slug": "stowe-ms",
    "name": "Stowe Middle School",
    "nces": "500780000552",
    "state": "VT",
@@ -1044,20 +1057,7 @@
    "level": "middle"
   },
   {
-   "slug": "the-center-for-technology-essex",
-   "name": "The Center for Technology - Essex",
-   "nces": "500039500122",
-   "state": "VT",
-   "city": "Essex Junction",
-   "district": "Essex Westford Educational Community Unified Union SD #51",
-   "leaid": "5000395",
-   "zip": "05452",
-   "phone": "(802)879-5558",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "twin-valley-middle-high-school",
+   "slug": "twin-valley-mhs",
    "name": "Twin Valley Middle High School",
    "nces": "500041800540",
    "state": "VT",
@@ -1070,7 +1070,7 @@
    "level": "high"
   },
   {
-   "slug": "u-32-middle-and-high-school",
+   "slug": "u-32-middle-hs",
    "name": "U-32 Middle & High School",
    "nces": "500043900339",
    "state": "VT",
@@ -1083,7 +1083,7 @@
    "level": "high"
   },
   {
-   "slug": "vergennes-union-high-school",
+   "slug": "vergennes-union-hs",
    "name": "Vergennes Union High School",
    "nces": "500039800350",
    "state": "VT",
@@ -1096,7 +1096,7 @@
    "level": "high"
   },
   {
-   "slug": "vergennes-union-middle-school",
+   "slug": "vergennes-union-ms",
    "name": "Vergennes Union Middle School",
    "nces": "500039809276",
    "state": "VT",
@@ -1109,20 +1109,7 @@
    "level": "middle"
   },
   {
-   "slug": "white-river-valley-high-school-vt",
-   "name": "White River Valley High School",
-   "nces": "500042600543",
-   "state": "VT",
-   "city": "South Royalton",
-   "district": "White River Unified School District #79",
-   "leaid": "5000426",
-   "zip": "05068",
-   "phone": "(802)763-7740",
-   "enrollment": 224,
-   "level": "high"
-  },
-  {
-   "slug": "white-river-valley-middle-school-vt",
+   "slug": "white-riv-bethel-vt",
    "name": "White River Valley Middle School",
    "nces": "500042600545",
    "state": "VT",
@@ -1135,7 +1122,20 @@
    "level": "middle"
   },
   {
-   "slug": "williamstown-middle-high-school",
+   "slug": "white-river-vall-vt",
+   "name": "White River Valley High School",
+   "nces": "500042600543",
+   "state": "VT",
+   "city": "South Royalton",
+   "district": "White River Unified School District #79",
+   "leaid": "5000426",
+   "zip": "05068",
+   "phone": "(802)763-7740",
+   "enrollment": 224,
+   "level": "high"
+  },
+  {
+   "slug": "williamstown-mhs",
    "name": "Williamstown Middle/High School",
    "nces": "500040800380",
    "state": "VT",
@@ -1148,7 +1148,7 @@
    "level": "high"
   },
   {
-   "slug": "windham-regional-career-center",
+   "slug": "windham-reg-care-vt",
    "name": "Windham Regional Career Center",
    "nces": "500043100102",
    "state": "VT",
@@ -1161,7 +1161,7 @@
    "level": "high"
   },
   {
-   "slug": "winooski-high-school",
+   "slug": "winooski-hs",
    "name": "Winooski High School",
    "nces": "500936000389",
    "state": "VT",
@@ -1174,7 +1174,7 @@
    "level": "high"
   },
   {
-   "slug": "winooski-middle-school",
+   "slug": "winooski-ms",
    "name": "Winooski Middle School",
    "nces": "500936000183",
    "state": "VT",
@@ -1187,7 +1187,7 @@
    "level": "middle"
   },
   {
-   "slug": "woodstock-union-middle-high-school",
+   "slug": "woodstock-union-mhs",
    "name": "Woodstock Union Middle/High School",
    "nces": "500045000395",
    "state": "VT",

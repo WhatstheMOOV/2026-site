@@ -4,7 +4,7 @@
  "count": 150,
  "schools": [
   {
-   "slug": "arapahoe-charter-high-school",
+   "slug": "arapahoe-ch-hs",
    "name": "Arapahoe Charter High School",
    "nces": "560096000367",
    "state": "WY",
@@ -17,7 +17,7 @@
    "level": "high"
   },
   {
-   "slug": "big-horn-high-school",
+   "slug": "big-horn-hs",
    "name": "Big Horn High School",
    "nces": "560569000311",
    "state": "WY",
@@ -30,7 +30,7 @@
    "level": "high"
   },
   {
-   "slug": "big-horn-middle-school",
+   "slug": "big-horn-ms",
    "name": "Big Horn Middle School",
    "nces": "560569000446",
    "state": "WY",
@@ -43,7 +43,7 @@
    "level": "middle"
   },
   {
-   "slug": "big-piney-high-school",
+   "slug": "big-piney-hs",
    "name": "Big Piney High School",
    "nces": "560126000041",
    "state": "WY",
@@ -56,7 +56,7 @@
    "level": "high"
   },
   {
-   "slug": "big-piney-middle-school",
+   "slug": "big-piney-ms",
    "name": "Big Piney Middle School",
    "nces": "560126000042",
    "state": "WY",
@@ -69,7 +69,7 @@
    "level": "middle"
   },
   {
-   "slug": "black-butte-high-school",
+   "slug": "black-butte-hs",
    "name": "Black Butte High School",
    "nces": "560530200359",
    "state": "WY",
@@ -82,7 +82,20 @@
    "level": "high"
   },
   {
-   "slug": "buffalo-high-school-wy",
+   "slug": "bridge",
+   "name": "The Bridge School",
+   "nces": "560569000554",
+   "state": "WY",
+   "city": "Dayton",
+   "district": "Sheridan County School District #1",
+   "leaid": "5605690",
+   "zip": "82836",
+   "phone": "(307)655-2236",
+   "enrollment": 10,
+   "level": "high"
+  },
+  {
+   "slug": "buffalo-hs-wy",
    "name": "Buffalo High School",
    "nces": "560377000187",
    "state": "WY",
@@ -95,7 +108,7 @@
    "level": "high"
   },
   {
-   "slug": "burlington-high-school-wy",
+   "slug": "burlington-hs-wy",
    "name": "Burlington High School",
    "nces": "560142000478",
    "state": "WY",
@@ -108,7 +121,7 @@
    "level": "high"
   },
   {
-   "slug": "burlington-middle-school-wy",
+   "slug": "burlington-ms-wy",
    "name": "Burlington Middle School",
    "nces": "560142000477",
    "state": "WY",
@@ -121,7 +134,7 @@
    "level": "middle"
   },
   {
-   "slug": "burns-jr-and-sr-high-school",
+   "slug": "burns-jr-sr-hs",
    "name": "Burns Jr & Sr High School",
    "nces": "560412000209",
    "state": "WY",
@@ -134,7 +147,7 @@
    "level": "high"
   },
   {
-   "slug": "c-y-middle-school",
+   "slug": "c-y-ms",
    "name": "C Y Middle School",
    "nces": "560451000232",
    "state": "WY",
@@ -147,7 +160,7 @@
    "level": "middle"
   },
   {
-   "slug": "campbell-county-high-school-wy",
+   "slug": "campbell-co-hs-wy",
    "name": "Campbell County High School",
    "nces": "560147000057",
    "state": "WY",
@@ -160,7 +173,7 @@
    "level": "high"
   },
   {
-   "slug": "carey-junior-high-school",
+   "slug": "carey-jhs",
    "name": "Carey Junior High School",
    "nces": "560198000093",
    "state": "WY",
@@ -173,7 +186,7 @@
    "level": "middle"
   },
   {
-   "slug": "casper-classical-academy",
+   "slug": "casper-classical-wy",
    "name": "Casper Classical Academy",
    "nces": "560451000183",
    "state": "WY",
@@ -186,7 +199,7 @@
    "level": "middle"
   },
   {
-   "slug": "centennial-middle-school-wy",
+   "slug": "centennial-ms-wy",
    "name": "Centennial Middle School",
    "nces": "560451000470",
    "state": "WY",
@@ -199,7 +212,7 @@
    "level": "middle"
   },
   {
-   "slug": "central-high-school-wy",
+   "slug": "central-hs-wy",
    "name": "Central High School",
    "nces": "560198000090",
    "state": "WY",
@@ -212,7 +225,7 @@
    "level": "high"
   },
   {
-   "slug": "clear-creek-middle-school-wy",
+   "slug": "clear-creek-ms-wy",
    "name": "Clear Creek Middle School",
    "nces": "560377000191",
    "state": "WY",
@@ -238,7 +251,7 @@
    "level": "high"
   },
   {
-   "slug": "cody-middle-school",
+   "slug": "cody-ms",
    "name": "Cody Middle School",
    "nces": "560207000351",
    "state": "WY",
@@ -251,7 +264,7 @@
    "level": "middle"
   },
   {
-   "slug": "cokeville-high-school",
+   "slug": "cokeville-hs",
    "name": "Cokeville High School",
    "nces": "560406000381",
    "state": "WY",
@@ -277,7 +290,7 @@
    "level": "middle"
   },
   {
-   "slug": "davis-middle-school-wy",
+   "slug": "davis-ms-wy",
    "name": "Davis Middle School",
    "nces": "560276000153",
    "state": "WY",
@@ -290,7 +303,7 @@
    "level": "middle"
   },
   {
-   "slug": "dean-morgan-middle-school",
+   "slug": "dean-morgan-ms",
    "name": "Dean Morgan Middle School",
    "nces": "560451000233",
    "state": "WY",
@@ -303,7 +316,7 @@
    "level": "middle"
   },
   {
-   "slug": "desert-middle-school",
+   "slug": "desert-ms",
    "name": "Desert Middle School",
    "nces": "560530200523",
    "state": "WY",
@@ -316,7 +329,7 @@
    "level": "middle"
   },
   {
-   "slug": "douglas-high-school-wy",
+   "slug": "douglas-hs-wy",
    "name": "Douglas High School",
    "nces": "560214000127",
    "state": "WY",
@@ -329,7 +342,7 @@
    "level": "high"
   },
   {
-   "slug": "douglas-middle-school-wy",
+   "slug": "douglas-ms-wy",
    "name": "Douglas Middle School",
    "nces": "560214000368",
    "state": "WY",
@@ -342,7 +355,7 @@
    "level": "middle"
   },
   {
-   "slug": "dubois-high-school",
+   "slug": "dubois-hs",
    "name": "Dubois High School",
    "nces": "560267000151",
    "state": "WY",
@@ -355,7 +368,7 @@
    "level": "high"
   },
   {
-   "slug": "dubois-middle-school",
+   "slug": "dubois-ms",
    "name": "Dubois Middle School",
    "nces": "560267000366",
    "state": "WY",
@@ -381,7 +394,7 @@
    "level": "high"
   },
   {
-   "slug": "eastside-elementary",
+   "slug": "eastside-elem",
    "name": "Eastside Elementary",
    "nces": "560530200419",
    "state": "WY",
@@ -407,7 +420,7 @@
    "level": "middle"
   },
   {
-   "slug": "evanston-high-school",
+   "slug": "evanston-hs",
    "name": "Evanston High School",
    "nces": "560276000152",
    "state": "WY",
@@ -420,7 +433,7 @@
    "level": "high"
   },
   {
-   "slug": "evanston-middle-school",
+   "slug": "evanston-ms",
    "name": "Evanston Middle School",
    "nces": "560276000463",
    "state": "WY",
@@ -433,7 +446,7 @@
    "level": "middle"
   },
   {
-   "slug": "expedition-academy",
+   "slug": "expedition-acad",
    "name": "Expedition Academy",
    "nces": "560576200164",
    "state": "WY",
@@ -446,7 +459,7 @@
    "level": "high"
   },
   {
-   "slug": "farson-eden-high-school",
+   "slug": "farson-eden-hs",
    "name": "Farson-Eden High School",
    "nces": "560530200293",
    "state": "WY",
@@ -459,7 +472,7 @@
    "level": "high"
   },
   {
-   "slug": "farson-eden-middle-school",
+   "slug": "farson-eden-ms",
    "name": "Farson-Eden Middle School",
    "nces": "560530200524",
    "state": "WY",
@@ -485,7 +498,7 @@
    "level": "high"
   },
   {
-   "slug": "ft-washakie-high-school",
+   "slug": "ft-washakie-hs",
    "name": "Ft. Washakie High School",
    "nces": "560282000552",
    "state": "WY",
@@ -498,7 +511,7 @@
    "level": "high"
   },
   {
-   "slug": "ft-washakie-middle-school",
+   "slug": "ft-washakie-ms",
    "name": "Ft. Washakie Middle School",
    "nces": "560282000370",
    "state": "WY",
@@ -511,7 +524,7 @@
    "level": "middle"
   },
   {
-   "slug": "glendo-junior-high-school",
+   "slug": "glendo-jhs",
    "name": "Glendo Junior High School",
    "nces": "560509000533",
    "state": "WY",
@@ -524,7 +537,7 @@
    "level": "middle"
   },
   {
-   "slug": "glenrock-intermediate-school",
+   "slug": "glenrock-is",
    "name": "Glenrock Intermediate School",
    "nces": "560215000037",
    "state": "WY",
@@ -537,7 +550,7 @@
    "level": "middle"
   },
   {
-   "slug": "glenrock-jr-sr-high-school",
+   "slug": "glenrock-jr-sr-hs",
    "name": "Glenrock Jr/Sr High School",
    "nces": "560215000137",
    "state": "WY",
@@ -550,7 +563,7 @@
    "level": "high"
   },
   {
-   "slug": "green-river-high-school",
+   "slug": "green-river-hs",
    "name": "Green River High School",
    "nces": "560576200324",
    "state": "WY",
@@ -563,7 +576,7 @@
    "level": "high"
   },
   {
-   "slug": "greybull-high-school",
+   "slug": "greybull-hs",
    "name": "Greybull High School",
    "nces": "560317000174",
    "state": "WY",
@@ -576,7 +589,7 @@
    "level": "high"
   },
   {
-   "slug": "greybull-middle-school",
+   "slug": "greybull-ms",
    "name": "Greybull Middle School",
    "nces": "560317000378",
    "state": "WY",
@@ -589,7 +602,7 @@
    "level": "middle"
   },
   {
-   "slug": "guernsey-sunrise-high-school",
+   "slug": "guernsey-sunrise-hs",
    "name": "Guernsey-Sunrise High School",
    "nces": "560318000379",
    "state": "WY",
@@ -602,7 +615,7 @@
    "level": "high"
   },
   {
-   "slug": "guernsey-sunrise-junior-high",
+   "slug": "guernsey-sunrise-wy",
    "name": "Guernsey-Sunrise Junior High",
    "nces": "560318000499",
    "state": "WY",
@@ -615,7 +628,7 @@
    "level": "middle"
   },
   {
-   "slug": "heart-mountain-academy",
+   "slug": "heart-mountain-acad",
    "name": "Heart Mountain Academy",
    "nces": "560207000560",
    "state": "WY",
@@ -628,7 +641,7 @@
    "level": "high"
   },
   {
-   "slug": "hem-junior-senior-high-school",
+   "slug": "hem-junior-shs",
    "name": "HEM Junior/Senior High School",
    "nces": "560170000385",
    "state": "WY",
@@ -641,7 +654,7 @@
    "level": "high"
   },
   {
-   "slug": "horizon-alternative-school-wy",
+   "slug": "horizon-alternat-wy",
    "name": "Horizon Alternative School",
    "nces": "560276000376",
    "state": "WY",
@@ -654,7 +667,7 @@
    "level": "high"
   },
   {
-   "slug": "hot-springs-county-high-school",
+   "slug": "hot-springs-co-hs",
    "name": "Hot Springs County High School",
    "nces": "560331000180",
    "state": "WY",
@@ -667,7 +680,7 @@
    "level": "high"
   },
   {
-   "slug": "jackson-hole-high-school",
+   "slug": "jackson-hole-hs",
    "name": "Jackson Hole High School",
    "nces": "560583000335",
    "state": "WY",
@@ -680,7 +693,7 @@
    "level": "high"
   },
   {
-   "slug": "jackson-hole-middle-school",
+   "slug": "jackson-hole-ms",
    "name": "Jackson Hole Middle School",
    "nces": "560583000336",
    "state": "WY",
@@ -693,7 +706,7 @@
    "level": "middle"
   },
   {
-   "slug": "john-c-schiffer-collaborative-school",
+   "slug": "john-schiffer-co-wy",
    "name": "John C. Schiffer Collaborative School",
    "nces": "560569500189",
    "state": "WY",
@@ -706,7 +719,7 @@
    "level": "high"
   },
   {
-   "slug": "johnson-junior-high-school",
+   "slug": "johnson-jhs",
    "name": "Johnson Junior High School",
    "nces": "560198000094",
    "state": "WY",
@@ -719,7 +732,7 @@
    "level": "middle"
   },
   {
-   "slug": "kelly-walsh-high-school",
+   "slug": "kelly-walsh-hs",
    "name": "Kelly Walsh High School",
    "nces": "560451000229",
    "state": "WY",
@@ -732,7 +745,7 @@
    "level": "high"
   },
   {
-   "slug": "kemmerer-junior-senior-high-school",
+   "slug": "kemmerer-jr-shs",
    "name": "Kemmerer Junior Senior High School",
    "nces": "560403000557",
    "state": "WY",
@@ -745,7 +758,7 @@
    "level": "high"
   },
   {
-   "slug": "lander-middle-school",
+   "slug": "lander-ms",
    "name": "Lander Middle School",
    "nces": "560287000198",
    "state": "WY",
@@ -758,7 +771,7 @@
    "level": "middle"
   },
   {
-   "slug": "lander-valley-high-school",
+   "slug": "lander-valley-hs",
    "name": "Lander Valley High School",
    "nces": "560287000163",
    "state": "WY",
@@ -771,7 +784,7 @@
    "level": "high"
   },
   {
-   "slug": "laramie-high-school",
+   "slug": "laramie-hs",
    "name": "Laramie High School",
    "nces": "560073000001",
    "state": "WY",
@@ -784,7 +797,7 @@
    "level": "high"
   },
   {
-   "slug": "laramie-middle-school",
+   "slug": "laramie-ms",
    "name": "Laramie Middle School",
    "nces": "560073000002",
    "state": "WY",
@@ -797,7 +810,7 @@
    "level": "middle"
   },
   {
-   "slug": "lincoln-middle-school-wy",
+   "slug": "lincoln-ms-wy",
    "name": "Lincoln Middle School",
    "nces": "560576200399",
    "state": "WY",
@@ -810,7 +823,7 @@
    "level": "middle"
   },
   {
-   "slug": "lingle-ft-laramie-high-school",
+   "slug": "lingle-ft-larami-wy",
    "name": "Lingle-Ft. Laramie High School",
    "nces": "560299000167",
    "state": "WY",
@@ -823,7 +836,7 @@
    "level": "high"
   },
   {
-   "slug": "lingle-ft-laramie-middle-school",
+   "slug": "lingle-ft-lingle-wy",
    "name": "Lingle-Ft. Laramie Middle School",
    "nces": "560299000373",
    "state": "WY",
@@ -836,7 +849,7 @@
    "level": "middle"
   },
   {
-   "slug": "lovell-high-school",
+   "slug": "lovell-hs",
    "name": "Lovell High School",
    "nces": "560146000054",
    "state": "WY",
@@ -849,7 +862,7 @@
    "level": "high"
   },
   {
-   "slug": "lovell-middle-school",
+   "slug": "lovell-ms",
    "name": "Lovell Middle School",
    "nces": "560146000055",
    "state": "WY",
@@ -862,7 +875,7 @@
    "level": "middle"
   },
   {
-   "slug": "lusk-middle-school",
+   "slug": "lusk-ms",
    "name": "Lusk Middle School",
    "nces": "560423000215",
    "state": "WY",
@@ -875,7 +888,7 @@
    "level": "middle"
   },
   {
-   "slug": "lyman-high-school-wy",
+   "slug": "lyman-hs-wy",
    "name": "Lyman High School",
    "nces": "560426000222",
    "state": "WY",
@@ -888,7 +901,7 @@
    "level": "high"
   },
   {
-   "slug": "lyman-intermediate-school",
+   "slug": "lyman-is",
    "name": "Lyman Intermediate School",
    "nces": "560426000357",
    "state": "WY",
@@ -901,7 +914,7 @@
    "level": "middle"
   },
   {
-   "slug": "mccormick-junior-high-school",
+   "slug": "mccormick-jhs",
    "name": "McCormick Junior High School",
    "nces": "560198000095",
    "state": "WY",
@@ -914,7 +927,7 @@
    "level": "middle"
   },
   {
-   "slug": "meadowlark-academy",
+   "slug": "meadowlark-acad",
    "name": "Meadowlark Academy",
    "nces": "568025500576",
    "state": "WY",
@@ -927,7 +940,7 @@
    "level": "high"
   },
   {
-   "slug": "meadowlark-elementary",
+   "slug": "meadowlark-elem",
    "name": "Meadowlark Elementary",
    "nces": "560198000567",
    "state": "WY",
@@ -940,7 +953,7 @@
    "level": "middle"
   },
   {
-   "slug": "miller-elementary",
+   "slug": "miller-elem",
    "name": "Miller Elementary",
    "nces": "560198000117",
    "state": "WY",
@@ -953,7 +966,7 @@
    "level": "middle"
   },
   {
-   "slug": "moorcroft-secondary-school",
+   "slug": "moorcroft-secondary",
    "name": "Moorcroft Secondary School",
    "nces": "560237000566",
    "state": "WY",
@@ -966,7 +979,7 @@
    "level": "high"
   },
   {
-   "slug": "mountain-view-high-school-wy",
+   "slug": "mountain-view-hs-wy",
    "name": "Mountain View High School",
    "nces": "560450000227",
    "state": "WY",
@@ -979,7 +992,7 @@
    "level": "high"
   },
   {
-   "slug": "natrona-county-high-school",
+   "slug": "natrona-co-hs",
    "name": "Natrona County High School",
    "nces": "560451000231",
    "state": "WY",
@@ -992,7 +1005,7 @@
    "level": "high"
   },
   {
-   "slug": "new-frontier-high-school",
+   "slug": "new-frontier-hs",
    "name": "New Frontier High School",
    "nces": "560403000358",
    "state": "WY",
@@ -1005,7 +1018,7 @@
    "level": "high"
   },
   {
-   "slug": "new-west-high-school",
+   "slug": "new-west-hs",
    "name": "New West High School",
    "nces": "560377000586",
    "state": "WY",
@@ -1018,7 +1031,7 @@
    "level": "high"
   },
   {
-   "slug": "newcastle-high-school",
+   "slug": "newcastle-hs-wy",
    "name": "Newcastle High School",
    "nces": "560483000263",
    "state": "WY",
@@ -1031,7 +1044,7 @@
    "level": "high"
   },
   {
-   "slug": "newcastle-middle-school",
+   "slug": "newcastle-ms-wy",
    "name": "Newcastle Middle School",
    "nces": "560483000264",
    "state": "WY",
@@ -1044,7 +1057,7 @@
    "level": "middle"
   },
   {
-   "slug": "niobrara-county-high-school",
+   "slug": "niobrara-co-hs",
    "name": "Niobrara County High School",
    "nces": "560423000214",
    "state": "WY",
@@ -1057,7 +1070,7 @@
    "level": "high"
   },
   {
-   "slug": "osmond-elementary",
+   "slug": "osmond-elem",
    "name": "Osmond Elementary",
    "nces": "560406000404",
    "state": "WY",
@@ -1070,7 +1083,7 @@
    "level": "middle"
   },
   {
-   "slug": "pathfinder-high-school",
+   "slug": "pathfinder-hs",
    "name": "Pathfinder High School",
    "nces": "560287000154",
    "state": "WY",
@@ -1096,7 +1109,7 @@
    "level": "high"
   },
   {
-   "slug": "pilot-butte-elementary",
+   "slug": "pilot-butte-elem",
    "name": "Pilot Butte Elementary",
    "nces": "560530200296",
    "state": "WY",
@@ -1109,7 +1122,7 @@
    "level": "middle"
   },
   {
-   "slug": "pine-bluffs-jr-and-sr-high-school",
+   "slug": "pine-bluffs-jr-s-wy",
    "name": "Pine Bluffs Jr & Sr High School",
    "nces": "560412000210",
    "state": "WY",
@@ -1122,7 +1135,7 @@
    "level": "high"
   },
   {
-   "slug": "pinedale-high-school",
+   "slug": "pinedale-hs",
    "name": "Pinedale High School",
    "nces": "560486000267",
    "state": "WY",
@@ -1135,7 +1148,7 @@
    "level": "high"
   },
   {
-   "slug": "pinedale-middle-school",
+   "slug": "pinedale-ms",
    "name": "Pinedale Middle School",
    "nces": "560486000268",
    "state": "WY",
@@ -1148,7 +1161,7 @@
    "level": "middle"
   },
   {
-   "slug": "platte-river-school",
+   "slug": "platte-river",
    "name": "Platte River School",
    "nces": "560299000585",
    "state": "WY",
@@ -1161,7 +1174,7 @@
    "level": "high"
   },
   {
-   "slug": "poder-academy-secondary-school",
+   "slug": "poder-acad-secon-wy",
    "name": "PODER Academy Secondary School",
    "nces": "560198000574",
    "state": "WY",
@@ -1174,7 +1187,7 @@
    "level": "high"
   },
   {
-   "slug": "powell-high-school-wy",
+   "slug": "powell-hs-wy",
    "name": "Powell High School",
    "nces": "560516000278",
    "state": "WY",
@@ -1187,7 +1200,7 @@
    "level": "high"
   },
   {
-   "slug": "powell-middle-school-wy",
+   "slug": "powell-ms-wy",
    "name": "Powell Middle School",
    "nces": "560516000279",
    "state": "WY",
@@ -1200,7 +1213,7 @@
    "level": "middle"
   },
   {
-   "slug": "rawlins-high-school",
+   "slug": "rawlins-hs",
    "name": "Rawlins High School",
    "nces": "560103000026",
    "state": "WY",
@@ -1213,7 +1226,7 @@
    "level": "high"
   },
   {
-   "slug": "rawlins-middle-school",
+   "slug": "rawlins-ms",
    "name": "Rawlins Middle School",
    "nces": "560103000028",
    "state": "WY",
@@ -1239,7 +1252,7 @@
    "level": "high"
   },
   {
-   "slug": "riverside-middle-high-school",
+   "slug": "riverside-mhs",
    "name": "Riverside Middle/High School",
    "nces": "560109000036",
    "state": "WY",
@@ -1252,7 +1265,7 @@
    "level": "high"
   },
   {
-   "slug": "riverton-high-school-wy",
+   "slug": "riverton-hs-wy",
    "name": "Riverton High School",
    "nces": "560522000286",
    "state": "WY",
@@ -1265,7 +1278,7 @@
    "level": "high"
   },
   {
-   "slug": "riverton-middle-school-wy",
+   "slug": "riverton-ms-wy",
    "name": "Riverton Middle School",
    "nces": "560522000287",
    "state": "WY",
@@ -1278,7 +1291,7 @@
    "level": "middle"
   },
   {
-   "slug": "rock-river-high-school",
+   "slug": "rock-river-hs",
    "name": "Rock River High School",
    "nces": "560073000003",
    "state": "WY",
@@ -1291,7 +1304,7 @@
    "level": "high"
   },
   {
-   "slug": "rock-river-junior-high-school",
+   "slug": "rock-river-jhs",
    "name": "Rock River Junior High School",
    "nces": "560073000017",
    "state": "WY",
@@ -1304,7 +1317,7 @@
    "level": "middle"
   },
   {
-   "slug": "rock-springs-high-school",
+   "slug": "rock-springs-hs",
    "name": "Rock Springs High School",
    "nces": "560530200294",
    "state": "WY",
@@ -1317,7 +1330,7 @@
    "level": "high"
   },
   {
-   "slug": "rock-springs-junior-high",
+   "slug": "rock-springs-jhs",
    "name": "Rock Springs Junior High",
    "nces": "560530200295",
    "state": "WY",
@@ -1330,7 +1343,7 @@
    "level": "middle"
   },
   {
-   "slug": "rocky-mountain-high-school-wy",
+   "slug": "rocky-mountain-h-wy",
    "name": "Rocky Mountain High School",
    "nces": "560142000046",
    "state": "WY",
@@ -1343,7 +1356,7 @@
    "level": "high"
   },
   {
-   "slug": "rocky-mountain-middle-school-wy",
+   "slug": "rocky-mountain-m-wy",
    "name": "Rocky Mountain Middle School",
    "nces": "560142000428",
    "state": "WY",
@@ -1356,7 +1369,7 @@
    "level": "middle"
   },
   {
-   "slug": "roosevelt-high-school-wy",
+   "slug": "roosevelt-hs-wy",
    "name": "Roosevelt High School",
    "nces": "560451000256",
    "state": "WY",
@@ -1369,7 +1382,7 @@
    "level": "high"
   },
   {
-   "slug": "sage-valley-junior-high-school",
+   "slug": "sage-valley-jhs",
    "name": "Sage Valley Junior High School",
    "nces": "560147000410",
    "state": "WY",
@@ -1382,7 +1395,7 @@
    "level": "middle"
   },
   {
-   "slug": "saratoga-middle-high-school",
+   "slug": "saratoga-mhs",
    "name": "Saratoga Middle/High School",
    "nces": "560170000390",
    "state": "WY",
@@ -1395,7 +1408,7 @@
    "level": "high"
   },
   {
-   "slug": "sheridan-high-school-wy",
+   "slug": "sheridan-hs-wy",
    "name": "Sheridan High School",
    "nces": "560569500360",
    "state": "WY",
@@ -1408,7 +1421,7 @@
    "level": "high"
   },
   {
-   "slug": "sheridan-junior-high-school",
+   "slug": "sheridan-jhs",
    "name": "Sheridan Junior High School",
    "nces": "560569500361",
    "state": "WY",
@@ -1421,7 +1434,7 @@
    "level": "middle"
   },
   {
-   "slug": "shoshone-learning-center",
+   "slug": "shoshone-learnin-wy",
    "name": "Shoshone Learning Center",
    "nces": "560516000196",
    "state": "WY",
@@ -1434,7 +1447,7 @@
    "level": "high"
   },
   {
-   "slug": "shoshoni-high-school",
+   "slug": "shoshoni-hs",
    "name": "Shoshoni High School",
    "nces": "560570000323",
    "state": "WY",
@@ -1447,7 +1460,7 @@
    "level": "high"
   },
   {
-   "slug": "shoshoni-junior-high-school",
+   "slug": "shoshoni-jhs",
    "name": "Shoshoni Junior High School",
    "nces": "560570000510",
    "state": "WY",
@@ -1460,7 +1473,7 @@
    "level": "middle"
   },
   {
-   "slug": "skyline-high-school-wy",
+   "slug": "skyline-hs-wy",
    "name": "Skyline High School",
    "nces": "560486000559",
    "state": "WY",
@@ -1473,7 +1486,7 @@
    "level": "high"
   },
   {
-   "slug": "south-high-school-wy",
+   "slug": "south-hs-wy",
    "name": "South High School",
    "nces": "560198000448",
    "state": "WY",
@@ -1486,7 +1499,7 @@
    "level": "high"
   },
   {
-   "slug": "southeast-high-school-wy",
+   "slug": "southeast-hs-wy",
    "name": "Southeast High School",
    "nces": "560299000483",
    "state": "WY",
@@ -1499,7 +1512,7 @@
    "level": "high"
   },
   {
-   "slug": "southeast-junior-high-school-wy",
+   "slug": "southeast-jhs-wy",
    "name": "Southeast Junior High School",
    "nces": "560299000482",
    "state": "WY",
@@ -1512,7 +1525,7 @@
    "level": "middle"
   },
   {
-   "slug": "star-valley-high-school",
+   "slug": "star-valley-hs",
    "name": "Star Valley High School",
    "nces": "560406000202",
    "state": "WY",
@@ -1525,7 +1538,7 @@
    "level": "high"
   },
   {
-   "slug": "star-valley-middle-school",
+   "slug": "star-valley-ms",
    "name": "Star Valley Middle School",
    "nces": "560406000203",
    "state": "WY",
@@ -1538,7 +1551,7 @@
    "level": "middle"
   },
   {
-   "slug": "summit-innovations-school",
+   "slug": "summit-innovations",
    "name": "Summit Innovations School",
    "nces": "560583000512",
    "state": "WY",
@@ -1551,7 +1564,7 @@
    "level": "high"
   },
   {
-   "slug": "sundance-secondary-school",
+   "slug": "sundance-secondary",
    "name": "Sundance Secondary School",
    "nces": "560237000405",
    "state": "WY",
@@ -1564,7 +1577,7 @@
    "level": "high"
   },
   {
-   "slug": "swift-creek-high-school",
+   "slug": "swift-creek-hs",
    "name": "Swift Creek High School",
    "nces": "560406000193",
    "state": "WY",
@@ -1574,19 +1587,6 @@
    "zip": "83110",
    "phone": "(307)885-7139",
    "enrollment": 72,
-   "level": "high"
-  },
-  {
-   "slug": "the-bridge-school",
-   "name": "The Bridge School",
-   "nces": "560569000554",
-   "state": "WY",
-   "city": "Dayton",
-   "district": "Sheridan County School District #1",
-   "leaid": "5605690",
-   "zip": "82836",
-   "phone": "(307)655-2236",
-   "enrollment": 10,
    "level": "high"
   },
   {
@@ -1603,7 +1603,7 @@
    "level": "middle"
   },
   {
-   "slug": "thermopolis-middle-school",
+   "slug": "thermopolis-ms",
    "name": "Thermopolis Middle School",
    "nces": "560331000181",
    "state": "WY",
@@ -1616,7 +1616,7 @@
    "level": "middle"
   },
   {
-   "slug": "thunder-basin-high-school",
+   "slug": "thunder-basin-hs",
    "name": "Thunder Basin High School",
    "nces": "560147000580",
    "state": "WY",
@@ -1629,7 +1629,7 @@
    "level": "high"
   },
   {
-   "slug": "tongue-river-high-school",
+   "slug": "tongue-river-hs",
    "name": "Tongue River High School",
    "nces": "560569000312",
    "state": "WY",
@@ -1642,7 +1642,7 @@
    "level": "high"
   },
   {
-   "slug": "tongue-river-middle-school",
+   "slug": "tongue-river-ms",
    "name": "Tongue River Middle School",
    "nces": "560569000447",
    "state": "WY",
@@ -1655,7 +1655,7 @@
    "level": "middle"
   },
   {
-   "slug": "torrington-high-school-wy",
+   "slug": "torrington-hs-wy",
    "name": "Torrington High School",
    "nces": "560299000168",
    "state": "WY",
@@ -1668,7 +1668,7 @@
    "level": "high"
   },
   {
-   "slug": "torrington-middle-school-wy",
+   "slug": "torrington-ms-wy",
    "name": "Torrington Middle School",
    "nces": "560299000169",
    "state": "WY",
@@ -1681,7 +1681,7 @@
    "level": "middle"
   },
   {
-   "slug": "triumph-high-school",
+   "slug": "triumph-hs",
    "name": "Triumph High School",
    "nces": "560198000092",
    "state": "WY",
@@ -1694,7 +1694,7 @@
    "level": "high"
   },
   {
-   "slug": "twin-spruce-junior-high-school",
+   "slug": "twin-spruce-jhs",
    "name": "Twin Spruce Junior High School",
    "nces": "560147000058",
    "state": "WY",
@@ -1707,7 +1707,7 @@
    "level": "middle"
   },
   {
-   "slug": "upton-high-school",
+   "slug": "upton-hs",
    "name": "Upton High School",
    "nces": "560609000401",
    "state": "WY",
@@ -1720,7 +1720,7 @@
    "level": "high"
   },
   {
-   "slug": "upton-middle-school-wy",
+   "slug": "upton-ms-wy",
    "name": "Upton Middle School",
    "nces": "560609000342",
    "state": "WY",
@@ -1733,7 +1733,7 @@
    "level": "middle"
   },
   {
-   "slug": "victory-high-school",
+   "slug": "victory-hs",
    "name": "Victory High School",
    "nces": "560103000147",
    "state": "WY",
@@ -1746,7 +1746,7 @@
    "level": "high"
   },
   {
-   "slug": "westwood-high-school-wy",
+   "slug": "westwood-hs-wy",
    "name": "Westwood High School",
    "nces": "560147000479",
    "state": "WY",
@@ -1759,7 +1759,7 @@
    "level": "high"
   },
   {
-   "slug": "wheatland-high-school-wy",
+   "slug": "wheatland-hs-wy",
    "name": "Wheatland High School",
    "nces": "560509000273",
    "state": "WY",
@@ -1772,7 +1772,7 @@
    "level": "high"
   },
   {
-   "slug": "wheatland-middle-school",
+   "slug": "wheatland-ms-wy",
    "name": "Wheatland Middle School",
    "nces": "560509000274",
    "state": "WY",
@@ -1785,7 +1785,7 @@
    "level": "middle"
   },
   {
-   "slug": "white-hawk-academy",
+   "slug": "white-hawk-acad",
    "name": "White Hawk Academy",
    "nces": "560624000596",
    "state": "WY",
@@ -1798,7 +1798,7 @@
    "level": "high"
   },
   {
-   "slug": "whiting-high-school-wy",
+   "slug": "whiting-hs-wy",
    "name": "Whiting High School",
    "nces": "560073000066",
    "state": "WY",
@@ -1811,7 +1811,7 @@
    "level": "high"
   },
   {
-   "slug": "wind-river-high-school",
+   "slug": "wind-river-hs",
    "name": "Wind River High School",
    "nces": "560283000544",
    "state": "WY",
@@ -1824,7 +1824,7 @@
    "level": "high"
   },
   {
-   "slug": "wind-river-learning-academy",
+   "slug": "wind-river-learn-wy",
    "name": "Wind River Learning Academy",
    "nces": "560283000561",
    "state": "WY",
@@ -1837,7 +1837,7 @@
    "level": "high"
   },
   {
-   "slug": "wind-river-middle-school-wy",
+   "slug": "wind-river-ms-wy",
    "name": "Wind River Middle School",
    "nces": "560283000545",
    "state": "WY",
@@ -1850,7 +1850,7 @@
    "level": "middle"
   },
   {
-   "slug": "worland-high-school",
+   "slug": "worland-hs",
    "name": "Worland High School",
    "nces": "560624000343",
    "state": "WY",
@@ -1863,7 +1863,7 @@
    "level": "high"
   },
   {
-   "slug": "worland-middle-school",
+   "slug": "worland-ms",
    "name": "Worland Middle School",
    "nces": "560624000344",
    "state": "WY",
@@ -1876,7 +1876,7 @@
    "level": "middle"
   },
   {
-   "slug": "wright-jr-and-sr-high-school",
+   "slug": "wright-jr-sr-hs",
    "name": "Wright Jr. & Sr. High School",
    "nces": "560147000429",
    "state": "WY",
@@ -1889,7 +1889,7 @@
    "level": "high"
   },
   {
-   "slug": "wyoming-boys-school",
+   "slug": "wyoming-boys",
    "name": "Wyoming Boys School",
    "nces": "568025100538",
    "state": "WY",
@@ -1902,7 +1902,7 @@
    "level": "high"
   },
   {
-   "slug": "wyoming-girls-school",
+   "slug": "wyoming-girls",
    "name": "Wyoming Girls School",
    "nces": "568025100534",
    "state": "WY",
@@ -1915,7 +1915,7 @@
    "level": "high"
   },
   {
-   "slug": "wyoming-indian-high-school",
+   "slug": "wyoming-indian-hs",
    "name": "Wyoming Indian High School",
    "nces": "560445000441",
    "state": "WY",
@@ -1928,7 +1928,7 @@
    "level": "high"
   },
   {
-   "slug": "wyoming-indian-middle-school",
+   "slug": "wyoming-indian-ms",
    "name": "Wyoming Indian Middle School",
    "nces": "560445000386",
    "state": "WY",
@@ -1941,7 +1941,7 @@
    "level": "middle"
   },
   {
-   "slug": "youth-emergency-services-inc",
+   "slug": "youth-emergency-wy",
    "name": "Youth Emergency Services Inc.",
    "nces": "568025200350",
    "state": "WY",

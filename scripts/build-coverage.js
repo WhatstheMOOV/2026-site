@@ -15,6 +15,17 @@ const DIS = path.join(ROOT, 'data', 'districts');
 
 const CREDITS_PER_DISTRICT = 8.1;         // measured over Connecticut's 145
 
+/**
+ * What an NFC chip can hold, measured from the longest URL confirmed to fit:
+ * https://joinmoov.com/example/west-hempstead-high — 48 characters, of which
+ * the /example/ prefix eats 29, leaving 19 for the slug. 68% of slugs are
+ * longer than that, which is why chips carry the /e/<nces> form instead
+ * (always 35 characters). The dashboard tracks both so the gap stays visible.
+ */
+const CHIP_URL_BUDGET = 'https://joinmoov.com/example/west-hempstead-high'.length;
+const READABLE_PREFIX = 'https://joinmoov.com/example/';
+const SHORT_PREFIX = 'https://joinmoov.com/e/';
+
 const enriched = require('../data/schools.json');
 let promoted = {};
 try { promoted = require('../data/schools-district.json').schools || {}; } catch (_) {}
@@ -40,12 +51,16 @@ let totals = {
   withColors: 0, creditsSpent: 0,
   tier05Schools: Object.keys(promoted).length,
   brandedSchools: 0,
+  slugs: 0,
+  slugsOverChipBudget: 0,
 };
 
 for (const f of fs.readdirSync(NAT).filter((x) => /^[A-Z]{2}\.json$/.test(x))) {
   const st = f.replace('.json', '');
   const nat = JSON.parse(fs.readFileSync(path.join(NAT, f), 'utf8'));
   const districtIds = new Set(nat.schools.map((s) => s.leaid).filter(Boolean));
+  const slugBudget = CHIP_URL_BUDGET - READABLE_PREFIX.length;
+  const slugsOver = nat.schools.filter((s) => s.slug.length > slugBudget).length;
 
   const row = {
     state: st,
@@ -55,6 +70,8 @@ for (const f of fs.readdirSync(NAT).filter((x) => /^[A-Z]{2}\.json$/.test(x))) {
     tier05Schools: tier05ByState[st] || 0,
     resolved: 0, accepted: 0, review: 0, blocked: 0, unresolved: 0,
     withColors: 0, withLogo: 0, credits: 0,
+    slugs: nat.schools.length,
+    slugsOverChipBudget: slugsOver,
     status: 'not started',
   };
 
@@ -71,6 +88,17 @@ for (const f of fs.readdirSync(NAT).filter((x) => /^[A-Z]{2}\.json$/.test(x))) {
     row.credits = (d.spend && d.spend.credits) || 0;
     row.resolvedAt = d.resolvedAt || null;
     row.status = 'resolved';
+    // Follow-up work on districts the first pass could not confirm.
+    const fFile = path.join(DIS, `${st}-followup.json`);
+    if (fs.existsSync(fFile)) {
+      for (const x of JSON.parse(fs.readFileSync(fFile, 'utf8'))) {
+        if (x.outcome !== 'confirmed' && x.outcome !== 'wrong-before') continue;
+        row.accepted++;
+        const prev = (d.districts.find((y) => y.leaid === x.leaid) || {}).confidence;
+        if (prev === 'low') row.review--; else if (prev === 'blocked') row.blocked--;
+        else if (prev === 'unresolved') row.unresolved--;
+      }
+    }
   }
   row.estCreditsToDo = row.status === 'resolved'
     ? 0 : Math.round(row.districts * CREDITS_PER_DISTRICT);
@@ -84,6 +112,8 @@ for (const f of fs.readdirSync(NAT).filter((x) => /^[A-Z]{2}\.json$/.test(x))) {
   totals.blocked += row.blocked;
   totals.unresolved += row.unresolved;
   totals.withColors += row.withColors;
+  totals.slugs += row.slugs;
+  totals.slugsOverChipBudget += row.slugsOverChipBudget;
 
 }
 
@@ -95,12 +125,34 @@ const SPEND_LOG = [
   { what: 'endpoint probe', credits: 1 },
   { what: 'Connecticut, first pass', credits: 1168 },
   { what: 'Connecticut, re-runs after rule changes', credits: 13 },
+  { what: 'Florida, five campaign districts', credits: 51 },
+  { what: 'Connecticut follow-up agent, 50 hard districts', credits: 380 },
 ];
 totals.creditsSpent = SPEND_LOG.reduce((a, b) => a + b.credits, 0);
 // Counted globally, not as a sum over states: the 74 hand-made Long Island
 // records carry no `state` field, so a per-state sum silently loses them.
 // promote-districts.js never shadows a hand-made record, so there is no overlap.
 totals.brandedSchools = Object.keys(enriched).length + Object.keys(promoted).length;
+
+// "Complete" is the only status that matters to Kevin: a page is finished when
+// it has colours, a logo AND a building photo. Branding without a photo is
+// work in progress, not a tier of its own.
+// A photo can live on the record (hand-made) or in data/photos/<ST>.json
+// (fetched by scripts/fetch-photos.js), so check both.
+const photoSlugs = new Set();
+const PH = path.join(ROOT, 'data', 'photos');
+if (fs.existsSync(PH)) {
+  for (const f of fs.readdirSync(PH).filter((x) => /^[A-Z]{2}\.json$/.test(x))) {
+    try { Object.keys(JSON.parse(fs.readFileSync(path.join(PH, f), 'utf8')).photos || {}).forEach((k) => photoSlugs.add(k)); } catch (_) {}
+  }
+}
+const isComplete = (r, slug) => Boolean(
+  r && r.colors && (r.logo || r.logoAny) && (r.backgroundImage || photoSlugs.has(slug)),
+);
+totals.completeSchools = [
+  ...Object.entries(enriched), ...Object.entries(promoted),
+].filter(([slug, r]) => isComplete(r, slug)).length;
+totals.awaitingPhoto = totals.brandedSchools - totals.completeSchools;
 totals.estCreditsRemaining = states
   .filter((s) => s.status !== 'resolved')
   .reduce((a, s) => a + s.estCreditsToDo, 0);
@@ -111,6 +163,13 @@ const out = {
   builtAt: new Date().toISOString().slice(0, 10),
   ccdYear: meta.year,
   creditsPerDistrict: CREDITS_PER_DISTRICT,
+  chip: {
+    budgetChars: CHIP_URL_BUDGET,
+    readablePrefix: READABLE_PREFIX,
+    slugBudgetChars: CHIP_URL_BUDGET - READABLE_PREFIX.length,
+    shortPrefix: SHORT_PREFIX,
+    shortUrlChars: SHORT_PREFIX.length + 12,
+  },
   totals,
   spendLog: SPEND_LOG,
   states,

@@ -80,6 +80,7 @@
       <th data-k="blocked" class="hideSm">Blocked</th>
       <th data-k="unresolved" class="hideSm">Unresolved</th>
       <th data-k="pct">Done</th>
+      <th data-k="slugsOverChipBudget">Slug too long</th>
       <th data-k="estCreditsToDo">Est. credits</th>
     </tr></thead>
     <tbody></tbody>
@@ -100,9 +101,12 @@ function tiles(t, d){
     ['Districts in the US', fmt(t.districts)],
     ['Districts enriched', fmt(done) + ' <span class="muted" style="font-size:14px">(' + pct.toFixed(1) + '%)</span>'],
     ['Accepted domains', fmt(t.accepted)],
-    ['Schools branded', fmt(t.brandedSchools) + ' <span class="muted" style="font-size:14px">(' + (100*t.brandedSchools/t.schools).toFixed(1) + '%)</span>'],
+    ['Schools complete', fmt(t.completeSchools) + ' <span class="muted" style="font-size:14px">(' + (100*t.completeSchools/t.schools).toFixed(1) + '%)</span>'],
+    ['Awaiting a photo', fmt(t.awaitingPhoto)],
     ['Credits spent', fmt(t.creditsSpent)],
     ['Credits to finish US', fmt(t.estCreditsRemaining)],
+    ['Slugs tracked', fmt(t.slugs)],
+    ['Too long for a chip', fmt(t.slugsOverChipBudget) + ' <span class="muted" style="font-size:14px">(' + (100*t.slugsOverChipBudget/t.slugs).toFixed(0) + '%)</span>'],
   ].map(([l,n]) => `<div class="tile"><div class="n">${n}</div><div class="l">${l}</div></div>`).join('');
 
   const b = document.getElementById('globalBar');
@@ -135,6 +139,7 @@ function rows(){
       <td class="bad hideSm">${done?fmt(s.unresolved):'—'}</td>
       <td>${done?`${pct.toFixed(0)}%<div class="bar" style="height:6px;margin-top:3px">
            ${seg(s.accepted,'var(--ok)')}${seg(s.review,'var(--warn)')}${seg(s.blocked,'var(--block)')}${seg(s.unresolved,'var(--bad)')}</div>`:'<span class="muted">—</span>'}</td>
+      <td class="${s.slugsOverChipBudget?'warn':'ok'}">${fmt(s.slugsOverChipBudget)} / ${fmt(s.slugs)}</td>
       <td class="${done?'muted':''}">${done?'done':fmt(s.estCreditsToDo)}</td>
     </tr>`;
   }).join('');
@@ -162,9 +167,17 @@ fetch('/data/coverage.json').then(r=>r.json()).then(d=>{
      <br><br><b>Blocked</b> means the domain is almost certainly right but the site served a bot
      challenge, so nothing could be confirmed — those are a few seconds each to check by hand.
      Nothing in <b>review</b> or <b>blocked</b> reaches a page.
-     <br><br><b>Branded</b> counts schools that render with real colours and a logo:
-     the hand-made records plus the ones that inherit their district's branding from an
-     accepted domain. Those cost no extra credits beyond the district lookup.`;
+     <br><br><b>Complete</b> means the page has all three: colours, a logo and a building
+     photo. <b>Awaiting a photo</b> have colours and a logo from their district but no
+     building shot yet &mdash; colours and logos are per district (13,265 of them) and already
+     paid for, whereas a photo is per school (39,715) and cannot be inherited, which is why it
+     is the part that lags.
+     <br><br><b>Too long for a chip</b> counts slugs whose
+     <code>/example/&lt;slug&gt;</code> URL exceeds the ${d.chip.budgetChars} characters an NFC
+     chip is confirmed to hold &mdash; only ${d.chip.slugBudgetChars} of those are left for the
+     slug itself. Shortening cannot close that gap, so chips carry
+     <code>${d.chip.shortPrefix}&lt;nces&gt;</code> instead, which is always
+     ${d.chip.shortUrlChars} characters. The readable slug stays for email.`;
 }).catch(e=>{
   document.getElementById('sub').textContent =
     'Could not load /data/coverage.json — run: node scripts/build-coverage.js';

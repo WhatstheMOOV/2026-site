@@ -192,14 +192,54 @@ function readBrand(brand) {
     else if (typeof v === 'object') Object.values(v).forEach(walkColors);
   };
   walkColors(b.colors || b.colours || b.palette || b.theme);
-  let logo = null;
+  // Pick the logo that suits a circular badge.
+  //
+  // Two things decide it. Raster over SVG: neither the OG card (satori +
+  // resvg) nor the printed card (Pillow) can rasterise a remote SVG, and
+  // taking whichever came first once left Broward's card with an empty circle.
+  // Then squareness: brands usually publish both a wide wordmark and a square
+  // icon, and the wordmark forces the badge into a stretched pill. Broward
+  // offers 256x74 and 132x152, Seminole 1869x512 and 166x166 -- in both cases
+  // the second is the one that belongs in a circle.
+  //
+  // brand.dev gives resolution.aspect_ratio and a type of "icon" or "logo"
+  // in the payload, so this needs no downloads.
+  const entries = [];
   const walkLogo = (v) => {
-    if (logo || !v) return;
-    if (typeof v === 'string' && /^https?:\/\/.+\.(png|svg|jpg|jpeg|webp)/i.test(v)) logo = v;
-    else if (Array.isArray(v)) v.forEach(walkLogo);
-    else if (typeof v === 'object') Object.values(v).forEach(walkLogo);
+    if (!v) return;
+    if (Array.isArray(v)) { v.forEach(walkLogo); return; }
+    if (typeof v === 'string') {
+      if (/^https?:\/\/.+\.(png|svg|jpg|jpeg|webp)/i.test(v)) entries.push({ url: v });
+      return;
+    }
+    if (typeof v === 'object') {
+      if (typeof v.url === 'string' && /^https?:\/\/.+\.(png|svg|jpg|jpeg|webp)/i.test(v.url)) {
+        entries.push({
+          url: v.url,
+          aspect: (v.resolution && v.resolution.aspect_ratio) || null,
+          type: v.type || null,
+          px: v.resolution ? Math.max(v.resolution.width || 0, v.resolution.height || 0) : null,
+        });
+      }
+      Object.values(v).forEach(walkLogo);
+    }
   };
   walkLogo(b.logos || b.logo || b.images || b.icon);
+
+  const seen = new Set();
+  const cands = entries.filter((e) => !seen.has(e.url) && seen.add(e.url));
+  const score = (e) => {
+    const raster = /\.(png|jpg|jpeg|webp)(\?|$)/i.test(e.url);
+    const a = e.aspect && e.aspect > 0 ? e.aspect : 1;
+    // Distance from square, in log space so 2:1 and 1:2 cost the same.
+    // A favicon is perfectly square, so squareness alone picked 16x16 icons
+    // over real logos -- Danbury and Enfield printed as blurry 16px blobs. A
+    // logo under 96px only wins when nothing bigger exists.
+    const tiny = e.px !== null && e.px < 96 ? 50 : 0;
+    return (raster ? 0 : 100) + tiny + Math.abs(Math.log(a)) - (e.type === 'icon' ? 0.15 : 0);
+  };
+  cands.sort((x, y) => score(x) - score(y));
+  const logo = cands.length ? cands[0].url : null;
   const uniq = [...new Set(colors)];
   return {
     colors: uniq.length ? { primary: uniq[0], secondary: uniq[1] || null } : null,

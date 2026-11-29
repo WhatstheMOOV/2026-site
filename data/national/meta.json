@@ -9,16 +9,17 @@
   "total": 39715,
   "shardCount": 64,
   "shardBytes": {
-    "min": 109889,
-    "max": 131304,
-    "total": 7655552
+    "min": 105513,
+    "max": 123726,
+    "total": 7327431
   },
+  "slugBudget": 19,
   "slugLadder": {
-    "rung1": 33431,
-    "rung2": 4683,
-    "rung3": 1549,
-    "rung4": 52,
-    "kept": 100
+    "rung1": 24085,
+    "rung2": 13140,
+    "rung3": 2261,
+    "rung4": 229,
+    "kept": 3
   },
   "byState": {
     "AL": 681,

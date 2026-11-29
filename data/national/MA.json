@@ -4,7 +4,7 @@
  "count": 682,
  "schools": [
   {
-   "slug": "1-lt-charles-w-whitcomb-school",
+   "slug": "1-lt-charles-whi-ma",
    "name": "1 LT Charles W. Whitcomb School",
    "nces": "250732002639",
    "state": "MA",
@@ -30,7 +30,7 @@
    "level": "high"
   },
   {
-   "slug": "abington-middle-school",
+   "slug": "abington-ms-ma",
    "name": "Abington Middle School",
    "nces": "250165000002",
    "state": "MA",
@@ -43,7 +43,7 @@
    "level": "middle"
   },
   {
-   "slug": "academy-of-the-pacific-rim-charter-public-school",
+   "slug": "acad-pacific-rim-ch",
    "name": "Academy of the Pacific Rim Charter Public School",
    "nces": "250002100511",
    "state": "MA",
@@ -56,7 +56,7 @@
    "level": "high"
   },
   {
-   "slug": "acton-boxborough-regional-high",
+   "slug": "acton-boxborough-ma",
    "name": "Acton-Boxborough Regional High",
    "nces": "250171000012",
    "state": "MA",
@@ -69,7 +69,7 @@
    "level": "high"
   },
   {
-   "slug": "advanced-math-and-science-academy-charter-school",
+   "slug": "advanced-math-sc-ma",
    "name": "Advanced Math and Science Academy Charter School",
    "nces": "250008501984",
    "state": "MA",
@@ -95,7 +95,7 @@
    "level": "high"
   },
   {
-   "slug": "agawam-junior-high",
+   "slug": "agawam-jhs",
    "name": "Agawam Junior High",
    "nces": "250180000025",
    "state": "MA",
@@ -108,20 +108,7 @@
    "level": "middle"
   },
   {
-   "slug": "albert-d-holland-school-of-technology",
-   "name": "Albert D Holland School of Technology",
-   "nces": "250279000261",
-   "state": "MA",
-   "city": "Dorchester",
-   "district": "Boston",
-   "leaid": "2502790",
-   "zip": "02121",
-   "phone": "(617)635-9837",
-   "enrollment": 399,
-   "level": "high"
-  },
-  {
-   "slug": "albert-f-ford-middle-school",
+   "slug": "albert-f-ford-ms",
    "name": "Albert F Ford Middle School",
    "nces": "250174000015",
    "state": "MA",
@@ -134,7 +121,20 @@
    "level": "middle"
   },
   {
-   "slug": "alexander-b-bruce",
+   "slug": "albert-holland-t-ma",
+   "name": "Albert D Holland School of Technology",
+   "nces": "250279000261",
+   "state": "MA",
+   "city": "Dorchester",
+   "district": "Boston",
+   "leaid": "2502790",
+   "zip": "02121",
+   "phone": "(617)635-9837",
+   "enrollment": 399,
+   "level": "high"
+  },
+  {
+   "slug": "alexander-bruce",
    "name": "Alexander B Bruce",
    "nces": "250666000950",
    "state": "MA",
@@ -147,7 +147,7 @@
    "level": "middle"
   },
   {
-   "slug": "algonquin-regional-high",
+   "slug": "algonquin-reg-hs",
    "name": "Algonquin Regional High",
    "nces": "250891001441",
    "state": "MA",
@@ -173,7 +173,7 @@
    "level": "high"
   },
   {
-   "slug": "amesbury-innovation-high-school",
+   "slug": "amesbury-innovat-ma",
    "name": "Amesbury Innovation High School",
    "nces": "250186002841",
    "state": "MA",
@@ -199,7 +199,7 @@
    "level": "middle"
   },
   {
-   "slug": "amherst-regional-high",
+   "slug": "amherst-reg-hs",
    "name": "Amherst Regional High",
    "nces": "250192000042",
    "state": "MA",
@@ -212,7 +212,7 @@
    "level": "high"
   },
   {
-   "slug": "amherst-regional-middle-school",
+   "slug": "amherst-reg-ms",
    "name": "Amherst Regional Middle School",
    "nces": "250192000043",
    "state": "MA",
@@ -238,7 +238,7 @@
    "level": "high"
   },
   {
-   "slug": "andover-west-middle",
+   "slug": "andover-west-ms",
    "name": "Andover West Middle",
    "nces": "250195002511",
    "state": "MA",
@@ -251,7 +251,7 @@
    "level": "middle"
   },
   {
-   "slug": "annie-sullivan-middle-school",
+   "slug": "annie-sullivan-ms",
    "name": "Annie Sullivan Middle School",
    "nces": "250501001785",
    "state": "MA",
@@ -264,7 +264,7 @@
    "level": "middle"
   },
   {
-   "slug": "another-course-to-college",
+   "slug": "another-course-t-ma",
    "name": "Another Course to College",
    "nces": "250279000698",
    "state": "MA",
@@ -277,7 +277,7 @@
    "level": "high"
   },
   {
-   "slug": "apponequet-regional-high",
+   "slug": "apponequet-reg-hs",
    "name": "Apponequet Regional High",
    "nces": "250507000746",
    "state": "MA",
@@ -290,7 +290,7 @@
    "level": "high"
   },
   {
-   "slug": "argosy-collegiate-charter-school",
+   "slug": "argosy-collegiat-ma",
    "name": "Argosy Collegiate Charter School",
    "nces": "250055202827",
    "state": "MA",
@@ -316,7 +316,7 @@
    "level": "high"
   },
   {
-   "slug": "arlington-middle-school-ma",
+   "slug": "arlington-ms-ma",
    "name": "Arlington Middle School",
    "nces": "250666001945",
    "state": "MA",
@@ -329,20 +329,7 @@
    "level": "middle"
   },
   {
-   "slug": "arthur-m-longsjo-middle-school",
-   "name": "Arthur M Longsjo Middle School",
-   "nces": "250489002672",
-   "state": "MA",
-   "city": "Fitchburg",
-   "district": "Fitchburg",
-   "leaid": "2504890",
-   "zip": "01420",
-   "phone": "(978)343-2146",
-   "enrollment": 614,
-   "level": "middle"
-  },
-  {
-   "slug": "arthur-w-coolidge-middle",
+   "slug": "arthur-coolidge-ms",
    "name": "Arthur W Coolidge Middle",
    "nces": "250999001605",
    "state": "MA",
@@ -355,7 +342,20 @@
    "level": "middle"
   },
   {
-   "slug": "ashfield-middle-school",
+   "slug": "arthur-longsjo-ms",
+   "name": "Arthur M Longsjo Middle School",
+   "nces": "250489002672",
+   "state": "MA",
+   "city": "Fitchburg",
+   "district": "Fitchburg",
+   "leaid": "2504890",
+   "zip": "01420",
+   "phone": "(978)343-2146",
+   "enrollment": 614,
+   "level": "middle"
+  },
+  {
+   "slug": "ashfield-ms",
    "name": "Ashfield Middle School",
    "nces": "250309002688",
    "state": "MA",
@@ -394,7 +394,7 @@
    "level": "middle"
   },
   {
-   "slug": "assabet-valley-vocational-high-school",
+   "slug": "assabet-valley-v-ma",
    "name": "Assabet Valley Vocational High School",
    "nces": "250211002257",
    "state": "MA",
@@ -420,7 +420,7 @@
    "level": "high"
   },
   {
-   "slug": "athol-royalston-middle-school",
+   "slug": "athol-royalston-ms",
    "name": "Athol-Royalston Middle School",
    "nces": "250216000176",
    "state": "MA",
@@ -446,7 +446,7 @@
    "level": "middle"
   },
   {
-   "slug": "attleboro-community-academy",
+   "slug": "attleboro-comm-acad",
    "name": "Attleboro Community Academy",
    "nces": "250219002831",
    "state": "MA",
@@ -472,7 +472,7 @@
    "level": "high"
   },
   {
-   "slug": "attleboro-virtual-academy",
+   "slug": "attleboro-virtua-ma",
    "name": "Attleboro Virtual Academy",
    "nces": "250219002921",
    "state": "MA",
@@ -498,7 +498,7 @@
    "level": "middle"
   },
   {
-   "slug": "auburn-senior-high",
+   "slug": "auburn-shs-ma",
    "name": "Auburn Senior High",
    "nces": "250222000100",
    "state": "MA",
@@ -511,7 +511,7 @@
    "level": "high"
   },
   {
-   "slug": "avon-middle-high-school",
+   "slug": "avon-mhs",
    "name": "Avon Middle High School",
    "nces": "250225001295",
    "state": "MA",
@@ -524,7 +524,7 @@
    "level": "high"
   },
   {
-   "slug": "ayer-shirley-regional-high-school",
+   "slug": "ayer-shirley-reg-hs",
    "name": "Ayer Shirley Regional High School",
    "nces": "250054202738",
    "state": "MA",
@@ -537,7 +537,7 @@
    "level": "high"
   },
   {
-   "slug": "ayer-shirley-regional-middle-school",
+   "slug": "ayer-shirley-reg-ms",
    "name": "Ayer Shirley Regional Middle School",
    "nces": "250054202737",
    "state": "MA",
@@ -550,7 +550,7 @@
    "level": "middle"
   },
   {
-   "slug": "b-f-butler-middle-school",
+   "slug": "b-f-butler-ms",
    "name": "B.F. Butler Middle School",
    "nces": "250702001026",
    "state": "MA",
@@ -563,7 +563,7 @@
    "level": "middle"
   },
   {
-   "slug": "b-m-c-durfee-high",
+   "slug": "b-m-c-durfee-hs",
    "name": "B M C Durfee High",
    "nces": "250483000649",
    "state": "MA",
@@ -589,7 +589,7 @@
    "level": "high"
   },
   {
-   "slug": "barnstable-intermediate-school",
+   "slug": "barnstable-is",
    "name": "Barnstable Intermediate School",
    "nces": "250231002678",
    "state": "MA",
@@ -602,7 +602,7 @@
    "level": "middle"
   },
   {
-   "slug": "bartlett-high-school-ma",
+   "slug": "bartlett-hs-ma",
    "name": "Bartlett High School",
    "nces": "251224002012",
    "state": "MA",
@@ -615,7 +615,7 @@
    "level": "high"
   },
   {
-   "slug": "bay-path-regional-vocational-technical-high-school",
+   "slug": "bay-path-reg-voc-ma",
    "name": "Bay Path Regional Vocational Technical High School",
    "nces": "251105001779",
    "state": "MA",
@@ -628,7 +628,7 @@
    "level": "high"
   },
   {
-   "slug": "baystate-academy-charter-public-school",
+   "slug": "baystate-acad-ch",
    "name": "Baystate Academy Charter Public School",
    "nces": "250055002784",
    "state": "MA",
@@ -680,7 +680,7 @@
    "level": "middle"
   },
   {
-   "slug": "bellingham-high-school-ma",
+   "slug": "bellingham-hs-ma",
    "name": "Bellingham High School",
    "nces": "250246000139",
    "state": "MA",
@@ -693,7 +693,7 @@
    "level": "high"
   },
   {
-   "slug": "bellingham-memorial-school",
+   "slug": "bellingham-mem",
    "name": "Bellingham Memorial School",
    "nces": "250246001683",
    "state": "MA",
@@ -719,7 +719,7 @@
    "level": "high"
   },
   {
-   "slug": "belmont-middle-school-ma",
+   "slug": "belmont-ms-ma",
    "name": "Belmont Middle School",
    "nces": "250249002959",
    "state": "MA",
@@ -732,7 +732,7 @@
    "level": "middle"
   },
   {
-   "slug": "benjamin-friedman-middle",
+   "slug": "benjamin-friedma-ma",
    "name": "Benjamin Friedman Middle",
    "nces": "251152001662",
    "state": "MA",
@@ -745,7 +745,7 @@
    "level": "middle"
   },
   {
-   "slug": "berkley-middle-school",
+   "slug": "berkley-ms",
    "name": "Berkley Middle School",
    "nces": "250252001613",
    "state": "MA",
@@ -758,7 +758,7 @@
    "level": "middle"
   },
   {
-   "slug": "berkshire-arts-and-technology-charter-public-school",
+   "slug": "berkshire-arts-t-ma",
    "name": "Berkshire Arts and Technology Charter Public School",
    "nces": "250007901842",
    "state": "MA",
@@ -784,7 +784,7 @@
    "level": "high"
   },
   {
-   "slug": "beverly-middle-school",
+   "slug": "beverly-ms",
    "name": "Beverly Middle School",
    "nces": "250264000165",
    "state": "MA",
@@ -810,7 +810,7 @@
    "level": "middle"
   },
   {
-   "slug": "billerica-memorial-high-school",
+   "slug": "billerica-mem-hs",
    "name": "Billerica Memorial High School",
    "nces": "250267000177",
    "state": "MA",
@@ -836,7 +836,7 @@
    "level": "middle"
   },
   {
-   "slug": "blackstone-millville-rhs",
+   "slug": "blackstone-millv-ma",
    "name": "Blackstone Millville RHS",
    "nces": "250271500192",
    "state": "MA",
@@ -875,7 +875,7 @@
    "level": "middle"
   },
   {
-   "slug": "blue-hills-regional-vocational-technical",
+   "slug": "blue-hills-reg-v-ma",
    "name": "Blue Hills Regional Vocational Technical",
    "nces": "250274000193",
    "state": "MA",
@@ -888,7 +888,7 @@
    "level": "high"
   },
   {
-   "slug": "boston-adult-tech-academy",
+   "slug": "boston-adult-tec-ma",
    "name": "Boston Adult Tech Academy",
    "nces": "250279001511",
    "state": "MA",
@@ -901,7 +901,7 @@
    "level": "high"
   },
   {
-   "slug": "boston-arts-academy",
+   "slug": "boston-arts-acad",
    "name": "Boston Arts Academy",
    "nces": "250279001128",
    "state": "MA",
@@ -914,7 +914,7 @@
    "level": "high"
   },
   {
-   "slug": "boston-collaborative-high-school",
+   "slug": "boston-collabora-ma",
    "name": "Boston Collaborative High School",
    "nces": "250279002848",
    "state": "MA",
@@ -927,7 +927,7 @@
    "level": "high"
   },
   {
-   "slug": "boston-collegiate-charter-school",
+   "slug": "boston-collegiat-ma",
    "name": "Boston Collegiate Charter School",
    "nces": "250005301256",
    "state": "MA",
@@ -940,7 +940,7 @@
    "level": "high"
   },
   {
-   "slug": "boston-day-and-evening-academy-charter-school",
+   "slug": "boston-day-eveni-ma",
    "name": "Boston Day and Evening Academy Charter School",
    "nces": "250004901245",
    "state": "MA",
@@ -953,7 +953,7 @@
    "level": "high"
   },
   {
-   "slug": "boston-green-academy-horace-mann-charter-school",
+   "slug": "boston-green-aca-ma",
    "name": "Boston Green Academy Horace Mann Charter School",
    "nces": "250052602703",
    "state": "MA",
@@ -966,7 +966,7 @@
    "level": "high"
   },
   {
-   "slug": "boston-international-high-school-and-newcomers-academy",
+   "slug": "boston-intl-high-ma",
    "name": "Boston International High School & Newcomers Academy",
    "nces": "250279002015",
    "state": "MA",
@@ -979,20 +979,7 @@
    "level": "high"
   },
   {
-   "slug": "boston-latin-academy",
-   "name": "Boston Latin Academy",
-   "nces": "250279000204",
-   "state": "MA",
-   "city": "Dorchester",
-   "district": "Boston",
-   "leaid": "2502790",
-   "zip": "02121",
-   "phone": "(617)635-9957",
-   "enrollment": 1693,
-   "level": "high"
-  },
-  {
-   "slug": "boston-latin-school",
+   "slug": "boston-latin",
    "name": "Boston Latin School",
    "nces": "250279000203",
    "state": "MA",
@@ -1005,7 +992,20 @@
    "level": "high"
   },
   {
-   "slug": "boston-preparatory-charter-public-school",
+   "slug": "boston-latin-acad",
+   "name": "Boston Latin Academy",
+   "nces": "250279000204",
+   "state": "MA",
+   "city": "Dorchester",
+   "district": "Boston",
+   "leaid": "2502790",
+   "zip": "02121",
+   "phone": "(617)635-9957",
+   "enrollment": 1693,
+   "level": "high"
+  },
+  {
+   "slug": "boston-prep-ch",
    "name": "Boston Preparatory Charter Public School",
    "nces": "250008001843",
    "state": "MA",
@@ -1018,7 +1018,7 @@
    "level": "high"
   },
   {
-   "slug": "bourne-high-school",
+   "slug": "bourne-hs",
    "name": "Bourne High School",
    "nces": "250282000348",
    "state": "MA",
@@ -1031,7 +1031,7 @@
    "level": "high"
   },
   {
-   "slug": "bourne-middle-school",
+   "slug": "bourne-ms",
    "name": "Bourne Middle School",
    "nces": "250282001517",
    "state": "MA",
@@ -1057,7 +1057,7 @@
    "level": "high"
   },
   {
-   "slug": "breed-middle-school",
+   "slug": "breed-ms",
    "name": "Breed Middle School",
    "nces": "250711001063",
    "state": "MA",
@@ -1070,7 +1070,7 @@
    "level": "middle"
   },
   {
-   "slug": "bridgewater-middle-school",
+   "slug": "bridgewater-ms-ma",
    "name": "Bridgewater Middle School",
    "nces": "250303002659",
    "state": "MA",
@@ -1083,7 +1083,7 @@
    "level": "middle"
   },
   {
-   "slug": "bridgewater-raynham-regional",
+   "slug": "bridgewater-rayn-ma",
    "name": "Bridgewater-Raynham Regional",
    "nces": "250303000380",
    "state": "MA",
@@ -1096,7 +1096,7 @@
    "level": "high"
   },
   {
-   "slug": "brighton-high-school-ma",
+   "slug": "brighton-hs-ma",
    "name": "Brighton High School",
    "nces": "250279000208",
    "state": "MA",
@@ -1109,7 +1109,7 @@
    "level": "high"
   },
   {
-   "slug": "bristol-county-agricultural-high",
+   "slug": "bristol-co-ag-hs",
    "name": "Bristol County Agricultural High",
    "nces": "250307000382",
    "state": "MA",
@@ -1122,7 +1122,7 @@
    "level": "high"
   },
   {
-   "slug": "bristol-plymouth-vocational-technical",
+   "slug": "bristol-plymouth-ma",
    "name": "Bristol-Plymouth Vocational Technical",
    "nces": "250308002262",
    "state": "MA",
@@ -1135,7 +1135,7 @@
    "level": "high"
   },
   {
-   "slug": "broad-meadows-middle",
+   "slug": "broad-meadows-ms",
    "name": "Broad Meadows Middle",
    "nces": "250987001563",
    "state": "MA",
@@ -1161,7 +1161,7 @@
    "level": "high"
   },
   {
-   "slug": "brockton-therapeutic-day-school",
+   "slug": "brockton-therape-ma",
    "name": "Brockton Therapeutic Day School",
    "nces": "250309002544",
    "state": "MA",
@@ -1174,7 +1174,7 @@
    "level": "high"
   },
   {
-   "slug": "brockton-virtual-learning-academy",
+   "slug": "brockton-virtual-ma",
    "name": "Brockton Virtual Learning Academy",
    "nces": "250309002922",
    "state": "MA",
@@ -1213,7 +1213,7 @@
    "level": "high"
   },
   {
-   "slug": "burncoat-middle-school",
+   "slug": "burncoat-ms",
    "name": "Burncoat Middle School",
    "nces": "251323002202",
    "state": "MA",
@@ -1226,7 +1226,7 @@
    "level": "middle"
   },
   {
-   "slug": "burncoat-senior-high",
+   "slug": "burncoat-shs",
    "name": "Burncoat Senior High",
    "nces": "251323002200",
    "state": "MA",
@@ -1239,7 +1239,7 @@
    "level": "high"
   },
   {
-   "slug": "cambridge-rindge-and-latin",
+   "slug": "cambridge-rindge-ma",
    "name": "Cambridge Rindge and Latin",
    "nces": "250327000436",
    "state": "MA",
@@ -1252,7 +1252,7 @@
    "level": "high"
   },
   {
-   "slug": "cambridge-street-upper-school",
+   "slug": "cambridge-street-ma",
    "name": "Cambridge Street Upper School",
    "nces": "250327002759",
    "state": "MA",
@@ -1265,7 +1265,7 @@
    "level": "middle"
   },
   {
-   "slug": "cameron-middle-school",
+   "slug": "cameron-ms",
    "name": "Cameron Middle School",
    "nces": "250498001530",
    "state": "MA",
@@ -1291,7 +1291,7 @@
    "level": "high"
   },
   {
-   "slug": "cape-cod-lighthouse-charter-school",
+   "slug": "cape-cod-lightho-ma",
    "name": "Cape Cod Lighthouse Charter School",
    "nces": "250002400516",
    "state": "MA",
@@ -1304,7 +1304,7 @@
    "level": "middle"
   },
   {
-   "slug": "cape-cod-region-vocational-technical",
+   "slug": "cape-cod-region-ma",
    "name": "Cape Cod Region Vocational Technical",
    "nces": "250331002264",
    "state": "MA",
@@ -1314,6 +1314,19 @@
    "zip": "02645",
    "phone": "(508)432-4500",
    "enrollment": 682,
+   "level": "high"
+  },
+  {
+   "slug": "career-academy",
+   "name": "The Career Academy",
+   "nces": "250702002860",
+   "state": "MA",
+   "city": "Lowell",
+   "district": "Lowell",
+   "leaid": "2507020",
+   "zip": "01851",
+   "phone": "(978)970-3318",
+   "enrollment": 83,
    "level": "high"
   },
   {
@@ -1330,7 +1343,7 @@
    "level": "high"
   },
   {
-   "slug": "carver-middle-high-school",
+   "slug": "carver-mhs",
    "name": "Carver Middle/High School",
    "nces": "250336002662",
    "state": "MA",
@@ -1340,19 +1353,6 @@
    "zip": "02330",
    "phone": "(508)866-6130",
    "enrollment": 688,
-   "level": "high"
-  },
-  {
-   "slug": "center-for-technical-education-innovation",
-   "name": "Center for Technical Education Innovation",
-   "nces": "250678002272",
-   "state": "MA",
-   "city": "Leominster",
-   "district": "Leominster",
-   "leaid": "2506780",
-   "zip": "01453",
-   "phone": "(978)534-7735",
-   "enrollment": 821,
    "level": "high"
   },
   {
@@ -1369,7 +1369,7 @@
    "level": "middle"
   },
   {
-   "slug": "central-tree-middle",
+   "slug": "central-tree-ms",
    "name": "Central Tree Middle",
    "nces": "251188001280",
    "state": "MA",
@@ -1382,7 +1382,7 @@
    "level": "middle"
   },
   {
-   "slug": "champion-high-school-ma",
+   "slug": "champion-hs-ma",
    "name": "Champion High School",
    "nces": "250309002958",
    "state": "MA",
@@ -1395,7 +1395,7 @@
    "level": "high"
   },
   {
-   "slug": "charles-e-brown-middle",
+   "slug": "charles-brown-ms",
    "name": "Charles E Brown Middle",
    "nces": "250861000310",
    "state": "MA",
@@ -1408,20 +1408,7 @@
    "level": "middle"
   },
   {
-   "slug": "charles-e-roderick",
-   "name": "Charles E Roderick",
-   "nces": "251329002254",
-   "state": "MA",
-   "city": "Wrentham",
-   "district": "Wrentham",
-   "leaid": "2513290",
-   "zip": "02093",
-   "phone": "(508)384-5435",
-   "enrollment": 357,
-   "level": "middle"
-  },
-  {
-   "slug": "charles-mccann-vocational-technical",
+   "slug": "charles-mccann-v-ma",
    "name": "Charles McCann Vocational Technical",
    "nces": "250895002282",
    "state": "MA",
@@ -1434,7 +1421,7 @@
    "level": "high"
   },
   {
-   "slug": "charles-s-pierce-middle",
+   "slug": "charles-pierce-ms",
    "name": "Charles S Pierce Middle",
    "nces": "250798001257",
    "state": "MA",
@@ -1447,7 +1434,20 @@
    "level": "middle"
   },
   {
-   "slug": "charlestown-high-school",
+   "slug": "charles-roderick",
+   "name": "Charles E Roderick",
+   "nces": "251329002254",
+   "state": "MA",
+   "city": "Wrentham",
+   "district": "Wrentham",
+   "leaid": "2513290",
+   "zip": "02093",
+   "phone": "(508)384-5435",
+   "enrollment": 357,
+   "level": "middle"
+  },
+  {
+   "slug": "charlestown-hs",
    "name": "Charlestown High School",
    "nces": "250279000215",
    "state": "MA",
@@ -1460,7 +1460,7 @@
    "level": "high"
   },
   {
-   "slug": "charlton-middle-school",
+   "slug": "charlton-ms",
    "name": "Charlton Middle School",
    "nces": "250436001597",
    "state": "MA",
@@ -1499,7 +1499,7 @@
    "level": "high"
   },
   {
-   "slug": "chelsea-opportunity-academy",
+   "slug": "chelsea-opportun-ma",
    "name": "Chelsea Opportunity Academy",
    "nces": "250354002890",
    "state": "MA",
@@ -1512,7 +1512,7 @@
    "level": "high"
   },
   {
-   "slug": "chelsea-virtual-learning-academy",
+   "slug": "chelsea-virtual-ma",
    "name": "Chelsea Virtual Learning Academy",
    "nces": "250354002923",
    "state": "MA",
@@ -1525,7 +1525,7 @@
    "level": "high"
   },
   {
-   "slug": "chestnut-accelerated-middle-school-talented-and-gifted",
+   "slug": "chestnut-acceler-ma",
    "name": "Chestnut Accelerated Middle School (Talented and Gifted)",
    "nces": "251113002840",
    "state": "MA",
@@ -1538,7 +1538,7 @@
    "level": "middle"
   },
   {
-   "slug": "chestnut-hill-community-school",
+   "slug": "chestnut-hill-comm",
    "name": "Chestnut Hill Community School",
    "nces": "250243001871",
    "state": "MA",
@@ -1564,7 +1564,7 @@
    "level": "high"
   },
   {
-   "slug": "chicopee-comprehensive-high-school",
+   "slug": "chicopee-compreh-ma",
    "name": "Chicopee Comprehensive High School",
    "nces": "250366000495",
    "state": "MA",
@@ -1590,7 +1590,7 @@
    "level": "high"
   },
   {
-   "slug": "chocksett-middle-school",
+   "slug": "chocksett-ms",
    "name": "Chocksett Middle School",
    "nces": "251188001494",
    "state": "MA",
@@ -1603,7 +1603,7 @@
    "level": "middle"
   },
   {
-   "slug": "christa-mcauliffe-charter-school",
+   "slug": "christa-mcauliff-ma",
    "name": "Christa McAuliffe Charter School",
    "nces": "250006801746",
    "state": "MA",
@@ -1616,7 +1616,7 @@
    "level": "middle"
   },
   {
-   "slug": "city-on-a-hill-charter-public-school",
+   "slug": "city-on-hill-ch",
    "name": "City on a Hill Charter Public School",
    "nces": "250002600530",
    "state": "MA",
@@ -1629,7 +1629,7 @@
    "level": "high"
   },
   {
-   "slug": "citylab-innovation-high-school",
+   "slug": "citylab-innovati-ma",
    "name": "CityLab Innovation High School",
    "nces": "251005001659",
    "state": "MA",
@@ -1642,7 +1642,7 @@
    "level": "high"
   },
   {
-   "slug": "claremont-academy",
+   "slug": "claremont-acad",
    "name": "Claremont Academy",
    "nces": "251323002121",
    "state": "MA",
@@ -1655,7 +1655,7 @@
    "level": "high"
   },
   {
-   "slug": "clark-avenue-school",
+   "slug": "clark-avenue",
    "name": "Clark Avenue School",
    "nces": "250354001158",
    "state": "MA",
@@ -1681,7 +1681,7 @@
    "level": "high"
   },
   {
-   "slug": "clinton-middle-school-ma",
+   "slug": "clinton-ms-ma",
    "name": "Clinton Middle School",
    "nces": "250375000512",
    "state": "MA",
@@ -1694,7 +1694,7 @@
    "level": "middle"
   },
   {
-   "slug": "clinton-senior-high-ma",
+   "slug": "clinton-shs-ma",
    "name": "Clinton Senior High",
    "nces": "250375000513",
    "state": "MA",
@@ -1707,7 +1707,7 @@
    "level": "high"
   },
   {
-   "slug": "cohasset-high-school",
+   "slug": "cohasset-hs",
    "name": "Cohasset High School",
    "nces": "250378000518",
    "state": "MA",
@@ -1720,7 +1720,7 @@
    "level": "high"
   },
   {
-   "slug": "cohasset-middle-school",
+   "slug": "cohasset-ms",
    "name": "Cohasset Middle School",
    "nces": "250378002910",
    "state": "MA",
@@ -1733,7 +1733,7 @@
    "level": "middle"
   },
   {
-   "slug": "col-moses-parker-school",
+   "slug": "col-moses-parker",
    "name": "Col Moses Parker School",
    "nces": "250351000476",
    "state": "MA",
@@ -1759,7 +1759,7 @@
    "level": "middle"
   },
   {
-   "slug": "community-academy",
+   "slug": "comm-acad",
    "name": "Community Academy",
    "nces": "250279001617",
    "state": "MA",
@@ -1772,7 +1772,7 @@
    "level": "high"
   },
   {
-   "slug": "community-academy-of-science-and-health",
+   "slug": "comm-acad-sci-he-ma",
    "name": "Community Academy of Science and Health",
    "nces": "250279001902",
    "state": "MA",
@@ -1785,7 +1785,7 @@
    "level": "high"
   },
   {
-   "slug": "community-charter-school-of-cambridge",
+   "slug": "comm-ch-cambridge",
    "name": "Community Charter School of Cambridge",
    "nces": "250008601996",
    "state": "MA",
@@ -1798,7 +1798,7 @@
    "level": "high"
   },
   {
-   "slug": "concord-carlisle-high",
+   "slug": "concord-carlisle-hs",
    "name": "Concord Carlisle High",
    "nces": "250387000527",
    "state": "MA",
@@ -1824,7 +1824,7 @@
    "level": "middle"
   },
   {
-   "slug": "consentino-middle-school",
+   "slug": "consentino-ms",
    "name": "Consentino Middle School",
    "nces": "250597000850",
    "state": "MA",
@@ -1837,7 +1837,7 @@
    "level": "middle"
   },
   {
-   "slug": "conservatory-of-the-arts",
+   "slug": "conservatory-arts",
    "name": "Conservatory of the Arts",
    "nces": "251113002818",
    "state": "MA",
@@ -1847,6 +1847,19 @@
    "zip": "01105",
    "phone": "(413)787-7070",
    "enrollment": 296,
+   "level": "high"
+  },
+  {
+   "slug": "ctr-tech-educati-ma",
+   "name": "Center for Technical Education Innovation",
+   "nces": "250678002272",
+   "state": "MA",
+   "city": "Leominster",
+   "district": "Leominster",
+   "leaid": "2506780",
+   "zip": "01453",
+   "phone": "(978)534-7735",
+   "enrollment": 821,
    "level": "high"
   },
   {
@@ -1863,7 +1876,7 @@
    "level": "high"
   },
   {
-   "slug": "cyril-k-brennan-middle-school",
+   "slug": "cyril-brennan-ms",
    "name": "Cyril K. Brennan Middle School",
    "nces": "250219000087",
    "state": "MA",
@@ -1889,7 +1902,7 @@
    "level": "middle"
   },
   {
-   "slug": "daniel-l-joyce-middle-school",
+   "slug": "daniel-joyce-ms",
    "name": "Daniel L Joyce Middle School",
    "nces": "251320002182",
    "state": "MA",
@@ -1941,7 +1954,7 @@
    "level": "middle"
   },
   {
-   "slug": "david-j-quinn-middle-school",
+   "slug": "david-j-quinn-ms",
    "name": "David J. Quinn Middle School",
    "nces": "250639000927",
    "state": "MA",
@@ -1954,7 +1967,7 @@
    "level": "middle"
   },
   {
-   "slug": "david-prouty-high",
+   "slug": "david-prouty-hs",
    "name": "David Prouty High",
    "nces": "250000201790",
    "state": "MA",
@@ -1967,7 +1980,7 @@
    "level": "high"
   },
   {
-   "slug": "dearborn-6-12-stem-academy",
+   "slug": "dearborn-6-12-st-ma",
    "name": "Dearborn 6-12 STEM Academy",
    "nces": "250279000222",
    "state": "MA",
@@ -1993,7 +2006,7 @@
    "level": "high"
   },
   {
-   "slug": "dedham-middle-school",
+   "slug": "dedham-ms",
    "name": "Dedham Middle School",
    "nces": "250405000551",
    "state": "MA",
@@ -2006,20 +2019,7 @@
    "level": "middle"
   },
   {
-   "slug": "dennis-yarmouth-middle-school",
-   "name": "Dennis-Yarmouth Middle School",
-   "nces": "250414000562",
-   "state": "MA",
-   "city": "South Yarmouth",
-   "district": "Dennis-Yarmouth",
-   "leaid": "2504140",
-   "zip": "02664",
-   "phone": "(508)778-7979",
-   "enrollment": 477,
-   "level": "middle"
-  },
-  {
-   "slug": "dennis-yarmouth-regional-high",
+   "slug": "dennis-yarmouth-ma",
    "name": "Dennis-Yarmouth Regional High",
    "nces": "250414000558",
    "state": "MA",
@@ -2032,7 +2032,20 @@
    "level": "high"
   },
   {
-   "slug": "dighton-middle-school",
+   "slug": "dennis-yarmouth-ms",
+   "name": "Dennis-Yarmouth Middle School",
+   "nces": "250414000562",
+   "state": "MA",
+   "city": "South Yarmouth",
+   "district": "Dennis-Yarmouth",
+   "leaid": "2504140",
+   "zip": "02664",
+   "phone": "(508)778-7979",
+   "enrollment": 477,
+   "level": "middle"
+  },
+  {
+   "slug": "dighton-ms",
    "name": "Dighton Middle School",
    "nces": "250420000400",
    "state": "MA",
@@ -2045,7 +2058,7 @@
    "level": "middle"
   },
   {
-   "slug": "dighton-rehoboth-regional-high-school",
+   "slug": "dighton-rehoboth-ma",
    "name": "Dighton-Rehoboth Regional High School",
    "nces": "250420000568",
    "state": "MA",
@@ -2058,7 +2071,7 @@
    "level": "high"
   },
   {
-   "slug": "diman-regional-vocational-technical-high",
+   "slug": "diman-reg-voc-te-ma",
    "name": "Diman Regional Vocational Technical High",
    "nces": "250548502269",
    "state": "MA",
@@ -2071,7 +2084,7 @@
    "level": "high"
   },
   {
-   "slug": "doherty-memorial-high",
+   "slug": "doherty-mem-hs",
    "name": "Doherty Memorial High",
    "nces": "251323002209",
    "state": "MA",
@@ -2097,7 +2110,7 @@
    "level": "middle"
   },
   {
-   "slug": "dorothy-l-beckwith",
+   "slug": "dorothy-beckwith",
    "name": "Dorothy L Beckwith",
    "nces": "250420002430",
    "state": "MA",
@@ -2110,7 +2123,7 @@
    "level": "middle"
   },
   {
-   "slug": "douglas-high-school-ma",
+   "slug": "douglas-hs-ma",
    "name": "Douglas High School",
    "nces": "250423000570",
    "state": "MA",
@@ -2123,7 +2136,7 @@
    "level": "high"
   },
   {
-   "slug": "douglas-middle-school-ma",
+   "slug": "douglas-ms-ma",
    "name": "Douglas Middle School",
    "nces": "250423002788",
    "state": "MA",
@@ -2136,20 +2149,7 @@
    "level": "middle"
   },
   {
-   "slug": "dover-sherborn-regional-high",
-   "name": "Dover-Sherborn Regional High",
-   "nces": "250429000574",
-   "state": "MA",
-   "city": "Dover",
-   "district": "Dover-Sherborn",
-   "leaid": "2504290",
-   "zip": "02030",
-   "phone": "(508)785-1730",
-   "enrollment": 610,
-   "level": "high"
-  },
-  {
-   "slug": "dover-sherborn-regional-middle-school",
+   "slug": "dover-sher-dover-ma",
    "name": "Dover-Sherborn Regional Middle School",
    "nces": "250429000575",
    "state": "MA",
@@ -2162,7 +2162,20 @@
    "level": "middle"
   },
   {
-   "slug": "dr-an-wang-school",
+   "slug": "dover-sherborn-r-ma",
+   "name": "Dover-Sherborn Regional High",
+   "nces": "250429000574",
+   "state": "MA",
+   "city": "Dover",
+   "district": "Dover-Sherborn",
+   "leaid": "2504290",
+   "zip": "02030",
+   "phone": "(508)785-1730",
+   "enrollment": 610,
+   "level": "high"
+  },
+  {
+   "slug": "dr-an-wang",
    "name": "Dr An Wang School",
    "nces": "250702000086",
    "state": "MA",
@@ -2175,7 +2188,7 @@
    "level": "middle"
   },
   {
-   "slug": "dr-kevin-m-hurley-middle-school",
+   "slug": "dr-kevin-hurley-ms",
    "name": "Dr. Kevin M. Hurley Middle School",
    "nces": "251059001700",
    "state": "MA",
@@ -2201,7 +2214,7 @@
    "level": "middle"
   },
   {
-   "slug": "dr-philip-o-coakley-middle-school",
+   "slug": "dr-philip-coakle-ma",
    "name": "Dr. Philip O. Coakley Middle School",
    "nces": "250906001468",
    "state": "MA",
@@ -2214,7 +2227,7 @@
    "level": "middle"
   },
   {
-   "slug": "dracut-senior-high",
+   "slug": "dracut-shs",
    "name": "Dracut Senior High",
    "nces": "250432000579",
    "state": "MA",
@@ -2240,7 +2253,7 @@
    "level": "high"
   },
   {
-   "slug": "dudley-middle-school",
+   "slug": "dudley-ms",
    "name": "Dudley Middle School",
    "nces": "250436001595",
    "state": "MA",
@@ -2292,46 +2305,7 @@
    "level": "middle"
   },
   {
-   "slug": "e-w-thurston-middle",
-   "name": "E W Thurston Middle",
-   "nces": "251281002097",
-   "state": "MA",
-   "city": "Westwood",
-   "district": "Westwood",
-   "leaid": "2512810",
-   "zip": "02090",
-   "phone": "(781)326-7500",
-   "enrollment": 664,
-   "level": "middle"
-  },
-  {
-   "slug": "eagle-education-academy",
-   "name": "Eagle Education Academy",
-   "nces": "250963002915",
-   "state": "MA",
-   "city": "Pittsfield",
-   "district": "Pittsfield",
-   "leaid": "2509630",
-   "zip": "01201",
-   "phone": "(413)499-9724",
-   "enrollment": 24,
-   "level": "high"
-  },
-  {
-   "slug": "east-boston-high-school",
-   "name": "East Boston High School",
-   "nces": "250279000226",
-   "state": "MA",
-   "city": "East Boston",
-   "district": "Boston",
-   "leaid": "2502790",
-   "zip": "02128",
-   "phone": "(617)635-9896",
-   "enrollment": 1252,
-   "level": "high"
-  },
-  {
-   "slug": "east-bridgewater-jr-sr-high-school",
+   "slug": "e-bridgewater-jr-ma",
    "name": "East Bridgewater JR./SR. High School",
    "nces": "250444000597",
    "state": "MA",
@@ -2344,7 +2318,7 @@
    "level": "high"
   },
   {
-   "slug": "east-longmeadow-high",
+   "slug": "e-longmeadow-hs",
    "name": "East Longmeadow High",
    "nces": "250450000603",
    "state": "MA",
@@ -2357,7 +2331,46 @@
    "level": "high"
   },
   {
-   "slug": "east-middle-school-braintree-ma",
+   "slug": "e-w-thurston-ms",
+   "name": "E W Thurston Middle",
+   "nces": "251281002097",
+   "state": "MA",
+   "city": "Westwood",
+   "district": "Westwood",
+   "leaid": "2512810",
+   "zip": "02090",
+   "phone": "(781)326-7500",
+   "enrollment": 664,
+   "level": "middle"
+  },
+  {
+   "slug": "eagle-education-ma",
+   "name": "Eagle Education Academy",
+   "nces": "250963002915",
+   "state": "MA",
+   "city": "Pittsfield",
+   "district": "Pittsfield",
+   "leaid": "2509630",
+   "zip": "01201",
+   "phone": "(413)499-9724",
+   "enrollment": 24,
+   "level": "high"
+  },
+  {
+   "slug": "east-boston-hs",
+   "name": "East Boston High School",
+   "nces": "250279000226",
+   "state": "MA",
+   "city": "East Boston",
+   "district": "Boston",
+   "leaid": "2502790",
+   "zip": "02128",
+   "phone": "(617)635-9896",
+   "enrollment": 1252,
+   "level": "high"
+  },
+  {
+   "slug": "east-ms-braint-ma",
    "name": "East Middle School",
    "nces": "250294000364",
    "state": "MA",
@@ -2370,7 +2383,7 @@
    "level": "middle"
   },
   {
-   "slug": "east-middle-school-brockton-ma",
+   "slug": "east-ms-brockt-ma",
    "name": "East Middle School",
    "nces": "250309000389",
    "state": "MA",
@@ -2396,7 +2409,7 @@
    "level": "high"
   },
   {
-   "slug": "easton-middle-school",
+   "slug": "easton-ms",
    "name": "Easton Middle School",
    "nces": "250462000618",
    "state": "MA",
@@ -2409,7 +2422,7 @@
    "level": "middle"
   },
   {
-   "slug": "edison-evening-academy",
+   "slug": "edison-evening-acad",
    "name": "Edison Evening Academy",
    "nces": "250309002752",
    "state": "MA",
@@ -2422,7 +2435,7 @@
    "level": "high"
   },
   {
-   "slug": "edward-m-kennedy-academy-for-health-careers-horace-mann",
+   "slug": "edward-kennedy-a-ma",
    "name": "Edward M. Kennedy Academy for Health Careers (Horace Mann",
    "nces": "250005401258",
    "state": "MA",
@@ -2435,7 +2448,7 @@
    "level": "high"
   },
   {
-   "slug": "english-high-school",
+   "slug": "english-hs",
    "name": "English High School",
    "nces": "250279000327",
    "state": "MA",
@@ -2448,7 +2461,7 @@
    "level": "high"
   },
   {
-   "slug": "ephraim-curtis-middle",
+   "slug": "ephraim-curtis-ms",
    "name": "Ephraim Curtis Middle",
    "nces": "251134001872",
    "state": "MA",
@@ -2461,7 +2474,7 @@
    "level": "middle"
   },
   {
-   "slug": "essex-north-shore-agricultural-and-technical-school",
+   "slug": "essex-shore-ag-tech",
    "name": "Essex North Shore Agricultural and Technical School",
    "nces": "250055402833",
    "state": "MA",
@@ -2474,7 +2487,7 @@
    "level": "high"
   },
   {
-   "slug": "eugene-wright-science-and-technology-academy",
+   "slug": "eugene-wright-sc-ma",
    "name": "Eugene Wright Science and Technology Academy",
    "nces": "250354001772",
    "state": "MA",
@@ -2500,7 +2513,7 @@
    "level": "high"
   },
   {
-   "slug": "excel-academy-charter-school",
+   "slug": "excel-acad-ch",
    "name": "Excel Academy Charter School",
    "nces": "250007502084",
    "state": "MA",
@@ -2513,7 +2526,7 @@
    "level": "high"
   },
   {
-   "slug": "excel-high-school",
+   "slug": "excel-hs",
    "name": "Excel High School",
    "nces": "250279002016",
    "state": "MA",
@@ -2565,7 +2578,7 @@
    "level": "high"
   },
   {
-   "slug": "fecteau-leary-junior-senior-high-school",
+   "slug": "fecteau-leary-jr-ma",
    "name": "Fecteau-Leary Junior/Senior High School",
    "nces": "250711002647",
    "state": "MA",
@@ -2578,7 +2591,7 @@
    "level": "high"
   },
   {
-   "slug": "fenway-high-school",
+   "slug": "fenway-hs",
    "name": "Fenway High School",
    "nces": "250279000695",
    "state": "MA",
@@ -2604,7 +2617,7 @@
    "level": "high"
   },
   {
-   "slug": "forest-grove-middle",
+   "slug": "forest-grove-ms-ma",
    "name": "Forest Grove Middle",
    "nces": "251323002213",
    "state": "MA",
@@ -2617,7 +2630,7 @@
    "level": "middle"
   },
   {
-   "slug": "forest-park-middle-ma",
+   "slug": "forest-park-ms-ma",
    "name": "Forest Park Middle",
    "nces": "251113002600",
    "state": "MA",
@@ -2630,7 +2643,7 @@
    "level": "middle"
   },
   {
-   "slug": "four-rivers-charter-public-school",
+   "slug": "four-rivers-ch",
    "name": "Four Rivers Charter Public School",
    "nces": "250007602086",
    "state": "MA",
@@ -2669,7 +2682,7 @@
    "level": "high"
   },
   {
-   "slug": "framingham-high-school",
+   "slug": "framingham-hs",
    "name": "Framingham High School",
    "nces": "250498002573",
    "state": "MA",
@@ -2682,7 +2695,7 @@
    "level": "high"
   },
   {
-   "slug": "francis-w-parker-charter-essential-school",
+   "slug": "francis-parker-c-ma",
    "name": "Francis W. Parker Charter Essential School",
    "nces": "250003800581",
    "state": "MA",
@@ -2695,7 +2708,7 @@
    "level": "high"
   },
   {
-   "slug": "franklin-county-technical",
+   "slug": "franklin-co-tech",
    "name": "Franklin County Technical",
    "nces": "250502000744",
    "state": "MA",
@@ -2721,20 +2734,7 @@
    "level": "high"
   },
   {
-   "slug": "frederick-pilot-middle-school",
-   "name": "Frederick Pilot Middle School",
-   "nces": "250279002013",
-   "state": "MA",
-   "city": "Dorchester",
-   "district": "Boston",
-   "leaid": "2502790",
-   "zip": "02121",
-   "phone": "(617)635-1650",
-   "enrollment": 215,
-   "level": "middle"
-  },
-  {
-   "slug": "frederick-w-hartnett-middle-school",
+   "slug": "frederick-hartne-ma",
    "name": "Frederick W. Hartnett Middle School",
    "nces": "250271501082",
    "state": "MA",
@@ -2747,7 +2747,20 @@
    "level": "middle"
   },
   {
-   "slug": "freetown-lakeville-middle-school",
+   "slug": "frederick-pilot-ms",
+   "name": "Frederick Pilot Middle School",
+   "nces": "250279002013",
+   "state": "MA",
+   "city": "Dorchester",
+   "district": "Boston",
+   "leaid": "2502790",
+   "zip": "02121",
+   "phone": "(617)635-1650",
+   "enrollment": 215,
+   "level": "middle"
+  },
+  {
+   "slug": "freetown-lakevil-ma",
    "name": "Freetown-Lakeville Middle School",
    "nces": "250507000748",
    "state": "MA",
@@ -2760,7 +2773,7 @@
    "level": "middle"
   },
   {
-   "slug": "frontier-regional",
+   "slug": "frontier-reg",
    "name": "Frontier Regional",
    "nces": "250510000749",
    "state": "MA",
@@ -2773,7 +2786,7 @@
    "level": "high"
   },
   {
-   "slug": "frost-middle-school-ma",
+   "slug": "frost-ms-ma",
    "name": "Frost Middle School",
    "nces": "250666002654",
    "state": "MA",
@@ -2786,7 +2799,7 @@
    "level": "middle"
   },
   {
-   "slug": "full-circle-high-school",
+   "slug": "full-circle-hs",
    "name": "Full Circle High School",
    "nces": "251089002499",
    "state": "MA",
@@ -2812,7 +2825,7 @@
    "level": "middle"
   },
   {
-   "slug": "furnace-brook-middle",
+   "slug": "furnace-brook-ms",
    "name": "Furnace Brook Middle",
    "nces": "250735001143",
    "state": "MA",
@@ -2825,7 +2838,7 @@
    "level": "middle"
   },
   {
-   "slug": "galvin-middle-school",
+   "slug": "galvin-ms",
    "name": "Galvin Middle School",
    "nces": "251191000776",
    "state": "MA",
@@ -2838,7 +2851,7 @@
    "level": "middle"
   },
   {
-   "slug": "gardner-academy-for-learning-and-technology",
+   "slug": "gardner-acad-lea-ma",
    "name": "Gardner Academy for Learning and Technology",
    "nces": "250513002692",
    "state": "MA",
@@ -2864,7 +2877,7 @@
    "level": "high"
   },
   {
-   "slug": "gardner-middle-school",
+   "slug": "gardner-ms",
    "name": "Gardner Middle School",
    "nces": "250513002431",
    "state": "MA",
@@ -2877,7 +2890,7 @@
    "level": "middle"
   },
   {
-   "slug": "garfield-middle-school-ma",
+   "slug": "garfield-ms-ma",
    "name": "Garfield Middle School",
    "nces": "251005001976",
    "state": "MA",
@@ -2890,7 +2903,7 @@
    "level": "middle"
   },
   {
-   "slug": "gates-middle-school",
+   "slug": "gates-ms",
    "name": "Gates Middle School",
    "nces": "251056001690",
    "state": "MA",
@@ -2916,7 +2929,7 @@
    "level": "high"
   },
   {
-   "slug": "gateway-regional-school",
+   "slug": "gateway-regional",
    "name": "Gateway Regional School",
    "nces": "250516000758",
    "state": "MA",
@@ -2929,7 +2942,7 @@
    "level": "high"
   },
   {
-   "slug": "gateway-to-college-at-holyoke-community-college",
+   "slug": "gateway-t-holyok-ma",
    "name": "Gateway to College at Holyoke Community College",
    "nces": "251113002743",
    "state": "MA",
@@ -2942,7 +2955,7 @@
    "level": "high"
   },
   {
-   "slug": "gateway-to-college-at-springfield-technical-community-colleg",
+   "slug": "gateway-t-spring-ma",
    "name": "Gateway to College at Springfield Technical Community Colleg",
    "nces": "251113002809",
    "state": "MA",
@@ -2955,7 +2968,7 @@
    "level": "high"
   },
   {
-   "slug": "gateway-to-college-ma",
+   "slug": "gateway-to-colle-ma",
    "name": "Gateway to College",
    "nces": "251185002862",
    "state": "MA",
@@ -2968,7 +2981,7 @@
    "level": "high"
   },
   {
-   "slug": "georgetown-high-school",
+   "slug": "georgetown-hs",
    "name": "Georgetown High School",
    "nces": "250522000764",
    "state": "MA",
@@ -2981,7 +2994,7 @@
    "level": "high"
   },
   {
-   "slug": "georgetown-middle-school-ma",
+   "slug": "georgetown-ms-ma",
    "name": "Georgetown Middle School",
    "nces": "250522002764",
    "state": "MA",
@@ -3020,7 +3033,7 @@
    "level": "middle"
   },
   {
-   "slug": "global-learning-charter-public-school",
+   "slug": "global-learning-ch",
    "name": "Global Learning Charter Public School",
    "nces": "250051902629",
    "state": "MA",
@@ -3059,7 +3072,7 @@
    "level": "high"
   },
   {
-   "slug": "gr-lawrence-regional-vocational-technical",
+   "slug": "gr-lawrence-reg-ma",
    "name": "Gr Lawrence Regional Vocational Technical",
    "nces": "250547002267",
    "state": "MA",
@@ -3072,7 +3085,7 @@
    "level": "high"
   },
   {
-   "slug": "gr-lowell-regional-vocational-technical",
+   "slug": "gr-lowell-reg-vo-ma",
    "name": "Gr Lowell Regional Vocational Technical",
    "nces": "250548002268",
    "state": "MA",
@@ -3085,7 +3098,7 @@
    "level": "high"
   },
   {
-   "slug": "gr-new-bedford-vocational-technical",
+   "slug": "gr-new-bedford-v-ma",
    "name": "Gr New Bedford Vocational Technical",
    "nces": "250844002266",
    "state": "MA",
@@ -3098,7 +3111,7 @@
    "level": "high"
   },
   {
-   "slug": "grafton-high-school-ma",
+   "slug": "grafton-hs-ma",
    "name": "Grafton High School",
    "nces": "250537000786",
    "state": "MA",
@@ -3124,7 +3137,7 @@
    "level": "middle"
   },
   {
-   "slug": "granby-jr-sr-high-school",
+   "slug": "granby-jr-sr-hs",
    "name": "Granby Jr Sr High School",
    "nces": "250540000790",
    "state": "MA",
@@ -3137,7 +3150,7 @@
    "level": "high"
   },
   {
-   "slug": "great-falls-middle",
+   "slug": "great-falls-ms",
    "name": "Great Falls Middle",
    "nces": "250527002386",
    "state": "MA",
@@ -3150,7 +3163,7 @@
    "level": "middle"
   },
   {
-   "slug": "greater-egleston-high-school",
+   "slug": "greater-egleston-hs",
    "name": "Greater Egleston High School",
    "nces": "250279000837",
    "state": "MA",
@@ -3176,7 +3189,7 @@
    "level": "high"
   },
   {
-   "slug": "greenfield-middle-ma",
+   "slug": "greenfield-ms-ma",
    "name": "Greenfield Middle",
    "nces": "250549000800",
    "state": "MA",
@@ -3189,7 +3202,7 @@
    "level": "middle"
   },
   {
-   "slug": "greenleaf-academy",
+   "slug": "greenleaf-acad",
    "name": "Greenleaf Academy",
    "nces": "250597001698",
    "state": "MA",
@@ -3202,20 +3215,7 @@
    "level": "high"
   },
   {
-   "slug": "groton-dunstable-regional",
-   "name": "Groton Dunstable Regional",
-   "nces": "250550000807",
-   "state": "MA",
-   "city": "Groton",
-   "district": "Groton-Dunstable",
-   "leaid": "2505500",
-   "zip": "01450",
-   "phone": "(978)448-6362",
-   "enrollment": 659,
-   "level": "high"
-  },
-  {
-   "slug": "groton-dunstable-regional-middle",
+   "slug": "groton-du-groton-ma",
    "name": "Groton Dunstable Regional Middle",
    "nces": "250550000805",
    "state": "MA",
@@ -3228,7 +3228,20 @@
    "level": "middle"
   },
   {
-   "slug": "guilmette-middle-school",
+   "slug": "groton-dunstable-ma",
+   "name": "Groton Dunstable Regional",
+   "nces": "250550000807",
+   "state": "MA",
+   "city": "Groton",
+   "district": "Groton-Dunstable",
+   "leaid": "2505500",
+   "zip": "01450",
+   "phone": "(978)448-6362",
+   "enrollment": 659,
+   "level": "high"
+  },
+  {
+   "slug": "guilmette-ms",
    "name": "Guilmette Middle School",
    "nces": "250666002630",
    "state": "MA",
@@ -3254,7 +3267,7 @@
    "level": "middle"
   },
   {
-   "slug": "hamilton-wenham-regional-high",
+   "slug": "hamilton-wenham-ma",
    "name": "Hamilton-Wenham Regional High",
    "nces": "250567000820",
    "state": "MA",
@@ -3267,7 +3280,7 @@
    "level": "high"
   },
   {
-   "slug": "hampden-charter-school-of-science",
+   "slug": "hampden-ch-sci",
    "name": "Hampden Charter School of Science",
    "nces": "250052202680",
    "state": "MA",
@@ -3280,7 +3293,7 @@
    "level": "high"
   },
   {
-   "slug": "hampshire-regional-high",
+   "slug": "hampshire-reg-hs",
    "name": "Hampshire Regional High",
    "nces": "250574000825",
    "state": "MA",
@@ -3319,7 +3332,7 @@
    "level": "middle"
   },
   {
-   "slug": "hanson-middle-school",
+   "slug": "hanson-ms",
    "name": "Hanson Middle School",
    "nces": "251293001286",
    "state": "MA",
@@ -3332,7 +3345,7 @@
    "level": "middle"
   },
   {
-   "slug": "harold-l-qualters-middle",
+   "slug": "harold-qualters-ms",
    "name": "Harold L Qualters Middle",
    "nces": "250723001112",
    "state": "MA",
@@ -3384,7 +3397,7 @@
    "level": "middle"
   },
   {
-   "slug": "henry-j-robinson-middle",
+   "slug": "henry-robinson-ms",
    "name": "Henry J Robinson Middle",
    "nces": "250702001034",
    "state": "MA",
@@ -3397,7 +3410,7 @@
    "level": "middle"
   },
   {
-   "slug": "higginson-lewis-k-8-school",
+   "slug": "higginson-lewis-8",
    "name": "Higginson-Lewis K-8 School",
    "nces": "250279002677",
    "state": "MA",
@@ -3408,6 +3421,32 @@
    "phone": "(617)635-8247",
    "enrollment": 213,
    "level": "middle"
+  },
+  {
+   "slug": "high-commerce",
+   "name": "High School of Commerce",
+   "nces": "251113001806",
+   "state": "MA",
+   "city": "Springfield",
+   "district": "Springfield",
+   "leaid": "2511130",
+   "zip": "01105",
+   "phone": "(413)787-7220",
+   "enrollment": 966,
+   "level": "high"
+  },
+  {
+   "slug": "high-learning-ctr",
+   "name": "High School Learning Center",
+   "nces": "250666002628",
+   "state": "MA",
+   "city": "Lawrence",
+   "district": "Lawrence",
+   "leaid": "2506660",
+   "zip": "01843",
+   "phone": "(978)975-5917",
+   "enrollment": 198,
+   "level": "high"
   },
   {
    "slug": "high-rock-school",
@@ -3423,32 +3462,6 @@
    "level": "middle"
   },
   {
-   "slug": "high-school-learning-center",
-   "name": "High School Learning Center",
-   "nces": "250666002628",
-   "state": "MA",
-   "city": "Lawrence",
-   "district": "Lawrence",
-   "leaid": "2506660",
-   "zip": "01843",
-   "phone": "(978)975-5917",
-   "enrollment": 198,
-   "level": "high"
-  },
-  {
-   "slug": "high-school-of-commerce",
-   "name": "High School of Commerce",
-   "nces": "251113001806",
-   "state": "MA",
-   "city": "Springfield",
-   "district": "Springfield",
-   "leaid": "2511130",
-   "zip": "01105",
-   "phone": "(413)787-7220",
-   "enrollment": 966,
-   "level": "high"
-  },
-  {
    "slug": "hingham-high",
    "name": "Hingham High",
    "nces": "250609000872",
@@ -3462,7 +3475,7 @@
    "level": "high"
   },
   {
-   "slug": "hingham-middle-school",
+   "slug": "hingham-ms",
    "name": "Hingham Middle School",
    "nces": "250609000875",
    "state": "MA",
@@ -3475,7 +3488,7 @@
    "level": "middle"
   },
   {
-   "slug": "holbrook-middle-high-school",
+   "slug": "holbrook-mhs",
    "name": "Holbrook Middle High School",
    "nces": "250615000878",
    "state": "MA",
@@ -3501,7 +3514,7 @@
    "level": "high"
   },
   {
-   "slug": "holten-richmond-middle-school",
+   "slug": "holten-richmond-ms",
    "name": "Holten Richmond Middle School",
    "nces": "250399002517",
    "state": "MA",
@@ -3527,7 +3540,7 @@
    "level": "high"
   },
   {
-   "slug": "holyoke-stem-academy",
+   "slug": "holyoke-stem-acad",
    "name": "Holyoke STEM Academy",
    "nces": "250627002897",
    "state": "MA",
@@ -3540,7 +3553,7 @@
    "level": "middle"
   },
   {
-   "slug": "hoosac-valley-high-school",
+   "slug": "hoosac-valley-hs",
    "name": "Hoosac Valley High School",
    "nces": "250178000021",
    "state": "MA",
@@ -3553,7 +3566,7 @@
    "level": "high"
   },
   {
-   "slug": "hoosac-valley-middle-school",
+   "slug": "hoosac-valley-ms",
    "name": "Hoosac Valley Middle School",
    "nces": "250178002879",
    "state": "MA",
@@ -3566,7 +3579,7 @@
    "level": "middle"
   },
   {
-   "slug": "hopedale-jr-sr-high",
+   "slug": "hopedale-jr-sr-hs",
    "name": "Hopedale Jr Sr High",
    "nces": "250630000915",
    "state": "MA",
@@ -3605,7 +3618,7 @@
    "level": "high"
   },
   {
-   "slug": "hopkinton-middle-school-ma",
+   "slug": "hopkinton-ms-ma",
    "name": "Hopkinton Middle School",
    "nces": "250633000468",
    "state": "MA",
@@ -3670,7 +3683,7 @@
    "level": "high"
   },
   {
-   "slug": "impact-prep-at-chestnut",
+   "slug": "impact-prep-at-c-ma",
    "name": "Impact Prep at Chestnut",
    "nces": "251113002837",
    "state": "MA",
@@ -3683,7 +3696,7 @@
    "level": "middle"
   },
   {
-   "slug": "innovation-academy-charter-school",
+   "slug": "innovation-acad-ch",
    "name": "Innovation Academy Charter School",
    "nces": "250002500524",
    "state": "MA",
@@ -3709,7 +3722,7 @@
    "level": "high"
   },
   {
-   "slug": "ipswich-middle-school",
+   "slug": "ipswich-ms",
    "name": "Ipswich Middle School",
    "nces": "250648000937",
    "state": "MA",
@@ -3722,7 +3735,7 @@
    "level": "middle"
   },
   {
-   "slug": "j-f-kennedy-middle-school",
+   "slug": "j-f-kennedy-ms",
    "name": "J F Kennedy Middle School",
    "nces": "250834001297",
    "state": "MA",
@@ -3735,7 +3748,7 @@
    "level": "middle"
   },
   {
-   "slug": "j-henry-higgins-middle",
+   "slug": "j-henry-higgins-ms",
    "name": "J Henry Higgins Middle",
    "nces": "250936001495",
    "state": "MA",
@@ -3748,7 +3761,7 @@
    "level": "middle"
   },
   {
-   "slug": "jabish-middle-school",
+   "slug": "jabish-ms",
    "name": "Jabish Middle School",
    "nces": "250243001873",
    "state": "MA",
@@ -3761,7 +3774,7 @@
    "level": "middle"
   },
   {
-   "slug": "james-s-daley-middle-school",
+   "slug": "james-s-daley-ms",
    "name": "James S Daley Middle School",
    "nces": "250702001036",
    "state": "MA",
@@ -3774,7 +3787,7 @@
    "level": "middle"
   },
   {
-   "slug": "james-sullivan-middle-school",
+   "slug": "james-sullivan-ms",
    "name": "James Sullivan Middle School",
    "nces": "250702000073",
    "state": "MA",
@@ -3787,59 +3800,20 @@
    "level": "middle"
   },
   {
-   "slug": "john-f-kennedy-middle-school-florence-ma",
-   "name": "John F Kennedy Middle School",
-   "nces": "250885001430",
-   "state": "MA",
-   "city": "Florence",
-   "district": "Northampton",
-   "leaid": "2508850",
-   "zip": "01062",
-   "phone": "(413)587-1489",
-   "enrollment": 577,
-   "level": "middle"
-  },
-  {
-   "slug": "john-f-kennedy-middle-school-woburn-ma",
-   "name": "John F Kennedy Middle School",
-   "nces": "251320002186",
-   "state": "MA",
-   "city": "Woburn",
-   "district": "Woburn",
-   "leaid": "2513200",
-   "zip": "01801",
-   "phone": "(781)937-8230",
-   "enrollment": 521,
-   "level": "middle"
-  },
-  {
-   "slug": "john-f-kennedy-middle-springfield-ma",
-   "name": "John F Kennedy Middle",
-   "nces": "251113002601",
+   "slug": "john-duggan-acad",
+   "name": "John J Duggan Academy",
+   "nces": "251113002599",
    "state": "MA",
    "city": "Springfield",
    "district": "Springfield",
    "leaid": "2511130",
-   "zip": "01151",
-   "phone": "(413)787-7510",
-   "enrollment": 366,
-   "level": "middle"
+   "zip": "01109",
+   "phone": "(413)787-7410",
+   "enrollment": 823,
+   "level": "high"
   },
   {
-   "slug": "john-f-kennedy-middle-waltham-ma",
-   "name": "John F Kennedy Middle",
-   "nces": "251200001971",
-   "state": "MA",
-   "city": "Waltham",
-   "district": "Waltham",
-   "leaid": "2512000",
-   "zip": "02452",
-   "phone": "(781)314-5563",
-   "enrollment": 635,
-   "level": "middle"
-  },
-  {
-   "slug": "john-f-parker-middle",
+   "slug": "john-f-parker-ms",
    "name": "John F Parker Middle",
    "nces": "251152002416",
    "state": "MA",
@@ -3878,7 +3852,7 @@
    "level": "middle"
   },
   {
-   "slug": "john-glenn-middle-ma",
+   "slug": "john-glenn-ms-ma",
    "name": "John Glenn Middle",
    "nces": "250240000130",
    "state": "MA",
@@ -3904,59 +3878,59 @@
    "level": "middle"
   },
   {
-   "slug": "john-j-duggan-academy",
-   "name": "John J Duggan Academy",
-   "nces": "251113002599",
+   "slug": "john-kenn-floren-ma",
+   "name": "John F Kennedy Middle School",
+   "nces": "250885001430",
+   "state": "MA",
+   "city": "Florence",
+   "district": "Northampton",
+   "leaid": "2508850",
+   "zip": "01062",
+   "phone": "(413)587-1489",
+   "enrollment": 577,
+   "level": "middle"
+  },
+  {
+   "slug": "john-kenn-spring-ma",
+   "name": "John F Kennedy Middle",
+   "nces": "251113002601",
    "state": "MA",
    "city": "Springfield",
    "district": "Springfield",
    "leaid": "2511130",
-   "zip": "01109",
-   "phone": "(413)787-7410",
-   "enrollment": 823,
-   "level": "high"
-  },
-  {
-   "slug": "john-j-mcglynn-middle-school",
-   "name": "John J. McGlynn Middle School",
-   "nces": "250756002063",
-   "state": "MA",
-   "city": "Medford",
-   "district": "Medford",
-   "leaid": "2507560",
-   "zip": "02155",
-   "phone": "(781)393-2333",
-   "enrollment": 464,
+   "zip": "01151",
+   "phone": "(413)787-7510",
+   "enrollment": 366,
    "level": "middle"
   },
   {
-   "slug": "john-t-nichols-middle",
-   "name": "John T. Nichols Middle",
-   "nces": "250777001378",
+   "slug": "john-kenn-waltha-ma",
+   "name": "John F Kennedy Middle",
+   "nces": "251200001971",
    "state": "MA",
-   "city": "Middleborough",
-   "district": "Middleborough",
-   "leaid": "2507770",
-   "zip": "02346",
-   "phone": "(508)946-2020",
-   "enrollment": 688,
+   "city": "Waltham",
+   "district": "Waltham",
+   "leaid": "2512000",
+   "zip": "02452",
+   "phone": "(781)314-5563",
+   "enrollment": 635,
    "level": "middle"
   },
   {
-   "slug": "john-t-reid-middle",
-   "name": "John T Reid Middle",
-   "nces": "250963001525",
+   "slug": "john-kenn-woburn-ma",
+   "name": "John F Kennedy Middle School",
+   "nces": "251320002186",
    "state": "MA",
-   "city": "Pittsfield",
-   "district": "Pittsfield",
-   "leaid": "2509630",
-   "zip": "01201",
-   "phone": "(413)448-9620",
-   "enrollment": 407,
+   "city": "Woburn",
+   "district": "Woburn",
+   "leaid": "2513200",
+   "zip": "01801",
+   "phone": "(781)937-8230",
+   "enrollment": 521,
    "level": "middle"
   },
   {
-   "slug": "john-w-mcdevitt-middle-school",
+   "slug": "john-mcdevitt-ms",
    "name": "John W. McDevitt Middle School",
    "nces": "251200001977",
    "state": "MA",
@@ -3969,7 +3943,46 @@
    "level": "middle"
   },
   {
-   "slug": "john-w-rogers-middle",
+   "slug": "john-mcglynn-ms",
+   "name": "John J. McGlynn Middle School",
+   "nces": "250756002063",
+   "state": "MA",
+   "city": "Medford",
+   "district": "Medford",
+   "leaid": "2507560",
+   "zip": "02155",
+   "phone": "(781)393-2333",
+   "enrollment": 464,
+   "level": "middle"
+  },
+  {
+   "slug": "john-nichols-ms",
+   "name": "John T. Nichols Middle",
+   "nces": "250777001378",
+   "state": "MA",
+   "city": "Middleborough",
+   "district": "Middleborough",
+   "leaid": "2507770",
+   "zip": "02346",
+   "phone": "(508)946-2020",
+   "enrollment": 688,
+   "level": "middle"
+  },
+  {
+   "slug": "john-t-reid-ms",
+   "name": "John T Reid Middle",
+   "nces": "250963001525",
+   "state": "MA",
+   "city": "Pittsfield",
+   "district": "Pittsfield",
+   "leaid": "2509630",
+   "zip": "01201",
+   "phone": "(413)448-9620",
+   "enrollment": 407,
+   "level": "middle"
+  },
+  {
+   "slug": "john-w-rogers-ms",
    "name": "John W Rogers Middle",
    "nces": "251017001642",
    "state": "MA",
@@ -3982,7 +3995,7 @@
    "level": "middle"
   },
   {
-   "slug": "john-w-wynn-middle",
+   "slug": "john-w-wynn-ms",
    "name": "John W. Wynn Middle",
    "nces": "251158000366",
    "state": "MA",
@@ -3995,7 +4008,7 @@
    "level": "middle"
   },
   {
-   "slug": "jonas-clarke-middle",
+   "slug": "jonas-clarke-ms",
    "name": "Jonas Clarke Middle",
    "nces": "250684002551",
    "state": "MA",
@@ -4008,7 +4021,7 @@
    "level": "middle"
   },
   {
-   "slug": "joseph-a-browne-school",
+   "slug": "joseph-a-browne",
    "name": "Joseph A. Browne School",
    "nces": "250354001776",
    "state": "MA",
@@ -4034,7 +4047,7 @@
    "level": "high"
   },
   {
-   "slug": "joseph-case-jr-high",
+   "slug": "joseph-case-jr-hs",
    "name": "Joseph Case Jr High",
    "nces": "251146001894",
    "state": "MA",
@@ -4060,20 +4073,7 @@
    "level": "middle"
   },
   {
-   "slug": "joseph-metcalf-school",
-   "name": "Joseph Metcalf School",
-   "nces": "250627001178",
-   "state": "MA",
-   "city": "Holyoke",
-   "district": "Holyoke",
-   "leaid": "2506270",
-   "zip": "01040",
-   "phone": "(413)534-2104",
-   "enrollment": 213,
-   "level": "middle"
-  },
-  {
-   "slug": "joseph-p-keefe-technical-high-school",
+   "slug": "joseph-keefe-tec-ma",
    "name": "Joseph P Keefe Technical High School",
    "nces": "251106002291",
    "state": "MA",
@@ -4086,7 +4086,20 @@
    "level": "high"
   },
   {
-   "slug": "justus-c-richardson-middle-school",
+   "slug": "joseph-metcalf",
+   "name": "Joseph Metcalf School",
+   "nces": "250627001178",
+   "state": "MA",
+   "city": "Holyoke",
+   "district": "Holyoke",
+   "leaid": "2506270",
+   "zip": "01040",
+   "phone": "(413)534-2104",
+   "enrollment": 213,
+   "level": "middle"
+  },
+  {
+   "slug": "justus-richardso-ma",
    "name": "Justus C. Richardson Middle School",
    "nces": "250432001625",
    "state": "MA",
@@ -4099,7 +4112,7 @@
    "level": "middle"
   },
   {
-   "slug": "kathryn-p-stoklosa-middle-school",
+   "slug": "kathryn-stoklosa-ms",
    "name": "Kathryn P. Stoklosa Middle School",
    "nces": "250702001955",
    "state": "MA",
@@ -4112,7 +4125,7 @@
    "level": "middle"
   },
   {
-   "slug": "keith-middle-school",
+   "slug": "keith-ms",
    "name": "Keith Middle School",
    "nces": "250843001334",
    "state": "MA",
@@ -4125,7 +4138,7 @@
    "level": "middle"
   },
   {
-   "slug": "keough-memorial-academy",
+   "slug": "keough-mem-acad",
    "name": "Keough Memorial Academy",
    "nces": "250246002543",
    "state": "MA",
@@ -4164,7 +4177,7 @@
    "level": "middle"
   },
   {
-   "slug": "king-philip-middle-school-ma",
+   "slug": "king-philip-ms-ma",
    "name": "King Philip Middle School",
    "nces": "250651000941",
    "state": "MA",
@@ -4177,7 +4190,7 @@
    "level": "middle"
   },
   {
-   "slug": "king-philip-regional-high",
+   "slug": "king-philip-reg-hs",
    "name": "King Philip Regional High",
    "nces": "250651000940",
    "state": "MA",
@@ -4190,7 +4203,7 @@
    "level": "high"
   },
   {
-   "slug": "knox-trail-middle-school",
+   "slug": "knox-trail-ms",
    "name": "Knox Trail Middle School",
    "nces": "250000200639",
    "state": "MA",
@@ -4203,7 +4216,7 @@
    "level": "middle"
   },
   {
-   "slug": "laura-lee-therapeutic-day-school",
+   "slug": "laura-lee-therap-ma",
    "name": "Laura Lee Therapeutic Day School",
    "nces": "250702002726",
    "state": "MA",
@@ -4229,7 +4242,7 @@
    "level": "middle"
   },
   {
-   "slug": "lawrence-high-school-ma",
+   "slug": "lawrence-hs-ma",
    "name": "Lawrence High School",
    "nces": "250666002856",
    "state": "MA",
@@ -4242,7 +4255,7 @@
    "level": "high"
   },
   {
-   "slug": "leblanc-therapeutic-day-school",
+   "slug": "leblanc-therapeu-ma",
    "name": "Leblanc Therapeutic Day School",
    "nces": "250702002732",
    "state": "MA",
@@ -4255,7 +4268,7 @@
    "level": "high"
   },
   {
-   "slug": "lee-middle-high-school",
+   "slug": "lee-mhs",
    "name": "Lee Middle/High School",
    "nces": "250669000970",
    "state": "MA",
@@ -4294,7 +4307,7 @@
    "level": "middle"
   },
   {
-   "slug": "lenox-memorial-high",
+   "slug": "lenox-mem-hs",
    "name": "Lenox Memorial High",
    "nces": "250675000978",
    "state": "MA",
@@ -4307,7 +4320,7 @@
    "level": "high"
   },
   {
-   "slug": "leominster-academy",
+   "slug": "leominster-acad",
    "name": "Leominster Academy",
    "nces": "250678002954",
    "state": "MA",
@@ -4320,7 +4333,7 @@
    "level": "high"
   },
   {
-   "slug": "leominster-center-for-excellence",
+   "slug": "leominster-ctr-e-ma",
    "name": "Leominster Center for Excellence",
    "nces": "250678002779",
    "state": "MA",
@@ -4333,7 +4346,7 @@
    "level": "high"
   },
   {
-   "slug": "leominster-high-school",
+   "slug": "leominster-hs",
    "name": "Leominster High School",
    "nces": "250678000987",
    "state": "MA",
@@ -4346,7 +4359,7 @@
    "level": "high"
   },
   {
-   "slug": "leonard-middle-school-ma",
+   "slug": "leonard-ms-ma",
    "name": "Leonard Middle School",
    "nces": "250666002766",
    "state": "MA",
@@ -4372,7 +4385,7 @@
    "level": "high"
   },
   {
-   "slug": "libertas-academy-charter-school",
+   "slug": "libertas-acad-ch",
    "name": "Libertas Academy Charter School",
    "nces": "250058602878",
    "state": "MA",
@@ -4385,7 +4398,7 @@
    "level": "high"
   },
   {
-   "slug": "liberty-preparatory-academy",
+   "slug": "liberty-prep-acad",
    "name": "Liberty Preparatory Academy",
    "nces": "251113002734",
    "state": "MA",
@@ -4398,7 +4411,7 @@
    "level": "high"
   },
   {
-   "slug": "lincoln-sudbury-regional-high",
+   "slug": "lincoln-sudbury-ma",
    "name": "Lincoln-Sudbury Regional High",
    "nces": "250693001011",
    "state": "MA",
@@ -4411,7 +4424,7 @@
    "level": "high"
   },
   {
-   "slug": "littleton-high-school-ma",
+   "slug": "littleton-hs-ma",
    "name": "Littleton High School",
    "nces": "250696001012",
    "state": "MA",
@@ -4424,7 +4437,7 @@
    "level": "high"
   },
   {
-   "slug": "littleton-middle-school",
+   "slug": "littleton-ms",
    "name": "Littleton Middle School",
    "nces": "250696001628",
    "state": "MA",
@@ -4476,7 +4489,7 @@
    "level": "high"
   },
   {
-   "slug": "lowell-middlesex-academy-charter-school",
+   "slug": "lowell-middlesex-ma",
    "name": "Lowell Middlesex Academy Charter School",
    "nces": "250003300555",
    "state": "MA",
@@ -4489,7 +4502,7 @@
    "level": "high"
   },
   {
-   "slug": "lt-clayre-sullivan-elementary",
+   "slug": "lt-clayre-sulliv-ma",
    "name": "Lt Clayre Sullivan Elementary",
    "nces": "250627000907",
    "state": "MA",
@@ -4502,7 +4515,7 @@
    "level": "middle"
   },
   {
-   "slug": "ludlow-senior-high",
+   "slug": "ludlow-shs",
    "name": "Ludlow Senior High",
    "nces": "250705001056",
    "state": "MA",
@@ -4528,7 +4541,7 @@
    "level": "high"
   },
   {
-   "slug": "lunenburg-middle-school",
+   "slug": "lunenburg-ms",
    "name": "Lunenburg Middle School",
    "nces": "250708002870",
    "state": "MA",
@@ -4541,7 +4554,7 @@
    "level": "middle"
   },
   {
-   "slug": "luther-burbank-middle-school",
+   "slug": "luther-burbank-m-ma",
    "name": "Luther Burbank Middle School",
    "nces": "250831000947",
    "state": "MA",
@@ -4554,7 +4567,7 @@
    "level": "middle"
   },
   {
-   "slug": "lynn-english-high",
+   "slug": "lynn-english-hs",
    "name": "Lynn English High",
    "nces": "250711001080",
    "state": "MA",
@@ -4580,7 +4593,7 @@
    "level": "high"
   },
   {
-   "slug": "lynnfield-middle-school",
+   "slug": "lynnfield-ms",
    "name": "Lynnfield Middle School",
    "nces": "250714001091",
    "state": "MA",
@@ -4606,7 +4619,7 @@
    "level": "high"
   },
   {
-   "slug": "ma-academy-for-math-and-science-school",
+   "slug": "ma-acad-math-sci",
    "name": "Ma Academy for Math and Science School",
    "nces": "250003600576",
    "state": "MA",
@@ -4619,7 +4632,7 @@
    "level": "high"
   },
   {
-   "slug": "madeleine-dugger-andrews",
+   "slug": "madeleine-dugger-ma",
    "name": "Madeleine Dugger Andrews",
    "nces": "250756001638",
    "state": "MA",
@@ -4632,7 +4645,7 @@
    "level": "middle"
   },
   {
-   "slug": "madison-park-technical-vocational-high-school",
+   "slug": "madison-park-tec-ma",
    "name": "Madison Park Technical Vocational High School",
    "nces": "250279000282",
    "state": "MA",
@@ -4658,20 +4671,7 @@
    "level": "high"
   },
   {
-   "slug": "manchester-essex-regional-high-school",
-   "name": "Manchester Essex Regional High School",
-   "nces": "250006701109",
-   "state": "MA",
-   "city": "Manchester",
-   "district": "Manchester Essex Regional",
-   "leaid": "2500067",
-   "zip": "01944",
-   "phone": "(978)526-4412",
-   "enrollment": 392,
-   "level": "high"
-  },
-  {
-   "slug": "manchester-essex-regional-middle-school",
+   "slug": "mancheste-manche-ma",
    "name": "Manchester Essex Regional Middle School",
    "nces": "250006702653",
    "state": "MA",
@@ -4682,6 +4682,19 @@
    "phone": "(978)526-2022",
    "enrollment": 279,
    "level": "middle"
+  },
+  {
+   "slug": "manchester-essex-ma",
+   "name": "Manchester Essex Regional High School",
+   "nces": "250006701109",
+   "state": "MA",
+   "city": "Manchester",
+   "district": "Manchester Essex Regional",
+   "leaid": "2500067",
+   "zip": "01944",
+   "phone": "(978)526-4412",
+   "enrollment": 392,
+   "level": "high"
   },
   {
    "slug": "mansfield-high-ma",
@@ -4697,7 +4710,7 @@
    "level": "high"
   },
   {
-   "slug": "map-academy-charter-school",
+   "slug": "map-acad-ch",
    "name": "Map Academy Charter School",
    "nces": "250058902885",
    "state": "MA",
@@ -4710,7 +4723,7 @@
    "level": "high"
   },
   {
-   "slug": "marblehead-community-charter-public-school",
+   "slug": "marblehead-comm-ch",
    "name": "Marblehead Community Charter Public School",
    "nces": "250003400567",
    "state": "MA",
@@ -4736,7 +4749,7 @@
    "level": "high"
   },
   {
-   "slug": "marblehead-veterans-middle-school",
+   "slug": "marblehead-veter-ma",
    "name": "Marblehead Veterans Middle School",
    "nces": "250726001789",
    "state": "MA",
@@ -4749,7 +4762,7 @@
    "level": "middle"
   },
   {
-   "slug": "margarita-muniz-academy",
+   "slug": "margarita-muniz-ma",
    "name": "Margarita Muniz Academy",
    "nces": "250279002753",
    "state": "MA",
@@ -4762,7 +4775,7 @@
    "level": "high"
   },
   {
-   "slug": "maria-weston-chapman-middle-school",
+   "slug": "maria-weston-cha-ma",
    "name": "Maria Weston Chapman Middle School",
    "nces": "251284002948",
    "state": "MA",
@@ -4788,7 +4801,7 @@
    "level": "high"
   },
   {
-   "slug": "marshall-middle-school-ma",
+   "slug": "marshall-ms-ma",
    "name": "Marshall Middle School",
    "nces": "250267000183",
    "state": "MA",
@@ -4801,7 +4814,7 @@
    "level": "middle"
   },
   {
-   "slug": "marshall-simonds-middle",
+   "slug": "marshall-simonds-ms",
    "name": "Marshall Simonds Middle",
    "nces": "250324000429",
    "state": "MA",
@@ -4827,7 +4840,7 @@
    "level": "high"
   },
   {
-   "slug": "martha-s-vineyard-regional-high",
+   "slug": "martha-vineyard-ma",
    "name": "Martha's Vineyard Regional High",
    "nces": "250738001145",
    "state": "MA",
@@ -4840,7 +4853,7 @@
    "level": "high"
   },
   {
-   "slug": "masconomet-regional-high-school",
+   "slug": "masconomet-reg-hs",
    "name": "Masconomet Regional High School",
    "nces": "250741001146",
    "state": "MA",
@@ -4853,7 +4866,7 @@
    "level": "high"
   },
   {
-   "slug": "masconomet-regional-middle-school",
+   "slug": "masconomet-reg-ms",
    "name": "Masconomet Regional Middle School",
    "nces": "250741001097",
    "state": "MA",
@@ -4866,7 +4879,7 @@
    "level": "middle"
   },
   {
-   "slug": "mashpee-middle-high-school",
+   "slug": "mashpee-mhs",
    "name": "Mashpee Middle-High School",
    "nces": "250744000886",
    "state": "MA",
@@ -4879,7 +4892,7 @@
    "level": "high"
   },
   {
-   "slug": "matthew-j-kuss-middle",
+   "slug": "matthew-kuss-ms",
    "name": "Matthew J Kuss Middle",
    "nces": "250483000671",
    "state": "MA",
@@ -4918,7 +4931,7 @@
    "level": "middle"
   },
   {
-   "slug": "mccarthy-middle-school",
+   "slug": "mccarthy-ms",
    "name": "McCarthy Middle School",
    "nces": "250351000478",
    "state": "MA",
@@ -4931,7 +4944,7 @@
    "level": "middle"
   },
   {
-   "slug": "medfield-senior-high",
+   "slug": "medfield-shs",
    "name": "Medfield Senior High",
    "nces": "250753001157",
    "state": "MA",
@@ -5009,7 +5022,7 @@
    "level": "middle"
   },
   {
-   "slug": "memorial-middle-school-ma",
+   "slug": "memorial-ms-ma",
    "name": "Memorial Middle School",
    "nces": "250489001523",
    "state": "MA",
@@ -5035,7 +5048,7 @@
    "level": "high"
   },
   {
-   "slug": "michael-e-smith-middle-school",
+   "slug": "michael-smith-ms",
    "name": "Michael E. Smith Middle School",
    "nces": "251092001752",
    "state": "MA",
@@ -5048,7 +5061,7 @@
    "level": "middle"
   },
   {
-   "slug": "middleborough-high",
+   "slug": "middleborough-hs",
    "name": "Middleborough High",
    "nces": "250777001227",
    "state": "MA",
@@ -5061,7 +5074,7 @@
    "level": "high"
   },
   {
-   "slug": "miles-river-middle",
+   "slug": "miles-river-ms",
    "name": "Miles River Middle",
    "nces": "250567001276",
    "state": "MA",
@@ -5100,7 +5113,7 @@
    "level": "middle"
   },
   {
-   "slug": "millbury-junior-senior-high",
+   "slug": "millbury-jr-shs",
    "name": "Millbury Junior/Senior High",
    "nces": "250789001249",
    "state": "MA",
@@ -5113,7 +5126,7 @@
    "level": "high"
   },
   {
-   "slug": "millis-high-school",
+   "slug": "millis-hs",
    "name": "Millis High School",
    "nces": "250792001255",
    "state": "MA",
@@ -5152,7 +5165,7 @@
    "level": "high"
   },
   {
-   "slug": "minnechaug-regional-high",
+   "slug": "minnechaug-reg-hs",
    "name": "Minnechaug Regional High",
    "nces": "250573000824",
    "state": "MA",
@@ -5165,7 +5178,7 @@
    "level": "high"
   },
   {
-   "slug": "minuteman-regional-high",
+   "slug": "minuteman-reg-hs",
    "name": "Minuteman Regional High",
    "nces": "250798501264",
    "state": "MA",
@@ -5178,7 +5191,7 @@
    "level": "high"
   },
   {
-   "slug": "miscoe-hill-school",
+   "slug": "miscoe-hill",
    "name": "Miscoe Hill School",
    "nces": "250768001279",
    "state": "MA",
@@ -5191,7 +5204,7 @@
    "level": "middle"
   },
   {
-   "slug": "mohawk-trail-regional-school",
+   "slug": "mohawk-trail-reg",
    "name": "Mohawk Trail Regional School",
    "nces": "250799001265",
    "state": "MA",
@@ -5204,7 +5217,7 @@
    "level": "high"
   },
   {
-   "slug": "monomoy-regional-high-school",
+   "slug": "monomoy-reg-hs",
    "name": "Monomoy Regional High School",
    "nces": "250054402836",
    "state": "MA",
@@ -5217,7 +5230,7 @@
    "level": "high"
   },
   {
-   "slug": "monomoy-regional-middle-school",
+   "slug": "monomoy-reg-ms",
    "name": "Monomoy Regional Middle School",
    "nces": "250054402832",
    "state": "MA",
@@ -5230,7 +5243,7 @@
    "level": "middle"
   },
   {
-   "slug": "monson-high-school",
+   "slug": "monson-hs",
    "name": "Monson High School",
    "nces": "250804001269",
    "state": "MA",
@@ -5243,7 +5256,7 @@
    "level": "high"
   },
   {
-   "slug": "montachusett-regional-vocational-technical",
+   "slug": "montachusett-reg-ma",
    "name": "Montachusett Regional Vocational Technical",
    "nces": "250805002279",
    "state": "MA",
@@ -5256,7 +5269,7 @@
    "level": "high"
   },
   {
-   "slug": "monument-mt-regional-high",
+   "slug": "monument-mt-reg-hs",
    "name": "Monument Mt Regional High",
    "nces": "250253000154",
    "state": "MA",
@@ -5269,7 +5282,7 @@
    "level": "high"
   },
   {
-   "slug": "morse-pond-school",
+   "slug": "morse-pond",
    "name": "Morse Pond School",
    "nces": "250486000688",
    "state": "MA",
@@ -5308,7 +5321,7 @@
    "level": "middle"
   },
   {
-   "slug": "mt-everett-regional",
+   "slug": "mt-everett-reg",
    "name": "Mt Everett Regional",
    "nces": "251104001774",
    "state": "MA",
@@ -5321,7 +5334,7 @@
    "level": "high"
   },
   {
-   "slug": "mt-greylock-regional-high",
+   "slug": "mt-greylock-reg-hs",
    "name": "Mt Greylock Regional High",
    "nces": "250816001273",
    "state": "MA",
@@ -5334,7 +5347,7 @@
    "level": "high"
   },
   {
-   "slug": "murdock-high-school",
+   "slug": "murdock-hs",
    "name": "Murdock High School",
    "nces": "251308002786",
    "state": "MA",
@@ -5347,7 +5360,7 @@
    "level": "high"
   },
   {
-   "slug": "murdock-middle-school-ma",
+   "slug": "murdock-ms-ma",
    "name": "Murdock Middle School",
    "nces": "251308002796",
    "state": "MA",
@@ -5358,6 +5371,58 @@
    "phone": "(978)297-1256",
    "enrollment": 281,
    "level": "middle"
+  },
+  {
+   "slug": "n-attleboro-hs",
+   "name": "North Attleboro High",
+   "nces": "250873001405",
+   "state": "MA",
+   "city": "North Attleborough",
+   "district": "North Attleborough",
+   "leaid": "2508730",
+   "zip": "02760",
+   "phone": "(508)643-2115",
+   "enrollment": 1018,
+   "level": "high"
+  },
+  {
+   "slug": "n-attleborough-ms",
+   "name": "North Attleborough Middle",
+   "nces": "250873001207",
+   "state": "MA",
+   "city": "North Attleborough",
+   "district": "North Attleborough",
+   "leaid": "2508730",
+   "zip": "02760",
+   "phone": "(508)643-2130",
+   "enrollment": 965,
+   "level": "middle"
+  },
+  {
+   "slug": "n-brookfield-hs",
+   "name": "North Brookfield High",
+   "nces": "250876001411",
+   "state": "MA",
+   "city": "North Brookfield",
+   "district": "North Brookfield",
+   "leaid": "2508760",
+   "zip": "01535",
+   "phone": "(508)867-7131",
+   "enrollment": 157,
+   "level": "high"
+  },
+  {
+   "slug": "n-middlesex-reg",
+   "name": "North Middlesex Regional",
+   "nces": "250879001415",
+   "state": "MA",
+   "city": "Townsend",
+   "district": "North Middlesex",
+   "leaid": "2508790",
+   "zip": "01469",
+   "phone": "(978)597-8721",
+   "enrollment": 711,
+   "level": "high"
   },
   {
    "slug": "nantucket-high",
@@ -5373,7 +5438,7 @@
    "level": "high"
   },
   {
-   "slug": "narragansett-middle",
+   "slug": "narragansett-ms",
    "name": "Narragansett Middle",
    "nces": "250828001467",
    "state": "MA",
@@ -5386,7 +5451,7 @@
    "level": "middle"
   },
   {
-   "slug": "narragansett-regional-high",
+   "slug": "narragansett-reg-hs",
    "name": "Narragansett Regional High",
    "nces": "250828001285",
    "state": "MA",
@@ -5412,7 +5477,7 @@
    "level": "high"
   },
   {
-   "slug": "nashoba-valley-technical-high-school",
+   "slug": "nashoba-valley-t-ma",
    "name": "Nashoba Valley Technical High School",
    "nces": "250832001290",
    "state": "MA",
@@ -5438,7 +5503,7 @@
    "level": "high"
   },
   {
-   "slug": "nauset-regional-high",
+   "slug": "nauset-reg-hs",
    "name": "Nauset Regional High",
    "nces": "250456000610",
    "state": "MA",
@@ -5451,7 +5516,7 @@
    "level": "high"
   },
   {
-   "slug": "nauset-regional-middle",
+   "slug": "nauset-reg-ms",
    "name": "Nauset Regional Middle",
    "nces": "250456000609",
    "state": "MA",
@@ -5462,6 +5527,19 @@
    "phone": "(508)255-0016",
    "enrollment": 455,
    "level": "middle"
+  },
+  {
+   "slug": "ne-metro-reg-voc",
+   "name": "Northeast Metro Regional Vocational",
+   "nces": "250896002283",
+   "state": "MA",
+   "city": "Wakefield",
+   "district": "Northeast Metropolitan Regional Vocational Technical",
+   "leaid": "2508960",
+   "zip": "01880",
+   "phone": "(781)246-0810",
+   "enrollment": 1381,
+   "level": "high"
   },
   {
    "slug": "needham-high",
@@ -5477,7 +5555,7 @@
    "level": "high"
   },
   {
-   "slug": "nessacus-regional-middle-school",
+   "slug": "nessacus-reg-ms",
    "name": "Nessacus Regional Middle School",
    "nces": "250339000466",
    "state": "MA",
@@ -5503,7 +5581,7 @@
    "level": "high"
   },
   {
-   "slug": "new-heights-charter-school-of-brockton",
+   "slug": "new-heights-ch-b-ma",
    "name": "New Heights Charter School of Brockton",
    "nces": "250055902869",
    "state": "MA",
@@ -5516,7 +5594,7 @@
    "level": "high"
   },
   {
-   "slug": "new-liberty-innovation-school",
+   "slug": "new-liberty-inno-ma",
    "name": "New Liberty Innovation School",
    "nces": "251038002864",
    "state": "MA",
@@ -5529,7 +5607,7 @@
    "level": "high"
   },
   {
-   "slug": "new-mission-high-school",
+   "slug": "new-mission-hs",
    "name": "New Mission High School",
    "nces": "250279000704",
    "state": "MA",
@@ -5555,7 +5633,7 @@
    "level": "high"
   },
   {
-   "slug": "newton-north-high",
+   "slug": "newton-north-hs",
    "name": "Newton North High",
    "nces": "250861001374",
    "state": "MA",
@@ -5568,7 +5646,7 @@
    "level": "high"
   },
   {
-   "slug": "newton-south-high",
+   "slug": "newton-south-hs",
    "name": "Newton South High",
    "nces": "250861001375",
    "state": "MA",
@@ -5581,7 +5659,7 @@
    "level": "high"
   },
   {
-   "slug": "next-wave-junior-high",
+   "slug": "next-wave-jhs",
    "name": "Next Wave Junior High",
    "nces": "251089002498",
    "state": "MA",
@@ -5594,7 +5672,7 @@
    "level": "middle"
   },
   {
-   "slug": "nipmuc-regional-high",
+   "slug": "nipmuc-reg-hs",
    "name": "Nipmuc Regional High",
    "nces": "250768001202",
    "state": "MA",
@@ -5607,7 +5685,7 @@
    "level": "high"
   },
   {
-   "slug": "nissitissit-middle-school",
+   "slug": "nissitissit-ms",
    "name": "Nissitissit Middle School",
    "nces": "250879001762",
    "state": "MA",
@@ -5620,7 +5698,7 @@
    "level": "middle"
   },
   {
-   "slug": "norfolk-county-agricultural",
+   "slug": "norfolk-co-ag",
    "name": "Norfolk County Agricultural",
    "nces": "250865001386",
    "state": "MA",
@@ -5633,7 +5711,7 @@
    "level": "high"
   },
   {
-   "slug": "normandin-middle-school",
+   "slug": "normandin-ms",
    "name": "Normandin Middle School",
    "nces": "250843001337",
    "state": "MA",
@@ -5646,7 +5724,7 @@
    "level": "middle"
   },
   {
-   "slug": "north-andover-high",
+   "slug": "north-andover-hs",
    "name": "North Andover High",
    "nces": "250870001397",
    "state": "MA",
@@ -5659,7 +5737,7 @@
    "level": "high"
   },
   {
-   "slug": "north-andover-middle",
+   "slug": "north-andover-ms",
    "name": "North Andover Middle",
    "nces": "250870001398",
    "state": "MA",
@@ -5670,45 +5748,6 @@
    "phone": "(978)794-1870",
    "enrollment": 1023,
    "level": "middle"
-  },
-  {
-   "slug": "north-attleboro-high",
-   "name": "North Attleboro High",
-   "nces": "250873001405",
-   "state": "MA",
-   "city": "North Attleborough",
-   "district": "North Attleborough",
-   "leaid": "2508730",
-   "zip": "02760",
-   "phone": "(508)643-2115",
-   "enrollment": 1018,
-   "level": "high"
-  },
-  {
-   "slug": "north-attleborough-middle",
-   "name": "North Attleborough Middle",
-   "nces": "250873001207",
-   "state": "MA",
-   "city": "North Attleborough",
-   "district": "North Attleborough",
-   "leaid": "2508730",
-   "zip": "02760",
-   "phone": "(508)643-2130",
-   "enrollment": 965,
-   "level": "middle"
-  },
-  {
-   "slug": "north-brookfield-high",
-   "name": "North Brookfield High",
-   "nces": "250876001411",
-   "state": "MA",
-   "city": "North Brookfield",
-   "district": "North Brookfield",
-   "leaid": "2508760",
-   "zip": "01535",
-   "phone": "(508)867-7131",
-   "enrollment": 157,
-   "level": "high"
   },
   {
    "slug": "north-high-ma",
@@ -5724,7 +5763,7 @@
    "level": "high"
   },
   {
-   "slug": "north-middle-school-ma",
+   "slug": "north-ms-ma",
    "name": "North Middle School",
    "nces": "250309000404",
    "state": "MA",
@@ -5737,20 +5776,7 @@
    "level": "middle"
   },
   {
-   "slug": "north-middlesex-regional",
-   "name": "North Middlesex Regional",
-   "nces": "250879001415",
-   "state": "MA",
-   "city": "Townsend",
-   "district": "North Middlesex",
-   "leaid": "2508790",
-   "zip": "01469",
-   "phone": "(978)597-8721",
-   "enrollment": 711,
-   "level": "high"
-  },
-  {
-   "slug": "north-quincy-high",
+   "slug": "north-quincy-hs",
    "name": "North Quincy High",
    "nces": "250987001577",
    "state": "MA",
@@ -5763,7 +5789,7 @@
    "level": "high"
   },
   {
-   "slug": "north-reading-high",
+   "slug": "north-reading-hs",
    "name": "North Reading High",
    "nces": "250882001422",
    "state": "MA",
@@ -5776,7 +5802,7 @@
    "level": "high"
   },
   {
-   "slug": "north-reading-middle",
+   "slug": "north-reading-ms",
    "name": "North Reading Middle",
    "nces": "250882002592",
    "state": "MA",
@@ -5815,7 +5841,7 @@
    "level": "high"
   },
   {
-   "slug": "northbridge-middle",
+   "slug": "northbridge-ms",
    "name": "Northbridge Middle",
    "nces": "250894002591",
    "state": "MA",
@@ -5826,19 +5852,6 @@
    "phone": "(508)234-8718",
    "enrollment": 394,
    "level": "middle"
-  },
-  {
-   "slug": "northeast-metro-regional-vocational",
-   "name": "Northeast Metro Regional Vocational",
-   "nces": "250896002283",
-   "state": "MA",
-   "city": "Wakefield",
-   "district": "Northeast Metropolitan Regional Vocational Technical",
-   "leaid": "2508960",
-   "zip": "01880",
-   "phone": "(781)246-0810",
-   "enrollment": 1381,
-   "level": "high"
   },
   {
    "slug": "norton-high-ma",
@@ -5880,7 +5893,7 @@
    "level": "high"
   },
   {
-   "slug": "norwell-middle-school-ma",
+   "slug": "norwell-ms-ma",
    "name": "Norwell Middle School",
    "nces": "250903001456",
    "state": "MA",
@@ -5906,7 +5919,7 @@
    "level": "high"
   },
   {
-   "slug": "o-bryant-school-of-math-and-science",
+   "slug": "o-bryant-math-sci",
    "name": "O'Bryant School of Math & Science",
    "nces": "250279000205",
    "state": "MA",
@@ -5919,7 +5932,7 @@
    "level": "high"
   },
   {
-   "slug": "o-donnell-middle-school",
+   "slug": "o-donnell-ms",
    "name": "O'Donnell Middle School",
    "nces": "251125001865",
    "state": "MA",
@@ -5945,7 +5958,7 @@
    "level": "middle"
   },
   {
-   "slug": "oak-middle-school",
+   "slug": "oak-ms",
    "name": "Oak Middle School",
    "nces": "251077001825",
    "state": "MA",
@@ -5958,7 +5971,7 @@
    "level": "middle"
   },
   {
-   "slug": "oakmont-regional-high-school",
+   "slug": "oakmont-reg-hs",
    "name": "Oakmont Regional High School",
    "nces": "250204000069",
    "state": "MA",
@@ -5971,7 +5984,7 @@
    "level": "high"
   },
   {
-   "slug": "ohrenberger-school",
+   "slug": "ohrenberger",
    "name": "Ohrenberger School",
    "nces": "250279000339",
    "state": "MA",
@@ -5984,7 +5997,7 @@
    "level": "middle"
   },
   {
-   "slug": "old-colony-regional-vocational-technical",
+   "slug": "old-colony-reg-v-ma",
    "name": "Old Colony Regional Vocational Technical",
    "nces": "250914001471",
    "state": "MA",
@@ -6010,20 +6023,7 @@
    "level": "middle"
   },
   {
-   "slug": "old-rochester-regional-high",
-   "name": "Old Rochester Regional High",
-   "nces": "250915001472",
-   "state": "MA",
-   "city": "Mattapoisett",
-   "district": "Old Rochester",
-   "leaid": "2509150",
-   "zip": "02739",
-   "phone": "(508)758-3745",
-   "enrollment": 643,
-   "level": "high"
-  },
-  {
-   "slug": "old-rochester-regional-jr-high",
+   "slug": "old-roche-mattap-ma",
    "name": "Old Rochester Regional Jr High",
    "nces": "250915001473",
    "state": "MA",
@@ -6034,6 +6034,19 @@
    "phone": "(508)758-4928",
    "enrollment": 407,
    "level": "middle"
+  },
+  {
+   "slug": "old-rochester-re-ma",
+   "name": "Old Rochester Regional High",
+   "nces": "250915001472",
+   "state": "MA",
+   "city": "Mattapoisett",
+   "district": "Old Rochester",
+   "leaid": "2509150",
+   "zip": "02739",
+   "phone": "(508)758-3745",
+   "enrollment": 643,
+   "level": "high"
   },
   {
    "slug": "oliver-ames-high",
@@ -6049,7 +6062,7 @@
    "level": "high"
   },
   {
-   "slug": "oliver-middle-school",
+   "slug": "oliver-ms-ma",
    "name": "Oliver Middle School",
    "nces": "250666002805",
    "state": "MA",
@@ -6075,7 +6088,7 @@
    "level": "middle"
   },
   {
-   "slug": "overlook-middle-school",
+   "slug": "overlook-ms",
    "name": "Overlook Middle School",
    "nces": "250204000831",
    "state": "MA",
@@ -6140,7 +6153,7 @@
    "level": "high"
   },
   {
-   "slug": "parthum-middle-school",
+   "slug": "parthum-ms",
    "name": "Parthum Middle School",
    "nces": "250666002623",
    "state": "MA",
@@ -6153,7 +6166,7 @@
    "level": "middle"
   },
   {
-   "slug": "pathfinder-vocational-technical",
+   "slug": "pathfinder-voc-tech",
    "name": "Pathfinder Vocational Technical",
    "nces": "250931002285",
    "state": "MA",
@@ -6166,7 +6179,7 @@
    "level": "high"
   },
   {
-   "slug": "paul-r-baird-middle",
+   "slug": "paul-r-baird-ms",
    "name": "Paul R Baird Middle",
    "nces": "250705001055",
    "state": "MA",
@@ -6179,7 +6192,7 @@
    "level": "middle"
   },
   {
-   "slug": "peabody-veterans-memorial-high",
+   "slug": "peabody-veterans-ma",
    "name": "Peabody Veterans Memorial High",
    "nces": "250936001504",
    "state": "MA",
@@ -6192,7 +6205,7 @@
    "level": "high"
   },
   {
-   "slug": "pembroke-community-middle-school",
+   "slug": "pembroke-comm-ms",
    "name": "Pembroke Community Middle School",
    "nces": "250942001823",
    "state": "MA",
@@ -6205,7 +6218,7 @@
    "level": "middle"
   },
   {
-   "slug": "pembroke-high-school",
+   "slug": "pembroke-hs",
    "name": "Pembroke High School",
    "nces": "250942001824",
    "state": "MA",
@@ -6218,7 +6231,7 @@
    "level": "high"
   },
   {
-   "slug": "pentucket-regional-middle",
+   "slug": "pentucket-reg-ms",
    "name": "Pentucket Regional Middle",
    "nces": "250945001512",
    "state": "MA",
@@ -6231,7 +6244,7 @@
    "level": "middle"
   },
   {
-   "slug": "pentucket-regional-sr-high",
+   "slug": "pentucket-reg-sr-hs",
    "name": "Pentucket Regional Sr High",
    "nces": "250945001513",
    "state": "MA",
@@ -6244,7 +6257,20 @@
    "level": "high"
   },
   {
-   "slug": "phoenix-academy-charter-public-high-school-chelsea",
+   "slug": "phoenix-a-spring-ma",
+   "name": "Phoenix Academy Public Charter High School Springfield",
+   "nces": "250055502821",
+   "state": "MA",
+   "city": "Springfield",
+   "district": "Phoenix Academy Public Charter High School Springfield",
+   "leaid": "2500555",
+   "zip": "01105",
+   "phone": "(413)273-1236",
+   "enrollment": 158,
+   "level": "high"
+  },
+  {
+   "slug": "phoenix-acad-ch-ma",
    "name": "Phoenix Academy Charter Public High School Chelsea",
    "nces": "250009002112",
    "state": "MA",
@@ -6257,7 +6283,7 @@
    "level": "high"
   },
   {
-   "slug": "phoenix-academy-public-charter-high-school-lawrence",
+   "slug": "phoenix-acad-pub-ma",
    "name": "Phoenix Academy Public Charter High School Lawrence",
    "nces": "250059002886",
    "state": "MA",
@@ -6267,19 +6293,6 @@
    "zip": "01840",
    "phone": "(978)722-8410",
    "enrollment": 140,
-   "level": "high"
-  },
-  {
-   "slug": "phoenix-academy-public-charter-high-school-springfield",
-   "name": "Phoenix Academy Public Charter High School Springfield",
-   "nces": "250055502821",
-   "state": "MA",
-   "city": "Springfield",
-   "district": "Phoenix Academy Public Charter High School Springfield",
-   "leaid": "2500555",
-   "zip": "01105",
-   "phone": "(413)273-1236",
-   "enrollment": 158,
    "level": "high"
   },
   {
@@ -6296,7 +6309,7 @@
    "level": "middle"
   },
   {
-   "slug": "pioneer-valley-performing-arts-charter-public-school",
+   "slug": "pioneer-valley-p-ma",
    "name": "Pioneer Valley Performing Arts Charter Public School",
    "nces": "250004400816",
    "state": "MA",
@@ -6309,7 +6322,7 @@
    "level": "high"
   },
   {
-   "slug": "pioneer-valley-regional",
+   "slug": "pioneer-valley-reg",
    "name": "Pioneer Valley Regional",
    "nces": "250960001515",
    "state": "MA",
@@ -6335,7 +6348,7 @@
    "level": "high"
   },
   {
-   "slug": "plouffe-middle-school",
+   "slug": "plouffe-ms",
    "name": "Plouffe Middle School",
    "nces": "250309002691",
    "state": "MA",
@@ -6348,7 +6361,7 @@
    "level": "middle"
   },
   {
-   "slug": "plymouth-commun-intermediate",
+   "slug": "plymouth-commun-ma",
    "name": "Plymouth Commun Intermediate",
    "nces": "250972002531",
    "state": "MA",
@@ -6361,7 +6374,7 @@
    "level": "middle"
   },
   {
-   "slug": "plymouth-north-high",
+   "slug": "plymouth-n-hs",
    "name": "Plymouth North High",
    "nces": "250972000320",
    "state": "MA",
@@ -6374,7 +6387,7 @@
    "level": "high"
   },
   {
-   "slug": "plymouth-south-high",
+   "slug": "plymouth-s-hs",
    "name": "Plymouth South High",
    "nces": "250972000325",
    "state": "MA",
@@ -6387,7 +6400,7 @@
    "level": "high"
   },
   {
-   "slug": "plymouth-south-middle",
+   "slug": "plymouth-s-ms",
    "name": "Plymouth South Middle",
    "nces": "250972001380",
    "state": "MA",
@@ -6400,7 +6413,7 @@
    "level": "middle"
   },
   {
-   "slug": "point-webster-middle",
+   "slug": "point-webster-ms",
    "name": "Point Webster Middle",
    "nces": "250987001381",
    "state": "MA",
@@ -6426,7 +6439,7 @@
    "level": "middle"
   },
   {
-   "slug": "proctor-elementary",
+   "slug": "proctor-elem",
    "name": "Proctor Elementary",
    "nces": "251167001928",
    "state": "MA",
@@ -6439,7 +6452,7 @@
    "level": "middle"
   },
   {
-   "slug": "putnam-avenue-upper-school",
+   "slug": "putnam-avenue-upper",
    "name": "Putnam Avenue Upper School",
    "nces": "250327002768",
    "state": "MA",
@@ -6452,7 +6465,7 @@
    "level": "middle"
   },
   {
-   "slug": "quabbin-regional-high-school",
+   "slug": "quabbin-reg-hs",
    "name": "Quabbin Regional High School",
    "nces": "250000101558",
    "state": "MA",
@@ -6465,7 +6478,7 @@
    "level": "high"
   },
   {
-   "slug": "quabbin-regional-middle-school",
+   "slug": "quabbin-reg-ms",
    "name": "Quabbin Regional Middle School",
    "nces": "250000102003",
    "state": "MA",
@@ -6478,7 +6491,7 @@
    "level": "middle"
   },
   {
-   "slug": "quaboag-regional-high",
+   "slug": "quaboag-reg-hs",
    "name": "Quaboag Regional High",
    "nces": "251210001994",
    "state": "MA",
@@ -6491,7 +6504,7 @@
    "level": "high"
   },
   {
-   "slug": "quaboag-regional-middle-innovation-school",
+   "slug": "quaboag-reg-midd-ma",
    "name": "Quaboag Regional Middle Innovation School",
    "nces": "251210002794",
    "state": "MA",
@@ -6517,7 +6530,7 @@
    "level": "high"
   },
   {
-   "slug": "quincy-upper-school",
+   "slug": "quincy-upper",
    "name": "Quincy Upper School",
    "nces": "250279001296",
    "state": "MA",
@@ -6530,20 +6543,7 @@
    "level": "high"
   },
   {
-   "slug": "ralph-b-o-maley-middle",
-   "name": "Ralph B O'Maley Middle",
-   "nces": "250528000779",
-   "state": "MA",
-   "city": "Gloucester",
-   "district": "Gloucester",
-   "leaid": "2505280",
-   "zip": "01930",
-   "phone": "(978)281-9850",
-   "enrollment": 619,
-   "level": "middle"
-  },
-  {
-   "slug": "ralph-c-mahar-regional",
+   "slug": "ralph-mahar-reg",
    "name": "Ralph C Mahar Regional",
    "nces": "250990001587",
    "state": "MA",
@@ -6556,7 +6556,20 @@
    "level": "high"
   },
   {
-   "slug": "randolph-community-middle",
+   "slug": "ralph-maley-ms",
+   "name": "Ralph B O'Maley Middle",
+   "nces": "250528000779",
+   "state": "MA",
+   "city": "Gloucester",
+   "district": "Gloucester",
+   "leaid": "2505280",
+   "zip": "01930",
+   "phone": "(978)281-9850",
+   "enrollment": 619,
+   "level": "middle"
+  },
+  {
+   "slug": "randolph-comm-ms",
    "name": "Randolph Community Middle",
    "nces": "250993001392",
    "state": "MA",
@@ -6582,7 +6595,7 @@
    "level": "high"
   },
   {
-   "slug": "raymond-j-grey-junior-high",
+   "slug": "raymond-grey-jhs",
    "name": "Raymond J Grey Junior High",
    "nces": "250171000013",
    "state": "MA",
@@ -6595,7 +6608,7 @@
    "level": "middle"
   },
   {
-   "slug": "raynham-middle-school",
+   "slug": "raynham-ms",
    "name": "Raynham Middle School",
    "nces": "250303001674",
    "state": "MA",
@@ -6608,7 +6621,7 @@
    "level": "middle"
   },
   {
-   "slug": "reading-memorial-high",
+   "slug": "reading-mem-hs",
    "name": "Reading Memorial High",
    "nces": "250999001611",
    "state": "MA",
@@ -6634,7 +6647,7 @@
    "level": "middle"
   },
   {
-   "slug": "resiliency-preparatory-academy",
+   "slug": "resiliency-prep-ma",
    "name": "Resiliency Preparatory Academy",
    "nces": "250483002873",
    "state": "MA",
@@ -6660,7 +6673,7 @@
    "level": "high"
   },
   {
-   "slug": "rindge-avenue-upper-school",
+   "slug": "rindge-avenue-upper",
    "name": "Rindge Avenue Upper School",
    "nces": "250327002746",
    "state": "MA",
@@ -6686,7 +6699,7 @@
    "level": "high"
   },
   {
-   "slug": "rising-tide-charter-public-school",
+   "slug": "rising-tide-ch",
    "name": "Rising Tide Charter Public School",
    "nces": "250005701271",
    "state": "MA",
@@ -6699,20 +6712,7 @@
    "level": "high"
   },
   {
-   "slug": "robert-e-melican-middle-school",
-   "name": "Robert E. Melican Middle School",
-   "nces": "250888001440",
-   "state": "MA",
-   "city": "Northborough",
-   "district": "Northborough",
-   "leaid": "2508880",
-   "zip": "01532",
-   "phone": "(508)351-7020",
-   "enrollment": 545,
-   "level": "middle"
-  },
-  {
-   "slug": "robert-h-adams-middle-school",
+   "slug": "robert-adams-ms",
    "name": "Robert H. Adams Middle School",
    "nces": "250624001304",
    "state": "MA",
@@ -6725,7 +6725,7 @@
    "level": "middle"
   },
   {
-   "slug": "robert-j-coelho-middle-school",
+   "slug": "robert-coelho-ms",
    "name": "Robert J. Coelho Middle School",
    "nces": "250219000096",
    "state": "MA",
@@ -6738,7 +6738,20 @@
    "level": "middle"
   },
   {
-   "slug": "roberta-g-doering-school",
+   "slug": "robert-melican-ms",
+   "name": "Robert E. Melican Middle School",
+   "nces": "250888001440",
+   "state": "MA",
+   "city": "Northborough",
+   "district": "Northborough",
+   "leaid": "2508880",
+   "zip": "01532",
+   "phone": "(508)351-7020",
+   "enrollment": 545,
+   "level": "middle"
+  },
+  {
+   "slug": "roberta-doering",
    "name": "Roberta G. Doering School",
    "nces": "250180000026",
    "state": "MA",
@@ -6751,7 +6764,7 @@
    "level": "middle"
   },
   {
-   "slug": "rockland-senior-high",
+   "slug": "rockland-shs",
    "name": "Rockland Senior High",
    "nces": "251017001643",
    "state": "MA",
@@ -6764,7 +6777,7 @@
    "level": "high"
   },
   {
-   "slug": "rockport-middle-high",
+   "slug": "rockport-middle-hs",
    "name": "Rockport Middle High",
    "nces": "251020002597",
    "state": "MA",
@@ -6777,7 +6790,7 @@
    "level": "high"
   },
   {
-   "slug": "roger-l-putnam-vocational-technical-academy",
+   "slug": "roger-putnam-voc-ma",
    "name": "Roger L. Putnam Vocational Technical Academy",
    "nces": "251113002293",
    "state": "MA",
@@ -6790,7 +6803,7 @@
    "level": "high"
   },
   {
-   "slug": "roosevelt-middle-school-ma",
+   "slug": "roosevelt-ms-ma",
    "name": "Roosevelt Middle School",
    "nces": "250843001339",
    "state": "MA",
@@ -6803,7 +6816,7 @@
    "level": "middle"
   },
   {
-   "slug": "roxbury-preparatory-charter-school",
+   "slug": "roxbury-prep-ch",
    "name": "Roxbury Preparatory Charter School",
    "nces": "250006301453",
    "state": "MA",
@@ -6816,7 +6829,7 @@
    "level": "high"
   },
   {
-   "slug": "rumney-marsh-academy",
+   "slug": "rumney-marsh-acad",
    "name": "Rumney Marsh Academy",
    "nces": "251005001963",
    "state": "MA",
@@ -6829,7 +6842,7 @@
    "level": "middle"
   },
   {
-   "slug": "rupert-a-nock-middle",
+   "slug": "rupert-a-nock-ms",
    "name": "Rupert A Nock Middle",
    "nces": "250858001355",
    "state": "MA",
@@ -6842,7 +6855,7 @@
    "level": "middle"
   },
   {
-   "slug": "ruth-batson-academy",
+   "slug": "ruth-batson-acad",
    "name": "Ruth Batson Academy",
    "nces": "250279001692",
    "state": "MA",
@@ -6855,7 +6868,20 @@
    "level": "high"
   },
   {
-   "slug": "salem-academy-charter-school",
+   "slug": "s-shore-voc-tech-hs",
+   "name": "South Shore Vocational Technical High",
+   "nces": "251093001756",
+   "state": "MA",
+   "city": "Hanover",
+   "district": "South Shore Regional Vocational Technical",
+   "leaid": "2510930",
+   "zip": "02339",
+   "phone": "(781)878-8822",
+   "enrollment": 685,
+   "level": "high"
+  },
+  {
+   "slug": "salem-acad-ch",
    "name": "Salem Academy Charter School",
    "nces": "250008401847",
    "state": "MA",
@@ -6881,7 +6907,7 @@
    "level": "high"
   },
   {
-   "slug": "salem-prep-high-school",
+   "slug": "salem-prep-hs",
    "name": "Salem Prep High School",
    "nces": "251038002774",
    "state": "MA",
@@ -6907,7 +6933,7 @@
    "level": "middle"
   },
   {
-   "slug": "sandwich-middle-high-school",
+   "slug": "sandwich-mhs",
    "name": "Sandwich Middle High School",
    "nces": "251047001673",
    "state": "MA",
@@ -6920,7 +6946,7 @@
    "level": "high"
   },
   {
-   "slug": "sarah-w-gibbons-middle",
+   "slug": "sarah-gibbons-ms",
    "name": "Sarah W Gibbons Middle",
    "nces": "251260002604",
    "state": "MA",
@@ -6946,7 +6972,7 @@
    "level": "high"
   },
   {
-   "slug": "saugus-middle-school",
+   "slug": "saugus-ms",
    "name": "Saugus Middle School",
    "nces": "251050001685",
    "state": "MA",
@@ -6959,7 +6985,7 @@
    "level": "middle"
   },
   {
-   "slug": "scituate-high-school-ma",
+   "slug": "scituate-hs-ma",
    "name": "Scituate High School",
    "nces": "251056001693",
    "state": "MA",
@@ -7011,7 +7037,7 @@
    "level": "middle"
   },
   {
-   "slug": "shawsheen-valley-vocational-technical-high-school",
+   "slug": "shawsheen-valley-ma",
    "name": "Shawsheen Valley Vocational Technical High School",
    "nces": "251061501701",
    "state": "MA",
@@ -7024,7 +7050,7 @@
    "level": "high"
   },
   {
-   "slug": "shepherd-hill-regional-high",
+   "slug": "shepherd-hill-re-ma",
    "name": "Shepherd Hill Regional High",
    "nces": "250436000591",
    "state": "MA",
@@ -7037,7 +7063,7 @@
    "level": "high"
   },
   {
-   "slug": "sherwood-middle-school-ma",
+   "slug": "sherwood-ms-ma",
    "name": "Sherwood Middle School",
    "nces": "251077001716",
    "state": "MA",
@@ -7050,7 +7076,7 @@
    "level": "middle"
   },
   {
-   "slug": "shrewsbury-high-school",
+   "slug": "shrewsbury-hs",
    "name": "Shrewsbury High School",
    "nces": "251077001717",
    "state": "MA",
@@ -7063,7 +7089,7 @@
    "level": "high"
   },
   {
-   "slug": "silver-lake-regional-high",
+   "slug": "silver-lake-reg-hs",
    "name": "Silver Lake Regional High",
    "nces": "251083001722",
    "state": "MA",
@@ -7076,7 +7102,7 @@
    "level": "high"
   },
   {
-   "slug": "silver-lake-regional-middle-school",
+   "slug": "silver-lake-reg-ms",
    "name": "Silver Lake Regional Middle School",
    "nces": "251083001721",
    "state": "MA",
@@ -7089,7 +7115,7 @@
    "level": "middle"
   },
   {
-   "slug": "sizer-school-a-north-central-charter-essential-school",
+   "slug": "sizer-central-ch-ma",
    "name": "Sizer School: A North Central Charter Essential School",
    "nces": "250007301750",
    "state": "MA",
@@ -7102,7 +7128,7 @@
    "level": "high"
   },
   {
-   "slug": "sky-view-middle-school-ma",
+   "slug": "sky-view-ms-ma",
    "name": "Sky View Middle School",
    "nces": "250678002045",
    "state": "MA",
@@ -7128,7 +7154,7 @@
    "level": "high"
   },
   {
-   "slug": "smith-vocational-and-agricultural-high",
+   "slug": "smith-voc-ag-hs",
    "name": "Smith Vocational and Agricultural High",
    "nces": "250886002314",
    "state": "MA",
@@ -7141,7 +7167,7 @@
    "level": "high"
   },
   {
-   "slug": "snowden-international-high-school",
+   "slug": "snowden-intl-hs",
    "name": "Snowden International High School",
    "nces": "250279000217",
    "state": "MA",
@@ -7154,7 +7180,7 @@
    "level": "high"
   },
   {
-   "slug": "somerset-berkley-regional-high-school",
+   "slug": "somerset-berkley-ma",
    "name": "Somerset Berkley Regional High School",
    "nces": "250054102728",
    "state": "MA",
@@ -7167,7 +7193,7 @@
    "level": "high"
   },
   {
-   "slug": "somerset-middle-school",
+   "slug": "somerset-ms",
    "name": "Somerset Middle School",
    "nces": "251086002537",
    "state": "MA",
@@ -7193,7 +7219,7 @@
    "level": "high"
   },
   {
-   "slug": "south-end-middle-school",
+   "slug": "south-end-ms",
    "name": "South End Middle School",
    "nces": "251113002733",
    "state": "MA",
@@ -7206,7 +7232,7 @@
    "level": "middle"
   },
   {
-   "slug": "south-hadley-high",
+   "slug": "south-hadley-hs",
    "name": "South Hadley High",
    "nces": "251092001754",
    "state": "MA",
@@ -7219,7 +7245,7 @@
    "level": "high"
   },
   {
-   "slug": "south-high-community",
+   "slug": "south-high-comm",
    "name": "South High Community",
    "nces": "251323002244",
    "state": "MA",
@@ -7232,7 +7258,7 @@
    "level": "high"
   },
   {
-   "slug": "south-middle-school-braintree-ma",
+   "slug": "south-ms-braint-ma",
    "name": "South Middle School",
    "nces": "250294000372",
    "state": "MA",
@@ -7245,7 +7271,7 @@
    "level": "middle"
   },
   {
-   "slug": "south-middle-school-brockton-ma",
+   "slug": "south-ms-brockt-ma",
    "name": "South Middle School",
    "nces": "250309000407",
    "state": "MA",
@@ -7258,20 +7284,7 @@
    "level": "middle"
   },
   {
-   "slug": "south-shore-vocational-technical-high",
-   "name": "South Shore Vocational Technical High",
-   "nces": "251093001756",
-   "state": "MA",
-   "city": "Hanover",
-   "district": "South Shore Regional Vocational Technical",
-   "leaid": "2510930",
-   "zip": "02339",
-   "phone": "(781)878-8822",
-   "enrollment": 685,
-   "level": "high"
-  },
-  {
-   "slug": "south-west-middle-school",
+   "slug": "south-west-ms",
    "name": "South West Middle School",
    "nces": "250987001581",
    "state": "MA",
@@ -7284,7 +7297,7 @@
    "level": "middle"
   },
   {
-   "slug": "southbridge-academy",
+   "slug": "southbridge-acad",
    "name": "Southbridge Academy",
    "nces": "251101002896",
    "state": "MA",
@@ -7297,7 +7310,7 @@
    "level": "high"
   },
   {
-   "slug": "southbridge-high-school",
+   "slug": "southbridge-hs",
    "name": "Southbridge High School",
    "nces": "251101002868",
    "state": "MA",
@@ -7310,7 +7323,7 @@
    "level": "high"
   },
   {
-   "slug": "southbridge-middle-school",
+   "slug": "southbridge-ms",
    "name": "Southbridge Middle School",
    "nces": "251101002865",
    "state": "MA",
@@ -7323,7 +7336,7 @@
    "level": "middle"
   },
   {
-   "slug": "southeastern-regional-vocational-technical",
+   "slug": "southeastern-reg-ma",
    "name": "Southeastern Regional Vocational Technical",
    "nces": "251102002290",
    "state": "MA",
@@ -7336,7 +7349,7 @@
    "level": "high"
   },
   {
-   "slug": "southwick-regional-school",
+   "slug": "southwick-reg",
    "name": "Southwick Regional School",
    "nces": "250001301782",
    "state": "MA",
@@ -7362,98 +7375,7 @@
    "level": "middle"
   },
   {
-   "slug": "springfield-central-high",
-   "name": "Springfield Central High",
-   "nces": "251113002444",
-   "state": "MA",
-   "city": "Springfield",
-   "district": "Springfield",
-   "leaid": "2511130",
-   "zip": "01109",
-   "phone": "(413)787-7085",
-   "enrollment": 1983,
-   "level": "high"
-  },
-  {
-   "slug": "springfield-high-school-ma",
-   "name": "Springfield High School",
-   "nces": "251113002724",
-   "state": "MA",
-   "city": "Springfield",
-   "district": "Springfield",
-   "leaid": "2511130",
-   "zip": "01108",
-   "phone": "(413)787-7285",
-   "enrollment": 237,
-   "level": "high"
-  },
-  {
-   "slug": "springfield-high-school-of-science-and-technology",
-   "name": "Springfield High School of Science and Technology",
-   "nces": "251113000901",
-   "state": "MA",
-   "city": "Springfield",
-   "district": "Springfield",
-   "leaid": "2511130",
-   "zip": "01109",
-   "phone": "(413)750-2000",
-   "enrollment": 1091,
-   "level": "high"
-  },
-  {
-   "slug": "springfield-international-academy-at-sci-tech",
-   "name": "Springfield International Academy at Sci-Tech",
-   "nces": "251113002884",
-   "state": "MA",
-   "city": "Springfield",
-   "district": "Springfield",
-   "leaid": "2511130",
-   "zip": "01109",
-   "phone": "(413)750-2000",
-   "enrollment": 95,
-   "level": "high"
-  },
-  {
-   "slug": "springfield-legacy-academy",
-   "name": "Springfield Legacy Academy",
-   "nces": "251113002917",
-   "state": "MA",
-   "city": "Springfield",
-   "district": "Springfield",
-   "leaid": "2511130",
-   "zip": "01107",
-   "phone": "(413)750-2333",
-   "enrollment": 299,
-   "level": "middle"
-  },
-  {
-   "slug": "springfield-middle-school-ma",
-   "name": "Springfield Middle School",
-   "nces": "251113002744",
-   "state": "MA",
-   "city": "Springfield",
-   "district": "Springfield",
-   "leaid": "2511130",
-   "zip": "01102",
-   "phone": "(413)787-7284",
-   "enrollment": 18,
-   "level": "middle"
-  },
-  {
-   "slug": "springfield-public-day-high-school",
-   "name": "Springfield Public Day High School",
-   "nces": "251113002742",
-   "state": "MA",
-   "city": "Springfield",
-   "district": "Springfield",
-   "leaid": "2511130",
-   "zip": "01151",
-   "phone": "(413)787-7036",
-   "enrollment": 65,
-   "level": "high"
-  },
-  {
-   "slug": "springfield-public-day-middle-school",
+   "slug": "springfie-spring-ma",
    "name": "Springfield Public Day Middle School",
    "nces": "251113002740",
    "state": "MA",
@@ -7466,7 +7388,98 @@
    "level": "middle"
   },
   {
-   "slug": "springfield-realization-academy",
+   "slug": "springfield-cent-ma",
+   "name": "Springfield Central High",
+   "nces": "251113002444",
+   "state": "MA",
+   "city": "Springfield",
+   "district": "Springfield",
+   "leaid": "2511130",
+   "zip": "01109",
+   "phone": "(413)787-7085",
+   "enrollment": 1983,
+   "level": "high"
+  },
+  {
+   "slug": "springfield-high-ma",
+   "name": "Springfield High School of Science and Technology",
+   "nces": "251113000901",
+   "state": "MA",
+   "city": "Springfield",
+   "district": "Springfield",
+   "leaid": "2511130",
+   "zip": "01109",
+   "phone": "(413)750-2000",
+   "enrollment": 1091,
+   "level": "high"
+  },
+  {
+   "slug": "springfield-hs-ma",
+   "name": "Springfield High School",
+   "nces": "251113002724",
+   "state": "MA",
+   "city": "Springfield",
+   "district": "Springfield",
+   "leaid": "2511130",
+   "zip": "01108",
+   "phone": "(413)787-7285",
+   "enrollment": 237,
+   "level": "high"
+  },
+  {
+   "slug": "springfield-intl-ma",
+   "name": "Springfield International Academy at Sci-Tech",
+   "nces": "251113002884",
+   "state": "MA",
+   "city": "Springfield",
+   "district": "Springfield",
+   "leaid": "2511130",
+   "zip": "01109",
+   "phone": "(413)750-2000",
+   "enrollment": 95,
+   "level": "high"
+  },
+  {
+   "slug": "springfield-lega-ma",
+   "name": "Springfield Legacy Academy",
+   "nces": "251113002917",
+   "state": "MA",
+   "city": "Springfield",
+   "district": "Springfield",
+   "leaid": "2511130",
+   "zip": "01107",
+   "phone": "(413)750-2333",
+   "enrollment": 299,
+   "level": "middle"
+  },
+  {
+   "slug": "springfield-ms-ma",
+   "name": "Springfield Middle School",
+   "nces": "251113002744",
+   "state": "MA",
+   "city": "Springfield",
+   "district": "Springfield",
+   "leaid": "2511130",
+   "zip": "01102",
+   "phone": "(413)787-7284",
+   "enrollment": 18,
+   "level": "middle"
+  },
+  {
+   "slug": "springfield-publ-ma",
+   "name": "Springfield Public Day High School",
+   "nces": "251113002742",
+   "state": "MA",
+   "city": "Springfield",
+   "district": "Springfield",
+   "leaid": "2511130",
+   "zip": "01151",
+   "phone": "(413)787-7036",
+   "enrollment": 65,
+   "level": "high"
+  },
+  {
+   "slug": "springfield-real-ma",
    "name": "Springfield Realization Academy",
    "nces": "251113002930",
    "state": "MA",
@@ -7477,6 +7490,19 @@
    "phone": "(413)787-7420",
    "enrollment": 212,
    "level": "middle"
+  },
+  {
+   "slug": "springfield-rena-ma",
+   "name": "The Springfield Renaissance School an Expeditionary Learning",
+   "nces": "251113002137",
+   "state": "MA",
+   "city": "Springfield",
+   "district": "Springfield",
+   "leaid": "2511130",
+   "zip": "01104",
+   "phone": "(413)750-2929",
+   "enrollment": 593,
+   "level": "high"
   },
   {
    "slug": "stacy-middle",
@@ -7492,7 +7518,7 @@
    "level": "middle"
   },
   {
-   "slug": "stem-middle-academy",
+   "slug": "stem-middle-acad",
    "name": "STEM Middle Academy",
    "nces": "251113002642",
    "state": "MA",
@@ -7505,7 +7531,7 @@
    "level": "middle"
   },
   {
-   "slug": "stoneham-central-middle-school",
+   "slug": "stoneham-central-ms",
    "name": "Stoneham Central Middle School",
    "nces": "251122001857",
    "state": "MA",
@@ -7531,7 +7557,7 @@
    "level": "high"
   },
   {
-   "slug": "stony-brook-school",
+   "slug": "stony-brook",
    "name": "Stony Brook School",
    "nces": "251266002080",
    "state": "MA",
@@ -7557,7 +7583,7 @@
    "level": "high"
   },
   {
-   "slug": "sturgis-charter-public-school",
+   "slug": "sturgis-charter",
    "name": "Sturgis Charter Public School",
    "nces": "250005801272",
    "state": "MA",
@@ -7583,7 +7609,7 @@
    "level": "middle"
   },
   {
-   "slug": "susan-b-anthony-middle-school-ma",
+   "slug": "susan-anthony-ms-ma",
    "name": "Susan B. Anthony Middle School",
    "nces": "251005002113",
    "state": "MA",
@@ -7596,7 +7622,7 @@
    "level": "middle"
   },
   {
-   "slug": "sutton-high-school",
+   "slug": "sutton-hs",
    "name": "Sutton High School",
    "nces": "251140001414",
    "state": "MA",
@@ -7609,7 +7635,7 @@
    "level": "high"
   },
   {
-   "slug": "sutton-middle-school",
+   "slug": "sutton-ms",
    "name": "Sutton Middle School",
    "nces": "251140001413",
    "state": "MA",
@@ -7635,7 +7661,7 @@
    "level": "high"
   },
   {
-   "slug": "swampscott-middle",
+   "slug": "swampscott-ms",
    "name": "Swampscott Middle",
    "nces": "251143002562",
    "state": "MA",
@@ -7661,7 +7687,7 @@
    "level": "high"
   },
   {
-   "slug": "tahanto-regional-high",
+   "slug": "tahanto-reg-hs",
    "name": "Tahanto Regional High",
    "nces": "250258000160",
    "state": "MA",
@@ -7674,7 +7700,7 @@
    "level": "high"
   },
   {
-   "slug": "talbot-innovation-school",
+   "slug": "talbot-innovation",
    "name": "Talbot Innovation School",
    "nces": "250483000655",
    "state": "MA",
@@ -7687,7 +7713,7 @@
    "level": "middle"
   },
   {
-   "slug": "tantasqua-regional-jr-high",
+   "slug": "tantasqua-reg-jr-hs",
    "name": "Tantasqua Regional Jr High",
    "nces": "251149001899",
    "state": "MA",
@@ -7700,7 +7726,7 @@
    "level": "middle"
   },
   {
-   "slug": "tantasqua-regional-sr-high",
+   "slug": "tantasqua-reg-sr-hs",
    "name": "Tantasqua Regional Sr High",
    "nces": "251149001900",
    "state": "MA",
@@ -7713,7 +7739,7 @@
    "level": "high"
   },
   {
-   "slug": "tantasqua-regional-vocational",
+   "slug": "tantasqua-reg-voc",
    "name": "Tantasqua Regional Vocational",
    "nces": "251149001901",
    "state": "MA",
@@ -7726,7 +7752,7 @@
    "level": "high"
   },
   {
-   "slug": "taunton-alternative-high-school",
+   "slug": "taunton-alternat-ma",
    "name": "Taunton Alternative High School",
    "nces": "251152002778",
    "state": "MA",
@@ -7752,7 +7778,7 @@
    "level": "high"
   },
   {
-   "slug": "taunton-public-virtual-academy-tpva",
+   "slug": "taunton-public-v-ma",
    "name": "Taunton Public Virtual Academy (TPVA)",
    "nces": "251152002952",
    "state": "MA",
@@ -7765,7 +7791,7 @@
    "level": "high"
   },
   {
-   "slug": "techboston-academy",
+   "slug": "techboston-acad",
    "name": "TechBoston Academy",
    "nces": "250279002725",
    "state": "MA",
@@ -7778,7 +7804,7 @@
    "level": "high"
   },
   {
-   "slug": "tewksbury-memorial-high",
+   "slug": "tewksbury-mem-hs",
    "name": "Tewksbury Memorial High",
    "nces": "251158001926",
    "state": "MA",
@@ -7791,7 +7817,7 @@
    "level": "high"
   },
   {
-   "slug": "the-bromfield-high-school",
+   "slug": "the-bromfield-hs",
    "name": "The Bromfield High School",
    "nces": "250588000838",
    "state": "MA",
@@ -7804,7 +7830,7 @@
    "level": "high"
   },
   {
-   "slug": "the-bromfield-middle-school",
+   "slug": "the-bromfield-ms",
    "name": "The Bromfield Middle School",
    "nces": "250588002955",
    "state": "MA",
@@ -7817,33 +7843,7 @@
    "level": "middle"
   },
   {
-   "slug": "the-career-academy",
-   "name": "The Career Academy",
-   "nces": "250702002860",
-   "state": "MA",
-   "city": "Lowell",
-   "district": "Lowell",
-   "leaid": "2507020",
-   "zip": "01851",
-   "phone": "(978)970-3318",
-   "enrollment": 83,
-   "level": "high"
-  },
-  {
-   "slug": "the-springfield-renaissance-school-an-expeditionary-learning",
-   "name": "The Springfield Renaissance School an Expeditionary Learning",
-   "nces": "251113002137",
-   "state": "MA",
-   "city": "Springfield",
-   "district": "Springfield",
-   "leaid": "2511130",
-   "zip": "01104",
-   "phone": "(413)750-2929",
-   "enrollment": 593,
-   "level": "high"
-  },
-  {
-   "slug": "theodore-herberg-middle",
+   "slug": "theodore-herberg-ms",
    "name": "Theodore Herberg Middle",
    "nces": "250963001532",
    "state": "MA",
@@ -7856,7 +7856,7 @@
    "level": "middle"
   },
   {
-   "slug": "therapeutic-day-school",
+   "slug": "therapeutic-day",
    "name": "Therapeutic Day School",
    "nces": "250303002866",
    "state": "MA",
@@ -7869,7 +7869,7 @@
    "level": "high"
   },
   {
-   "slug": "thomas-blake-middle",
+   "slug": "thomas-blake-ms",
    "name": "Thomas Blake Middle",
    "nces": "250753001156",
    "state": "MA",
@@ -7882,7 +7882,7 @@
    "level": "middle"
   },
   {
-   "slug": "thurgood-marshall-mid",
+   "slug": "thurgood-marshal-ma",
    "name": "Thurgood Marshall Mid",
    "nces": "250711000301",
    "state": "MA",
@@ -7895,7 +7895,7 @@
    "level": "middle"
   },
   {
-   "slug": "tri-county-regional-vocational-technical",
+   "slug": "tri-co-reg-voc-tech",
    "name": "Tri-County Regional Vocational Technical",
    "nces": "251173501931",
    "state": "MA",
@@ -7908,7 +7908,7 @@
    "level": "high"
   },
   {
-   "slug": "trinity-day-academy",
+   "slug": "trinity-day-acad",
    "name": "Trinity Day Academy",
    "nces": "250843002590",
    "state": "MA",
@@ -7921,7 +7921,7 @@
    "level": "high"
   },
   {
-   "slug": "triton-regional-high-school-ma",
+   "slug": "triton-reg-hs-ma",
    "name": "Triton Regional High School",
    "nces": "251174001932",
    "state": "MA",
@@ -7934,7 +7934,7 @@
    "level": "high"
   },
   {
-   "slug": "triton-regional-middle-school",
+   "slug": "triton-reg-ms",
    "name": "Triton Regional Middle School",
    "nces": "251174001470",
    "state": "MA",
@@ -7947,7 +7947,7 @@
    "level": "middle"
   },
   {
-   "slug": "turners-fall-high",
+   "slug": "turners-fall-hs",
    "name": "Turners Fall High",
    "nces": "250527000768",
    "state": "MA",
@@ -7960,7 +7960,7 @@
    "level": "high"
   },
   {
-   "slug": "tyngsborough-high-school",
+   "slug": "tyngsborough-hs",
    "name": "Tyngsborough High School",
    "nces": "251176001934",
    "state": "MA",
@@ -7973,7 +7973,7 @@
    "level": "high"
   },
   {
-   "slug": "tyngsborough-middle",
+   "slug": "tyngsborough-ms",
    "name": "Tyngsborough Middle",
    "nces": "251176001715",
    "state": "MA",
@@ -7986,7 +7986,7 @@
    "level": "middle"
   },
   {
-   "slug": "university-pk-campus-school",
+   "slug": "university-pk",
    "name": "University Pk Campus School",
    "nces": "251323001076",
    "state": "MA",
@@ -7999,7 +7999,7 @@
    "level": "high"
   },
   {
-   "slug": "upper-cape-cod-vocational-technical",
+   "slug": "upper-cape-cod-v-ma",
    "name": "Upper Cape Cod Vocational Technical",
    "nces": "251180002296",
    "state": "MA",
@@ -8025,7 +8025,7 @@
    "level": "high"
   },
   {
-   "slug": "van-sickle-academy",
+   "slug": "van-sickle-acad",
    "name": "Van Sickle Academy",
    "nces": "251113002855",
    "state": "MA",
@@ -8051,7 +8051,7 @@
    "level": "middle"
   },
   {
-   "slug": "vassal-lane-upper-school",
+   "slug": "vassal-lane-upper",
    "name": "Vassal Lane Upper School",
    "nces": "250327002756",
    "state": "MA",
@@ -8064,7 +8064,7 @@
    "level": "middle"
   },
   {
-   "slug": "veritas-preparatory-charter-school",
+   "slug": "veritas-prep-ch",
    "name": "Veritas Preparatory Charter School",
    "nces": "250053602714",
    "state": "MA",
@@ -8090,7 +8090,33 @@
    "level": "middle"
   },
   {
-   "slug": "w-e-b-du-bois-regional-middle-school",
+   "slug": "w-boylston-jr-shs",
+   "name": "West Boylston Junior/Senior High",
+   "nces": "251239002035",
+   "state": "MA",
+   "city": "West Boylston",
+   "district": "West Boylston",
+   "leaid": "2512390",
+   "zip": "01583",
+   "phone": "(508)835-4475",
+   "enrollment": 461,
+   "level": "high"
+  },
+  {
+   "slug": "w-bridgewater-jr-sr",
+   "name": "West Bridgewater Junior/Senior",
+   "nces": "251242002039",
+   "state": "MA",
+   "city": "West Bridgewater",
+   "district": "West Bridgewater",
+   "leaid": "2512420",
+   "zip": "02379",
+   "phone": "(508)894-1220",
+   "enrollment": 614,
+   "level": "high"
+  },
+  {
+   "slug": "w-du-bois-reg-ms",
    "name": "W.E.B. Du Bois Regional Middle School",
    "nces": "250253002000",
    "state": "MA",
@@ -8103,7 +8129,33 @@
    "level": "middle"
   },
   {
-   "slug": "wachusett-regional-high",
+   "slug": "w-springfield-hs-ma",
+   "name": "West Springfield High",
+   "nces": "251251002052",
+   "state": "MA",
+   "city": "West Springfield",
+   "district": "West Springfield",
+   "leaid": "2512510",
+   "zip": "01089",
+   "phone": "(413)263-3400",
+   "enrollment": 1231,
+   "level": "high"
+  },
+  {
+   "slug": "w-springfield-ms",
+   "name": "West Springfield Middle",
+   "nces": "251251001243",
+   "state": "MA",
+   "city": "West Springfield",
+   "district": "West Springfield",
+   "leaid": "2512510",
+   "zip": "01089",
+   "phone": "(413)263-3404",
+   "enrollment": 909,
+   "level": "middle"
+  },
+  {
+   "slug": "wachusett-reg-hs",
    "name": "Wachusett Regional High",
    "nces": "251188001940",
    "state": "MA",
@@ -8116,7 +8168,7 @@
    "level": "high"
   },
   {
-   "slug": "wahconah-regional-high",
+   "slug": "wahconah-reg-hs",
    "name": "Wahconah Regional High",
    "nces": "250339000467",
    "state": "MA",
@@ -8129,7 +8181,7 @@
    "level": "high"
   },
   {
-   "slug": "wakefield-memorial-high",
+   "slug": "wakefield-mem-hs",
    "name": "Wakefield Memorial High",
    "nces": "251191001951",
    "state": "MA",
@@ -8155,7 +8207,7 @@
    "level": "high"
   },
   {
-   "slug": "walpole-middle-school",
+   "slug": "walpole-ms",
    "name": "Walpole Middle School",
    "nces": "251197002963",
    "state": "MA",
@@ -8181,7 +8233,7 @@
    "level": "middle"
   },
   {
-   "slug": "walter-s-parker-middle",
+   "slug": "walter-parker-ms",
    "name": "Walter S Parker Middle",
    "nces": "250999001612",
    "state": "MA",
@@ -8207,7 +8259,7 @@
    "level": "high"
   },
   {
-   "slug": "waltham-valor-high-school",
+   "slug": "waltham-valor-hs",
    "name": "Waltham Valor High School",
    "nces": "251200002965",
    "state": "MA",
@@ -8220,7 +8272,7 @@
    "level": "high"
   },
   {
-   "slug": "wamsutta-middle-school",
+   "slug": "wamsutta-ms",
    "name": "Wamsutta Middle School",
    "nces": "250219000945",
    "state": "MA",
@@ -8233,7 +8285,7 @@
    "level": "middle"
   },
   {
-   "slug": "ware-junior-senior-high-school",
+   "slug": "ware-junior-shs",
    "name": "Ware Junior/Senior High School",
    "nces": "251203001983",
    "state": "MA",
@@ -8246,7 +8298,7 @@
    "level": "high"
   },
   {
-   "slug": "ware-middle-school",
+   "slug": "ware-ms",
    "name": "Ware Middle School",
    "nces": "251203002538",
    "state": "MA",
@@ -8259,7 +8311,7 @@
    "level": "middle"
   },
   {
-   "slug": "wareham-cooperative-alternative-school",
+   "slug": "wareham-cooperat-ma",
    "name": "Wareham Cooperative Alternative School",
    "nces": "251206002105",
    "state": "MA",
@@ -8285,7 +8337,7 @@
    "level": "middle"
   },
   {
-   "slug": "wareham-senior-high",
+   "slug": "wareham-shs",
    "name": "Wareham Senior High",
    "nces": "251206001991",
    "state": "MA",
@@ -8324,7 +8376,7 @@
    "level": "middle"
   },
   {
-   "slug": "wayland-high-school-ma",
+   "slug": "wayland-hs-ma",
    "name": "Wayland High School",
    "nces": "251221002010",
    "state": "MA",
@@ -8337,7 +8389,7 @@
    "level": "high"
   },
   {
-   "slug": "wayland-middle-school",
+   "slug": "wayland-ms",
    "name": "Wayland Middle School",
    "nces": "251221002502",
    "state": "MA",
@@ -8350,7 +8402,7 @@
    "level": "middle"
   },
   {
-   "slug": "webster-middle-school",
+   "slug": "webster-ms-ma",
    "name": "Webster Middle School",
    "nces": "251224002849",
    "state": "MA",
@@ -8376,7 +8428,7 @@
    "level": "middle"
   },
   {
-   "slug": "wellesley-sr-high",
+   "slug": "wellesley-sr-hs",
    "name": "Wellesley Sr High",
    "nces": "251227002030",
    "state": "MA",
@@ -8389,33 +8441,7 @@
    "level": "high"
   },
   {
-   "slug": "west-boylston-junior-senior-high",
-   "name": "West Boylston Junior/Senior High",
-   "nces": "251239002035",
-   "state": "MA",
-   "city": "West Boylston",
-   "district": "West Boylston",
-   "leaid": "2512390",
-   "zip": "01583",
-   "phone": "(508)835-4475",
-   "enrollment": 461,
-   "level": "high"
-  },
-  {
-   "slug": "west-bridgewater-junior-senior",
-   "name": "West Bridgewater Junior/Senior",
-   "nces": "251242002039",
-   "state": "MA",
-   "city": "West Bridgewater",
-   "district": "West Bridgewater",
-   "leaid": "2512420",
-   "zip": "02379",
-   "phone": "(508)894-1220",
-   "enrollment": 614,
-   "level": "high"
-  },
-  {
-   "slug": "west-middle-school-ma",
+   "slug": "west-ms-ma",
    "name": "West Middle School",
    "nces": "250309000410",
    "state": "MA",
@@ -8425,32 +8451,6 @@
    "zip": "02301",
    "phone": "(508)580-7381",
    "enrollment": 533,
-   "level": "middle"
-  },
-  {
-   "slug": "west-springfield-high-ma",
-   "name": "West Springfield High",
-   "nces": "251251002052",
-   "state": "MA",
-   "city": "West Springfield",
-   "district": "West Springfield",
-   "leaid": "2512510",
-   "zip": "01089",
-   "phone": "(413)263-3400",
-   "enrollment": 1231,
-   "level": "high"
-  },
-  {
-   "slug": "west-springfield-middle",
-   "name": "West Springfield Middle",
-   "nces": "251251001243",
-   "state": "MA",
-   "city": "West Springfield",
-   "district": "West Springfield",
-   "leaid": "2512510",
-   "zip": "01089",
-   "phone": "(413)263-3404",
-   "enrollment": 909,
    "level": "middle"
   },
   {
@@ -8480,7 +8480,7 @@
    "level": "high"
   },
   {
-   "slug": "westfield-intermediate-school-ma",
+   "slug": "westfield-is-ma",
    "name": "Westfield Intermediate School",
    "nces": "251263002894",
    "state": "MA",
@@ -8493,7 +8493,7 @@
    "level": "middle"
   },
   {
-   "slug": "westfield-middle-school-ma",
+   "slug": "westfield-ms-ma",
    "name": "Westfield Middle School",
    "nces": "251263001570",
    "state": "MA",
@@ -8506,7 +8506,7 @@
    "level": "middle"
   },
   {
-   "slug": "westfield-technical-academy",
+   "slug": "westfield-tech-acad",
    "name": "Westfield Technical Academy",
    "nces": "251263002074",
    "state": "MA",
@@ -8558,7 +8558,7 @@
    "level": "middle"
   },
   {
-   "slug": "westport-middle-high-school",
+   "slug": "westport-mhs",
    "name": "Westport Middle-High School",
    "nces": "251278002861",
    "state": "MA",
@@ -8584,7 +8584,7 @@
    "level": "high"
   },
   {
-   "slug": "weymouth-high-school",
+   "slug": "weymouth-hs",
    "name": "Weymouth High School",
    "nces": "251284002123",
    "state": "MA",
@@ -8597,7 +8597,7 @@
    "level": "high"
   },
   {
-   "slug": "whaling-city-junior-senior-high-school",
+   "slug": "whaling-city-jr-shs",
    "name": "Whaling City Junior/Senior High School",
    "nces": "250843002681",
    "state": "MA",
@@ -8623,7 +8623,7 @@
    "level": "middle"
   },
   {
-   "slug": "whitman-hanson-regional",
+   "slug": "whitman-hanson-reg",
    "name": "Whitman Hanson Regional",
    "nces": "251293002135",
    "state": "MA",
@@ -8649,7 +8649,7 @@
    "level": "middle"
   },
   {
-   "slug": "whittier-regional-vocational",
+   "slug": "whittier-reg-voc",
    "name": "Whittier Regional Vocational",
    "nces": "251295002300",
    "state": "MA",
@@ -8701,7 +8701,7 @@
    "level": "high"
   },
   {
-   "slug": "wilmington-middle-school-ma",
+   "slug": "wilmington-ms-ma",
    "name": "Wilmington Middle School",
    "nces": "251305001578",
    "state": "MA",
@@ -8727,7 +8727,7 @@
    "level": "middle"
   },
   {
-   "slug": "winchester-high-school-ma",
+   "slug": "winchester-hs-ma",
    "name": "Winchester High School",
    "nces": "251311002174",
    "state": "MA",
@@ -8740,20 +8740,7 @@
    "level": "high"
   },
   {
-   "slug": "winthrop-high-school-ma",
-   "name": "Winthrop High School",
-   "nces": "251317002180",
-   "state": "MA",
-   "city": "Winthrop",
-   "district": "Winthrop",
-   "leaid": "2513170",
-   "zip": "02152",
-   "phone": "(617)846-5505",
-   "enrollment": 568,
-   "level": "high"
-  },
-  {
-   "slug": "winthrop-l-chenery-upper-elementary",
+   "slug": "winthrop-chenery-ma",
    "name": "Winthrop L Chenery Upper Elementary",
    "nces": "250249000149",
    "state": "MA",
@@ -8766,7 +8753,20 @@
    "level": "middle"
   },
   {
-   "slug": "winthrop-middle-school-ma",
+   "slug": "winthrop-hs-ma",
+   "name": "Winthrop High School",
+   "nces": "251317002180",
+   "state": "MA",
+   "city": "Winthrop",
+   "district": "Winthrop",
+   "leaid": "2513170",
+   "zip": "02152",
+   "phone": "(617)846-5505",
+   "enrollment": 568,
+   "level": "high"
+  },
+  {
+   "slug": "winthrop-ms-ma",
    "name": "Winthrop Middle School",
    "nces": "251317002179",
    "state": "MA",
@@ -8779,7 +8779,7 @@
    "level": "middle"
   },
   {
-   "slug": "wm-diamond-middle",
+   "slug": "wm-diamond-ms",
    "name": "Wm Diamond Middle",
    "nces": "250684002552",
    "state": "MA",
@@ -8792,7 +8792,7 @@
    "level": "middle"
   },
   {
-   "slug": "wm-h-galvin-middle",
+   "slug": "wm-h-galvin-ms",
    "name": "Wm H Galvin Middle",
    "nces": "250330000456",
    "state": "MA",
@@ -8818,7 +8818,7 @@
    "level": "high"
   },
   {
-   "slug": "wood-hill-middle-school",
+   "slug": "wood-hill-ms",
    "name": "Wood Hill Middle School",
    "nces": "250195001678",
    "state": "MA",
@@ -8831,7 +8831,7 @@
    "level": "middle"
   },
   {
-   "slug": "worcester-alternative-high-school",
+   "slug": "worcester-altern-ma",
    "name": "Worcester Alternative High School",
    "nces": "251323002970",
    "state": "MA",
@@ -8844,7 +8844,7 @@
    "level": "high"
   },
   {
-   "slug": "worcester-east-middle",
+   "slug": "worcester-e-ms",
    "name": "Worcester East Middle",
    "nces": "251323002253",
    "state": "MA",
@@ -8857,7 +8857,7 @@
    "level": "middle"
   },
   {
-   "slug": "worcester-technical-high",
+   "slug": "worcester-tech-h-ma",
    "name": "Worcester Technical High",
    "nces": "251323002305",
    "state": "MA",
