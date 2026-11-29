@@ -513,8 +513,10 @@
         }
 
         /* Tap line -- contactless mark then the instruction, left-aligned
-           with the student name */
-        .card-tap {
+           with the student name. Not "card-tap": that class is added to the
+           whole card to run the tap animation, and a rule here under that
+           name restyled the entire card mid-animation. */
+        .card-tap-line {
             position: absolute;
             left: 4%;
             top: 87%;
@@ -527,7 +529,7 @@
             font-weight: 700;
             white-space: nowrap;
         }
-        .card-tap img { height: 3.95cqw; width: auto; display: block; }
+        .card-tap-line img { height: 3.95cqw; width: auto; display: block; }
 
         /* QR -- bottom right, the same gap to the card edge, the card bottom
            and the underside of the class band */
@@ -924,7 +926,7 @@
                 <div class="card-student-name" id="studentName">BART SIMPSON</div>
 
                 <!-- Tap line -->
-                <div class="card-tap">
+                <div class="card-tap-line">
                     <img src="/images/nfc-icon.png" alt="" aria-hidden="true">
                     <span>TAP THIS ID TO YOUR PHONE!</span>
                 </div>
