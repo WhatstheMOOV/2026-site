@@ -7289,12 +7289,12 @@
     "primary": "#3c5ceb",
     "secondary": "#9aacf4"
    },
-   "logo": "https://media.brand.dev/998d918d-ec54-4b7f-af17-541602e1bd4e.png",
-   "logoAny": "https://media.brand.dev/998d918d-ec54-4b7f-af17-541602e1bd4e.png",
+   "logo": null,
+   "logoAny": null,
    "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fhousatonic-valle-ct.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
    "backgroundImageSource": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Housatonic_Valley_Regional_High_School_025.JPG?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
    "showColors": true,
-   "showLogo": true,
+   "showLogo": false,
    "tier": 0.5,
    "source": "district-enrichment"
   },
