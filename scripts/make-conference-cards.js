@@ -60,9 +60,22 @@ const enriched = require('../data/schools.json');
 let promoted = {};
 try { promoted = require('../data/schools-district.json').schools || {}; } catch (_) {}
 
+// Hand-made records indexed by NCES id. Their slugs predate abbreviation
+// (greenwich-high-school), so the short Tier 0 slug for the same school
+// (greenwich-hs) never matches one by name. Without this the print card used
+// the auto-enriched record and its photo while the web page, whose lookup
+// expands -hs, showed the hand-checked one -- the same school, two cards.
+const enrichedByNces = {};
+for (const [k, v] of Object.entries(enriched)) if (v && v.nces) enrichedByNces[v.nces] = k;
+
 /** Same precedence as lib/schools.js: hand-made, then district, then Tier 0. */
 function recordFor(slug) {
   if (enriched[slug]) return { ...enriched[slug], slug, tier: 1 };
+  const nces = (promoted[slug] && promoted[slug].nces) || null;
+  if (nces && enrichedByNces[nces]) {
+    // Keep the short slug: it is the one that fits the chip and the QR.
+    return { ...enriched[enrichedByNces[nces]], slug, tier: 1 };
+  }
   if (promoted[slug]) return { ...promoted[slug], slug, tier: 0.5 };
   if (STATE) {
     const nat = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'national', `${STATE}.json`), 'utf8'));
