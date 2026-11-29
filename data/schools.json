@@ -12,7 +12,9 @@
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Famityville.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
     "showColors": true,
-    "backgroundImageSource": "https://cdn.newsday.com/ace/c:MjQ5NTcyNzEtYTBiYS00:M2JlYjM2YTktNWM3Zi00/landscape/1280"
+    "backgroundImageSource": "https://cdn.newsday.com/ace/c:MjQ5NTcyNzEtYTBiYS00:M2JlYjM2YTktNWM3Zi00/landscape/1280",
+    "district": "Amityville UFSD",
+    "sis": "Infinite Campus"
   },
   "bay-shore": {
     "name": "Bay Shore High School",
@@ -26,7 +28,9 @@
     "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Flogos%2Fbay-shore.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fbay-shore.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
-    "showColors": true
+    "showColors": true,
+    "district": "Bay Shore UFSD",
+    "sis": "Infinite Campus"
   },
   "bellmore-merrick-central-high": {
     "name": "Bellmore-Merrick Central High High School",
@@ -40,7 +44,9 @@
     "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Flogos%2Fbellmore-merrick-central-high.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fbellmore-merrick-central-high.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
-    "showColors": true
+    "showColors": true,
+    "district": "Bellmore-Merrick CHSD",
+    "sis": "Infinite Campus"
   },
   "bethpage-schools": {
     "name": "Bethpage High School",
@@ -54,7 +60,9 @@
     "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Flogos%2Fbethpage-schools.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fbethpage-schools.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
-    "showColors": true
+    "showColors": true,
+    "district": "Bethpage UFSD",
+    "sis": "Infinite Campus"
   },
   "carle-place": {
     "name": "Carle Place High School",
@@ -69,7 +77,9 @@
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fcarle-place.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
     "showColors": true,
-    "backgroundImageSource": "https://images.gofundme.com/2e9tN9Nh7QPCCSk7PZa6pgAI91o=/1200x800/https://d2g8igdw686xgo.cloudfront.net/99560353_1769984652933511_r.jpeg"
+    "backgroundImageSource": "https://images.gofundme.com/2e9tN9Nh7QPCCSk7PZa6pgAI91o=/1200x800/https://d2g8igdw686xgo.cloudfront.net/99560353_1769984652933511_r.jpeg",
+    "district": "Carle Place UFSD",
+    "sis": "PowerSchool"
   },
   "commack": {
     "name": "Commack High School",
@@ -83,7 +93,9 @@
     "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Flogos%2Fcommack.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fcommack.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
-    "showColors": true
+    "showColors": true,
+    "district": "Commack UFSD",
+    "sis": "Infinite Campus"
   },
   "copiague": {
     "name": "Copiague",
@@ -97,7 +109,9 @@
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fcopiague.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
     "showColors": true,
-    "backgroundImageSource": "https://patch.com/img/cdn20/users/26844098/20240916/025623/styles/patch_image/public/e695f28c-4101-4595-8646-8bcfd82b51bc-1___16133904683.jpg"
+    "backgroundImageSource": "https://patch.com/img/cdn20/users/26844098/20240916/025623/styles/patch_image/public/e695f28c-4101-4595-8646-8bcfd82b51bc-1___16133904683.jpg",
+    "district": "Copiague UFSD",
+    "sis": "eSchoolData"
   },
   "deer-park": {
     "name": "Deer Park High School",
@@ -111,7 +125,9 @@
     "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Flogos%2Fdeer-park.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fdeer-park.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
-    "showColors": true
+    "showColors": true,
+    "district": "Deer Park UFSD",
+    "sis": "Infinite Campus"
   },
   "east-hampton": {
     "name": "East Hampton High School",
@@ -125,7 +141,9 @@
     "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Flogos%2Feast-hampton.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Feast-hampton.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
-    "showColors": true
+    "showColors": true,
+    "district": "East Hampton UFSD",
+    "sis": "PowerSchool"
   },
   "east-islip": {
     "name": "East Islip High School",
@@ -139,7 +157,9 @@
     "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Flogos%2Feast-islip.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Feast-islip.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
-    "showColors": true
+    "showColors": true,
+    "district": "East Islip UFSD",
+    "sis": "Infinite Campus"
   },
   "east-meadow": {
     "name": "East Meadow High School",
@@ -154,7 +174,9 @@
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Feast-meadow.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
     "showColors": true,
-    "backgroundImageSource": "https://cmsv2-assets.apptegy.net/uploads/12519/file/1382198/a55b7055-1925-4d47-a784-f653a4a69e90.jpeg"
+    "backgroundImageSource": "https://cmsv2-assets.apptegy.net/uploads/12519/file/1382198/a55b7055-1925-4d47-a784-f653a4a69e90.jpeg",
+    "district": "East Meadow UFSD",
+    "sis": "Infinite Campus"
   },
   "east-quogue": {
     "name": "East Quogue Elementary School",
@@ -169,7 +191,9 @@
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Feast-quogue.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
     "showColors": true,
-    "backgroundImageSource": "https://files.smartsites.parentsquare.com/6803/_variants/contain-2560w/rfelb9ggtf332pjiabg.jpg"
+    "backgroundImageSource": "https://files.smartsites.parentsquare.com/6803/_variants/contain-2560w/rfelb9ggtf332pjiabg.jpg",
+    "district": "East Quogue UFSD",
+    "sis": "eSchoolData"
   },
   "east-rockaway": {
     "name": "East Rockaway High School",
@@ -184,7 +208,9 @@
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Feast-rockaway.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
     "showColors": true,
-    "backgroundImageSource": "https://files.smartsites.parentsquare.com/5589/_variants/contain-2048w/ER-schools-9_1755002197.jpg"
+    "backgroundImageSource": "https://files.smartsites.parentsquare.com/5589/_variants/contain-2048w/ER-schools-9_1755002197.jpg",
+    "district": "East Rockaway UFSD",
+    "sis": "Infinite Campus"
   },
   "east-williston": {
     "name": "East Williston High School",
@@ -198,7 +224,9 @@
     "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Flogos%2Feast-williston.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Feast-williston.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
-    "showColors": true
+    "showColors": true,
+    "district": "East Williston UFSD",
+    "sis": "Infinite Campus"
   },
   "eastport-south-manor": {
     "name": "Eastport-South Manor High School",
@@ -212,7 +240,9 @@
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Feastport-south-manor.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
     "showColors": true,
-    "backgroundImageSource": "https://www.newsday.com/_next/image?url=https%3A%2F%2Fcdn.newsday.com%2Fimage-service%2Fversion%2Fc%3AZGJkYTEzOGYtZmVjOS00%3AMDg2MzRiODUtNTk4YS00%2Fcopy-of-libooks250805_photos.%3Ff%3DLandscape%2B16%253A9%26w%3D1920%26q%3D1&w=3840&q=90"
+    "backgroundImageSource": "https://www.newsday.com/_next/image?url=https%3A%2F%2Fcdn.newsday.com%2Fimage-service%2Fversion%2Fc%3AZGJkYTEzOGYtZmVjOS00%3AMDg2MzRiODUtNTk4YS00%2Fcopy-of-libooks250805_photos.%3Ff%3DLandscape%2B16%253A9%26w%3D1920%26q%3D1&w=3840&q=90",
+    "district": "Eastport-South Manor CSD",
+    "sis": "Infinite Campus"
   },
   "elwood": {
     "name": "Elwood High School",
@@ -226,7 +256,9 @@
     "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Flogos%2Felwood.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Felwood.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
-    "showColors": true
+    "showColors": true,
+    "district": "Elwood UFSD",
+    "sis": "eSchoolData"
   },
   "farmingdale": {
     "name": "Farmingdale High School",
@@ -241,7 +273,9 @@
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Ffarmingdale.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
     "showColors": true,
-    "backgroundImageSource": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2024/05/1200/675/Farmingdale_high-school_armed_guards_01.jpg?ve=1&tl=1"
+    "backgroundImageSource": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2024/05/1200/675/Farmingdale_high-school_armed_guards_01.jpg?ve=1&tl=1",
+    "district": "Farmingdale UFSD",
+    "sis": "Infinite Campus"
   },
   "garden-city": {
     "name": "Garden City High School",
@@ -255,7 +289,9 @@
     "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Flogos%2Fgarden-city.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fgarden-city.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
-    "showColors": true
+    "showColors": true,
+    "district": "Garden City UFSD",
+    "sis": "SchoolTool"
   },
   "great-neck": {
     "name": "Great Neck High School",
@@ -270,7 +306,9 @@
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fgreat-neck.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
     "showColors": true,
-    "backgroundImageSource": "https://www.newsday.com/_next/image?url=https%3A%2F%2Fcdn.newsday.com%2Fimage-service%2Fversion%2Fc%3ANzUxYmI5YjEtMmE2Yy00%3AYTI4MTkyMDctMzJjNS00%2Fcopy-of-_photos.%3Ff%3DLandscape%2B16%253A9%26w%3D1920%26q%3D1&w=3840&q=90"
+    "backgroundImageSource": "https://www.newsday.com/_next/image?url=https%3A%2F%2Fcdn.newsday.com%2Fimage-service%2Fversion%2Fc%3ANzUxYmI5YjEtMmE2Yy00%3AYTI4MTkyMDctMzJjNS00%2Fcopy-of-_photos.%3Ff%3DLandscape%2B16%253A9%26w%3D1920%26q%3D1&w=3840&q=90",
+    "district": "Great Neck UFSD",
+    "sis": "Infinite Campus"
   },
   "half-hollow-hills": {
     "name": "Half Hollow Hills High School",
@@ -284,7 +322,9 @@
     "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Flogos%2Fhalf-hollow-hills.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fhalf-hollow-hills.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
-    "showColors": true
+    "showColors": true,
+    "district": "Half Hollow Hills CSD",
+    "sis": "Infinite Campus"
   },
   "hamptons-bays": {
     "name": "Hamptons Bays High School",
@@ -299,7 +339,9 @@
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fhamptons-bays.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
     "showColors": true,
-    "backgroundImageSource": "https://patch.com/img/cdn20/users/1296254/20240118/044350/styles/patch_image/public/hbhs___18164315268.jpg"
+    "backgroundImageSource": "https://patch.com/img/cdn20/users/1296254/20240118/044350/styles/patch_image/public/hbhs___18164315268.jpg",
+    "district": "Hampton Bays UFSD",
+    "sis": "eSchoolData"
   },
   "harborfields-central": {
     "name": "Harborfields Central High School",
@@ -313,7 +355,9 @@
     "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Flogos%2Fharborfields-central.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fharborfields-central.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
-    "showColors": true
+    "showColors": true,
+    "district": "Harborfields CSD",
+    "sis": "Infinite Campus"
   },
   "hempstead": {
     "name": "Hempstead High School",
@@ -327,7 +371,9 @@
     "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Flogos%2Fhempstead.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fhempstead.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
-    "showColors": true
+    "showColors": true,
+    "district": "Hempstead UFSD",
+    "sis": "PowerSchool"
   },
   "herricks": {
     "name": "Herricks",
@@ -340,7 +386,9 @@
     "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Flogos%2Fherricks.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fherricks.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
-    "showColors": true
+    "showColors": true,
+    "district": "Herricks UFSD",
+    "sis": "Infinite Campus"
   },
   "hewlett-woodmere": {
     "name": "Hewlett Woodmere",
@@ -353,7 +401,9 @@
     "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Flogos%2Fhewlett-woodmere.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fhewlett-woodmere.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
-    "showColors": true
+    "showColors": true,
+    "district": "Hewlett-Woodmere UFSD",
+    "sis": "Infinite Campus"
   },
   "hicksville": {
     "name": "Hicksville High School",
@@ -368,7 +418,9 @@
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fhicksville.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
     "showColors": true,
-    "backgroundImageSource": "https://s3.amazonaws.com/scschoolfiles/13250/High%20School_02_1783794696.jpg"
+    "backgroundImageSource": "https://s3.amazonaws.com/scschoolfiles/13250/High%20School_02_1783794696.jpg",
+    "district": "Hicksville UFSD",
+    "sis": "PowerSchool"
   },
   "jericho": {
     "name": "Jericho Union Free School District",
@@ -381,7 +433,9 @@
     "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Flogos%2Fjericho.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fjericho.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
-    "showColors": true
+    "showColors": true,
+    "district": "Jericho UFSD",
+    "sis": "PowerSchool"
   },
   "levittown": {
     "name": "Levittown Public Schools",
@@ -395,7 +449,9 @@
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Flevittown.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
     "showColors": true,
-    "backgroundImageSource": "https://www.midislandtimes.com/wp-content/uploads/2020/05/2-2.jpg"
+    "backgroundImageSource": "https://www.midislandtimes.com/wp-content/uploads/2020/05/2-2.jpg",
+    "district": "Levittown UFSD",
+    "sis": "PowerSchool"
   },
   "lindenhurst": {
     "name": "Lindenhurst High School",
@@ -409,7 +465,9 @@
     "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Flogos%2Flindenhurst.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Flindenhurst.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
-    "showColors": true
+    "showColors": true,
+    "district": "Lindenhurst UFSD",
+    "sis": "eSchoolData"
   },
   "locust-valley-central": {
     "name": "Locust Valley Central High School",
@@ -423,7 +481,9 @@
     "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Flogos%2Flocust-valley-central.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Flocust-valley-central.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
-    "showColors": true
+    "showColors": true,
+    "district": "Locust Valley CSD",
+    "sis": "eSchoolData"
   },
   "lynbrook": {
     "name": "Lynbrook High School",
@@ -438,7 +498,9 @@
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Flynbrook.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
     "showColors": true,
-    "backgroundImageSource": "https://www.qka.com/wp-content/uploads/2025/01/DSC_7400_exterior-frontquad_1920x1280.jpg"
+    "backgroundImageSource": "https://www.qka.com/wp-content/uploads/2025/01/DSC_7400_exterior-frontquad_1920x1280.jpg",
+    "district": "Lynbrook UFSD",
+    "sis": "PowerSchool"
   },
   "malverne": {
     "name": "Malverne High School",
@@ -453,7 +515,9 @@
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fmalverne.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
     "showColors": true,
-    "backgroundImageSource": "https://files.smartsites.parentsquare.com/7706/Photo%201_Edited_1757361245.jpg"
+    "backgroundImageSource": "https://files.smartsites.parentsquare.com/7706/Photo%201_Edited_1757361245.jpg",
+    "district": "Malverne UFSD",
+    "sis": "Infinite Campus"
   },
   "manhasset": {
     "name": "Manhasset",
@@ -467,7 +531,9 @@
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fmanhasset.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
     "showColors": true,
-    "backgroundImageSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Manhasset_High_School%2C_August_11%2C_2022.jpg/1280px-Manhasset_High_School%2C_August_11%2C_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail"
+    "backgroundImageSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Manhasset_High_School%2C_August_11%2C_2022.jpg/1280px-Manhasset_High_School%2C_August_11%2C_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "district": "Manhasset UFSD",
+    "sis": "eSchoolData"
   },
   "massapequa": {
     "name": "Massapequa High School",
@@ -482,7 +548,9 @@
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fmassapequa.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
     "showColors": true,
-    "backgroundImageSource": "https://i.ytimg.com/vi/BP3I_cb7W1w/maxresdefault.jpg"
+    "backgroundImageSource": "https://i.ytimg.com/vi/BP3I_cb7W1w/maxresdefault.jpg",
+    "district": "Massapequa UFSD",
+    "sis": "PowerSchool"
   },
   "mattituck": {
     "name": "Mattituck High School",
@@ -496,7 +564,9 @@
     "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Flogos%2Fmattituck.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fmattituck.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
-    "showColors": true
+    "showColors": true,
+    "district": "Mattituck-Cutchogue UFSD",
+    "sis": "Infinite Campus"
   },
   "miller-place": {
     "name": "Miller Place",
@@ -510,7 +580,9 @@
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fmiller-place.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
     "showColors": true,
-    "backgroundImageSource": "https://resources.finalsite.net/videos/v1690472480/millerplacek12nyus/unjwvtm8oozpcnuys3qw/MPHS_1.jpg"
+    "backgroundImageSource": "https://resources.finalsite.net/videos/v1690472480/millerplacek12nyus/unjwvtm8oozpcnuys3qw/MPHS_1.jpg",
+    "district": "Miller Place UFSD",
+    "sis": "SchoolTool"
   },
   "mount-sinai": {
     "name": "Mount Sinai School District",
@@ -523,7 +595,9 @@
     "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Flogos%2Fmount-sinai.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fmount-sinai.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
-    "showColors": true
+    "showColors": true,
+    "district": "Mount Sinai UFSD",
+    "sis": "PowerSchool"
   },
   "oceanside": {
     "name": "Oceanside Union Free School District",
@@ -536,7 +610,9 @@
     "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Flogos%2Foceanside.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Foceanside.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
-    "showColors": true
+    "showColors": true,
+    "district": "Oceanside UFSD",
+    "sis": "Infinite Campus"
   },
   "plainedge": {
     "name": "Plainedge",
@@ -550,7 +626,9 @@
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fplainedge.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
     "showColors": true,
-    "backgroundImageSource": "https://images.squarespace-cdn.com/content/v1/56bb7ded37013b74a515b17d/1740167468209-75RFOE4OXS99809A8W3F/14223.001.012.jpg"
+    "backgroundImageSource": "https://images.squarespace-cdn.com/content/v1/56bb7ded37013b74a515b17d/1740167468209-75RFOE4OXS99809A8W3F/14223.001.012.jpg",
+    "district": "Plainedge UFSD",
+    "sis": "PowerSchool"
   },
   "plainview-old-bethpage-central": {
     "name": "Plainview-Old Bethpage Central High School",
@@ -564,7 +642,9 @@
     "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Flogos%2Fplainview-old-bethpage-central.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fplainview-old-bethpage-central.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
-    "showColors": true
+    "showColors": true,
+    "district": "Plainview-Old Bethpage CSD",
+    "sis": "Infinite Campus"
   },
   "port-washington": {
     "name": "Port Washington Union Free School District",
@@ -577,7 +657,9 @@
     "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Flogos%2Fport-washington.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fport-washington.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
-    "showColors": true
+    "showColors": true,
+    "district": "Port Washington UFSD",
+    "sis": "Infinite Campus"
   },
   "rockville-centre": {
     "name": "Rockville Centre High School",
@@ -591,7 +673,8 @@
     "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Flogos%2Frockville-centre.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Frockville-centre.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
-    "showColors": true
+    "showColors": true,
+    "district": "Rockville Centre UFSD"
   },
   "rocky-point": {
     "name": "Rocky Point High School",
@@ -606,7 +689,9 @@
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Frocky-point.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
     "showColors": true,
-    "backgroundImageSource": "https://nypost.com/wp-content/uploads/sites/2/2015/08/080215_rocky_point_hs_va03.jpg?quality=75&strip=all&w=1024"
+    "backgroundImageSource": "https://nypost.com/wp-content/uploads/sites/2/2015/08/080215_rocky_point_hs_va03.jpg?quality=75&strip=all&w=1024",
+    "district": "Rocky Point UFSD",
+    "sis": "eSchoolData"
   },
   "roosevelt": {
     "name": "Roosevelt High School",
@@ -620,7 +705,9 @@
     "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Flogos%2Froosevelt.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Froosevelt.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
-    "showColors": true
+    "showColors": true,
+    "district": "Roosevelt UFSD",
+    "sis": "PowerSchool"
   },
   "roslyn": {
     "name": "Roslyn High School",
@@ -635,7 +722,9 @@
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Froslyn.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
     "showColors": true,
-    "backgroundImageSource": "https://www.longislandpress.com/wp-content/uploads/2024/07/Rankings_040815A-1024x664-1.jpg"
+    "backgroundImageSource": "https://www.longislandpress.com/wp-content/uploads/2024/07/Rankings_040815A-1024x664-1.jpg",
+    "district": "Roslyn UFSD",
+    "sis": "PowerSchool"
   },
   "sachem-east": {
     "name": "Sachem East High School",
@@ -649,7 +738,9 @@
     "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Flogos%2Fsachem-east.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fsachem-east.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
-    "showColors": true
+    "showColors": true,
+    "district": "Sachem CSD",
+    "sis": "eSchoolData"
   },
   "sachem-north": {
     "name": "Sachem North High School",
@@ -664,7 +755,9 @@
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fsachem-north.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
     "showColors": true,
-    "backgroundImageSource": "https://www.newsday.com/_next/image?url=https%3A%2F%2Fcdn.newsday.com%2Fimage-service%2Fversion%2Fc%3AMTQ1OWE5ZDQtYmY3NS00%3AZDQtYmY3NS00YmNkZDRk%2Ftosuit220419_photos.jpg%3Ff%3DLandscape%2B16%253A9%26w%3D1920%26q%3D1&w=3840&q=90"
+    "backgroundImageSource": "https://www.newsday.com/_next/image?url=https%3A%2F%2Fcdn.newsday.com%2Fimage-service%2Fversion%2Fc%3AMTQ1OWE5ZDQtYmY3NS00%3AZDQtYmY3NS00YmNkZDRk%2Ftosuit220419_photos.jpg%3Ff%3DLandscape%2B16%253A9%26w%3D1920%26q%3D1&w=3840&q=90",
+    "district": "Sachem CSD",
+    "sis": "eSchoolData"
   },
   "sayville": {
     "name": "Sayville Union Free School District",
@@ -677,7 +770,9 @@
     "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Flogos%2Fsayville.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fsayville.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
-    "showColors": true
+    "showColors": true,
+    "district": "Sayville UFSD",
+    "sis": "Infinite Campus"
   },
   "sewanhaka-schools": {
     "name": "Sewanhaka Schools",
@@ -691,7 +786,9 @@
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fsewanhaka-schools.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
     "showColors": true,
-    "backgroundImageSource": "https://cmsv2-assets.apptegy.net/uploads/6190/file/434975/07138c0c-dabe-4335-9684-3c093f6dafe2.jpeg"
+    "backgroundImageSource": "https://cmsv2-assets.apptegy.net/uploads/6190/file/434975/07138c0c-dabe-4335-9684-3c093f6dafe2.jpeg",
+    "district": "Sewanhaka CHSD",
+    "sis": "Infinite Campus"
   },
   "shoreham-wading-river-central": {
     "name": "Shoreham-Wading River Central High School",
@@ -705,7 +802,9 @@
     "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Flogos%2Fshoreham-wading-river-central.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fshoreham-wading-river-central.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
-    "showColors": true
+    "showColors": true,
+    "district": "Shoreham-Wading River CSD",
+    "sis": "Infinite Campus"
   },
   "south-country": {
     "name": "South Country High School",
@@ -719,7 +818,9 @@
     "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Flogos%2Fsouth-country.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fsouth-country.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
-    "showColors": true
+    "showColors": true,
+    "district": "South Country CSD",
+    "sis": "eSchoolData"
   },
   "southampton": {
     "name": "Southampton High School",
@@ -734,7 +835,9 @@
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fsouthampton.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
     "showColors": true,
-    "backgroundImageSource": "https://bloximages.chicago2.vip.townnews.com/27east.com/content/tncms/assets/v3/editorial/c/19/c19a55ee-af09-4083-8246-a60d5d525644/6ab29dd5a5fbd.image.png?resize=1332%2C500"
+    "backgroundImageSource": "https://bloximages.chicago2.vip.townnews.com/27east.com/content/tncms/assets/v3/editorial/c/19/c19a55ee-af09-4083-8246-a60d5d525644/6ab29dd5a5fbd.image.png?resize=1332%2C500",
+    "district": "Southampton UFSD",
+    "sis": "PowerSchool"
   },
   "syosset-central": {
     "name": "Syosset Central High School",
@@ -748,7 +851,9 @@
     "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Flogos%2Fsyosset-central.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fsyosset-central.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
-    "showColors": true
+    "showColors": true,
+    "district": "Syosset CSD",
+    "sis": "Infinite Campus"
   },
   "uniondale": {
     "name": "Uniondale High School",
@@ -763,7 +868,9 @@
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Funiondale.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
     "showColors": true,
-    "backgroundImageSource": "https://gamma.creativecirclecdn.com/liherald/original/20260806-163211-6bb-UNI%20Auditorium%20grant%208_6%20A.JPG"
+    "backgroundImageSource": "https://gamma.creativecirclecdn.com/liherald/original/20260806-163211-6bb-UNI%20Auditorium%20grant%208_6%20A.JPG",
+    "district": "Uniondale UFSD",
+    "sis": "PowerSchool"
   },
   "valley-stream-central": {
     "name": "Valley Stream Central High School",
@@ -777,7 +884,9 @@
     "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Flogos%2Fvalley-stream-central.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fvalley-stream-central.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
-    "showColors": true
+    "showColors": true,
+    "district": "Valley Stream Central HSD",
+    "sis": "Infinite Campus"
   },
   "wantagh": {
     "name": "Wantagh High School",
@@ -792,7 +901,9 @@
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fwantagh.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
     "showColors": true,
-    "backgroundImageSource": "https://gamma.creativecirclecdn.com/liherald/original/20260219-182839-f7f-WARRIORS.jpg"
+    "backgroundImageSource": "https://gamma.creativecirclecdn.com/liherald/original/20260219-182839-f7f-WARRIORS.jpg",
+    "district": "Wantagh UFSD",
+    "sis": "Infinite Campus"
   },
   "west-babylon": {
     "name": "West Babylon Senior High School",
@@ -807,7 +918,9 @@
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fwest-babylon.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
     "showColors": true,
-    "backgroundImageSource": "https://cdn.newsday.com/ace/c:ZmYwZmRmYjItODg0Zi00:YjItODg0Zi00ZTgxNzg5/landscape/1280"
+    "backgroundImageSource": "https://cdn.newsday.com/ace/c:ZmYwZmRmYjItODg0Zi00:YjItODg0Zi00ZTgxNzg5/landscape/1280",
+    "district": "West Babylon UFSD",
+    "sis": "eSchoolData"
   },
   "west-hempstead": {
     "name": "West Hempstead",
@@ -820,7 +933,9 @@
     "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Flogos%2Fwest-hempstead.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fwest-hempstead.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
-    "showColors": true
+    "showColors": true,
+    "district": "West Hempstead UFSD",
+    "sis": "PowerSchool"
   },
   "west-islip": {
     "name": "West Islip High School",
@@ -835,7 +950,9 @@
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fwest-islip.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
     "showColors": true,
-    "backgroundImageSource": "https://longislandmediagroup.com/wp-content/uploads/2023/08/West-Islip-School-of-Excellence-scaled.jpg"
+    "backgroundImageSource": "https://longislandmediagroup.com/wp-content/uploads/2023/08/West-Islip-School-of-Excellence-scaled.jpg",
+    "district": "West Islip UFSD",
+    "sis": "Infinite Campus"
   },
   "westbury": {
     "name": "Westbury High School",
@@ -849,7 +966,9 @@
     "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Flogos%2Fwestbury.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fwestbury.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
-    "showColors": true
+    "showColors": true,
+    "district": "Westbury UFSD",
+    "sis": "Infinite Campus"
   },
   "westhampton-beach": {
     "name": "Westhampton Beach High School",
@@ -864,7 +983,9 @@
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fwesthampton-beach.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
     "showColors": true,
-    "backgroundImageSource": "https://www.whbnews.com/wp-content/uploads/2023/04/7998654461_08c9028326_b-900x596.jpg"
+    "backgroundImageSource": "https://www.whbnews.com/wp-content/uploads/2023/04/7998654461_08c9028326_b-900x596.jpg",
+    "district": "Westhampton Beach UFSD",
+    "sis": "PowerSchool"
   },
   "william-floyd": {
     "name": "William Floyd High School",
@@ -878,7 +999,9 @@
     "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Flogos%2Fwilliam-floyd.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fwilliam-floyd.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
-    "showColors": true
+    "showColors": true,
+    "district": "William Floyd UFSD",
+    "sis": "Infinite Campus"
   },
   "binghamton": {
     "name": "Binghamton High School",
@@ -893,7 +1016,9 @@
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fbinghamton.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
     "showColors": true,
-    "backgroundImageSource": "https://core-docs.s3.amazonaws.com/binghamton_city_school_district_ar/article/image/large_c6e95cb0-1960-470f-8f57-23d85895c96a.jpeg"
+    "backgroundImageSource": "https://core-docs.s3.amazonaws.com/binghamton_city_school_district_ar/article/image/large_c6e95cb0-1960-470f-8f57-23d85895c96a.jpeg",
+    "district": "Binghamton City SD",
+    "sis": "SchoolTool"
   },
   "port-jefferson": {
     "name": "Earl L. Vandermeulen High School",
@@ -907,7 +1032,9 @@
     "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Flogos%2Fport-jefferson.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fport-jefferson.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
-    "showColors": true
+    "showColors": true,
+    "district": "Port Jefferson UFSD",
+    "sis": "PowerSchool"
   },
   "rush-henrietta": {
     "name": "Rush-Henrietta Senior High School",
@@ -922,7 +1049,9 @@
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Frush-henrietta.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
     "showColors": true,
-    "backgroundImageSource": "https://media.licdn.com/dms/image/v2/C4D1BAQEtvZl59iI5kQ/company-background_10000/company-background_10000/0/1625074903383/rush_henrietta_central_school_district_cover?e=2147483647&v=beta&t=2CjVq9oAy6JdY4v9KeN2-xes_SDv7IhJ3s_M4qlCgE0"
+    "backgroundImageSource": "https://media.licdn.com/dms/image/v2/C4D1BAQEtvZl59iI5kQ/company-background_10000/company-background_10000/0/1625074903383/rush_henrietta_central_school_district_cover?e=2147483647&v=beta&t=2CjVq9oAy6JdY4v9KeN2-xes_SDv7IhJ3s_M4qlCgE0",
+    "district": "Rush-Henrietta Central SD",
+    "sis": "SchoolTool"
   },
   "hardeeville": {
     "name": "Hardeeville Junior & Senior High School",
@@ -963,7 +1092,9 @@
     "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Flogos%2Fhomewood-flossmoor.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fhomewood-flossmoor.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
-    "showColors": true
+    "showColors": true,
+    "district": "Homewood-Flossmoor CHSD 233",
+    "sis": "PowerSchool"
   },
   "holy-names": {
     "name": "Academy of the Holy Names",
@@ -989,7 +1120,8 @@
     "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Flogos%2Foglala-lakota.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Foglala-lakota.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
-    "showColors": true
+    "showColors": true,
+    "district": "Oglala Lakota County SD"
   },
   "seaford": {
     "name": "Seaford School District",
@@ -1002,7 +1134,9 @@
     "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Flogos%2Fseaford.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fseaford.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
-    "showColors": true
+    "showColors": true,
+    "district": "Seaford UFSD",
+    "sis": "Infinite Campus"
   },
   "canton": {
     "name": "Canton High School",
@@ -1017,7 +1151,9 @@
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fcanton.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
     "showColors": true,
-    "backgroundImageSource": "https://belindastewartarchitects.com/wpbsa/wp-content/uploads/041-1280x959-1-1024x767.jpg"
+    "backgroundImageSource": "https://belindastewartarchitects.com/wpbsa/wp-content/uploads/041-1280x959-1-1024x767.jpg",
+    "district": "Canton Central SD",
+    "sis": "SchoolTool"
   },
   "port-st-lucie": {
     "name": "Port St. Lucie High School",
@@ -1032,7 +1168,9 @@
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Fport-st-lucie.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "showLogo": true,
     "showColors": true,
-    "backgroundImageSource": "https://cbs12.com/resources/media2/16x9/full/1174/center/80/969e4f59-6709-4602-b09f-fba314004627-large16x9_alsstory.jpg"
+    "backgroundImageSource": "https://cbs12.com/resources/media2/16x9/full/1174/center/80/969e4f59-6709-4602-b09f-fba314004627-large16x9_alsstory.jpg",
+    "district": "St Lucie County",
+    "sis": "Skyward"
   },
   "fairbanks-native": {
     "name": "Fairbanks Native Association Head Start",
@@ -1064,7 +1202,9 @@
     "showColors": true,
     "nces": "090102000150",
     "state": "CT",
-    "enrollment": 3612
+    "enrollment": 3612,
+    "district": "Danbury Public Schools",
+    "sis": "PowerSchool"
   },
   "greenwich-high-school": {
     "name": "Greenwich High School",
@@ -1082,7 +1222,9 @@
     "showColors": true,
     "nces": "090171000300",
     "state": "CT",
-    "enrollment": 2620
+    "enrollment": 2620,
+    "district": "Greenwich Public Schools",
+    "sis": "Aspen/X2"
   },
   "new-britain-high-school": {
     "name": "New Britain High School",
@@ -1100,7 +1242,9 @@
     "nces": "090267000521",
     "state": "CT",
     "enrollment": 2521,
-    "url": "https://csdnb.org"
+    "url": "https://csdnb.org",
+    "district": "New Britain Public Schools",
+    "sis": "PowerSchool"
   },
   "westhill-high-school": {
     "name": "Westhill High School",
@@ -1118,7 +1262,9 @@
     "showColors": true,
     "nces": "090432000871",
     "state": "CT",
-    "enrollment": 2224
+    "enrollment": 2224,
+    "district": "Stamford Public Schools",
+    "sis": "PowerSchool"
   },
   "trumbull-high-school": {
     "name": "Trumbull High School",
@@ -1136,7 +1282,9 @@
     "showColors": true,
     "nces": "090462000937",
     "state": "CT",
-    "enrollment": 2152
+    "enrollment": 2152,
+    "district": "Trumbull Public Schools",
+    "sis": "Infinite Campus"
   },
   "stamford-high-school": {
     "name": "Stamford High School",
@@ -1154,7 +1302,9 @@
     "showColors": true,
     "nces": "090432000867",
     "state": "CT",
-    "enrollment": 2102
+    "enrollment": 2102,
+    "district": "Stamford Public Schools",
+    "sis": "PowerSchool"
   },
   "norwich-free-academy": {
     "name": "Norwich Free Academy",
@@ -1172,7 +1322,9 @@
     "nces": "090537101221",
     "state": "CT",
     "enrollment": 2020,
-    "url": "https://nfaschool.org"
+    "url": "https://nfaschool.org",
+    "district": "Norwich Public Schools",
+    "sis": "PowerSchool"
   },
   "southington-high-school": {
     "name": "Southington High School",
@@ -1190,7 +1342,9 @@
     "nces": "090423000838",
     "state": "CT",
     "enrollment": 1905,
-    "reviewNote": "photo rejected: sign and shrubbery, building not visible"
+    "reviewNote": "photo rejected: sign and shrubbery, building not visible",
+    "district": "Southington Public Schools",
+    "sis": "PowerSchool"
   },
   "west-haven-high-school": {
     "name": "West Haven High School",
@@ -1208,7 +1362,9 @@
     "showColors": true,
     "nces": "090495001041",
     "state": "CT",
-    "enrollment": 1813
+    "enrollment": 1813,
+    "district": "West Haven Public Schools",
+    "sis": "PowerSchool"
   },
   "central-high-school": {
     "name": "Central High School",
@@ -1226,7 +1382,9 @@
     "showColors": true,
     "nces": "090045000056",
     "state": "CT",
-    "enrollment": 1803
+    "enrollment": 1803,
+    "district": "Bridgeport Public Schools",
+    "sis": "PowerSchool"
   },
   "east-hartford-high-school": {
     "name": "East Hartford High School",
@@ -1244,7 +1402,9 @@
     "showColors": true,
     "nces": "090126000200",
     "state": "CT",
-    "enrollment": 1776
+    "enrollment": 1776,
+    "district": "East Hartford Public Schools",
+    "sis": "PowerSchool"
   },
   "wilbur-cross-high-school": {
     "name": "Wilbur Cross High School",
@@ -1262,7 +1422,9 @@
     "showColors": true,
     "nces": "090279000585",
     "state": "CT",
-    "enrollment": 1742
+    "enrollment": 1742,
+    "district": "New Haven Public Schools",
+    "sis": "PowerSchool"
   },
   "brien-mcmahon-high-school": {
     "name": "Brien McMahon High School",
@@ -1279,7 +1441,9 @@
     "showColors": false,
     "nces": "090309000638",
     "state": "CT",
-    "enrollment": 1739
+    "enrollment": 1739,
+    "district": "Norwalk Public Schools",
+    "sis": "PowerSchool"
   },
   "glastonbury-high-school": {
     "name": "Glastonbury High School",
@@ -1297,7 +1461,9 @@
     "showColors": true,
     "nces": "090162000283",
     "state": "CT",
-    "enrollment": 1737
+    "enrollment": 1737,
+    "district": "Glastonbury Public Schools",
+    "sis": "PowerSchool"
   },
   "manchester-high-school": {
     "name": "Manchester High School",
@@ -1315,7 +1481,9 @@
     "showColors": true,
     "nces": "090231000424",
     "state": "CT",
-    "enrollment": 1703
+    "enrollment": 1703,
+    "district": "Manchester Public Schools",
+    "sis": "PowerSchool"
   },
   "staples-high-school": {
     "name": "Staples High School",
@@ -1333,7 +1501,9 @@
     "showColors": true,
     "nces": "090504001058",
     "state": "CT",
-    "enrollment": 1629
+    "enrollment": 1629,
+    "district": "Westport Public Schools",
+    "sis": "PowerSchool"
   },
   "hamden-high-school": {
     "name": "Hamden High School",
@@ -1351,7 +1521,9 @@
     "showColors": true,
     "nces": "090186000339",
     "state": "CT",
-    "enrollment": 1609
+    "enrollment": 1609,
+    "district": "Hamden Public Schools",
+    "sis": "PowerSchool"
   },
   "norwalk-high-school": {
     "name": "Norwalk High School",
@@ -1368,7 +1540,9 @@
     "showColors": false,
     "nces": "090309000655",
     "state": "CT",
-    "enrollment": 1494
+    "enrollment": 1494,
+    "district": "Norwalk Public Schools",
+    "sis": "PowerSchool"
   },
   "crosby-high-school": {
     "name": "Crosby High School",
@@ -1386,7 +1560,9 @@
     "showColors": true,
     "nces": "090483000971",
     "state": "CT",
-    "enrollment": 1453
+    "enrollment": 1453,
+    "district": "Waterbury Public Schools",
+    "sis": "PowerSchool"
   },
   "south-windsor-high-school": {
     "name": "South Windsor High School",
@@ -1404,7 +1580,9 @@
     "showColors": true,
     "nces": "090417000826",
     "state": "CT",
-    "enrollment": 1442
+    "enrollment": 1442,
+    "district": "South Windsor Public Schools",
+    "sis": "PowerSchool"
   },
   "enfield-high-school": {
     "name": "Enfield High School",
@@ -1422,7 +1600,9 @@
     "showColors": true,
     "nces": "090147000243",
     "state": "CT",
-    "enrollment": 1426
+    "enrollment": 1426,
+    "district": "Enfield Public Schools",
+    "sis": "PowerSchool"
   },
   "ridgefield-high-school": {
     "name": "Ridgefield High School",
@@ -1440,7 +1620,9 @@
     "showColors": true,
     "nces": "090381000779",
     "state": "CT",
-    "enrollment": 1411
+    "enrollment": 1411,
+    "district": "Ridgefield Public Schools",
+    "sis": "PowerSchool"
   },
   "john-f-kennedy-high-school": {
     "name": "John F. Kennedy High School",
@@ -1458,7 +1640,9 @@
     "showColors": true,
     "nces": "090483000979",
     "state": "CT",
-    "enrollment": 1391
+    "enrollment": 1391,
+    "district": "Waterbury Public Schools",
+    "sis": "PowerSchool"
   },
   "darien-high-school": {
     "name": "Darien High School",
@@ -1476,7 +1660,9 @@
     "showColors": true,
     "nces": "090105000164",
     "state": "CT",
-    "enrollment": 1382
+    "enrollment": 1382,
+    "district": "Darien Public Schools",
+    "sis": "Aspen/X2"
   },
   "conard-high-school": {
     "name": "Conard High School",
@@ -1494,7 +1680,9 @@
     "showColors": true,
     "nces": "090492001013",
     "state": "CT",
-    "enrollment": 1380
+    "enrollment": 1380,
+    "district": "West Hartford Public Schools",
+    "sis": "PowerSchool"
   },
   "fairfield-ludlowe-high-school": {
     "name": "Fairfield Ludlowe High School",
@@ -1512,7 +1700,9 @@
     "showColors": true,
     "nces": "090153001379",
     "state": "CT",
-    "enrollment": 1367
+    "enrollment": 1367,
+    "district": "Fairfield Public Schools",
+    "sis": "Infinite Campus"
   },
   "amity-regional-high-school": {
     "name": "Amity Regional High School",
@@ -1530,7 +1720,9 @@
     "showColors": true,
     "nces": "090366000770",
     "state": "CT",
-    "enrollment": 1347
+    "enrollment": 1347,
+    "district": "Regional School District 05",
+    "sis": "PowerSchool"
   },
   "hall-high-school": {
     "name": "Hall High School",
@@ -1548,7 +1740,9 @@
     "showColors": true,
     "nces": "090492001015",
     "state": "CT",
-    "enrollment": 1332
+    "enrollment": 1332,
+    "district": "West Hartford Public Schools",
+    "sis": "PowerSchool"
   },
   "warren-harding-high-school": {
     "name": "Warren Harding High School",
@@ -1566,7 +1760,9 @@
     "showColors": true,
     "nces": "090045000067",
     "state": "CT",
-    "enrollment": 1324
+    "enrollment": 1324,
+    "district": "Bridgeport Public Schools",
+    "sis": "PowerSchool"
   },
   "fairfield-warde-high-school": {
     "name": "Fairfield Warde High School",
@@ -1584,7 +1780,9 @@
     "showColors": true,
     "nces": "090153000256",
     "state": "CT",
-    "enrollment": 1308
+    "enrollment": 1308,
+    "district": "Fairfield Public Schools",
+    "sis": "Infinite Campus"
   },
   "shelton-high-school": {
     "name": "Shelton High School",
@@ -1602,7 +1800,9 @@
     "showColors": true,
     "nces": "090405000806",
     "state": "CT",
-    "enrollment": 1308
+    "enrollment": 1308,
+    "district": "Shelton Public Schools",
+    "sis": "Infinite Campus"
   },
   "francis-t-maloney-high-school": {
     "name": "Francis T. Maloney High School",
@@ -1620,7 +1820,9 @@
     "showColors": true,
     "nces": "090240000441",
     "state": "CT",
-    "enrollment": 1291
+    "enrollment": 1291,
+    "district": "Meriden Public Schools",
+    "sis": "PowerSchool"
   },
   "farmington-high-school": {
     "name": "Farmington High School",
@@ -1638,7 +1840,9 @@
     "showColors": true,
     "nces": "090156000273",
     "state": "CT",
-    "enrollment": 1261
+    "enrollment": 1261,
+    "district": "Farmington Public Schools",
+    "sis": "PowerSchool"
   },
   "new-canaan-high-school": {
     "name": "New Canaan High School",
@@ -1655,7 +1859,9 @@
     "showColors": false,
     "nces": "090270000531",
     "state": "CT",
-    "enrollment": 1257
+    "enrollment": 1257,
+    "district": "New Canaan Public Schools",
+    "sis": "PowerSchool"
   },
   "newington-high-school": {
     "name": "Newington High School",
@@ -1673,7 +1879,9 @@
     "showColors": true,
     "nces": "090288000610",
     "state": "CT",
-    "enrollment": 1255
+    "enrollment": 1255,
+    "district": "Newington School District",
+    "sis": "PowerSchool"
   },
   "newtown-high-school": {
     "name": "Newtown High School",
@@ -1691,7 +1899,9 @@
     "showColors": true,
     "nces": "090291000615",
     "state": "CT",
-    "enrollment": 1254
+    "enrollment": 1254,
+    "district": "Newtown Public Schools",
+    "sis": "PowerSchool"
   },
   "cheshire-high-school": {
     "name": "Cheshire High School",
@@ -1709,7 +1919,9 @@
     "showColors": true,
     "nces": "090075000123",
     "state": "CT",
-    "enrollment": 1208
+    "enrollment": 1208,
+    "district": "Cheshire Public Schools",
+    "sis": "PowerSchool"
   },
   "naugatuck-high-school": {
     "name": "Naugatuck High School",
@@ -1727,7 +1939,9 @@
     "showColors": true,
     "nces": "090264000505",
     "state": "CT",
-    "enrollment": 1202
+    "enrollment": 1202,
+    "district": "Naugatuck Public Schools",
+    "sis": "PowerSchool"
   },
   "wilton-high-school": {
     "name": "Wilton High School",
@@ -1744,7 +1958,9 @@
     "showColors": false,
     "nces": "090513001076",
     "state": "CT",
-    "enrollment": 1202
+    "enrollment": 1202,
+    "district": "Wilton Public Schools",
+    "sis": "PowerSchool"
   },
   "wilby-high-school": {
     "name": "Wilby High School",
@@ -1763,7 +1979,9 @@
     "nces": "090483000992",
     "state": "CT",
     "enrollment": 1196,
-    "reviewNote": "photo rejected: derelict archival shot, broken windows"
+    "reviewNote": "photo rejected: derelict archival shot, broken windows",
+    "district": "Waterbury Public Schools",
+    "sis": "PowerSchool"
   },
   "middletown-high-school": {
     "name": "Middletown High School",
@@ -1781,7 +1999,9 @@
     "showColors": true,
     "nces": "090249000465",
     "state": "CT",
-    "enrollment": 1193
+    "enrollment": 1193,
+    "district": "Middletown Public Schools",
+    "sis": "PowerSchool"
   },
   "orville-h-platt-high-school": {
     "name": "Orville H. Platt High School",
@@ -1799,7 +2019,9 @@
     "showColors": true,
     "nces": "090240000449",
     "state": "CT",
-    "enrollment": 1191
+    "enrollment": 1191,
+    "district": "Meriden Public Schools",
+    "sis": "PowerSchool"
   },
   "simsbury-high-school": {
     "name": "Simsbury High School",
@@ -1817,7 +2039,9 @@
     "showColors": true,
     "nces": "090411000813",
     "state": "CT",
-    "enrollment": 1187
+    "enrollment": 1187,
+    "district": "Simsbury Public Schools",
+    "sis": "PowerSchool"
   },
   "new-milford-high-school": {
     "name": "New Milford High School",
@@ -1835,7 +2059,9 @@
     "showColors": true,
     "nces": "090285000602",
     "state": "CT",
-    "enrollment": 1150
+    "enrollment": 1150,
+    "district": "New Milford Public Schools",
+    "sis": "PowerSchool"
   },
   "stratford-high-school": {
     "name": "Stratford High School",
@@ -1853,7 +2079,9 @@
     "showColors": true,
     "nces": "090444000897",
     "state": "CT",
-    "enrollment": 1150
+    "enrollment": 1150,
+    "district": "Stratford Public Schools",
+    "sis": "PowerSchool"
   },
   "bristol-central-high-school": {
     "name": "Bristol Central High School",
@@ -1871,7 +2099,9 @@
     "showColors": true,
     "nces": "090051000092",
     "state": "CT",
-    "enrollment": 1148
+    "enrollment": 1148,
+    "district": "Bristol Public Schools",
+    "sis": "PowerSchool"
   },
   "wethersfield-high-school": {
     "name": "Wethersfield High School",
@@ -1889,7 +2119,9 @@
     "showColors": true,
     "nces": "090507001068",
     "state": "CT",
-    "enrollment": 1146
+    "enrollment": 1146,
+    "district": "Wethersfield School District",
+    "sis": "PowerSchool"
   },
   "james-hillhouse-high-school": {
     "name": "James Hillhouse High School",
@@ -1907,7 +2139,9 @@
     "showColors": true,
     "nces": "090279000563",
     "state": "CT",
-    "enrollment": 1124
+    "enrollment": 1124,
+    "district": "New Haven Public Schools",
+    "sis": "PowerSchool"
   },
   "bethel-high-school": {
     "name": "Bethel High School",
@@ -1925,7 +2159,9 @@
     "showColors": true,
     "nces": "090027000024",
     "state": "CT",
-    "enrollment": 1097
+    "enrollment": 1097,
+    "district": "Bethel School District",
+    "sis": "PowerSchool"
   },
   "windsor-high-school": {
     "name": "Windsor High School",
@@ -1943,7 +2179,9 @@
     "showColors": true,
     "nces": "090522001096",
     "state": "CT",
-    "enrollment": 1095
+    "enrollment": 1095,
+    "district": "Windsor Public Schools",
+    "sis": "PowerSchool"
   },
   "bassick-high-school": {
     "name": "Bassick High School",
@@ -1961,7 +2199,9 @@
     "showColors": true,
     "nces": "090045000050",
     "state": "CT",
-    "enrollment": 1075
+    "enrollment": 1075,
+    "district": "Bridgeport Public Schools",
+    "sis": "PowerSchool"
   },
   "masuk-high-school": {
     "name": "Masuk High School",
@@ -1979,7 +2219,9 @@
     "showColors": true,
     "nces": "090255000489",
     "state": "CT",
-    "enrollment": 1044
+    "enrollment": 1044,
+    "district": "Monroe Public Schools",
+    "sis": "PowerSchool"
   },
   "torrington-high-school": {
     "name": "Torrington High School",
@@ -1997,7 +2239,9 @@
     "showColors": true,
     "nces": "090459000924",
     "state": "CT",
-    "enrollment": 1034
+    "enrollment": 1034,
+    "district": "Torrington Public Schools",
+    "sis": "PowerSchool"
   },
   "the-woodstock-academy": {
     "name": "The Woodstock Academy",
@@ -2015,7 +2259,9 @@
     "showColors": true,
     "nces": "090537311223",
     "state": "CT",
-    "enrollment": 1011
+    "enrollment": 1011,
+    "district": "The Woodstock Academy District",
+    "sis": "PowerSchool"
   },
   "e-o-smith-high-school": {
     "name": "E. O. Smith High School",
@@ -2033,7 +2279,9 @@
     "showColors": true,
     "nces": "090000501215",
     "state": "CT",
-    "enrollment": 1010
+    "enrollment": 1010,
+    "district": "Regional School District 19",
+    "sis": "PowerSchool"
   },
   "guilford-high-school": {
     "name": "Guilford High School",
@@ -2051,7 +2299,9 @@
     "showColors": false,
     "nces": "090180000332",
     "state": "CT",
-    "enrollment": 1008
+    "enrollment": 1008,
+    "district": "Guilford Public Schools",
+    "sis": "PowerSchool"
   },
   "bristol-eastern-high-school": {
     "name": "Bristol Eastern High School",
@@ -2069,7 +2319,9 @@
     "showColors": true,
     "nces": "090051000093",
     "state": "CT",
-    "enrollment": 998
+    "enrollment": 998,
+    "district": "Bristol Public Schools",
+    "sis": "PowerSchool"
   },
   "rockville-high-school": {
     "name": "Rockville High School",
@@ -2087,7 +2339,9 @@
     "showColors": true,
     "nces": "090468000943",
     "state": "CT",
-    "enrollment": 995
+    "enrollment": 995,
+    "district": "Vernon School District",
+    "sis": "Aspen/X2"
   },
   "bunnell-high-school": {
     "name": "Bunnell High School",
@@ -2105,7 +2359,9 @@
     "showColors": true,
     "nces": "090444000885",
     "state": "CT",
-    "enrollment": 982
+    "enrollment": 982,
+    "district": "Stratford Public Schools",
+    "sis": "PowerSchool"
   },
   "pomperaug-regional-high-school": {
     "name": "Pomperaug Regional High School",
@@ -2123,7 +2379,9 @@
     "showColors": true,
     "nces": "090353700749",
     "state": "CT",
-    "enrollment": 970
+    "enrollment": 970,
+    "district": "Regional School District 15",
+    "sis": "PowerSchool"
   },
   "avon-high-school": {
     "name": "Avon High School",
@@ -2141,7 +2399,9 @@
     "showColors": true,
     "nces": "090012000011",
     "state": "CT",
-    "enrollment": 946
+    "enrollment": 946,
+    "district": "Avon Public Schools",
+    "sis": "PowerSchool"
   },
   "north-haven-high-school": {
     "name": "North Haven High School",
@@ -2159,7 +2419,9 @@
     "showColors": true,
     "nces": "090303000631",
     "state": "CT",
-    "enrollment": 944
+    "enrollment": 944,
+    "district": "North Haven Public Schools",
+    "sis": "PowerSchool"
   },
   "robert-e-fitch-high-school": {
     "name": "Robert E. Fitch High School",
@@ -2177,7 +2439,9 @@
     "showColors": true,
     "nces": "090177000318",
     "state": "CT",
-    "enrollment": 942
+    "enrollment": 942,
+    "district": "Groton Public Schools",
+    "sis": "PowerSchool"
   },
   "lyman-hall-high-school": {
     "name": "Lyman Hall High School",
@@ -2195,7 +2459,9 @@
     "showColors": true,
     "nces": "090474000955",
     "state": "CT",
-    "enrollment": 936
+    "enrollment": 936,
+    "district": "Wallingford Public Schools",
+    "sis": "PowerSchool"
   },
   "hartford-magnet-trinity-college-academy": {
     "name": "Hartford Magnet Trinity College Academy",
@@ -2213,7 +2479,9 @@
     "nces": "090192001295",
     "state": "CT",
     "enrollment": 925,
-    "url": "https://hartfordschools.org"
+    "url": "https://hartfordschools.org",
+    "district": "Hartford Public Schools",
+    "sis": "PowerSchool"
   },
   "east-lyme-high-school": {
     "name": "East Lyme High School",
@@ -2230,7 +2498,9 @@
     "showColors": false,
     "nces": "090132000223",
     "state": "CT",
-    "enrollment": 890
+    "enrollment": 890,
+    "district": "East Lyme Public Schools",
+    "sis": "Infinite Campus"
   },
   "east-haven-high-school": {
     "name": "East Haven High School",
@@ -2248,7 +2518,9 @@
     "showColors": true,
     "nces": "090129000216",
     "state": "CT",
-    "enrollment": 879
+    "enrollment": 879,
+    "district": "East Haven Public Schools",
+    "sis": "PowerSchool"
   },
   "brookfield-high-school": {
     "name": "Brookfield High School",
@@ -2266,7 +2538,9 @@
     "showColors": true,
     "nces": "090054000109",
     "state": "CT",
-    "enrollment": 849
+    "enrollment": 849,
+    "district": "Brookfield Public Schools",
+    "sis": "PowerSchool"
   },
   "berlin-high-school": {
     "name": "Berlin High School",
@@ -2284,7 +2558,9 @@
     "showColors": true,
     "nces": "090021000016",
     "state": "CT",
-    "enrollment": 836
+    "enrollment": 836,
+    "district": "Berlin Public Schools",
+    "sis": "PowerSchool"
   },
   "w-f-kaynor-technical-high-school": {
     "name": "W. F. Kaynor Technical High School",
@@ -2303,7 +2579,9 @@
     "nces": "090000201151",
     "state": "CT",
     "enrollment": 831,
-    "reviewNote": "photo rejected: flood photo"
+    "reviewNote": "photo rejected: flood photo",
+    "district": "Connecticut Technical Education and Career System",
+    "sis": "PowerSchool"
   },
   "waterbury-arts-magnet-school": {
     "name": "Waterbury Arts Magnet School",
@@ -2321,7 +2599,9 @@
     "showColors": true,
     "nces": "090483001396",
     "state": "CT",
-    "enrollment": 820
+    "enrollment": 820,
+    "district": "Waterbury Public Schools",
+    "sis": "PowerSchool"
   },
   "bullard-havens-technical-high-school": {
     "name": "Bullard-Havens Technical High School",
@@ -2339,7 +2619,9 @@
     "showColors": true,
     "nces": "090000201137",
     "state": "CT",
-    "enrollment": 819
+    "enrollment": 819,
+    "district": "Connecticut Technical Education and Career System",
+    "sis": "PowerSchool"
   },
   "jonathan-law-high-school": {
     "name": "Jonathan Law High School",
@@ -2357,7 +2639,9 @@
     "showColors": true,
     "nces": "090252000472",
     "state": "CT",
-    "enrollment": 776
+    "enrollment": 776,
+    "district": "Milford Public Schools",
+    "sis": "PowerSchool"
   },
   "academy-of-aerospace-and-engineering": {
     "name": "Academy of Aerospace and Engineering",
@@ -2375,7 +2659,9 @@
     "showColors": true,
     "nces": "090070001513",
     "state": "CT",
-    "enrollment": 767
+    "enrollment": 767,
+    "district": "Capitol Region Education Council",
+    "sis": "PowerSchool"
   },
   "academy-of-science-and-innovation": {
     "name": "Academy of Science and Innovation",
@@ -2393,7 +2679,9 @@
     "showColors": true,
     "nces": "090070001592",
     "state": "CT",
-    "enrollment": 767
+    "enrollment": 767,
+    "district": "Capitol Region Education Council",
+    "sis": "PowerSchool"
   },
   "h-c-wilcox-technical-high-school": {
     "name": "H. C. Wilcox Technical High School",
@@ -2411,7 +2699,9 @@
     "showColors": true,
     "nces": "090000201142",
     "state": "CT",
-    "enrollment": 753
+    "enrollment": 753,
+    "district": "Connecticut Technical Education and Career System",
+    "sis": "PowerSchool"
   },
   "daniel-hand-high-school": {
     "name": "Daniel Hand High School",
@@ -2429,7 +2719,9 @@
     "showColors": true,
     "nces": "090228000411",
     "state": "CT",
-    "enrollment": 751
+    "enrollment": 751,
+    "district": "Madison Public Schools",
+    "sis": "Infinite Campus"
   },
   "platt-technical-high-school": {
     "name": "Platt Technical High School",
@@ -2447,7 +2739,9 @@
     "showColors": true,
     "nces": "090000201149",
     "state": "CT",
-    "enrollment": 749
+    "enrollment": 749,
+    "district": "Connecticut Technical Education and Career System",
+    "sis": "PowerSchool"
   },
   "killingly-high-school": {
     "name": "Killingly High School",
@@ -2465,7 +2759,9 @@
     "showColors": true,
     "nces": "090207000392",
     "state": "CT",
-    "enrollment": 744
+    "enrollment": 744,
+    "district": "Killingly Public Schools",
+    "sis": "PowerSchool"
   },
   "connecticut-river-academy-at-goodwin-university": {
     "name": "Connecticut River Academy at Goodwin University",
@@ -2483,7 +2779,8 @@
     "showColors": true,
     "nces": "090022601581",
     "state": "CT",
-    "enrollment": 742
+    "enrollment": 742,
+    "district": "Goodwin University Educational Services (GUES)"
   },
   "branford-high-school": {
     "name": "Branford High School",
@@ -2501,7 +2798,9 @@
     "showColors": true,
     "nces": "090042000039",
     "state": "CT",
-    "enrollment": 738
+    "enrollment": 738,
+    "district": "Branford Public Schools",
+    "sis": "Infinite Campus"
   },
   "rocky-hill-high-school": {
     "name": "Rocky Hill High School",
@@ -2518,7 +2817,9 @@
     "showColors": false,
     "nces": "090384000785",
     "state": "CT",
-    "enrollment": 738
+    "enrollment": 738,
+    "district": "Rocky Hill Public Schools",
+    "sis": "PowerSchool"
   },
   "ledyard-high-school": {
     "name": "Ledyard High School",
@@ -2536,7 +2837,9 @@
     "showColors": true,
     "nces": "090216000401",
     "state": "CT",
-    "enrollment": 731
+    "enrollment": 731,
+    "district": "Ledyard School District",
+    "sis": "PowerSchool"
   },
   "joseph-a-foran-high-school": {
     "name": "Joseph A. Foran High School",
@@ -2554,7 +2857,9 @@
     "showColors": true,
     "nces": "090252000473",
     "state": "CT",
-    "enrollment": 727
+    "enrollment": 727,
+    "district": "Milford Public Schools",
+    "sis": "PowerSchool"
   },
   "a-i-prince-technical-high-school": {
     "name": "A. I. Prince Technical High School",
@@ -2572,7 +2877,9 @@
     "showColors": true,
     "nces": "090000201136",
     "state": "CT",
-    "enrollment": 725
+    "enrollment": 725,
+    "district": "Connecticut Technical Education and Career System",
+    "sis": "PowerSchool"
   },
   "henry-abbott-technical-high-school": {
     "name": "Henry Abbott Technical High School",
@@ -2590,7 +2897,9 @@
     "showColors": true,
     "nces": "090000201144",
     "state": "CT",
-    "enrollment": 721
+    "enrollment": 721,
+    "district": "Connecticut Technical Education and Career System",
+    "sis": "PowerSchool"
   },
   "weaver-high-school": {
     "name": "Weaver High School",
@@ -2608,7 +2917,9 @@
     "nces": "090192001939",
     "state": "CT",
     "enrollment": 721,
-    "url": "https://hartfordschools.org"
+    "url": "https://hartfordschools.org",
+    "district": "Hartford Public Schools",
+    "sis": "PowerSchool"
   },
   "rham-high-school": {
     "name": "RHAM High School",
@@ -2626,7 +2937,9 @@
     "showColors": true,
     "nces": "090375000772",
     "state": "CT",
-    "enrollment": 714
+    "enrollment": 714,
+    "district": "Regional School District 08",
+    "sis": "PowerSchool"
   },
   "waterford-high-school": {
     "name": "Waterford High School",
@@ -2643,7 +2956,9 @@
     "showColors": false,
     "nces": "090486001001",
     "state": "CT",
-    "enrollment": 713
+    "enrollment": 713,
+    "district": "Waterford Public Schools",
+    "sis": "PowerSchool"
   },
   "waterbury-career-academy": {
     "name": "Waterbury Career Academy",
@@ -2661,7 +2976,9 @@
     "showColors": true,
     "nces": "090483001638",
     "state": "CT",
-    "enrollment": 709
+    "enrollment": 709,
+    "district": "Waterbury Public Schools",
+    "sis": "PowerSchool"
   },
   "ellington-high-school": {
     "name": "Ellington High School",
@@ -2679,7 +2996,9 @@
     "showColors": true,
     "nces": "090144000237",
     "state": "CT",
-    "enrollment": 701
+    "enrollment": 701,
+    "district": "Ellington Public Schools",
+    "sis": "Infinite Campus"
   },
   "hartford-public-high-school": {
     "name": "Hartford Public High School",
@@ -2697,7 +3016,9 @@
     "nces": "090192001925",
     "state": "CT",
     "enrollment": 698,
-    "url": "https://hartfordschools.org"
+    "url": "https://hartfordschools.org",
+    "district": "Hartford Public Schools",
+    "sis": "PowerSchool"
   },
   "joel-barlow-high-school": {
     "name": "Joel Barlow High School",
@@ -2714,7 +3035,9 @@
     "showColors": false,
     "nces": "090378000773",
     "state": "CT",
-    "enrollment": 698
+    "enrollment": 698,
+    "district": "Regional School District 09",
+    "sis": "PowerSchool"
   },
   "academy-of-international-studies-6-12": {
     "name": "Academy of International Studies 6-12",
@@ -2732,7 +3055,9 @@
     "showColors": true,
     "nces": "090070000880",
     "state": "CT",
-    "enrollment": 697
+    "enrollment": 697,
+    "district": "Capitol Region Education Council",
+    "sis": "PowerSchool"
   },
   "new-fairfield-high-school": {
     "name": "New Fairfield High School",
@@ -2750,7 +3075,9 @@
     "showColors": true,
     "nces": "090273000537",
     "state": "CT",
-    "enrollment": 693
+    "enrollment": 693,
+    "district": "New Fairfield Public Schools",
+    "sis": "Infinite Campus"
   },
   "watertown-high-school": {
     "name": "Watertown High School",
@@ -2768,7 +3095,9 @@
     "nces": "090489001008",
     "state": "CT",
     "enrollment": 693,
-    "url": "https://watertownps.org"
+    "url": "https://watertownps.org",
+    "district": "Watertown Public Schools",
+    "sis": "PowerSchool"
   },
   "weston-high-school": {
     "name": "Weston High School",
@@ -2786,7 +3115,9 @@
     "showColors": true,
     "nces": "090501001046",
     "state": "CT",
-    "enrollment": 691
+    "enrollment": 691,
+    "district": "Weston Public Schools",
+    "sis": "PowerSchool"
   },
   "e-c-goodwin-technical-high-school": {
     "name": "E. C. Goodwin Technical High School",
@@ -2804,7 +3135,9 @@
     "showColors": true,
     "nces": "090000201138",
     "state": "CT",
-    "enrollment": 690
+    "enrollment": 690,
+    "district": "Connecticut Technical Education and Career System",
+    "sis": "PowerSchool"
   },
   "ella-t-grasso-technical-high-school": {
     "name": "Ella T. Grasso Technical High School",
@@ -2822,7 +3155,9 @@
     "showColors": true,
     "nces": "090000201139",
     "state": "CT",
-    "enrollment": 684
+    "enrollment": 684,
+    "district": "Connecticut Technical Education and Career System",
+    "sis": "PowerSchool"
   },
   "plainville-high-school": {
     "name": "Plainville High School",
@@ -2839,6 +3174,8 @@
     "showColors": false,
     "nces": "090330000703",
     "state": "CT",
-    "enrollment": 674
+    "enrollment": 674,
+    "district": "Plainville Public Schools",
+    "sis": "PowerSchool"
   }
 }

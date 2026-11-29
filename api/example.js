@@ -64,11 +64,23 @@ function originOf(req) {
   return `${proto}://${host}`;
 }
 
+/**
+ * Link-preview copy. When we know the district's SIS, lead with it -- the same
+ * angle the hero headline takes -- so the preview and the page agree.
+ */
+function describe(school) {
+  if (school.sis) {
+    return `${school.name} still takes attendance by hand in ${school.sis}. ` +
+      `See how MOOV turns one ID card tap into hall passes, real-time attendance ` +
+      `and entry verification.`;
+  }
+  return `See how MOOV brings zero-touch hall passes, real-time attendance and entry ` +
+    `verification to ${school.name} -- one ID card tap.`;
+}
+
 function headTags({ school, canonical, origin }) {
   const title = `MOOV for ${school.name}`;
-  const description =
-    `See how MOOV brings zero-touch hall passes, real-time attendance and entry ` +
-    `verification to ${school.name} -- one ID card tap.`;
+  const description = describe(school);
   const pageUrl = `${origin}/example/${canonical}`;
   const ogImage = `${origin}/example/${canonical}/og.png`;
 
@@ -95,9 +107,7 @@ function headTags({ school, canonical, origin }) {
 
 function render({ school, canonical, origin }) {
   const title = `MOOV for ${school.name}`;
-  const description =
-    `See how MOOV brings zero-touch hall passes, real-time attendance and entry ` +
-    `verification to ${school.name} -- one ID card tap.`;
+  const description = describe(school);
 
   let html = loadTemplate();
 
