@@ -120,6 +120,15 @@ if (!ST) {
   process.exit(1);
 }
 
+// The district's verified website, from the promoted records (agents or
+// Context.dev), so the picker can prefer images the school itself published.
+let promotedForDomain = {};
+try { promotedForDomain = require('../data/schools-district.json').schools || {}; } catch (_) { /* none */ }
+function ownDomain(slug) {
+  const d = (promotedForDomain[slug] && promotedForDomain[slug].domain) || '';
+  return d.toLowerCase().replace(/^www\./, '');
+}
+
 const CACHE = process.env.PHOTO_CACHE
   || path.join(process.env.TMPDIR || '/tmp', 'school-photos');
 fs.mkdirSync(path.join(CACHE, 'meta'), { recursive: true });
@@ -249,11 +258,27 @@ async function serpImage(school) {
     fs.writeFileSync(sfile, JSON.stringify(j));
   }
 
+  // Real-estate sites attach school photos to listings and label them with the
+  // wrong school: in New Jersey's first review, Homes.com alone accounted for 24
+  // flagged photos, and HotPads/Zillow supplied apartment listings.
+  const BLOCKED = /(^|\.)(homes|hotpads|zillow|trulia|realtor|redfin|apartments|apartmentguide|rent|rentcafe|loopnet)\.com$/i;
+  const hostOf = (u) => { try { return new URL(u).hostname.toLowerCase(); } catch (_) { return ''; } };
+  // The school's own district site is the best evidence an image shows the
+  // right building; Wikipedia/Wikimedia next. Everything else keeps its order.
+  const own = ownDomain(school.slug);
+  const rank = (r) => {
+    const h = hostOf(r.link) || hostOf(r.original);
+    if (own && (h === own || h.endsWith('.' + own))) return 0;
+    if (/(^|\.)(wikipedia|wikimedia)\.org$/.test(h)) return 1;
+    return 2;
+  };
   const candidates = (j.images_results || []).filter((r) => r.original
     && /\.(jpg|jpeg|png|webp)(\?|$)/i.test(r.original)
     && !EXCLUDE.has(r.original)
+    && !BLOCKED.test(hostOf(r.link)) && !BLOCKED.test(hostOf(r.original))
     && (!r.original_width || (r.original_width >= MIN_W
-        && (!r.original_height || r.original_width / r.original_height >= 1.15))));
+        && (!r.original_height || r.original_width / r.original_height >= 1.15))))
+    .map((r, i) => [rank(r), i, r]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).map((x) => x[2]);
 
   for (const c of candidates.slice(0, 6)) {
     try {
