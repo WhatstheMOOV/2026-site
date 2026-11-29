@@ -80,6 +80,7 @@
       <th data-k="blocked" class="hideSm">Blocked</th>
       <th data-k="unresolved" class="hideSm">Unresolved</th>
       <th data-k="pct">Done</th>
+      <th data-k="slugsOverChipBudget">Slug too long</th>
       <th data-k="estCreditsToDo">Est. credits</th>
     </tr></thead>
     <tbody></tbody>
@@ -104,6 +105,8 @@ function tiles(t, d){
     ['Awaiting a photo', fmt(t.awaitingPhoto)],
     ['Credits spent', fmt(t.creditsSpent)],
     ['Credits to finish US', fmt(t.estCreditsRemaining)],
+    ['Slugs tracked', fmt(t.slugs)],
+    ['Too long for a chip', fmt(t.slugsOverChipBudget) + ' <span class="muted" style="font-size:14px">(' + (100*t.slugsOverChipBudget/t.slugs).toFixed(0) + '%)</span>'],
   ].map(([l,n]) => `<div class="tile"><div class="n">${n}</div><div class="l">${l}</div></div>`).join('');
 
   const b = document.getElementById('globalBar');
@@ -136,6 +139,7 @@ function rows(){
       <td class="bad hideSm">${done?fmt(s.unresolved):'—'}</td>
       <td>${done?`${pct.toFixed(0)}%<div class="bar" style="height:6px;margin-top:3px">
            ${seg(s.accepted,'var(--ok)')}${seg(s.review,'var(--warn)')}${seg(s.blocked,'var(--block)')}${seg(s.unresolved,'var(--bad)')}</div>`:'<span class="muted">—</span>'}</td>
+      <td class="${s.slugsOverChipBudget?'warn':'ok'}">${fmt(s.slugsOverChipBudget)} / ${fmt(s.slugs)}</td>
       <td class="${done?'muted':''}">${done?'done':fmt(s.estCreditsToDo)}</td>
     </tr>`;
   }).join('');
@@ -167,7 +171,13 @@ fetch('/data/coverage.json').then(r=>r.json()).then(d=>{
      photo. <b>Awaiting a photo</b> have colours and a logo from their district but no
      building shot yet &mdash; colours and logos are per district (13,265 of them) and already
      paid for, whereas a photo is per school (39,715) and cannot be inherited, which is why it
-     is the part that lags.`;
+     is the part that lags.
+     <br><br><b>Too long for a chip</b> counts slugs whose
+     <code>/example/&lt;slug&gt;</code> URL exceeds the ${d.chip.budgetChars} characters an NFC
+     chip is confirmed to hold &mdash; only ${d.chip.slugBudgetChars} of those are left for the
+     slug itself. Shortening cannot close that gap, so chips carry
+     <code>${d.chip.shortPrefix}&lt;nces&gt;</code> instead, which is always
+     ${d.chip.shortUrlChars} characters. The readable slug stays for email.`;
 }).catch(e=>{
   document.getElementById('sub').textContent =
     'Could not load /data/coverage.json — run: node scripts/build-coverage.js';

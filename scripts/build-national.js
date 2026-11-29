@@ -170,6 +170,11 @@ async function main() {
   fs.mkdirSync(INDEX_OUT, { recursive: true });
 
   const shards = Array.from({ length: SHARD_COUNT }, () => ({}));
+  // A second index keyed by NCES id, for the short URL the NFC chips carry.
+  // A slug cannot be made short enough: 68% of them exceed the 19 characters
+  // a chip leaves after https://joinmoov.com/example/. An NCES id is always
+  // 12 digits, so https://joinmoov.com/e/<nces> is a fixed 35 characters.
+  const ncesShards = Array.from({ length: SHARD_COUNT }, () => ({}));
   let total = 0;
 
   const summary = {};
@@ -208,12 +213,20 @@ async function main() {
         level: r.level,
         tier: 0,
       };
+      ncesShards[shardFor(r.nces)][r.nces] = r.slug;
     }
   }
 
   shards.forEach((shard, i) => {
     const file = path.join(INDEX_OUT, String(i).padStart(2, '0') + '.json');
     fs.writeFileSync(file, JSON.stringify(shard) + '\n');
+  });
+
+  const NCES_OUT = path.join(OUT, 'by-nces');
+  fs.mkdirSync(NCES_OUT, { recursive: true });
+  ncesShards.forEach((shard, i) => {
+    fs.writeFileSync(path.join(NCES_OUT, String(i).padStart(2, '0') + '.json'),
+      JSON.stringify(shard) + '\n');
   });
 
   const sizes = fs.readdirSync(INDEX_OUT).map((f) => fs.statSync(path.join(INDEX_OUT, f)).size);

@@ -2,6 +2,13 @@
  "builtAt": "2026-11-29",
  "ccdYear": 2024,
  "creditsPerDistrict": 8.1,
+ "chip": {
+  "budgetChars": 48,
+  "readablePrefix": "https://joinmoov.com/example/",
+  "slugBudgetChars": 19,
+  "shortPrefix": "https://joinmoov.com/e/",
+  "shortUrlChars": 35
+ },
  "totals": {
   "schools": 39715,
   "districts": 13265,
@@ -15,6 +22,8 @@
   "creditsSpent": 1544,
   "tier05Schools": 693,
   "brandedSchools": 867,
+  "slugs": 39715,
+  "slugsOverChipBudget": 27094,
   "completeSchools": 161,
   "awaitingPhoto": 706,
   "estCreditsRemaining": 105870
@@ -56,6 +65,8 @@
    "withColors": 0,
    "withLogo": 0,
    "credits": 0,
+   "slugs": 3701,
+   "slugsOverChipBudget": 1372,
    "status": "not started",
    "estCreditsToDo": 7258
   },
@@ -73,6 +84,8 @@
    "withColors": 0,
    "withLogo": 0,
    "credits": 0,
+   "slugs": 3603,
+   "slugsOverChipBudget": 2024,
    "status": "not started",
    "estCreditsToDo": 9023
   },
@@ -90,6 +103,8 @@
    "withColors": 0,
    "withLogo": 0,
    "credits": 0,
+   "slugs": 1972,
+   "slugsOverChipBudget": 1801,
    "status": "not started",
    "estCreditsToDo": 5557
   },
@@ -107,6 +122,8 @@
    "withColors": 0,
    "withLogo": 0,
    "credits": 0,
+   "slugs": 1677,
+   "slugsOverChipBudget": 1447,
    "status": "not started",
    "estCreditsToDo": 6091
   },
@@ -124,6 +141,8 @@
    "withColors": 0,
    "withLogo": 0,
    "credits": 0,
+   "slugs": 1594,
+   "slugsOverChipBudget": 1421,
    "status": "not started",
    "estCreditsToDo": 6237
   },
@@ -141,6 +160,8 @@
    "withColors": 0,
    "withLogo": 0,
    "credits": 0,
+   "slugs": 1484,
+   "slugsOverChipBudget": 1278,
    "status": "not started",
    "estCreditsToDo": 583
   },
@@ -158,6 +179,8 @@
    "withColors": 0,
    "withLogo": 0,
    "credits": 0,
+   "slugs": 1475,
+   "slugsOverChipBudget": 1304,
    "status": "not started",
    "estCreditsToDo": 4722
   },
@@ -175,6 +198,8 @@
    "withColors": 0,
    "withLogo": 0,
    "credits": 0,
+   "slugs": 1372,
+   "slugsOverChipBudget": 977,
    "status": "not started",
    "estCreditsToDo": 3677
   },
@@ -192,6 +217,8 @@
    "withColors": 0,
    "withLogo": 0,
    "credits": 0,
+   "slugs": 1237,
+   "slugsOverChipBudget": 431,
    "status": "not started",
    "estCreditsToDo": 4998
   },
@@ -209,6 +236,8 @@
    "withColors": 0,
    "withLogo": 0,
    "credits": 0,
+   "slugs": 1089,
+   "slugsOverChipBudget": 526,
    "status": "not started",
    "estCreditsToDo": 1158
   },
@@ -226,6 +255,8 @@
    "withColors": 0,
    "withLogo": 0,
    "credits": 0,
+   "slugs": 1052,
+   "slugsOverChipBudget": 403,
    "status": "not started",
    "estCreditsToDo": 3856
   },
@@ -243,6 +274,8 @@
    "withColors": 0,
    "withLogo": 0,
    "credits": 0,
+   "slugs": 1039,
+   "slugsOverChipBudget": 871,
    "status": "not started",
    "estCreditsToDo": 2114
   },
@@ -260,6 +293,8 @@
    "withColors": 0,
    "withLogo": 0,
    "credits": 0,
+   "slugs": 1000,
+   "slugsOverChipBudget": 883,
    "status": "not started",
    "estCreditsToDo": 2681
   },
@@ -277,6 +312,8 @@
    "withColors": 0,
    "withLogo": 0,
    "credits": 0,
+   "slugs": 966,
+   "slugsOverChipBudget": 869,
    "status": "not started",
    "estCreditsToDo": 1547
   },
@@ -294,6 +331,8 @@
    "withColors": 0,
    "withLogo": 0,
    "credits": 0,
+   "slugs": 946,
+   "slugsOverChipBudget": 349,
    "status": "not started",
    "estCreditsToDo": 3200
   },
@@ -311,6 +350,8 @@
    "withColors": 0,
    "withLogo": 0,
    "credits": 0,
+   "slugs": 917,
+   "slugsOverChipBudget": 829,
    "status": "not started",
    "estCreditsToDo": 3580
   },
@@ -328,6 +369,8 @@
    "withColors": 0,
    "withLogo": 0,
    "credits": 0,
+   "slugs": 828,
+   "slugsOverChipBudget": 116,
    "status": "not started",
    "estCreditsToDo": 3532
   },
@@ -345,6 +388,8 @@
    "withColors": 0,
    "withLogo": 0,
    "credits": 0,
+   "slugs": 776,
+   "slugsOverChipBudget": 731,
    "status": "not started",
    "estCreditsToDo": 2867
   },
@@ -362,6 +407,8 @@
    "withColors": 0,
    "withLogo": 0,
    "credits": 0,
+   "slugs": 768,
+   "slugsOverChipBudget": 633,
    "status": "not started",
    "estCreditsToDo": 1110
   },
@@ -379,6 +426,8 @@
    "withColors": 0,
    "withLogo": 0,
    "credits": 0,
+   "slugs": 725,
+   "slugsOverChipBudget": 635,
    "status": "not started",
    "estCreditsToDo": 1337
   },
@@ -396,6 +445,8 @@
    "withColors": 0,
    "withLogo": 0,
    "credits": 0,
+   "slugs": 682,
+   "slugsOverChipBudget": 417,
    "status": "not started",
    "estCreditsToDo": 2430
   },
@@ -413,6 +464,8 @@
    "withColors": 0,
    "withLogo": 0,
    "credits": 0,
+   "slugs": 681,
+   "slugsOverChipBudget": 596,
    "status": "not started",
    "estCreditsToDo": 1175
   },
@@ -430,6 +483,8 @@
    "withColors": 0,
    "withLogo": 0,
    "credits": 0,
+   "slugs": 669,
+   "slugsOverChipBudget": 584,
    "status": "not started",
    "estCreditsToDo": 1296
   },
@@ -447,6 +502,8 @@
    "withColors": 0,
    "withLogo": 0,
    "credits": 0,
+   "slugs": 666,
+   "slugsOverChipBudget": 222,
    "status": "not started",
    "estCreditsToDo": 1077
   },
@@ -464,6 +521,8 @@
    "withColors": 0,
    "withLogo": 0,
    "credits": 0,
+   "slugs": 591,
+   "slugsOverChipBudget": 338,
    "status": "not started",
    "estCreditsToDo": 2276
   },
@@ -481,6 +540,8 @@
    "withColors": 0,
    "withLogo": 0,
    "credits": 0,
+   "slugs": 589,
+   "slugsOverChipBudget": 522,
    "status": "not started",
    "estCreditsToDo": 2535
   },
@@ -498,6 +559,8 @@
    "withColors": 0,
    "withLogo": 0,
    "credits": 0,
+   "slugs": 548,
+   "slugsOverChipBudget": 223,
    "status": "not started",
    "estCreditsToDo": 745
   },
@@ -515,6 +578,8 @@
    "withColors": 0,
    "withLogo": 0,
    "credits": 0,
+   "slugs": 539,
+   "slugsOverChipBudget": 465,
    "status": "not started",
    "estCreditsToDo": 2260
   },
@@ -532,6 +597,8 @@
    "withColors": 0,
    "withLogo": 0,
    "credits": 0,
+   "slugs": 498,
+   "slugsOverChipBudget": 431,
    "status": "not started",
    "estCreditsToDo": 859
   },
@@ -549,6 +616,8 @@
    "withColors": 0,
    "withLogo": 0,
    "credits": 0,
+   "slugs": 497,
+   "slugsOverChipBudget": 425,
    "status": "not started",
    "estCreditsToDo": 1150
   },
@@ -566,6 +635,8 @@
    "withColors": 0,
    "withLogo": 0,
    "credits": 0,
+   "slugs": 481,
+   "slugsOverChipBudget": 235,
    "status": "not started",
    "estCreditsToDo": 203
   },
@@ -583,6 +654,8 @@
    "withColors": 0,
    "withLogo": 0,
    "credits": 0,
+   "slugs": 480,
+   "slugsOverChipBudget": 411,
    "status": "not started",
    "estCreditsToDo": 1207
   },
@@ -600,6 +673,8 @@
    "withColors": 0,
    "withLogo": 0,
    "credits": 0,
+   "slugs": 470,
+   "slugsOverChipBudget": 397,
    "status": "not started",
    "estCreditsToDo": 2155
   },
@@ -617,6 +692,8 @@
    "withColors": 0,
    "withLogo": 0,
    "credits": 0,
+   "slugs": 419,
+   "slugsOverChipBudget": 201,
    "status": "not started",
    "estCreditsToDo": 2487
   },
@@ -634,6 +711,8 @@
    "withColors": 101,
    "withLogo": 98,
    "credits": 0,
+   "slugs": 387,
+   "slugsOverChipBudget": 334,
    "status": "resolved",
    "resolvedAt": "2026-11-29",
    "estCreditsToDo": 0
@@ -652,6 +731,8 @@
    "withColors": 0,
    "withLogo": 0,
    "credits": 0,
+   "slugs": 379,
+   "slugsOverChipBudget": 134,
    "status": "not started",
    "estCreditsToDo": 972
   },
@@ -669,6 +750,8 @@
    "withColors": 0,
    "withLogo": 0,
    "credits": 0,
+   "slugs": 366,
+   "slugsOverChipBudget": 331,
    "status": "not started",
    "estCreditsToDo": 1223
   },
@@ -686,6 +769,8 @@
    "withColors": 0,
    "withLogo": 0,
    "credits": 0,
+   "slugs": 346,
+   "slugsOverChipBudget": 112,
    "status": "not started",
    "estCreditsToDo": 583
   },
@@ -703,6 +788,8 @@
    "withColors": 0,
    "withLogo": 0,
    "credits": 0,
+   "slugs": 335,
+   "slugsOverChipBudget": 276,
    "status": "not started",
    "estCreditsToDo": 948
   },
@@ -720,6 +807,8 @@
    "withColors": 0,
    "withLogo": 0,
    "credits": 0,
+   "slugs": 271,
+   "slugsOverChipBudget": 185,
    "status": "not started",
    "estCreditsToDo": 162
   },
@@ -737,6 +826,8 @@
    "withColors": 0,
    "withLogo": 0,
    "credits": 0,
+   "slugs": 249,
+   "slugsOverChipBudget": 230,
    "status": "not started",
    "estCreditsToDo": 454
   },
@@ -754,6 +845,8 @@
    "withColors": 0,
    "withLogo": 0,
    "credits": 0,
+   "slugs": 224,
+   "slugsOverChipBudget": 187,
    "status": "not started",
    "estCreditsToDo": 1191
   },
@@ -771,6 +864,8 @@
    "withColors": 0,
    "withLogo": 0,
    "credits": 0,
+   "slugs": 199,
+   "slugsOverChipBudget": 167,
    "status": "not started",
    "estCreditsToDo": 964
   },
@@ -788,6 +883,8 @@
    "withColors": 0,
    "withLogo": 0,
    "credits": 0,
+   "slugs": 199,
+   "slugsOverChipBudget": 175,
    "status": "not started",
    "estCreditsToDo": 851
   },
@@ -805,6 +902,8 @@
    "withColors": 0,
    "withLogo": 0,
    "credits": 0,
+   "slugs": 150,
+   "slugsOverChipBudget": 122,
    "status": "not started",
    "estCreditsToDo": 397
   },
@@ -822,6 +921,8 @@
    "withColors": 38,
    "withLogo": 38,
    "credits": 0,
+   "slugs": 126,
+   "slugsOverChipBudget": 108,
    "status": "resolved",
    "resolvedAt": "2026-11-29",
    "estCreditsToDo": 0
@@ -840,6 +941,8 @@
    "withColors": 0,
    "withLogo": 0,
    "credits": 0,
+   "slugs": 107,
+   "slugsOverChipBudget": 84,
    "status": "not started",
    "estCreditsToDo": 227
   },
@@ -857,6 +960,8 @@
    "withColors": 0,
    "withLogo": 0,
    "credits": 0,
+   "slugs": 92,
+   "slugsOverChipBudget": 85,
    "status": "not started",
    "estCreditsToDo": 437
   },
@@ -874,6 +979,8 @@
    "withColors": 0,
    "withLogo": 0,
    "credits": 0,
+   "slugs": 87,
+   "slugsOverChipBudget": 55,
    "status": "not started",
    "estCreditsToDo": 251
   },
@@ -891,6 +998,8 @@
    "withColors": 0,
    "withLogo": 0,
    "credits": 0,
+   "slugs": 86,
+   "slugsOverChipBudget": 62,
    "status": "not started",
    "estCreditsToDo": 8
   },
@@ -908,6 +1017,8 @@
    "withColors": 0,
    "withLogo": 0,
    "credits": 0,
+   "slugs": 81,
+   "slugsOverChipBudget": 80,
    "status": "not started",
    "estCreditsToDo": 219
   }
