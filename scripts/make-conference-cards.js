@@ -83,6 +83,10 @@ const MAX_STRETCH = 1.25;   // keep in step with MAX_LOGO_STRETCH in render_card
 const SITE = (val('site', 'https://joinmoov.com') || '').replace(/\/$/, '');
 
 const enriched = require('../data/schools.json');
+/** Card-only sharper logos, for schools whose stored logo prints blurry. */
+let logoOverrides = {};
+try { logoOverrides = require('../data/card-logo-overrides.json'); } catch (_) {}
+
 let promoted = {};
 try { promoted = require('../data/schools-district.json').schools || {}; } catch (_) {}
 
@@ -99,7 +103,7 @@ function recordFor(slug) {
 }
 
 function cardJson(rec) {
-  const logo = rec.logo || rec.logoAny || null;
+  const logo = (logoOverrides[rec.slug] && logoOverrides[rec.slug].logo) || rec.logo || rec.logoAny || null;
   const j = {
     schoolName: rec.name,
     studentName: STUDENT,
