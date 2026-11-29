@@ -49,6 +49,11 @@ const STUDENT = val('student', 'Bart Simpson');
 const YEAR_L = val('year-left', '2026');
 const YEAR_R = val('year-right', '2027');
 const WIDTH = Number(val('width', 1360));
+/**
+ * Where the card's QR points. The booth prints a card, the prospect scans it
+ * and lands on their own school's page. Override with --site for staging.
+ */
+const SITE = (val('site', 'https://joinmoov.com') || '').replace(/\/$/, '');
 
 const enriched = require('../data/schools.json');
 let promoted = {};
@@ -73,7 +78,7 @@ function cardJson(rec) {
     studentName: STUDENT,
     yearLeft: YEAR_L,
     yearRight: YEAR_R,
-    barcodeValue: (rec.nces || rec.slug).toString().slice(-10).toUpperCase(),
+    qrUrl: `${SITE}/example/${rec.slug}`,
     footerText: 'TAP THIS ID TO YOUR PHONE',
     width: WIDTH,
     showColors: Boolean(rec.colors),

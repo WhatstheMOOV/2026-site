@@ -253,6 +253,28 @@ def contain_fit(img, target_w, target_h):
 # Barcode generation (Code 128-style visual; not a real scannable barcode
 # unless a barcode image path is supplied in the JSON)
 # -----------------------------------------------------------------------------
+def make_qr(text, size):
+    """
+    A real, scannable QR carrying `text`, rendered `size` x `size`.
+
+    This replaces the mock barcode on conference cards: the bars were a visual
+    prop with no information in them, whereas the QR takes a prospect straight
+    to that school's own /example page from the booth.
+
+    Error correction is M -- a card gets handled, and a URL this short has
+    plenty of room spare at that level.
+    """
+    import qrcode
+    from qrcode.constants import ERROR_CORRECT_M
+
+    q = qrcode.QRCode(version=None, error_correction=ERROR_CORRECT_M,
+                      box_size=10, border=1)
+    q.add_data(text)
+    q.make(fit=True)
+    img = q.make_image(fill_color="black", back_color="white").convert("RGBA")
+    return img.resize((size, size), Image.NEAREST)   # keep the modules crisp
+
+
 def _mix(c, other, amount):
     """Blend colour `c` toward `other` by `amount` (0 = c, 1 = other)."""
     return tuple(int(c[i] + (other[i] - c[i]) * amount) for i in range(3)) + (255,)
@@ -712,8 +734,16 @@ def render_card(data, output_path):
 
     # ---------- Barcode (bottom right) — on a white pad ----------
     barcode = load_image_safe(_pick(data, "barcodePath", "barcodeUrl", "barcode"))
-    bc_w = int(width * 0.32)
-    bc_h = int(height * 0.16)
+    qr_text = _pick(data, "qrUrl", "qrValue", "qr")
+
+    if qr_text and barcode is None:
+        # A QR is square, so it gets a square slot sized to the strip rather
+        # than the wide rectangle the barcode used.
+        bc_h = int(height * 0.30)
+        bc_w = bc_h
+    else:
+        bc_w = int(width * 0.32)
+        bc_h = int(height * 0.16)
     bc_x = width - int(width * 0.04) - bc_w
     bc_y = int(height * (1 - 0.12)) - bc_h
     # White pad for legibility over photo backgrounds
@@ -728,6 +758,9 @@ def render_card(data, output_path):
         new_h = int(bh * (bc_w / bw))
         barcode = barcode.resize((bc_w, new_h), Image.LANCZOS)
         card.paste(barcode, (bc_x, bc_y + (bc_h - new_h)), barcode)
+    elif qr_text:
+        qr_img = make_qr(str(qr_text), bc_w)
+        card.paste(qr_img, (bc_x, bc_y), qr_img)
     else:
         bc_img = make_barcode(barcode_value, bc_w, bc_h)
         card.paste(bc_img, (bc_x, bc_y), bc_img)
