@@ -40,9 +40,7 @@ const G = {
   year:    { center: 0.761, font: 0.0929 },
   circle:  { center: 0.457, dia: 0.312, offsetY: 0.016 },
   name:    { x: 0.040, centerY: 0.763, font: 0.0788 },
-
-  barcode: { x0: 0.668, x1: 0.922, y0: 0.733, y1: 0.807 },
-  footer:  { centerY: 0.868, font: 0.0442, right: 0.957 },
+  nfc:     { right: 0.042, top: 0.765, size: 0.12 },
 };
 
 const px = (frac, basis) => Math.round(frac * basis);
@@ -229,17 +227,33 @@ const textRow = ({ left, width, centerY, font, align, extra }, children) =>
   }, Array.isArray(children) ? children : [box({}, children)]);
 const img = (src, style) => ({ type: 'img', props: { src, style } });
 
-/** Deterministic bar widths, so a given ID always draws the same code. */
-function barcodeBars(seed, count) {
-  const bars = [];
-  let h = 0;
-  for (let i = 0; i < String(seed).length; i++) h = (h * 31 + String(seed).charCodeAt(i)) >>> 0;
-  for (let i = 0; i < count; i++) {
-    h = (h * 1103515245 + 12345) >>> 0;
-    bars.push(1 + (h % 3));
-  }
-  return bars;
+
+/**
+ * The NFC mark, as a data-URI SVG. The page animates this glyph; a PNG cannot,
+ * so the still carries the same shape with its halo baked in.
+ */
+function nfcMark() {
+  const svg =
+    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">' +
+      '<defs>' +
+        '<radialGradient id="h">' +
+          '<stop offset="0%" stop-color="#fff" stop-opacity=".55"/>' +
+          '<stop offset="42%" stop-color="#fff" stop-opacity=".14"/>' +
+          '<stop offset="70%" stop-color="#fff" stop-opacity="0"/>' +
+        '</radialGradient>' +
+      '</defs>' +
+      '<circle cx="16" cy="16" r="16" fill="url(#h)"/>' +
+      '<g transform="translate(6.6 4)" fill="none" stroke="#fff" stroke-width="2.1" ' +
+         'stroke-linecap="round" opacity=".95">' +
+        '<circle cx="3.4" cy="12" r="1.5" fill="#fff" stroke="none"/>' +
+        '<path d="M5.77 8.45 A4.5 4.5 0 0 1 5.77 15.55"/>' +
+        '<path d="M8.54 4.91 A9 9 0 0 1 8.54 19.09"/>' +
+        '<path d="M11.31 1.36 A13.5 13.5 0 0 1 11.31 22.64"/>' +
+      '</g>' +
+    '</svg>';
+  return 'data:image/svg+xml;base64,' + Buffer.from(svg, 'utf8').toString('base64');
 }
+
 function card({ name, accent, logo, background, studentId, now }) {
   const art = loadLocalArt();
 
@@ -268,11 +282,6 @@ function card({ name, accent, logo, background, studentId, now }) {
 
   const tFont = titleFont(name, CH);
   const nameFont = px(G.name.font, CH);
-  const bcX0 = px(G.barcode.x0, CW);
-  const bcX1 = px(G.barcode.x1, CW);
-  const bcY0 = px(G.barcode.y0, CH);
-  const bcY1 = px(G.barcode.y1, CH);
-  const footFont = px(G.footer.font, CH);
 
   const inner = [];
 
@@ -354,26 +363,14 @@ function card({ name, accent, logo, background, studentId, now }) {
     extra: { fontWeight: 900, color: INK, textShadow: outline('#ffffff', 2) },
   }, 'BART SIMPSON'));
 
-  // Barcode.
-  const bars = barcodeBars(studentId, 48);
+  // NFC mark, bottom right.
+  const nfcSize = px(G.nfc.size, CW);
   inner.push(box({
-    position: 'absolute', left: bcX0, top: bcY0, width: bcX1 - bcX0, height: bcY1 - bcY0,
-    backgroundColor: '#ffffff', alignItems: 'center', justifyContent: 'center',
-    padding: '5px 8px',
-  }, [
-    box({ alignItems: 'stretch', height: '100%', width: '100%', justifyContent: 'space-between' },
-      bars.map((w) => box({ width: w, backgroundColor: INK }))),
-  ]));
-
-  // Call to action + MOOV mark.
-  inner.push(textRow({
-    left: 0, width: px(G.footer.right, CW), centerY: px(G.footer.centerY, CH),
-    font: footFont, align: 'flex-end',
-    extra: { fontWeight: 800, color: INK },
-  }, [
-    box({}, 'TAP THIS ID TO YOUR PHONE'),
-    ...(art.moov ? [img(art.moov, { width: Math.round(footFont * 1.3), height: Math.round(footFont * 1.3), marginLeft: 8 })] : []),
-  ]));
+    position: 'absolute',
+    left: CW - px(G.nfc.right, CW) - nfcSize,
+    top: px(G.nfc.top, CH),
+    width: nfcSize, height: nfcSize,
+  }, [img(nfcMark(), { width: nfcSize, height: nfcSize })]));
 
   const cardEl = box({
     position: 'absolute', left: CX, top: CY, width: CW, height: CH,
