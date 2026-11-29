@@ -1,0 +1,555 @@
+{
+ "state": "RI",
+ "note": "high-confidence only; merge into data/schools.json after review",
+ "districts": {
+  "4400004": {
+   "district": "Davies Career and Tech",
+   "state": "RI",
+   "domain": "daviestech.org",
+   "url": "https://daviestech.org/",
+   "colors": {
+    "primary": "#c6b481",
+    "secondary": "#a8986b"
+   },
+   "logo": "https://media.brand.dev/1a56da6d-b44c-4715-8f14-ebb1295b4a53.png",
+   "schools": 1,
+   "evidence": [
+    "own-zip:02865",
+    "own-area-code:401",
+    "town+postal:Lincoln",
+    "name:davies+career"
+   ],
+   "source": "search"
+  },
+  "4400015": {
+   "district": "Blackstone Valley Prep A RI Mayoral Academy",
+   "state": "RI",
+   "domain": "blackstonevalleyprep.org",
+   "url": "https://blackstonevalleyprep.org/",
+   "colors": {
+    "primary": "#3858e9",
+    "secondary": "#04144c"
+   },
+   "logo": "https://media.brand.dev/8a306cfc-97d2-46f3-a945-07ee8f11ef2c.png",
+   "schools": 3,
+   "evidence": [
+    "own-zip:02864",
+    "town+postal:Cumberland",
+    "name:blackstone+valley+prep"
+   ],
+   "source": "search"
+  },
+  "4400017": {
+   "district": "The Greene School",
+   "state": "RI",
+   "domain": "tgsri.org",
+   "url": "https://tgsri.org/",
+   "colors": {
+    "primary": "#008848",
+    "secondary": "#51b540"
+   },
+   "logo": "https://media.brand.dev/fac704b7-2602-472e-9eb8-d468636c3608.png",
+   "schools": 1,
+   "evidence": [
+    "own-zip:02817",
+    "own-area-code:401",
+    "town+postal:West Greenwich",
+    "name:greene"
+   ],
+   "source": "search"
+  },
+  "4400019": {
+   "district": "Rhode Island Nurses Institute Middle College",
+   "state": "RI",
+   "domain": "nursesmc.org",
+   "url": "https://nursesmc.org/",
+   "colors": {
+    "primary": "#f2582f",
+    "secondary": "#274f67"
+   },
+   "logo": "https://media.brand.dev/b3c3efd3-2964-456e-bc4c-e9f2d89517bb.png",
+   "schools": 1,
+   "evidence": [
+    "own-area-code:401",
+    "town+postal:Providence",
+    "name:rhode+island+nurses+institute+middle+college"
+   ],
+   "source": "search"
+  },
+  "4400021": {
+   "district": "Achievement First Rhode Island",
+   "state": "RI",
+   "domain": "afprovidencehigh.org",
+   "url": "https://www.afprovidencehigh.org/",
+   "colors": {
+    "primary": "#cc0001",
+    "secondary": "#ca3532"
+   },
+   "logo": "https://media.brand.dev/bdd3af7f-0cd5-42c0-b8f7-fd87fbf5b87e.png",
+   "schools": 3,
+   "evidence": [
+    "own-zip:02907",
+    "own-area-code:401",
+    "town+postal:Providence",
+    "name:achievement+first+rhode+island"
+   ],
+   "source": "search"
+  },
+  "4400024": {
+   "district": "Sheila Skip Nowell Leadership Academy",
+   "state": "RI",
+   "domain": "nowellacademy.org",
+   "url": "https://www.nowellacademy.org/",
+   "colors": {
+    "primary": "#953b52",
+    "secondary": "#fca46d"
+   },
+   "logo": "https://media.brand.dev/f2a13eee-2ecd-4ae7-9874-3906ac18c886.png",
+   "schools": 1,
+   "evidence": [
+    "own-zip:02903",
+    "own-area-code:401",
+    "town+postal:Providence",
+    "name:sheila+skip+nowell+leadership"
+   ],
+   "source": "search"
+  },
+  "4400025": {
+   "district": "Village Green Virtual",
+   "state": "RI",
+   "domain": "vgonline.org",
+   "url": "https://vgonline.org/",
+   "colors": {
+    "primary": "#11533e",
+    "secondary": "#42721b"
+   },
+   "logo": "https://media.brand.dev/a8a278bb-1ac2-48d6-ad3c-546f80d9ba59.png",
+   "schools": 1,
+   "evidence": [
+    "own-zip:02903",
+    "town+postal:Providence",
+    "name:village+green"
+   ],
+   "source": "search"
+  },
+  "4400032": {
+   "district": "Paul Cuffee Charter Sch",
+   "state": "RI",
+   "domain": "paulcuffee.org",
+   "url": "https://www.paulcuffee.org/",
+   "colors": {
+    "primary": "#3286b8",
+    "secondary": "#d6e8ef"
+   },
+   "logo": "https://media.brand.dev/86afe131-cda4-494a-ac0d-56894cd268ed.jpg",
+   "schools": 2,
+   "evidence": [
+    "own-zip:02909",
+    "own-area-code:401",
+    "town+postal:Providence",
+    "name:paul+cuffee"
+   ],
+   "source": "search"
+  },
+  "4400036": {
+   "district": "Blackstone Academy",
+   "state": "RI",
+   "domain": "blackstoneacademy.org",
+   "url": "https://www.blackstoneacademy.org/",
+   "colors": {
+    "primary": "#00887b",
+    "secondary": "#6b6b6b"
+   },
+   "logo": "https://media.brand.dev/0d06b133-dc10-4cb5-837e-5e2ebc04ef0a.png",
+   "schools": 1,
+   "evidence": [
+    "own-zip:02860",
+    "own-area-code:401",
+    "town+postal:Pawtucket",
+    "name:blackstone"
+   ],
+   "source": "search"
+  },
+  "4400065": {
+   "district": "Bristol Warren",
+   "state": "RI",
+   "domain": "bwrsd.org",
+   "url": "https://www.bwrsd.org/",
+   "colors": {
+    "primary": "#59077d",
+    "secondary": "#5c5c5c"
+   },
+   "logo": "https://media.brand.dev/09be4ce7-2390-4d31-8ee9-9493baab612a.png",
+   "schools": 2,
+   "evidence": [
+    "own-zip:02885",
+    "own-area-code:401",
+    "town+postal:Warren"
+   ],
+   "source": "search"
+  },
+  "4400090": {
+   "district": "Burrillville",
+   "state": "RI",
+   "domain": "bsd-ri.net",
+   "url": "https://www.bsd-ri.net/",
+   "colors": {
+    "primary": "#232244",
+    "secondary": "#6358f2"
+   },
+   "logo": "https://media.brand.dev/30347b32-2e9b-40b1-a664-14ee7fe0ad63.png",
+   "schools": 2,
+   "evidence": [
+    "own-zip:02830",
+    "own-area-code:401",
+    "town+postal:Harrisville",
+    "name:burrillville"
+   ],
+   "source": "search"
+  },
+  "4400150": {
+   "district": "Chariho",
+   "state": "RI",
+   "domain": "chariho.k12.ri.us",
+   "url": "https://www.chariho.k12.ri.us/",
+   "colors": {
+    "primary": "#254f1a",
+    "secondary": "#eebb58"
+   },
+   "logo": "https://media.brand.dev/a165f586-14fa-47b1-b012-94301fbe91d8.png",
+   "schools": 3,
+   "evidence": [
+    "k12-state-domain",
+    "own-zip:02894",
+    "own-area-code:401",
+    "town+postal:Wood River Junction",
+    "name:chariho"
+   ],
+   "source": "pattern"
+  },
+  "4400210": {
+   "district": "Coventry",
+   "state": "RI",
+   "domain": "coventryschools.net",
+   "url": "https://www.coventryschools.net/",
+   "colors": {
+    "primary": "#000000",
+    "secondary": "#6e5a49"
+   },
+   "logo": "https://media.brand.dev/fe3de0f1-7bfd-48cf-88db-f87aebc47c08.png",
+   "schools": 3,
+   "evidence": [
+    "own-zip:02816",
+    "own-area-code:401"
+   ],
+   "source": "pattern"
+  },
+  "4400240": {
+   "district": "Cranston",
+   "state": "RI",
+   "domain": "cpsed.net",
+   "url": "https://www.cpsed.net/",
+   "colors": {
+    "primary": "#fabd14",
+    "secondary": "#3c4ca4"
+   },
+   "logo": "https://media.brand.dev/9dee8155-1ef0-4cd8-8a5b-bcb1e02cebf4.png",
+   "schools": 8,
+   "evidence": [
+    "own-zip:02910",
+    "own-area-code:401",
+    "town+postal:Cranston"
+   ],
+   "source": "search"
+  },
+  "4400270": {
+   "district": "Cumberland",
+   "state": "RI",
+   "domain": "cumberlandschools.org",
+   "url": "https://cumberlandschools.org/",
+   "colors": {
+    "primary": "#00489d",
+    "secondary": "#3a3cae"
+   },
+   "logo": "https://media.brand.dev/3b01a418-cb62-410f-9dd2-62d01b60cb62.png",
+   "schools": 3,
+   "evidence": [
+    "own-zip:02864",
+    "own-area-code:401",
+    "town+postal:Cumberland"
+   ],
+   "source": "pattern"
+  },
+  "4400300": {
+   "district": "East Greenwich",
+   "state": "RI",
+   "domain": "egsd.net",
+   "url": "https://www.egsd.net/",
+   "colors": {
+    "primary": "#000000",
+    "secondary": "#8e181d"
+   },
+   "logo": "https://media.brand.dev/bfbe89d9-e15d-4695-b035-91430dcefe62.png",
+   "schools": 2,
+   "evidence": [
+    "own-zip:02818",
+    "own-area-code:401",
+    "town+postal:East Greenwich"
+   ],
+   "source": "search"
+  },
+  "4400330": {
+   "district": "East Providence",
+   "state": "RI",
+   "domain": "epschoolsri.org",
+   "url": "https://epschoolsri.org/",
+   "colors": {
+    "primary": "#c01c2b",
+    "secondary": "#d4949c"
+   },
+   "logo": "https://media.brand.dev/8da0aeb9-c75d-448a-8ad9-15d957294da9.png",
+   "schools": 4,
+   "evidence": [
+    "own-zip:02914",
+    "own-area-code:401",
+    "town+postal:East Providence"
+   ],
+   "source": "search"
+  },
+  "4400420": {
+   "district": "Foster-Glocester",
+   "state": "RI",
+   "domain": "fg.k12.ri.us",
+   "url": "https://www.fg.k12.ri.us/",
+   "colors": {
+    "primary": "#007a53",
+    "secondary": "#3d8659"
+   },
+   "logo": "https://media.brand.dev/3f15fd42-96cb-440a-ba8c-0b8fdef35dd2.png",
+   "schools": 2,
+   "evidence": [
+    "k12-state-domain",
+    "own-zip:02857",
+    "own-area-code:401",
+    "name:foster+glocester"
+   ],
+   "source": "search"
+  },
+  "4400510": {
+   "district": "Jamestown",
+   "state": "RI",
+   "domain": "jamestownschools.org",
+   "url": "https://www.jamestownschools.org/",
+   "colors": {
+    "primary": "#000000",
+    "secondary": "#a7a8a8"
+   },
+   "logo": "https://media.brand.dev/66d1ccba-c404-4d7b-92ec-5275a51bcbf9.png",
+   "schools": 1,
+   "evidence": [
+    "own-zip:02835",
+    "own-area-code:401",
+    "town+postal:Jamestown"
+   ],
+   "source": "pattern"
+  },
+  "4400540": {
+   "district": "Johnston",
+   "state": "RI",
+   "domain": "johnstonschools.org",
+   "url": "https://johnstonschools.org/",
+   "colors": {
+    "primary": "#9fdcf8",
+    "secondary": "#bed3e0"
+   },
+   "logo": "https://media.brand.dev/80614e52-91d5-4618-9cd5-6e87b9bf25ad.png",
+   "schools": 2,
+   "evidence": [
+    "own-zip:02919",
+    "own-area-code:401",
+    "town+postal:Johnston"
+   ],
+   "source": "pattern"
+  },
+  "4400570": {
+   "district": "Lincoln",
+   "state": "RI",
+   "domain": "lincolnps.org",
+   "url": "https://www.lincolnps.org/",
+   "colors": {
+    "primary": "#1c1564",
+    "secondary": "#2f1239"
+   },
+   "logo": "https://media.brand.dev/bc5e6378-6221-41eb-b847-667babf7ea0a.png",
+   "schools": 2,
+   "evidence": [
+    "own-zip:02865",
+    "own-area-code:401"
+   ],
+   "source": "pattern"
+  },
+  "4400660": {
+   "district": "Narragansett",
+   "state": "RI",
+   "domain": "nssk12.org",
+   "url": "https://www.nssk12.org/",
+   "colors": {
+    "primary": "#ffffff",
+    "secondary": "#c4585a"
+   },
+   "logo": "https://media.brand.dev/31251592-4cb4-4c38-9bbe-d928d0ddcdef.svg",
+   "schools": 2,
+   "evidence": [
+    "own-zip:02882",
+    "own-area-code:401",
+    "town+postal:Narragansett"
+   ],
+   "source": "search"
+  },
+  "4400780": {
+   "district": "North Providence",
+   "state": "RI",
+   "domain": "nprovschools.org",
+   "url": "https://nprovschools.org/",
+   "colors": {
+    "primary": "#3858e9",
+    "secondary": "#1b5a9c"
+   },
+   "logo": "https://media.brand.dev/bdb97684-57b9-43bc-ae39-41d41f7bd109.png",
+   "schools": 3,
+   "evidence": [
+    "own-zip:02904",
+    "own-area-code:401",
+    "town+postal:North Providence"
+   ],
+   "source": "search"
+  },
+  "4400810": {
+   "district": "North Smithfield",
+   "state": "RI",
+   "domain": "nsps.us",
+   "url": "https://www.nsps.us/",
+   "colors": {
+    "primary": "#006a41",
+    "secondary": null
+   },
+   "logo": "https://media.brand.dev/0e7d2563-a166-4f70-b60a-d9e1d7a9efb9.png",
+   "schools": 2,
+   "evidence": [
+    "own-zip:02896",
+    "own-area-code:401",
+    "town+postal:North Smithfield"
+   ],
+   "source": "pattern"
+  },
+  "4400840": {
+   "district": "Pawtucket",
+   "state": "RI",
+   "domain": "psdri.net",
+   "url": "https://www.psdri.net/",
+   "colors": {
+    "primary": "#f35424",
+    "secondary": "#0470a9"
+   },
+   "logo": "https://media.brand.dev/f854f644-6957-44c7-b8f6-0b413bceeb49.png",
+   "schools": 6,
+   "evidence": [
+    "own-zip:02860",
+    "own-area-code:401",
+    "town+postal:Pawtucket"
+   ],
+   "source": "search"
+  },
+  "4400900": {
+   "district": "Providence",
+   "state": "RI",
+   "domain": "providenceschools.org",
+   "url": "https://www.providenceschools.org/",
+   "colors": {
+    "primary": "#cf1e46",
+    "secondary": "#dc8ca4"
+   },
+   "logo": "https://media.brand.dev/0e81c6c2-7c68-4575-82cb-4a332af1cd18.png",
+   "schools": 17,
+   "evidence": [
+    "own-zip:02903",
+    "own-area-code:401",
+    "town+postal:Providence"
+   ],
+   "source": "pattern"
+  },
+  "4401020": {
+   "district": "South Kingstown",
+   "state": "RI",
+   "domain": "skschools.net",
+   "url": "https://www.skschools.net/",
+   "colors": {
+    "primary": "#232967",
+    "secondary": "#434884"
+   },
+   "logo": "https://media.brand.dev/7f1855a9-7c4d-440b-87e5-cf3ea05845e8.png",
+   "schools": 2,
+   "evidence": [
+    "own-zip:02879",
+    "own-area-code:401",
+    "town+postal:Wakefield",
+    "name:south+kingstown"
+   ],
+   "source": "search"
+  },
+  "4401170": {
+   "district": "Westerly",
+   "state": "RI",
+   "domain": "wpsri.org",
+   "url": "https://www.wpsri.org/",
+   "colors": {
+    "primary": "#1e2768",
+    "secondary": "#7c7c7c"
+   },
+   "logo": "https://media.brand.dev/f17730ec-dbde-48d2-be64-1916addcd29f.png",
+   "schools": 2,
+   "evidence": [
+    "own-zip:02891",
+    "own-area-code:401"
+   ],
+   "source": "pattern"
+  },
+  "4401200": {
+   "district": "Woonsocket",
+   "state": "RI",
+   "domain": "woonsocketschools.com",
+   "url": "https://www.woonsocketschools.com/",
+   "colors": {
+    "primary": "#893e40",
+    "secondary": "#59161d"
+   },
+   "logo": "https://media.brand.dev/c3af939f-7600-4504-a3a2-e63e037cd8fa.png",
+   "schools": 4,
+   "evidence": [
+    "own-zip:02895",
+    "own-area-code:401",
+    "town+postal:Woonsocket"
+   ],
+   "source": "pattern"
+  },
+  "4401201": {
+   "district": "Excel Academy Rhode Island",
+   "state": "RI",
+   "domain": "excelacademy.org",
+   "url": "https://www.excelacademy.org/",
+   "colors": {
+    "primary": "#ffc91b",
+    "secondary": "#1c2c54"
+   },
+   "logo": "https://media.brand.dev/2272633b-e34a-4c40-a5dd-a2c0ac4bf5a6.svg",
+   "schools": 1,
+   "evidence": [
+    "own-zip:02911",
+    "own-area-code:401",
+    "town+postal:North Providence",
+    "name:excel+rhode+island"
+   ],
+   "source": "search"
+  }
+ }
+}

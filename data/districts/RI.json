@@ -1,0 +1,1300 @@
+{
+ "state": "RI",
+ "resolvedAt": "2026-11-29",
+ "districts": [
+  {
+   "leaid": "4400900",
+   "district": "Providence",
+   "state": "RI",
+   "towns": [
+    "Providence"
+   ],
+   "enrollment": 10946,
+   "schools": 17,
+   "domain": "providenceschools.org",
+   "url": "https://www.providenceschools.org/",
+   "title": "Home - Providence Schools",
+   "confidence": "high",
+   "source": "pattern",
+   "signals": [
+    "own-zip:02903",
+    "own-area-code:401",
+    "town+postal:Providence"
+   ],
+   "reason": "verified",
+   "colors": {
+    "primary": "#cf1e46",
+    "secondary": "#dc8ca4"
+   },
+   "logo": "https://media.brand.dev/0e81c6c2-7c68-4575-82cb-4a332af1cd18.png",
+   "brandName": "Providence Schools"
+  },
+  {
+   "leaid": "4400240",
+   "district": "Cranston",
+   "state": "RI",
+   "towns": [
+    "Cranston"
+   ],
+   "enrollment": 5685,
+   "schools": 8,
+   "domain": "cpsed.net",
+   "url": "https://www.cpsed.net/",
+   "title": "Cranston Public School District",
+   "confidence": "high",
+   "source": "search",
+   "signals": [
+    "own-zip:02910",
+    "own-area-code:401",
+    "town+postal:Cranston"
+   ],
+   "reason": "verified",
+   "colors": {
+    "primary": "#fabd14",
+    "secondary": "#3c4ca4"
+   },
+   "logo": "https://media.brand.dev/9dee8155-1ef0-4cd8-8a5b-bcb1e02cebf4.png",
+   "brandName": "Cranston Public School District"
+  },
+  {
+   "leaid": "4401110",
+   "district": "Warwick",
+   "state": "RI",
+   "towns": [
+    "Warwick"
+   ],
+   "enrollment": 4006,
+   "schools": 5,
+   "domain": "warwickschools.org",
+   "url": "https://www.warwickschools.org/",
+   "title": null,
+   "confidence": "blocked",
+   "source": "pattern",
+   "signals": [],
+   "reason": "reachable but behind bot protection (Client Challenge) — confirm in a browser",
+   "colors": null,
+   "logo": null,
+   "brandName": null
+  },
+  {
+   "leaid": "4400840",
+   "district": "Pawtucket",
+   "state": "RI",
+   "towns": [
+    "Pawtucket"
+   ],
+   "enrollment": 3862,
+   "schools": 6,
+   "domain": "psdri.net",
+   "url": "https://www.psdri.net/",
+   "title": "Pawtucket School Department &#8211; ALL IN, ALL YEAR, ALL PAWTUCKET",
+   "confidence": "high",
+   "source": "search",
+   "signals": [
+    "own-zip:02860",
+    "own-area-code:401",
+    "town+postal:Pawtucket"
+   ],
+   "reason": "verified",
+   "colors": {
+    "primary": "#f35424",
+    "secondary": "#0470a9"
+   },
+   "logo": "https://media.brand.dev/f854f644-6957-44c7-b8f6-0b413bceeb49.png",
+   "brandName": "Pawtucket School Department"
+  },
+  {
+   "leaid": "4400330",
+   "district": "East Providence",
+   "state": "RI",
+   "towns": [
+    "East Providence",
+    "Riverside"
+   ],
+   "enrollment": 2804,
+   "schools": 4,
+   "domain": "epschoolsri.org",
+   "url": "https://epschoolsri.org/",
+   "title": "East Providence School Department - Home",
+   "confidence": "high",
+   "source": "search",
+   "signals": [
+    "own-zip:02914",
+    "own-area-code:401",
+    "town+postal:East Providence"
+   ],
+   "reason": "verified",
+   "colors": {
+    "primary": "#c01c2b",
+    "secondary": "#d4949c"
+   },
+   "logo": "https://media.brand.dev/8da0aeb9-c75d-448a-8ad9-15d957294da9.png",
+   "brandName": "East Providence School Department"
+  },
+  {
+   "leaid": "4401200",
+   "district": "Woonsocket",
+   "state": "RI",
+   "towns": [
+    "Woonsocket"
+   ],
+   "enrollment": 2725,
+   "schools": 4,
+   "domain": "woonsocketschools.com",
+   "url": "https://www.woonsocketschools.com/",
+   "title": "Woonsocket Education Department",
+   "confidence": "high",
+   "source": "pattern",
+   "signals": [
+    "own-zip:02895",
+    "own-area-code:401",
+    "town+postal:Woonsocket"
+   ],
+   "reason": "verified",
+   "colors": {
+    "primary": "#893e40",
+    "secondary": "#59161d"
+   },
+   "logo": "https://media.brand.dev/c3af939f-7600-4504-a3a2-e63e037cd8fa.png",
+   "brandName": "Woonsocket Education Department"
+  },
+  {
+   "leaid": "4400270",
+   "district": "Cumberland",
+   "state": "RI",
+   "towns": [
+    "Cumberland"
+   ],
+   "enrollment": 2553,
+   "schools": 3,
+   "domain": "cumberlandschools.org",
+   "url": "https://cumberlandschools.org/",
+   "title": "Home Page - Cumberland School Department",
+   "confidence": "high",
+   "source": "pattern",
+   "signals": [
+    "own-zip:02864",
+    "own-area-code:401",
+    "town+postal:Cumberland"
+   ],
+   "reason": "verified",
+   "colors": {
+    "primary": "#00489d",
+    "secondary": "#3a3cae"
+   },
+   "logo": "https://media.brand.dev/3b01a418-cb62-410f-9dd2-62d01b60cb62.png",
+   "brandName": "Cumberland School Department"
+  },
+  {
+   "leaid": "4400210",
+   "district": "Coventry",
+   "state": "RI",
+   "towns": [
+    "Coventry"
+   ],
+   "enrollment": 2145,
+   "schools": 3,
+   "domain": "coventryschools.net",
+   "url": "https://www.coventryschools.net/",
+   "title": "Home - Coventry Public School District",
+   "confidence": "high",
+   "source": "pattern",
+   "signals": [
+    "own-zip:02816",
+    "own-area-code:401"
+   ],
+   "reason": "verified",
+   "colors": {
+    "primary": "#000000",
+    "secondary": "#6e5a49"
+   },
+   "logo": "https://media.brand.dev/fe3de0f1-7bfd-48cf-88db-f87aebc47c08.png",
+   "brandName": "Coventry Schools"
+  },
+  {
+   "leaid": "4400750",
+   "district": "North Kingstown",
+   "state": "RI",
+   "towns": [
+    "North Kingstown"
+   ],
+   "enrollment": 2094,
+   "schools": 3,
+   "domain": "nksd.net",
+   "url": "https://www.nksd.net/",
+   "title": null,
+   "confidence": "blocked",
+   "source": "search",
+   "signals": [],
+   "reason": "reachable but behind bot protection (Client Challenge) — confirm in a browser",
+   "colors": null,
+   "logo": null,
+   "brandName": null
+  },
+  {
+   "leaid": "4401140",
+   "district": "West Warwick",
+   "state": "RI",
+   "towns": [
+    "West Warwick"
+   ],
+   "enrollment": 2057,
+   "schools": 2,
+   "domain": null,
+   "url": null,
+   "title": null,
+   "confidence": "unresolved",
+   "source": null,
+   "signals": [],
+   "reason": "no candidate passed verification",
+   "colors": null,
+   "logo": null,
+   "brandName": null
+  },
+  {
+   "leaid": "4400030",
+   "district": "Barrington",
+   "state": "RI",
+   "towns": [
+    "Barrington"
+   ],
+   "enrollment": 1861,
+   "schools": 2,
+   "domain": "barringtonschools.org",
+   "url": "https://www.barringtonschools.org/",
+   "title": null,
+   "confidence": "blocked",
+   "source": "pattern",
+   "signals": [],
+   "reason": "reachable but behind bot protection (Client Challenge) — confirm in a browser",
+   "colors": null,
+   "logo": null,
+   "brandName": null
+  },
+  {
+   "leaid": "4400780",
+   "district": "North Providence",
+   "state": "RI",
+   "towns": [
+    "North Providence"
+   ],
+   "enrollment": 1853,
+   "schools": 3,
+   "domain": "nprovschools.org",
+   "url": "https://nprovschools.org/",
+   "title": "North Providence Public Schools &#8211; To Teach is to Learn Twice",
+   "confidence": "high",
+   "source": "search",
+   "signals": [
+    "own-zip:02904",
+    "own-area-code:401",
+    "town+postal:North Providence"
+   ],
+   "reason": "verified",
+   "colors": {
+    "primary": "#3858e9",
+    "secondary": "#1b5a9c"
+   },
+   "logo": "https://media.brand.dev/bdb97684-57b9-43bc-ae39-41d41f7bd109.png",
+   "brandName": "North Providence Public Schools"
+  },
+  {
+   "leaid": "4400150",
+   "district": "Chariho",
+   "state": "RI",
+   "towns": [
+    "Wood River Junction"
+   ],
+   "enrollment": 1825,
+   "schools": 3,
+   "domain": "chariho.k12.ri.us",
+   "url": "https://www.chariho.k12.ri.us/",
+   "title": "Home - Chariho Regional School District",
+   "confidence": "high",
+   "source": "pattern",
+   "signals": [
+    "k12-state-domain",
+    "own-zip:02894",
+    "own-area-code:401",
+    "town+postal:Wood River Junction",
+    "name:chariho"
+   ],
+   "reason": "verified",
+   "colors": {
+    "primary": "#254f1a",
+    "secondary": "#eebb58"
+   },
+   "logo": "https://media.brand.dev/a165f586-14fa-47b1-b012-94301fbe91d8.png",
+   "brandName": "Home"
+  },
+  {
+   "leaid": "4400570",
+   "district": "Lincoln",
+   "state": "RI",
+   "towns": [
+    "Lincoln"
+   ],
+   "enrollment": 1746,
+   "schools": 2,
+   "domain": "lincolnps.org",
+   "url": "https://www.lincolnps.org/",
+   "title": "Home - Lincoln Public Schools",
+   "confidence": "high",
+   "source": "pattern",
+   "signals": [
+    "own-zip:02865",
+    "own-area-code:401"
+   ],
+   "reason": "verified",
+   "colors": {
+    "primary": "#1c1564",
+    "secondary": "#2f1239"
+   },
+   "logo": "https://media.brand.dev/bc5e6378-6221-41eb-b847-667babf7ea0a.png",
+   "brandName": "Lincoln Public Schools"
+  },
+  {
+   "leaid": "4400540",
+   "district": "Johnston",
+   "state": "RI",
+   "towns": [
+    "Johnston"
+   ],
+   "enrollment": 1546,
+   "schools": 2,
+   "domain": "johnstonschools.org",
+   "url": "https://johnstonschools.org/",
+   "title": "Johnston Public Schools - Home",
+   "confidence": "high",
+   "source": "pattern",
+   "signals": [
+    "own-zip:02919",
+    "own-area-code:401",
+    "town+postal:Johnston"
+   ],
+   "reason": "verified",
+   "colors": {
+    "primary": "#9fdcf8",
+    "secondary": "#bed3e0"
+   },
+   "logo": "https://media.brand.dev/80614e52-91d5-4618-9cd5-6e87b9bf25ad.png",
+   "brandName": "Johnston Public Schools"
+  },
+  {
+   "leaid": "4400065",
+   "district": "Bristol Warren",
+   "state": "RI",
+   "towns": [
+    "Warren",
+    "Bristol"
+   ],
+   "enrollment": 1420,
+   "schools": 2,
+   "domain": "bwrsd.org",
+   "url": "https://www.bwrsd.org/",
+   "title": "Home - Bristol-Warren Regional School District",
+   "confidence": "high",
+   "source": "search",
+   "signals": [
+    "own-zip:02885",
+    "own-area-code:401",
+    "town+postal:Warren"
+   ],
+   "reason": "verified",
+   "colors": {
+    "primary": "#59077d",
+    "secondary": "#5c5c5c"
+   },
+   "logo": "https://media.brand.dev/09be4ce7-2390-4d31-8ee9-9493baab612a.png",
+   "brandName": "Bristol Warren Regional School District"
+  },
+  {
+   "leaid": "4400870",
+   "district": "Portsmouth",
+   "state": "RI",
+   "towns": [
+    "Portsmouth"
+   ],
+   "enrollment": 1389,
+   "schools": 2,
+   "domain": "portsmouthschoolsri.org",
+   "url": "https://www.portsmouthschoolsri.org/",
+   "title": null,
+   "confidence": "blocked",
+   "source": "search",
+   "signals": [],
+   "reason": "reachable but behind bot protection (Client Challenge) — confirm in a browser",
+   "colors": null,
+   "logo": null,
+   "brandName": null
+  },
+  {
+   "leaid": "4400300",
+   "district": "East Greenwich",
+   "state": "RI",
+   "towns": [
+    "East Greenwich"
+   ],
+   "enrollment": 1339,
+   "schools": 2,
+   "domain": "egsd.net",
+   "url": "https://www.egsd.net/",
+   "title": "Home - East Greenwich School District",
+   "confidence": "high",
+   "source": "search",
+   "signals": [
+    "own-zip:02818",
+    "own-area-code:401",
+    "town+postal:East Greenwich"
+   ],
+   "reason": "verified",
+   "colors": {
+    "primary": "#000000",
+    "secondary": "#8e181d"
+   },
+   "logo": "https://media.brand.dev/bfbe89d9-e15d-4695-b035-91430dcefe62.png",
+   "brandName": "East Greenwich School District"
+  },
+  {
+   "leaid": "4400120",
+   "district": "Central Falls",
+   "state": "RI",
+   "towns": [
+    "Central Falls",
+    "Central falls"
+   ],
+   "enrollment": 1327,
+   "schools": 3,
+   "domain": "cfschools.net",
+   "url": "https://www.cfschools.net/",
+   "title": null,
+   "confidence": "blocked",
+   "source": "search",
+   "signals": [],
+   "reason": "reachable but behind bot protection (Client Challenge) — confirm in a browser",
+   "colors": null,
+   "logo": null,
+   "brandName": null
+  },
+  {
+   "leaid": "4401170",
+   "district": "Westerly",
+   "state": "RI",
+   "towns": [
+    "Westerly"
+   ],
+   "enrollment": 1289,
+   "schools": 2,
+   "domain": "wpsri.org",
+   "url": "https://www.wpsri.org/",
+   "title": "Home - Westerly Public Schools",
+   "confidence": "high",
+   "source": "pattern",
+   "signals": [
+    "own-zip:02891",
+    "own-area-code:401"
+   ],
+   "reason": "verified",
+   "colors": {
+    "primary": "#1e2768",
+    "secondary": "#7c7c7c"
+   },
+   "logo": "https://media.brand.dev/f17730ec-dbde-48d2-be64-1916addcd29f.png",
+   "brandName": "Westerly Public Schools"
+  },
+  {
+   "leaid": "4400021",
+   "district": "Achievement First Rhode Island",
+   "state": "RI",
+   "towns": [
+    "Providence",
+    "Cranston"
+   ],
+   "enrollment": 1269,
+   "schools": 3,
+   "domain": "afprovidencehigh.org",
+   "url": "https://www.afprovidencehigh.org/",
+   "title": "Home - Achievement First Providence High School",
+   "confidence": "high",
+   "source": "search",
+   "signals": [
+    "own-zip:02907",
+    "own-area-code:401",
+    "town+postal:Providence",
+    "name:achievement+first+rhode+island"
+   ],
+   "reason": "verified",
+   "colors": {
+    "primary": "#cc0001",
+    "secondary": "#ca3532"
+   },
+   "logo": "https://media.brand.dev/bdd3af7f-0cd5-42c0-b8f7-fd87fbf5b87e.png",
+   "brandName": "Achievement First Providence High School"
+  },
+  {
+   "leaid": "4400420",
+   "district": "Foster-Glocester",
+   "state": "RI",
+   "towns": [
+    "North Scituate"
+   ],
+   "enrollment": 1265,
+   "schools": 2,
+   "domain": "fg.k12.ri.us",
+   "url": "https://www.fg.k12.ri.us/",
+   "title": "Home - Foster-Glocester Regional School District",
+   "confidence": "high",
+   "source": "search",
+   "signals": [
+    "k12-state-domain",
+    "own-zip:02857",
+    "own-area-code:401",
+    "name:foster+glocester"
+   ],
+   "reason": "verified",
+   "colors": {
+    "primary": "#007a53",
+    "secondary": "#3d8659"
+   },
+   "logo": "https://media.brand.dev/3f15fd42-96cb-440a-ba8c-0b8fdef35dd2.png",
+   "brandName": "Home"
+  },
+  {
+   "leaid": "4401020",
+   "district": "South Kingstown",
+   "state": "RI",
+   "towns": [
+    "Wakefield"
+   ],
+   "enrollment": 1242,
+   "schools": 2,
+   "domain": "skschools.net",
+   "url": "https://www.skschools.net/",
+   "title": "Home - South Kingstown School District",
+   "confidence": "high",
+   "source": "search",
+   "signals": [
+    "own-zip:02879",
+    "own-area-code:401",
+    "town+postal:Wakefield",
+    "name:south+kingstown"
+   ],
+   "reason": "verified",
+   "colors": {
+    "primary": "#232967",
+    "secondary": "#434884"
+   },
+   "logo": "https://media.brand.dev/7f1855a9-7c4d-440b-87e5-cf3ea05845e8.png",
+   "brandName": "Home"
+  },
+  {
+   "leaid": "4400990",
+   "district": "Smithfield",
+   "state": "RI",
+   "towns": [
+    "Smithfield"
+   ],
+   "enrollment": 1231,
+   "schools": 2,
+   "domain": "smithfield-ps.org",
+   "url": "https://www.smithfield-ps.org/",
+   "title": null,
+   "confidence": "blocked",
+   "source": "search",
+   "signals": [],
+   "reason": "reachable but behind bot protection (Client Challenge) — confirm in a browser",
+   "colors": null,
+   "logo": null,
+   "brandName": null
+  },
+  {
+   "leaid": "4400015",
+   "district": "Blackstone Valley Prep A RI Mayoral Academy",
+   "state": "RI",
+   "towns": [
+    "Cumberland",
+    "Central Falls",
+    "Lincoln"
+   ],
+   "enrollment": 1108,
+   "schools": 3,
+   "domain": "blackstonevalleyprep.org",
+   "url": "https://blackstonevalleyprep.org/",
+   "title": "Home – Blackstone Valley Prep: A Rhode Island Public Charter School - Rhode Island Charter School | Blackstone Valley Prep Mayoral Academy",
+   "confidence": "high",
+   "source": "search",
+   "signals": [
+    "own-zip:02864",
+    "town+postal:Cumberland",
+    "name:blackstone+valley+prep"
+   ],
+   "reason": "verified",
+   "colors": {
+    "primary": "#3858e9",
+    "secondary": "#04144c"
+   },
+   "logo": "https://media.brand.dev/8a306cfc-97d2-46f3-a945-07ee8f11ef2c.png",
+   "brandName": "Blackstone Valley Prep"
+  },
+  {
+   "leaid": "4400090",
+   "district": "Burrillville",
+   "state": "RI",
+   "towns": [
+    "Harrisville"
+   ],
+   "enrollment": 1103,
+   "schools": 2,
+   "domain": "bsd-ri.net",
+   "url": "https://www.bsd-ri.net/",
+   "title": "Burrillville Public Schools",
+   "confidence": "high",
+   "source": "search",
+   "signals": [
+    "own-zip:02830",
+    "own-area-code:401",
+    "town+postal:Harrisville",
+    "name:burrillville"
+   ],
+   "reason": "verified",
+   "colors": {
+    "primary": "#232244",
+    "secondary": "#6358f2"
+   },
+   "logo": "https://media.brand.dev/30347b32-2e9b-40b1-a664-14ee7fe0ad63.png",
+   "brandName": "Burrillville Public Schools"
+  },
+  {
+   "leaid": "4400720",
+   "district": "Newport",
+   "state": "RI",
+   "towns": [
+    "Newport"
+   ],
+   "enrollment": 1098,
+   "schools": 3,
+   "domain": "newportschools.org",
+   "url": "https://www.newportschools.org/",
+   "title": null,
+   "confidence": "blocked",
+   "source": "pattern",
+   "signals": [],
+   "reason": "reachable but behind bot protection (Client Challenge) — confirm in a browser",
+   "colors": null,
+   "logo": null,
+   "brandName": null
+  },
+  {
+   "leaid": "4400810",
+   "district": "North Smithfield",
+   "state": "RI",
+   "towns": [
+    "North Smithfield"
+   ],
+   "enrollment": 1034,
+   "schools": 2,
+   "domain": "nsps.us",
+   "url": "https://www.nsps.us/",
+   "title": "North Smithfield Public Schools - Home",
+   "confidence": "high",
+   "source": "pattern",
+   "signals": [
+    "own-zip:02896",
+    "own-area-code:401",
+    "town+postal:North Smithfield"
+   ],
+   "reason": "verified",
+   "colors": {
+    "primary": "#006a41",
+    "secondary": null
+   },
+   "logo": "https://media.brand.dev/0e7d2563-a166-4f70-b60a-d9e1d7a9efb9.png",
+   "brandName": "North Smithfield Public Schools"
+  },
+  {
+   "leaid": "4400630",
+   "district": "Middletown",
+   "state": "RI",
+   "towns": [
+    "Middletown"
+   ],
+   "enrollment": 954,
+   "schools": 2,
+   "domain": "mpsri.net",
+   "url": "https://www.mpsri.net/",
+   "title": null,
+   "confidence": "blocked",
+   "source": "search",
+   "signals": [],
+   "reason": "reachable but behind bot protection (Client Challenge) — confirm in a browser",
+   "colors": null,
+   "logo": null,
+   "brandName": null
+  },
+  {
+   "leaid": "4401050",
+   "district": "Tiverton",
+   "state": "RI",
+   "towns": [
+    "Tiverton"
+   ],
+   "enrollment": 929,
+   "schools": 2,
+   "domain": "tivertonschools.org",
+   "url": "https://www.tivertonschools.org/",
+   "title": null,
+   "confidence": "blocked",
+   "source": "pattern",
+   "signals": [],
+   "reason": "reachable but behind bot protection (Client Challenge) — confirm in a browser",
+   "colors": null,
+   "logo": null,
+   "brandName": null
+  },
+  {
+   "leaid": "4400004",
+   "district": "Davies Career and Tech",
+   "state": "RI",
+   "towns": [
+    "Lincoln"
+   ],
+   "enrollment": 898,
+   "schools": 1,
+   "domain": "daviestech.org",
+   "url": "https://daviestech.org/",
+   "title": "Davies Career Technical High School - Home",
+   "confidence": "high",
+   "source": "search",
+   "signals": [
+    "own-zip:02865",
+    "own-area-code:401",
+    "town+postal:Lincoln",
+    "name:davies+career"
+   ],
+   "reason": "verified",
+   "colors": {
+    "primary": "#c6b481",
+    "secondary": "#a8986b"
+   },
+   "logo": "https://media.brand.dev/1a56da6d-b44c-4715-8f14-ebb1295b4a53.png",
+   "brandName": "Daviestech"
+  },
+  {
+   "leaid": "4400003",
+   "district": "MET Career and Tech",
+   "state": "RI",
+   "towns": [
+    "Providence"
+   ],
+   "enrollment": 817,
+   "schools": 1,
+   "domain": "pcta.providenceschools.org",
+   "url": "https://pcta.providenceschools.org/",
+   "title": "Home - Providence Career Technical Academy",
+   "confidence": "low",
+   "source": "search",
+   "signals": [
+    "own-area-code:401",
+    "town+postal:Providence"
+   ],
+   "reason": "in-state but never names \"met\" — probably the town district, not this one",
+   "colors": {
+    "primary": "#5d4b8d",
+    "secondary": "#cf1e46"
+   },
+   "logo": "https://media.brand.dev/234e4931-9218-4722-9572-44e1235040a6.png",
+   "brandName": "Providence Career & Technical Academy"
+  },
+  {
+   "leaid": "4400360",
+   "district": "Exeter-West Greenwich",
+   "state": "RI",
+   "towns": [
+    "West Greenwich"
+   ],
+   "enrollment": 708,
+   "schools": 2,
+   "domain": "ewgrsd.org",
+   "url": "https://www.ewgrsd.org/",
+   "title": null,
+   "confidence": "blocked",
+   "source": "search",
+   "signals": [],
+   "reason": "reachable but behind bot protection (Client Challenge) — confirm in a browser",
+   "colors": null,
+   "logo": null,
+   "brandName": null
+  },
+  {
+   "leaid": "4400960",
+   "district": "Scituate",
+   "state": "RI",
+   "towns": [
+    "North Scituate"
+   ],
+   "enrollment": 647,
+   "schools": 2,
+   "domain": "scituateschoolsri.net",
+   "url": "https://www.scituateschoolsri.net/",
+   "title": null,
+   "confidence": "blocked",
+   "source": "search",
+   "signals": [],
+   "reason": "reachable but behind bot protection (Client Challenge) — confirm in a browser",
+   "colors": null,
+   "logo": null,
+   "brandName": null
+  },
+  {
+   "leaid": "4400660",
+   "district": "Narragansett",
+   "state": "RI",
+   "towns": [
+    "Narragansett"
+   ],
+   "enrollment": 635,
+   "schools": 2,
+   "domain": "nssk12.org",
+   "url": "https://www.nssk12.org/",
+   "title": "Home - Narragansett School System",
+   "confidence": "high",
+   "source": "search",
+   "signals": [
+    "own-zip:02882",
+    "own-area-code:401",
+    "town+postal:Narragansett"
+   ],
+   "reason": "verified",
+   "colors": {
+    "primary": "#ffffff",
+    "secondary": "#c4585a"
+   },
+   "logo": "https://media.brand.dev/31251592-4cb4-4c38-9bbe-d928d0ddcdef.svg",
+   "brandName": "Nssk 12"
+  },
+  {
+   "leaid": "4400019",
+   "district": "Rhode Island Nurses Institute Middle College",
+   "state": "RI",
+   "towns": [
+    "Providence"
+   ],
+   "enrollment": 462,
+   "schools": 1,
+   "domain": "nursesmc.org",
+   "url": "https://nursesmc.org/",
+   "title": "Nonprofit Network of Public Nursing High Schools - Nurses Middle College",
+   "confidence": "high",
+   "source": "search",
+   "signals": [
+    "own-area-code:401",
+    "town+postal:Providence",
+    "name:rhode+island+nurses+institute+middle+college"
+   ],
+   "reason": "verified",
+   "colors": {
+    "primary": "#f2582f",
+    "secondary": "#274f67"
+   },
+   "logo": "https://media.brand.dev/b3c3efd3-2964-456e-bc4c-e9f2d89517bb.png",
+   "brandName": "Nurses Middle College"
+  },
+  {
+   "leaid": "4400032",
+   "district": "Paul Cuffee Charter Sch",
+   "state": "RI",
+   "towns": [
+    "Providence"
+   ],
+   "enrollment": 432,
+   "schools": 2,
+   "domain": "paulcuffee.org",
+   "url": "https://www.paulcuffee.org/",
+   "title": "Paul Cuffee School",
+   "confidence": "high",
+   "source": "search",
+   "signals": [
+    "own-zip:02909",
+    "own-area-code:401",
+    "town+postal:Providence",
+    "name:paul+cuffee"
+   ],
+   "reason": "verified",
+   "colors": {
+    "primary": "#3286b8",
+    "secondary": "#d6e8ef"
+   },
+   "logo": "https://media.brand.dev/86afe131-cda4-494a-ac0d-56894cd268ed.jpg",
+   "brandName": "Paul Cuffee"
+  },
+  {
+   "leaid": "4400008",
+   "district": "Beacon Charter School",
+   "state": "RI",
+   "towns": [
+    "Woonsocket"
+   ],
+   "enrollment": 361,
+   "schools": 2,
+   "domain": "woonsocketschools.com",
+   "url": "https://www.woonsocketschools.com/",
+   "title": "Woonsocket Education Department",
+   "confidence": "low",
+   "source": "search",
+   "signals": [
+    "own-zip:02895",
+    "own-area-code:401",
+    "town+postal:Woonsocket"
+   ],
+   "reason": "in-state but never names \"beacon\" — probably the town district, not this one",
+   "colors": {
+    "primary": "#893e40",
+    "secondary": "#59161d"
+   },
+   "logo": "https://media.brand.dev/c3af939f-7600-4504-a3a2-e63e037cd8fa.png",
+   "brandName": "Woonsocket Education Department"
+  },
+  {
+   "leaid": "4400036",
+   "district": "Blackstone Academy",
+   "state": "RI",
+   "towns": [
+    "Pawtucket"
+   ],
+   "enrollment": 357,
+   "schools": 1,
+   "domain": "blackstoneacademy.org",
+   "url": "https://www.blackstoneacademy.org/",
+   "title": "Blackstone Academy Charter School | Pawtucket, Rhode Island",
+   "confidence": "high",
+   "source": "search",
+   "signals": [
+    "own-zip:02860",
+    "own-area-code:401",
+    "town+postal:Pawtucket",
+    "name:blackstone"
+   ],
+   "reason": "verified",
+   "colors": {
+    "primary": "#00887b",
+    "secondary": "#6b6b6b"
+   },
+   "logo": "https://media.brand.dev/0d06b133-dc10-4cb5-837e-5e2ebc04ef0a.png",
+   "brandName": "Blackstone Academy Charter School"
+  },
+  {
+   "leaid": "4400031",
+   "district": "Highlander",
+   "state": "RI",
+   "towns": [
+    "Warren"
+   ],
+   "enrollment": 340,
+   "schools": 1,
+   "domain": "bwrsd.org",
+   "url": "https://www.bwrsd.org/",
+   "title": "Home - Bristol-Warren Regional School District",
+   "confidence": "low",
+   "source": "search",
+   "signals": [
+    "own-zip:02885",
+    "own-area-code:401",
+    "town+postal:Warren"
+   ],
+   "reason": "in-state but never names \"highlander\" — probably the town district, not this one",
+   "colors": {
+    "primary": "#59077d",
+    "secondary": "#5c5c5c"
+   },
+   "logo": "https://media.brand.dev/09be4ce7-2390-4d31-8ee9-9493baab612a.png",
+   "brandName": "Bristol Warren Regional School District"
+  },
+  {
+   "leaid": "4401201",
+   "district": "Excel Academy Rhode Island",
+   "state": "RI",
+   "towns": [
+    "North Providence"
+   ],
+   "enrollment": 312,
+   "schools": 1,
+   "domain": "excelacademy.org",
+   "url": "https://www.excelacademy.org/",
+   "title": "Excel Academy Charter Schools - Excel Academy Charter School",
+   "confidence": "high",
+   "source": "search",
+   "signals": [
+    "own-zip:02911",
+    "own-area-code:401",
+    "town+postal:North Providence",
+    "name:excel+rhode+island"
+   ],
+   "reason": "verified",
+   "colors": {
+    "primary": "#ffc91b",
+    "secondary": "#1c2c54"
+   },
+   "logo": "https://media.brand.dev/2272633b-e34a-4c40-a5dd-a2c0ac4bf5a6.svg",
+   "brandName": "Excel Academy Charter Schools"
+  },
+  {
+   "leaid": "4400039",
+   "district": "Providence Preparatory Charter",
+   "state": "RI",
+   "towns": [
+    "Providence"
+   ],
+   "enrollment": 244,
+   "schools": 1,
+   "domain": "providenceschools.org",
+   "url": "https://www.providenceschools.org/",
+   "title": "Home - Providence Schools",
+   "confidence": "low",
+   "source": "search",
+   "signals": [
+    "own-area-code:401",
+    "town+postal:Providence"
+   ],
+   "reason": "in-state but never names \"preparatory\" — probably the town district, not this one",
+   "colors": {
+    "primary": "#cf1e46",
+    "secondary": "#dc8ca4"
+   },
+   "logo": "https://media.brand.dev/0e81c6c2-7c68-4575-82cb-4a332af1cd18.png",
+   "brandName": "Providence Schools"
+  },
+  {
+   "leaid": "4400018",
+   "district": "Trinity Academy for the Performing Arts",
+   "state": "RI",
+   "towns": [
+    "Providence"
+   ],
+   "enrollment": 234,
+   "schools": 1,
+   "domain": "providenceschools.org",
+   "url": "https://www.providenceschools.org/",
+   "title": "Home - Providence Schools",
+   "confidence": "low",
+   "source": "search",
+   "signals": [
+    "own-zip:02903",
+    "own-area-code:401",
+    "town+postal:Providence"
+   ],
+   "reason": "in-state but never names \"trinity\" — probably the town district, not this one",
+   "colors": {
+    "primary": "#cf1e46",
+    "secondary": "#dc8ca4"
+   },
+   "logo": "https://media.brand.dev/0e81c6c2-7c68-4575-82cb-4a332af1cd18.png",
+   "brandName": "Providence Schools"
+  },
+  {
+   "leaid": "4400025",
+   "district": "Village Green Virtual",
+   "state": "RI",
+   "towns": [
+    "Providence"
+   ],
+   "enrollment": 203,
+   "schools": 1,
+   "domain": "vgonline.org",
+   "url": "https://vgonline.org/",
+   "title": "Blended Learning School - Village Green Charter School",
+   "confidence": "high",
+   "source": "search",
+   "signals": [
+    "own-zip:02903",
+    "town+postal:Providence",
+    "name:village+green"
+   ],
+   "reason": "verified",
+   "colors": {
+    "primary": "#11533e",
+    "secondary": "#42721b"
+   },
+   "logo": "https://media.brand.dev/a8a278bb-1ac2-48d6-ad3c-546f80d9ba59.png",
+   "brandName": "Village Green Charter School"
+  },
+  {
+   "leaid": "4400510",
+   "district": "Jamestown",
+   "state": "RI",
+   "towns": [
+    "Jamestown"
+   ],
+   "enrollment": 189,
+   "schools": 1,
+   "domain": "jamestownschools.org",
+   "url": "https://www.jamestownschools.org/",
+   "title": "Jamestown School Department",
+   "confidence": "high",
+   "source": "pattern",
+   "signals": [
+    "own-zip:02835",
+    "own-area-code:401",
+    "town+postal:Jamestown"
+   ],
+   "reason": "verified",
+   "colors": {
+    "primary": "#000000",
+    "secondary": "#a7a8a8"
+   },
+   "logo": "https://media.brand.dev/66d1ccba-c404-4d7b-92ec-5275a51bcbf9.png",
+   "brandName": "Jamestown School Department"
+  },
+  {
+   "leaid": "4400017",
+   "district": "The Greene School",
+   "state": "RI",
+   "towns": [
+    "West Greenwich"
+   ],
+   "enrollment": 189,
+   "schools": 1,
+   "domain": "tgsri.org",
+   "url": "https://tgsri.org/",
+   "title": "The Greene School - Home",
+   "confidence": "high",
+   "source": "search",
+   "signals": [
+    "own-zip:02817",
+    "own-area-code:401",
+    "town+postal:West Greenwich",
+    "name:greene"
+   ],
+   "reason": "verified",
+   "colors": {
+    "primary": "#008848",
+    "secondary": "#51b540"
+   },
+   "logo": "https://media.brand.dev/fac704b7-2602-472e-9eb8-d468636c3608.png",
+   "brandName": "The Greene School"
+  },
+  {
+   "leaid": "4400024",
+   "district": "Sheila Skip Nowell Leadership Academy",
+   "state": "RI",
+   "towns": [
+    "Providence"
+   ],
+   "enrollment": 187,
+   "schools": 1,
+   "domain": "nowellacademy.org",
+   "url": "https://www.nowellacademy.org/",
+   "title": "Nowell Leadership Academy",
+   "confidence": "high",
+   "source": "search",
+   "signals": [
+    "own-zip:02903",
+    "own-area-code:401",
+    "town+postal:Providence",
+    "name:sheila+skip+nowell+leadership"
+   ],
+   "reason": "verified",
+   "colors": {
+    "primary": "#953b52",
+    "secondary": "#fca46d"
+   },
+   "logo": "https://media.brand.dev/f2a13eee-2ecd-4ae7-9874-3906ac18c886.png",
+   "brandName": "Sheila \"Skip\" Nowell Academy"
+  },
+  {
+   "leaid": "4400037",
+   "district": "Charette Charter",
+   "state": "RI",
+   "towns": [
+    "Providence"
+   ],
+   "enrollment": 168,
+   "schools": 1,
+   "domain": "providenceschools.org",
+   "url": "https://www.providenceschools.org/",
+   "title": "Home - Providence Schools",
+   "confidence": "low",
+   "source": "pattern",
+   "signals": [
+    "own-zip:02903",
+    "own-area-code:401",
+    "town+postal:Providence"
+   ],
+   "reason": "in-state but never names \"charette\" — probably the town district, not this one",
+   "colors": {
+    "primary": "#cf1e46",
+    "secondary": "#dc8ca4"
+   },
+   "logo": "https://media.brand.dev/0e81c6c2-7c68-4575-82cb-4a332af1cd18.png",
+   "brandName": "Providence Schools"
+  },
+  {
+   "leaid": "4400005",
+   "district": "Urban Collaborative",
+   "state": "RI",
+   "towns": [
+    "Providence"
+   ],
+   "enrollment": 145,
+   "schools": 1,
+   "domain": "providenceschools.org",
+   "url": "https://www.providenceschools.org/",
+   "title": "Home - Providence Schools",
+   "confidence": "low",
+   "source": "search",
+   "signals": [
+    "own-zip:02903",
+    "own-area-code:401",
+    "town+postal:Providence"
+   ],
+   "reason": "in-state but never names \"urban\" — probably the town district, not this one",
+   "colors": {
+    "primary": "#cf1e46",
+    "secondary": "#dc8ca4"
+   },
+   "logo": "https://media.brand.dev/0e81c6c2-7c68-4575-82cb-4a332af1cd18.png",
+   "brandName": "Providence Schools"
+  },
+  {
+   "leaid": "4401202",
+   "district": "YouthBuild Preparatory Academy",
+   "state": "RI",
+   "towns": [
+    "Providence"
+   ],
+   "enrollment": 115,
+   "schools": 1,
+   "domain": "providenceschools.org",
+   "url": "https://www.providenceschools.org/",
+   "title": "Home - Providence Schools",
+   "confidence": "low",
+   "source": "search",
+   "signals": [
+    "own-zip:02903",
+    "own-area-code:401",
+    "town+postal:Providence"
+   ],
+   "reason": "in-state but never names \"youthbuild\" — probably the town district, not this one",
+   "colors": {
+    "primary": "#cf1e46",
+    "secondary": "#dc8ca4"
+   },
+   "logo": "https://media.brand.dev/0e81c6c2-7c68-4575-82cb-4a332af1cd18.png",
+   "brandName": "Providence Schools"
+  }
+ ],
+ "high": 30,
+ "low": 8,
+ "blocked": 11,
+ "unresolved": 1,
+ "withColors": 38,
+ "withLogo": 38,
+ "bySource": {
+  "pattern": 15,
+  "search": 34
+ },
+ "spend": {
+  "searches": 0,
+  "brands": 0,
+  "credits": 0
+ }
+}

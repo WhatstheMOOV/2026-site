@@ -81,6 +81,11 @@ async function main() {
           city: cleanCity(r.city_location || r.city_mailing || ''),
           district: cleanName(r.lea_name || ''),
           leaid: String(r.leaid || ''),
+          // Kept in the manifest but NOT in the serving shards: the enrichment
+          // resolver uses the district's own ZIP and area code as its in-state
+          // signal, which beats any hand-written state table.
+          zip: String(r.zip_location || r.zip_mailing || '').trim().slice(0, 5),
+          phone: String(r.phone || '').trim(),
           enrollment: typeof r.enrollment === 'number' && r.enrollment > 0 ? r.enrollment : null,
           level: LEVELS[level],
         });
@@ -180,6 +185,8 @@ async function main() {
         city: r.city,
         district: r.district,
         leaid: r.leaid,
+        zip: r.zip,
+        phone: r.phone,
         enrollment: r.enrollment,
         level: r.level,
       }));
