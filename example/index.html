@@ -476,7 +476,7 @@
             text-shadow: 0 0 0.12cqw rgba(0,0,0,0.9);
         }
 
-        /* Seal -- a circle by default; a genuinely wide wordmark gets a pill */
+        /* Seal -- always a circle; a wide wordmark sits inside it a little wider */
         .card-logo-circle {
             position: absolute;
             left: 63.53%;
@@ -494,13 +494,12 @@
             z-index: 4;
             box-sizing: border-box;
         }
-        .card-logo-circle.is-pill { aspect-ratio: auto; height: 16.54cqw; border-radius: 8.27cqw; }
         .card-logo-circle img {
             width: 72%;
             height: 72%;
             object-fit: contain;
         }
-        .card-logo-circle.is-pill img { width: 84%; }
+        .card-logo-circle.is-wide img { width: 82%; }
 
         /* Student name -- bottom left, descenders on the 82% line */
         .card-student-name {
@@ -1249,7 +1248,7 @@
             if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitCardText);
             fitCardText();
 
-            // Seal: a circle, or a pill for a genuinely wide wordmark, with a dark
+            // Seal: always a circle, with a dark
             // badge behind a white knockout logo -- both as on the print card.
             const logoCircle = document.getElementById('logoCircle');
             logoCircle.style.borderColor = bandColor;
@@ -1258,11 +1257,7 @@
                 logoImg.alt = school.name + ' logo';
                 logoImg.onload = function () {
                     const aspect = logoImg.naturalWidth / Math.max(1, logoImg.naturalHeight);
-                    if (aspect > 3.2) {
-                        logoCircle.classList.add('is-pill');
-                        logoCircle.style.width =
-                            Math.min(16.54 * Math.min(aspect / 1.9, 2.1), 30) + '%';
-                    }
+                    if (aspect > 1.6) logoCircle.classList.add('is-wide');
                     try {
                         const c = document.createElement('canvas');
                         const w = c.width = 48, h = c.height = Math.max(1, Math.round(48 / aspect));
