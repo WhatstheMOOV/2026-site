@@ -101,6 +101,16 @@ totals.creditsSpent = SPEND_LOG.reduce((a, b) => a + b.credits, 0);
 // records carry no `state` field, so a per-state sum silently loses them.
 // promote-districts.js never shadows a hand-made record, so there is no overlap.
 totals.brandedSchools = Object.keys(enriched).length + Object.keys(promoted).length;
+
+// "Complete" is the only status that matters to Kevin: a page is finished when
+// it has colours, a logo AND a building photo. Branding without a photo is
+// work in progress, not a tier of its own.
+const isComplete = (r) => Boolean(
+  r && r.colors && (r.logo || r.logoAny) && r.backgroundImage,
+);
+totals.completeSchools = [...Object.values(enriched), ...Object.values(promoted)]
+  .filter(isComplete).length;
+totals.awaitingPhoto = totals.brandedSchools - totals.completeSchools;
 totals.estCreditsRemaining = states
   .filter((s) => s.status !== 'resolved')
   .reduce((a, s) => a + s.estCreditsToDo, 0);
