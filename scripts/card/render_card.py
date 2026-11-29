@@ -176,7 +176,11 @@ def _fetch_url(url):
         req = urllib.request.Request(
             url,
             headers={
-                "User-Agent": "Mozilla/5.0 (compatible; id-card-generator)",
+                # A browser-style agent: some school sites drop the connection
+                # for anything else (btschools.org refused the old string, and
+                # the card printed with an empty badge).
+                "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
+                              "AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15",
             },
         )
         with urllib.request.urlopen(req, timeout=15) as resp:
@@ -237,6 +241,15 @@ def trim_transparent(img, threshold=8):
     w, h = img.size
     # Ignore a trim that would barely change anything.
     if box[2] - box[0] > w * 0.98 and box[3] - box[1] > h * 0.98:
+        # An opaque logo can carry its padding as white instead
+        # (Bethlehem Township's ram sits small on a white app icon); trim near-
+        # white margins too, the way the logo gate measures it. A tile with a
+        # coloured background is left alone -- its edges aren't white.
+        flat = Image.new("RGBA", img.size, (255, 255, 255, 255))
+        flat.alpha_composite(img)
+        wbox = flat.convert("L").point(lambda v: 255 if v < 235 else 0).getbbox()
+        if wbox and (wbox[2] - wbox[0] < w * 0.95 or wbox[3] - wbox[1] < h * 0.95):
+            return img.crop(wbox)
         return img
     return img.crop(box)
 
@@ -830,8 +843,13 @@ def render_card(data, output_path):
         year_color = (255, 255, 255, 255)
         circle_border = (17, 17, 17, 255)
 
-    logo_img = load_image_safe(_pick(data, "logoPath", "logoUrl", "logo"))
+    logo_src = _pick(data, "logoPath", "logoUrl", "logo")
+    logo_img = load_image_safe(logo_src)
     show_logo = bool(data.get("showLogo", True))
+    # A logo that was asked for but would not load must not print as an empty
+    # badge: fail the card, so the caller lists it instead of shipping it.
+    if show_logo and logo_src and logo_img is None:
+        raise SystemExit(f"logo failed to load: {logo_src}")
     # Print-safe inset: keep year text away from the card's bleed edges
     safe_inset = int(width * 0.03)
     draw_year_strip(card, strip_top, strip_left, strip_right, strip_height,

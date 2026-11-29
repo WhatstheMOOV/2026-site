@@ -47,7 +47,8 @@ const status = reviewStatus(ROOT, ST);
 const stage = fs.mkdtempSync(path.join(os.tmpdir(), 'school-bg-'));
 const todo = [];
 for (const slug of Object.keys(photos.photos)) {
-  if (status.get(slug) === 'flagged') continue;
+  // Only photos a reviewer approved: an unreviewed one is not published.
+  if (status.get(slug) !== 'ok') continue;
   const img = path.join(CACHE, 'img', `${slug}.jpg`);
   if (!fs.existsSync(img)) continue;
   fs.copyFileSync(img, path.join(stage, `${slug}.jpg`));
