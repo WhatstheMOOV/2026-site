@@ -112,8 +112,25 @@ const CACHE = process.env.PHOTO_CACHE
 fs.mkdirSync(path.join(CACHE, 'meta'), { recursive: true });
 fs.mkdirSync(path.join(CACHE, 'img'), { recursive: true });
 
+/**
+ * The SerpAPI key, in order of preference:
+ *
+ *   1. SERPAPI_KEY in the environment
+ *   2. ~/.moov-serpapi-key          <- a plain file holding only the key
+ *   3. the synced moov-school-branding skill file
+ *
+ * (2) exists so a rotated key can be dropped in without editing a synced
+ * skill file and without the key ever appearing in a chat transcript.
+ */
 function serpKey() {
-  if (process.env.SERPAPI_KEY) return process.env.SERPAPI_KEY;
+  if (process.env.SERPAPI_KEY) return process.env.SERPAPI_KEY.trim();
+
+  const keyFile = path.join(process.env.HOME, '.moov-serpapi-key');
+  if (fs.existsSync(keyFile)) {
+    const v = fs.readFileSync(keyFile, 'utf8').trim();
+    if (v) return v;
+  }
+
   const base = path.join(process.env.HOME, '.claude/skills/synced');
   if (!fs.existsSync(base)) return null;
   for (const dir of fs.readdirSync(base)) {
