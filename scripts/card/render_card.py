@@ -217,6 +217,11 @@ def trim_transparent(img, threshold=8):
     return img.crop(box)
 
 
+# A logo enlarged by more than this prints visibly soft. Measured on the
+# Connecticut set: 1.0x and under is crisp, Danbury's seal at 1.96x is blurry.
+MAX_LOGO_STRETCH = 1.25
+
+
 def trim_invisible_on_white(img, alpha_min=40, light=235):
     """
     Crop margins that would not show on the white logo badge.
@@ -505,7 +510,8 @@ def draw_year_strip(card, top, left, right, height, strip_color,
                     year_left, year_right, year_color,
                     logo_img, logo_border_color, font_override,
                     show_logo_circle=True, safe_inset=0, year_label="",
-                    right_logo=None):
+                    right_logo=None, initials="", initials_color=None,
+                    max_logo_stretch=MAX_LOGO_STRETCH):
     """Draw the year strip with an oversized logo circle that overflows it.
 
     `safe_inset` keeps the year text away from the strip's left and right
@@ -647,6 +653,16 @@ def draw_year_strip(card, top, left, right, height, strip_color,
         badge_fill = (255, 255, 255, 255)
         if logo_trimmed is not None and is_knockout(logo_trimmed):
             badge_fill = strip_color if strip_color[:3] != (255, 255, 255) else (17, 17, 17, 255)
+            # A badge in the strip's own colour has no visible edge -- NFA's
+            # white wordmark floated on the strip with no circle at all. The
+            # school's primary colour gives the circle an edge, provided white
+            # still reads on it (relative luminance under ~0.45).
+            if initials_color is not None:
+                r_, g_, b_ = [c / 255 for c in initials_color[:3]]
+                lin = [c / 12.92 if c <= 0.04045 else ((c + 0.055) / 1.055) ** 2.4
+                       for c in (r_, g_, b_)]
+                if 0.2126 * lin[0] + 0.7152 * lin[1] + 0.0722 * lin[2] < 0.45:
+                    badge_fill = tuple(initials_color[:3]) + (255,)
         if badge_w > diameter:
             draw.rounded_rectangle(badge_box, radius=diameter // 2,
                                    fill=badge_fill,
@@ -655,12 +671,30 @@ def draw_year_strip(card, top, left, right, height, strip_color,
             draw.ellipse(badge_box, fill=badge_fill,
                          outline=logo_border_color, width=border_w)
 
+        inner_w = int(badge_w * (0.84 if badge_w > diameter else 0.72))
+        inner_h = int(diameter * 0.72)
+        stretch = 0.0
         if logo_trimmed is not None:
-            inner_w = int(badge_w * (0.84 if badge_w > diameter else 0.72))
-            inner_h = int(diameter * 0.72)
+            iw, ih = logo_trimmed.size
+            stretch = min(inner_w / iw, inner_h / ih)
+            # Reported on every render so the caller can gate on it; a blurry
+            # logo is a printed card that looks cheap, which is worse than none.
+            print(f"LOGO_STRETCH {stretch:.2f}", file=sys.stderr)
+        blurry = stretch > max_logo_stretch
+        if logo_trimmed is not None and not (blurry and initials):
             logo = contain_fit(logo_trimmed, inner_w, inner_h)
             lw, lh = logo.size
             card.paste(logo, (cx - lw // 2, cy - lh // 2), logo)
+        elif initials:
+            # Last resort, and only when the card asks for it: the school's
+            # initials in its own colour, never an upscaled smear.
+            if blurry:
+                print("LOGO_FALLBACK initials", file=sys.stderr)
+            f = fit_font_size(draw, initials, max_w=inner_w, start_size=inner_h,
+                              weight=900, font_override=font_override,
+                              min_size=max(10, inner_h // 4))
+            draw.text((cx, cy), initials, font=f,
+                      fill=initials_color or logo_border_color, anchor="mm")
 
 
 def draw_footer(card, x, y, w, h, footer_logo, date_text, font_override):
@@ -834,7 +868,11 @@ def render_card(data, output_path):
                     year_label=str(data.get("yearLabel", "")),
                     right_logo=load_image_safe(
                         _pick(data, "yearRightLogoPath", "yearRightLogoUrl",
-                              "yearRightLogo")))
+                              "yearRightLogo")),
+                    initials=str(data.get("initials", "") or ""),
+                    initials_color=year_color,
+                    max_logo_stretch=float(data.get("maxLogoStretch",
+                                                    MAX_LOGO_STRETCH)))
 
     # ---------- Student name (bottom left) ----------
     name_color = rgba(primary) if show_colors else (17, 17, 17, 255)

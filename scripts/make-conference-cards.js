@@ -22,7 +22,7 @@
 
 const fs = require('fs');
 const path = require('path');
-const { execFileSync } = require('child_process');
+const { spawnSync } = require('child_process');
 
 const ROOT = path.join(__dirname, '..');
 const argv = process.argv.slice(2);
@@ -50,6 +50,32 @@ const YEAR_L = val('year-left', '2029');          // graduating class
 const YEAR_R = val('year-right', 'JOINMOOV.COM');
 const YEAR_LABEL = val('year-label', 'Class of');
 const WIDTH = Number(val('width', 1360));
+/**
+ * A logo stretched past the renderer's limit prints soft. Such a card is held
+ * back in <out>/_blurry/ rather than written beside the good ones, so it
+ * cannot be uploaded by accident. --initials-fallback re-renders it with the
+ * school's initials instead -- a last resort, used only when no sharper logo
+ * can be found.
+ */
+const INITIALS_FALLBACK = argv.includes('--initials-fallback');
+
+/** The record's own abbreviation where it has one, else the name's capitals. */
+function initialsFor(rec) {
+  if (rec.abbreviation) return String(rec.abbreviation).toUpperCase().slice(0, 4);
+  return String(rec.name || '')
+    .split(/[\s\-]+/).filter((w) => /^[A-Za-z]/.test(w) && !/^(of|the|and|at)$/i.test(w))
+    .map((w) => w[0].toUpperCase()).join('').slice(0, 4);
+}
+
+function render(jf, png) {
+  // execFileSync only returns stdout; spawnSync gives the stderr the
+  // renderer reports the logo's stretch on.
+  const r = spawnSync('python3', [GEN, '--json', jf, '--output', png], { encoding: 'utf8' });
+  if (r.status !== 0) throw new Error(r.stderr || 'render failed');
+  const m = /LOGO_STRETCH ([\d.]+)/.exec(r.stderr || '');
+  return { stretch: m ? Number(m[1]) : null, fellBack: /LOGO_FALLBACK initials/.test(r.stderr || '') };
+}
+const MAX_STRETCH = 1.25;   // keep in step with MAX_LOGO_STRETCH in render_card.py
 /**
  * Where the card's QR points. The booth prints a card, the prospect scans it
  * and lands on their own school's page. Override with --site for staging.
@@ -114,7 +140,7 @@ function main() {
   const tmp = path.join(OUT, '.json');
   fs.mkdirSync(tmp, { recursive: true });
 
-  const made = [], missing = [], plain = [];
+  const made = [], missing = [], plain = [], blurry = [], initialsUsed = [];
   for (const slug of slugs) {
     const rec = recordFor(slug);
     if (!rec) { missing.push(slug); continue; }
@@ -122,10 +148,27 @@ function main() {
 
     const jf = path.join(tmp, `${slug}.json`);
     fs.writeFileSync(jf, JSON.stringify(cardJson(rec), null, 1));
-    const png = path.join(OUT, `${slug}.png`);
+    let png = path.join(OUT, `${slug}.png`);
     try {
-      execFileSync('python3', [GEN, '--json', jf, '--output', png], { stdio: 'pipe' });
-      made.push({ slug, png, tier: rec.tier, colors: Boolean(rec.colors), logo: Boolean(rec.logo || rec.logoAny) });
+      let res = render(jf, png);
+      if (res.stretch != null && res.stretch > MAX_STRETCH) {
+        if (INITIALS_FALLBACK) {
+          const j = JSON.parse(fs.readFileSync(jf, 'utf8'));
+          j.initials = initialsFor(rec);
+          fs.writeFileSync(jf, JSON.stringify(j, null, 1));
+          res = render(jf, png);
+          initialsUsed.push({ slug, initials: j.initials, stretch: res.stretch });
+        } else {
+          const held = path.join(OUT, '_blurry');
+          fs.mkdirSync(held, { recursive: true });
+          const to = path.join(held, `${slug}.png`);
+          fs.renameSync(png, to);
+          png = to;
+          blurry.push({ slug, stretch: res.stretch, logo: rec.logo || rec.logoAny });
+          continue;
+        }
+      }
+      made.push({ slug, png, tier: rec.tier, colors: Boolean(rec.colors), logo: Boolean(rec.logo || rec.logoAny), stretch: res.stretch });
     } catch (err) {
       missing.push(slug + ' (render failed: ' + String(err.stderr || err.message).slice(0, 120) + ')');
     }
@@ -137,6 +180,9 @@ function main() {
     withColors: made.filter((m) => m.colors).length,
     withLogo: made.filter((m) => m.logo).length,
     plainCards: plain.length,
+    // Held back in _blurry/: find a sharper logo, or re-run with --initials-fallback.
+    blurryLogo: blurry,
+    initialsFallback: initialsUsed,
     failed: missing,
   }, null, 2));
 }
