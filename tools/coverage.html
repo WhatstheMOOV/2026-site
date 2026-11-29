@@ -50,6 +50,27 @@
   a{color:var(--accent)}
   .note{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--warn);
     border-radius:8px;padding:12px 14px;color:var(--muted);font-size:13.5px;margin-top:14px}
+  /* ---- Schools table ---- */
+  .controls{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 12px}
+  .controls select,.controls input{font:inherit;font-size:14px;padding:7px 10px;border:1px solid var(--line);
+    border-radius:8px;background:var(--card);color:var(--ink)}
+  .controls input[type=search]{flex:1;min-width:180px}
+  .controls label{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--muted)}
+  #schools td,#schools th{white-space:normal;text-align:left;vertical-align:top}
+  #schools td.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;word-break:break-all}
+  #schools a{text-decoration:none}
+  #schools a:hover{text-decoration:underline}
+  .badges{display:flex;flex-wrap:wrap;gap:4px}
+  .b{display:inline-block;padding:1px 7px;border-radius:99px;font-size:11.5px;font-weight:600;
+    border:1px solid var(--line);color:var(--muted);white-space:nowrap}
+  .b.ok{color:var(--ok);border-color:color-mix(in srgb,var(--ok) 45%,var(--line))}
+  .b.warn{color:var(--warn);border-color:color-mix(in srgb,var(--warn) 45%,var(--line))}
+  .b.bad{color:var(--bad);border-color:color-mix(in srgb,var(--bad) 45%,var(--line))}
+  .copy{font:inherit;font-size:11.5px;padding:1px 7px;border:1px solid var(--line);border-radius:6px;
+    background:transparent;color:var(--muted);cursor:pointer;margin-left:4px}
+  .more{margin:10px 0 0;font:inherit;font-size:14px;padding:8px 14px;border-radius:8px;border:1px solid var(--line);
+    background:var(--card);color:var(--ink);cursor:pointer}
+  .count{color:var(--muted);font-size:13px;margin:0 0 8px}
   @media (max-width:640px){ th,td{padding:7px 8px;font-size:13px} .hideSm{display:none} }
 </style>
 </head>
@@ -88,6 +109,29 @@
     <tbody></tbody>
   </table>
 
+
+  <div class="sec" id="schoolsSec">Schools <span class="muted" style="font-weight:400">— every slug and link, by state</span></div>
+  <div class="controls">
+    <select id="stateSel" aria-label="State"></select>
+    <input type="search" id="q" placeholder="Search name, town, district or slug" aria-label="Search">
+    <select id="filt" aria-label="Status filter">
+      <option value="all">All</option>
+      <option value="complete">Complete</option>
+      <option value="needphoto">Needs a photo</option>
+      <option value="flagged">Photo flagged</option>
+      <option value="nologo">No logo</option>
+      <option value="nobrand">No branding</option>
+      <option value="quahog">On quahog</option>
+      <option value="printed">Printed</option>
+    </select>
+    <label><input type="checkbox" id="allStates"> all states</label>
+  </div>
+  <p class="count" id="count"></p>
+  <table id="schools">
+    <thead><tr><th>School</th><th class="hideSm">District</th><th>Status</th><th>Slug &amp; links</th></tr></thead>
+    <tbody></tbody>
+  </table>
+  <button class="more" id="more" hidden></button>
   <div class="note" id="note"></div>
 </div>
 
@@ -157,6 +201,91 @@ document.querySelectorAll('#tbl th').forEach(th => th.onclick = () => {
   sortKey = k; rows();
 });
 
+
+// ---- Schools table -----------------------------------------------------------
+const SITE = 'https://joinmoov.com';
+const cache = {};
+let schoolRows = [], shown = 300;
+async function loadState(st){
+  if (!cache[st]) cache[st] = await fetch('/data/coverage/' + st + '.json').then(r => r.json()).then(a => a.map(x => ({...x, st})));
+  return cache[st];
+}
+const complete = x => x.b && x.l && (x.p === 'published' || x.p === 'approved');
+function badges(x){
+  const out = [];
+  if (complete(x)) out.push('<span class="b ok">complete</span>');
+  else {
+    if (!x.b) out.push('<span class="b bad">no branding</span>');
+    else if (!x.l) out.push('<span class="b warn">no logo</span>');
+    if (x.b && !x.p) out.push('<span class="b warn">needs photo</span>');
+    if (x.p === 'flagged') out.push('<span class="b bad">photo flagged</span>');
+  }
+  if (x.p === 'approved') out.push('<span class="b">photo not yet on site</span>');
+  if (x.q) out.push('<span class="b ok">on quahog</span>');
+  if (x.t) out.push('<span class="b ok">printed ' + x.t + '</span>');
+  return '<div class="badges">' + out.join('') + '</div>';
+}
+function esc(v){ return String(v ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
+function match(x, q, f){
+  if (q && !(x.n + ' ' + x.c + ' ' + x.d + ' ' + x.s + ' ' + x.h + ' ' + x.x).toLowerCase().includes(q)) return false;
+  switch (f) {
+    case 'complete': return complete(x);
+    case 'needphoto': return x.b && !x.p;
+    case 'flagged': return x.p === 'flagged';
+    case 'nologo': return x.b && !x.l;
+    case 'nobrand': return !x.b;
+    case 'quahog': return !!x.q;
+    case 'printed': return !!x.t;
+    default: return true;
+  }
+}
+function draw(){
+  const q = document.getElementById('q').value.trim().toLowerCase();
+  const f = document.getElementById('filt').value;
+  const hits = schoolRows.filter(x => match(x, q, f));
+  const all = document.getElementById('allStates').checked;
+  document.getElementById('count').textContent =
+    fmt(hits.length) + ' of ' + fmt(schoolRows.length) + ' schools' + (all ? ' across all states' : '');
+  document.querySelector('#schools tbody').innerHTML = hits.slice(0, shown).map(x => {
+    const ex = SITE + '/example/' + x.s, e = SITE + '/e/' + x.x;
+    return `<tr>
+      <td><b>${esc(x.n)}</b><div class="muted" style="font-size:12.5px">${esc(x.c)}, ${x.st}</div></td>
+      <td class="hideSm">${esc(x.d)}</td>
+      <td>${badges(x)}</td>
+      <td class="mono"><a href="${ex}" target="_blank" rel="noopener">/example/${esc(x.s)}</a><button class="copy" data-c="${ex}">copy</button>
+        <br><a href="${e}" target="_blank" rel="noopener">/e/${esc(x.x)}</a><button class="copy" data-c="${e}">copy</button>
+        ${x.h ? `<div class="muted" style="font-family:inherit;word-break:normal;font-size:11.5px">page shows hand-made: ${esc(x.h)}</div>` : ''}</td>
+    </tr>`;
+  }).join('');
+  const more = document.getElementById('more');
+  more.hidden = hits.length <= shown;
+  more.textContent = 'Show all ' + fmt(hits.length);
+}
+async function loadSchools(){
+  const all = document.getElementById('allStates').checked;
+  const st = document.getElementById('stateSel').value;
+  document.getElementById('count').textContent = 'loading…';
+  schoolRows = all ? (await Promise.all(DATA.states.map(s => loadState(s.state)))).flat() : await loadState(st);
+  shown = 300; draw();
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest('.copy');
+  if (b) { navigator.clipboard && navigator.clipboard.writeText(b.dataset.c); b.textContent = 'copied'; setTimeout(() => b.textContent = 'copy', 1200); }
+});
+document.getElementById('q').addEventListener('input', () => { shown = 300; draw(); });
+document.getElementById('filt').addEventListener('change', () => { shown = 300; draw(); });
+document.getElementById('stateSel').addEventListener('change', loadSchools);
+document.getElementById('allStates').addEventListener('change', loadSchools);
+document.getElementById('more').addEventListener('click', () => { shown = 1e9; draw(); });
+// Clicking a state in the table above opens its schools.
+document.querySelector('#tbl tbody').addEventListener('click', e => {
+  const tr = e.target.closest('tr'); if (!tr) return;
+  const st = tr.querySelector('td b')?.textContent; if (!st) return;
+  document.getElementById('allStates').checked = false;
+  document.getElementById('stateSel').value = st; loadSchools();
+  document.getElementById('schoolsSec').scrollIntoView({behavior:'smooth'});
+});
+
 fetch('/data/coverage.json').then(r=>r.json()).then(d=>{
   DATA = d;
   document.getElementById('sub').textContent =
@@ -164,6 +293,11 @@ fetch('/data/coverage.json').then(r=>r.json()).then(d=>{
     + (d.totals.quahogSnapshotAt ? ` · quahog read ${d.totals.quahogSnapshotAt}` : '');
   tiles(d.totals, d);
   rows();
+  const sel = document.getElementById('stateSel');
+  sel.innerHTML = d.states.slice().sort((a,b)=>a.state.localeCompare(b.state))
+    .map(x => `<option value="${x.state}">${x.state} — ${fmt(x.schools)} schools</option>`).join('');
+  sel.value = 'CT';
+  loadSchools();
   const t = d.totals;
   document.getElementById('note').innerHTML =
     `<b>Reading this:</b> every one of the ${fmt(t.schools)} schools already has a working

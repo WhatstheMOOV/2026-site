@@ -183,6 +183,47 @@ totals.estCreditsRemaining = states
 
 states.sort((a, b) => b.schools - a.schools);
 
+// ---- every school, per state, for the dashboard's Schools table --------------
+// Written as data/coverage/<ST>.json so the page loads one state at a time.
+// Each row: slug, name, city, district, nces, and the school's status:
+//   b  branded: real colours (hand-made, or from its district)
+//   l  has a logo
+//   p  photo: 'published' (on the website), 'approved' (reviewed, not yet
+//      published), 'flagged', or '' (none)
+//   q  on the quahog booth roster
+//   t  printed in moov-print (date)
+//   h  has a hand-made record (its slug, which the page serves)
+const { reviewStatus } = require('./review-status');
+const quahogBySlug = new Map(((quahog && quahog.records) || []).map((r) => [r.slug, r]));
+const handByNces = new Map(Object.entries(enriched).filter(([, v]) => v && v.nces).map(([k, v]) => [v.nces, k]));
+const COVDIR = path.join(ROOT, 'data', 'coverage');
+fs.mkdirSync(COVDIR, { recursive: true });
+for (const f of fs.readdirSync(NAT).filter((x) => /^[A-Z]{2}\.json$/.test(x))) {
+  const st = f.replace('.json', '');
+  const schools = JSON.parse(fs.readFileSync(path.join(NAT, f), 'utf8')).schools;
+  let photoFile = {};
+  try { photoFile = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'photos', `${st}.json`), 'utf8')).photos || {}; } catch (_) {}
+  const review = reviewStatus(ROOT, st);
+  const rows = schools.map((sc) => {
+    const hk = enriched[sc.slug] ? sc.slug : handByNces.get(sc.nces);
+    const hand = hk ? enriched[hk] : null;
+    const pr = promoted[sc.slug];
+    const branded = Boolean((hand && hand.colors) || (pr && pr.colors));
+    const logo = Boolean((hand && hand.logo) || (pr && (pr.logo || pr.logoAny)));
+    let photo = '';
+    if ((hand && hand.backgroundImage) || (pr && pr.backgroundImage) || (photoFile[sc.slug] && photoFile[sc.slug].firebaseUrl)) photo = 'published';
+    else if (review.get(sc.slug) === 'flagged') photo = 'flagged';
+    else if (photoFile[sc.slug]) photo = 'approved';
+    const q = quahogBySlug.get(sc.slug) || (hk && quahogBySlug.get(hk));
+    return {
+      s: sc.slug, n: sc.name, c: sc.city, d: sc.district, x: sc.nces,
+      b: branded ? 1 : 0, l: logo ? 1 : 0, p: photo,
+      q: q ? 1 : 0, t: (q && q.printedAt) || '', h: hk && hk !== sc.slug ? hk : '',
+    };
+  });
+  fs.writeFileSync(path.join(COVDIR, `${st}.json`), JSON.stringify(rows));
+}
+
 const out = {
   builtAt: new Date().toISOString().slice(0, 10),
   ccdYear: meta.year,

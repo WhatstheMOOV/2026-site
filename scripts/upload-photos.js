@@ -39,26 +39,10 @@ const urlFor = (slug) => `https://firebasestorage.googleapis.com/v0/b/${BUCKET}/
 const photosFile = path.join(ROOT, 'data', 'photos', `${ST}.json`);
 const photos = JSON.parse(fs.readFileSync(photosFile, 'utf8'));
 
-// Flagged slugs from every review file. The LATEST review wins: a school
-// flagged in round 1 and passed in round 2 is approved.
-const reviews = fs.readdirSync(path.dirname(photosFile))
-  .filter((f) => new RegExp(`^${ST}-photo-review.*\\.md$`).test(f)).sort();
-const status = new Map();
-for (const f of reviews) {
-  const md = fs.readFileSync(path.join(path.dirname(photosFile), f), 'utf8');
-  // Parse by section: table rows under a "Flagged"/"Still flagged" heading,
-  // the comma-separated list under an "OK" heading. Matching loosely across
-  // the whole file could pick up a stray "OK" in a reason column.
-  for (const sec of md.split(/^##\s+/m).slice(1)) {
-    const head = sec.split('\n', 1)[0].toLowerCase();
-    const body = sec.slice(head.length);
-    if (/flag/.test(head)) {
-      for (const m of body.matchAll(/^\|\s*`?([a-z0-9][a-z0-9-]*)`?\s*\|/gm)) status.set(m[1], 'flagged');
-    } else if (/^ok\b/.test(head)) {
-      for (const sl of body.split(/[\s,]+/).filter((x) => /^[a-z0-9][a-z0-9-]*$/.test(x))) status.set(sl, 'ok');
-    }
-  }
-}
+// What the reviewers decided (shared with the dashboard): a later review
+// supersedes an earlier one.
+const { reviewStatus } = require('./review-status');
+const status = reviewStatus(ROOT, ST);
 
 const stage = fs.mkdtempSync(path.join(os.tmpdir(), 'school-bg-'));
 const todo = [];
