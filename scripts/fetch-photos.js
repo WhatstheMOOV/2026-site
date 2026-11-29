@@ -46,6 +46,19 @@ const val = (f, d) => { const i = argv.indexOf('--' + f); return i >= 0 ? argv[i
 const LIVE = has('live');
 const UPLOAD = has('upload');
 const LIMIT = Number(val('limit', 0));
+/**
+ * Where photos come from.
+ *
+ *   streetview  the CCD's coordinates, trusted only within SV_TRUST_METRES
+ *   serpapi     Samera's original: a Google Images search per school
+ *   auto        street view first, serpapi where it has nothing (default)
+ *
+ * serpapi finds a photo far more often, because it searches by name rather
+ * than needing a camera to have driven past. The trade is that a name search
+ * cannot know which "Lincoln High School" is meant, so every result is scoped
+ * with the school's own city and state and still wants a human eye.
+ */
+const SOURCE = (val('source', 'auto') || 'auto').toLowerCase();
 const SLUGS = (val('slugs', '') || '').split(',').filter(Boolean);
 const MAX_USD = Number(val('max-usd', 25));
 
@@ -146,6 +159,7 @@ const MAPS_KEY = process.env.GOOGLE_MAPS_API_KEY || null;
 const SERP_KEY = serpKey();
 
 const spend = { metadata: 0, streetview: 0, serpapi: 0, usd: 0 };
+let lastSerpUrl = null;
 const budgetLeft = () => MAX_USD - spend.usd;
 
 const key = (s) => String(s).replace(/[^a-z0-9._-]/gi, '_').slice(0, 160);
@@ -195,6 +209,8 @@ async function serpImage(school) {
   if (!LIVE || !SERP_KEY) return null;
   if (budgetLeft() < USD_SERPAPI) return null;
 
+  // Samera's template, scoped with the town and state: "Lincoln High School
+  // building exterior" has no idea which of several hundred Lincolns is meant.
   const q = `${school.name} ${school.city} ${school.state} building exterior`;
   const url = 'https://serpapi.com/search.json?engine=google_images'
     + `&q=${encodeURIComponent(q)}&api_key=${SERP_KEY}`;
@@ -205,6 +221,7 @@ async function serpImage(school) {
   const first = (j.images_results || []).find((r) => r.original
     && /\.(jpg|jpeg|png|webp)(\?|$)/i.test(r.original));
   if (!first) return null;
+  lastSerpUrl = first.original;
 
   const f = path.join(CACHE, 'img', key(school.slug) + '.jpg');
   const img = await fetch(first.original, { headers: { 'User-Agent': 'moov-schools-pipeline/1.0' } });
@@ -252,10 +269,31 @@ async function main() {
   let ok = 0, viaSV = 0, viaSerp = 0;
 
   for (const s of list) {
-    const meta = await svMeta(s);
+    const meta = SOURCE === 'serpapi' ? { status: 'SKIPPED' } : await svMeta(s);
     if (meta.status === 'NO_KEY') { review.push({ ...s, why: 'no Maps key' }); continue; }
 
     let file = null, source = null, metres = null;
+
+    if (SOURCE === 'serpapi') {
+      file = await serpImage(s);
+      if (file) { source = 'serpapi'; viaSerp++; }
+      if (!file) {
+        review.push({ slug: s.slug, name: s.name, city: s.city, state: s.state,
+          why: LIVE ? 'no usable image search result' : 'dry run', needsEyes: true });
+        continue;
+      }
+      ok++;
+      out[s.slug] = {
+        backgroundImage: upload(file, s.slug) || `file://${file}`,
+        backgroundImageSource: source,
+        attribution: null,
+        panoramaMetres: null,
+        localFile: file,
+        sourceUrl: lastSerpUrl,
+      };
+      continue;
+    }
+
     if (meta.status === 'OK' && meta.location) {
       metres = Math.round(metresBetween(s.latitude, s.longitude, meta.location.lat, meta.location.lng));
       if (metres > SV_TRUST_METRES) {
