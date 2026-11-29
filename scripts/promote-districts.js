@@ -57,6 +57,13 @@ for (const ST of states) {
   try {
     published = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'photos', `${ST}.json`), 'utf8')).photos || {};
   } catch (_) { /* none yet */ }
+  // Square marks picked by eye for the circular badge, where the district's
+  // own logo is a wide wordmark. Keyed by page slug, so a high school can get
+  // its mascot and the middle school the district mark.
+  let logoOverrides = {};
+  try {
+    logoOverrides = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'districts', `${ST}-logo-overrides.json`), 'utf8')).overrides || {};
+  } catch (_) { /* none */ }
 
   // Drop this state's previous rows first, so a re-run after a rules change
   // removes records for districts that are no longer accepted.
@@ -70,6 +77,7 @@ for (const ST of states) {
     if (!d) continue;
     if (enriched[s.slug]) { skippedHand++; continue; }   // hand-made wins; do not shadow it
     if (!d.colors && !d.logo) { noColor++; continue; }   // nothing to add over Tier 0
+    const logoUrl = logoOverrides[s.slug] || d.logo;
 
     out[s.slug] = {
       name: s.name,
@@ -84,12 +92,12 @@ for (const ST of states) {
       colors: d.colors || null,
       // Only raster logos: the OG image is rendered by satori + resvg, which
       // will not load a remote SVG, and a broken logo there is worse than none.
-      logo: d.logo && /\.(png|jpg|jpeg|webp)(\?|$)/i.test(d.logo) ? d.logo : null,
-      logoAny: d.logo || null,          // kept for the HTML page, which can use SVG
+      logo: logoUrl && /\.(png|jpg|jpeg|webp)(\?|$)/i.test(logoUrl) ? logoUrl : null,
+      logoAny: logoUrl || null,          // kept for the HTML page, which can use SVG
       backgroundImage: (published[s.slug] && published[s.slug].firebaseUrl) || null,
       backgroundImageSource: (published[s.slug] && published[s.slug].sourceUrl) || null,
       showColors: Boolean(d.colors),
-      showLogo: Boolean(d.logo),
+      showLogo: Boolean(logoUrl),
       tier: 0.5,
       source: 'district-enrichment',
     };
