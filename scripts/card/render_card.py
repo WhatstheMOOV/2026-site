@@ -217,6 +217,33 @@ def trim_transparent(img, threshold=8):
     return img.crop(box)
 
 
+def trim_invisible_on_white(img, alpha_min=40, light=235):
+    """
+    Crop margins that would not show on the white logo badge.
+
+    trim_transparent keeps any opaque pixel, including white ones. Danbury's
+    logo is a seal beside a white wordmark on a transparent 283x75 canvas: on
+    the white badge the wordmark vanishes but still counts as width, so the
+    seal was fitted at a quarter of the badge and printed as a speck. Pixels
+    that are transparent or near-white are both invisible here, so the bounding
+    box is taken over everything else. Interior white detail is untouched --
+    only the outer margins are cropped.
+    """
+    rgba = img if img.mode == "RGBA" else img.convert("RGBA")
+    r, g, b, a = rgba.split()
+    vis_alpha = a.point(lambda v: 255 if v > alpha_min else 0)
+    lum = Image.merge("RGB", (r, g, b)).convert("L")
+    not_light = lum.point(lambda v: 255 if v < light else 0)
+    from PIL import ImageChops
+    box = ImageChops.multiply(vis_alpha, not_light).getbbox()
+    if not box:
+        return img
+    w, h = rgba.size
+    if box[2] - box[0] > w * 0.98 and box[3] - box[1] > h * 0.98:
+        return img
+    return rgba.crop(box)
+
+
 def is_knockout(img, threshold=200):
     """
     Is this a white/light logo meant for a dark background?
@@ -503,6 +530,10 @@ def draw_year_strip(card, top, left, right, height, strip_color,
     diameter = int(height * 1.10) if show_logo_circle else 0
     badge_w = diameter
     logo_trimmed = trim_transparent(logo_img) if logo_img is not None else None
+    # A knockout logo gets a dark badge and keeps its light pixels; anything
+    # else sits on white, where light margins are as empty as transparent ones.
+    if logo_trimmed is not None and not is_knockout(logo_trimmed):
+        logo_trimmed = trim_invisible_on_white(logo_trimmed)
     if show_logo_circle and logo_trimmed is not None:
         lw0, lh0 = logo_trimmed.size
         aspect = lw0 / max(1, lh0)
@@ -570,6 +601,13 @@ def draw_year_strip(card, top, left, right, height, strip_color,
     # The badge takes the middle, clamped to what is actually free.
     free = span - left_w - right_w - 2 * gap
     badge_w = max(int(height * 0.6), min(badge_w, free))
+    # The clamp narrows the badge but nothing narrowed its height, so a
+    # circle squeezed by JOINMOOV.COM printed as a tall oval. Keep it round:
+    # a badge no wider than the circle sets the circle's size.
+    # Capped at the strip's height too: a circle a pixel or two taller than
+    # the strip poked its outline out above it as a small nub.
+    if badge_w < diameter:
+        diameter = badge_w = min(badge_w, height)
     badge_cx = text_left + left_w + gap + badge_w // 2
 
     # ---- draw ------------------------------------------------------------
