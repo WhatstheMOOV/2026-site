@@ -266,9 +266,19 @@ async function serpImage(school) {
   // The school's own district site is the best evidence an image shows the
   // right building; Wikipedia/Wikimedia next. Everything else keeps its order.
   const own = ownDomain(school.slug);
+  // A district site also carries flyers and its other schools' photos (Burling
+  // got Phifer Middle School's), so its images only go first when the title
+  // names THIS school: its distinctive words, not "high"/"school"/"middle".
+  const GENERIC = /^(the|of|and|high|middle|school|schools|junior|senior|jr|sr|elementary|intermediate|academy|regional|township|twp|memorial|public|hs|ms)$/i;
+  const words = String(school.name || '').toLowerCase().replace(/[^a-z0-9 ]+/g, ' ')
+    .split(/\s+/).filter((w) => w.length > 2 && !GENERIC.test(w));
+  const namesSchool = (r) => {
+    const t = String(r.title || '').toLowerCase();
+    return words.length > 0 && words.every((w) => t.includes(w));
+  };
   const rank = (r) => {
     const h = hostOf(r.link) || hostOf(r.original);
-    if (own && (h === own || h.endsWith('.' + own))) return 0;
+    if (own && (h === own || h.endsWith('.' + own)) && namesSchool(r)) return 0;
     if (/(^|\.)(wikipedia|wikimedia)\.org$/.test(h)) return 1;
     return 2;
   };
