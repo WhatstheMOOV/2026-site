@@ -2512,21 +2512,19 @@
     "name": "East Lyme High School",
     "abbreviation": "ELHS",
     "domain": null,
-    "colors": {
-      "primary": "#007bff",
-      "secondary": "#d3242c"
-    },
-    "logo": "https://media.brand.dev/1cb74481-e0da-495f-b089-701fed1d2ae5.png",
     "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-bg%2Feast-lyme-high-school.jpg?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
     "backgroundImageSource": "https://ncarchitects.com/wp-content/uploads/2023/07/Lyme-Old-Lyme-main-entrance-dusk-NO-firelane.jpg",
-    "showLogo": true,
-    "showColors": true,
     "nces": "090132000223",
     "state": "CT",
     "enrollment": 890,
     "district": "East Lyme Public Schools",
     "sis": "Infinite Campus",
-    "brandSource": "district-enrichment"
+    "colors": {
+      "primary": null,
+      "secondary": null
+    },
+    "showColors": false,
+    "showLogo": false
   },
   "east-haven-high-school": {
     "name": "East Haven High School",
