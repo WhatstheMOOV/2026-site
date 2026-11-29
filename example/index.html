@@ -245,16 +245,17 @@
         @media (max-width: 1040px) {
             .id-card-stage {
                 transform: none;
-                padding-bottom: 46%;
+                padding-bottom: 64%;
             }
             .moov-reader {
                 left: 50%;
                 top: auto;
                 bottom: 0;
-                width: 26%;
+                /* 36% x 124/72 = 62% of the stage, against a card 63% tall:
+                   the same card-height reader the wide layout gets. */
+                width: 36%;
                 transform: translateX(-50%);
             }
-            .id-card.card-tap { animation-name: cardTapDown; }
         }
 
         .id-card {
@@ -313,6 +314,11 @@
             46%  { transform: translate3d(26px,-7px,46px) rotateY(-18deg) rotateZ(-2.4deg); }
             64%  { transform: translate3d(26px,-7px,46px) rotateY(-18deg) rotateZ(-2.4deg); }
             100% { transform: translate3d(0,0,0) rotateY(0) rotateZ(0); }
+        }
+        /* Must sit after the shorthand above: `animation:` resets
+           animation-name, so an override placed earlier is thrown away. */
+        @media (max-width: 1040px) {
+            .id-card.card-tap { animation-name: cardTapDown; }
         }
 
         .card-sheen {
@@ -936,7 +942,7 @@
             <div class="kiosk-section">
                 <div class="kiosk-section-header">
                     <h2>Account for every student</h2>
-                    <p>Verify student entry and regulate common areas</p>
+                    <p>How do you regulate your cafeterias? Large event attendance? Early dismissal or senior privileges?</p>
                 </div>
                 <div class="kiosk-wrapper">
                     <img class="kiosk-hardware" src="/images/kiosk.png" alt="MOOV Kiosk">
