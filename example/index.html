@@ -156,10 +156,92 @@
         /* The stage owns the perspective so the card tilts in real depth
            rather than a flat skew. */
         .id-card-stage {
+            position: relative;
             width: 680px;
             max-width: 100%;
             perspective: 1500px;
             perspective-origin: 50% 45%;
+            /* Shift left by half the reader's footprint so the card and the
+               reader read as one centred composition. */
+            transform: translateX(-49px);
+        }
+
+        /* ===== Wall reader ===== */
+        .moov-reader {
+            position: absolute;
+            left: calc(100% + 26px);
+            top: 50%;
+            transform: translateY(-50%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            pointer-events: none;
+            z-index: 1;
+        }
+        .reader-body {
+            position: relative;
+            width: 72px;
+            height: 124px;
+            border-radius: 11px;
+            background: linear-gradient(160deg, #32323a 0%, #141418 52%, #09090b 100%);
+            box-shadow:
+                0 12px 28px rgba(0,0,0,0.38),
+                inset 0 1px 0 rgba(255,255,255,0.16),
+                inset 0 0 0 1px rgba(255,255,255,0.05);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .reader-glow {
+            position: absolute;
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            background: radial-gradient(circle,
+                rgba(120,194,255,0.95) 0%,
+                rgba(56,132,240,0.50) 46%,
+                rgba(56,132,240,0) 72%);
+            opacity: 0.5;
+            transition: opacity .3s ease, transform .3s ease;
+        }
+        .reader-ping {
+            position: absolute;
+            width: 46px;
+            height: 46px;
+            border-radius: 50%;
+            border: 2px solid rgba(150,210,255,0.9);
+            opacity: 0;
+        }
+        .reader-mark {
+            position: relative;
+            width: 30px;
+            height: 30px;
+            opacity: 0.8;
+            /* the asset is a black mark on transparent; invert for the screen */
+            filter: invert(1) drop-shadow(0 0 6px rgba(150,205,255,0.85));
+            transition: opacity .3s ease;
+        }
+        .reader-cable {
+            width: 4px;
+            height: 48px;
+            border-radius: 2px;
+            background: linear-gradient(180deg, #1b1b1f 0%, rgba(27,27,31,0) 100%);
+        }
+
+        /* Card accepted. */
+        .moov-reader.is-read .reader-glow { opacity: 1; transform: scale(1.45); }
+        .moov-reader.is-read .reader-mark { opacity: 1; }
+        .moov-reader.is-read .reader-ping { animation: readerPing .75s ease-out both; }
+        @keyframes readerPing {
+            0%   { opacity: .9; transform: scale(.7); }
+            100% { opacity: 0;  transform: scale(2.3); }
+        }
+
+        /* Narrow screens have no room beside the card; the tap loop checks
+           this too and does not run when the reader is hidden. */
+        @media (max-width: 980px) {
+            .id-card-stage { transform: none; }
+            .moov-reader { display: none; }
         }
 
         .id-card {
@@ -196,6 +278,18 @@
                 opacity: 1;
                 transform: translate3d(0, 0, 0) rotateX(0) rotateY(0) rotateZ(0);
             }
+        }
+
+        /* The tap: reach toward the reader, hold at contact, settle back. */
+        .id-card.card-tap {
+            animation: cardTap 1.9s cubic-bezier(.45,.05,.3,1) both;
+        }
+        @keyframes cardTap {
+            0%   { transform: translate3d(0,0,0) rotateY(0) rotateZ(0); }
+            34%  { transform: translate3d(18px,-6px,38px) rotateY(-16deg) rotateZ(-2deg); }
+            46%  { transform: translate3d(26px,-7px,46px) rotateY(-18deg) rotateZ(-2.4deg); }
+            64%  { transform: translate3d(26px,-7px,46px) rotateY(-18deg) rotateZ(-2.4deg); }
+            100% { transform: translate3d(0,0,0) rotateY(0) rotateZ(0); }
         }
 
         .card-sheen {
@@ -266,8 +360,9 @@
 
         /* Anyone who asks for less motion gets the card, no theatre. */
         @media (prefers-reduced-motion: reduce) {
-            .id-card, .id-card.card-intro { animation: none !important; transition: none !important; transform: none !important; }
+            .id-card, .id-card.card-intro, .id-card.card-tap { animation: none !important; transition: none !important; transform: none !important; }
             .card-sheen { display: none; }
+            .moov-reader .reader-ping { display: none; }
         }
 
         .id-card-bg {
@@ -757,6 +852,16 @@
                 <p id="cardsSubhead">Your students tap these everywhere they go; they take attendance and ensure accountability</p>
             </div>
             <div class="id-card-stage">
+            <!-- Wall-mounted MOOV reader. The card taps it once the entrance
+                 settles; see the tap loop in the script below. -->
+            <div class="moov-reader" id="moovReader" aria-hidden="true">
+                <div class="reader-body">
+                    <span class="reader-glow"></span>
+                    <span class="reader-ping"></span>
+                    <img class="reader-mark" src="/images/moov-logo.png" alt="">
+                </div>
+                <span class="reader-cable"></span>
+            </div>
             <div class="id-card" id="idCard">
             <div class="id-card-bg" id="cardBg"></div>
 
@@ -1134,10 +1239,77 @@
                         card.removeEventListener('animationend', done);
                         card.classList.remove('card-intro');
                         card.classList.add('card-ready');
+                        startTapLoop();
                     });
                 }
             }, { threshold: 0.35 });
             io.observe(card);
+
+            // ===== Tap loop =====
+            // The card reaches out and taps the wall reader, which lights up and
+            // pings. It runs only while the card is on screen and only where the
+            // reader is actually laid out, which rules out narrow viewports.
+            const reader = document.getElementById('moovReader');
+            const TAP_MS = 1900;      // must match the cardTap keyframes
+            const CONTACT_MS = 870;   // ~46% in, where the card meets the reader
+            const GAP_MS = 2600;      // breathing room between taps
+            let tapTimer = 0, contactTimer = 0, readTimer = 0, onScreen = false;
+
+            function readerVisible() {
+                return reader && reader.offsetParent !== null;
+            }
+
+            function playTap() {
+                if (!onScreen || !readerVisible()) return;
+                if (card.classList.contains('is-tilting')) { queueTap(GAP_MS); return; }
+
+                card.classList.remove('card-ready');
+                card.classList.add('card-tap');
+
+                contactTimer = setTimeout(() => {
+                    reader.classList.add('is-read');
+                    readTimer = setTimeout(() => reader.classList.remove('is-read'), 760);
+                }, CONTACT_MS);
+
+                setTimeout(() => {
+                    card.classList.remove('card-tap');
+                    card.classList.add('card-ready');
+                    queueTap(GAP_MS);
+                }, TAP_MS);
+            }
+
+            function queueTap(delay) {
+                clearTimeout(tapTimer);
+                tapTimer = setTimeout(playTap, delay);
+            }
+
+            function stopTap() {
+                clearTimeout(tapTimer);
+                clearTimeout(contactTimer);
+                clearTimeout(readTimer);
+                card.classList.remove('card-tap');
+                reader && reader.classList.remove('is-read');
+            }
+
+            function startTapLoop() {
+                if (calm.matches || !readerVisible()) return;
+                queueTap(900);
+            }
+
+            // Off-screen cards do not animate; nobody is watching and it costs
+            // a composite every frame.
+            const tapIo = new IntersectionObserver((entries) => {
+                for (const entry of entries) {
+                    onScreen = entry.isIntersecting;
+                    if (onScreen) {
+                        if (card.classList.contains('card-ready')) startTapLoop();
+                    } else {
+                        stopTap();
+                        card.classList.add('card-ready');
+                    }
+                }
+            }, { threshold: 0.25 });
+            tapIo.observe(card);
 
             // Pointer tilt. Touch is left alone: there is no hover to track
             // and the gesture would fight scrolling.
