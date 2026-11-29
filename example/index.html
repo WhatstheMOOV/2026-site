@@ -1288,7 +1288,10 @@
                             if (d[i + 3] < 40) continue;
                             sum += 0.299 * d[i] + 0.587 * d[i + 1] + 0.114 * d[i + 2]; n++;
                         }
-                        if (n > 24 && sum / n > 200) logoCircle.style.background = bandColor;
+                        // An opaque logo is light because of its own background
+                        // (a crest on a white box), not because it is a knockout.
+                        const opaque = n > 0.95 * (d.length / 4);
+                        if (n > 24 && !opaque && sum / n > 200) logoCircle.style.background = bandColor;
                     } catch (e) { /* cross-origin logo: leave the badge white */ }
                 };
                 // Ask for CORS so the knockout check can read the pixels, but
