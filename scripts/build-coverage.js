@@ -1,0 +1,103 @@
+'use strict';
+
+/**
+ * Aggregate what is done into data/coverage.json, which tools/coverage.html
+ * renders. Re-run after any resolver run.
+ *
+ *   node scripts/build-coverage.js
+ */
+
+const fs = require('fs');
+const path = require('path');
+const ROOT = path.join(__dirname, '..');
+const NAT = path.join(ROOT, 'data', 'national');
+const DIS = path.join(ROOT, 'data', 'districts');
+
+const CREDITS_PER_DISTRICT = 8.1;         // measured over Connecticut's 145
+
+const enriched = require('../data/schools.json');
+const meta = JSON.parse(fs.readFileSync(path.join(NAT, 'meta.json'), 'utf8'));
+
+const tier1ByState = {};
+for (const r of Object.values(enriched)) {
+  const st = (r.state || '').toUpperCase();
+  if (!st) continue;
+  tier1ByState[st] = (tier1ByState[st] || 0) + 1;
+}
+
+const states = [];
+let totals = {
+  schools: 0, districts: 0, tier1Schools: Object.keys(enriched).length,
+  resolvedDistricts: 0, accepted: 0, review: 0, blocked: 0, unresolved: 0,
+  withColors: 0, creditsSpent: 0,
+};
+
+for (const f of fs.readdirSync(NAT).filter((x) => /^[A-Z]{2}\.json$/.test(x))) {
+  const st = f.replace('.json', '');
+  const nat = JSON.parse(fs.readFileSync(path.join(NAT, f), 'utf8'));
+  const districtIds = new Set(nat.schools.map((s) => s.leaid).filter(Boolean));
+
+  const row = {
+    state: st,
+    schools: nat.count,
+    districts: districtIds.size,
+    tier1Schools: tier1ByState[st] || 0,
+    resolved: 0, accepted: 0, review: 0, blocked: 0, unresolved: 0,
+    withColors: 0, withLogo: 0, credits: 0,
+    status: 'not started',
+  };
+
+  const dFile = path.join(DIS, `${st}.json`);
+  if (fs.existsSync(dFile)) {
+    const d = JSON.parse(fs.readFileSync(dFile, 'utf8'));
+    row.resolved = d.districts.length;
+    row.accepted = d.high || 0;
+    row.review = d.low || 0;
+    row.blocked = d.blocked || 0;
+    row.unresolved = d.unresolved || 0;
+    row.withColors = d.withColors || 0;
+    row.withLogo = d.withLogo || 0;
+    row.credits = (d.spend && d.spend.credits) || 0;
+    row.resolvedAt = d.resolvedAt || null;
+    row.status = 'resolved';
+  }
+  row.estCreditsToDo = row.status === 'resolved'
+    ? 0 : Math.round(row.districts * CREDITS_PER_DISTRICT);
+
+  states.push(row);
+  totals.schools += row.schools;
+  totals.districts += row.districts;
+  totals.resolvedDistricts += row.resolved;
+  totals.accepted += row.accepted;
+  totals.review += row.review;
+  totals.blocked += row.blocked;
+  totals.unresolved += row.unresolved;
+  totals.withColors += row.withColors;
+}
+
+// Credits actually spent are recorded per run, but a cached re-run reports 0,
+// so the honest total is tracked by hand here rather than inferred.
+const SPEND_LOG = [
+  { what: 'Rhode Island, first pass', credits: 350 },
+  { what: 'Rhode Island, one re-run', credits: 12 },
+  { what: 'endpoint probe', credits: 1 },
+  { what: 'Connecticut, first pass', credits: 1168 },
+  { what: 'Connecticut, re-runs after rule changes', credits: 13 },
+];
+totals.creditsSpent = SPEND_LOG.reduce((a, b) => a + b.credits, 0);
+totals.estCreditsRemaining = states
+  .filter((s) => s.status !== 'resolved')
+  .reduce((a, s) => a + s.estCreditsToDo, 0);
+
+states.sort((a, b) => b.schools - a.schools);
+
+const out = {
+  builtAt: new Date().toISOString().slice(0, 10),
+  ccdYear: meta.year,
+  creditsPerDistrict: CREDITS_PER_DISTRICT,
+  totals,
+  spendLog: SPEND_LOG,
+  states,
+};
+fs.writeFileSync(path.join(ROOT, 'data', 'coverage.json'), JSON.stringify(out, null, 1) + '\n');
+console.log(JSON.stringify(totals, null, 2));
