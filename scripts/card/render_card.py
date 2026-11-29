@@ -262,6 +262,10 @@ def is_knockout(img, threshold=200):
         n += 1
     if n < 24:
         return False
+    # A logo with no real transparency (North Haven's crest on a white box) is
+    # light because of its own background, not because it is a knockout.
+    if n > 0.95 * len(px):
+        return False
     return (tot / n) > threshold
 
 
