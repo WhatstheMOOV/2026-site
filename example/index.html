@@ -10,6 +10,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Bungee&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js" defer></script>
     <link rel="stylesheet" href="/styles.css">
     <style>
         @supports (font-family: -apple-system) {
@@ -348,44 +349,6 @@
         /* NFC mark — bottom right, where the barcode used to be. Three arcs
            under a soft halo, so the card reads as something you tap rather
            than something you scan. */
-        .card-nfc {
-            position: absolute;
-            right: 4.2%;
-            top: 76.5%;
-            width: 12%;
-            aspect-ratio: 1 / 1;
-            z-index: 3;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            pointer-events: none;
-        }
-        .nfc-halo {
-            position: absolute;
-            inset: -18%;
-            border-radius: 50%;
-            background: radial-gradient(circle,
-                rgba(255,255,255,0.60) 0%,
-                rgba(255,255,255,0.16) 42%,
-                rgba(255,255,255,0) 70%);
-            opacity: 0.4;
-        }
-        .nfc-glyph {
-            position: relative;
-            width: 80%;
-            height: 80%;
-            overflow: visible;
-            fill: none;
-            filter:
-                drop-shadow(0 0 0.55cqw rgba(255,255,255,0.95))
-                drop-shadow(0 0.15cqw 0.25cqw rgba(0,0,0,0.45));
-        }
-        .nfc-glyph .nfc-wave {
-            stroke: #fff;
-            stroke-width: 2.1;
-            stroke-linecap: round;
-        }
-        .nfc-glyph .nfc-dot { fill: #fff; }
 
         /* Anyone who asks for less motion gets the card, no theatre. */
         @media (prefers-reduced-motion: reduce) {
@@ -394,12 +357,18 @@
             .moov-reader .reader-ping { display: none; }
         }
 
+        /* ===== Card face =====
+           Laid out to match the printed conference card
+           (scripts/card/render_card.py in the pipeline branch), measured from
+           that renderer at its native 1360 x 858 and expressed relative to
+           the card: x and widths in cqw / % of width, y in % of height. The
+           two are meant to be the same card; change one, change both. */
         .id-card-bg {
             position: absolute;
             inset: 0;
             background-size: cover;
             background-position: center;
-            opacity: 0.7;
+            opacity: 0.35;          /* the photo sits faintly over the colour wash */
             z-index: 0;
         }
 
@@ -410,17 +379,18 @@
             height: 100%;
         }
 
-        /* Student photo — top left, framed in the school's colour */
+        /* Student photo -- portrait, black frame, top left */
         .card-photo {
             position: absolute;
-            top: 15.3%;
-            left: 3.9%;
-            width: 28.3%;
-            aspect-ratio: 0.837;
-            border: 1.03cqw solid #111;
+            top: 5%;
+            left: 4%;
+            width: 28.08%;
+            aspect-ratio: 0.78;
+            border: 0.59cqw solid #111;
             background: #fff;
             overflow: hidden;
             z-index: 3;
+            box-sizing: border-box;
         }
         .card-photo img {
             width: 100%;
@@ -428,25 +398,21 @@
             object-fit: contain;
         }
 
-        /* School title — centred on the seal */
+        /* School title -- centred both ways in the open space right of the
+           photo and above the class band. Font size is fitted in JS. */
         .card-school-title {
             position: absolute;
-            top: 10.1%;
-            /* Centred in the gap between the photo's outer edge (34.26% =
-               3.9 left + 28.3 wide + 2 x 1.03 border) and the card edge,
-               with equal 3.3% gutters. */
-            left: 37.6%;
-            width: 59.1%;
-            height: 17.2%;
+            top: 7.5%;
+            left: 35.08%;
+            width: 61.92%;
+            height: 19%;
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 5.18cqw;
             font-weight: 900;
             text-transform: uppercase;
-            letter-spacing: 0.02em;
             text-align: center;
-            line-height: 1.25;
+            line-height: 1.05;
             z-index: 2;
             text-shadow:
                 -0.3cqw -0.3cqw 0 #fff, 0.3cqw -0.3cqw 0 #fff,
@@ -455,90 +421,129 @@
                 -0.3cqw 0 0 #fff, 0.3cqw 0 0 #fff;
         }
 
-        /* Class band — from the photo's right edge, bleeding off the card */
+        /* Class band -- butts up against the photo, bleeds off the right */
         .card-year-strip {
             position: absolute;
-            top: 35.7%;
-            left: 32.2%;
+            top: 34%;
+            left: 32.08%;
             right: 0;
-            height: 22.7%;
+            height: 24%;
             z-index: 2;
+            background: rgba(0,0,0,0.55);
         }
 
-        .year-strip-bg {
+        /* "Class of" over the year, centred on its own ink */
+        .card-class-block {
             position: absolute;
-            inset: 0;
-            z-index: 0;
-        }
-
-        .class-of-label, .year-text {
-            position: absolute;
-            top: 0;
-            height: 100%;
+            top: 34%;
+            left: 34.93%;
+            width: 15.88%;
+            height: 24%;
             display: flex;
+            flex-direction: column;
             align-items: center;
             justify-content: center;
-            z-index: 1;
+            z-index: 3;
             color: #fff;
+            line-height: 1;
+            text-shadow: 0 0 0.12cqw rgba(0,0,0,0.9);
+        }
+        .class-of-label { font-size: 3.01cqw; font-weight: 700; }
+        .year-text      { font-size: 6.32cqw; font-weight: 900; margin-top: 0.25cqw; }
+
+        .card-site {
+            position: absolute;
+            top: 34%;
+            right: 2.94%;
+            height: 24%;
+            display: flex;
+            align-items: center;
+            z-index: 3;
+            color: #fff;
+            font-size: 3.09cqw;
             font-weight: 900;
-            letter-spacing: 0.02em;
-        }
-        .class-of-label {
-            left: 0;
-            width: 33%;
-            font-size: 4cqw;
-            font-weight: 800;
-        }
-        .year-text {
-            left: 52.2%;
-            width: 47.8%;
-            font-size: 5.88cqw;
+            letter-spacing: 0.01em;
+            white-space: nowrap;
+            text-shadow: 0 0 0.12cqw rgba(0,0,0,0.9);
         }
 
-        /* Seal — positioned against the card, overlapping the band */
+        /* Seal -- a circle by default; a genuinely wide wordmark gets a pill */
         .card-logo-circle {
             position: absolute;
-            left: 62.6%;
-            top: 48.6%;
+            left: 63.53%;
+            top: 46%;
             transform: translate(-50%, -50%);
-            width: 19.7%;
+            width: 16.54%;
             aspect-ratio: 1;
             border-radius: 50%;
             background: #fff;
-            border: 0.59cqw solid;
+            border: 0.66cqw solid #111;
             display: flex;
             align-items: center;
             justify-content: center;
             overflow: hidden;
             z-index: 4;
+            box-sizing: border-box;
         }
+        .card-logo-circle.is-pill { aspect-ratio: auto; height: 16.54cqw; border-radius: 8.27cqw; }
         .card-logo-circle img {
-            width: 74%;
-            height: 74%;
+            width: 72%;
+            height: 72%;
             object-fit: contain;
         }
+        .card-logo-circle.is-pill img { width: 84%; }
 
-        /* Student name — bottom left */
+        /* Student name -- bottom left, descenders on the 82% line */
         .card-student-name {
             position: absolute;
             left: 4%;
-            top: 69.6%;
-            height: 13.4%;
-            display: flex;
-            align-items: center;
+            bottom: 18%;
+            line-height: 1;
             z-index: 2;
             color: #111;
-            font-size: 5.6cqw;
+            font-size: 7.35cqw;
             font-weight: 900;
             text-transform: uppercase;
-            letter-spacing: 0.01em;
             white-space: nowrap;
             text-shadow:
-                -0.3cqw -0.3cqw 0 #fff, 0.3cqw -0.3cqw 0 #fff,
-                -0.3cqw 0.3cqw 0 #fff, 0.3cqw 0.3cqw 0 #fff,
-                0 -0.3cqw 0 #fff, 0 0.3cqw 0 #fff,
-                -0.3cqw 0 0 #fff, 0.3cqw 0 0 #fff;
+                -0.29cqw -0.29cqw 0 #fff, 0.29cqw -0.29cqw 0 #fff,
+                -0.29cqw 0.29cqw 0 #fff, 0.29cqw 0.29cqw 0 #fff,
+                0 -0.29cqw 0 #fff, 0 0.29cqw 0 #fff,
+                -0.29cqw 0 0 #fff, 0.29cqw 0 0 #fff;
         }
+
+        /* Tap line -- contactless mark then the instruction, left-aligned
+           with the student name */
+        .card-tap {
+            position: absolute;
+            left: 4%;
+            top: 87%;
+            display: flex;
+            align-items: center;
+            gap: 1.05cqw;
+            z-index: 2;
+            color: #000;
+            font-size: 3.16cqw;
+            font-weight: 700;
+            white-space: nowrap;
+        }
+        .card-tap img { height: 3.95cqw; width: auto; display: block; }
+
+        /* QR -- bottom right, the same gap to the card edge, the card bottom
+           and the underside of the class band */
+        .card-qr {
+            position: absolute;
+            right: 3.47%;
+            bottom: 5.5%;
+            width: 19.53%;
+            aspect-ratio: 1;
+            background: #fff;
+            border-radius: 0.79cqw;
+            padding: 0.74cqw;
+            box-sizing: border-box;
+            z-index: 3;
+        }
+        .card-qr svg { display: block; width: 100%; height: 100%; }
 
         .kiosk-abbreviation {
             display: flex;
@@ -900,14 +905,15 @@
                 </div>
 
                 <!-- School title -->
-                <div class="card-school-title" id="cardTitle"></div>
+                <div class="card-school-title" id="cardTitle"><span id="cardTitleText"></span></div>
 
                 <!-- Class band — from the photo's right edge to the card edge -->
-                <div class="card-year-strip">
-                    <div class="year-strip-bg" id="yearStripBg"></div>
-                    <span class="class-of-label" id="yearLeft">Class of</span>
-                    <span class="year-text" id="yearRight">2027</span>
+                <div class="card-year-strip" id="yearStripBg"></div>
+                <div class="card-class-block" id="classBlock">
+                    <span class="class-of-label">Class of</span>
+                    <span class="year-text" id="yearRight">2029</span>
                 </div>
+                <div class="card-site" id="cardSite">JOINMOOV.COM</div>
 
                 <!-- Seal — overlaps the band, so it sits outside it -->
                 <div class="card-logo-circle" id="logoCircle">
@@ -917,16 +923,14 @@
                 <!-- Student name -->
                 <div class="card-student-name" id="studentName">BART SIMPSON</div>
 
-                <!-- NFC mark. Decorative: the card says "tap" by looking tappable. -->
-                <div class="card-nfc" aria-hidden="true">
-                    <span class="nfc-halo"></span>
-                    <svg class="nfc-glyph" viewBox="0 0 24 24">
-                        <circle class="nfc-dot" cx="3.4" cy="12" r="1.5"/>
-                        <path class="nfc-wave" d="M5.77 8.45 A4.5 4.5 0 0 1 5.77 15.55"/>
-                        <path class="nfc-wave" d="M8.54 4.91 A9 9 0 0 1 8.54 19.09"/>
-                        <path class="nfc-wave" d="M11.31 1.36 A13.5 13.5 0 0 1 11.31 22.64"/>
-                    </svg>
+                <!-- Tap line -->
+                <div class="card-tap">
+                    <img src="/images/nfc-icon.png" alt="" aria-hidden="true">
+                    <span>TAP THIS ID TO YOUR PHONE!</span>
                 </div>
+
+                <!-- QR to this school's page; drawn in JS -->
+                <div class="card-qr" id="cardQr" aria-label="QR code for this page"></div>
 
             </div>
 
@@ -1155,58 +1159,120 @@
                 document.querySelector('.logo-text').style.color = '#fff';
             }
 
+            // ===== Card face — same design as the printed conference card =====
+            // Colours follow the print renderer exactly: text in the school's
+            // primary, the band in that primary darkened to 35%, and a pale wash
+            // of the primary under a faint photo.
+            const cardEl = document.getElementById('idCard');
+            const bandColor = school.showColors ? darkenHex(primary, 0.35) : 'rgba(0,0,0,0.55)';
+            const inkColor = school.showColors ? primary : '#111';
+            function mixWithWhite(hex, amt) {
+                hex = hex.replace('#', '');
+                const c = [0, 2, 4].map(i => parseInt(hex.substring(i, i + 2), 16));
+                return 'rgb(' + c.map(v => Math.round(v + (255 - v) * amt)).join(',') + ')';
+            }
+            if (school.showColors) {
+                cardEl.style.background =
+                    `linear-gradient(180deg, ${mixWithWhite(primary, 0.90)} 0%, ${mixWithWhite(primary, 0.72)} 100%)`;
+            }
+
+            // Shrink a line of text until it fits its box -- the same fit the
+            // print renderer does, so long school names land the same way.
+            function fitText(el, box, startCqw, minCqw, maxLines) {
+                let size = startCqw;
+                el.style.fontSize = size + 'cqw';
+                const lh = () => parseFloat(getComputedStyle(el).lineHeight) || el.offsetHeight;
+                while (size > minCqw) {
+                    const tooWide = el.scrollWidth > box.clientWidth + 1;
+                    const tooTall = el.offsetHeight > box.clientHeight + 1 ||
+                        (maxLines && el.offsetHeight > lh() * maxLines + 1);
+                    if (!tooWide && !tooTall) break;
+                    size -= 0.2;
+                    el.style.fontSize = size + 'cqw';
+                }
+            }
+
             // School title
             const titleEl = document.getElementById('cardTitle');
-            titleEl.textContent = school.name;
-            if (school.showColors) {
-                titleEl.style.color = accent;
+            const titleText = document.getElementById('cardTitleText');
+            titleText.textContent = school.name;
+            titleEl.style.color = inkColor;
+
+            // Class band, "Class of" block and site name
+            document.getElementById('yearStripBg').style.background = bandColor;
+            document.getElementById('classBlock').style.color = inkColor;
+            document.getElementById('cardSite').style.color = inkColor;
+
+            // Student name
+            const nameEl = document.getElementById('studentName');
+            nameEl.style.color = inkColor;
+
+            // Fit whenever the card has a real size. The page opens behind the
+            // password gate with the card hidden at 0x0, so fitting at load
+            // measures nothing; a ResizeObserver catches the moment it appears,
+            // and any later resize or font swap.
+            function fitCardText() {
+                if (!cardEl.clientWidth) return;
+                fitText(titleText, titleEl, 11.35, 2.2, 3);
+                const nameBox = { clientWidth: cardEl.clientWidth * 0.55, clientHeight: 1e9 };
+                fitText(nameEl, nameBox, 7.35, 3.0);
             }
-            // Long names step down a size so they stay inside the title block.
-            // Same ladder as api/og.js, so the card and its preview agree.
-            const nameLen = (school.name || '').length;
-            const titleScale = nameLen <= 20 ? 1 : nameLen <= 28 ? 0.88 : nameLen <= 38 ? 0.76 : 0.64;
-            titleEl.style.fontSize = (5.18 * titleScale).toFixed(2) + 'cqw';
+            if (window.ResizeObserver) new ResizeObserver(fitCardText).observe(cardEl);
+            else window.addEventListener('resize', fitCardText);
+            if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitCardText);
+            fitCardText();
 
-            // Photo frame carries the school's colour, as on the artwork.
-            if (school.showColors) {
-                document.getElementById('cardPhoto').style.borderColor = accent;
-            }
-
-            // Class year and issue date.
-            const today = new Date();
-            document.getElementById('yearRight').textContent =
-                today.getMonth() >= 6 ? today.getFullYear() + 1 : today.getFullYear();
-
-
-            // Student name stays black on the artwork, whatever the school colour.
-
-            // Student name — the school's own colour, guarded for contrast
-            // because it reads against the white outline ring around it.
-            if (school.showColors) {
-                document.getElementById('studentName').style.color = accent;
-            }
-
-            // Year strip
-            const yearStripBg = document.getElementById('yearStripBg');
-            yearStripBg.style.background = school.showColors ? accent : 'rgba(0,0,0,0.55)';
-
-            // Logo circle
+            // Seal: a circle, or a pill for a genuinely wide wordmark, with a dark
+            // badge behind a white knockout logo -- both as on the print card.
             const logoCircle = document.getElementById('logoCircle');
-            if (school.showColors) {
-                logoCircle.style.borderColor = accent;
-            }
+            logoCircle.style.borderColor = bandColor;
             if (school.showLogo && school.logo) {
-                document.getElementById('cardLogo').src = school.logo;
-                document.getElementById('cardLogo').alt = school.name + ' logo';
+                const logoImg = document.getElementById('cardLogo');
+                logoImg.alt = school.name + ' logo';
+                logoImg.onload = function () {
+                    const aspect = logoImg.naturalWidth / Math.max(1, logoImg.naturalHeight);
+                    if (aspect > 3.2) {
+                        logoCircle.classList.add('is-pill');
+                        logoCircle.style.width =
+                            Math.min(16.54 * Math.min(aspect / 1.9, 2.1), 30) + '%';
+                    }
+                    try {
+                        const c = document.createElement('canvas');
+                        const w = c.width = 48, h = c.height = Math.max(1, Math.round(48 / aspect));
+                        const x = c.getContext('2d');
+                        x.drawImage(logoImg, 0, 0, w, h);
+                        const d = x.getImageData(0, 0, w, h).data;
+                        let sum = 0, n = 0;
+                        for (let i = 0; i < d.length; i += 4) {
+                            if (d[i + 3] < 40) continue;
+                            sum += 0.299 * d[i] + 0.587 * d[i + 1] + 0.114 * d[i + 2]; n++;
+                        }
+                        if (n > 24 && sum / n > 200) logoCircle.style.background = bandColor;
+                    } catch (e) { /* cross-origin logo: leave the badge white */ }
+                };
+                logoImg.crossOrigin = 'anonymous';
+                logoImg.src = school.logo;
             } else {
                 logoCircle.style.display = 'none';
             }
 
-            // Background image
+            // Background photo
             if (school.backgroundImage) {
                 document.getElementById('cardBg').style.backgroundImage =
                     `url(${school.backgroundImage})`;
             }
+
+            // QR to the page the visitor is on, on the production host -- the
+            // same address the printed card's QR carries.
+            (function drawQr() {
+                const host = document.getElementById('cardQr');
+                if (typeof qrcode !== 'function') { setTimeout(drawQr, 150); return; }
+                const path = location.pathname.replace(/\/+$/, '');
+                const qr = qrcode(0, 'M');
+                qr.addData('https://joinmoov.com' + path);
+                qr.make();
+                host.innerHTML = qr.createSvgTag({ cellSize: 4, margin: 0, scalable: true });
+            })();
 
             // Kiosk screen
             if (school.showColors) {
