@@ -58,6 +58,13 @@ for (const ST of states) {
     if (rec.state === ST) delete out[slug];
   }
 
+  // Building photos live in data/photos/<ST>.json, which survives a re-run.
+  // Rows here are rebuilt from scratch, so the photo is re-applied from there
+  // rather than lost every time a state is promoted again.
+  let photoFor = {};
+  const phFile = path.join(ROOT, 'data', 'photos', `${ST}.json`);
+  if (fs.existsSync(phFile)) photoFor = JSON.parse(fs.readFileSync(phFile, 'utf8')).photos || {};
+
   let added = 0, skippedHand = 0, noColor = 0;
   for (const s of nat) {
     const d = promote[s.leaid];
@@ -85,6 +92,11 @@ for (const ST of states) {
       tier: 0.5,
       source: 'district-enrichment',
     };
+    const ph = photoFor[s.slug];
+    if (ph && ph.backgroundImage) out[s.slug].backgroundImage = ph.backgroundImage;
+    if (ph && (ph.sourceUrl || ph.backgroundImageSource)) {
+      out[s.slug].backgroundImageSource = ph.sourceUrl || ph.backgroundImageSource;
+    }
     added++;
   }
   summary[ST] = { added, skippedHand, noColor, districts: Object.keys(promote).length };
