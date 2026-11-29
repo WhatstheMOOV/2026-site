@@ -227,56 +227,6 @@
             filter: invert(1) drop-shadow(0 0 6px rgba(150,205,255,0.85));
             transition: opacity .3s ease;
         }
-        /* Hung off the body rather than stacked under it, so the body itself
-           stays centred on the card. */
-        .reader-tail {
-            position: absolute;
-            top: 100%;
-            left: 50%;
-            transform: translateX(-50%);
-            width: 100%;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-        }
-        .reader-cable {
-            width: 5.5%;
-            aspect-ratio: 1 / 6;
-            /* overlap the body's rounded corner so there is no seam */
-            margin-top: -2%;
-            border-radius: 0 0 2px 2px;
-            background: linear-gradient(90deg, #0f0f13 0%, #35353e 45%, #0f0f13 100%);
-        }
-        /* USB-C: moulded housing, then the metal oval and its slot. The cable
-           terminates in something rather than fading out into nothing. */
-        .usb-plug {
-            position: relative;
-            width: 15%;
-            aspect-ratio: 1 / 1.05;
-            border-radius: 3px;
-            background: linear-gradient(180deg, #3c3f46 0%, #24272c 100%);
-            box-shadow: 0 3px 9px rgba(0,0,0,0.28), inset 0 1px 0 rgba(255,255,255,0.18);
-        }
-        .usb-shell {
-            position: absolute;
-            top: 96%;
-            left: 50%;
-            transform: translateX(-50%);
-            width: 72%;
-            aspect-ratio: 1 / 0.44;
-            border-radius: 999px;
-            background: linear-gradient(180deg, #eef1f4 0%, #b9bfc7 55%, #8e959e 100%);
-            box-shadow: 0 2px 5px rgba(0,0,0,0.26);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-        .usb-tongue {
-            width: 62%;
-            height: 34%;
-            border-radius: 999px;
-            background: #2a2d33;
-        }
 
         /* Card accepted. */
         .moov-reader.is-read .reader-glow { opacity: 1; transform: scale(1.45); }
@@ -289,9 +239,22 @@
 
         /* Narrow screens have no room beside the card; the tap loop checks
            this too and does not run when the reader is hidden. */
+        /* No room beside the card here, so the reader goes underneath it and
+           the card taps downward. The stage takes bottom padding to make the
+           room; the reader is pinned to the bottom of that padding box. */
         @media (max-width: 1040px) {
-            .id-card-stage { transform: none; }
-            .moov-reader { display: none; }
+            .id-card-stage {
+                transform: none;
+                padding-bottom: 46%;
+            }
+            .moov-reader {
+                left: 50%;
+                top: auto;
+                bottom: 0;
+                width: 26%;
+                transform: translateX(-50%);
+            }
+            .id-card.card-tap { animation-name: cardTapDown; }
         }
 
         .id-card {
@@ -331,9 +294,18 @@
             }
         }
 
-        /* The tap: reach toward the reader, hold at contact, settle back. */
+        /* The tap: reach toward the reader, hold at contact, settle back.
+           Wide screens reach right; narrow ones reach down, where the reader
+           sits instead. Only the path changes, not the timing. */
         .id-card.card-tap {
             animation: cardTap 1.9s cubic-bezier(.45,.05,.3,1) both;
+        }
+        @keyframes cardTapDown {
+            0%   { transform: translate3d(0,0,0) rotateX(0) rotateZ(0); }
+            34%  { transform: translate3d(0,11px,38px) rotateX(13deg) rotateZ(1.4deg); }
+            46%  { transform: translate3d(0,17px,46px) rotateX(15deg) rotateZ(1.7deg); }
+            64%  { transform: translate3d(0,17px,46px) rotateX(15deg) rotateZ(1.7deg); }
+            100% { transform: translate3d(0,0,0) rotateX(0) rotateZ(0); }
         }
         @keyframes cardTap {
             0%   { transform: translate3d(0,0,0) rotateY(0) rotateZ(0); }
@@ -910,10 +882,6 @@
                     <span class="reader-glow"></span>
                     <span class="reader-ping"></span>
                     <img class="reader-mark" src="/images/moov-logo.png" alt="">
-                    <span class="reader-tail">
-                        <span class="reader-cable"></span>
-                        <span class="usb-plug"><span class="usb-shell"><span class="usb-tongue"></span></span></span>
-                    </span>
                 </div>
             </div>
             <div class="id-card" id="idCard">
