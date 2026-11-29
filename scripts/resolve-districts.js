@@ -192,14 +192,20 @@ function readBrand(brand) {
     else if (typeof v === 'object') Object.values(v).forEach(walkColors);
   };
   walkColors(b.colors || b.colours || b.palette || b.theme);
-  let logo = null;
+  // Collect every logo, then prefer a raster one. An SVG renders fine in the
+  // browser but neither the OG card (satori + resvg) nor the printed card
+  // (Pillow) can rasterise a remote SVG, so taking whichever came first left
+  // Broward's card with an empty logo circle. Most districts offer both.
+  const logos = [];
   const walkLogo = (v) => {
-    if (logo || !v) return;
-    if (typeof v === 'string' && /^https?:\/\/.+\.(png|svg|jpg|jpeg|webp)/i.test(v)) logo = v;
+    if (!v) return;
+    if (typeof v === 'string' && /^https?:\/\/.+\.(png|svg|jpg|jpeg|webp)/i.test(v)) logos.push(v);
     else if (Array.isArray(v)) v.forEach(walkLogo);
     else if (typeof v === 'object') Object.values(v).forEach(walkLogo);
   };
   walkLogo(b.logos || b.logo || b.images || b.icon);
+  const raster = logos.find((u) => /\.(png|jpg|jpeg|webp)(\?|$)/i.test(u));
+  const logo = raster || logos[0] || null;
   const uniq = [...new Set(colors)];
   return {
     colors: uniq.length ? { primary: uniq[0], secondary: uniq[1] || null } : null,
