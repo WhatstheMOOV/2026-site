@@ -634,7 +634,12 @@
             border-radius: 2px;
             overflow: hidden;
             box-shadow: inset 0 0 20px rgba(0,0,0,0.3), inset 0 -40px 60px rgba(0,0,0,0.5);
-            filter: brightness(1.05) contrast(0.95) blur(0.3px);
+            /* No CSS filter here. It used to carry brightness/contrast and a
+               0.3px blur to look like a real panel, but any filter makes
+               Safari rasterise the layer at low resolution and scale it up: on
+               an iPhone the small joinmoov.com line, the tagline and the
+               school logo came out smeared. The inset shadow and the noise
+               overlay below already sell it as a screen. */
         }
         .kiosk-screen::before {
             content: '';
