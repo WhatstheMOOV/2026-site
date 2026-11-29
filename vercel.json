@@ -26,10 +26,10 @@
   ],
   "functions": {
     "api/example.js": {
-      "includeFiles": "example/index.html"
+      "includeFiles": "{example/index.html,data/national/index/*.json}"
     },
     "api/og.js": {
-      "includeFiles": "{assets/fonts/*.woff,public/logos/bart.png,images/moov-logo.png}"
+      "includeFiles": "{assets/fonts/*.woff,public/logos/bart.png,images/moov-logo.png,data/national/index/*.json}"
     }
   }
 }
