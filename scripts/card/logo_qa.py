@@ -66,11 +66,17 @@ def fetch(url):
 
 
 def trim(im):
-    bb = im.getchannel("A").getbbox()
-    im = im.crop(bb) if bb else im
+    """Crop to the mark: drop transparent and near-white margins, ignoring specks
+    (a stray light pixel on the edge used to stop RHAM's margin being trimmed)."""
+    from PIL import ImageFilter
     flat = Image.new("RGBA", im.size, (255, 255, 255, 255))
     flat.alpha_composite(im)
-    bb = flat.convert("L").point(lambda x: 255 if x < 235 else 0).getbbox()
+    rgb = flat.convert("RGB")
+    # content: clearly not white, and not (mostly) transparent
+    diff = rgb.point(lambda v: 255 - v).convert("L").point(lambda v: 255 if v > 30 else 0)
+    alpha = im.getchannel("A").point(lambda a: 255 if a > 40 else 0)
+    mask = Image.composite(diff, Image.new("L", im.size, 0), alpha)
+    bb = mask.filter(ImageFilter.MinFilter(3)).getbbox() or mask.getbbox()
     return im.crop(bb) if bb else im
 
 
@@ -80,11 +86,12 @@ def is_tile(t):
     if not 0.85 <= w / h <= 1.18:
         return False
     px = t.load()
+    e = max(1, int(min(w, h) * 0.015))      # just inside the antialiased edge
     samples = []
     for i in range(4, 17):
         f = i / 20
-        samples += [px[int(f * (w - 1)), 1], px[int(f * (w - 1)), h - 2],
-                    px[1, int(f * (h - 1))], px[w - 2, int(f * (h - 1))]]
+        samples += [px[int(f * (w - 1)), e], px[int(f * (w - 1)), h - 1 - e],
+                    px[e, int(f * (h - 1))], px[w - 1 - e, int(f * (h - 1))]]
     opaque = [s for s in samples if s[3] > 200]
     if len(opaque) < 0.9 * len(samples):
         return False
