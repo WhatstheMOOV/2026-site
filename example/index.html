@@ -122,13 +122,9 @@
             display: inline;
             white-space: nowrap;
         }
-        /* The SIS question is a full sentence, not two words, so it needs a
-           smaller type size than the typewriter headline it replaces. */
-        .hero-section .typewriter-hero h1#sisHeadline {
-            font-size: 48px;
-            max-width: 20ch;
-            margin-left: auto;
-            margin-right: auto;
+        /* The SIS question is a full sentence, so let it wrap evenly rather than
+           leaving one orphaned word on the last line. */
+        .hero-section .page-header h1 {
             text-wrap: balance;
         }
         .typewriter-cursor {
@@ -689,7 +685,6 @@
         @media (max-width: 720px) {
             .hero-section { padding: 110px 1rem 60px; }
             .hero-section .typewriter-hero h1 { font-size: 32px; }
-            .hero-section .typewriter-hero h1#sisHeadline { font-size: 28px; max-width: none; }
             .hero-subtitle { font-size: 16px; }
             .id-card { width: 100%; }
             .hero-section .page-header h1 { font-size: 28px; }
@@ -748,16 +743,15 @@
         <!-- Hero section with gradient -->
         <div class="hero-section">
             <div class="typewriter-hero">
-                <!-- SIS variant: shown when the district's student information system is known -->
-                <h1 id="sisHeadline" style="display:none;">Why is <span id="sisSchool"></span> still taking attendance manually in <span class="sis-name" id="sisName"></span>?</h1>
-                <!-- Fallback: the typewriter, for records with no SIS on file -->
-                <h1 id="typeHeadline">Make <span id="typewriterSchool"></span> <span class="typewriter-word" id="typewriterWord"></span><span class="typewriter-cursor">|</span></h1>
+                <h1>Make <span id="typewriterSchool"></span> <span class="typewriter-word" id="typewriterWord"></span><span class="typewriter-cursor">|</span></h1>
             </div>
             <p class="hero-subtitle">All with the tap of an ID</p>
             <a href="/demo" class="btn-demo hero-cta" id="heroCta">Get a Demo</a>
             <div class="page-header">
-                <h1>Check out your new student ID cards</h1>
-                <p>Your students tap these everywhere they go; they take attendance and ensure accountability</p>
+                <!-- Both lines are swapped for the SIS question when we know the
+                     district's student information system; see setCardsHeader(). -->
+                <h1 id="cardsHeadline">Check out your new student ID cards</h1>
+                <p id="cardsSubhead">Your students tap these everywhere they go; they take attendance and ensure accountability</p>
             </div>
             <div class="id-card-stage">
             <div class="id-card" id="idCard">
@@ -891,17 +885,28 @@
 
             document.title = `MOOV for ${school.name}`;
 
-            // ===== Hero headline =====
-            // When we know the district's SIS, lead with it: that detail is the whole
-            // point of a personalised page. Otherwise fall back to the typewriter.
-            const sisName = typeof school.sis === 'string' ? school.sis.trim() : '';
+            // ===== ID-card section header =====
+            // When we know the district's SIS, the section that introduces the card
+            // names it. Where the SIS is unclear, both lines stay as they were: a
+            // wrong vendor in that sentence costs more than a generic header does.
+            // The tracker's own vocabulary is kept in the data; only the label shown
+            // to a reader is rewritten here.
+            const SIS_DISPLAY = { 'Aspen/X2': 'Aspen' };
+            const rawSis = typeof school.sis === 'string' ? school.sis.trim() : '';
+            const sisName = SIS_DISPLAY[rawSis] || rawSis;
             const useSis = sisName.length > 0;
 
             if (useSis) {
-                document.getElementById('sisSchool').textContent = school.name;
-                document.getElementById('sisName').textContent = sisName;
-                document.getElementById('sisHeadline').style.display = '';
-                document.getElementById('typeHeadline').style.display = 'none';
+                const h = document.getElementById('cardsHeadline');
+                h.textContent = '';
+                h.append(
+                    `Why is ${school.name} still taking attendance manually in `,
+                    Object.assign(document.createElement('span'),
+                        { className: 'sis-name', id: 'sisName', textContent: sisName }),
+                    '?'
+                );
+                document.getElementById('cardsSubhead').textContent =
+                    'Your new student IDs change that.';
             }
 
             // Typewriter hero (fallback)
@@ -934,7 +939,7 @@
                     setTimeout(typewriterTick, 40);
                 }
             }
-            if (!useSis) typewriterTick();
+            typewriterTick();
 
             const primary = school.colors?.primary || '#111111';
             const secondary = school.colors?.secondary || '#666666';
@@ -990,7 +995,7 @@
             // Typewriter color + hero gradient + navbar
             if (school.showColors) {
                 document.getElementById('typewriterWord').style.color = accent;
-                document.getElementById('sisName').style.color = accent;
+                if (useSis) document.getElementById('sisName').style.color = accent;
 
                 // Tint the hero gradient with the school's own colour. This one
                 // stays un-darkened: it is a low-alpha wash under dark text, not a

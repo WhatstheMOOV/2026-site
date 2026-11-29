@@ -64,13 +64,18 @@ function originOf(req) {
   return `${proto}://${host}`;
 }
 
+// The tracker's own vocabulary is kept in the data; only the label a reader
+// sees is rewritten. Mirrors SIS_DISPLAY in example/index.html.
+const SIS_DISPLAY = { 'Aspen/X2': 'Aspen' };
+
 /**
- * Link-preview copy. When we know the district's SIS, lead with it -- the same
- * angle the hero headline takes -- so the preview and the page agree.
+ * Link-preview copy. When we know the district's SIS, name it -- the same angle
+ * the ID-card section header takes -- so the preview and the page agree.
  */
 function describe(school) {
   if (school.sis) {
-    return `${school.name} still takes attendance by hand in ${school.sis}. ` +
+    const sis = SIS_DISPLAY[school.sis] || school.sis;
+    return `${school.name} still takes attendance by hand in ${sis}. ` +
       `See how MOOV turns one ID card tap into hall passes, real-time attendance ` +
       `and entry verification.`;
   }
