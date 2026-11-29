@@ -208,8 +208,12 @@ for (const f of fs.readdirSync(NAT).filter((x) => /^[A-Z]{2}\.json$/.test(x))) {
     const hk = enriched[sc.slug] ? sc.slug : handByNces.get(sc.nces);
     const hand = hk ? enriched[hk] : null;
     const pr = promoted[sc.slug];
-    const branded = Boolean((hand && hand.colors) || (pr && pr.colors));
-    const logo = Boolean((hand && hand.logo) || (pr && pr.logo));   // raster only: neither card can draw a remote SVG
+    // Judge by the record that actually renders: a hand-made one wins outright,
+    // so its gaps are not covered by the district record underneath it.
+    const src = hand || pr;
+    const branded = Boolean(src && src.colors && src.colors.primary && src.showColors !== false);
+    // raster only: neither card can draw a remote SVG
+    const logo = Boolean(src && src.logo && src.showLogo !== false);
     let photo = '';
     if ((hand && hand.backgroundImage) || (pr && pr.backgroundImage) || (photoFile[sc.slug] && photoFile[sc.slug].firebaseUrl)) photo = 'published';
     else if (review.get(sc.slug) === 'flagged') photo = 'flagged';
