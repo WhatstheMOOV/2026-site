@@ -1,0 +1,26 @@
+# Internal files that live in the repo but must not be served.
+#
+# The site deploys with outputDirectory ".", so every committed file is a
+# public URL unless it is left out of the upload here. These are tooling and
+# internal data: nothing served or run at request time reads them (checked --
+# api/, lib/ and the pages only mention them in comments).
+#
+# Do NOT add anything under data/national/index/, data/national/by-nces/,
+# data/schools.json, data/schools-district.json or data/aliases.json: the
+# /example functions read those at runtime via vercel.json includeFiles, and
+# leaving them out of the upload would break every school page.
+
+# District SIS Tracker (4,756 districts and the SIS each runs) and the
+# pipeline coverage dashboard, including credits spent.
+tools/
+data/sis-by-district.json
+data/coverage.json
+
+# Enrichment working files: per-state review queues, verified domains,
+# photo source URLs.
+data/districts/
+data/photos/
+
+# Build tooling and internal docs.
+scripts/
+docs/
