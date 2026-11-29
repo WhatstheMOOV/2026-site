@@ -1288,6 +1288,15 @@
                         if (n > 24 && sum / n > 200) logoCircle.style.background = bandColor;
                     } catch (e) { /* cross-origin logo: leave the badge white */ }
                 };
+                // Ask for CORS so the knockout check can read the pixels, but
+                // many logo hosts (brand.dev among them) send no CORS header,
+                // and then the image fails outright. Fall back to a plain load:
+                // the logo shows, and only the knockout check is skipped.
+                logoImg.onerror = function () {
+                    logoImg.onerror = null;
+                    logoImg.removeAttribute('crossorigin');
+                    logoImg.src = school.logo + (school.logo.includes('?') ? '&' : '?') + 'nocors=1';
+                };
                 logoImg.crossOrigin = 'anonymous';
                 logoImg.src = school.logo;
             } else {
