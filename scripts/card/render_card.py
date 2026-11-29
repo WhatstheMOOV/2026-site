@@ -543,19 +543,27 @@ def draw_year_strip(card, top, left, right, height, strip_color,
         lw_, lh_ = text_size(draw, year_label, label_font)
     left_w = max(yw, lw_ or 0)
 
-    # Right block: optional mark, then its text.
-    right_mark = None
-    if right_logo is not None:
-        mh_target = int(height * 0.42)
-        right_mark = contain_fit(trim_transparent(right_logo), mh_target, mh_target)
-    mark_w = right_mark.size[0] if right_mark is not None else 0
-    gap_r = max(6, height // 14) if right_mark is not None else 0
+    # Right block: optional mark, then its text. The mark is sized to the
+    # text's own cap height so the two read as one lockup -- done in two
+    # passes, because the mark's width is only known once its height is, and
+    # the text can only be fitted once that width is reserved.
+    gap_r = max(6, height // 14) if right_logo is not None else 0
     right_font = fit_font_size(
-        draw, year_right,
-        max_w=max(20, int(span * 0.34) - mark_w - gap_r),
+        draw, year_right, max_w=max(20, int(span * 0.34)),
         start_size=int(height * 0.42), weight=900,
         font_override=font_override, min_size=int(height * 0.13),
     )
+    right_mark = None
+    if right_logo is not None:
+        _, cap_h = text_size(draw, year_right, right_font)
+        right_mark = contain_fit(trim_transparent(right_logo), cap_h, cap_h)
+        right_font = fit_font_size(
+            draw, year_right,
+            max_w=max(20, int(span * 0.34) - right_mark.size[0] - gap_r),
+            start_size=right_font.size, weight=900,
+            font_override=font_override, min_size=int(height * 0.13),
+        )
+    mark_w = right_mark.size[0] if right_mark is not None else 0
     rtw, rth = text_size(draw, year_right, right_font)
     right_w = mark_w + gap_r + rtw
 
@@ -567,15 +575,20 @@ def draw_year_strip(card, top, left, right, height, strip_color,
     # ---- draw ------------------------------------------------------------
     left_cx = text_left + left_w // 2
     if year_label:
+        # Centre the pair on the ink they actually make. Anchoring by the
+        # font's ascender leaves the block sitting high, because the ascender
+        # sits well above the top of "Class of" and of the digits.
         gap_lbl = max(2, height // 40)
-        block_h = lh_ + gap_lbl + yh
-        top_y = cy - block_h // 2
-        draw_stroked_text(draw, (left_cx, top_y), year_label, label_font,
-                          year_color, (0, 0, 0, 255), max(1, stroke_w // 2),
-                          anchor="ma")
-        draw_stroked_text(draw, (left_cx, top_y + lh_ + gap_lbl), year_left,
-                          year_font, year_color, (0, 0, 0, 255), stroke_w,
-                          anchor="ma")
+        lb = draw.textbbox((0, 0), year_label, font=label_font)
+        yb = draw.textbbox((0, 0), year_left, font=year_font)
+        ink_h = (lb[3] - lb[1]) + gap_lbl + (yb[3] - yb[1])
+        top_ink = cy - ink_h // 2
+        draw_stroked_text(draw, (left_cx, top_ink - lb[1]), year_label,
+                          label_font, year_color, (0, 0, 0, 255),
+                          max(1, stroke_w // 2), anchor="ma")
+        y2 = top_ink + (lb[3] - lb[1]) + gap_lbl
+        draw_stroked_text(draw, (left_cx, y2 - yb[1]), year_left, year_font,
+                          year_color, (0, 0, 0, 255), stroke_w, anchor="ma")
     else:
         draw_stroked_text(draw, (left_cx, cy), year_left, year_font,
                           year_color, (0, 0, 0, 255), stroke_w, anchor="mm")
@@ -718,13 +731,18 @@ def render_card(data, output_path):
 
     # ---------- School title (top right) — adaptive ----------
     title_color = rgba(primary) if show_colors else (17, 17, 17, 255)
-    # Padded in from the card edge on both sides, and held clear of the strip.
-    title_left = content_left + int(width * 0.025)
-    title_right = int(width * 0.945)
-    title_top = int(height * 0.055)
+    # The title owns the whole open space to the right of the photo and above
+    # the year row, and is centred in it both ways with equal padding. It used
+    # to sit in a box pinned to fixed fractions of the card, which left it
+    # crowding the row.
+    strip_top = int(height * 0.34)
+    title_pad_x = int(width * 0.03)
+    title_pad_y = int(height * 0.075)
+    title_left = content_left + title_pad_x
+    title_right = width - title_pad_x
+    title_top = title_pad_y
     title_max_w = title_right - title_left
-    # Title region runs from title_top down to just above the year strip
-    title_bottom_limit = int(height * 0.315)
+    title_bottom_limit = strip_top - title_pad_y
     title_max_h = title_bottom_limit - title_top
 
     title_font, title_lines, title_line_h = fit_block_text(
@@ -753,8 +771,8 @@ def render_card(data, output_path):
         cur_y += title_line_h
 
     # ---------- Year strip ----------
-    strip_top = int(height * 0.34)
-    strip_left = content_left + int(width * 0.01)
+    # The row butts up against the photo rather than floating clear of it.
+    strip_left = content_left
     strip_right = width
     strip_height = int(height * 0.24)
     if show_colors:
@@ -804,7 +822,9 @@ def render_card(data, output_path):
         msg_size = max(12, int(width * 0.032))
         msg_font = load_font(msg_size, weight=700, font_override=font_override)
         msg_color = (0, 0, 0, 255)
-        msg_cx = (name_left_px + name_right_px) // 2
+        # Left-aligned with the student's name, not centred under it, so the
+        # icon starts on the same vertical as the "B" of BART SIMPSON.
+        msg_x = name_left_px
         msg_y = name_visual_bottom + max(16, int(height * 0.05))
 
         # A mark sits to the left of the line, and the pair is centred as one
@@ -821,14 +841,12 @@ def render_card(data, output_path):
             mark = contain_fit(trim_transparent(mark), mark_h, mark_h)
             mw, mh = mark.size
             gap_mark = max(6, msg_size // 3)
-            total = mw + gap_mark + tw
-            x0 = msg_cx - total // 2
-            card.paste(mark, (x0, msg_y + (th - mh) // 2), mark)
-            draw.text((x0 + mw + gap_mark, msg_y), footer_text, font=msg_font,
-                      fill=msg_color, anchor="lt")
+            card.paste(mark, (msg_x, msg_y + (th - mh) // 2), mark)
+            draw.text((msg_x + mw + gap_mark, msg_y), footer_text,
+                      font=msg_font, fill=msg_color, anchor="lt")
         else:
-            draw.text((msg_cx, msg_y), footer_text, font=msg_font,
-                      fill=msg_color, anchor="mt")
+            draw.text((msg_x, msg_y), footer_text, font=msg_font,
+                      fill=msg_color, anchor="lt")
 
     # ---------- Barcode (bottom right) — on a white pad ----------
     barcode = load_image_safe(_pick(data, "barcodePath", "barcodeUrl", "barcode"))
