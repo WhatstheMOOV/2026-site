@@ -216,6 +216,7 @@ states.sort((a, b) => b.schools - a.schools);
 //      published), 'flagged', or '' (none)
 //   q  on the quahog booth roster
 //   t  printed in moov-print (date)
+//   le the district's 7-digit LEA id (CCD)
 //   si the SIS the page names (hand-made, else the district's from the tracker)
 //   h  has a hand-made record (its slug, which the page serves)
 const { reviewStatus } = require('./review-status');
@@ -252,7 +253,7 @@ for (const f of fs.readdirSync(NAT).filter((x) => /^[A-Z]{2}\.json$/.test(x))) {
     else if (photoFile[sc.slug]) photo = 'approved';
     const q = quahogBySlug.get(sc.slug) || (hk && quahogBySlug.get(hk));
     return {
-      s: sc.slug, n: sc.name, c: sc.city, d: sc.district, x: sc.nces,
+      s: sc.slug, n: sc.name, c: sc.city, d: sc.district, le: sc.leaid, x: sc.nces,
       b: branded ? 1 : 0, l: logo ? 1 : 0, p: photo,
       ...(logoIssues.length ? { li: logoIssues.join(',') } : {}),
       q: q ? 1 : 0, t: (q && q.printedAt) || '', h: hk && hk !== sc.slug ? hk : '',

@@ -71,7 +71,9 @@
   .more{margin:10px 0 0;font:inherit;font-size:14px;padding:8px 14px;border-radius:8px;border:1px solid var(--line);
     background:var(--card);color:var(--ink);cursor:pointer}
   .count{color:var(--muted);font-size:13px;margin:0 0 8px}
-  @media (max-width:640px){ th,td{padding:7px 8px;font-size:13px} .hideSm{display:none} }
+  .showSm{display:none}
+  @media (max-width:640px){
+    .showSm{display:block} th,td{padding:7px 8px;font-size:13px} .hideSm{display:none} }
 </style>
 </head>
 <body>
@@ -118,6 +120,7 @@
   <div class="controls">
     <select id="stateSel" aria-label="State"></select>
     <input type="search" id="q" placeholder="Search name, town, district or slug" aria-label="Search">
+    <select id="dist" aria-label="District"><option value="">All districts</option></select>
     <select id="filt" aria-label="Status filter">
       <option value="all">All</option>
       <option value="complete">Complete</option>
@@ -236,6 +239,8 @@ function badges(x){
 }
 function esc(v){ return String(v ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
 function match(x, q, f){
+  const dv = document.getElementById('dist').value;
+  if (dv && x.le !== dv) return false;
   if (q && !(x.n + ' ' + x.c + ' ' + x.d + ' ' + x.s + ' ' + x.h + ' ' + x.x + ' ' + (x.si || '')).toLowerCase().includes(q)) return false;
   switch (f) {
     case 'complete': return complete(x);
@@ -260,8 +265,9 @@ function draw(){
   document.querySelector('#schools tbody').innerHTML = hits.slice(0, shown).map(x => {
     const ex = SITE + '/example/' + x.s, e = SITE + '/e/' + x.x;
     return `<tr>
-      <td><b>${esc(x.n)}</b><div class="muted" style="font-size:12.5px">${esc(x.c)}, ${x.st}</div></td>
-      <td class="hideSm">${esc(x.d)}</td>
+      <td><b>${esc(x.n)}</b><div class="muted" style="font-size:12.5px">${esc(x.c)}, ${x.st}</div>
+        <div class="muted showSm" style="font-size:12px">${esc(x.d)}</div></td>
+      <td class="hideSm">${esc(x.d)}<div class="muted" style="font-size:11.5px">LEA ${esc(x.le || '')}</div></td>
       <td>${badges(x)}</td>
       <td class="mono"><a href="${ex}" target="_blank" rel="noopener">/example/${esc(x.s)}</a><button class="copy" data-c="${ex}">copy</button>
         <br><a href="${e}" target="_blank" rel="noopener">/e/${esc(x.x)}</a><button class="copy" data-c="${e}">copy</button>
@@ -277,6 +283,19 @@ async function loadSchools(){
   const st = document.getElementById('stateSel').value;
   document.getElementById('count').textContent = 'loading…';
   schoolRows = all ? (await Promise.all(DATA.states.map(s => loadState(s.state)))).flat() : await loadState(st);
+  // District picker: every district in what is loaded, with its school count.
+  const dsel = document.getElementById('dist');
+  const keep = dsel.value;
+  const ds = new Map();
+  for (const x of schoolRows) {
+    const k = x.le || '';
+    if (!ds.has(k)) ds.set(k, { name: x.d, st: x.st, n: 0 });
+    ds.get(k).n++;
+  }
+  dsel.innerHTML = '<option value="">All districts (' + fmt(ds.size) + ')</option>' +
+    [...ds.entries()].sort((a, b) => a[1].name.localeCompare(b[1].name))
+      .map(([k, v]) => `<option value="${esc(k)}">${esc(v.name)}${all ? ' (' + v.st + ')' : ''} — ${v.n}</option>`).join('');
+  if (ds.has(keep)) dsel.value = keep;
   shown = 300; draw();
 }
 document.addEventListener('click', e => {
@@ -285,6 +304,7 @@ document.addEventListener('click', e => {
 });
 document.getElementById('q').addEventListener('input', () => { shown = 300; draw(); });
 document.getElementById('filt').addEventListener('change', () => { shown = 300; draw(); });
+document.getElementById('dist').addEventListener('change', () => { shown = 300; draw(); });
 document.getElementById('stateSel').addEventListener('change', loadSchools);
 document.getElementById('allStates').addEventListener('change', loadSchools);
 document.getElementById('more').addEventListener('click', () => { shown = 1e9; draw(); });

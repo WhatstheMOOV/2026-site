@@ -52,6 +52,9 @@ def main() -> int:
             "conferenceCard": bool((f.get("conferenceCard") or {}).get("booleanValue")),
             "hasTapUrl": bool((f.get("tapUrl") or {}).get("stringValue")),
             "printedAt": printed_at(f.get("cardPrintedAt")),
+            "district": (f.get("district") or {}).get("stringValue"),
+            "districtId": (f.get("districtId") or {}).get("stringValue"),
+            "state": (f.get("state") or {}).get("stringValue"),
         })
     OUT.write_text(json.dumps({
         "school": SCHOOL,

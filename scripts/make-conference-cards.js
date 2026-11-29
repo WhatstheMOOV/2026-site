@@ -155,6 +155,20 @@ function cardJson(rec) {
   return j;
 }
 
+const natCache = {};
+function natBySlug(st, slug) {
+  if (!st) return null;
+  if (!natCache[st]) {
+    natCache[st] = new Map();
+    try {
+      for (const x of JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'national', `${st}.json`), 'utf8')).schools) {
+        natCache[st].set(x.slug, x);
+      }
+    } catch (_) { /* no manifest for that state */ }
+  }
+  return natCache[st].get(slug) || null;
+}
+
 function main() {
   let slugs = SLUGS;
   if (!slugs.length && STATE) {
@@ -198,9 +212,16 @@ function main() {
   const manifest = {};
   for (const m of made) {
     const rec = recordFor(m.slug);
+    // The district travels with the card, so the booth roster (and anyone
+    // reading it) knows which district each school belongs to. The CCD record
+    // is the authority: hand-made records don't all carry a district id.
+    const nat = natBySlug(rec.state || STATE, m.slug) || {};
     manifest[m.slug] = {
       name: rec.name,
-      nces: rec.nces || null,
+      nces: rec.nces || nat.nces || null,
+      state: rec.state || nat.state || STATE || null,
+      district: nat.district || rec.district || null,
+      districtId: nat.leaid || (rec.nces ? String(rec.nces).slice(0, 7) : null),
       tapUrl: `${SITE}/example/${m.slug}`,
     };
   }
