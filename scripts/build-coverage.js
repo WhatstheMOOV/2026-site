@@ -30,6 +30,17 @@ const enriched = require('../data/schools.json');
 let promoted = {};
 try { promoted = require('../data/schools-district.json').schools || {}; } catch (_) {}
 
+// SIS, as the page resolves it (lib/schools.js): a hand-made record's own SIS
+// wins, otherwise the district's from Kevin's tracker, by LEA id.
+let sisByLeaid = {};
+try { sisByLeaid = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'national', 'sis-by-leaid.json'), 'utf8')); } catch (_) {}
+const handSisByNces = new Map();
+for (const v of Object.values(require('../data/schools.json'))) {
+  if (v && v.nces && v.sis) handSisByNces.set(v.nces, v.sis);
+}
+const sisOf = (nces) => handSisByNces.get(nces) || sisByLeaid[String(nces || '').slice(0, 7)] || '';
+const sisVendors = {};
+
 // quahog booth roster and moov-print status, from scripts/quahog-status.py.
 let quahog = null;
 try { quahog = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'quahog-status.json'), 'utf8')); } catch (_) {}
@@ -96,6 +107,7 @@ for (const f of fs.readdirSync(NAT).filter((x) => /^[A-Z]{2}\.json$/.test(x))) {
     withColors: 0, withLogo: 0, credits: 0,
     slugs: nat.schools.length,
     slugsOverChipBudget: slugsOver,
+    sisSchools: 0, sisDistricts: 0,
     status: 'not started',
   };
 
@@ -124,6 +136,15 @@ for (const f of fs.readdirSync(NAT).filter((x) => /^[A-Z]{2}\.json$/.test(x))) {
       }
     }
   }
+  const sisLeas = new Set();
+  for (const sc of nat.schools) {
+    const v = sisOf(sc.nces);
+    if (!v) continue;
+    row.sisSchools++;
+    sisLeas.add(sc.leaid);
+    sisVendors[v] = (sisVendors[v] || 0) + 1;
+  }
+  row.sisDistricts = sisLeas.size;
   row.estCreditsToDo = row.status === 'resolved'
     ? 0 : Math.round(row.districts * CREDITS_PER_DISTRICT);
 
@@ -137,6 +158,8 @@ for (const f of fs.readdirSync(NAT).filter((x) => /^[A-Z]{2}\.json$/.test(x))) {
   totals.unresolved += row.unresolved;
   totals.withColors += row.withColors;
   totals.slugs += row.slugs;
+  totals.sisSchools = (totals.sisSchools || 0) + row.sisSchools;
+  totals.sisDistricts = (totals.sisDistricts || 0) + row.sisDistricts;
   totals.slugsOverChipBudget += row.slugsOverChipBudget;
 
 }
@@ -152,6 +175,7 @@ const SPEND_LOG = [
   { what: 'Florida, five campaign districts', credits: 51 },
   { what: 'Connecticut follow-up agent, 50 hard districts', credits: 380 },
 ];
+totals.sisVendors = Object.fromEntries(Object.entries(sisVendors).sort((a, b) => b[1] - a[1]));
 totals.creditsSpent = SPEND_LOG.reduce((a, b) => a + b.credits, 0);
 // Counted globally, not as a sum over states: the 74 hand-made Long Island
 // records carry no `state` field, so a per-state sum silently loses them.
@@ -192,6 +216,7 @@ states.sort((a, b) => b.schools - a.schools);
 //      published), 'flagged', or '' (none)
 //   q  on the quahog booth roster
 //   t  printed in moov-print (date)
+//   si the SIS the page names (hand-made, else the district's from the tracker)
 //   h  has a hand-made record (its slug, which the page serves)
 const { reviewStatus } = require('./review-status');
 const quahogBySlug = new Map(((quahog && quahog.records) || []).map((r) => [r.slug, r]));
@@ -231,6 +256,7 @@ for (const f of fs.readdirSync(NAT).filter((x) => /^[A-Z]{2}\.json$/.test(x))) {
       b: branded ? 1 : 0, l: logo ? 1 : 0, p: photo,
       ...(logoIssues.length ? { li: logoIssues.join(',') } : {}),
       q: q ? 1 : 0, t: (q && q.printedAt) || '', h: hk && hk !== sc.slug ? hk : '',
+      ...(sisOf(sc.nces) ? { si: sisOf(sc.nces) } : {}),
     };
   });
   fs.writeFileSync(path.join(COVDIR, `${st}.json`), JSON.stringify(rows));

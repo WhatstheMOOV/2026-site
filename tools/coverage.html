@@ -99,6 +99,7 @@
       <th data-k="tier05Schools">Branded</th>
       <th data-k="onQuahog">Quahog</th>
       <th data-k="printed">Printed</th>
+      <th data-k="sisSchools">SIS</th>
       <th data-k="review" class="hideSm">Review</th>
       <th data-k="blocked" class="hideSm">Blocked</th>
       <th data-k="unresolved" class="hideSm">Unresolved</th>
@@ -109,6 +110,9 @@
     <tbody></tbody>
   </table>
 
+
+  <div class="sec">SIS <span class="muted" style="font-weight:400">— which system each school's page names, from the District SIS Tracker</span></div>
+  <div id="sisVendors" class="badges" style="margin:0 0 18px;gap:6px"></div>
 
   <div class="sec" id="schoolsSec">Schools <span class="muted" style="font-weight:400">— every slug and link, by state</span></div>
   <div class="controls">
@@ -123,6 +127,8 @@
       <option value="nobrand">No branding</option>
       <option value="quahog">On quahog</option>
       <option value="printed">Printed</option>
+      <option value="sis">SIS known</option>
+      <option value="nosis">No SIS</option>
     </select>
     <label><input type="checkbox" id="allStates"> all states</label>
   </div>
@@ -153,6 +159,7 @@ function tiles(t, d){
     ['Credits to finish US', fmt(t.estCreditsRemaining)],
     ['On quahog', fmt(t.onQuahog) + ' <span class="muted" style="font-size:14px">(' + fmt(t.quahogWithTapUrl) + ' with tapUrl)</span>'],
     ['Printed in moov-print', fmt(t.printed)],
+    ['SIS known', fmt(t.sisSchools) + ' <span class="muted" style="font-size:14px">(' + (100*t.sisSchools/t.schools).toFixed(0) + '% of schools, ' + fmt(t.sisDistricts) + ' districts)</span>'],
     ['Slugs tracked', fmt(t.slugs)],
     ['Too long for a chip', fmt(t.slugsOverChipBudget) + ' <span class="muted" style="font-size:14px">(' + (100*t.slugsOverChipBudget/t.slugs).toFixed(0) + '%)</span>'],
   ].map(([l,n]) => `<div class="tile"><div class="n">${n}</div><div class="l">${l}</div></div>`).join('');
@@ -184,6 +191,7 @@ function rows(){
       <td>${(s.tier1Schools+s.tier05Schools)?fmt(s.tier1Schools+s.tier05Schools):'<span class="muted">—</span>'}</td>
       <td>${s.onQuahog?fmt(s.onQuahog):'<span class="muted">—</span>'}</td>
       <td class="${s.printed?'ok':''}">${s.printed?fmt(s.printed):'<span class="muted">—</span>'}</td>
+      <td title="${fmt(s.sisDistricts)} districts">${s.sisSchools?fmt(s.sisSchools)+' <span class="muted" style="font-size:12px">'+(100*s.sisSchools/s.schools).toFixed(0)+'%</span>':'<span class="muted">—</span>'}</td>
       <td class="warn hideSm">${done?fmt(s.review):'—'}</td>
       <td class="block hideSm">${done?fmt(s.blocked):'—'}</td>
       <td class="bad hideSm">${done?fmt(s.unresolved):'—'}</td>
@@ -223,11 +231,12 @@ function badges(x){
   if (x.p === 'approved') out.push('<span class="b">photo not yet on site</span>');
   if (x.q) out.push('<span class="b ok">on quahog</span>');
   if (x.t) out.push('<span class="b ok">printed ' + x.t + '</span>');
+  out.push(x.si ? '<span class="b">SIS: ' + esc(x.si) + '</span>' : '<span class="b" style="opacity:.6">SIS unknown</span>');
   return '<div class="badges">' + out.join('') + '</div>';
 }
 function esc(v){ return String(v ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
 function match(x, q, f){
-  if (q && !(x.n + ' ' + x.c + ' ' + x.d + ' ' + x.s + ' ' + x.h + ' ' + x.x).toLowerCase().includes(q)) return false;
+  if (q && !(x.n + ' ' + x.c + ' ' + x.d + ' ' + x.s + ' ' + x.h + ' ' + x.x + ' ' + (x.si || '')).toLowerCase().includes(q)) return false;
   switch (f) {
     case 'complete': return complete(x);
     case 'needphoto': return x.b && !x.p;
@@ -236,6 +245,8 @@ function match(x, q, f){
     case 'nobrand': return !x.b;
     case 'quahog': return !!x.q;
     case 'printed': return !!x.t;
+    case 'sis': return !!x.si;
+    case 'nosis': return !x.si;
     default: return true;
   }
 }
@@ -292,6 +303,10 @@ fetch('/data/coverage.json').then(r=>r.json()).then(d=>{
     `NCES ${d.ccdYear} data · built ${d.builtAt} · ${d.creditsPerDistrict} credits per district, measured over Connecticut`
     + (d.totals.quahogSnapshotAt ? ` · quahog read ${d.totals.quahogSnapshotAt}` : '');
   tiles(d.totals, d);
+  const v = d.totals.sisVendors || {};
+  document.getElementById('sisVendors').innerHTML = Object.entries(v).map(([k, n]) =>
+    `<span class="b">${esc(k)} <b style="color:var(--ink)">${fmt(n)}</b></span>`).join('')
+    + `<span class="b warn">unknown <b>${fmt(d.totals.schools - (d.totals.sisSchools || 0))}</b></span>`;
   rows();
   const sel = document.getElementById('stateSel');
   sel.innerHTML = d.states.slice().sort((a,b)=>a.state.localeCompare(b.state))

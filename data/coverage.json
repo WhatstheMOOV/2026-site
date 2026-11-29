@@ -30,6 +30,42 @@
   "quahogSnapshotAt": "2026-11-29 22:52 UTC",
   "slugs": 39715,
   "slugsOverChipBudget": 0,
+  "sisSchools": 18806,
+  "sisDistricts": 3341,
+  "sisVendors": {
+   "Infinite Campus": 4725,
+   "PowerSchool": 4323,
+   "Skyward": 2422,
+   "Synergy": 1740,
+   "Focus SIS": 1360,
+   "eSchoolPlus": 863,
+   "Aeries": 666,
+   "Aspen/X2": 489,
+   "JCampus": 460,
+   "Frontline": 306,
+   "SchoolTool": 278,
+   "WVEIS": 221,
+   "SAM": 143,
+   "eSchoolData": 142,
+   "Genesis": 139,
+   "Q": 120,
+   "MISTAR": 84,
+   "Tyler SIS": 58,
+   "ProgressBook": 55,
+   "Sapphire": 55,
+   "Ascender": 43,
+   "Aspire": 31,
+   "SchoolBrains": 27,
+   "Sylogist": 15,
+   "NebSIS": 9,
+   "RealTime": 8,
+   "Illuminate": 6,
+   "Harmony": 5,
+   "OnCourse": 5,
+   "Alma": 4,
+   "Web2School": 2,
+   "Wengage": 2
+  },
   "completeSchools": 427,
   "awaitingPhoto": 638,
   "estCreditsRemaining": 105870
@@ -83,6 +119,8 @@
    "credits": 0,
    "slugs": 3701,
    "slugsOverChipBudget": 0,
+   "sisSchools": 2002,
+   "sisDistricts": 213,
    "status": "not started",
    "estCreditsToDo": 7258
   },
@@ -104,6 +142,8 @@
    "credits": 0,
    "slugs": 3603,
    "slugsOverChipBudget": 0,
+   "sisSchools": 1278,
+   "sisDistricts": 147,
    "status": "not started",
    "estCreditsToDo": 9023
   },
@@ -125,6 +165,8 @@
    "credits": 0,
    "slugs": 1972,
    "slugsOverChipBudget": 0,
+   "sisSchools": 792,
+   "sisDistricts": 354,
    "status": "not started",
    "estCreditsToDo": 5557
   },
@@ -146,6 +188,8 @@
    "credits": 0,
    "slugs": 1677,
    "slugsOverChipBudget": 0,
+   "sisSchools": 508,
+   "sisDistricts": 106,
    "status": "not started",
    "estCreditsToDo": 6091
   },
@@ -167,6 +211,8 @@
    "credits": 0,
    "slugs": 1594,
    "slugsOverChipBudget": 0,
+   "sisSchools": 330,
+   "sisDistricts": 68,
    "status": "not started",
    "estCreditsToDo": 6237
   },
@@ -188,6 +234,8 @@
    "credits": 0,
    "slugs": 1484,
    "slugsOverChipBudget": 0,
+   "sisSchools": 1439,
+   "sisDistricts": 64,
    "status": "not started",
    "estCreditsToDo": 583
   },
@@ -209,6 +257,8 @@
    "credits": 0,
    "slugs": 1475,
    "slugsOverChipBudget": 0,
+   "sisSchools": 462,
+   "sisDistricts": 97,
    "status": "not started",
    "estCreditsToDo": 4722
   },
@@ -230,6 +280,8 @@
    "credits": 0,
    "slugs": 1372,
    "slugsOverChipBudget": 0,
+   "sisSchools": 589,
+   "sisDistricts": 92,
    "status": "not started",
    "estCreditsToDo": 3677
   },
@@ -251,6 +303,8 @@
    "credits": 0,
    "slugs": 1237,
    "slugsOverChipBudget": 0,
+   "sisSchools": 498,
+   "sisDistricts": 150,
    "status": "not started",
    "estCreditsToDo": 4998
   },
@@ -272,6 +326,8 @@
    "credits": 0,
    "slugs": 1089,
    "slugsOverChipBudget": 0,
+   "sisSchools": 1024,
+   "sisDistricts": 106,
    "status": "not started",
    "estCreditsToDo": 1158
   },
@@ -293,6 +349,8 @@
    "credits": 0,
    "slugs": 1052,
    "slugsOverChipBudget": 0,
+   "sisSchools": 165,
+   "sisDistricts": 36,
    "status": "not started",
    "estCreditsToDo": 3856
   },
@@ -314,6 +372,8 @@
    "credits": 0,
    "slugs": 1039,
    "slugsOverChipBudget": 0,
+   "sisSchools": 601,
+   "sisDistricts": 71,
    "status": "not started",
    "estCreditsToDo": 2114
   },
@@ -335,6 +395,8 @@
    "credits": 0,
    "slugs": 1000,
    "slugsOverChipBudget": 0,
+   "sisSchools": 298,
+   "sisDistricts": 54,
    "status": "not started",
    "estCreditsToDo": 2681
   },
@@ -356,6 +418,8 @@
    "credits": 0,
    "slugs": 966,
    "slugsOverChipBudget": 0,
+   "sisSchools": 719,
+   "sisDistricts": 99,
    "status": "not started",
    "estCreditsToDo": 1547
   },
@@ -377,6 +441,8 @@
    "credits": 0,
    "slugs": 946,
    "slugsOverChipBudget": 0,
+   "sisSchools": 376,
+   "sisDistricts": 94,
    "status": "not started",
    "estCreditsToDo": 3200
   },
@@ -398,6 +464,8 @@
    "credits": 0,
    "slugs": 917,
    "slugsOverChipBudget": 0,
+   "sisSchools": 280,
+   "sisDistricts": 78,
    "status": "not started",
    "estCreditsToDo": 3580
   },
@@ -419,6 +487,8 @@
    "credits": 0,
    "slugs": 828,
    "slugsOverChipBudget": 0,
+   "sisSchools": 213,
+   "sisDistricts": 50,
    "status": "not started",
    "estCreditsToDo": 3532
   },
@@ -440,6 +510,8 @@
    "credits": 0,
    "slugs": 776,
    "slugsOverChipBudget": 0,
+   "sisSchools": 266,
+   "sisDistricts": 69,
    "status": "not started",
    "estCreditsToDo": 2867
   },
@@ -461,6 +533,8 @@
    "credits": 0,
    "slugs": 768,
    "slugsOverChipBudget": 0,
+   "sisSchools": 507,
+   "sisDistricts": 90,
    "status": "not started",
    "estCreditsToDo": 1110
   },
@@ -482,6 +556,8 @@
    "credits": 0,
    "slugs": 725,
    "slugsOverChipBudget": 0,
+   "sisSchools": 140,
+   "sisDistricts": 18,
    "status": "not started",
    "estCreditsToDo": 1337
   },
@@ -503,6 +579,8 @@
    "credits": 0,
    "slugs": 682,
    "slugsOverChipBudget": 0,
+   "sisSchools": 365,
+   "sisDistricts": 98,
    "status": "not started",
    "estCreditsToDo": 2430
   },
@@ -524,6 +602,8 @@
    "credits": 0,
    "slugs": 681,
    "slugsOverChipBudget": 0,
+   "sisSchools": 591,
+   "sisDistricts": 108,
    "status": "not started",
    "estCreditsToDo": 1175
   },
@@ -545,6 +625,8 @@
    "credits": 0,
    "slugs": 669,
    "slugsOverChipBudget": 0,
+   "sisSchools": 539,
+   "sisDistricts": 123,
    "status": "not started",
    "estCreditsToDo": 1296
   },
@@ -566,6 +648,8 @@
    "credits": 0,
    "slugs": 666,
    "slugsOverChipBudget": 0,
+   "sisSchools": 586,
+   "sisDistricts": 93,
    "status": "not started",
    "estCreditsToDo": 1077
   },
@@ -587,6 +671,8 @@
    "credits": 0,
    "slugs": 591,
    "slugsOverChipBudget": 0,
+   "sisSchools": 200,
+   "sisDistricts": 53,
    "status": "not started",
    "estCreditsToDo": 2276
   },
@@ -608,6 +694,8 @@
    "credits": 0,
    "slugs": 589,
    "slugsOverChipBudget": 0,
+   "sisSchools": 4,
+   "sisDistricts": 2,
    "status": "not started",
    "estCreditsToDo": 2535
   },
@@ -629,6 +717,8 @@
    "credits": 0,
    "slugs": 548,
    "slugsOverChipBudget": 0,
+   "sisSchools": 280,
+   "sisDistricts": 50,
    "status": "not started",
    "estCreditsToDo": 745
   },
@@ -650,6 +740,8 @@
    "credits": 0,
    "slugs": 539,
    "slugsOverChipBudget": 0,
+   "sisSchools": 218,
+   "sisDistricts": 69,
    "status": "not started",
    "estCreditsToDo": 2260
   },
@@ -671,6 +763,8 @@
    "credits": 0,
    "slugs": 498,
    "slugsOverChipBudget": 0,
+   "sisSchools": 460,
+   "sisDistricts": 69,
    "status": "not started",
    "estCreditsToDo": 859
   },
@@ -692,6 +786,8 @@
    "credits": 0,
    "slugs": 497,
    "slugsOverChipBudget": 0,
+   "sisSchools": 240,
+   "sisDistricts": 48,
    "status": "not started",
    "estCreditsToDo": 1150
   },
@@ -713,6 +809,8 @@
    "credits": 0,
    "slugs": 481,
    "slugsOverChipBudget": 0,
+   "sisSchools": 463,
+   "sisDistricts": 22,
    "status": "not started",
    "estCreditsToDo": 203
   },
@@ -734,6 +832,8 @@
    "credits": 0,
    "slugs": 480,
    "slugsOverChipBudget": 0,
+   "sisSchools": 140,
+   "sisDistricts": 35,
    "status": "not started",
    "estCreditsToDo": 1207
   },
@@ -755,6 +855,8 @@
    "credits": 0,
    "slugs": 470,
    "slugsOverChipBudget": 0,
+   "sisSchools": 180,
+   "sisDistricts": 43,
    "status": "not started",
    "estCreditsToDo": 2155
   },
@@ -776,6 +878,8 @@
    "credits": 0,
    "slugs": 419,
    "slugsOverChipBudget": 0,
+   "sisSchools": 0,
+   "sisDistricts": 0,
    "status": "not started",
    "estCreditsToDo": 2487
   },
@@ -797,6 +901,8 @@
    "credits": 0,
    "slugs": 387,
    "slugsOverChipBudget": 0,
+   "sisSchools": 323,
+   "sisDistricts": 107,
    "status": "resolved",
    "resolvedAt": "2026-11-29",
    "estCreditsToDo": 0
@@ -819,6 +925,8 @@
    "credits": 0,
    "slugs": 379,
    "slugsOverChipBudget": 0,
+   "sisSchools": 169,
+   "sisDistricts": 25,
    "status": "not started",
    "estCreditsToDo": 972
   },
@@ -840,6 +948,8 @@
    "credits": 0,
    "slugs": 366,
    "slugsOverChipBudget": 0,
+   "sisSchools": 112,
+   "sisDistricts": 36,
    "status": "not started",
    "estCreditsToDo": 1223
   },
@@ -861,6 +971,8 @@
    "credits": 0,
    "slugs": 346,
    "slugsOverChipBudget": 0,
+   "sisSchools": 300,
+   "sisDistricts": 38,
    "status": "not started",
    "estCreditsToDo": 583
   },
@@ -882,6 +994,8 @@
    "credits": 0,
    "slugs": 335,
    "slugsOverChipBudget": 0,
+   "sisSchools": 180,
+   "sisDistricts": 41,
    "status": "not started",
    "estCreditsToDo": 948
   },
@@ -903,6 +1017,8 @@
    "credits": 0,
    "slugs": 271,
    "slugsOverChipBudget": 0,
+   "sisSchools": 246,
+   "sisDistricts": 17,
    "status": "not started",
    "estCreditsToDo": 162
   },
@@ -924,6 +1040,8 @@
    "credits": 0,
    "slugs": 249,
    "slugsOverChipBudget": 0,
+   "sisSchools": 248,
+   "sisDistricts": 55,
    "status": "not started",
    "estCreditsToDo": 454
   },
@@ -945,6 +1063,8 @@
    "credits": 0,
    "slugs": 224,
    "slugsOverChipBudget": 0,
+   "sisSchools": 24,
+   "sisDistricts": 4,
    "status": "not started",
    "estCreditsToDo": 1191
   },
@@ -966,6 +1086,8 @@
    "credits": 0,
    "slugs": 199,
    "slugsOverChipBudget": 0,
+   "sisSchools": 53,
+   "sisDistricts": 27,
    "status": "not started",
    "estCreditsToDo": 964
   },
@@ -987,6 +1109,8 @@
    "credits": 0,
    "slugs": 199,
    "slugsOverChipBudget": 0,
+   "sisSchools": 63,
+   "sisDistricts": 27,
    "status": "not started",
    "estCreditsToDo": 851
   },
@@ -1008,6 +1132,8 @@
    "credits": 0,
    "slugs": 150,
    "slugsOverChipBudget": 0,
+   "sisSchools": 121,
+   "sisDistricts": 37,
    "status": "not started",
    "estCreditsToDo": 397
   },
@@ -1029,6 +1155,8 @@
    "credits": 0,
    "slugs": 126,
    "slugsOverChipBudget": 0,
+   "sisSchools": 78,
+   "sisDistricts": 23,
    "status": "resolved",
    "resolvedAt": "2026-11-29",
    "estCreditsToDo": 0
@@ -1051,6 +1179,8 @@
    "credits": 0,
    "slugs": 107,
    "slugsOverChipBudget": 0,
+   "sisSchools": 94,
+   "sisDistricts": 22,
    "status": "not started",
    "estCreditsToDo": 227
   },
@@ -1072,6 +1202,8 @@
    "credits": 0,
    "slugs": 92,
    "slugsOverChipBudget": 0,
+   "sisSchools": 21,
+   "sisDistricts": 10,
    "status": "not started",
    "estCreditsToDo": 437
   },
@@ -1093,6 +1225,8 @@
    "credits": 0,
    "slugs": 87,
    "slugsOverChipBudget": 0,
+   "sisSchools": 0,
+   "sisDistricts": 0,
    "status": "not started",
    "estCreditsToDo": 251
   },
@@ -1114,6 +1248,8 @@
    "credits": 0,
    "slugs": 86,
    "slugsOverChipBudget": 0,
+   "sisSchools": 0,
+   "sisDistricts": 0,
    "status": "not started",
    "estCreditsToDo": 8
   },
@@ -1135,6 +1271,8 @@
    "credits": 0,
    "slugs": 81,
    "slugsOverChipBudget": 0,
+   "sisSchools": 21,
+   "sisDistricts": 3,
    "status": "not started",
    "estCreditsToDo": 219
   }
