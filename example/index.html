@@ -500,6 +500,8 @@
             object-fit: contain;
         }
         .card-logo-circle.is-wide img { width: 82%; }
+        /* a tile logo cut to a disc (scripts/card/logo_qa.py) fills the badge */
+        .card-logo-circle.is-fill img { width: 100%; height: 100%; object-fit: cover; }
 
         /* Student name -- bottom left, descenders on the 82% line */
         .card-student-name {
@@ -1273,6 +1275,7 @@
                 logoImg.alt = school.name + ' logo';
                 logoImg.onload = function () {
                     const aspect = logoImg.naturalWidth / Math.max(1, logoImg.naturalHeight);
+                    if (school.logoFill) { logoCircle.classList.add('is-fill'); return; }
                     if (aspect > 1.6) logoCircle.classList.add('is-wide');
                     try {
                         const c = document.createElement('canvas');

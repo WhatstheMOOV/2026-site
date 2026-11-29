@@ -216,7 +216,7 @@ function badges(x){
   if (complete(x)) out.push('<span class="b ok">complete</span>');
   else {
     if (!x.b) out.push('<span class="b bad">no branding</span>');
-    else if (!x.l) out.push('<span class="b warn">no logo</span>');
+    else if (!x.l) out.push('<span class="b warn">' + (x.li ? 'logo: ' + esc(x.li) : 'no logo') + '</span>');
     if (x.b && !x.p) out.push('<span class="b warn">needs photo</span>');
     if (x.p === 'flagged') out.push('<span class="b bad">photo flagged</span>');
   }

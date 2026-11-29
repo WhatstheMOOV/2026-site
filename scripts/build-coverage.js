@@ -204,6 +204,10 @@ for (const f of fs.readdirSync(NAT).filter((x) => /^[A-Z]{2}\.json$/.test(x))) {
   let photoFile = {};
   try { photoFile = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'photos', `${st}.json`), 'utf8')).photos || {}; } catch (_) {}
   const review = reviewStatus(ROOT, st);
+  // The logo gate (scripts/card/logo_qa.py): where a state has been checked, a
+  // logo only counts once it passes, so "complete" means a card can be made.
+  let logoQa = null;
+  try { logoQa = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'logos', `${st}.json`), 'utf8')).schools; } catch (_) {}
   const rows = schools.map((sc) => {
     const hk = enriched[sc.slug] ? sc.slug : handByNces.get(sc.nces);
     const hand = hk ? enriched[hk] : null;
@@ -213,7 +217,10 @@ for (const f of fs.readdirSync(NAT).filter((x) => /^[A-Z]{2}\.json$/.test(x))) {
     const src = hand || pr;
     const branded = Boolean(src && src.colors && src.colors.primary && src.showColors !== false);
     // raster only: neither card can draw a remote SVG
-    const logo = Boolean(src && src.logo && src.showLogo !== false);
+    const hasLogo = Boolean(src && src.logo && src.showLogo !== false);
+    const qa = logoQa && logoQa[sc.slug];
+    const logoIssues = logoQa ? (qa ? qa.issues : (hasLogo ? ['unchecked'] : [])) : [];
+    const logo = hasLogo && !logoIssues.length;
     let photo = '';
     if ((hand && hand.backgroundImage) || (pr && pr.backgroundImage) || (photoFile[sc.slug] && photoFile[sc.slug].firebaseUrl)) photo = 'published';
     else if (review.get(sc.slug) === 'flagged') photo = 'flagged';
@@ -222,6 +229,7 @@ for (const f of fs.readdirSync(NAT).filter((x) => /^[A-Z]{2}\.json$/.test(x))) {
     return {
       s: sc.slug, n: sc.name, c: sc.city, d: sc.district, x: sc.nces,
       b: branded ? 1 : 0, l: logo ? 1 : 0, p: photo,
+      ...(logoIssues.length ? { li: logoIssues.join(',') } : {}),
       q: q ? 1 : 0, t: (q && q.printedAt) || '', h: hk && hk !== sc.slug ? hk : '',
     };
   });
