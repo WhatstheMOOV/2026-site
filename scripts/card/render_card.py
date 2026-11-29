@@ -736,20 +736,33 @@ def render_card(data, output_path):
     barcode = load_image_safe(_pick(data, "barcodePath", "barcodeUrl", "barcode"))
     qr_text = _pick(data, "qrUrl", "qrValue", "qr")
 
+    pad = max(4, height // 80)          # white margin inside the plate
+    pad_radius = max(4, pad)
+
     if qr_text and barcode is None:
-        # A QR is square, so it gets a square slot sized to the strip rather
-        # than the wide rectangle the barcode used.
-        bc_h = int(height * 0.30)
-        bc_w = bc_h
+        # The QR sits in the bottom-right corner with the same gap on all three
+        # open sides: card right edge, card bottom, and the underside of the
+        # year strip. The plate is therefore square, sized by whatever vertical
+        # room is left between the strip and the bottom of the card, and the QR
+        # is inset within it.
+        gap = int(height * 0.055)
+        strip_bottom = int(height * 0.34) + int(height * 0.24)
+        plate = (height - strip_bottom) - 2 * gap
+        plate_right = width - gap
+        plate_bottom = height - gap
+        pad_box = (plate_right - plate, plate_bottom - plate,
+                   plate_right, plate_bottom)
+        bc_w = bc_h = plate - 2 * pad
+        bc_x = pad_box[0] + pad
+        bc_y = pad_box[1] + pad
     else:
         bc_w = int(width * 0.32)
         bc_h = int(height * 0.16)
-    bc_x = width - int(width * 0.04) - bc_w
-    bc_y = int(height * (1 - 0.12)) - bc_h
-    # White pad for legibility over photo backgrounds
-    pad = max(4, height // 80)
-    pad_box = (bc_x - pad, bc_y - pad, bc_x + bc_w + pad, bc_y + bc_h + pad)
-    pad_radius = max(4, pad)
+        bc_x = width - int(width * 0.04) - bc_w
+        bc_y = int(height * (1 - 0.12)) - bc_h
+        pad_box = (bc_x - pad, bc_y - pad, bc_x + bc_w + pad, bc_y + bc_h + pad)
+
+    # White plate so the code stays legible over a photo background
     ImageDraw.Draw(card).rounded_rectangle(
         pad_box, radius=pad_radius, fill=(255, 255, 255, 255))
 
