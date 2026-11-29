@@ -1,6 +1,6 @@
 {
  "state": "CT",
- "count": 378,
+ "count": 373,
  "schools": [
   {
    "slug": "a-baldwin-middle-school",
@@ -36,15 +36,6 @@
    "state": "CT",
    "why": "street view panorama is 145m away — probably not this building",
    "metres": 145,
-   "needsEyes": true
-  },
-  {
-   "slug": "aces-at-chase",
-   "name": "ACES at Chase",
-   "city": "Waterbury",
-   "state": "CT",
-   "why": "street view panorama is 135m away — probably not this building",
-   "metres": 135,
    "needsEyes": true
   },
   {
@@ -505,15 +496,6 @@
    "city": "New Haven",
    "state": "CT",
    "why": "would try: OK"
-  },
-  {
-   "slug": "coventry-academy",
-   "name": "Coventry Academy",
-   "city": "Coventry",
-   "state": "CT",
-   "why": "street view panorama is 113m away — probably not this building",
-   "metres": 113,
-   "needsEyes": true
   },
   {
    "slug": "coventry-high-school-ct",
@@ -2348,13 +2330,6 @@
    "why": "would try: OK"
   },
   {
-   "slug": "sound-school",
-   "name": "Sound School",
-   "city": "New Haven",
-   "state": "CT",
-   "why": "would try: OK"
-  },
-  {
    "slug": "south-windsor-high-school",
    "name": "South Windsor High School",
    "city": "South Windsor",
@@ -3004,22 +2979,6 @@
    "state": "CT",
    "why": "street view panorama is 87m away — probably not this building",
    "metres": 87,
-   "needsEyes": true
-  },
-  {
-   "slug": "thomaston-center",
-   "name": "Thomaston Center School",
-   "city": "Thomaston",
-   "state": "CT",
-   "why": "no usable image search result",
-   "needsEyes": true
-  },
-  {
-   "slug": "woodbury-ms-ct",
-   "name": "Woodbury Middle School",
-   "city": "Woodbury",
-   "state": "CT",
-   "why": "no usable image search result",
    "needsEyes": true
   }
  ]

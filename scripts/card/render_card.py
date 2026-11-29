@@ -506,12 +506,10 @@ def draw_year_strip(card, top, left, right, height, strip_color,
     if show_logo_circle and logo_trimmed is not None:
         lw0, lh0 = logo_trimmed.size
         aspect = lw0 / max(1, lh0)
-        if aspect > 3.2:          # only a genuinely wide wordmark
-            # Cap the pill so it cannot crowd out the years.
-            # Capped tighter than it once was: the right slot now carries a
-            # word rather than a four-digit year, and a 0.46 pill left
-            # JOINMOOV.COM jammed against the badge.
-            badge_w = min(int(diameter * min(aspect / 1.9, 2.1)), int(width * 0.30))
+        # Always a circle (Kevin, 2026-11-29: "has to be circular"). A wide
+        # wordmark sits inside it at a wider fraction of the diameter; the
+        # real cure is a square mark, which the logo chooser looks for first.
+        badge_w = diameter
 
     # ---- layout ----------------------------------------------------------
     # The slots are measured from their contents rather than split evenly
@@ -618,7 +616,8 @@ def draw_year_strip(card, top, left, right, height, strip_color,
                          outline=logo_border_color, width=border_w)
 
         if logo_trimmed is not None:
-            inner_w = int(badge_w * (0.84 if badge_w > diameter else 0.72))
+            wide = logo_trimmed.size[0] > 1.6 * logo_trimmed.size[1]
+            inner_w = int(diameter * (0.82 if wide else 0.72))
             inner_h = int(diameter * 0.72)
             logo = contain_fit(logo_trimmed, inner_w, inner_h)
             lw, lh = logo.size
