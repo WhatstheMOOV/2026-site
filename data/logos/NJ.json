@@ -2,6 +2,20 @@
  "state": "NJ",
  "minPx": 100,
  "schools": {
+  "a-e-burling-hs": {
+   "logo": "https://resources.finalsite.net/images/v1724770210/pennsaukennet/exf09id9qxst1tn5xxex/PennsaukenLogo.png",
+   "issues": [],
+   "w": 3888,
+   "h": 2587,
+   "aspect": 1.5
+  },
+  "abraham-clark-hs": {
+   "logo": "https://www.roselleschools.org/wp-content/uploads/2021/07/cropped-District-Logo-180x180.png",
+   "issues": [],
+   "w": 148,
+   "h": 109,
+   "aspect": 1.36
+  },
   "absegami-hs": {
    "logo": "https://cmsv2-assets.apptegy.net/uploads/9007/logo/10374/gehr_logo.png",
    "issues": [],
@@ -9,6 +23,13 @@
    "h": 235,
    "aspect": 1.13,
    "fill": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Ffill%2Fc23c30d679351fca.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd"
+  },
+  "acad-allied-heal-nj": {
+   "logo": "https://resources.finalsite.net/images/v1715031633/ucvtsorg/lmds17ur5sgjiqmwfhaw/UCVTSDistrictLogo1000px.png",
+   "issues": [],
+   "w": 973,
+   "h": 979,
+   "aspect": 0.99
   },
   "acad-career-tech-nj": {
    "logo": "https://hcstonline.org/wp-content/uploads/2018/04/hcst-logo-district-300x298.png",
@@ -24,12 +45,44 @@
    "h": 314,
    "aspect": 1.0
   },
+  "acad-environment-nj": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
+  "acad-information-nj": {
+   "logo": "https://resources.finalsite.net/images/v1715031633/ucvtsorg/lmds17ur5sgjiqmwfhaw/UCVTSDistrictLogo1000px.png",
+   "issues": [],
+   "w": 973,
+   "h": 979,
+   "aspect": 0.99
+  },
   "acad-law-public-nj": {
    "logo": "https://cmsv2-assets.apptegy.net/uploads/23226/file/3495585/56ed9638-532a-44b3-aa48-d5976ca730cb.png",
    "issues": [],
    "w": 1188,
    "h": 841,
    "aspect": 1.41
+  },
+  "acad-mathematics-nj": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
+  "acad-perf-rockaw-nj": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
+  "acad-perf-scotch-nj": {
+   "logo": "https://resources.finalsite.net/images/v1715031633/ucvtsorg/lmds17ur5sgjiqmwfhaw/UCVTSDistrictLogo1000px.png",
+   "issues": [],
+   "w": 973,
+   "h": 979,
+   "aspect": 0.99
   },
   "acad-technology-nj": {
    "logo": "https://hcstonline.org/wp-content/uploads/2018/04/hcst-logo-district-300x298.png",
@@ -38,12 +91,25 @@
    "h": 291,
    "aspect": 1.0
   },
+  "acad-urban-leade-nj": {
+   "logo": "https://resources.finalsite.net/images/v1708522323/aulcsorg/hk41zamgdvzefsaojz15/Full_Logo_Finalsite.png",
+   "issues": [],
+   "w": 127,
+   "h": 180,
+   "aspect": 0.71
+  },
   "academy-i": {
    "logo": "https://www.jcboe.org/pics/school_logo.png",
    "issues": [],
    "w": 265,
    "h": 265,
    "aspect": 1.0
+  },
+  "admiral-william-nj": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
   },
   "alder-avenue-ms": {
    "logo": "https://files.smartsites.parentsquare.com/10854/header_logo_img_cfbs80q8arlfflacenj.png",
@@ -58,6 +124,12 @@
    "w": 1800,
    "h": 1465,
    "aspect": 1.23
+  },
+  "alexander-hamilt-nj": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
   },
   "alfred-faust-ms": {
    "logo": "https://resources.finalsite.net/images/f_auto,q_auto/v1731942816/erboenet/paxskpxghitfifpkah8r/ERWildcatsLOGOVECTOROUTLINED-1.jpg",
@@ -86,6 +158,13 @@
     "missing"
    ]
   },
+  "ann-a-mullen-ms": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/23780/logo/26593/hi-res-icon.png",
+   "issues": [],
+   "w": 442,
+   "h": 437,
+   "aspect": 1.01
+  },
   "applied-technolo-nj": {
    "logo": null,
    "issues": [
@@ -97,6 +176,13 @@
    "issues": [],
    "w": 1730,
    "h": 1729,
+   "aspect": 1.0
+  },
+  "arthur-johnson-hs": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/32560/logo/35595/CTPS_Logo.png",
+   "issues": [],
+   "w": 1017,
+   "h": 1021,
    "aspect": 1.0
   },
   "arthur-schalick-hs": {
@@ -111,12 +197,39 @@
     "missing"
    ]
   },
+  "asbury-park-hs": {
+   "logo": "https://cdnsm5-ss19.sharpschool.com/UserFiles/Servers/Server_199200/Image/LOGO3.png",
+   "issues": [],
+   "w": 134,
+   "h": 133,
+   "aspect": 1.01
+  },
+  "athletic-trainin-nj": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
+  "atlantic-co-hs": {
+   "logo": "https://www.acsssd.net/apple-touch-icon.png",
+   "issues": [],
+   "w": 152,
+   "h": 151,
+   "aspect": 1.01
+  },
   "atlantic-co-inst-nj": {
    "logo": "https://www.acitech.org/pics/school_logo.png",
    "issues": [],
    "w": 2443,
    "h": 2655,
    "aspect": 0.92
+  },
+  "audubon-jr-shs": {
+   "logo": "https://resources.finalsite.net/images/v1697633192/audubonschoolsorg/xrrzglbmvv9vkpv1lpki/apsd-logo-final.png",
+   "issues": [],
+   "w": 272,
+   "h": 271,
+   "aspect": 1.0
   },
   "avenel-ms": {
    "logo": "https://cmsv2-assets.apptegy.net/uploads/5059/logo/3418/woodbridge_logo.png",
@@ -184,6 +297,20 @@
    "h": 147,
    "aspect": 0.85
   },
+  "belleville-hs-nj": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/15549/logo/16541/BPS_logo_circle__1_.png",
+   "issues": [],
+   "w": 695,
+   "h": 695,
+   "aspect": 1.0
+  },
+  "belleville-ms-nj": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/15549/logo/16541/BPS_logo_circle__1_.png",
+   "issues": [],
+   "w": 695,
+   "h": 695,
+   "aspect": 1.0
+  },
   "belvidere-hs-nj": {
    "logo": "https://www.belvideresd.org/pics/school_logo.png",
    "issues": [],
@@ -235,6 +362,13 @@
     "missing"
    ]
   },
+  "bergenfield-hs": {
+   "logo": "https://resources.finalsite.net/images/f_auto,q_auto/v1671536521/bergenfieldorg/z77pmxsw7npjypye8aid/bergenfield-logo-favicon.png",
+   "issues": [],
+   "w": 390,
+   "h": 430,
+   "aspect": 0.91
+  },
   "berkeley-townshi-nj": {
    "logo": "https://www.btboe.org/pics/school_logo.png",
    "issues": [],
@@ -275,12 +409,25 @@
    "h": 637,
    "aspect": 1.0
   },
+  "boonton-hs": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/26201/logo/29014/Boonton_Town_Public_School_District_NJ_Logo.png",
+   "issues": [],
+   "w": 846,
+   "h": 1091,
+   "aspect": 0.78
+  },
   "bound-brook-hs": {
-   "logo": "https://files.smartsites.parentsquare.com/9630/_variants/contain-2048w/Welcome%20Logo_1751993091.png",
+   "logo": "https://files.smartsites.parentsquare.com/9630/Welcome%20Logo_1751993091.png",
    "issues": [],
    "w": 960,
    "h": 960,
    "aspect": 1.0
+  },
+  "branchburg-centr-nj": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
   },
   "brick-township-hs": {
    "logo": "https://resources.finalsite.net/images/f_auto,q_auto/v1786455580/brickschoolsorg/zymsvnchy3zapza7csgy/Larger-Logo-3000x3000px_1.png",
@@ -295,6 +442,20 @@
    "w": 2661,
    "h": 2869,
    "aspect": 0.93
+  },
+  "bridgeton-hs": {
+   "logo": "https://cdnsm5-ss20.sharpschool.com/UserFiles/Servers/Server_957989//Header/header_logo.png",
+   "issues": [],
+   "w": 460,
+   "h": 460,
+   "aspect": 1.0
+  },
+  "brooklawn-ms": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/13651/logo/15136/Parsippany_Troy-Hills_School_District_logo_template_300.png",
+   "issues": [],
+   "w": 1089,
+   "h": 1122,
+   "aspect": 0.97
   },
   "brookside-school": {
    "logo": null,
@@ -330,6 +491,19 @@
    "h": 1101,
    "aspect": 0.65
   },
+  "burlington-city-hs": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
+  "burlington-co-al-nj": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/20306/logo/23080/BCSSSD_logo.png",
+   "issues": [],
+   "w": 521,
+   "h": 803,
+   "aspect": 0.65
+  },
   "burlington-co-in-nj": {
    "logo": "https://cmsv2-assets.apptegy.net/uploads/20307/logo/23190/Burlington_County_Institute_of_Technology_NJ_Logo.png",
    "issues": [],
@@ -338,10 +512,10 @@
    "aspect": 0.65
   },
   "butler-hs-nj": {
-   "logo": "https://resources.finalsite.net/images/f_auto,q_auto,t_image_size_6/v1752243828/butlerboeorg/fzefviktdktb0oaxovp1/ButlerBulldogsLogo.png",
+   "logo": "https://resources.finalsite.net/images/v1752243828/butlerboeorg/fzefviktdktb0oaxovp1/ButlerBulldogsLogo.png",
    "issues": [],
-   "w": 1838,
-   "h": 1734,
+   "w": 2821,
+   "h": 2660,
    "aspect": 1.06
   },
   "buzz-aldrin-ms": {
@@ -349,6 +523,20 @@
    "issues": [],
    "w": 300,
    "h": 300,
+   "aspect": 1.0
+  },
+  "byram-is": {
+   "logo": "https://resources.finalsite.net/images/v1787205711/byramschoolsorg3/kgwku8sugme0ncb6gp6t/ByramSchoolDistrictLogo-nobackground.png",
+   "issues": [],
+   "w": 956,
+   "h": 963,
+   "aspect": 0.99
+  },
+  "camden-big-pictu-nj": {
+   "logo": "https://camdencityschools.org/wp-content/uploads/2019/07/cropped-Untitled-design-10-1-192x192.png",
+   "issues": [],
+   "w": 178,
+   "h": 178,
    "aspect": 1.0
   },
   "camden-co-tech-gtc": {
@@ -364,6 +552,19 @@
    "w": 167,
    "h": 167,
    "aspect": 1.0
+  },
+  "camden-hs": {
+   "logo": "https://camdencityschools.org/wp-content/uploads/2019/07/cropped-Untitled-design-10-1-192x192.png",
+   "issues": [],
+   "w": 178,
+   "h": 178,
+   "aspect": 1.0
+  },
+  "cape-may-co-hs": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
   },
   "cape-may-co-tech-hs": {
    "logo": null,
@@ -383,6 +584,13 @@
    "issues": [
     "missing"
    ]
+  },
+  "carl-h-kumpf": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/32560/logo/35595/CTPS_Logo.png",
+   "issues": [],
+   "w": 1017,
+   "h": 1021,
+   "aspect": 1.0
   },
   "carl-sandburg-ms-nj": {
    "logo": "https://cmsv2-assets.apptegy.net/uploads/5183/logo/1306/logo.png",
@@ -407,10 +615,10 @@
    "fill": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Ffill%2Fc23c30d679351fca.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd"
   },
   "cedar-drive-ms": {
-   "logo": "https://resources.finalsite.net/images/f_auto,q_auto,t_image_size_6/v1736992126/coltsneckschoolsorg/jho7klwfodjv5ewwyrhj/ColtsLogo_HorseShoe_v5_.png",
+   "logo": "https://resources.finalsite.net/images/v1736992126/coltsneckschoolsorg/jho7klwfodjv5ewwyrhj/ColtsLogo_HorseShoe_v5_.png",
    "issues": [],
-   "w": 2054,
-   "h": 2010,
+   "w": 4096,
+   "h": 4009,
    "aspect": 1.02
   },
   "cedar-grove-hs-nj": {
@@ -426,11 +634,79 @@
     "missing"
    ]
   },
+  "central-m-parsip-nj": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/13651/logo/15136/Parsippany_Troy-Hills_School_District_logo_template_300.png",
+   "issues": [],
+   "w": 1089,
+   "h": 1122,
+   "aspect": 0.97
+  },
+  "central-reg-hs": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
+  "central-reg-ms": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
+  "charles-dewolf-ms": {
+   "logo": "https://cdnsm5-ss16.sharpschool.com/UserFiles/Servers/Server_350072/Image/FrontPage/knight_head-final-version.png",
+   "issues": [],
+   "w": 531,
+   "h": 589,
+   "aspect": 0.9
+  },
+  "charles-lewis-ms": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/23780/logo/26593/hi-res-icon.png",
+   "issues": [],
+   "w": 442,
+   "h": 437,
+   "aspect": 1.01
+  },
   "chartertech-high-nj": {
    "logo": null,
    "issues": [
     "missing"
    ]
+  },
+  "chatham-hs-nj": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/14473/logo/15990/chathamsnj_logo.png",
+   "issues": [],
+   "w": 348,
+   "h": 348,
+   "aspect": 1.0
+  },
+  "chatham-ms-nj": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/14473/logo/15990/chathamsnj_logo.png",
+   "issues": [],
+   "w": 348,
+   "h": 348,
+   "aspect": 1.0
+  },
+  "cherokee-hs-nj": {
+   "logo": "https://resources.finalsite.net/images/v1728396542/lrhsdorg/n86waikjolnqcw7cuyyh/District_logo.png",
+   "issues": [],
+   "w": 1116,
+   "h": 943,
+   "aspect": 1.18
+  },
+  "cherry-hill-high-e": {
+   "logo": "https://resources.finalsite.net/images/v1755527281/cherryhillk12njus/hor5xqgd5q8hsdnizm2w/CHPSsquarelogolargerborder2.png",
+   "issues": [],
+   "w": 936,
+   "h": 779,
+   "aspect": 1.2
+  },
+  "cherry-hill-high-w": {
+   "logo": "https://resources.finalsite.net/images/v1755527281/cherryhillk12njus/hor5xqgd5q8hsdnizm2w/CHPSsquarelogolargerborder2.png",
+   "issues": [],
+   "w": 936,
+   "h": 779,
+   "aspect": 1.2
   },
   "chestnut-ridge-m-nj": {
    "logo": "https://resources.finalsite.net/images/v1728551018/wtpsorg/aqxugovwfni93ww0lsk0/WashingtonTownshipSchoolDistrict.png",
@@ -445,6 +721,13 @@
    "w": 1218,
    "h": 1236,
    "aspect": 0.99
+  },
+  "christopher-colu-nj": {
+   "logo": "https://files.smartsites.parentsquare.com/11141/header_logo_img_gp33obc510c99mhmmip.png",
+   "issues": [],
+   "w": 230,
+   "h": 302,
+   "aspect": 0.76
   },
   "churchill-jhs": {
    "logo": "https://resources.finalsite.net/images/v1723520508/ebnetorg/efspj799bypsbbwqbiow/ebpsseal2.png",
@@ -479,12 +762,33 @@
    "h": 296,
    "aspect": 0.99
   },
+  "clayton-hs-nj": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/23258/logo/26071/Clayton_Public_School_District_NJ_Logo.png",
+   "issues": [],
+   "w": 1135,
+   "h": 1133,
+   "aspect": 1.0
+  },
+  "clayton-ms": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/23258/logo/26071/Clayton_Public_School_District_NJ_Logo.png",
+   "issues": [],
+   "w": 1135,
+   "h": 1133,
+   "aspect": 1.0
+  },
   "cliffside-park-hs": {
-   "logo": "https://files.smartsites.parentsquare.com/10252/_variants/contain-1440w/footer_logo_img_04a9276p2ikn4cdlcel.png",
+   "logo": "https://files.smartsites.parentsquare.com/10252/footer_logo_img_04a9276p2ikn4cdlcel.png",
    "issues": [],
    "w": 154,
    "h": 154,
    "aspect": 1.0
+  },
+  "clifton-hs": {
+   "logo": "https://files.smartsites.parentsquare.com/11141/header_logo_img_gp33obc510c99mhmmip.png",
+   "issues": [],
+   "w": 230,
+   "h": 302,
+   "aspect": 0.76
   },
   "clinton-township-ms": {
    "logo": "https://cmsv2-assets.apptegy.net/uploads/23134/logo/25947/CTSD_District_Logo.png",
@@ -507,6 +811,13 @@
    "h": 1002,
    "aspect": 1.0
   },
+  "colts-neck-hs": {
+   "logo": "https://resources.finalsite.net/images/v1698865704/frhsdcom/owwyh1urh6cfbzwghmd5/FRHSDSealBlackwithPuncbackground.png",
+   "issues": [],
+   "w": 792,
+   "h": 800,
+   "aspect": 0.99
+  },
   "columbia-hs-nj": {
    "logo": "https://resources.finalsite.net/images/v1737014506/somsdk12njus/pbsuwoucpiiygrqkoufb/SOMSD-ColumbiaHighSchool-PrimarySeal.png",
    "issues": [],
@@ -515,11 +826,18 @@
    "aspect": 1.0
   },
   "comm-ms-bound-nj": {
-   "logo": "https://files.smartsites.parentsquare.com/9630/_variants/contain-2048w/Welcome%20Logo_1751993091.png",
+   "logo": "https://files.smartsites.parentsquare.com/9630/Welcome%20Logo_1751993091.png",
    "issues": [],
    "w": 960,
    "h": 960,
    "aspect": 1.0
+  },
+  "comm-ms-plains-nj": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/33969/logo/36946/logo_WWP_web.png",
+   "issues": [],
+   "w": 1147,
+   "h": 1024,
+   "aspect": 1.12
   },
   "communications-hs": {
    "logo": "https://cmsv2-assets.apptegy.net/uploads/23226/file/3495585/56ed9638-532a-44b3-aa48-d5976ca730cb.png",
@@ -542,12 +860,61 @@
    "h": 291,
    "aspect": 1.0
   },
+  "cranford-hs": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
+  "creative-arts-hs": {
+   "logo": "https://camdencityschools.org/wp-content/uploads/2019/07/cropped-Untitled-design-10-1-192x192.png",
+   "issues": [],
+   "w": 178,
+   "h": 178,
+   "aspect": 1.0
+  },
+  "cresskill-hs": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/4849/logo/1238/cresskill_icon.png",
+   "issues": [],
+   "w": 647,
+   "h": 652,
+   "aspect": 0.99
+  },
+  "cresskill-ms": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/4849/logo/1238/cresskill_icon.png",
+   "issues": [],
+   "w": 647,
+   "h": 652,
+   "aspect": 0.99
+  },
+  "crossroads-n-ms": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/32252/logo/35248/sbsd_logo.png",
+   "issues": [],
+   "w": 1163,
+   "h": 1167,
+   "aspect": 1.0,
+   "fill": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Ffill%2F2e2aef805a49a278.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd"
+  },
+  "crossroads-s-ms": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/32252/logo/35248/sbsd_logo.png",
+   "issues": [],
+   "w": 1163,
+   "h": 1167,
+   "aspect": 1.0,
+   "fill": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Ffill%2F2e2aef805a49a278.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd"
+  },
   "cumberland-reg-hs": {
    "logo": "https://cmsv2-assets.apptegy.net/uploads/31224/watermark/34239/logo_CumberlandNJ_web.png",
    "issues": [],
    "w": 1102,
    "h": 1151,
    "aspect": 0.96
+  },
+  "david-brearley-mhs": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
   },
   "david-e-owens-ms": {
    "logo": "https://resources.finalsite.net/images/v1703794554/newmilfordschoolsorg/nxq136z4zi2h3lcafbqt/Crest.png",
@@ -563,6 +930,13 @@
    "h": 497,
    "aspect": 1.0
   },
+  "delaware-valley-nj": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/22747/logo/25560/Delaware_Valley_Regional_High_School.png",
+   "issues": [],
+   "w": 1748,
+   "h": 1748,
+   "aspect": 1.0
+  },
   "delran-hs": {
    "logo": null,
    "issues": [
@@ -570,6 +944,18 @@
    ]
   },
   "delran-ms": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
+  "delsea-reg-hs": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
+  "delsea-reg-ms": {
    "logo": null,
    "issues": [
     "missing"
@@ -593,12 +979,32 @@
     "missing"
    ]
   },
+  "discovery-ch-nj": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
+  "dr-charles-brimm-nj": {
+   "logo": "https://camdencityschools.org/wp-content/uploads/2019/07/cropped-Untitled-design-10-1-192x192.png",
+   "issues": [],
+   "w": 178,
+   "h": 178,
+   "aspect": 1.0
+  },
   "dr-leroy-mccloud-es": {
    "logo": "https://cmsv2-assets.apptegy.net/uploads/3151/logo/6173/logo.png",
    "issues": [],
    "w": 1383,
    "h": 1381,
    "aspect": 1.0
+  },
+  "dr-martin-luther-nj": {
+   "logo": "https://cdnsm5-ss19.sharpschool.com/UserFiles/Servers/Server_199200/Image/LOGO3.png",
+   "issues": [],
+   "w": 134,
+   "h": 133,
+   "aspect": 1.01
   },
   "dr-martin-trento-nj": {
    "logo": "https://cdnsm5-ss20.sharpschool.com/UserFiles/Servers/Server_641258/Image/Logo/SKYE_TPS_Seal_WhiteBg_NoOutline.png",
@@ -614,11 +1020,31 @@
    "h": 265,
    "aspect": 1.0
   },
+  "dual-language": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
   "dumont-hs": {
    "logo": "https://www.dumontnj.org/pics/school_logo.png",
    "issues": [],
    "w": 407,
    "h": 408,
+   "aspect": 1.0
+  },
+  "dunellen-hs": {
+   "logo": "https://files.smartsites.parentsquare.com/4482/social_media_preview_img_phhkrr.png",
+   "issues": [],
+   "w": 900,
+   "h": 600,
+   "aspect": 1.5
+  },
+  "dwight-ei-west-b-nj": {
+   "logo": "https://btwpschools.org/wp-content/uploads/2025/05/BTLogo3-5-24.webp",
+   "issues": [],
+   "w": 584,
+   "h": 585,
    "aspect": 1.0
   },
   "dwight-ei-wyckof-nj": {
@@ -642,11 +1068,32 @@
    "h": 356,
    "aspect": 1.01
   },
+  "e-brunswick-magnet": {
+   "logo": "https://resources.finalsite.net/images/v1754411277/mcvtsnet/jg5hbqo420fagb3mm6gm/MCMS_District_Logo-FullColor_1.png",
+   "issues": [],
+   "w": 300,
+   "h": 300,
+   "aspect": 1.0
+  },
   "eagle-acad-young-nj": {
    "logo": null,
    "issues": [
     "missing"
    ]
+  },
+  "east-brook-ms": {
+   "logo": "https://ecs-cluster-bucket-wsos-prod-two.s3.us-west-2.amazonaws.com/uploads/sites/121/logo-Paramus-980x980.png",
+   "issues": [],
+   "w": 980,
+   "h": 980,
+   "aspect": 1.0
+  },
+  "east-hanover-ms": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/6110/logo/7246/EastHanoverTownship_logo_color.png",
+   "issues": [],
+   "w": 276,
+   "h": 237,
+   "aspect": 1.16
   },
   "east-side-hs": {
    "logo": null,
@@ -660,6 +1107,20 @@
    "w": 150,
    "h": 151,
    "aspect": 0.99
+  },
+  "eastside-camden-nj": {
+   "logo": "https://camdencityschools.org/wp-content/uploads/2019/07/cropped-Untitled-design-10-1-192x192.png",
+   "issues": [],
+   "w": 178,
+   "h": 178,
+   "aspect": 1.0
+  },
+  "edison-acad-magnet": {
+   "logo": "https://resources.finalsite.net/images/v1754411277/mcvtsnet/jg5hbqo420fagb3mm6gm/MCMS_District_Logo-FullColor_1.png",
+   "issues": [],
+   "w": 300,
+   "h": 300,
+   "aspect": 1.0
   },
   "edison-hs-nj": {
    "logo": "https://cmsv2-assets.apptegy.net/uploads/20425/logo/23239/Edisons_Township_Public_School_logo_template_300.png",
@@ -675,6 +1136,18 @@
    "h": 1603,
    "aspect": 1.0
   },
+  "edward-johnstone-ms": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
+  "egg-harbor-city-nj": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
   "egg-harbor-towns-nj": {
    "logo": "https://files.smartsites.parentsquare.com/10854/header_logo_img_cfbs80q8arlfflacenj.png",
    "issues": [],
@@ -688,6 +1161,12 @@
    "w": 249,
    "h": 308,
    "aspect": 0.81
+  },
+  "elizabeth-high-f-nj": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
   },
   "ellen-ochoa-numb-nj": {
    "logo": "https://cmsv2-shared-assets.apptegy.net/Schools/Passaic-City-Public-Schools-6122/images/PPS2_Logo.png",
@@ -703,19 +1182,40 @@
    "h": 1548,
    "aspect": 1.56
   },
-  "essex-academy": {
-   "logo": "https://www.eresc.org/wp-content/uploads/2023/06/cropped-eresc-logo-1-1-270x270.png",
+  "emil-cavallini-ms": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/26367/logo/29178/Upper_Saddle_River_Schools__NJ_logo_300.png",
    "issues": [],
-   "w": 253,
-   "h": 254,
+   "w": 1165,
+   "h": 1165,
+   "aspect": 1.0
+  },
+  "emma-c-attales": {
+   "logo": "https://cdnsm5-ss20.sharpschool.com/UserFiles/Servers/Server_336651/Image/District/APS%20LOGO%202026%20small%20for%20web.png",
+   "issues": [],
+   "w": 235,
+   "h": 235,
+   "aspect": 1.0
+  },
+  "essex-academy": {
+   "logo": "https://www.eresc.org/wp-content/uploads/2023/06/cropped-eresc-logo-1-1.png",
+   "issues": [],
+   "w": 482,
+   "h": 482,
    "aspect": 1.0
   },
   "essex-hs-nj": {
-   "logo": "https://www.eresc.org/wp-content/uploads/2023/06/cropped-eresc-logo-1-1-270x270.png",
+   "logo": "https://www.eresc.org/wp-content/uploads/2023/06/cropped-eresc-logo-1-1.png",
    "issues": [],
-   "w": 253,
-   "h": 254,
+   "w": 482,
+   "h": 482,
    "aspect": 1.0
+  },
+  "ethel-hoppock-ms": {
+   "logo": "https://www.btschools.org/apple-touch-icon-152x152.png",
+   "issues": [],
+   "w": 152,
+   "h": 84,
+   "aspect": 1.81
   },
   "ewing-hs": {
    "logo": "https://resources.finalsite.net/images/v1727334816/ewingk12njus/swohdjprwu5fvb4efnaq/district-logo.png",
@@ -736,6 +1236,13 @@
    "issues": [],
    "w": 265,
    "h": 265,
+   "aspect": 1.0
+  },
+  "f-w-holbein-ms": {
+   "logo": "https://www.mtholly.k12.nj.us/_MASTER/common_pics/header_logo.png",
+   "issues": [],
+   "w": 168,
+   "h": 168,
    "aspect": 1.0
   },
   "fernwood-avenue-ms": {
@@ -780,12 +1287,53 @@
    "h": 1002,
    "aspect": 1.0
   },
+  "forrestdale": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
+  "frances-demasi-ms": {
+   "logo": "https://files.smartsites.parentsquare.com/13602/header_logo_img_clr1h5tlglbe9fglkga.png",
+   "issues": [],
+   "w": 372,
+   "h": 167,
+   "aspect": 2.23
+  },
+  "frank-antonides": {
+   "logo": "https://www.wlbschools.com/pics/school_logo.png",
+   "issues": [],
+   "w": 420,
+   "h": 403,
+   "aspect": 1.04
+  },
   "franklin-avenue-ms": {
    "logo": "https://1.cdn.edl.io/U7aBAxPsj6cBiSUFLh73xuGOO2PbCTFN6N5YCsC5sOTFoxke.png",
    "issues": [],
    "w": 838,
    "h": 442,
    "aspect": 1.9
+  },
+  "franklin-hs-nj": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/21080/logo/23894/logo_Franklin_Township-web.png",
+   "issues": [],
+   "w": 901,
+   "h": 1156,
+   "aspect": 0.78
+  },
+  "franklin-middle-nj": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/21080/logo/23894/logo_Franklin_Township-web.png",
+   "issues": [],
+   "w": 901,
+   "h": 1156,
+   "aspect": 0.78
+  },
+  "franklin-somers-nj": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/21080/logo/23894/logo_Franklin_Township-web.png",
+   "issues": [],
+   "w": 901,
+   "h": 1156,
+   "aspect": 0.78
   },
   "franklin-williams": {
    "logo": "https://www.jcboe.org/pics/school_logo.png",
@@ -794,6 +1342,13 @@
    "h": 265,
    "aspect": 1.0
   },
+  "freehold-borough-hs": {
+   "logo": "https://resources.finalsite.net/images/v1698865704/frhsdcom/owwyh1urh6cfbzwghmd5/FRHSDSealBlackwithPuncbackground.png",
+   "issues": [],
+   "w": 792,
+   "h": 800,
+   "aspect": 0.99
+  },
   "freehold-is": {
    "logo": "https://resources.finalsite.net/images/v1723045705/freeholdborok12njus/qyqwsamndfmt4makklav/Highqualtiylogo-GOLD.png",
    "issues": [],
@@ -801,12 +1356,33 @@
    "h": 2193,
    "aspect": 1.0
   },
+  "freehold-townshi-nj": {
+   "logo": "https://resources.finalsite.net/images/v1698865704/frhsdcom/owwyh1urh6cfbzwghmd5/FRHSDSealBlackwithPuncbackground.png",
+   "issues": [],
+   "w": 792,
+   "h": 800,
+   "aspect": 0.99
+  },
   "galloway-townshi-nj": {
    "logo": "https://cmsv2-assets.apptegy.net/uploads/24824/logo/27637/GTPS_Logo_Circle.png",
    "issues": [],
    "w": 1170,
    "h": 1167,
    "aspect": 1.0
+  },
+  "garfield-hs-nj": {
+   "logo": "https://cdnsm5-ss18.sharpschool.com/UserFiles/Servers/Server_66689/Templates/logo.png",
+   "issues": [],
+   "w": 951,
+   "h": 608,
+   "aspect": 1.56
+  },
+  "garfield-ms-nj": {
+   "logo": "https://cdnsm5-ss18.sharpschool.com/UserFiles/Servers/Server_66689/Templates/logo.png",
+   "issues": [],
+   "w": 951,
+   "h": 608,
+   "aspect": 1.56
   },
   "gateway-reg-hs": {
    "logo": "https://cdnsm5-ss16.sharpschool.com/UserFiles/Servers/Server_26559081/Image/logo.png",
@@ -836,6 +1412,20 @@
    "h": 324,
    "aspect": 1.22
   },
+  "glassboro-hs": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/26867/logo/29680/Glassboro_Public_Schools_NJ_Logo.png",
+   "issues": [],
+   "w": 783,
+   "h": 1162,
+   "aspect": 0.67
+  },
+  "glen-landing-ms": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/23780/logo/26593/hi-res-icon.png",
+   "issues": [],
+   "w": 442,
+   "h": 437,
+   "aspect": 1.01
+  },
   "glen-rock-hs": {
    "logo": "https://cmsv2-assets.apptegy.net/uploads/31031/logo/33847/glen_rock_logo.png",
    "issues": [],
@@ -856,6 +1446,20 @@
    "w": 300,
    "h": 300,
    "aspect": 1.0
+  },
+  "gloucester-city-hs": {
+   "logo": "https://www.gcsd.k12.nj.us/_MASTER/common_pics/header_logo.png",
+   "issues": [],
+   "w": 195,
+   "h": 138,
+   "aspect": 1.41
+  },
+  "gloucester-city-ms": {
+   "logo": "https://www.gcsd.k12.nj.us/_MASTER/common_pics/header_logo.png",
+   "issues": [],
+   "w": 195,
+   "h": 138,
+   "aspect": 1.41
   },
   "gloucester-co-in-nj": {
    "logo": "https://resources.finalsite.net/images/v1688665031/gcitorg/fv8sfhbirnmilhmy03rn/GCITcheetah.png",
@@ -878,11 +1482,39 @@
    "h": 1729,
    "aspect": 1.0
   },
+  "grace-breckwedel-ms": {
+   "logo": "https://resources.finalsite.net/images/v1782414713/jamesburgorg/vgg0oiqv0kvsqmccaanr/JamesburgIndianRedLogo.png",
+   "issues": [],
+   "w": 1184,
+   "h": 1174,
+   "aspect": 1.01
+  },
+  "grace-wilday-jhs": {
+   "logo": "https://www.roselleschools.org/wp-content/uploads/2021/07/cropped-District-Logo-180x180.png",
+   "issues": [],
+   "w": 148,
+   "h": 109,
+   "aspect": 1.36
+  },
+  "grant-es": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/10992/logo/12529/SP-Logo-NEW.png",
+   "issues": [],
+   "w": 594,
+   "h": 497,
+   "aspect": 1.2
+  },
   "grant-is": {
    "logo": "https://cdnsm5-ss20.sharpschool.com/UserFiles/Servers/Server_641258/Image/Logo/SKYE_TPS_Seal_WhiteBg_NoOutline.png",
    "issues": [],
    "w": 1730,
    "h": 1729,
+   "aspect": 1.0
+  },
+  "green-brook-ms": {
+   "logo": "https://files.smartsites.parentsquare.com/6505/_variants/contain-1440w/footer_logo_img_suuyjv.png",
+   "issues": [],
+   "w": 596,
+   "h": 596,
    "aspect": 1.0
   },
   "grover-cleveland-ms": {
@@ -904,12 +1536,38 @@
     "missing"
    ]
   },
+  "hackettstown-hs": {
+   "logo": "https://www.hackettstown.org/pics/header_logo.png",
+   "issues": [],
+   "w": 165,
+   "h": 124,
+   "aspect": 1.33
+  },
+  "hackettstown-ms": {
+   "logo": "https://www.hackettstown.org/pics/header_logo.png",
+   "issues": [],
+   "w": 165,
+   "h": 124,
+   "aspect": 1.33
+  },
   "haddon-township-hs": {
    "logo": "https://resources.finalsite.net/images/v1698772504/haddontwpschoolscom/mcnomvqowuxahcdbxjfo/HTSDCrestHighRes.png",
    "issues": [],
    "w": 2294,
    "h": 3152,
    "aspect": 0.73
+  },
+  "haddonfield-mem-hs": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
+  "haddonfield-ms": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
   },
   "haines-sixth-gra-nj": {
    "logo": "https://www.medford.k12.nj.us/apple-touch-icon.png",
@@ -918,12 +1576,33 @@
    "h": 123,
    "aspect": 1.0
   },
+  "halsted-ms": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/16660/logo/18120/Newton_Public_Schools__NJ_logo_template_300.png",
+   "issues": [],
+   "w": 1130,
+   "h": 1051,
+   "aspect": 1.08
+  },
   "hammarskjold-upp-nj": {
    "logo": "https://resources.finalsite.net/images/v1723520508/ebnetorg/efspj799bypsbbwqbiow/ebpsseal2.png",
    "issues": [],
    "w": 360,
    "h": 356,
    "aspect": 1.01
+  },
+  "hammonton-hs": {
+   "logo": "https://www.hammontonschools.org/_MASTER/common_pics/header_logo.png",
+   "issues": [],
+   "w": 146,
+   "h": 134,
+   "aspect": 1.09
+  },
+  "hammonton-ms": {
+   "logo": "https://www.hammontonschools.org/_MASTER/common_pics/header_logo.png",
+   "issues": [],
+   "w": 146,
+   "h": 134,
+   "aspect": 1.09
   },
   "hanover-park-hs": {
    "logo": null,
@@ -958,12 +1637,40 @@
    "h": 132,
    "aspect": 1.36
   },
+  "hawthorne-hs": {
+   "logo": "https://resources.finalsite.net/images/v1692884077/hawthornek12njus/lwalsjj0brmtdlmiwjpv/DistrictLogo.png",
+   "issues": [],
+   "w": 1008,
+   "h": 940,
+   "aspect": 1.07
+  },
   "hedgepeth-willia-nj": {
    "logo": "https://cdnsm5-ss20.sharpschool.com/UserFiles/Servers/Server_641258/Image/Logo/SKYE_TPS_Seal_WhiteBg_NoOutline.png",
    "issues": [],
    "w": 1730,
    "h": 1729,
    "aspect": 1.0
+  },
+  "helen-a-fort-ms": {
+   "logo": "https://resources.finalsite.net/images/v1723645752/pembertonk12njus/hyqjg7zfdwsje4mkfup9/DistrictSite.png",
+   "issues": [],
+   "w": 912,
+   "h": 460,
+   "aspect": 1.98
+  },
+  "henry-becton-reg-hs": {
+   "logo": "https://resources.finalsite.net/images/v1592833791/bectonhsorg/qjhl8qivcfzqpglybsnu/BectonHighSchoolLogo6-20-20.png",
+   "issues": [],
+   "w": 2499,
+   "h": 2499,
+   "aspect": 1.0
+  },
+  "henry-c-beck-ms": {
+   "logo": "https://resources.finalsite.net/images/v1755527281/cherryhillk12njus/hor5xqgd5q8hsdnizm2w/CHPSsquarelogolargerborder2.png",
+   "issues": [],
+   "w": 936,
+   "h": 779,
+   "aspect": 1.2
   },
   "henry-hudson-reg": {
    "logo": null,
@@ -992,6 +1699,27 @@
    "h": 1162,
    "aspect": 1.0
   },
+  "heritage-ms-nj": {
+   "logo": "https://files.smartsites.parentsquare.com/11806/_variants/contain-1440w/header_logo_img_digul9phugehcbcljco.png",
+   "issues": [],
+   "w": 578,
+   "h": 578,
+   "aspect": 1.0
+  },
+  "high-bridge-ms": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/30438/logo/33252/high_bridge_logo.png",
+   "issues": [],
+   "w": 1156,
+   "h": 1152,
+   "aspect": 1.0
+  },
+  "high-mountain": {
+   "logo": "https://resources.finalsite.net/images/v1727278955/nhschoolsnet/a5v5hliayenh13ay4cwa/Paw_White_Green-removebg-preview.png",
+   "issues": [],
+   "w": 253,
+   "h": 187,
+   "aspect": 1.35
+  },
   "high-point-reg-high": {
    "logo": "https://www.hpregional.org/pics/footer_logo.png",
    "issues": [],
@@ -1013,6 +1741,26 @@
    "h": 841,
    "aspect": 1.41
   },
+  "highland-park-hs-nj": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/13735/logo/15213/highlandparknj_logo_web.png",
+   "issues": [],
+   "w": 441,
+   "h": 341,
+   "aspect": 1.29
+  },
+  "highland-park-ms-nj": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/13735/logo/15213/highlandparknj_logo_web.png",
+   "issues": [],
+   "w": 441,
+   "h": 341,
+   "aspect": 1.29
+  },
+  "hightstown-hs": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
   "hillcrest-acad-n": {
    "logo": "https://resources.finalsite.net/images/f_auto,q_auto/v1679943261/ucescorg/kodbgegrpuagzwermcr0/ucesc-logo.png",
    "issues": [],
@@ -1026,6 +1774,20 @@
    "w": 217,
    "h": 100,
    "aspect": 2.17
+  },
+  "hillside-hs": {
+   "logo": "https://files.smartsites.parentsquare.com/13519/_variants/contain-1440w/header_logo_img_udalenlfk5poapodnop.png",
+   "issues": [],
+   "w": 1104,
+   "h": 1094,
+   "aspect": 1.01
+  },
+  "hillside-innovat-nj": {
+   "logo": "https://files.smartsites.parentsquare.com/13519/_variants/contain-1440w/header_logo_img_udalenlfk5poapodnop.png",
+   "issues": [],
+   "w": 1104,
+   "h": 1094,
+   "aspect": 1.01
   },
   "hoboken-hs": {
    "logo": null,
@@ -1046,6 +1808,13 @@
    "h": 876,
    "aspect": 1.33
   },
+  "holmdel-hs": {
+   "logo": "https://files.smartsites.parentsquare.com/8660/header_logo_img_g7ba72qe62qh2cgodff.png",
+   "issues": [],
+   "w": 488,
+   "h": 480,
+   "aspect": 1.02
+  },
   "hope-academy-nj": {
    "logo": "https://resources.finalsite.net/images/v1758545284/nrescorg/daumw8dza8ejcm9b3iqi/avatar.png",
    "issues": [],
@@ -1059,6 +1828,47 @@
    "w": 391,
    "h": 343,
    "aspect": 1.14
+  },
+  "howard-phifer-ms": {
+   "logo": "https://resources.finalsite.net/images/v1724770210/pennsaukennet/exf09id9qxst1tn5xxex/PennsaukenLogo.png",
+   "issues": [],
+   "w": 3888,
+   "h": 2587,
+   "aspect": 1.5
+  },
+  "howell-hs-nj": {
+   "logo": "https://resources.finalsite.net/images/v1698865704/frhsdcom/owwyh1urh6cfbzwghmd5/FRHSDSealBlackwithPuncbackground.png",
+   "issues": [],
+   "w": 792,
+   "h": 800,
+   "aspect": 0.99
+  },
+  "howell-to-howell-nj": {
+   "logo": "https://www.howell.k12.nj.us/pics/header_logo.png",
+   "issues": [],
+   "w": 2621,
+   "h": 2478,
+   "aspect": 1.06
+  },
+  "howell-township-nj": {
+   "logo": "https://www.howell.k12.nj.us/pics/header_logo.png",
+   "issues": [],
+   "w": 2621,
+   "h": 2478,
+   "aspect": 1.06
+  },
+  "hubbard-ms-nj": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
+  "hunterdon-centra-nj": {
+   "logo": "https://resources.finalsite.net/images/v1719588728/hunterdon/go1llndr9enbzvn7sofa/HC_Logo_1.jpg",
+   "issues": [],
+   "w": 1102,
+   "h": 1277,
+   "aspect": 0.86
   },
   "hunterdon-co-aca-nj": {
    "logo": null,
@@ -1078,6 +1888,20 @@
     "missing"
    ]
   },
+  "indian-hill": {
+   "logo": "https://files.smartsites.parentsquare.com/8660/header_logo_img_g7ba72qe62qh2cgodff.png",
+   "issues": [],
+   "w": 488,
+   "h": 480,
+   "aspect": 1.02
+  },
+  "indian-hills-hs": {
+   "logo": "https://resources.finalsite.net/images/v1783346115/rihorg/lir0e4jxiaxlcg9ugffg/FinalFinalLogo.png",
+   "issues": [],
+   "w": 1586,
+   "h": 1561,
+   "aspect": 1.02
+  },
   "infinity-institute": {
    "logo": "https://www.jcboe.org/pics/school_logo.png",
    "issues": [],
@@ -1092,12 +1916,38 @@
    "h": 265,
    "aspect": 1.0
   },
+  "irvington-hs-nj": {
+   "logo": "https://irvington.k12.nj.us/wp-content/uploads/2024/10/IPS-Logo-DARK-Footer.png",
+   "issues": [
+    "unreadable"
+   ]
+  },
   "iselin-ms": {
    "logo": "https://cmsv2-assets.apptegy.net/uploads/5059/logo/3418/woodbridge_logo.png",
    "issues": [],
    "w": 1002,
    "h": 1002,
    "aspect": 1.0
+  },
+  "j-christian-boll-nj": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
+  "j-mason-tomlin-es": {
+   "logo": "https://www.mantuaschools.com/_MASTER/common_pics/header_logo.png",
+   "issues": [],
+   "w": 98,
+   "h": 188,
+   "aspect": 0.52
+  },
+  "j-p-case-ms": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/27053/logo/29866/Flemington-Raritan_Regional_School_District__NJ_logo_template_300.png",
+   "issues": [],
+   "w": 1170,
+   "h": 1143,
+   "aspect": 1.02
   },
   "jackson-liberty-hs": {
    "logo": "https://resources.finalsite.net/images/v1789403318/jacksonsdorg/yklyv9iv6rrnrasqh2hn/JacksonSchoolDistrctfavicon.png",
@@ -1134,6 +1984,13 @@
    "h": 1381,
    "aspect": 1.0
   },
+  "john-a-carusi-ms": {
+   "logo": "https://resources.finalsite.net/images/v1755527281/cherryhillk12njus/hor5xqgd5q8hsdnizm2w/CHPSsquarelogolargerborder2.png",
+   "issues": [],
+   "w": 936,
+   "h": 779,
+   "aspect": 1.2
+  },
   "john-adams-ms-nj": {
    "logo": "https://cmsv2-assets.apptegy.net/uploads/20425/logo/23239/Edisons_Township_Public_School_logo_template_300.png",
    "issues": [],
@@ -1141,11 +1998,30 @@
    "h": 1162,
    "aspect": 1.0
   },
+  "john-dwyer-techn-nj": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
   "john-f-kennedy": {
    "logo": null,
    "issues": [
     "missing"
    ]
+  },
+  "john-h-walker-ms": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
+  "john-hill-school": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/26201/logo/29014/Boonton_Town_Public_School_District_NJ_Logo.png",
+   "issues": [],
+   "w": 846,
+   "h": 1091,
+   "aspect": 0.78
   },
   "john-kennedy-mem-hs": {
    "logo": "https://cmsv2-assets.apptegy.net/uploads/5059/logo/3418/woodbridge_logo.png",
@@ -1175,12 +2051,33 @@
    "h": 1571,
    "aspect": 1.0
   },
+  "jordan-road-es": {
+   "logo": "https://resources.finalsite.net/images/v1754921383/sptsdorg/q1s62jarearyzecj2qiu/SomersPointSchoolDistrictPrimaryLogoImage.jpg",
+   "issues": [],
+   "w": 262,
+   "h": 297,
+   "aspect": 0.88
+  },
+  "joseph-bolger-ms": {
+   "logo": "https://resources.finalsite.net/images/v1742982835/keansburgk12njus/uz7rc7tvodoqe3akwe4k/KeansburgSchoolDistrictPrimaryLogoImage.png",
+   "issues": [],
+   "w": 212,
+   "h": 263,
+   "aspect": 0.81
+  },
   "joseph-soehl-ms": {
    "logo": "https://cmsv2-assets.apptegy.net/uploads/24883/logo/27696/LPS_Logo.png",
    "issues": [],
    "w": 804,
    "h": 1011,
    "aspect": 0.8
+  },
+  "joyce-kilmer": {
+   "logo": "https://www.milltownps.org/apple-touch-icon.png",
+   "issues": [],
+   "w": 161,
+   "h": 161,
+   "aspect": 1.0
   },
   "joyce-kilmer-is": {
    "logo": "https://cdnsm5-ss20.sharpschool.com/UserFiles/Servers/Server_641258/Image/Logo/SKYE_TPS_Seal_WhiteBg_NoOutline.png",
@@ -1189,11 +2086,31 @@
    "h": 1729,
    "aspect": 1.0
   },
+  "k-johnson-vaugha-nj": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
+  "keansburg-hs": {
+   "logo": "https://resources.finalsite.net/images/v1742982835/keansburgk12njus/uz7rc7tvodoqe3akwe4k/KeansburgSchoolDistrictPrimaryLogoImage.png",
+   "issues": [],
+   "w": 212,
+   "h": 263,
+   "aspect": 0.81
+  },
   "kearny-hs": {
    "logo": null,
    "issues": [
     "missing"
    ]
+  },
+  "kenneth-olson-ms": {
+   "logo": "https://files.smartsites.parentsquare.com/9070/_variants/contain-1440w/header_logo_img_d1e5ei66cn556ppkndg.png",
+   "issues": [],
+   "w": 168,
+   "h": 168,
+   "aspect": 1.0
   },
   "kindle-education-nj": {
    "logo": "https://images.squarespace-cdn.com/content/v1/632fd47c6695d574095f511f/947a9b64-46c2-4575-b420-0c4feb5b2459/LogoOrange.png?format=1500w",
@@ -1202,11 +2119,53 @@
    "h": 823,
    "aspect": 0.68
   },
+  "kingsway-reg-hs": {
+   "logo": "https://resources.finalsite.net/images/v1765916473/kingswayk12njus/kingswayk12njus/pmcokywjafpebdjrb8w2/newlogo-committed_1.jpg",
+   "issues": [],
+   "w": 1112,
+   "h": 1204,
+   "aspect": 0.92
+  },
+  "kingsway-reg-ms": {
+   "logo": "https://resources.finalsite.net/images/v1765916473/kingswayk12njus/kingswayk12njus/pmcokywjafpebdjrb8w2/newlogo-committed_1.jpg",
+   "issues": [],
+   "w": 1112,
+   "h": 1204,
+   "aspect": 0.92
+  },
   "kinnelon-hs": {
    "logo": "https://resources.finalsite.net/images/v1708697802/kinnelonpublicschoolsorg/vpknabmh2jqlkcbofyvn/Logo.png",
    "issues": [],
    "w": 477,
    "h": 476,
+   "aspect": 1.0
+  },
+  "kittatinny-reg-hs": {
+   "logo": "https://www.krhs.net/pics/footer_logo.png",
+   "issues": [],
+   "w": 133,
+   "h": 161,
+   "aspect": 0.83
+  },
+  "knollwood-school": {
+   "logo": "https://cdnsm5-ss14.sharpschool.com/UserFiles/Servers/Server_111422/Image/District/fh_logo_news.png",
+   "issues": [],
+   "w": 225,
+   "h": 223,
+   "aspect": 1.01
+  },
+  "lacey-township-hs": {
+   "logo": "https://resources.finalsite.net/images/v1714745360/laceyschoolsorg/tkuaupatsznwisohvpf6/Navy_Paw1.png",
+   "issues": [],
+   "w": 762,
+   "h": 759,
+   "aspect": 1.0
+  },
+  "lacey-township-ms": {
+   "logo": "https://resources.finalsite.net/images/v1714745360/laceyschoolsorg/tkuaupatsznwisohvpf6/Navy_Paw1.png",
+   "issues": [],
+   "w": 762,
+   "h": 759,
    "aspect": 1.0
   },
   "lake-riviera-ms": {
@@ -1223,6 +2182,27 @@
    "h": 282,
    "aspect": 0.73
   },
+  "lakeside-school-nj": {
+   "logo": "https://cdn.schoolblocks.com/organizations/28c10b26-ebc1-458f-91e0-54d5eb890194/28c10b26-ebc1-458f-91e0-54d5eb890194_favicon_17093202696800346.png",
+   "issues": [],
+   "w": 2002,
+   "h": 1550,
+   "aspect": 1.29
+  },
+  "lakewood-hs-nj": {
+   "logo": "https://resources.finalsite.net/images/v1701343418/lakewoodpinersorg/kym5odsugc6cdf1ptipr/ColorLogoVectored2.png",
+   "issues": [],
+   "w": 1190,
+   "h": 1818,
+   "aspect": 0.65
+  },
+  "lakewood-ms-nj": {
+   "logo": "https://resources.finalsite.net/images/v1701343418/lakewoodpinersorg/kym5odsugc6cdf1ptipr/ColorLogoVectored2.png",
+   "issues": [],
+   "w": 1190,
+   "h": 1818,
+   "aspect": 0.65
+  },
   "lamberts-mill-acad": {
    "logo": "https://resources.finalsite.net/images/f_auto,q_auto/v1679943261/ucescorg/kodbgegrpuagzwermcr0/ucesc-logo.png",
    "issues": [],
@@ -1230,11 +2210,46 @@
    "h": 100,
    "aspect": 2.17
   },
+  "lawton-johnson-s-nj": {
+   "logo": "https://www.summit.k12.nj.us/uploaded/DISTRICT_FILES/Images/summit_flame.png",
+   "issues": [],
+   "w": 145,
+   "h": 185,
+   "aspect": 0.78
+  },
+  "lenape-hs": {
+   "logo": "https://resources.finalsite.net/images/v1728396542/lrhsdorg/n86waikjolnqcw7cuyyh/District_logo.png",
+   "issues": [],
+   "w": 1116,
+   "h": 943,
+   "aspect": 1.18
+  },
   "lenape-valley-re-nj": {
    "logo": "https://cmsv2-assets.apptegy.net/uploads/18489/logo/19757/Lenape-Valley-HS.png",
    "issues": [],
    "w": 348,
    "h": 348,
+   "aspect": 1.0
+  },
+  "leonard-moore-ms": {
+   "logo": "https://www.roselleschools.org/wp-content/uploads/2021/07/cropped-District-Logo-180x180.png",
+   "issues": [],
+   "w": 148,
+   "h": 109,
+   "aspect": 1.36
+  },
+  "leonia-hs": {
+   "logo": "https://files.smartsites.parentsquare.com/8147/header_logo_img_3ttntddmoleb4nhkkii.png",
+   "issues": [],
+   "w": 1890,
+   "h": 1890,
+   "aspect": 1.0
+  },
+  "leonia-ms": {
+   "logo": "https://files.smartsites.parentsquare.com/8147/header_logo_img_3ttntddmoleb4nhkkii.png",
+   "issues": [],
+   "w": 1890,
+   "h": 1890,
    "aspect": 1.0
   },
   "liberty-hs-nj": {
@@ -1257,6 +2272,20 @@
    "w": 265,
    "h": 265,
    "aspect": 1.0
+  },
+  "lincoln-m-dunell-nj": {
+   "logo": "https://files.smartsites.parentsquare.com/4482/social_media_preview_img_phhkrr.png",
+   "issues": [],
+   "w": 900,
+   "h": 600,
+   "aspect": 1.5
+  },
+  "lincoln-m-hawtho-nj": {
+   "logo": "https://resources.finalsite.net/images/v1692884077/hawthornek12njus/lwalsjj0brmtdlmiwjpv/DistrictLogo.png",
+   "issues": [],
+   "w": 1008,
+   "h": 940,
+   "aspect": 1.07
   },
   "lincoln-m-kearny-nj": {
    "logo": null,
@@ -1285,6 +2314,41 @@
    "h": 1011,
    "aspect": 0.8
   },
+  "lindenwold-hs": {
+   "logo": "https://resources.finalsite.net/images/v1737731040/lindenwoldk12njus/n7le99ulsx35l50idxxg/LindenwoldPublicSchools-logo.png",
+   "issues": [],
+   "w": 384,
+   "h": 415,
+   "aspect": 0.93
+  },
+  "lindenwold-ms": {
+   "logo": "https://resources.finalsite.net/images/v1737731040/lindenwoldk12njus/n7le99ulsx35l50idxxg/LindenwoldPublicSchools-logo.png",
+   "issues": [],
+   "w": 384,
+   "h": 415,
+   "aspect": 0.93
+  },
+  "linwood-school": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/3614/logo/2395/district_logo.png",
+   "issues": [],
+   "w": 1164,
+   "h": 1164,
+   "aspect": 1.0
+  },
+  "little-falls-tow-nj": {
+   "logo": "https://www.lfschools.org/cmsAdmin/uploads/thumb/website-logo-tps-circle-crest_003.jpg",
+   "issues": [],
+   "w": 472,
+   "h": 474,
+   "aspect": 1.0
+  },
+  "livingston-hs": {
+   "logo": "https://files.smartsites.parentsquare.com/11806/_variants/contain-1440w/header_logo_img_digul9phugehcbcljco.png",
+   "issues": [],
+   "w": 578,
+   "h": 578,
+   "aspect": 1.0
+  },
   "lodi-high-school": {
    "logo": "https://resources.finalsite.net/images/v1755625786/lodinjschoolsorg/xhbb8ygo158cnwpt620n/LodiSchoolDistrictPrimaryLogoImage.png",
    "issues": [],
@@ -1293,6 +2357,12 @@
    "aspect": 1.0
   },
   "lodi-ms-hs": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
+  "logan-ms-nj": {
    "logo": null,
    "issues": [
     "missing"
@@ -1312,12 +2382,40 @@
    "h": 299,
    "aspect": 1.0
   },
-  "lopatcong-townsh-nj": {
-   "logo": "https://www.lopatcongschool.org/wp-content/uploads/2025/09/cropped-Panther-Logo-Transparent-270x270.png",
+  "long-pond-school": {
+   "logo": "https://resources.finalsite.net/images/v1698772623/andoverregionalorg/eyynllxswxzb2rd2zgzo/ARSDlogo.png",
    "issues": [],
-   "w": 253,
-   "h": 222,
-   "aspect": 1.14
+   "w": 940,
+   "h": 942,
+   "aspect": 1.0
+  },
+  "long-valley-ms": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/9988/logo/11512/30C84C28-7164-4248-9635-7AC5915B4A43.png",
+   "issues": [],
+   "w": 500,
+   "h": 500,
+   "aspect": 1.0
+  },
+  "lopatcong-townsh-nj": {
+   "logo": "https://www.lopatcongschool.org/wp-content/uploads/2025/09/cropped-Panther-Logo-Transparent.png",
+   "issues": [],
+   "w": 492,
+   "h": 424,
+   "aspect": 1.16
+  },
+  "lower-cape-may-r-nj": {
+   "logo": "https://www.lcmrschooldistrict.com/images/logotop.png",
+   "issues": [],
+   "w": 169,
+   "h": 123,
+   "aspect": 1.37
+  },
+  "lumberton-ms": {
+   "logo": "https://resources.finalsite.net/images/v1715966344/lumbertonk12njus/e2fulc0rmzfcmw2m46ks/Lumberton_Wildcat_RGB-1.png",
+   "issues": [],
+   "w": 3875,
+   "h": 4375,
+   "aspect": 0.89
   },
   "madison-hs-nj": {
    "logo": "https://cmsv2-assets.apptegy.net/uploads/4700/logo/1900/logo_madison.png",
@@ -1332,6 +2430,13 @@
    "w": 519,
    "h": 519,
    "aspect": 1.0
+  },
+  "mahwah-hs": {
+   "logo": "https://resources.finalsite.net/images/v1686654588/mahwahk12njus/l60grlzpl7j0x5vzn22c/logorTransparent.png",
+   "issues": [],
+   "w": 700,
+   "h": 358,
+   "aspect": 1.96
   },
   "mainland-reg-hs": {
    "logo": "https://3.files.edl.io/e7b6/26/07/06/125205-9d6f74bf-9ceb-47da-baa5-32c949c63124.jpg",
@@ -1352,6 +2457,20 @@
    "issues": [
     "missing"
    ]
+  },
+  "manalapan-englis-nj": {
+   "logo": "https://resources.finalsite.net/images/v1720635677/mersk12njus/svmsz5vroidbhl9illch/Manalapan-EnglishtownRSD_Logo.png",
+   "issues": [],
+   "w": 479,
+   "h": 425,
+   "aspect": 1.13
+  },
+  "manalapan-hs": {
+   "logo": "https://resources.finalsite.net/images/v1698865704/frhsdcom/owwyh1urh6cfbzwghmd5/FRHSDSealBlackwithPuncbackground.png",
+   "issues": [],
+   "w": 792,
+   "h": 800,
+   "aspect": 0.99
   },
   "mancheste-manche-nj": {
    "logo": "https://cmsv2-assets.apptegy.net/uploads/17437/file/2121611/94251f50-cbe0-4d4d-8fc4-c25d03357a02.png",
@@ -1374,12 +2493,32 @@
    "h": 1465,
    "aspect": 1.23
   },
+  "maple-place-ms": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/11825/logo/13757/Oceanport_v1_web_Logo_stroke.png",
+   "issues": [],
+   "w": 2238,
+   "h": 1265,
+   "aspect": 1.77
+  },
+  "maple-shade-hs": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
   "maplewood-ms-nj": {
    "logo": "https://resources.finalsite.net/images/v1737014506/somsdk12njus/pbsuwoucpiiygrqkoufb/SOMSD-ColumbiaHighSchool-PrimarySeal.png",
    "issues": [],
    "w": 874,
    "h": 874,
    "aspect": 1.0
+  },
+  "marcus-newcomb-ms": {
+   "logo": "https://resources.finalsite.net/images/v1723645752/pembertonk12njus/hyqjg7zfdwsje4mkfup9/DistrictSite.png",
+   "issues": [],
+   "w": 912,
+   "h": 460,
+   "aspect": 1.98
   },
   "marie-katzenbach-nj": {
    "logo": "https://www.nj.gov/education/mksd/images/mksdlogosmall.png",
@@ -1410,6 +2549,41 @@
    "h": 1122,
    "aspect": 0.96
   },
+  "marlboro-hs": {
+   "logo": "https://resources.finalsite.net/images/v1698865704/frhsdcom/owwyh1urh6cfbzwghmd5/FRHSDSealBlackwithPuncbackground.png",
+   "issues": [],
+   "w": 792,
+   "h": 800,
+   "aspect": 0.99
+  },
+  "marlboro-mem-ms": {
+   "logo": "https://www.mtps.org/pics/school_header.png",
+   "issues": [],
+   "w": 180,
+   "h": 183,
+   "aspect": 0.98
+  },
+  "marlboro-ms-nj": {
+   "logo": "https://www.mtps.org/pics/school_header.png",
+   "issues": [],
+   "w": 180,
+   "h": 183,
+   "aspect": 0.98
+  },
+  "marlton-middle": {
+   "logo": "https://files.smartsites.parentsquare.com/13602/header_logo_img_clr1h5tlglbe9fglkga.png",
+   "issues": [],
+   "w": 372,
+   "h": 167,
+   "aspect": 2.23
+  },
+  "martin-j-ryerson": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/2517/logo/18/Ringwood_School_District_Logo.png",
+   "issues": [],
+   "w": 239,
+   "h": 270,
+   "aspect": 0.89
+  },
   "mary-e-volz-es": {
    "logo": "https://www.runnemedeschools.org/pics/footer_logo.png",
    "issues": [],
@@ -1430,6 +2604,19 @@
    "w": 304,
    "h": 304,
    "aspect": 1.0
+  },
+  "maxson-ms": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
+  "maywood-avenue": {
+   "logo": "https://resources.finalsite.net/images/v1694179351/maywoodschoolsorg/b9z6gi72aubpylc3wkyo/M-logoTrans2.png",
+   "issues": [],
+   "w": 336,
+   "h": 300,
+   "aspect": 1.12
   },
   "mcvs-arthur-sype-nj": {
    "logo": "https://resources.finalsite.net/images/v1694605020/mctsedu/k2lmysbjye5mf03z8pdl/WhiteRoundedMCTSLogowithWhiteRoundedBackgroundpng1.png",
@@ -1452,12 +2639,24 @@
    "h": 123,
    "aspect": 1.0
   },
+  "melvin-kreps-ms": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
   "mem-ms-cedar-nj": {
    "logo": "https://cmsv2-assets.apptegy.net/uploads/26345/logo/29158/CG-Logo.png",
    "issues": [],
    "w": 964,
    "h": 1090,
    "aspect": 0.88
+  },
+  "mem-ms-eatont-nj": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
   },
   "mem-ms-point-nj": {
    "logo": null,
@@ -1471,6 +2670,19 @@
    "w": 281,
    "h": 203,
    "aspect": 1.38
+  },
+  "memorial-hs-nj": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
+  "memorial-junior": {
+   "logo": "https://resources.finalsite.net/images/v1786918329/hanovertwpschoolscom/axjuvypyu2fvz3ev6dgx/HTPSCrest2026.png",
+   "issues": [],
+   "w": 222,
+   "h": 270,
+   "aspect": 0.82
   },
   "mendham-township-ms": {
    "logo": null,
@@ -1499,6 +2711,20 @@
    "h": 120,
    "aspect": 1.74
   },
+  "mercer-es": {
+   "logo": "https://static.wixstatic.com/media/127f6a_741f5d298a29490aa79a9c2001653d8f~mv2.jpg/v1/fill/w_245,h_189,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/MCSSSD-LOGO-CENTURY-GOTHIC.jpg",
+   "issues": [],
+   "w": 245,
+   "h": 185,
+   "aspect": 1.32
+  },
+  "mercer-hs": {
+   "logo": "https://static.wixstatic.com/media/127f6a_741f5d298a29490aa79a9c2001653d8f~mv2.jpg/v1/fill/w_245,h_189,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/MCSSSD-LOGO-CENTURY-GOTHIC.jpg",
+   "issues": [],
+   "w": 245,
+   "h": 185,
+   "aspect": 1.32
+  },
   "middle-school-4": {
    "logo": "https://www.jcboe.org/pics/school_logo.png",
    "issues": [],
@@ -1520,12 +2746,33 @@
    "h": 938,
    "aspect": 1.0
   },
+  "middlesex-hs": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/33878/logo/36908/Middlesex_School_District_NJ_logo%282%29.png",
+   "issues": [],
+   "w": 482,
+   "h": 482,
+   "aspect": 1.0
+  },
   "midland-park-jr-nj": {
    "logo": "https://cmsv2-assets.apptegy.net/uploads/25951/watermark/28764/Midland_Park_Public_Schools_NJ_logo_template_300.png",
    "issues": [],
    "w": 1176,
    "h": 1174,
    "aspect": 1.0
+  },
+  "millburn-hs": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/18140/logo/19158/Millburn_Township_Public_Schools_NJ_Logo.png",
+   "issues": [],
+   "w": 1141,
+   "h": 938,
+   "aspect": 1.22
+  },
+  "millburn-ms-nj": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/18140/logo/19158/Millburn_Township_Public_Schools_NJ_Logo.png",
+   "issues": [],
+   "w": 1141,
+   "h": 938,
+   "aspect": 1.22
   },
   "millstone-townsh-nj": {
    "logo": "https://resources.finalsite.net/images/v1778243440/millstonek12njus/j0hwyvcysaego0he2soi/MillstoneLogo.png",
@@ -1555,12 +2802,59 @@
    "h": 841,
    "aspect": 1.41
   },
+  "monmouth-reg-hs": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/21243/logo/24057/logo_Monmouth-web.png",
+   "issues": [],
+   "w": 1092,
+   "h": 1157,
+   "aspect": 0.94
+  },
   "montclair-hs": {
    "logo": "https://cdnsm5-ss19.sharpschool.com/UserFiles/Servers/Server_889476/Image/District/Images%20for%20Website/district_logo300X300.jpg",
    "issues": [],
    "w": 300,
    "h": 300,
    "aspect": 1.0
+  },
+  "montgomery-hs-nj": {
+   "logo": "https://resources.finalsite.net/images/v1748179064/mtsdk12njus/kpwdyoaqkian8s8jsy0c/MontgomeryTownshipSchoolDistrictPrimaryLogoImage.png",
+   "issues": [],
+   "w": 252,
+   "h": 266,
+   "aspect": 0.95
+  },
+  "montgomery-lower-ms": {
+   "logo": "https://resources.finalsite.net/images/v1748179064/mtsdk12njus/kpwdyoaqkian8s8jsy0c/MontgomeryTownshipSchoolDistrictPrimaryLogoImage.png",
+   "issues": [],
+   "w": 252,
+   "h": 266,
+   "aspect": 0.95
+  },
+  "montgomery-upper-ms": {
+   "logo": "https://resources.finalsite.net/images/v1748179064/mtsdk12njus/kpwdyoaqkian8s8jsy0c/MontgomeryTownshipSchoolDistrictPrimaryLogoImage.png",
+   "issues": [],
+   "w": 252,
+   "h": 266,
+   "aspect": 0.95
+  },
+  "montville-townsh-nj": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
+  "morgan-village-ms": {
+   "logo": "https://camdencityschools.org/wp-content/uploads/2019/07/cropped-Untitled-design-10-1-192x192.png",
+   "issues": [],
+   "w": 178,
+   "h": 178,
+   "aspect": 1.0
+  },
+  "morris-co-techno-nj": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
   },
   "morris-hills-hs": {
    "logo": "https://resources.finalsite.net/images/v1734255137/mhrdorg/e29v9xuzxeytpjaocrxb/district-logo.png",
@@ -1576,12 +2870,46 @@
    "h": 1762,
    "aspect": 0.84
   },
+  "morris-plains-bo-nj": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
   "mount-arlington": {
-   "logo": "https://resources.finalsite.net/images/f_auto,q_auto,t_image_size_6/v1674559630/mtarlingtonk8org/gnznrktw7gnwkvz3ycbv/MTA-Logo-Vert-Color1.png",
+   "logo": "https://resources.finalsite.net/images/v1674559630/mtarlingtonk8org/gnznrktw7gnwkvz3ycbv/MTA-Logo-Vert-Color1.png",
    "issues": [],
-   "w": 2200,
-   "h": 1552,
+   "w": 4000,
+   "h": 2821,
    "aspect": 1.42
+  },
+  "mount-olive-hs": {
+   "logo": "https://resources.finalsite.net/images/v1661379863/mtoliveboeorg/a4eshpytbhzrxh6brgvl/marauder.png",
+   "issues": [],
+   "w": 488,
+   "h": 337,
+   "aspect": 1.45
+  },
+  "mount-olive-ms-nj": {
+   "logo": "https://resources.finalsite.net/images/v1661379863/mtoliveboeorg/a4eshpytbhzrxh6brgvl/marauder.png",
+   "issues": [],
+   "w": 488,
+   "h": 337,
+   "aspect": 1.45
+  },
+  "mountain-view-nj": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/2147/logo/3707/mendham.png",
+   "issues": [],
+   "w": 1000,
+   "h": 996,
+   "aspect": 1.0
+  },
+  "mt-pleasant-ms-nj": {
+   "logo": "https://files.smartsites.parentsquare.com/11806/_variants/contain-1440w/header_logo_img_digul9phugehcbcljco.png",
+   "issues": [],
+   "w": 578,
+   "h": 578,
+   "aspect": 1.0
   },
   "muhammad-ali-num-nj": {
    "logo": "https://cmsv2-shared-assets.apptegy.net/Schools/Passaic-City-Public-Schools-6122/images/PPS2_Logo.png",
@@ -1603,18 +2931,60 @@
    "h": 1011,
    "aspect": 0.8
   },
-  "n-hunterdon-hs": {
-   "logo": "https://www.nhvweb.net/wp-content/uploads/2026/03/cropped-NHV-Logo_Boxed_Square_Large-270x270.png",
+  "n-brunswick-town-nj": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/3614/logo/2395/district_logo.png",
    "issues": [],
-   "w": 256,
-   "h": 142,
-   "aspect": 1.8
+   "w": 1164,
+   "h": 1164,
+   "aspect": 1.0
+  },
+  "n-brunswick-twp-ms": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/3614/logo/2395/district_logo.png",
+   "issues": [],
+   "w": 1164,
+   "h": 1164,
+   "aspect": 1.0
+  },
+  "n-hunterdon-hs": {
+   "logo": "https://www.nhvweb.net/wp-content/uploads/2026/03/cropped-NHV-Logo_Boxed_Square_Large.png",
+   "issues": [],
+   "w": 488,
+   "h": 270,
+   "aspect": 1.81
+  },
+  "n-plainfield-hs": {
+   "logo": "https://resources.finalsite.net/images/v1705590014/nplainfieldorg/opj7akgfv58b5nn8y94y/DistrictHSMS.png",
+   "issues": [],
+   "w": 4796,
+   "h": 5391,
+   "aspect": 0.89
+  },
+  "n-plainfield-ms": {
+   "logo": "https://resources.finalsite.net/images/v1705590014/nplainfieldorg/opj7akgfv58b5nn8y94y/DistrictHSMS.png",
+   "issues": [],
+   "w": 4796,
+   "h": 5391,
+   "aspect": 0.89
   },
   "nehaunsey-ms": {
    "logo": null,
    "issues": [
     "missing"
    ]
+  },
+  "neptune-hs": {
+   "logo": "https://www.neptuneschools.org/pics/header_logo.png",
+   "issues": [],
+   "w": 238,
+   "h": 138,
+   "aspect": 1.72
+  },
+  "neptune-ms-nj": {
+   "logo": "https://www.neptuneschools.org/pics/header_logo.png",
+   "issues": [],
+   "w": 238,
+   "h": 138,
+   "aspect": 1.72
   },
   "new-egypt-hs": {
    "logo": "https://resources.finalsite.net/images/v1729814294/newegyptus/zyaadu6vzl56skoe6yqc/primarytransparent2x1.png",
@@ -1629,6 +2999,20 @@
    "w": 191,
    "h": 234,
    "aspect": 0.82
+  },
+  "new-providence-hs": {
+   "logo": "https://resources.finalsite.net/images/v1703757152/npsdk12njus/upjkbfok5dul93gkpldn/boardofedlogo.png",
+   "issues": [],
+   "w": 129,
+   "h": 128,
+   "aspect": 1.01
+  },
+  "new-providence-m-nj": {
+   "logo": "https://resources.finalsite.net/images/v1703757152/npsdk12njus/upjkbfok5dul93gkpldn/boardofedlogo.png",
+   "issues": [],
+   "w": 129,
+   "h": 128,
+   "aspect": 1.01
   },
   "newark-fashion-d-nj": {
    "logo": null,
@@ -1654,6 +3038,13 @@
     "missing"
    ]
   },
+  "newton-hs-nj": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/16660/logo/18120/Newton_Public_Schools__NJ_logo_template_300.png",
+   "issues": [],
+   "w": 1130,
+   "h": 1051,
+   "aspect": 1.08
+  },
   "north-bergen-hs": {
    "logo": null,
    "issues": [
@@ -1667,12 +3058,46 @@
    "h": 208,
    "aspect": 0.66
   },
+  "northern-burling-nj": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/3262/logo/3535/district_header_with_logo_ml_resize_x4.png",
+   "issues": [],
+   "w": 308,
+   "h": 276,
+   "aspect": 1.12
+  },
+  "northern-columb-nj": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/3262/logo/3535/district_header_with_logo_ml_resize_x4.png",
+   "issues": [],
+   "w": 308,
+   "h": 276,
+   "aspect": 1.12
+  },
+  "northern-old-ta-nj": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/14191/logo/15630/nv-.png",
+   "issues": [],
+   "w": 382,
+   "h": 188,
+   "aspect": 2.03
+  },
+  "northern-valley-nj": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/14191/logo/15630/nv-.png",
+   "issues": [],
+   "w": 382,
+   "h": 188,
+   "aspect": 2.03
+  },
   "northfield-comm-ms": {
    "logo": "https://resources.finalsite.net/images/v1723740374/ncsnjorg/bb6csbn32hjpvp1jph2b/logo3.png",
    "issues": [],
    "w": 414,
    "h": 601,
    "aspect": 0.69
+  },
+  "nutley-hs": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
   },
   "oakcrest-hs": {
    "logo": "https://cmsv2-assets.apptegy.net/uploads/9007/logo/10374/gehr_logo.png",
@@ -1681,6 +3106,20 @@
    "h": 235,
    "aspect": 1.13,
    "fill": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Ffill%2Fc23c30d679351fca.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd"
+  },
+  "ocean-city-hs": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/20291/logo/23122/logo-district.png",
+   "issues": [],
+   "w": 150,
+   "h": 152,
+   "aspect": 0.99
+  },
+  "ocean-city-is": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/20291/logo/23122/logo-district.png",
+   "issues": [],
+   "w": 150,
+   "h": 152,
+   "aspect": 0.99
   },
   "ocean-co-jackso-nj": {
    "logo": "https://static.wixstatic.com/media/c9df80_9b24db00ccd74aeea4d566d4536e2601%7Emv2.png/v1/fit/w_2500,h_1330,al_c/c9df80_9b24db00ccd74aeea4d566d4536e2601%7Emv2.png",
@@ -1736,12 +3175,24 @@
    "h": 1106,
    "aspect": 1.12
   },
+  "orange-avenue": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
   "orchard-valley-ms": {
    "logo": "https://resources.finalsite.net/images/v1728551018/wtpsorg/aqxugovwfni93ww0lsk0/WashingtonTownshipSchoolDistrict.png",
    "issues": [],
    "w": 210,
    "h": 210,
    "aspect": 1.0
+  },
+  "overbrook-shs": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
   },
   "palmyra-hs": {
    "logo": null,
@@ -1755,6 +3206,13 @@
     "missing"
    ]
   },
+  "paramus-hs": {
+   "logo": "https://ecs-cluster-bucket-wsos-prod-two.s3.us-west-2.amazonaws.com/uploads/sites/121/logo-Paramus-980x980.png",
+   "issues": [],
+   "w": 980,
+   "h": 980,
+   "aspect": 1.0
+  },
   "park-ridge-hs": {
    "logo": "https://resources.finalsite.net/images/v1682788412/parkridgeschoolsorg/d1d0qglfmztz7apliujm/DistrictSeal.png",
    "issues": [],
@@ -1762,12 +3220,32 @@
    "h": 983,
    "aspect": 1.0
   },
+  "parsippany-hills-hs": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/13651/logo/15136/Parsippany_Troy-Hills_School_District_logo_template_300.png",
+   "issues": [],
+   "w": 1089,
+   "h": 1122,
+   "aspect": 0.97
+  },
+  "parsippany-hs": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/13651/logo/15136/Parsippany_Troy-Hills_School_District_logo_template_300.png",
+   "issues": [],
+   "w": 1089,
+   "h": 1122,
+   "aspect": 0.97
+  },
   "passaic-acad-sci-nj": {
    "logo": "https://cmsv2-shared-assets.apptegy.net/Schools/Passaic-City-Public-Schools-6122/images/PPS2_Logo.png",
    "issues": [],
    "w": 793,
    "h": 973,
    "aspect": 0.82
+  },
+  "passaic-co-manch-nj": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
   },
   "passaic-co-tech-nj": {
    "logo": "https://cmsv2-assets.apptegy.net/uploads/24501/file/5983942/d9d81549-c9d2-4d01-8b91-d5fb64328ae4.png",
@@ -1804,6 +3282,13 @@
    "h": 973,
    "aspect": 0.82
   },
+  "passaic-valley-r-nj": {
+   "logo": "https://www.pvrhs.org/apple-touch-icon.png",
+   "issues": [],
+   "w": 155,
+   "h": 149,
+   "aspect": 1.04
+  },
   "patrick-villano": {
    "logo": "https://s3.amazonaws.com/ps-feeds-production/inline_images_1756064184488-Emerson+Logo+-+with+Sabers+%282%29.jpg",
    "issues": [],
@@ -1832,6 +3317,13 @@
    "h": 476,
    "aspect": 1.0
   },
+  "pemberton-townsh-nj": {
+   "logo": "https://resources.finalsite.net/images/v1723645752/pembertonk12njus/hyqjg7zfdwsje4mkfup9/DistrictSite.png",
+   "issues": [],
+   "w": 912,
+   "h": 460,
+   "aspect": 1.98
+  },
   "penns-grove-hs": {
    "logo": "https://cmsv2-assets.apptegy.net/uploads/12037/logo/13531/pennsgrovenj_logo_web.png",
    "issues": [],
@@ -1846,6 +3338,13 @@
    "h": 355,
    "aspect": 0.85
   },
+  "pennsauken-hs": {
+   "logo": "https://resources.finalsite.net/images/v1724770210/pennsaukennet/exf09id9qxst1tn5xxex/PennsaukenLogo.png",
+   "issues": [],
+   "w": 3888,
+   "h": 2587,
+   "aspect": 1.5
+  },
   "pequannock-towns-nj": {
    "logo": "https://cmsv2-assets.apptegy.net/uploads/33081/logo/36183/Pequannock_Logo.png",
    "issues": [],
@@ -1858,6 +3357,19 @@
    "issues": [],
    "w": 1157,
    "h": 1157,
+   "aspect": 1.0
+  },
+  "perth-amboy-hs": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
+  "perth-amboy-magnet": {
+   "logo": "https://resources.finalsite.net/images/v1754411277/mcvtsnet/jg5hbqo420fagb3mm6gm/MCMS_District_Logo-FullColor_1.png",
+   "issues": [],
+   "w": 300,
+   "h": 300,
    "aspect": 1.0
   },
   "phillipsburg-hs-nj": {
@@ -1874,6 +3386,40 @@
    "h": 836,
    "aspect": 0.77
   },
+  "pierrepont": {
+   "logo": "https://www.rutherfordschools.org/wp-content/uploads/2019/12/cropped-Apppresser2020-SplashScreenIconAndroidPlay-192x192.png",
+   "issues": [],
+   "w": 192,
+   "h": 192,
+   "aspect": 1.0,
+   "fill": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Ffill%2F3da4026eb64a307e.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd"
+  },
+  "pine-brook": {
+   "logo": "https://resources.finalsite.net/images/v1720635677/mersk12njus/svmsz5vroidbhl9illch/Manalapan-EnglishtownRSD_Logo.png",
+   "issues": [],
+   "w": 479,
+   "h": 425,
+   "aspect": 1.13
+  },
+  "pine-hill-ms-nj": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
+  "pinnacle-acad-hs": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
+  "piscataway-magnet": {
+   "logo": "https://resources.finalsite.net/images/v1754411277/mcvtsnet/jg5hbqo420fagb3mm6gm/MCMS_District_Logo-FullColor_1.png",
+   "issues": [],
+   "w": 300,
+   "h": 300,
+   "aspect": 1.0
+  },
   "piscataway-towns-nj": {
    "logo": "https://files.smartsites.parentsquare.com/5699/header_logo_img_ew8lwx.png",
    "issues": [],
@@ -1881,17 +3427,57 @@
    "h": 600,
    "aspect": 2.08
   },
+  "pitman-jr-sr-hs": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/31534/logo/34546/Pitman_Seal_Logo.png",
+   "issues": [],
+   "w": 437,
+   "h": 437,
+   "aspect": 1.0
+  },
   "pittsgrove-towns-nj": {
    "logo": null,
    "issues": [
     "missing"
    ]
   },
+  "plainfield-acad-nj": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
+  "plainfield-hs-nj": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
+  "pleasant-valley": {
+   "logo": "https://resources.finalsite.net/images/v1719256893/harrisontwpk12njus/sztugylioru81950m8tg/BlueTransparent.png",
+   "issues": [],
+   "w": 632,
+   "h": 704,
+   "aspect": 0.9
+  },
   "point-plea-point-nj": {
    "logo": null,
    "issues": [
     "missing"
    ]
+  },
+  "point-pleasant-b-nj": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/7248/file/339296/429cb6ae-8549-4a62-9ee7-ce29109b5e75.png",
+   "issues": [],
+   "w": 896,
+   "h": 537,
+   "aspect": 1.67
+  },
+  "pompton-lakes-hs": {
+   "logo": "https://cdn.schoolblocks.com/organizations/28c10b26-ebc1-458f-91e0-54d5eb890194/28c10b26-ebc1-458f-91e0-54d5eb890194_favicon_17093202696800346.png",
+   "issues": [],
+   "w": 2002,
+   "h": 1550,
+   "aspect": 1.29
   },
   "pond-road-ms": {
    "logo": "https://files.smartsites.parentsquare.com/7708/header_logo_img_l4gk58dl4nmq7jbnhnj.png",
@@ -1901,18 +3487,25 @@
    "aspect": 0.83
   },
   "princeton-hs-nj": {
-   "logo": "https://resources.finalsite.net/images/f_auto,q_auto,t_image_size_6/v1784820583/princetonk12org/ltkqrq4owath7jaxyhkk/pps_logo.png",
+   "logo": "https://resources.finalsite.net/images/v1784820583/princetonk12org/ltkqrq4owath7jaxyhkk/pps_logo.png",
    "issues": [],
-   "w": 2190,
-   "h": 1802,
-   "aspect": 1.22
+   "w": 2668,
+   "h": 2196,
+   "aspect": 1.21
   },
   "princeton-ms-nj": {
-   "logo": "https://resources.finalsite.net/images/f_auto,q_auto,t_image_size_6/v1784820583/princetonk12org/ltkqrq4owath7jaxyhkk/pps_logo.png",
+   "logo": "https://resources.finalsite.net/images/v1784820583/princetonk12org/ltkqrq4owath7jaxyhkk/pps_logo.png",
    "issues": [],
-   "w": 2190,
-   "h": 1802,
-   "aspect": 1.22
+   "w": 2668,
+   "h": 2196,
+   "aspect": 1.21
+  },
+  "prospect-park-ms": {
+   "logo": "https://www.prospectparknj.com/pics/school_logo_transparent.png",
+   "issues": [],
+   "w": 530,
+   "h": 567,
+   "aspect": 0.93
   },
   "quibbletown-ms": {
    "logo": "https://files.smartsites.parentsquare.com/5699/header_logo_img_ew8lwx.png",
@@ -1935,11 +3528,63 @@
    "h": 1073,
    "aspect": 1.11
   },
+  "ralph-steinhauer-es": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
+  "ramapo-hs-nj": {
+   "logo": "https://resources.finalsite.net/images/v1783346115/rihorg/lir0e4jxiaxlcg9ugffg/FinalFinalLogo.png",
+   "issues": [],
+   "w": 1586,
+   "h": 1561,
+   "aspect": 1.02
+  },
+  "ramapo-ridge": {
+   "logo": "https://resources.finalsite.net/images/v1686654588/mahwahk12njus/l60grlzpl7j0x5vzn22c/logorTransparent.png",
+   "issues": [],
+   "w": 700,
+   "h": 358,
+   "aspect": 1.96
+  },
   "rancocas-valley-nj": {
    "logo": null,
    "issues": [
     "missing"
    ]
+  },
+  "randolph-hs-nj": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
+  "randolph-ms-nj": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
+  "raymond-kershaw": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
+  "raymond-lesniak-nj": {
+   "logo": "https://resources.finalsite.net/images/v1715031633/ucvtsorg/lmds17ur5sgjiqmwfhaw/UCVTSDistrictLogo1000px.png",
+   "issues": [],
+   "w": 973,
+   "h": 979,
+   "aspect": 0.99
+  },
+  "reading-fleming-is": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/27053/logo/29866/Flemington-Raritan_Regional_School_District__NJ_logo_template_300.png",
+   "issues": [],
+   "w": 1170,
+   "h": 1143,
+   "aspect": 1.02
   },
   "readington-ms": {
    "logo": "https://resources.finalsite.net/images/v1745847213/readingtonk12njus/zfnpddek9m7by1naedmr/DistrictLogo.jpg",
@@ -1947,6 +3592,13 @@
    "w": 660,
    "h": 695,
    "aspect": 0.95
+  },
+  "red-bank-ms-nj": {
+   "logo": "https://resources.finalsite.net/images/v1683041289/rbbk12njus/flxkjdoukhyehbofl61v/logo.png",
+   "issues": [],
+   "w": 157,
+   "h": 158,
+   "aspect": 0.99
   },
   "reg-achievement-nj": {
    "logo": "https://resources.finalsite.net/images/v1686928624/moescorg/waeadudvrhprxjuuls1t/MOESClogo1.png",
@@ -1963,11 +3615,18 @@
    "aspect": 1.0
   },
   "richard-butler": {
-   "logo": "https://resources.finalsite.net/images/f_auto,q_auto,t_image_size_6/v1752243828/butlerboeorg/fzefviktdktb0oaxovp1/ButlerBulldogsLogo.png",
+   "logo": "https://resources.finalsite.net/images/v1752243828/butlerboeorg/fzefviktdktb0oaxovp1/ButlerBulldogsLogo.png",
    "issues": [],
-   "w": 1838,
-   "h": 1734,
+   "w": 2821,
+   "h": 2660,
    "aspect": 1.06
+  },
+  "richard-teitelma-nj": {
+   "logo": "https://www.lcmrschooldistrict.com/images/logotop.png",
+   "issues": [],
+   "w": 169,
+   "h": 123,
+   "aspect": 1.37
   },
   "ridge-hs": {
    "logo": "https://cmsv2-assets.apptegy.net/uploads/26198/logo/29011/0.png",
@@ -1975,6 +3634,20 @@
    "w": 1228,
    "h": 1228,
    "aspect": 1.0
+  },
+  "ridgedale-ms": {
+   "logo": "https://cdnsm5-ss19.sharpschool.com/UserFiles/Servers/Server_213129/Image/district/Florham_Park_Sch_Dist_logo.png",
+   "issues": [],
+   "w": 198,
+   "h": 198,
+   "aspect": 1.0
+  },
+  "ridgefield-mem-hs": {
+   "logo": "https://www.ridgefieldschools.com/pics/school_logo.png",
+   "issues": [],
+   "w": 302,
+   "h": 230,
+   "aspect": 1.31
   },
   "ridgefield-park-nj": {
    "logo": "https://cmsv2-assets.apptegy.net/uploads/28015/logo/30828/District_Logo_new.png",
@@ -1990,6 +3663,20 @@
    "h": 998,
    "aspect": 0.87
   },
+  "riverside-hs-nj": {
+   "logo": "https://files.smartsites.parentsquare.com/10346/_variants/contain-1440w/footer_logo_img_hms306rc354j5pjbikc.png",
+   "issues": [],
+   "w": 151,
+   "h": 148,
+   "aspect": 1.02
+  },
+  "riverside-ms-nj": {
+   "logo": "https://files.smartsites.parentsquare.com/10346/_variants/contain-1440w/footer_logo_img_hms306rc354j5pjbikc.png",
+   "issues": [],
+   "w": 151,
+   "h": 148,
+   "aspect": 1.02
+  },
   "robbinsville-hs-nj": {
    "logo": "https://files.smartsites.parentsquare.com/7708/header_logo_img_l4gk58dl4nmq7jbnhnj.png",
    "issues": [],
@@ -2004,6 +3691,12 @@
    "h": 870,
    "aspect": 1.32
   },
+  "robert-lazar-ms": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
   "roosevelt-is": {
    "logo": "https://cmsv2-assets.apptegy.net/uploads/10235/logo/11648/District_Logo.Transparent_1.png",
    "issues": [],
@@ -2017,6 +3710,13 @@
    "w": 1603,
    "h": 1603,
    "aspect": 1.0
+  },
+  "rosa-intl-ms": {
+   "logo": "https://resources.finalsite.net/images/v1755527281/cherryhillk12njus/hor5xqgd5q8hsdnizm2w/CHPSsquarelogolargerborder2.png",
+   "issues": [],
+   "w": 936,
+   "h": 779,
+   "aspect": 1.2
   },
   "roselle-park-hs": {
    "logo": null,
@@ -2037,12 +3737,49 @@
    "h": 308,
    "aspect": 0.81
   },
+  "roy-w-brown-ms": {
+   "logo": "https://resources.finalsite.net/images/f_auto,q_auto/v1671536521/bergenfieldorg/z77pmxsw7npjypye8aid/bergenfield-logo-favicon.png",
+   "issues": [],
+   "w": 390,
+   "h": 430,
+   "aspect": 0.91
+  },
   "russell-brackman-ms": {
    "logo": "https://cmsv2-assets.apptegy.net/uploads/26847/logo/29660/Barnegat_Schools_NJ_Logo.png",
    "issues": [],
    "w": 1147,
    "h": 870,
    "aspect": 1.32
+  },
+  "rutherford-hs-nj": {
+   "logo": "https://www.rutherfordschools.org/wp-content/uploads/2019/12/cropped-Apppresser2020-SplashScreenIconAndroidPlay-192x192.png",
+   "issues": [],
+   "w": 192,
+   "h": 192,
+   "aspect": 1.0,
+   "fill": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Ffill%2F3da4026eb64a307e.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd"
+  },
+  "s-brunswick-hs-nj": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/32252/logo/35248/sbsd_logo.png",
+   "issues": [],
+   "w": 1163,
+   "h": 1167,
+   "aspect": 1.0,
+   "fill": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Ffill%2F2e2aef805a49a278.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd"
+  },
+  "s-plainfield-hs": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/10992/logo/12529/SP-Logo-NEW.png",
+   "issues": [],
+   "w": 594,
+   "h": 497,
+   "aspect": 1.2
+  },
+  "s-plainfield-ms": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/10992/logo/12529/SP-Logo-NEW.png",
+   "issues": [],
+   "w": 594,
+   "h": 497,
+   "aspect": 1.2
   },
   "saddle-brook-mhs": {
    "logo": "https://resources.finalsite.net/images/v1716915721/saddlebrookschoolsorg/nm9dwmm3lq7k5n5nhgof/SBLogoSept2015.png",
@@ -2051,11 +3788,30 @@
    "h": 837,
    "aspect": 1.0
   },
-  "samuel-yellin-es": {
+  "salem-hs-nj": {
    "logo": null,
    "issues": [
     "missing"
    ]
+  },
+  "salem-ms-nj": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
+  "samuel-shull-ms": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
+  "samuel-yellin-es": {
+   "logo": "https://www.stratford.k12.nj.us/pics/header_logo.png",
+   "issues": [],
+   "w": 154,
+   "h": 154,
+   "aspect": 1.0
   },
   "sandman-cons": {
    "logo": null,
@@ -2076,7 +3832,7 @@
    ]
   },
   "school-6-ms": {
-   "logo": "https://files.smartsites.parentsquare.com/10252/_variants/contain-1440w/footer_logo_img_04a9276p2ikn4cdlcel.png",
+   "logo": "https://files.smartsites.parentsquare.com/10252/footer_logo_img_04a9276p2ikn4cdlcel.png",
    "issues": [],
    "w": 154,
    "h": 154,
@@ -2095,6 +3851,40 @@
    "h": 998,
    "aspect": 1.0
   },
+  "secaucus-hs": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/34252/logo/37321/Secaucus_Logo%282%29.png",
+   "issues": [],
+   "w": 691,
+   "h": 816,
+   "aspect": 0.85
+  },
+  "secaucus-ms": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/34252/logo/37321/Secaucus_Logo%282%29.png",
+   "issues": [],
+   "w": 691,
+   "h": 816,
+   "aspect": 0.85
+  },
+  "seneca-hs-nj": {
+   "logo": "https://resources.finalsite.net/images/v1728396542/lrhsdorg/n86waikjolnqcw7cuyyh/District_logo.png",
+   "issues": [],
+   "w": 1116,
+   "h": 943,
+   "aspect": 1.18
+  },
+  "sgt-dominick-pil-nj": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
+  "shawnee-hs-nj": {
+   "logo": "https://resources.finalsite.net/images/v1728396542/lrhsdorg/n86waikjolnqcw7cuyyh/District_logo.png",
+   "issues": [],
+   "w": 1116,
+   "h": 943,
+   "aspect": 1.18
+  },
   "shore-reg-hs": {
    "logo": "https://www.shoreregional.org/pics/footer_logo.png",
    "issues": [],
@@ -2102,12 +3892,40 @@
    "h": 202,
    "aspect": 1.14
   },
+  "simon-youth-acad": {
+   "logo": "https://resources.finalsite.net/images/v1715031633/ucvtsorg/lmds17ur5sgjiqmwfhaw/UCVTSDistrictLogo1000px.png",
+   "issues": [],
+   "w": 973,
+   "h": 979,
+   "aspect": 0.99
+  },
+  "slocum-skewes": {
+   "logo": "https://www.ridgefieldschools.com/pics/school_logo.png",
+   "issues": [],
+   "w": 302,
+   "h": 230,
+   "aspect": 1.31
+  },
   "smalley-es": {
-   "logo": "https://files.smartsites.parentsquare.com/9630/_variants/contain-2048w/Welcome%20Logo_1751993091.png",
+   "logo": "https://files.smartsites.parentsquare.com/9630/Welcome%20Logo_1751993091.png",
    "issues": [],
    "w": 960,
    "h": 960,
    "aspect": 1.0
+  },
+  "somerset-co-voc-nj": {
+   "logo": "https://resources.finalsite.net/images/v1718300110/scvthsorg/kqlyckoazsbbkk3itn57/SCVTS_Logo_Transparent.png",
+   "issues": [],
+   "w": 1691,
+   "h": 1683,
+   "aspect": 1.0
+  },
+  "somerset-school": {
+   "logo": "https://resources.finalsite.net/images/v1705590014/nplainfieldorg/opj7akgfv58b5nn8y94y/DistrictHSMS.png",
+   "issues": [],
+   "w": 4796,
+   "h": 5391,
+   "aspect": 0.89
   },
   "somerset-seconda-nj": {
    "logo": null,
@@ -2128,6 +3946,13 @@
    "w": 805,
    "h": 887,
    "aspect": 0.91
+  },
+  "south-amboy-mhs": {
+   "logo": "https://resources.finalsite.net/images/v1717252393/sapublicschoolscom/w2mqx1vtbdk2xq97giea/sapublicschools-logo.png",
+   "issues": [],
+   "w": 1201,
+   "h": 989,
+   "aspect": 1.21
   },
   "south-orange-ms": {
    "logo": "https://resources.finalsite.net/images/v1737014506/somsdk12njus/pbsuwoucpiiygrqkoufb/SOMSD-ColumbiaHighSchool-PrimarySeal.png",
@@ -2150,6 +3975,13 @@
    "h": 165,
    "aspect": 1.0
   },
+  "southampton-town-nj": {
+   "logo": "https://resources.finalsite.net/images/v1750329192/southamptonk12njus/w98fgdmss9ndkcsetxdr/SouthamptonTownshipSchoolDistrictPrimaryLogoImage.png",
+   "issues": [],
+   "w": 190,
+   "h": 289,
+   "aspect": 0.66
+  },
   "sparta-hs-nj": {
    "logo": "https://cmsv2-assets.apptegy.net/uploads/24176/watermark/26989/Sparta_Township_Public_School_District_NJ_logo.png",
    "issues": [],
@@ -2164,6 +3996,32 @@
    "h": 970,
    "aspect": 0.81
   },
+  "spotswood-hs": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
+  "spotswood-mem-ms": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
+  "stafford-is": {
+   "logo": "https://resources.finalsite.net/images/v1750705139/staffordschoolsorg/gtkzejjgekupdtpy2ryj/StaffordLogoFinalHighRes.png",
+   "issues": [],
+   "w": 2391,
+   "h": 2204,
+   "aspect": 1.08
+  },
+  "stewartsville-ms": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/17211/logo/18561/logo_template_300.png",
+   "issues": [],
+   "w": 1106,
+   "h": 1106,
+   "aspect": 1.0
+  },
   "stonebridge-ms": {
    "logo": "https://cmsv2-assets.apptegy.net/uploads/25534/logo/28347/District.SBMS.NESLOGO.png",
    "issues": [],
@@ -2171,12 +4029,26 @@
    "h": 273,
    "aspect": 1.0
   },
+  "summit-hs-nj": {
+   "logo": "https://www.summit.k12.nj.us/uploaded/DISTRICT_FILES/Images/summit_flame.png",
+   "issues": [],
+   "w": 145,
+   "h": 185,
+   "aspect": 0.78
+  },
   "sussex-co-tech": {
    "logo": "https://www.sussextech.org/pics/school_logo.png",
    "issues": [],
    "w": 268,
    "h": 197,
    "aspect": 1.36
+  },
+  "sussex-co-techno-nj": {
+   "logo": "https://www.sussexcharter.org/wp-content/uploads/2023/01/cropped-SCST_favicon-180x180.png",
+   "issues": [],
+   "w": 180,
+   "h": 108,
+   "aspect": 1.67
   },
   "t-harrington-ms": {
    "logo": null,
@@ -2197,6 +4069,31 @@
     "missing"
    ]
   },
+  "tenafly-hs": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
+  "tenafly-ms": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
+  "tenakill-ms": {
+   "logo": "https://wsos-cdn.s3.us-west-2.amazonaws.com/uploads/sites/269/header-logo.png",
+   "issues": [],
+   "w": 266,
+   "h": 267,
+   "aspect": 1.0
+  },
+  "terence-reilly-no-7": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
   "terrill-ms": {
    "logo": "https://resources.finalsite.net/images/v1688998951/spfk12org/tq0fo8d9tsihrk4eeajf/SPFPS_Crest.png",
    "issues": [],
@@ -2211,6 +4108,19 @@
    "h": 600,
    "aspect": 2.08
   },
+  "thomas-e-bowe-ms": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/26867/logo/29680/Glassboro_Public_Schools_NJ_Logo.png",
+   "issues": [],
+   "w": 783,
+   "h": 1162,
+   "aspect": 0.67
+  },
+  "thomas-edison-ca-nj": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
   "thomas-edison-is": {
    "logo": "https://cmsv2-assets.apptegy.net/uploads/10235/logo/11648/District_Logo.Transparent_1.png",
    "issues": [],
@@ -2218,12 +4128,26 @@
    "h": 758,
    "aspect": 1.0
   },
+  "thomas-grover-ms": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/33969/logo/36946/logo_WWP_web.png",
+   "issues": [],
+   "w": 1147,
+   "h": 1024,
+   "aspect": 1.12
+  },
   "thomas-je-edison-nj": {
    "logo": "https://cmsv2-assets.apptegy.net/uploads/20425/logo/23239/Edisons_Township_Public_School_logo_template_300.png",
    "issues": [],
    "w": 1166,
    "h": 1162,
    "aspect": 1.0
+  },
+  "thomas-je-rockaw-nj": {
+   "logo": "https://resources.finalsite.net/images/v1721135798/rockboroorg/djd1g0y4wihlbm1pohe9/RockawayLogo2.png",
+   "issues": [],
+   "w": 180,
+   "h": 179,
+   "aspect": 1.01
   },
   "thomas-je-teanec-nj": {
    "logo": "https://www.teaneckschools.org/sysimages/LogoHeader3.png",
@@ -2246,12 +4170,31 @@
    "h": 1729,
    "aspect": 1.0
   },
+  "thomas-jefferson-nj": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
+  "thomas-wallace-j-nj": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
   "timberlane-ms": {
    "logo": "https://cmsv2-assets.apptegy.net/uploads/3990/file/603031/6516c8c8-bd37-4bfa-b380-fb95228061a4.png",
    "issues": [],
    "w": 391,
    "h": 343,
    "aspect": 1.14
+  },
+  "tinton-falls-ms": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/9317/logo/10826/newTintonFallsLogo.png",
+   "issues": [],
+   "w": 1047,
+   "h": 1089,
+   "aspect": 0.96
   },
   "toms-rive-beachw-nj": {
    "logo": "https://www.trschools.com/Content/imgs/trschools_compass_LARGE.png",
@@ -2309,6 +4252,41 @@
    "h": 1729,
    "aspect": 1.0
   },
+  "union-avenue-ms": {
+   "logo": "https://irvington.k12.nj.us/wp-content/uploads/2024/10/IPS-Logo-DARK-Footer.png",
+   "issues": [
+    "unreadable"
+   ]
+  },
+  "union-co-career-nj": {
+   "logo": "https://resources.finalsite.net/images/v1715031633/ucvtsorg/lmds17ur5sgjiqmwfhaw/UCVTSDistrictLogo1000px.png",
+   "issues": [],
+   "w": 973,
+   "h": 979,
+   "aspect": 0.99
+  },
+  "union-co-magnet-hs": {
+   "logo": "https://resources.finalsite.net/images/v1715031633/ucvtsorg/lmds17ur5sgjiqmwfhaw/UCVTSDistrictLogo1000px.png",
+   "issues": [],
+   "w": 973,
+   "h": 979,
+   "aspect": 0.99
+  },
+  "union-co-tech": {
+   "logo": "https://resources.finalsite.net/images/v1715031633/ucvtsorg/lmds17ur5sgjiqmwfhaw/UCVTSDistrictLogo1000px.png",
+   "issues": [],
+   "w": 973,
+   "h": 979,
+   "aspect": 0.99
+  },
+  "union-school": {
+   "logo": "https://www.rutherfordschools.org/wp-content/uploads/2019/12/cropped-Apppresser2020-SplashScreenIconAndroidPlay-192x192.png",
+   "issues": [],
+   "w": 192,
+   "h": 192,
+   "aspect": 1.0,
+   "fill": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Ffill%2F3da4026eb64a307e.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd"
+  },
   "union-township-m-nj": {
    "logo": "https://www.uniontwpschool.org/pics/school_logo.png",
    "issues": [],
@@ -2316,11 +4294,30 @@
    "h": 178,
    "aspect": 1.38
   },
+  "university-acad-nj": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
   "university-hs-nj": {
    "logo": null,
    "issues": [
     "missing"
    ]
+  },
+  "university-ms-nj": {
+   "logo": "https://irvington.k12.nj.us/wp-content/uploads/2024/10/IPS-Logo-DARK-Footer.png",
+   "issues": [
+    "unreadable"
+   ]
+  },
+  "upper-school": {
+   "logo": "https://www.englewoodcliffs.org/pics/header_logo.png",
+   "issues": [],
+   "w": 228,
+   "h": 114,
+   "aspect": 2.0
   },
   "upper-township-ms": {
    "logo": "https://resources.finalsite.net/images/v1715926900/upperschoolsorg/exj5sx7hj0ekyyehdxql/PrimaryLogo.png",
@@ -2343,6 +4340,19 @@
    "h": 419,
    "aspect": 1.0
   },
+  "valleyview-ms": {
+   "logo": "https://cdnsm5-ss16.sharpschool.com/UserFiles/Servers/Server_81878/Image/District/Logos/Denville-Logos_Master-File600x600.jpg",
+   "issues": [],
+   "w": 563,
+   "h": 538,
+   "aspect": 1.05
+  },
+  "ventnor-ms": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
   "verona-hs": {
    "logo": "https://cmsv2-assets.apptegy.net/uploads/28717/logo/31530/Verona_Logo.png",
    "issues": [],
@@ -2357,12 +4367,31 @@
    "h": 2869,
    "aspect": 0.93
   },
-  "voorhees-hs": {
-   "logo": "https://www.nhvweb.net/wp-content/uploads/2026/03/cropped-NHV-Logo_Boxed_Square_Large-270x270.png",
+  "veterans-vinela-nj": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
+  "vineland-shs": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
+  "von-e-mauger-ms": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/33878/logo/36908/Middlesex_School_District_NJ_logo%282%29.png",
    "issues": [],
-   "w": 256,
-   "h": 142,
-   "aspect": 1.8
+   "w": 482,
+   "h": 482,
+   "aspect": 1.0
+  },
+  "voorhees-hs": {
+   "logo": "https://www.nhvweb.net/wp-content/uploads/2026/03/cropped-NHV-Logo_Boxed_Square_Large.png",
+   "issues": [],
+   "w": 488,
+   "h": 270,
+   "aspect": 1.81
   },
   "voorhees-ms": {
    "logo": null,
@@ -2384,12 +4413,51 @@
    "h": 1279,
    "aspect": 1.04
   },
+  "w-windsor-plains-nj": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/33969/logo/36946/logo_WWP_web.png",
+   "issues": [],
+   "w": 1147,
+   "h": 1024,
+   "aspect": 1.12
+  },
+  "w-windsor-west-w-nj": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/33969/logo/36946/logo_WWP_web.png",
+   "issues": [],
+   "w": 1147,
+   "h": 1024,
+   "aspect": 1.12
+  },
+  "waldwick-hs": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
+  "waldwick-ms": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
   "wallington-jr-shs": {
    "logo": "https://cmsv2-assets.apptegy.net/uploads/24290/logo/27103/logo_wallington-web.png",
    "issues": [],
    "w": 1169,
    "h": 629,
    "aspect": 1.86
+  },
+  "wallkill-valley-nj": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
+  "walter-bergen-ms": {
+   "logo": "https://www.bpsnj.org/pics/school_logo.png",
+   "issues": [],
+   "w": 310,
+   "h": 311,
+   "aspect": 1.0
   },
   "walter-hill": {
    "logo": "https://resources.finalsite.net/images/v1687938608/swedesborowoolwichcom/sprulytjhgeywqpkbawv/Comets_NoBkg.png",
@@ -2398,12 +4466,33 @@
    "h": 293,
    "aspect": 1.14
   },
+  "walter-krumbiege-nj": {
+   "logo": "https://files.smartsites.parentsquare.com/13519/_variants/contain-1440w/header_logo_img_udalenlfk5poapodnop.png",
+   "issues": [],
+   "w": 1104,
+   "h": 1094,
+   "aspect": 1.01
+  },
   "warren-co-voc-tech": {
    "logo": "https://wctech.org/wp-content/uploads/2026/06/wclogo2021.png",
    "issues": [],
    "w": 224,
    "h": 220,
    "aspect": 1.02
+  },
+  "warren-hills-reg-hs": {
+   "logo": "https://resources.finalsite.net/images/v1695740568/warrenhillsorg/i9fbyxouohwjpu5go0o0/VarsityLogo2016transparentbackground1200_713.png",
+   "issues": [],
+   "w": 719,
+   "h": 697,
+   "aspect": 1.03
+  },
+  "warren-hills-reg-ms": {
+   "logo": "https://resources.finalsite.net/images/v1695740568/warrenhillsorg/i9fbyxouohwjpu5go0o0/VarsityLogo2016transparentbackground1200_713.png",
+   "issues": [],
+   "w": 719,
+   "h": 697,
+   "aspect": 1.03
   },
   "washington-ms-nj": {
    "logo": "https://cdnsm5-ss18.sharpschool.com/UserFiles/Servers/Server_83643/Image/Home/HPS-Logo.png",
@@ -2412,12 +4501,32 @@
    "h": 185,
    "aspect": 1.02
   },
+  "washington-nj": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/18140/logo/19158/Millburn_Township_Public_Schools_NJ_Logo.png",
+   "issues": [],
+   "w": 1141,
+   "h": 938,
+   "aspect": 1.22
+  },
+  "washington-park": {
+   "logo": "https://www.totowa.k12.nj.us/cmsAdmin/uploads/totowatitans-logo.jpg",
+   "issues": [],
+   "w": 605,
+   "h": 651,
+   "aspect": 0.93
+  },
   "washington-towns-nj": {
    "logo": "https://resources.finalsite.net/images/v1728551018/wtpsorg/aqxugovwfni93ww0lsk0/WashingtonTownshipSchoolDistrict.png",
    "issues": [],
    "w": 210,
    "h": 210,
    "aspect": 1.0
+  },
+  "watchung-hills-r-nj": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
   },
   "weehawken-hs": {
    "logo": "https://www.weehawkenschools.net/apple-touch-icon.png",
@@ -2432,6 +4541,27 @@
     "missing"
    ]
   },
+  "west-brook-ms": {
+   "logo": "https://ecs-cluster-bucket-wsos-prod-two.s3.us-west-2.amazonaws.com/uploads/sites/121/logo-Paramus-980x980.png",
+   "issues": [],
+   "w": 980,
+   "h": 980,
+   "aspect": 1.0
+  },
+  "west-deptford-hs": {
+   "logo": "https://cdnsm5-ss9.sharpschool.com/UserFiles/Servers/Server_3459/Image/District%20Logo/WD%20logo%20Fixed%20Margin.png",
+   "issues": [],
+   "w": 800,
+   "h": 826,
+   "aspect": 0.97
+  },
+  "west-deptford-ms": {
+   "logo": "https://cdnsm5-ss9.sharpschool.com/UserFiles/Servers/Server_3459/Image/District%20Logo/WD%20logo%20Fixed%20Margin.png",
+   "issues": [],
+   "w": 800,
+   "h": 826,
+   "aspect": 0.97
+  },
   "west-essex-hs": {
    "logo": "https://resources.finalsite.net/images/v1755716922/westexorg/giumvqjtrh808vsx9gjq/WECircleLogoWhiteCircleZoomed.png",
    "issues": [],
@@ -2445,6 +4575,12 @@
    "w": 507,
    "h": 508,
    "aspect": 1.0
+  },
+  "west-new-york-ms": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
   },
   "west-orange-hs": {
    "logo": "https://resources.finalsite.net/images/v1764717792/woboeorg/fkwcqr2cyfgt0iz79hpo/WestOrangePublicSchoolLogo.png",
@@ -2466,7 +4602,33 @@
    "h": 758,
    "aspect": 1.0
   },
+  "westwood-reg-hs": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/3138/logo/6164/westwood.png",
+   "issues": [],
+   "w": 1041,
+   "h": 908,
+   "aspect": 1.15
+  },
+  "westwood-reg-ms": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/3138/logo/6164/westwood.png",
+   "issues": [],
+   "w": 1041,
+   "h": 908,
+   "aspect": 1.15
+  },
   "whippany-park-hs": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
+  "wildwood-hs": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
+  "wildwood-ms-nj": {
    "logo": null,
    "issues": [
     "missing"
@@ -2480,7 +4642,7 @@
    "aspect": 1.0
   },
   "william-davies-ms": {
-   "logo": "https://files.smartsites.parentsquare.com/9936/_variants/contain-1440w/header_logo_img_df6fsgr2m28l2llickm.png",
+   "logo": "https://files.smartsites.parentsquare.com/9936/header_logo_img_df6fsgr2m28l2llickm.png",
    "issues": [],
    "w": 187,
    "h": 189,
@@ -2493,12 +4655,43 @@
    "h": 265,
    "aspect": 1.0
   },
+  "william-halloran-nj": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
+  "william-mcginnis-ms": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
+  "william-r-satz": {
+   "logo": "https://files.smartsites.parentsquare.com/8660/header_logo_img_g7ba72qe62qh2cgodff.png",
+   "issues": [],
+   "w": 488,
+   "h": 480,
+   "aspect": 1.02
+  },
   "william-rohrer-ms": {
    "logo": "https://resources.finalsite.net/images/v1698772504/haddontwpschoolscom/mcnomvqowuxahcdbxjfo/HTSDCrestHighRes.png",
    "issues": [],
    "w": 2294,
    "h": 3152,
    "aspect": 0.73
+  },
+  "williamstown-hs-nj": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
+  "williamstown-ms": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
   },
   "winslow-t-sickle-nj": {
    "logo": "https://www.winslow-schools.com/pics/header_logo.png",
@@ -2528,6 +4721,27 @@
    "h": 200,
    "aspect": 1.0
   },
+  "wood-ridge-is": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/22814/logo/25627/Wood_Ridge_School_District_logo.png",
+   "issues": [],
+   "w": 1042,
+   "h": 1146,
+   "aspect": 0.91
+  },
+  "wood-ridge-jr-sr-hs": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/22814/logo/25627/Wood_Ridge_School_District_logo.png",
+   "issues": [],
+   "w": 1042,
+   "h": 1146,
+   "aspect": 0.91
+  },
+  "woodbridge-acad-nj": {
+   "logo": "https://resources.finalsite.net/images/v1754411277/mcvtsnet/jg5hbqo420fagb3mm6gm/MCMS_District_Logo-FullColor_1.png",
+   "issues": [],
+   "w": 300,
+   "h": 300,
+   "aspect": 1.0
+  },
   "woodbridge-hs-nj": {
    "logo": "https://cmsv2-assets.apptegy.net/uploads/5059/logo/3418/woodbridge_logo.png",
    "issues": [],
@@ -2542,6 +4756,13 @@
    "h": 1002,
    "aspect": 1.0
   },
+  "woodbury-jr-sr-hs": {
+   "logo": "https://www.woodburysch.com/pics/footer_logo.png",
+   "issues": [],
+   "w": 185,
+   "h": 159,
+   "aspect": 1.16
+  },
   "woodglen-school": {
    "logo": "https://cmsv2-assets.apptegy.net/uploads/33852/file/6165272/403a9b1a-d994-42d8-b6ab-ff3c721aa3af.png",
    "issues": [],
@@ -2549,12 +4770,38 @@
    "h": 857,
    "aspect": 1.0
   },
+  "woodland-ms-nj": {
+   "logo": "https://www.barringtonschools.net/pics/header_logo.png",
+   "issues": [],
+   "w": 437,
+   "h": 342,
+   "aspect": 1.28
+  },
+  "woodrow-w-clifto-nj": {
+   "logo": "https://files.smartsites.parentsquare.com/11141/header_logo_img_gp33obc510c99mhmmip.png",
+   "issues": [],
+   "w": 230,
+   "h": 302,
+   "aspect": 0.76
+  },
   "woodrow-w-edison-nj": {
    "logo": "https://cmsv2-assets.apptegy.net/uploads/20425/logo/23239/Edisons_Township_Public_School_logo_template_300.png",
    "issues": [],
    "w": 1166,
    "h": 1162,
    "aspect": 1.0
+  },
+  "woodstown-hs": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
+  },
+  "woodstown-ms": {
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
   },
   "work-readiness-acad": {
    "logo": "https://resources.finalsite.net/images/f_auto,q_auto/v1679943261/ucescorg/kodbgegrpuagzwermcr0/ucesc-logo.png",
