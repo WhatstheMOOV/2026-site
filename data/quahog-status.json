@@ -1,6 +1,6 @@
 {
  "school": "quahog",
- "snapshotAt": "2026-11-29 22:14 UTC",
+ "snapshotAt": "2026-11-29 22:51 UTC",
  "records": [
   {
    "slug": "a-prince-tech-hs",
@@ -516,6 +516,13 @@
   {
    "slug": "east-haven-hs",
    "name": "East Haven High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "eastern-ms-ct",
+   "name": "Eastern Middle School",
    "conferenceCard": true,
    "hasTapUrl": true,
    "printedAt": null
@@ -1874,6 +1881,13 @@
   {
    "slug": "westbrook-ms-ct",
    "name": "Westbrook Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "western-ms-ct",
+   "name": "Western Middle School",
    "conferenceCard": true,
    "hasTapUrl": true,
    "printedAt": null
