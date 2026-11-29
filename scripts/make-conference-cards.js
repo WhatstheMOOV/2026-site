@@ -28,18 +28,17 @@ const ROOT = path.join(__dirname, '..');
 const argv = process.argv.slice(2);
 const val = (f, d) => { const i = argv.indexOf('--' + f); return i >= 0 ? argv[i + 1] : d; };
 
-const SKILL = val('skill', process.env.ID_CARD_SKILL
-  || '/Users/kevincamson/Library/Application Support/Claude/local-agent-mode-sessions'
-   + '/325c8238-2f55-4131-9325-dc0c6577671d/c798475f-713c-41e6-bea0-abffac766cbf'
-   + '/rpm/plugin_016q2nd5MKbZGnaWEmwZZfMV');
-// The skill's own docs give a path that omits skills/id-card-generator/, so
-// look in both places rather than trusting either.
-const GEN = [
-  path.join(SKILL, 'skills', 'id-card-generator', 'scripts', 'generate_id_card.py'),
-  path.join(SKILL, 'scripts', 'generate_id_card.py'),
-].find((p2) => fs.existsSync(p2));
-if (!GEN) {
-  console.error('cannot find generate_id_card.py under ' + SKILL);
+/**
+ * The renderer is vendored into scripts/card/ rather than called out to the
+ * id-card-generator plugin. These cards are a MOOV deliverable and needed
+ * changes the plugin does not expose — the card's base colour, how the school
+ * title is placed, and the number under the barcode are all hard-coded in it.
+ * A vendored copy keeps those changes in version control and safe from a
+ * plugin re-sync.
+ */
+const GEN = path.join(__dirname, 'card', 'render_card.py');
+if (!fs.existsSync(GEN)) {
+  console.error('missing renderer: ' + GEN);
   process.exit(1);
 }
 
@@ -75,7 +74,7 @@ function cardJson(rec) {
     yearLeft: YEAR_L,
     yearRight: YEAR_R,
     barcodeValue: (rec.nces || rec.slug).toString().slice(-10).toUpperCase(),
-    footerText: 'Earn rewards at student.joinmoov.com',
+    footerText: 'TAP THIS ID TO YOUR PHONE',
     width: WIDTH,
     showColors: Boolean(rec.colors),
     showLogo: Boolean(logo),
