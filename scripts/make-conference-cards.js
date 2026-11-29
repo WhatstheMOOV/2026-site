@@ -68,10 +68,25 @@ try { promoted = require('../data/schools-district.json').schools || {}; } catch
 const enrichedByNces = {};
 for (const [k, v] of Object.entries(enriched)) if (v && v.nces) enrichedByNces[v.nces] = k;
 
+const nationalCache = {};
+function nationalFor(st) {
+  if (!nationalCache[st]) {
+    nationalCache[st] = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'national', `${st}.json`), 'utf8')).schools;
+  }
+  return nationalCache[st];
+}
+
 /** Same precedence as lib/schools.js: hand-made, then district, then Tier 0. */
 function recordFor(slug) {
   if (enriched[slug]) return { ...enriched[slug], slug, tier: 1 };
-  const nces = (promoted[slug] && promoted[slug].nces) || null;
+  // The NCES id can come from the district-promoted record or, for a school
+  // that was never promoted, from the state's national manifest -- otherwise
+  // a hand-made school outside a promoted district printed as a plain card.
+  let nces = (promoted[slug] && promoted[slug].nces) || null;
+  if (!nces && STATE) {
+    const s = nationalFor(STATE).find((x) => x.slug === slug);
+    nces = s ? s.nces : null;
+  }
   if (nces && enrichedByNces[nces]) {
     // Keep the short slug: it is the one that fits the chip and the QR.
     return { ...enriched[enrichedByNces[nces]], slug, tier: 1 };
