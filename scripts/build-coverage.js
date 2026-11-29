@@ -88,6 +88,17 @@ for (const f of fs.readdirSync(NAT).filter((x) => /^[A-Z]{2}\.json$/.test(x))) {
     row.credits = (d.spend && d.spend.credits) || 0;
     row.resolvedAt = d.resolvedAt || null;
     row.status = 'resolved';
+    // Follow-up work on districts the first pass could not confirm.
+    const fFile = path.join(DIS, `${st}-followup.json`);
+    if (fs.existsSync(fFile)) {
+      for (const x of JSON.parse(fs.readFileSync(fFile, 'utf8'))) {
+        if (x.outcome !== 'confirmed' && x.outcome !== 'wrong-before') continue;
+        row.accepted++;
+        const prev = (d.districts.find((y) => y.leaid === x.leaid) || {}).confidence;
+        if (prev === 'low') row.review--; else if (prev === 'blocked') row.blocked--;
+        else if (prev === 'unresolved') row.unresolved--;
+      }
+    }
   }
   row.estCreditsToDo = row.status === 'resolved'
     ? 0 : Math.round(row.districts * CREDITS_PER_DISTRICT);
@@ -114,6 +125,8 @@ const SPEND_LOG = [
   { what: 'endpoint probe', credits: 1 },
   { what: 'Connecticut, first pass', credits: 1168 },
   { what: 'Connecticut, re-runs after rule changes', credits: 13 },
+  { what: 'Florida, five campaign districts', credits: 51 },
+  { what: 'Connecticut follow-up agent, 50 hard districts', credits: 380 },
 ];
 totals.creditsSpent = SPEND_LOG.reduce((a, b) => a + b.credits, 0);
 // Counted globally, not as a sum over states: the 74 hand-made Long Island
@@ -124,11 +137,21 @@ totals.brandedSchools = Object.keys(enriched).length + Object.keys(promoted).len
 // "Complete" is the only status that matters to Kevin: a page is finished when
 // it has colours, a logo AND a building photo. Branding without a photo is
 // work in progress, not a tier of its own.
-const isComplete = (r) => Boolean(
-  r && r.colors && (r.logo || r.logoAny) && r.backgroundImage,
+// A photo can live on the record (hand-made) or in data/photos/<ST>.json
+// (fetched by scripts/fetch-photos.js), so check both.
+const photoSlugs = new Set();
+const PH = path.join(ROOT, 'data', 'photos');
+if (fs.existsSync(PH)) {
+  for (const f of fs.readdirSync(PH).filter((x) => /^[A-Z]{2}\.json$/.test(x))) {
+    try { Object.keys(JSON.parse(fs.readFileSync(path.join(PH, f), 'utf8')).photos || {}).forEach((k) => photoSlugs.add(k)); } catch (_) {}
+  }
+}
+const isComplete = (r, slug) => Boolean(
+  r && r.colors && (r.logo || r.logoAny) && (r.backgroundImage || photoSlugs.has(slug)),
 );
-totals.completeSchools = [...Object.values(enriched), ...Object.values(promoted)]
-  .filter(isComplete).length;
+totals.completeSchools = [
+  ...Object.entries(enriched), ...Object.entries(promoted),
+].filter(([slug, r]) => isComplete(r, slug)).length;
 totals.awaitingPhoto = totals.brandedSchools - totals.completeSchools;
 totals.estCreditsRemaining = states
   .filter((s) => s.status !== 'resolved')

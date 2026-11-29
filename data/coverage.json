@@ -14,18 +14,18 @@
   "districts": 13265,
   "tier1Schools": 174,
   "resolvedDistricts": 195,
-  "accepted": 122,
-  "review": 18,
-  "blocked": 35,
-  "unresolved": 20,
+  "accepted": 170,
+  "review": 10,
+  "blocked": 11,
+  "unresolved": 4,
   "withColors": 139,
-  "creditsSpent": 1544,
-  "tier05Schools": 750,
-  "brandedSchools": 924,
+  "creditsSpent": 1975,
+  "tier05Schools": 893,
+  "brandedSchools": 1067,
   "slugs": 39715,
   "slugsOverChipBudget": 0,
-  "completeSchools": 161,
-  "awaitingPhoto": 763,
+  "completeSchools": 275,
+  "awaitingPhoto": 792,
   "estCreditsRemaining": 105870
  },
  "spendLog": [
@@ -48,6 +48,14 @@
   {
    "what": "Connecticut, re-runs after rule changes",
    "credits": 13
+  },
+  {
+   "what": "Florida, five campaign districts",
+   "credits": 51
+  },
+  {
+   "what": "Connecticut follow-up agent, 50 hard districts",
+   "credits": 380
   }
  ],
  "states": [
@@ -702,12 +710,12 @@
    "schools": 387,
    "districts": 145,
    "tier1Schools": 100,
-   "tier05Schools": 223,
+   "tier05Schools": 366,
    "resolved": 145,
-   "accepted": 92,
-   "review": 10,
-   "blocked": 24,
-   "unresolved": 19,
+   "accepted": 140,
+   "review": 2,
+   "blocked": 0,
+   "unresolved": 3,
    "withColors": 101,
    "withLogo": 98,
    "credits": 0,
