@@ -81,6 +81,30 @@ def darken(rgb, factor):
     return tuple(max(0, min(255, int(c * factor))) for c in rgb)
 
 
+def luminance(rgb):
+    """WCAG relative luminance."""
+    def ch(c):
+        c = c / 255
+        return c / 12.92 if c <= 0.03928 else ((c + 0.055) / 1.055) ** 2.4
+    r, g, b = rgb[:3]
+    return 0.2126 * ch(r) + 0.7152 * ch(g) + 0.0722 * ch(b)
+
+
+def contrast(a, b):
+    la, lb = sorted((luminance(a), luminance(b)), reverse=True)
+    return (la + 0.05) / (lb + 0.05)
+
+
+def readable_ink(rgb, against=(255, 255, 255), target=3.0):
+    """Darken `rgb` until it reads against `against` (a pale wash)."""
+    out = tuple(rgb[:3])
+    for _ in range(40):
+        if contrast(out, against) >= target:
+            break
+        out = darken(out, 0.9)
+    return out
+
+
 def rgba(rgb, a=255):
     if len(rgb) == 4:
         return rgb
@@ -672,9 +696,21 @@ def render_card(data, output_path):
     # Colors
     colors = data.get("colors", {}) or {}
     primary = hex_to_rgb(colors.get("primary", "#111111"))
-    secondary = hex_to_rgb(colors.get("secondary", "#666666"))  # noqa: F841
+    secondary = hex_to_rgb(colors.get("secondary", "#666666"))
     show_colors = bool(data.get("showColors", True))
     dark_primary = darken(primary, 0.35)
+    # Brand colours run from near-white to pure black. The title and name sit
+    # on a pale wash, so a pale primary (Avon, Bethel) needs darkening to read;
+    # the year strip is the primary at 35%, so a black primary (Ansonia, East
+    # Lyme) left black text on a black strip. Both are fixed by contrast, not
+    # by hand.
+    ink = readable_ink(primary)
+    if contrast(primary, dark_primary) >= 3.0:
+        strip_ink = primary
+    elif contrast(secondary, dark_primary) >= 3.0:
+        strip_ink = secondary
+    else:
+        strip_ink = (255, 255, 255)
 
     school_name = str(data.get("schoolName", "SCHOOL NAME")).upper()
     student_name = str(data.get("studentName", "STUDENT NAME")).upper()
@@ -729,7 +765,7 @@ def render_card(data, output_path):
     content_left = photo_x + photo_w
 
     # ---------- School title (top right) — adaptive ----------
-    title_color = rgba(primary) if show_colors else (17, 17, 17, 255)
+    title_color = rgba(ink) if show_colors else (17, 17, 17, 255)
     # The title owns the whole open space to the right of the photo and above
     # the year row, and is centred in it both ways with equal padding. It used
     # to sit in a box pinned to fixed fractions of the card, which left it
@@ -776,7 +812,7 @@ def render_card(data, output_path):
     strip_height = int(height * 0.24)
     if show_colors:
         strip_bg = rgba(dark_primary)
-        year_color = rgba(primary)
+        year_color = rgba(strip_ink)
         circle_border = rgba(dark_primary)
     else:
         strip_bg = (0, 0, 0, 128)
@@ -798,7 +834,7 @@ def render_card(data, output_path):
                               "yearRightLogo")))
 
     # ---------- Student name (bottom left) ----------
-    name_color = rgba(primary) if show_colors else (17, 17, 17, 255)
+    name_color = rgba(ink) if show_colors else (17, 17, 17, 255)
     name_left = int(width * 0.04)
     name_max_w = int(width * 0.55)
     name_bottom_target = int(height * (1 - 0.18))

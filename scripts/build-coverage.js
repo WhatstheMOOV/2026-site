@@ -209,7 +209,7 @@ for (const f of fs.readdirSync(NAT).filter((x) => /^[A-Z]{2}\.json$/.test(x))) {
     const hand = hk ? enriched[hk] : null;
     const pr = promoted[sc.slug];
     const branded = Boolean((hand && hand.colors) || (pr && pr.colors));
-    const logo = Boolean((hand && hand.logo) || (pr && (pr.logo || pr.logoAny)));
+    const logo = Boolean((hand && hand.logo) || (pr && pr.logo));   // raster only: neither card can draw a remote SVG
     let photo = '';
     if ((hand && hand.backgroundImage) || (pr && pr.backgroundImage) || (photoFile[sc.slug] && photoFile[sc.slug].firebaseUrl)) photo = 'published';
     else if (review.get(sc.slug) === 'flagged') photo = 'flagged';

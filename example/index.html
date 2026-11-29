@@ -1184,7 +1184,23 @@
             // of the primary under a faint photo.
             const cardEl = document.getElementById('idCard');
             const bandColor = school.showColors ? darkenHex(primary, 0.35) : 'rgba(0,0,0,0.55)';
-            const inkColor = school.showColors ? primary : '#111';
+            // Same contrast guards as the print card (scripts/card/render_card.py):
+            // title and name darkened until they read on the pale wash; strip
+            // text falls back to the secondary, then white, when the primary
+            // vanishes into its own dark band (a black primary did exactly that).
+            const rgbOf = (h) => { h = String(h).replace('#', ''); return [0, 2, 4].map(i => parseInt(h.substring(i, i + 2), 16)); };
+            const relLum = (c) => { const f = (v) => { v /= 255; return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4); };
+                return 0.2126 * f(c[0]) + 0.7152 * f(c[1]) + 0.0722 * f(c[2]); };
+            const ratio = (a, b) => { const x = relLum(a), y = relLum(b); return (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05); };
+            const toHex = (c) => '#' + c.map(v => Math.max(0, Math.min(255, Math.round(v))).toString(16).padStart(2, '0')).join('');
+            let inkRgb = rgbOf(primary);
+            if (inkRgb.some(isNaN)) inkRgb = [17, 17, 17];
+            for (let i = 0; i < 40 && ratio(inkRgb, [255, 255, 255]) < 3; i++) inkRgb = inkRgb.map(v => Math.floor(v * 0.9));
+            const bandRgb = rgbOf(primary).map(v => Math.floor(v * 0.35));
+            const stripInk = ratio(rgbOf(primary), bandRgb) >= 3 ? primary
+                : (!rgbOf(secondary).some(isNaN) && ratio(rgbOf(secondary), bandRgb) >= 3) ? secondary : '#ffffff';
+            const inkColor = school.showColors ? toHex(inkRgb) : '#111';
+            const stripColor = school.showColors ? stripInk : '#fff';
             function mixWithWhite(hex, amt) {
                 hex = hex.replace('#', '');
                 const c = [0, 2, 4].map(i => parseInt(hex.substring(i, i + 2), 16));
@@ -1219,8 +1235,8 @@
 
             // Class band, "Class of" block and site name
             document.getElementById('yearStripBg').style.background = bandColor;
-            document.getElementById('classBlock').style.color = inkColor;
-            document.getElementById('cardSite').style.color = inkColor;
+            document.getElementById('classBlock').style.color = stripColor;
+            document.getElementById('cardSite').style.color = stripColor;
 
             // Student name
             const nameEl = document.getElementById('studentName');
