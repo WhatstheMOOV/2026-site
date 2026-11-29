@@ -1,0 +1,991 @@
+[
+  {
+    "leaid": "0900002",
+    "district": "Connecticut Technical Education and Career System",
+    "outcome": "wrong-before",
+    "domain": "cttech.org",
+    "url": "https://www.cttech.org/",
+    "evidence": [
+      "CSDE state district-website list (archived 2017) lists cttech.org for \"Connecticut Technical High School System\"",
+      "live title \"Connecticut Technical Education and Career System - Home\"",
+      "39 Woodland St, Hartford CT 06105, 860-807-2200 on the site",
+      "earlier guess hartfordschools.org is Hartford Public Schools, a different district"
+    ],
+    "colors": {
+      "primary": "#c6c6c6",
+      "secondary": "#1f83c0"
+    },
+    "logo": "https://media.brand.dev/5fd34f58-3fd2-47e7-87e8-673e31f9c9a8.png",
+    "creditsSpent": 10,
+    "previousDomain": "hartfordschools.org",
+    "previousOutcome": "blocked"
+  },
+  {
+    "leaid": "0901920",
+    "district": "Hartford School District",
+    "outcome": "confirmed",
+    "domain": "hartfordschools.org",
+    "url": "https://www.hartfordschools.org/",
+    "evidence": [
+      "CSDE state district-website list (archived 2017) lists hartfordschools.org for HARTFORD",
+      "live title (via WebFetch) \"Hartford Public Schools | Home\"",
+      "indexed homepage text: \"one of the largest public school districts in Connecticut\"",
+      "dropped #662e80: it heads 7 Finalsite/Apptegy palettes and appears in none of their logo colours, so treated as a platform theme colour"
+    ],
+    "colors": {
+      "primary": "#bc202c",
+      "secondary": "#127239"
+    },
+    "logo": "https://media.brand.dev/f3c1e227-9425-49ce-a7e4-c990250f426a.png",
+    "creditsSpent": 10,
+    "previousDomain": "hartfordschools.org",
+    "previousOutcome": "blocked"
+  },
+  {
+    "leaid": "0902790",
+    "district": "New Haven School District",
+    "outcome": "confirmed",
+    "domain": "nhps.net",
+    "url": "https://www.nhps.net/",
+    "evidence": [
+      "CSDE state district-website list (archived 2017) lists nhps.net for NEW HAVEN",
+      "live title \"Home | New Haven Public Schools\"",
+      "indexed pages: 54 Meadow Street, New Haven, CT 06519, 475-220-1000"
+    ],
+    "colors": {
+      "primary": "#0e7c3c",
+      "secondary": "#404da0"
+    },
+    "logo": "https://media.brand.dev/63c67010-c257-425d-8887-c0a38812f824.png",
+    "creditsSpent": 10,
+    "previousDomain": "nhps.net",
+    "previousOutcome": "blocked"
+  },
+  {
+    "leaid": "0900450",
+    "district": "Bridgeport School District",
+    "outcome": "confirmed",
+    "domain": "bridgeportedu.net",
+    "url": "https://www.bridgeportedu.net/",
+    "evidence": [
+      "live title \"Home - Bridgeport Public Schools\"",
+      "page: Bridgeport, ZIP 06604, area code 203",
+      "state list (2017) gave bridgeportedu.com, now 404; .net is the current domain"
+    ],
+    "colors": {
+      "primary": "#4971ae",
+      "secondary": "#ffffff"
+    },
+    "logo": "https://media.brand.dev/12627980-48fe-4f60-8d2d-e15c618059fc.png",
+    "creditsSpent": 0,
+    "previousDomain": "bridgeportedu.net",
+    "previousOutcome": "low"
+  },
+  {
+    "leaid": "0901530",
+    "district": "Fairfield School District",
+    "outcome": "confirmed",
+    "domain": "fairfieldschools.org",
+    "url": "https://www.fairfieldschools.org/",
+    "evidence": [
+      "CSDE state district-website list (archived 2017) lists fairfieldschools.org for FAIRFIELD",
+      "live title \"Home - Fairfield Public Schools\"",
+      "page quotes own ZIP 06825 and 203"
+    ],
+    "colors": {
+      "primary": "#2998d6",
+      "secondary": "#09377d"
+    },
+    "logo": "https://media.brand.dev/a024acb1-b6b1-45f8-ac50-277b68fa4131.png",
+    "creditsSpent": 10,
+    "previousDomain": null,
+    "previousOutcome": "unresolved"
+  },
+  {
+    "leaid": "0902670",
+    "district": "New Britain School District",
+    "outcome": "confirmed",
+    "domain": "csdnb.org",
+    "url": "https://www.csdnb.org/",
+    "evidence": [
+      "CSDE state district-website list (archived 2017) lists csdnb.org for NEW BRITAIN",
+      "live title \"Home - Consolidated School District of New Britain\"",
+      "page: New Britain 06050, 860"
+    ],
+    "colors": {
+      "primary": "#611a33",
+      "secondary": "#ffffff"
+    },
+    "logo": "https://media.brand.dev/01fa0a36-f781-41da-a883-dda1f129c1be.png",
+    "creditsSpent": 0,
+    "previousDomain": "csdnb.org",
+    "previousOutcome": "low"
+  },
+  {
+    "leaid": "0900700",
+    "district": "Capitol Region Education Council",
+    "outcome": "wrong-before",
+    "domain": "crec.org",
+    "url": "https://www.crec.org/",
+    "evidence": [
+      "live title \"CREC: Capitol Region Education Council | Hartford, Connecticut\"",
+      "page quotes own ZIP 06106 and 860; brand address 111 Charter Oak Ave Hartford",
+      "earlier guess windsorct.org is Windsor Public Schools, a different district"
+    ],
+    "colors": {
+      "primary": "#006c64",
+      "secondary": "#ffffff"
+    },
+    "logo": "https://media.brand.dev/8446966a-e511-4c25-936d-4f898b8d8c58.png",
+    "creditsSpent": 10,
+    "previousDomain": "windsorct.org",
+    "previousOutcome": "blocked"
+  },
+  {
+    "leaid": "0902310",
+    "district": "Manchester School District",
+    "outcome": "confirmed",
+    "domain": "mpspride.org",
+    "url": "https://www.mpspride.org/",
+    "evidence": [
+      "live title \"Home - Manchester Public School District\"",
+      "page: Manchester 06042, 860; brand address Manchester, Connecticut",
+      "state list (2017) gave boe.townofmanchester.org, which no longer resolves"
+    ],
+    "colors": {
+      "primary": "#000000",
+      "secondary": "#863b3b"
+    },
+    "logo": "https://media.brand.dev/b43e7cd7-4c26-48fb-86ab-09e412689378.png",
+    "creditsSpent": 0,
+    "previousDomain": "mpspride.org",
+    "previousOutcome": "low"
+  },
+  {
+    "leaid": "0904230",
+    "district": "Southington School District",
+    "outcome": "confirmed",
+    "domain": "southingtonschools.org",
+    "url": "https://www.southingtonschools.org/",
+    "evidence": [
+      "CSDE state district-website list (archived 2017) lists southingtonschools.org for SOUTHINGTON",
+      "live title \"Home - Southington Public Schools\"",
+      "own ZIP 06489, 860"
+    ],
+    "colors": {
+      "primary": "#000000",
+      "secondary": "#ffffff"
+    },
+    "logo": "https://media.brand.dev/b2ff186f-1012-4cba-878c-bf098905cdbb.svg",
+    "creditsSpent": 10,
+    "previousDomain": null,
+    "previousOutcome": "unresolved"
+  },
+  {
+    "leaid": "0904440",
+    "district": "Stratford School District",
+    "outcome": "confirmed",
+    "domain": "stratfordk12.org",
+    "url": "https://www.stratfordk12.org/",
+    "evidence": [
+      "CSDE state district-website list (archived 2017) lists stratfordk12.org for STRATFORD",
+      "live title \"Home | Stratford Public Schools\"",
+      "indexed pages: 1000 East Broadway, Stratford, CT 06615, 203.385.4210 (own ZIP)"
+    ],
+    "colors": {
+      "primary": "#083169",
+      "secondary": "#4292a9"
+    },
+    "logo": "https://media.brand.dev/6539eb80-e3cb-4e3d-b879-2f4589e13dd6.png",
+    "creditsSpent": 10,
+    "previousDomain": "stratfordk12.org",
+    "previousOutcome": "blocked"
+  },
+  {
+    "leaid": "0902520",
+    "district": "Milford School District",
+    "outcome": "wrong-before",
+    "domain": "milforded.org",
+    "url": "https://www.milforded.org/",
+    "evidence": [
+      "CSDE state district-website list (archived 2017) lists milforded.org for MILFORD",
+      "live title \"Home | Milford Public Schools\"",
+      "indexed pages: 70 West River Street, Milford, Connecticut 06460 (own ZIP), 203-783-3400",
+      "earlier guess milfordpublicschools.org is another \"Milford Public Schools\" with no Connecticut signal; not Milford CT's site"
+    ],
+    "colors": {
+      "primary": "#670121",
+      "secondary": "#9d2b4e"
+    },
+    "logo": "https://media.brand.dev/52d9001b-853f-48f4-aeca-916897e5127f.png",
+    "creditsSpent": 10,
+    "previousDomain": "milfordpublicschools.org",
+    "previousOutcome": "blocked"
+  },
+  {
+    "leaid": "0902700",
+    "district": "New Canaan School District",
+    "outcome": "confirmed",
+    "domain": "ncps-k12.org",
+    "url": "https://www.ncps-k12.org/",
+    "evidence": [
+      "live title \"New Canaan Public Schools | Home\"",
+      "indexed pages: \"NEW CANAAN, CT\", \"#1 rated public school district located in New Canaan, CT\"",
+      "state list (2017) gave newcanaan.k12.ct.us, which no longer resolves",
+      "dropped #662e80: it heads 7 Finalsite/Apptegy palettes and appears in none of their logo colours, so treated as a platform theme colour"
+    ],
+    "colors": {
+      "primary": "#a22d2e",
+      "secondary": "#e3c1c1"
+    },
+    "logo": "https://media.brand.dev/5d722d21-c74c-4fe2-8ef3-17689730ba0f.png",
+    "creditsSpent": 10,
+    "previousDomain": "ncps-k12.org",
+    "previousOutcome": "blocked"
+  },
+  {
+    "leaid": "0905220",
+    "district": "Windsor School District",
+    "outcome": "confirmed",
+    "domain": "windsorct.org",
+    "url": "https://www.windsorct.org/",
+    "evidence": [
+      "CSDE state district-website list (archived 2017) lists windsorct.org/boe for WINDSOR",
+      "live title \"Home | Windsor Public Schools\"",
+      "schools named on site (Poquonock, Sage Park, Oliver Ellsworth) are Windsor CT's; brand address 601 Matianuck Ave, Windsor, Connecticut"
+    ],
+    "colors": {
+      "primary": "#000000",
+      "secondary": "#9c1c1c"
+    },
+    "logo": "https://media.brand.dev/0a496dd4-0047-4cb5-adee-8bf5bda558b8.png",
+    "creditsSpent": 10,
+    "previousDomain": "windsorct.org",
+    "previousOutcome": "blocked"
+  },
+  {
+    "leaid": "0904680",
+    "district": "Vernon School District",
+    "outcome": "confirmed",
+    "domain": "vernonpublicschools.org",
+    "url": "https://www.vernonpublicschools.org/",
+    "evidence": [
+      "live title \"Home | Vernon Public Schools\"",
+      "indexed pages: 30 Park Street, Vernon, CT 06066 (own ZIP), 860-870-6000",
+      "state list (2017) gave vernonschools.com, now a dead server (521)",
+      "dropped #662e80: it heads 7 Finalsite/Apptegy palettes and appears in none of their logo colours, so treated as a platform theme colour"
+    ],
+    "colors": {
+      "primary": "#ad9e2f",
+      "secondary": "#ece4b3"
+    },
+    "logo": "https://media.brand.dev/16f5b5c6-b0b4-4b9f-9948-5fb8f95302c4.png",
+    "creditsSpent": 10,
+    "previousDomain": "vernonpublicschools.org",
+    "previousOutcome": "blocked"
+  },
+  {
+    "leaid": "0903840",
+    "district": "Rocky Hill School District",
+    "outcome": "confirmed",
+    "domain": "rockyhillps.com",
+    "url": "https://www.rockyhillps.com/",
+    "evidence": [
+      "CSDE state district-website list (archived 2017) lists rockyhillps.com for ROCKY HILL",
+      "page: \"Rocky Hill Public Schools\", 761 Old Main St, Rocky Hill, CT 06067 (own ZIP), 860.258.7701"
+    ],
+    "colors": {
+      "primary": "#900404",
+      "secondary": null
+    },
+    "logo": "https://media.brand.dev/76f82a99-4bfe-48a0-9e86-686015433d17.png",
+    "creditsSpent": 10,
+    "previousDomain": null,
+    "previousOutcome": "unresolved"
+  },
+  {
+    "leaid": "0902160",
+    "district": "Ledyard School District",
+    "outcome": "confirmed",
+    "domain": "ledyard.net",
+    "url": "https://www.ledyard.net/",
+    "evidence": [
+      "CSDE state district-website list (archived 2017) lists ledyard.net for LEDYARD",
+      "indexed title \"Ledyard Public Schools\"; homepage names Gales Ferry and Gallup Hill (own village/schools)"
+    ],
+    "colors": {
+      "primary": "#141346",
+      "secondary": "#e4c53f"
+    },
+    "logo": "https://media.brand.dev/bf7a1892-2507-4117-ac13-987184412f94.png",
+    "creditsSpent": 10,
+    "previousDomain": "ledyard.net",
+    "previousOutcome": "blocked"
+  },
+  {
+    "leaid": "0904860",
+    "district": "Waterford School District",
+    "outcome": "confirmed",
+    "domain": "waterfordschools.org",
+    "url": "https://www.waterfordschools.org/",
+    "evidence": [
+      "CSDE state district-website list (archived 2017) lists waterfordschools.org for WATERFORD",
+      "live title \"Home - Waterford Public Schools\"",
+      "own ZIP 06385, 860"
+    ],
+    "colors": {
+      "primary": "#073763",
+      "secondary": "#eebb58"
+    },
+    "logo": "https://media.brand.dev/d6fa81e4-4e7b-49d7-8135-64fa50fdc900.png",
+    "creditsSpent": 10,
+    "previousDomain": null,
+    "previousOutcome": "unresolved"
+  },
+  {
+    "leaid": "0905190",
+    "district": "Windham School District",
+    "outcome": "confirmed",
+    "domain": "windhamps.org",
+    "url": "https://www.windhamps.org/",
+    "evidence": [
+      "indexed title \"Windham Public Schools | Home\"",
+      "indexed pages: 355 High Street, Willimantic, CT 06226 (own ZIP), (860) 465-2300",
+      "windhamsd.org (search hit) is a different Windham; state-list windham.k12.ct.us no longer resolves"
+    ],
+    "colors": {
+      "primary": "#013366",
+      "secondary": "#1d7c9f"
+    },
+    "logo": "https://media.brand.dev/4fd31ce0-da4a-4910-a215-c4cf1b75a192.png",
+    "creditsSpent": 10,
+    "previousDomain": null,
+    "previousOutcome": "unresolved"
+  },
+  {
+    "leaid": "0902730",
+    "district": "New Fairfield School District",
+    "outcome": "confirmed",
+    "domain": "newfairfieldschools.org",
+    "url": "https://www.newfairfieldschools.org/",
+    "evidence": [
+      "CSDE state district-website list (archived 2017) lists newfairfieldschools.org for NEW FAIRFIELD",
+      "indexed pages: 3 Brush Hill Road, New Fairfield, CT 06812 (own ZIP)"
+    ],
+    "colors": {
+      "primary": "#010066",
+      "secondary": "#ce3146"
+    },
+    "logo": "https://media.brand.dev/34a49d6f-08e6-4f43-b3af-d5e60a4878e2.png",
+    "creditsSpent": 10,
+    "previousDomain": "newfairfieldschools.org",
+    "previousOutcome": "blocked"
+  },
+  {
+    "leaid": "0900330",
+    "district": "Bloomfield School District",
+    "outcome": "confirmed",
+    "domain": "bloomfieldschools.org",
+    "url": "https://www.bloomfieldschools.org/",
+    "evidence": [
+      "indexed title \"Bloomfield Public Schools: Home\"",
+      "indexed pages: 1133 Blue Hills Ave, Bloomfield, CT 06002 (own ZIP), 860-769-4200",
+      "state list (2017) gave blmfld.org, which no longer answers"
+    ],
+    "colors": {
+      "primary": "#3143ab",
+      "secondary": "#a8afcf"
+    },
+    "logo": "https://media.brand.dev/97a3c3d2-35b6-44c7-a7de-0dbffd5035df.png",
+    "creditsSpent": 10,
+    "previousDomain": "bloomfieldschools.org",
+    "previousOutcome": "blocked"
+  },
+  {
+    "leaid": "0903120",
+    "district": "Norwich School District",
+    "outcome": "confirmed",
+    "domain": "norwichpublicschools.org",
+    "url": "https://www.norwichpublicschools.org/",
+    "evidence": [
+      "CSDE state district-website list (archived 2017) lists norwichpublicschools.org for NORWICH",
+      "live title \"Home - Norwich Public Schools\"",
+      "own ZIP 06360; brand address 526 E. Main St, Norwich CT",
+      "the shared-domain flag came from Norwich Free Academy, a separate institution; this domain is Norwich Public Schools"
+    ],
+    "colors": {
+      "primary": "#225382",
+      "secondary": "#446b98"
+    },
+    "logo": "https://media.brand.dev/49e20222-1d5c-4e0e-a45c-bb28e07b7a49.png",
+    "creditsSpent": 0,
+    "previousDomain": "norwichpublicschools.org",
+    "previousOutcome": "low"
+  },
+  {
+    "leaid": "0903538",
+    "district": "Regional School District 16",
+    "outcome": "confirmed",
+    "domain": "region16ct.org",
+    "url": "https://www.region16ct.org/",
+    "evidence": [
+      "CSDE state district-website list (archived 2017) lists region16ct.org for REGIONAL SCHOOL DISTRICT 16",
+      "live title \"Regional School District 16\"",
+      "own ZIP 06712, 203, Prospect"
+    ],
+    "colors": {
+      "primary": "#0075bf",
+      "secondary": "#cc9b13"
+    },
+    "logo": "https://media.brand.dev/b7d6c771-6464-4dba-b3ee-d43a38560289.png",
+    "creditsSpent": 10,
+    "previousDomain": null,
+    "previousOutcome": "unresolved"
+  },
+  {
+    "leaid": "0901680",
+    "district": "Granby School District",
+    "outcome": "confirmed",
+    "domain": "granby.k12.ct.us",
+    "url": "https://www.granby.k12.ct.us/",
+    "evidence": [
+      "CSDE state district-website list (archived 2017) lists granby.k12.ct.us for GRANBY",
+      ".k12.ct.us domain",
+      "indexed pages: 15-B North Granby Road, Granby, CT 06035 (own ZIP)",
+      "dropped #662e80: it heads 7 Finalsite/Apptegy palettes and appears in none of their logo colours, so treated as a platform theme colour"
+    ],
+    "colors": {
+      "primary": "#c38a6e",
+      "secondary": "#83333c"
+    },
+    "logo": "https://media.brand.dev/bc918c95-9994-4d06-9e3f-095e58b8070a.png",
+    "creditsSpent": 10,
+    "previousDomain": "granby.k12.ct.us",
+    "previousOutcome": "blocked"
+  },
+  {
+    "leaid": "0905374",
+    "district": "Regional School District 20",
+    "outcome": "confirmed",
+    "domain": "rsd20.org",
+    "url": "https://www.rsd20.org/",
+    "evidence": [
+      "Region 20 (Goshen, Litchfield, Morris, Warren) opened 2024; not on the 2017 state list",
+      "indexed pages: \"Regional School District No. 20, 35 Wamogo Road, Litchfield, CT 06759\" (own ZIP), (860) 361-9033",
+      "Town of Morris (member town) budget letter links rsd20.org as \"the district website\"",
+      "earlier guess litchfieldschools.org is the former Litchfield Public Schools domain; it still hosts some Region 20 pages, but rsd20.org is the district's own",
+      "dropped #662e80: it heads 7 Finalsite/Apptegy palettes and appears in none of their logo colours, so treated as a platform theme colour"
+    ],
+    "colors": {
+      "primary": "#241c1c",
+      "secondary": null
+    },
+    "logo": "https://media.brand.dev/e03b3f09-bdcd-4d46-863d-f0cc27fa2afe.png",
+    "creditsSpent": 10,
+    "previousDomain": "litchfieldschools.org",
+    "previousOutcome": "blocked"
+  },
+  {
+    "leaid": "0901230",
+    "district": "East Hampton School District",
+    "outcome": "confirmed",
+    "domain": "easthamptonps.org",
+    "url": "https://www.easthamptonps.org/",
+    "evidence": [
+      "CSDE state district-website list (archived 2017) lists easthamptonps.org for EAST HAMPTON",
+      "indexed pages: 1 Community Drive, East Hampton, CT 06424 (own ZIP), 860-365-4000",
+      "dropped #662e80: it heads 7 Finalsite/Apptegy palettes and appears in none of their logo colours, so treated as a platform theme colour"
+    ],
+    "colors": {
+      "primary": "#4067c3",
+      "secondary": "#9db2e1"
+    },
+    "logo": "https://media.brand.dev/f567ce4b-dc7d-4ae5-97b7-f2ed16579a79.png",
+    "creditsSpent": 10,
+    "previousDomain": "easthamptonps.org",
+    "previousOutcome": "blocked"
+  },
+  {
+    "leaid": "0903240",
+    "district": "Oxford School District",
+    "outcome": "wrong-before",
+    "domain": "oxfordpublicschools.org",
+    "url": "https://www.oxfordpublicschools.org/",
+    "evidence": [
+      "CSDE state district-website list (archived 2017) lists oxfordpublicschools.org for OXFORD",
+      "page: \"Oxford Public Schools\", 50 Great Oak Road, Oxford, CT 06478 (own ZIP), 203-888-7754",
+      "earlier guess oxfordschools.org is \"Oxford Community Schools\" (not Connecticut)"
+    ],
+    "colors": {
+      "primary": "#0b0b6b",
+      "secondary": "#94756b"
+    },
+    "logo": "https://media.brand.dev/8dac6973-f71b-4297-b55a-214b77a271c4.png",
+    "creditsSpent": 10,
+    "previousDomain": "oxfordschools.org",
+    "previousOutcome": "blocked"
+  },
+  {
+    "leaid": "0900960",
+    "district": "Coventry School District",
+    "outcome": "confirmed",
+    "domain": "coventrypublicschools.org",
+    "url": "https://www.coventrypublicschools.org/",
+    "evidence": [
+      "CSDE state district-website list (archived 2017) lists coventrypublicschools.org for COVENTRY",
+      "indexed pages: 1700 Main Street, Coventry, CT 06238 (own ZIP), (860) 742-7317"
+    ],
+    "colors": {
+      "primary": "#27a4da",
+      "secondary": "#617442"
+    },
+    "logo": "https://media.brand.dev/87e1bf73-8781-4daf-9c69-a40ab472eeec.png",
+    "creditsSpent": 10,
+    "previousDomain": "coventrypublicschools.org",
+    "previousOutcome": "blocked"
+  },
+  {
+    "leaid": "0903780",
+    "district": "Regional School District 09",
+    "outcome": "confirmed",
+    "domain": "er9.org",
+    "url": "https://www.er9.org/",
+    "evidence": [
+      "ER9 = shared central office for Easton, Redding and Region 9; CSDE state list gives er9.org for all three",
+      "er9.org title \"Easton, Redding, Region 9 - District\", 203 area code, Easton CT 06612 address",
+      "brand taken from the earlier run's cache for er9.ss18.sharpschool.com (same organisation, its SharpSchool host)"
+    ],
+    "colors": {
+      "primary": "#580804",
+      "secondary": "#eebb58"
+    },
+    "logo": "https://media.brand.dev/15c36c2c-86d7-4e64-8fb8-2def5c939bd7.png",
+    "creditsSpent": 0,
+    "previousDomain": "er9.ss18.sharpschool.com",
+    "previousOutcome": "low"
+  },
+  {
+    "leaid": "0904140",
+    "district": "Somers School District",
+    "outcome": "confirmed",
+    "domain": "somers.k12.ct.us",
+    "url": "https://www.somers.k12.ct.us/",
+    "evidence": [
+      "CSDE state district-website list (archived 2017) lists somers.k12.ct.us for SOMERS",
+      "page: \"Somers Public Schools, 1 Vision Blvd, Somers, CT 06071\" (own ZIP), 860-749-2270",
+      "somersschools.org is Somers Central School District (NY), rejected"
+    ],
+    "colors": {
+      "primary": "#ffffff",
+      "secondary": "#e62d34"
+    },
+    "logo": "https://media.brand.dev/1f6de0b1-dc54-4460-89f9-665d8691fffb.png",
+    "creditsSpent": 10,
+    "previousDomain": null,
+    "previousOutcome": "unresolved"
+  },
+  {
+    "leaid": "0900219",
+    "district": "Great Oaks Charter School District",
+    "outcome": "confirmed",
+    "domain": "gobpt.org",
+    "url": "https://gobpt.org/",
+    "evidence": [
+      "live title \"Homepage - Great Oaks Bridgeport\"",
+      "page: own ZIP 06605, 203, \"public charter school open to students of Bridgeport, CT\"",
+      "greatoakscharter.org times out (522)"
+    ],
+    "colors": {
+      "primary": "#2094d2",
+      "secondary": "#545454"
+    },
+    "logo": "https://media.brand.dev/44cc0310-f782-48bf-a884-3a2a0d1fd689.jpg",
+    "creditsSpent": 10,
+    "previousDomain": null,
+    "previousOutcome": "unresolved"
+  },
+  {
+    "leaid": "0903180",
+    "district": "Old Saybrook School District",
+    "outcome": "confirmed",
+    "domain": "oldsaybrookschools.org",
+    "url": "https://www.oldsaybrookschools.org/",
+    "evidence": [
+      "indexed title \"Old Saybrook Public Schools | Home of the Rams\"",
+      "indexed pages: 50 Sheffield Street, Old Saybrook, CT 06475 (own ZIP), 860-395-3157",
+      "state list (2017) gave oldsaybrook.k12.ct.us, which no longer resolves"
+    ],
+    "colors": {
+      "primary": "#24a4ec",
+      "secondary": "#225898"
+    },
+    "logo": "https://media.brand.dev/3099dccc-94d2-43cb-8c18-864f36c8d49b.png",
+    "creditsSpent": 10,
+    "previousDomain": "oldsaybrookschools.org",
+    "previousOutcome": "blocked"
+  },
+  {
+    "leaid": "0903540",
+    "district": "Regional School District 18",
+    "outcome": "confirmed",
+    "domain": "region18.org",
+    "url": "https://www.region18.org/",
+    "evidence": [
+      "CSDE state district-website list (archived 2017) lists region18.org for REGIONAL SCHOOL DISTRICT 18",
+      "live title \"Home - Region 18 Lyme-Old Lyme\"",
+      "own ZIP 06371, 860"
+    ],
+    "colors": {
+      "primary": "#4169e1",
+      "secondary": "#6c6c6c"
+    },
+    "logo": "https://media.brand.dev/73f05750-1218-4f2b-a0f7-27a3369f58ba.png",
+    "creditsSpent": 10,
+    "previousDomain": null,
+    "previousOutcome": "unresolved"
+  },
+  {
+    "leaid": "0903630",
+    "district": "Regional School District 04",
+    "outcome": "confirmed",
+    "domain": "reg4.k12.ct.us",
+    "url": "https://www.reg4.k12.ct.us/",
+    "evidence": [
+      "live title \"The Public Schools of Chester, Deep River, Essex, and Regional School District #4 - Home\"",
+      "own ZIP 06417, 860; .k12.ct.us domain",
+      "state list (2017) gave region4schools.com, which no longer answers",
+      "Context.dev labelled this brand \"Regional School District 12\" though its address is Region 4's (1 Winthrop Rd, Deep River): check the logo by eye"
+    ],
+    "colors": {
+      "primary": "#6c6c6c",
+      "secondary": "#3e3e3e"
+    },
+    "logo": "https://media.brand.dev/62c11ebe-1e18-4647-b163-b965539cd45e.png",
+    "creditsSpent": 10,
+    "previousDomain": null,
+    "previousOutcome": "unresolved"
+  },
+  {
+    "leaid": "0900070",
+    "district": "Area Cooperative Educational Services",
+    "outcome": "confirmed",
+    "domain": "aces.org",
+    "url": "https://www.aces.org/",
+    "evidence": [
+      "page names \"Area Cooperative Educational Services\" and its North Haven, Connecticut history",
+      "indexed: ACES Chase Academy, 565 Chase Parkway, Waterbury, CT 06708 (own ZIP), 203",
+      "brand address 350 State Street, North Haven, Connecticut"
+    ],
+    "colors": {
+      "primary": "#0d568a",
+      "secondary": "#ffffff"
+    },
+    "logo": "https://media.brand.dev/1bf11004-cb6b-48dc-a243-fba92dd80c3f.png",
+    "creditsSpent": 10,
+    "previousDomain": null,
+    "previousOutcome": "unresolved"
+  },
+  {
+    "leaid": "0902130",
+    "district": "Lebanon School District",
+    "outcome": "confirmed",
+    "domain": "lebanonct.org",
+    "url": "https://www.lebanonct.org/",
+    "evidence": [
+      "CSDE state district-website list (archived 2017) lists lebanonct.org for LEBANON",
+      "indexed title \"Lebanon Public School District: Home\"",
+      "indexed pages: 891 Exeter Road, Lebanon, CT 06249 (own ZIP), 860-642-7795"
+    ],
+    "colors": {
+      "primary": "#0c2762",
+      "secondary": "#282c84"
+    },
+    "logo": "https://media.brand.dev/7d6adccd-10ae-4374-b0f3-160057f8256b.png",
+    "creditsSpent": 10,
+    "previousDomain": "lebanonct.org",
+    "previousOutcome": "blocked"
+  },
+  {
+    "leaid": "0901170",
+    "district": "East Granby School District",
+    "outcome": "confirmed",
+    "domain": "eastgranby.k12.ct.us",
+    "url": "https://www.eastgranby.k12.ct.us/",
+    "evidence": [
+      "CSDE state district-website list (archived 2017) lists eastgranby.k12.ct.us for EAST GRANBY",
+      "indexed pages: 33 Turkey Hills Road, East Granby, CT 06026 (own ZIP), 860-653-6486"
+    ],
+    "colors": {
+      "primary": "#5e085e",
+      "secondary": "#542540"
+    },
+    "logo": "https://media.brand.dev/d3808862-32dc-4f8f-b83e-78f1eb8c276a.png",
+    "creditsSpent": 10,
+    "previousDomain": "eastgranby.k12.ct.us",
+    "previousOutcome": "blocked"
+  },
+  {
+    "leaid": "0900033",
+    "district": "Park City Prep Charter School District",
+    "outcome": "wrong-before",
+    "domain": "parkcityprep.org",
+    "url": "https://www.parkcityprep.org/",
+    "evidence": [
+      "live title \"Park City Prep Charter School\"",
+      "page: own ZIP 06605, 203, Bridgeport",
+      "CTREAP and bridgeportedu.net charter list both point to it",
+      "earlier guess ppps.org is Paw Paw Public School District (not Connecticut)"
+    ],
+    "colors": {
+      "primary": "#f9b327",
+      "secondary": "#fcd483"
+    },
+    "logo": "https://media.brand.dev/6c5acde9-5fa4-4ef6-a3cf-dc4337cb8866.png",
+    "creditsSpent": 10,
+    "previousDomain": "ppps.org",
+    "previousOutcome": "blocked"
+  },
+  {
+    "leaid": "0902340",
+    "district": "Mansfield School District",
+    "outcome": "wrong-before",
+    "domain": "mansfieldct.gov",
+    "url": "https://mansfieldct.gov/mboe",
+    "evidence": [
+      "CSDE state district-website list (archived 2017) lists mansfieldct.org/mboe for MANSFIELD, which now redirects to mansfieldct.gov/mboe",
+      "page title \"School District | Mansfield, CT\", own ZIP 06268, 860",
+      "Mansfield Public Schools has no domain of its own; its pages sit on the Town of Mansfield site, so no brand pulled (it would be the town's)",
+      "earlier guess eosmith.org is E.O. Smith High School, Regional School District 19's high school"
+    ],
+    "colors": null,
+    "logo": null,
+    "creditsSpent": 0,
+    "previousDomain": "eosmith.org",
+    "previousOutcome": "low"
+  },
+  {
+    "leaid": "0903510",
+    "district": "Redding School District",
+    "outcome": "confirmed",
+    "domain": "er9.org",
+    "url": "https://www.er9.org/",
+    "evidence": [
+      "ER9 = shared central office for Easton, Redding and Region 9; CSDE state list gives er9.org for all three",
+      "er9.org title \"Easton, Redding, Region 9 - District\", 203 area code, Easton CT 06612 address",
+      "brand taken from the earlier run's cache for er9.ss18.sharpschool.com (same organisation, its SharpSchool host)"
+    ],
+    "colors": {
+      "primary": "#580804",
+      "secondary": "#eebb58"
+    },
+    "logo": "https://media.brand.dev/15c36c2c-86d7-4e64-8fb8-2def5c939bd7.png",
+    "creditsSpent": 0,
+    "previousDomain": "er9.ss18.sharpschool.com",
+    "previousOutcome": "low"
+  },
+  {
+    "leaid": "0903450",
+    "district": "Learn",
+    "outcome": "confirmed",
+    "domain": "learn.k12.ct.us",
+    "url": "https://www.learn.k12.ct.us/",
+    "evidence": [
+      "live title \"Home - LEARN\"; \"a Regional Educational Service Center ... in southeastern Connecticut\"",
+      ".k12.ct.us domain; page quotes Old Lyme 06371 (LEARN HQ); indexed: 130 Shennecossett Rd, Groton, CT"
+    ],
+    "colors": {
+      "primary": "#004282",
+      "secondary": "#26719c"
+    },
+    "logo": "https://media.brand.dev/b98f7c8c-7c4e-4a14-9914-a70c3b809d6c.png",
+    "creditsSpent": 10,
+    "previousDomain": null,
+    "previousOutcome": "unresolved"
+  },
+  {
+    "leaid": "0905370",
+    "district": "Woodstock School District",
+    "outcome": "confirmed",
+    "domain": "woodstockschools.net",
+    "url": "https://www.woodstockschools.net/",
+    "evidence": [
+      "CSDE state district-website list (archived 2017) lists woodstockschools.net for WOODSTOCK",
+      "indexed pages: 147A Route 169, Woodstock, CT 06281 (own ZIP), (860) 928-7453",
+      "dropped #662e80: it heads 7 Finalsite/Apptegy palettes and appears in none of their logo colours, so treated as a platform theme colour"
+    ],
+    "colors": {
+      "primary": "#b91d2c",
+      "secondary": "#dc7c8c"
+    },
+    "logo": "https://media.brand.dev/0958e16c-9e35-4f7d-9f60-299c515bb40f.png",
+    "creditsSpent": 10,
+    "previousDomain": "woodstockschools.net",
+    "previousOutcome": "blocked"
+  },
+  {
+    "leaid": "0903600",
+    "district": "Regional School District 01",
+    "outcome": "confirmed",
+    "domain": "region1schools.org",
+    "url": "https://region1schools.org/",
+    "evidence": [
+      "CSDE state district-website list (archived 2017) lists region1schools.org for REGIONAL SCHOOL DISTRICT 01",
+      "live title \"Region 1 Website | For the towns of Falls Village, Canaan, Cornwall, Kent, Salisbury & Sharon\"",
+      "own ZIP 06031, 860"
+    ],
+    "colors": {
+      "primary": "#3c5ceb",
+      "secondary": "#9aacf4"
+    },
+    "logo": "https://media.brand.dev/998d918d-ec54-4b7f-af17-541602e1bd4e.png",
+    "creditsSpent": 10,
+    "previousDomain": null,
+    "previousOutcome": "unresolved"
+  },
+  {
+    "leaid": "0904980",
+    "district": "Westbrook School District",
+    "outcome": "wrong-before",
+    "domain": "westbrookctschools.org",
+    "url": "https://www.westbrookctschools.org/",
+    "evidence": [
+      "CSDE state district-website list (archived 2017) lists westbrookctschools.org for WESTBROOK",
+      "live title \"Home Page - Westbrook Public Schools\"",
+      "own ZIP 06498, 860",
+      "earlier guess westbrookschools.org is \"Westbrook School Department\", a different (out-of-state) Westbrook"
+    ],
+    "colors": {
+      "primary": "#0b0d8a",
+      "secondary": "#38389d"
+    },
+    "logo": "https://media.brand.dev/b9a46521-3272-4509-af2f-eef19c9f2925.png",
+    "creditsSpent": 10,
+    "previousDomain": "westbrookschools.org",
+    "previousOutcome": "blocked"
+  },
+  {
+    "leaid": "0901410",
+    "district": "Easton School District",
+    "outcome": "confirmed",
+    "domain": "er9.org",
+    "url": "https://www.er9.org/",
+    "evidence": [
+      "ER9 = shared central office for Easton, Redding and Region 9; CSDE state list gives er9.org for all three",
+      "er9.org title \"Easton, Redding, Region 9 - District\", 203 area code, Easton CT 06612 address",
+      "brand taken from the earlier run's cache for er9.ss18.sharpschool.com (same organisation, its SharpSchool host)"
+    ],
+    "colors": {
+      "primary": "#580804",
+      "secondary": "#eebb58"
+    },
+    "logo": "https://media.brand.dev/15c36c2c-86d7-4e64-8fb8-2def5c939bd7.png",
+    "creditsSpent": 0,
+    "previousDomain": "er9.ss18.sharpschool.com",
+    "previousOutcome": "low"
+  },
+  {
+    "leaid": "0900015",
+    "district": "The Bridge Academy District",
+    "outcome": "confirmed",
+    "domain": "bridgeacademy.org",
+    "url": "https://bridgeacademy.org/",
+    "evidence": [
+      "page (WebFetch): \"The Bridge Academy Charter School\", 160 Pulaski St., Bridgeport, CT 06608 (own ZIP), (203) 336-9999",
+      "GuideStar gives the same domain",
+      "thebridgeacademy.org is a Coatesville, PA nonprofit, rejected"
+    ],
+    "colors": {
+      "primary": "#334aff",
+      "secondary": "#7c7c78"
+    },
+    "logo": "https://media.brand.dev/0219e2a0-fa56-49e7-83dd-7a1cd6425291.jpg",
+    "creditsSpent": 10,
+    "previousDomain": null,
+    "previousOutcome": "unresolved"
+  },
+  {
+    "leaid": "0901360",
+    "district": "Eastern Connecticut Regional Educational Service Center (EAS",
+    "outcome": "confirmed",
+    "domain": "eastconn.org",
+    "url": "https://www.eastconn.org/",
+    "evidence": [
+      "live title \"Home - EASTCONN\"",
+      "page: Hampton 06247 (HQ), 860; indexed: 896 Main Street, Willimantic, CT 06226 (own ZIP)"
+    ],
+    "colors": {
+      "primary": "#6a50e4",
+      "secondary": "#046c9d"
+    },
+    "logo": "https://media.brand.dev/fba65272-c212-4407-b071-561a1ae7f134.png",
+    "creditsSpent": 10,
+    "previousDomain": null,
+    "previousOutcome": "unresolved"
+  },
+  {
+    "leaid": "0900014",
+    "district": "Common Ground High School District",
+    "outcome": "wrong-before",
+    "domain": "commongroundct.org",
+    "url": "https://www.commongroundct.org/",
+    "evidence": [
+      "page names \"Common Ground High School\"; contact page: 358 Springside Avenue, New Haven, CT 06515 (own ZIP), (203) 389-4333",
+      "earlier guess hsc.nhps.net is High School in the Community, another New Haven Public Schools school",
+      "no brand pulled: credit cap reached"
+    ],
+    "colors": null,
+    "logo": null,
+    "creditsSpent": 0,
+    "previousDomain": "hsc.nhps.net",
+    "previousOutcome": "blocked"
+  },
+  {
+    "leaid": "0903570",
+    "district": "Regional School District 11",
+    "outcome": "confirmed",
+    "domain": "parishhill.org",
+    "url": "https://www.parishhill.org/",
+    "evidence": [
+      "CSDE state district-website list (archived 2017) lists parishhill.org for REGIONAL SCHOOL DISTRICT 11",
+      "page (WebFetch): Parish Hill Middle/High School, 304 Parish Hill Road, Chaplin, CT 06235 (own ZIP), 860-455-9584",
+      "RD11 runs only Parish Hill; indexed page parishhill.org/district/ is titled \"REGIONAL DISTRICT #11\"",
+      "no brand pulled: credit cap reached"
+    ],
+    "colors": null,
+    "logo": null,
+    "creditsSpent": 0,
+    "previousDomain": null,
+    "previousOutcome": "unresolved"
+  },
+  {
+    "leaid": "0900222",
+    "district": "Judicial Centers",
+    "outcome": "unresolved",
+    "domain": null,
+    "url": null,
+    "evidence": [
+      "a state agency's education programme for juveniles (CT Judicial Branch), not a school district; no school website of its own",
+      "only jud.ct.gov, a state government portal, which the rules reject"
+    ],
+    "colors": null,
+    "logo": null,
+    "creditsSpent": 0,
+    "previousDomain": null,
+    "previousOutcome": "unresolved"
+  },
+  {
+    "leaid": "0900027",
+    "district": "Department of Mental Health and Addiction Services",
+    "outcome": "unresolved",
+    "domain": null,
+    "url": null,
+    "evidence": [
+      "a state agency (CT DMHAS), not a school district; only portal.ct.gov/dmhas, a state government portal, which the rules reject"
+    ],
+    "colors": null,
+    "logo": null,
+    "creditsSpent": 0,
+    "previousDomain": null,
+    "previousOutcome": "unresolved"
+  }
+]

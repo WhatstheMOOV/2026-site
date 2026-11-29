@@ -218,6 +218,7 @@ function readBrand(brand) {
           url: v.url,
           aspect: (v.resolution && v.resolution.aspect_ratio) || null,
           type: v.type || null,
+          px: v.resolution ? Math.max(v.resolution.width || 0, v.resolution.height || 0) : null,
         });
       }
       Object.values(v).forEach(walkLogo);
@@ -231,7 +232,11 @@ function readBrand(brand) {
     const raster = /\.(png|jpg|jpeg|webp)(\?|$)/i.test(e.url);
     const a = e.aspect && e.aspect > 0 ? e.aspect : 1;
     // Distance from square, in log space so 2:1 and 1:2 cost the same.
-    return (raster ? 0 : 100) + Math.abs(Math.log(a)) - (e.type === 'icon' ? 0.15 : 0);
+    // A favicon is perfectly square, so squareness alone picked 16x16 icons
+    // over real logos -- Danbury and Enfield printed as blurry 16px blobs. A
+    // logo under 96px only wins when nothing bigger exists.
+    const tiny = e.px !== null && e.px < 96 ? 50 : 0;
+    return (raster ? 0 : 100) + tiny + Math.abs(Math.log(a)) - (e.type === 'icon' ? 0.15 : 0);
   };
   cands.sort((x, y) => score(x) - score(y));
   const logo = cands.length ? cands[0].url : null;
