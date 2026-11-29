@@ -65,6 +65,12 @@ for (const ST of states) {
     logoOverrides = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'districts', `${ST}-logo-overrides.json`), 'utf8')).overrides || {};
   } catch (_) { /* none */ }
 
+  // The logo gate (scripts/card/logo_qa.py): tile logos come back as discs.
+  let logoQa = {};
+  try {
+    logoQa = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'logos', `${ST}.json`), 'utf8')).schools || {};
+  } catch (_) { /* not checked yet */ }
+
   // Drop this state's previous rows first, so a re-run after a rules change
   // removes records for districts that are no longer accepted.
   for (const [slug, rec] of Object.entries(out)) {
@@ -98,6 +104,8 @@ for (const ST of states) {
       backgroundImageSource: (published[s.slug] && published[s.slug].sourceUrl) || null,
       showColors: Boolean(d.colors),
       showLogo: Boolean(logoUrl),
+      ...(logoQa[s.slug] && logoQa[s.slug].fill && logoQa[s.slug].logo === logoUrl
+        ? { logo: logoQa[s.slug].fill, logoSource: logoUrl, logoFill: true } : {}),
       tier: 0.5,
       source: 'district-enrichment',
     };
