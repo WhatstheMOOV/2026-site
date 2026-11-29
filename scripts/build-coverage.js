@@ -30,6 +30,23 @@ const enriched = require('../data/schools.json');
 let promoted = {};
 try { promoted = require('../data/schools-district.json').schools || {}; } catch (_) {}
 
+// quahog booth roster and moov-print status, from scripts/quahog-status.py.
+let quahog = null;
+try { quahog = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'quahog-status.json'), 'utf8')); } catch (_) {}
+const slugState = new Map();
+for (const f of fs.readdirSync(NAT).filter((x) => /^[A-Z]{2}\.json$/.test(x))) {
+  for (const sc of JSON.parse(fs.readFileSync(path.join(NAT, f), 'utf8')).schools) slugState.set(sc.slug, sc.state);
+}
+for (const [k, v] of Object.entries(enriched)) if (!slugState.has(k)) slugState.set(k, (v.state || 'NY').toUpperCase());
+const quahogByState = {}, printedByState = {};
+let quahogOther = 0, printedOther = 0;
+for (const r of (quahog && quahog.records) || []) {
+  const st = slugState.get(r.slug);
+  if (!st) { quahogOther++; if (r.printedAt) printedOther++; continue; }
+  quahogByState[st] = (quahogByState[st] || 0) + 1;
+  if (r.printedAt) printedByState[st] = (printedByState[st] || 0) + 1;
+}
+
 const tier05ByState = {};
 for (const r of Object.values(promoted)) {
   const st = (r.state || '').toUpperCase();
@@ -51,6 +68,11 @@ let totals = {
   withColors: 0, creditsSpent: 0,
   tier05Schools: Object.keys(promoted).length,
   brandedSchools: 0,
+  onQuahog: quahog ? quahog.records.length : 0,
+  printed: quahog ? quahog.records.filter((r) => r.printedAt).length : 0,
+  quahogWithTapUrl: quahog ? quahog.records.filter((r) => r.hasTapUrl).length : 0,
+  quahogOther, printedOther,
+  quahogSnapshotAt: quahog ? quahog.snapshotAt : null,
   slugs: 0,
   slugsOverChipBudget: 0,
 };
@@ -68,6 +90,8 @@ for (const f of fs.readdirSync(NAT).filter((x) => /^[A-Z]{2}\.json$/.test(x))) {
     districts: districtIds.size,
     tier1Schools: tier1ByState[st] || 0,
     tier05Schools: tier05ByState[st] || 0,
+    onQuahog: quahogByState[st] || 0,
+    printed: printedByState[st] || 0,
     resolved: 0, accepted: 0, review: 0, blocked: 0, unresolved: 0,
     withColors: 0, withLogo: 0, credits: 0,
     slugs: nat.schools.length,
