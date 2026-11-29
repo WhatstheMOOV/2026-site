@@ -10,7 +10,8 @@
  * Lyman Memorial's district is "Lebanon School District" in the CCD and
  * "Lebanon Public Schools" in the tracker. Names are matched within the state
  * only (a Lebanon in Ohio is not one in Connecticut) after dropping the
- * generic words districts dress their names in. A name that matches two
+ * generic words districts dress their names in. Values that are not a product
+ * name ("For Review", "District has its own SIS") are skipped. A name that matches two
  * tracker rows is left out -- a wrong vendor in the headline costs more than
  * the generic one. "For Review" rows are not an answer and are skipped.
  *
@@ -83,7 +84,10 @@ const add = (map, st, k, sis) => {
 };
 for (const [key, sis] of Object.entries(tracker)) {
   const [st, name] = key.split('|');
-  if (!sis || /review/i.test(sis)) { skippedReview++; continue; }
+  // Only a product name can go in the headline: "For Review" is not an answer,
+  // and "District has its own SIS" would read "...manually in District has its
+  // own SIS?".
+  if (!sis || /review|own sis/i.test(sis)) { skippedReview++; continue; }
   add(strict, st, norm(name), sis);
   add(relaxed, st, loose(name), sis);
   relaxedName.set(`${st}|${loose(name)}`, name);
