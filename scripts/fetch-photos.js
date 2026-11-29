@@ -329,12 +329,22 @@ async function main() {
 
   const dir = path.join(ROOT, 'data', 'photos');
   fs.mkdirSync(dir, { recursive: true });
+
+  // Merge into what is already there. A run limited by --slugs or --limit only
+  // knows about the schools it touched, and writing its results over the
+  // state's files replaced a 381-entry Connecticut review list with one school.
+  const readJson = (f, dflt) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch (_) { return dflt; } };
+  const touched = new Set(list.map((s) => s.slug));
+
   if (LIVE) {
-    fs.writeFileSync(path.join(dir, `${ST}.json`),
-      JSON.stringify({ state: ST, count: Object.keys(out).length, photos: out }, null, 1) + '\n');
+    const f = path.join(dir, `${ST}.json`);
+    const photos = { ...(readJson(f, {}).photos || {}), ...out };
+    fs.writeFileSync(f, JSON.stringify({ state: ST, count: Object.keys(photos).length, photos }, null, 1) + '\n');
   }
-  fs.writeFileSync(path.join(dir, `${ST}-no-photo.json`),
-    JSON.stringify({ state: ST, count: review.length, schools: review }, null, 1) + '\n');
+  const rf = path.join(dir, `${ST}-no-photo.json`);
+  const kept = (readJson(rf, {}).schools || []).filter((r) => !touched.has(r.slug));
+  const schoolsNoPhoto = [...kept, ...review];
+  fs.writeFileSync(rf, JSON.stringify({ state: ST, count: schoolsNoPhoto.length, schools: schoolsNoPhoto }, null, 1) + '\n');
 
   const covered = list.length ? (100 * (ok || list.filter((s) => true).length * 0) / list.length) : 0;
   console.log(JSON.stringify({
