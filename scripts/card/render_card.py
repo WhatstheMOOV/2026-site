@@ -502,7 +502,7 @@ def draw_year_strip(card, top, left, right, height, strip_color,
                     year_left, year_right, year_color,
                     logo_img, logo_border_color, font_override,
                     show_logo_circle=True, safe_inset=0, year_label="",
-                    right_logo=None):
+                    right_logo=None, logo_fill=False):
     """Draw the year strip with an oversized logo circle that overflows it.
 
     `safe_inset` keeps the year text away from the strip's left and right
@@ -639,7 +639,14 @@ def draw_year_strip(card, top, left, right, height, strip_color,
             draw.ellipse(badge_box, fill=badge_fill,
                          outline=logo_border_color, width=border_w)
 
-        if logo_trimmed is not None:
+        if logo_trimmed is not None and logo_fill:
+            # A disc cut from a tile logo (scripts/card/logo_qa.py) fills the
+            # badge up to its border instead of sitting in it as a square.
+            inner = diameter - 2 * border_w
+            disc = logo_img.convert("RGBA").resize((inner, inner), Image.LANCZOS)
+            card.alpha_composite(disc, (cx - inner // 2, cy - inner // 2))
+            draw.ellipse(badge_box, outline=logo_border_color, width=border_w)
+        elif logo_trimmed is not None:
             wide = logo_trimmed.size[0] > 1.6 * logo_trimmed.size[1]
             inner_w = int(diameter * (0.82 if wide else 0.72))
             inner_h = int(diameter * 0.72)
@@ -831,7 +838,8 @@ def render_card(data, output_path):
                     year_label=str(data.get("yearLabel", "")),
                     right_logo=load_image_safe(
                         _pick(data, "yearRightLogoPath", "yearRightLogoUrl",
-                              "yearRightLogo")))
+                              "yearRightLogo")),
+                    logo_fill=bool(data.get("logoFill")))
 
     # ---------- Student name (bottom left) ----------
     name_color = rgba(ink) if show_colors else (17, 17, 17, 255)

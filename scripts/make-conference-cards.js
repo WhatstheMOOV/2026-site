@@ -100,8 +100,35 @@ function recordFor(slug) {
   return null;
 }
 
+// The logo gate (scripts/card/logo_qa.py): per state, which logos pass and
+// which tiles were turned into discs. A card is only made from a clean logo.
+const qaCache = {};
+function logoQa(st) {
+  if (!st) return null;
+  if (!(st in qaCache)) {
+    try {
+      qaCache[st] = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'logos', `${st}.json`), 'utf8')).schools;
+    } catch (_) { qaCache[st] = null; }
+  }
+  return qaCache[st];
+}
+
+/** Why this card should not be made, or [] when it is clean. */
+function blockers(slug, rec) {
+  const why = [];
+  if (!rec.colors || !rec.colors.primary) why.push('no colours');
+  if (!rec.backgroundImage) why.push('no approved photo');
+  const qa = logoQa(rec.state || STATE);
+  if (!qa) why.push(`no logo check for ${rec.state || STATE} -- run scripts/card/logo_qa.py`);
+  else if (!qa[slug]) why.push('logo not checked');
+  else why.push(...qa[slug].issues.map((i) => 'logo ' + i));
+  return why;
+}
+
 function cardJson(rec) {
-  const logo = rec.logo || rec.logoAny || null;
+  const qa = (logoQa(rec.state || STATE) || {})[rec.slug] || {};
+  // A tile logo goes on as the disc the gate cut from it, filling the badge.
+  const logo = qa.fill || rec.logo || rec.logoAny || null;
   const j = {
     schoolName: rec.name,
     studentName: STUDENT,
@@ -123,6 +150,7 @@ function cardJson(rec) {
     j.colors = { primary: rec.colors.primary, secondary: rec.colors.secondary || '#666666' };
   }
   if (logo) j.logoUrl = logo;
+  if (qa.fill) j.logoFill = true;
   if (rec.backgroundImage) j.backgroundImageUrl = rec.backgroundImage;
   return j;
 }
@@ -142,11 +170,15 @@ function main() {
   const tmp = path.join(OUT, '.json');
   fs.mkdirSync(tmp, { recursive: true });
 
-  const made = [], missing = [], plain = [];
+  const made = [], missing = [], plain = [], blocked = {};
   for (const slug of slugs) {
     const rec = recordFor(slug);
     if (!rec) { missing.push(slug); continue; }
     if (!rec.colors) plain.push(slug);
+    // All or nothing: a card with a blurry, squashed or missing logo, no
+    // colours or no photo is not made at all. --force overrides, by hand.
+    const why = blockers(slug, rec);
+    if (why.length && !argv.includes('--force')) { blocked[slug] = why; continue; }
 
     const jf = path.join(tmp, `${slug}.json`);
     fs.writeFileSync(jf, JSON.stringify(cardJson(rec), null, 1));
@@ -184,6 +216,8 @@ function main() {
     withColors: made.filter((m) => m.colors).length,
     withLogo: made.filter((m) => m.logo).length,
     plainCards: plain.length,
+    blocked: Object.keys(blocked).length,
+    blockedWhy: blocked,
     failed: missing,
   }, null, 2));
 }
