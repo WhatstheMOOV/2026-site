@@ -1,10 +1,689 @@
 {
  "school": "quahog",
- "snapshotAt": "2026-11-29 21:53 UTC",
+ "snapshotAt": "2026-11-29 22:14 UTC",
  "records": [
+  {
+   "slug": "a-prince-tech-hs",
+   "name": "A. I. Prince Technical High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "acad-aerospace-eng",
+   "name": "Academy of Aerospace and Engineering",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "acad-comp-east-h-ct",
+   "name": "Academy of Computer Science and Engineering Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "acad-computer-sc-ct",
+   "name": "Academy of Computer Science and Engineering",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "acad-information-ct",
+   "name": "The Academy of Information Technology & Engineering",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "acad-intl-studie-ct",
+   "name": "Academy of International Studies 6-12",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "acad-sci-innovation",
+   "name": "Academy of Science and Innovation",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "aerospace-hydros-ct",
+   "name": "Aerospace/Hydrospace Engineering and Physical Sciences Magne",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "amity-middle-bet-ct",
+   "name": "Amity Middle School: Bethany",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "amity-middle-orange",
+   "name": "Amity Middle School: Orange",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "amity-reg-hs",
+   "name": "Amity Regional High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "ansonia-hs-ct",
+   "name": "Ansonia High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "ansonia-ms-ct",
+   "name": "Ansonia Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "arts-at-capitol-ct",
+   "name": "Arts at the Capitol Theater Magnet School (ACT)",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "avon-high-school",
+   "name": "Avon High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "avon-ms-ct",
+   "name": "Avon Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "bacon-academy",
+   "name": "Bacon Academy",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "bassick-hs",
+   "name": "Bassick High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "bedford-ms-ct",
+   "name": "Bedford Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "beman-ms",
+   "name": "Beman Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "bennie-dover-jac-ct",
+   "name": "Bennie Dover Jackson Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "berlin-hs",
+   "name": "Berlin High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "betances-stem-ma-ct",
+   "name": "Betances STEM Magnet School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "bethel-hs-ct",
+   "name": "Bethel High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "betsy-ross-arts-ct",
+   "name": "Betsy Ross Arts Magnet School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "biotechnology-re-ct",
+   "name": "Biotechnology Research & Zoological Studies Magnet High Scho",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "bloomfield-hs-ct",
+   "name": "Bloomfield High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "branford-hs-ct",
+   "name": "Branford High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "bridge-academy-ct",
+   "name": "The Bridge Academy",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "bridgeport-milit-ct",
+   "name": "Bridgeport Military Academy",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "brien-mcmahon-hs",
+   "name": "Brien McMahon High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "bristol-arts-inn-ct",
+   "name": "Bristol Arts and Innovation Magnet School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "bristol-central-hs",
+   "name": "Bristol Central High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "bristol-eastern-hs",
+   "name": "Bristol Eastern High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "bristow-ms-ct",
+   "name": "Bristow Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "brookfield-hs-ct",
+   "name": "Brookfield High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "brownstone-is",
+   "name": "Brownstone Intermediate School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "bullard-havens-t-ct",
+   "name": "Bullard-Havens Technical High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "bunnell-hs",
+   "name": "Bunnell High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "canton-hs-ct",
+   "name": "Canton High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "canton-ms-ct",
+   "name": "Canton Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "capt-nathan-hale",
+   "name": "Capt. Nathan Hale School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "carmen-arace-is",
+   "name": "Carmen Arace Intermediate School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "carrigan-5-6-is",
+   "name": "Carrigan 5/6 Intermediate School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "catherine-mcgee-ms",
+   "name": "Catherine M. McGee Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "central-hs-ct",
+   "name": "Central High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "cheshire-hs",
+   "name": "Cheshire High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "chippens-hill-ms",
+   "name": "Chippens Hill Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "city-hill-ms",
+   "name": "City Hill Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "classical-magnet",
+   "name": "Classical Magnet School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "cloonan-school",
+   "name": "Cloonan School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "coleytown-ms",
+   "name": "Coleytown Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "conard-hs",
+   "name": "Conard High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "cooperative-high-ct",
+   "name": "Cooperative High School - Inter-District Magnet",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "coventry-hs-ct",
+   "name": "Coventry High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "crosby-hs",
+   "name": "Crosby High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "cross-street-is",
+   "name": "Cross Street Intermediate School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "ctr-global-studies",
+   "name": "Center for Global Studies",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "danbury-hs-ct",
+   "name": "Danbury High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "daniel-hand-hs",
+   "name": "Daniel Hand High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "darien-hs",
+   "name": "Darien High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "david-wooster-ms",
+   "name": "David Wooster Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "derby-hs-ct",
+   "name": "Derby High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "dodd-ms",
+   "name": "Dodd Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "dolan-school",
+   "name": "Dolan School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "e-goodwin-tech-hs",
+   "name": "E. C. Goodwin Technical High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "e-o-smith-hs",
+   "name": "E. O. Smith High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "east-granby-hs",
+   "name": "East Granby High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "east-granby-ms",
+   "name": "East Granby Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "east-hampton-hs-ct",
+   "name": "East Hampton High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "east-hampton-ms-ct",
+   "name": "East Hampton Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
   {
    "slug": "east-hartford-hs",
    "name": "East Hartford High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "east-hartford-ms",
+   "name": "East Hartford Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "east-haven-hs",
+   "name": "East Haven High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "edison-ms-ct",
+   "name": "Edison Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "eli-terry-jr-ms",
+   "name": "Eli Terry Jr. Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "eli-whitney-tech-hs",
+   "name": "Eli Whitney Technical High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "elisabeth-bennet-ct",
+   "name": "Elisabeth M. Bennet Academy",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "ella-grasso-tech-hs",
+   "name": "Ella T. Grasso Technical High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "ellington-hs-ct",
+   "name": "Ellington High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "ellington-ms",
+   "name": "Ellington Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "emmett-brien-tec-ct",
+   "name": "Emmett O'Brien Technical High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "enfield-hs",
+   "name": "Enfield High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "eng-sci-universi-ct",
+   "name": "Engineering - Science University Magnet School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "fairfield-ludlow-ct",
+   "name": "Fairfield Ludlowe High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "fairfield-warde-hs",
+   "name": "Fairfield Warde High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "fairfield-woods-ms",
+   "name": "Fairfield Woods Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "farmington-hs-ct",
+   "name": "Farmington High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "francis-maloney-hs",
+   "name": "Francis T. Maloney High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "francis-walsh-is",
+   "name": "Francis Walsh Intermediate School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "frank-ward-strong",
+   "name": "Frank Ward Strong School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "gideon-welles",
+   "name": "Gideon Welles School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "glastonbury-hs",
+   "name": "Glastonbury High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "global-experienc-ct",
+   "name": "Global Experience Magnet School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "granby-mem-hs",
+   "name": "Granby Memorial High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "great-oaks-ch-ct",
+   "name": "Great Oaks Charter School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "great-path-acad-ct",
+   "name": "Great Path Academy at CT State Manchester",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "greater-hartford-ct",
+   "name": "Greater Hartford Academy of the Arts High School - Full Day",
    "conferenceCard": true,
    "hasTapUrl": true,
    "printedAt": null
@@ -17,8 +696,953 @@
    "printedAt": null
   },
   {
+   "slug": "griswold-ms",
+   "name": "Griswold Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "griswold-soule-s-ct",
+   "name": "Griswold Soule Street Academy",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "groton-ms",
+   "name": "Groton Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "h-ellis-tech-hs",
+   "name": "H. H. Ellis Technical High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "h-wilcox-tech-hs",
+   "name": "H. C. Wilcox Technical High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "haddam-ki-killin-ct",
+   "name": "Haddam-Killingworth Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "haddam-killingwo-ct",
+   "name": "Haddam-Killingworth High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "hall-high-school",
+   "name": "Hall High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "hamden-hs",
+   "name": "Hamden High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "hamden-ms",
+   "name": "Hamden Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "har-bur-ms",
+   "name": "Har-Bur Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "harborside-ms",
+   "name": "Harborside Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "harry-b-flood-ms",
+   "name": "Harry B. Flood Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "harry-bailey-ms",
+   "name": "Harry M. Bailey Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "hartford-magnet-ct",
+   "name": "Hartford Magnet Trinity College Academy",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "hartford-public-hs",
+   "name": "Hartford Public High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "henry-abbott-tec-ct",
+   "name": "Henry Abbott Technical High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "henry-james-mem",
+   "name": "Henry James Memorial School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "high-in-comm",
+   "name": "High School in the Community",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "hill-reg-career-hs",
+   "name": "Hill Regional Career High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "hillcrest-ms-ct",
+   "name": "Hillcrest Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "howell-cheney-te-ct",
+   "name": "Howell Cheney Technical High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "illing-ms",
+   "name": "Illing Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "information-tech-ct",
+   "name": "Information Technology & Software Engineering Magnet High Sc",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "interdistrict-ar-ct",
+   "name": "Interdistrict School for Arts and Communication",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "intermediate",
+   "name": "Intermediate School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "irving-robbins-ms",
+   "name": "Irving A. Robbins Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "j-wright-tech-hs",
+   "name": "J. M. Wright Technical High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "james-h-moran-ms",
+   "name": "James H. Moran Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "james-hillhouse-hs",
+   "name": "James Hillhouse High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "jared-eliot",
+   "name": "Jared Eliot School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "jockey-hollow",
+   "name": "Jockey Hollow School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "john-kenn-plants-ct",
+   "name": "John F. Kennedy Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "john-kennedy-hs-ct",
+   "name": "John F. Kennedy High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "john-wallace-ms",
+   "name": "John Wallace Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "jonathan-law-hs",
+   "name": "Jonathan Law High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "joseph-depaolo-ms",
+   "name": "Joseph A. Depaolo Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "joseph-foran-hs",
+   "name": "Joseph A. Foran High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "killingly-hs",
+   "name": "Killingly High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "killingly-is",
+   "name": "Killingly Intermediate School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "king-philip-ms-ct",
+   "name": "King Philip Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "kinsella-magnet-ct",
+   "name": "Kinsella Magnet School of Performing Arts: High School Campu",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "lakeview-hs-ct",
+   "name": "Lakeview High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "lebanon-ms-ct",
+   "name": "Lebanon Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "ledyard-hs",
+   "name": "Ledyard High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "ledyard-ms",
+   "name": "Ledyard Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "leonard-j-tyl-ms",
+   "name": "Leonard J. Tyl Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "lincoln-ms-ct",
+   "name": "Lincoln Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "lyman-hall-hs",
+   "name": "Lyman Hall High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "lyman-mem-hs",
+   "name": "Lyman Memorial High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "lyme-old-lyme-hs",
+   "name": "Lyme-Old Lyme High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "m-l-king-jr-ms",
+   "name": "M. L. King Jr. Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "mabelle-avery-ms",
+   "name": "Mabelle B. Avery Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "manchester-hs-ct",
+   "name": "Manchester High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "marine-sci-magne-ct",
+   "name": "Marine Science Magnet High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "martin-kellogg-ms",
+   "name": "Martin Kellogg Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "masuk-hs",
+   "name": "Masuk High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "mcdonough-ms-ct",
+   "name": "McDonough Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "memorial-ms-ct",
+   "name": "Memorial Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "metropolitan-bus-ct",
+   "name": "Metropolitan Business Academy",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "middlebrook",
+   "name": "Middlebrook School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "middlesex-ms",
+   "name": "Middlesex Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "middletown-hs-ct",
+   "name": "Middletown High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "milner-ms",
+   "name": "Milner Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "montville-hs",
+   "name": "Montville High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "morgan",
+   "name": "The Morgan School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "n-branford-hs",
+   "name": "North Branford High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "n-branford-is",
+   "name": "North Branford Intermediate School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "nathan-hale-ms-ct",
+   "name": "Nathan Hale Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "nathan-hale-ray-hs",
+   "name": "Nathan Hale-Ray High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "nathan-hale-ray-ms",
+   "name": "Nathan Hale-Ray Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "naugatuck-hs",
+   "name": "Naugatuck High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
    "slug": "new-britain-hs",
    "name": "New Britain High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "new-canaan-hs",
+   "name": "New Canaan High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "new-fairfield-hs",
+   "name": "New Fairfield High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "new-fairfield-ms",
+   "name": "New Fairfield Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "new-haven-acad",
+   "name": "New Haven Academy",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "new-london-hs-ct",
+   "name": "New London High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "new-milford-hs-ct",
+   "name": "New Milford High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "newington-hs",
+   "name": "Newington High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "newtown-hs-ct",
+   "name": "Newtown High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "newtown-ms-ct",
+   "name": "Newtown Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "nonnewaug-hs",
+   "name": "Nonnewaug High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "north-end-ms",
+   "name": "North End Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "north-haven-hs",
+   "name": "North Haven High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "northwestern-reg-hs",
+   "name": "Northwestern Regional High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "northwestern-reg-ms",
+   "name": "Northwestern Regional Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "norwalk-hs-ct",
+   "name": "Norwalk High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "norwich-free-acad",
+   "name": "Norwich Free Academy",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "norwich-tech-hs",
+   "name": "Norwich Technical High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "old-saybrook-ms",
+   "name": "Old Saybrook Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "old-saybrook-shs",
+   "name": "Old Saybrook Senior High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "oliver-wolcott-t-ct",
+   "name": "Oliver Wolcott Technical High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "orville-platt-hs",
+   "name": "Orville H. Platt High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "p-tech-norwalk",
+   "name": "P-TECH Norwalk",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "park-city-prep-ch",
+   "name": "Park City Prep Charter School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "pathways-acad-te-ct",
+   "name": "Pathways Academy of Technology and Design",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "perry-hill-es",
+   "name": "Perry Hill Elementary School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "plainfield-central",
+   "name": "Plainfield Central School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "plainfield-hs-ct",
+   "name": "Plainfield High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "plainville-hs",
+   "name": "Plainville High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "platt-tech-hs",
+   "name": "Platt Technical High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "pomperaug-reg-hs",
+   "name": "Pomperaug Regional High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "ponus-ridge-stea-ct",
+   "name": "Ponus Ridge STEAM Academy",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "portland-hs-ct",
+   "name": "Portland High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "portland-ms-ct",
+   "name": "Portland Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "quinebaug-middle-ct",
+   "name": "Quinebaug Middle College",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "reed-is",
+   "name": "Reed Intermediate School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "rham-high-school",
+   "name": "RHAM High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "rham-ms",
+   "name": "RHAM Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "ridgefield-hs-ct",
+   "name": "Ridgefield High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "rippowam-ms",
+   "name": "Rippowam Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "robert-fitch-hs",
+   "name": "Robert E. Fitch High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "rochambeau-ms",
+   "name": "Rochambeau Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "rockville-hs",
+   "name": "Rockville High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "roger-ludlowe-ms",
+   "name": "Roger Ludlowe Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "roton-ms",
+   "name": "Roton Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "saxe-ms",
+   "name": "Saxe Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "schaghticoke-ms",
+   "name": "Schaghticoke Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "sci-techn-new-lo-ct",
+   "name": "Science and Technology Magnet Pathway for Middle Grades",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "sci-technology-m-ct",
+   "name": "Science and Technology Magnet Pathway for High School Grades",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "scofield-ms",
+   "name": "Scofield Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "sedgwick-ms",
+   "name": "Sedgwick Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "seymour-ms-ct",
+   "name": "Seymour Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "shelton-hs-ct",
+   "name": "Shelton High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "shepaug-valley",
+   "name": "Shepaug Valley School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "silas-deane-ms",
+   "name": "Silas Deane Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "simsbury-hs",
+   "name": "Simsbury High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "slade-ms",
+   "name": "Slade Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "smith-ms-ct",
+   "name": "Smith Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "somers-hs",
+   "name": "Somers High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "sound-school",
+   "name": "Sound School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "south-windsor-hs",
+   "name": "South Windsor High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "southington-hs",
+   "name": "Southington High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "sport-medical-sc-ct",
+   "name": "Sport and Medical Sciences Academy",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "stafford-ms-ct",
+   "name": "Stafford Middle School",
    "conferenceCard": true,
    "hasTapUrl": true,
    "printedAt": null
@@ -31,6 +1655,118 @@
    "printedAt": null
   },
   {
+   "slug": "staples-hs",
+   "name": "Staples High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "stonington-hs",
+   "name": "Stonington High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "stonington-ms",
+   "name": "Stonington Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "stratford-hs-ct",
+   "name": "Stratford High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "suffield-hs",
+   "name": "Suffield High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "suffield-ms",
+   "name": "Suffield Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "sunset-ridge-ms-ct",
+   "name": "Sunset Ridge Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "swift-ms-ct",
+   "name": "Swift Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "teachers-mem-glo-ct",
+   "name": "Teachers' Memorial Global Studies Magnet Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "terryville-hs",
+   "name": "Terryville High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "thomaston-center",
+   "name": "Thomaston Center School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "three-rivers-mid-ct",
+   "name": "Three Rivers Middle College Magnet School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "timothy-edwards",
+   "name": "Timothy Edwards School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "tolland-ms",
+   "name": "Tolland Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "tomlinson-ms-ct",
+   "name": "Tomlinson Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "torrington-hs-ct",
+   "name": "Torrington High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
    "slug": "trumbull-hs",
    "name": "Trumbull High School",
    "conferenceCard": true,
@@ -38,8 +1774,197 @@
    "printedAt": null
   },
   {
+   "slug": "turn-river",
+   "name": "Turn of River School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "tyrrell-ms",
+   "name": "Tyrrell Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "university-high-ct",
+   "name": "University High School of Science and Engineering",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "valley-reg-hs",
+   "name": "Valley Regional High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "vinal-tech-hs",
+   "name": "Vinal Technical High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "warren-harding-h-ct",
+   "name": "Warren Harding High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "washington-ms-ct",
+   "name": "Washington Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "waterbury-arts-m-ct",
+   "name": "Waterbury Arts Magnet School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "waterbury-career-ct",
+   "name": "Waterbury Career Academy",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "watertown-hs-ct",
+   "name": "Watertown High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "weaver-hs-ct",
+   "name": "Weaver High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
    "slug": "west-haven-hs",
    "name": "West Haven High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "west-rocks-ms",
+   "name": "West Rocks Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "west-shore-ms",
+   "name": "West Shore Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "westbrook-ms-ct",
+   "name": "Westbrook Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "westhill-hs-ct",
+   "name": "Westhill High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "weston-hs-ct",
+   "name": "Weston High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "weston-ms-ct",
+   "name": "Weston Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "wethersfield-hs",
+   "name": "Wethersfield High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "wheeler-hs-ct",
+   "name": "Wheeler High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "wilbur-cross-hs",
+   "name": "Wilbur Cross High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "william-johnston-ms",
+   "name": "William J. Johnston Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "wilton-hs-ct",
+   "name": "Wilton High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "windham-hs-ct",
+   "name": "Windham High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "windham-tech-hs",
+   "name": "Windham Technical High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "windsor-locks-ms",
+   "name": "Windsor Locks Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "wolcott-hs",
+   "name": "Wolcott High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null
+  },
+  {
+   "slug": "woodstock-acad",
+   "name": "The Woodstock Academy",
    "conferenceCard": true,
    "hasTapUrl": true,
    "printedAt": null
