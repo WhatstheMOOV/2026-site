@@ -4,8 +4,29 @@
     {
       "name": "2026-site",
       "runtimeExecutable": "node",
-      "runtimeArgs": ["scripts/dev-server.js", "3123"],
+      "runtimeArgs": [
+        "scripts/dev-server.js",
+        "3123"
+      ],
       "port": 3123
+    },
+    {
+      "name": "web-card-print",
+      "runtimeExecutable": "sh",
+      "runtimeArgs": [
+        "-c",
+        "cd /Users/kevincamson/Desktop/2026-site/2026-site/.claude/worktrees/web-card-print && exec node scripts/dev-server.js 3124"
+      ],
+      "port": 3124
+    },
+    {
+      "name": "pipeline-dashboard",
+      "runtimeExecutable": "sh",
+      "runtimeArgs": [
+        "-c",
+        "cd /Users/kevincamson/Desktop/2026-site/2026-site/.claude/worktrees/web-card-print && exec node scripts/dev-server.js 3125"
+      ],
+      "port": 3125
     }
   ]
 }
