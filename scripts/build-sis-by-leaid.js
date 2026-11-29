@@ -128,6 +128,34 @@ for (const f of fs.readdirSync(NAT).filter((x) => /^[A-Z]{2}\.json$/.test(x))) {
   }
 }
 
+// Research agents' answers (data/districts/<ST>-agent-sis.json), for districts
+// the tracker doesn't cover. Trusted only when the evidence link's hostname
+// names the vendor, or it is a parent-portal host serving the vendor's path --
+// a /genesis path on the district's main website is not proof.
+// The tracker still wins wherever it has an answer.
+const VENDOR = [
+  [/genesis/i, 'Genesis'], [/powerschool/i, 'PowerSchool'], [/infinitecampus/i, 'Infinite Campus'],
+  [/realtime/i, 'RealTime'], [/oncourse/i, 'OnCourse'], [/skyward/i, 'Skyward'],
+  [/myfollett|aspen/i, 'Aspen/X2'], [/schooltool/i, 'SchoolTool'], [/synergy|edupoint/i, 'Synergy'],
+];
+stats.fromAgents = 0;
+stats.agentRejected = 0;
+const DIS = path.join(ROOT, 'data', 'districts');
+for (const f of fs.readdirSync(DIS).filter((x) => /-agent-sis\.json$/.test(x))) {
+  for (const [leaid, a] of Object.entries(JSON.parse(fs.readFileSync(path.join(DIS, f), 'utf8')))) {
+    if (out[leaid]) continue;
+    let host = '', pth = '';
+    try { const u = new URL(a.evidence); host = u.hostname; pth = u.pathname; } catch (_) { /* not a URL */ }
+    // A district running the vendor on its own parent-portal host
+    // (parents.edison.k12.nj.us/genesis/sis/view) counts as well.
+    const portalHost = /^(parents|students|portal|parentportal|sis)\./i.test(host);
+    const hit = VENDOR.find(([re]) => re.test(host)) || (portalHost && VENDOR.find(([re]) => re.test(pth)));
+    if (!hit || !new RegExp(hit[1].split(/[ /]/)[0], 'i').test(a.sis)) { stats.agentRejected++; continue; }
+    out[leaid] = hit[1];
+    stats.fromAgents++;
+  }
+}
+
 const sorted = {};
 for (const k of Object.keys(out).sort()) sorted[k] = out[k];
 fs.writeFileSync(path.join(NAT, 'sis-by-leaid.json'), JSON.stringify(sorted) + '\n');
