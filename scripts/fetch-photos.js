@@ -1,0 +1,295 @@
+'use strict';
+
+/**
+ * Building photos, one per school, so a page is never finished without one.
+ *
+ * Colours and a logo come from the district and are shared by every school in
+ * it: 13,265 lookups cover 39,715 schools. A photo cannot be inherited — every
+ * building is different — so it is the only part that costs per school, and
+ * the only reason a page is ever incomplete.
+ *
+ * Order, cheapest and safest first:
+ *
+ *   1. Street View metadata      free       does imagery exist at these coords?
+ *   2. Street View static image  ~$0.007    the CCD's own lat/long
+ *   3. SerpAPI Google Images     ~$0.015    only when Street View has nothing
+ *   4. review queue              -          when neither produced anything
+ *
+ * Street View first because it cannot return the wrong school: it is pointed
+ * at the coordinates NCES holds for that building, not at a name search. The
+ * skill's image search is the opposite — "Lincoln High School building
+ * exterior" has no idea which of the several hundred Lincolns is meant, which
+ * is why that workflow needed a human on every school.
+ *
+ * Nothing is spent without --live. The default is a dry run that uses only the
+ * free metadata endpoint and tells you what a real run would cost.
+ *
+ *   node scripts/fetch-photos.js CT                  # dry run, free
+ *   node scripts/fetch-photos.js CT --live --limit 25
+ *   node scripts/fetch-photos.js CT --live --upload  # also push to Firebase
+ *
+ * Credentials, never committed:
+ *   GOOGLE_MAPS_API_KEY   Street View Static API, on whatsthemoov-app
+ *   SERPAPI_KEY           read from the synced skill file if not in env
+ */
+
+const fs = require('fs');
+const path = require('path');
+const { execFileSync } = require('child_process');
+
+const ROOT = path.join(__dirname, '..');
+const ST = (process.argv[2] || '').toUpperCase();
+const argv = process.argv.slice(3);
+const has = (f) => argv.includes('--' + f);
+const val = (f, d) => { const i = argv.indexOf('--' + f); return i >= 0 ? argv[i + 1] : d; };
+
+const LIVE = has('live');
+const UPLOAD = has('upload');
+const LIMIT = Number(val('limit', 0));
+const SLUGS = (val('slugs', '') || '').split(',').filter(Boolean);
+const MAX_USD = Number(val('max-usd', 25));
+
+// Street View Static API caps a standard-plan image at 640x640. The OG card is
+// 1200x630, so the photo is upscaled there. Worth knowing before judging the
+// output: it is a real photo of the real building, not a crisp one.
+const SV_SIZE = '640x400';
+/**
+ * Search radius in metres. The default is 50, which fails for more than half
+ * of all schools: a school sits back from the road behind its own car park, so
+ * the nearest panorama is further away than a shop front would be. Widening to
+ * 150m recovered 78% of Connecticut's failures and took coverage from 47.5% to
+ * about 88%, at no cost, because the metadata endpoint is free.
+ */
+const SV_RADIUS = 150;
+
+/**
+ * How close the panorama has to be before the photo can be trusted.
+ *
+ * Widening the radius to 150m takes Connecticut's coverage from 47.5% to 88.4%
+ * — but coverage is not accuracy. Google returns the *nearest* panorama and
+ * points the camera at the coordinates from there, so at 147m it photographs
+ * whatever stands in between. Ansonia High School came back as a neighbouring
+ * house and a lawn, which is exactly the kind of confident wrong answer that
+ * must never reach a page.
+ *
+ * Measured over Connecticut's 342 panoramas:
+ *
+ *     <30m   45   11.6% of all schools
+ *     <60m  151   39.0%      <- trusted
+ *     <90m  232   59.9%
+ *    <120m  296   76.5%
+ *    <150m  342   88.4%
+ *
+ * So 60m is the line: close enough that the camera is looking at the school
+ * grounds rather than across them. Anything further is still fetched, but it
+ * is marked uncertain and goes to the review queue instead of the page.
+ */
+const SV_TRUST_METRES = Number(val('trust-metres', 60));
+
+/** Metres between two lat/lng pairs. */
+function metresBetween(aLat, aLng, bLat, bLng) {
+  const R = 6371000;
+  const rad = (x) => (x * Math.PI) / 180;
+  const dLat = rad(bLat - aLat);
+  const dLng = rad(bLng - aLng);
+  const h = Math.sin(dLat / 2) ** 2
+    + Math.cos(rad(aLat)) * Math.cos(rad(bLat)) * Math.sin(dLng / 2) ** 2;
+  return 2 * R * Math.asin(Math.sqrt(h));
+}
+const USD_STREETVIEW = 0.007;
+const USD_SERPAPI = 0.015;
+
+const BUCKET = 'whatsthemoov-app.appspot.com';
+const BG_PREFIX = 'public/school-bg';
+
+if (!ST) {
+  console.error('usage: node scripts/fetch-photos.js <ST> [--live] [--upload] [--limit N] [--max-usd N]');
+  process.exit(1);
+}
+
+const CACHE = process.env.PHOTO_CACHE
+  || path.join(process.env.TMPDIR || '/tmp', 'school-photos');
+fs.mkdirSync(path.join(CACHE, 'meta'), { recursive: true });
+fs.mkdirSync(path.join(CACHE, 'img'), { recursive: true });
+
+function serpKey() {
+  if (process.env.SERPAPI_KEY) return process.env.SERPAPI_KEY;
+  const base = path.join(process.env.HOME, '.claude/skills/synced');
+  if (!fs.existsSync(base)) return null;
+  for (const dir of fs.readdirSync(base)) {
+    const f = path.join(base, dir, 'moov-school-branding', 'SKILL.md');
+    if (!fs.existsSync(f)) continue;
+    const m = /SERPAPI_KEY=([^\s`"']+)/.exec(fs.readFileSync(f, 'utf8'));
+    if (m) return m[1];
+  }
+  return null;
+}
+
+const MAPS_KEY = process.env.GOOGLE_MAPS_API_KEY || null;
+const SERP_KEY = serpKey();
+
+const spend = { metadata: 0, streetview: 0, serpapi: 0, usd: 0 };
+const budgetLeft = () => MAX_USD - spend.usd;
+
+const key = (s) => String(s).replace(/[^a-z0-9._-]/gi, '_').slice(0, 160);
+
+/** Free: does Street View have imagery near these coordinates? */
+async function svMeta(school) {
+  const f = path.join(CACHE, 'meta', key(school.nces) + '.json');
+  if (fs.existsSync(f)) return JSON.parse(fs.readFileSync(f, 'utf8'));
+  if (!MAPS_KEY) return { status: 'NO_KEY' };
+
+  const url = 'https://maps.googleapis.com/maps/api/streetview/metadata'
+    + `?location=${school.latitude},${school.longitude}`
+    + `&radius=${SV_RADIUS}&source=outdoor&key=${MAPS_KEY}`;
+  const res = await fetch(url);
+  const json = await res.json();
+  spend.metadata++;                       // free, but worth counting
+  fs.writeFileSync(f, JSON.stringify(json));
+  return json;
+}
+
+/**
+ * The paid image. `location` rather than `pano` so Google points the camera at
+ * the building from whichever panorama is nearest, instead of facing down the
+ * road.
+ */
+async function svImage(school) {
+  const f = path.join(CACHE, 'img', key(school.slug) + '.jpg');
+  if (fs.existsSync(f)) return f;
+  if (!LIVE) return null;
+  if (budgetLeft() < USD_STREETVIEW) return null;
+
+  const url = 'https://maps.googleapis.com/maps/api/streetview'
+    + `?size=${SV_SIZE}&location=${school.latitude},${school.longitude}`
+    + `&radius=${SV_RADIUS}&fov=80&pitch=8&source=outdoor`
+    + `&return_error_code=true&key=${MAPS_KEY}`;
+  const res = await fetch(url);
+  if (!res.ok) return null;
+  const buf = Buffer.from(await res.arrayBuffer());
+  if (buf.length < 4000) return null;     // Google's "no imagery" grey tile
+  fs.writeFileSync(f, buf);
+  spend.streetview++; spend.usd += USD_STREETVIEW;
+  return f;
+}
+
+/** The fallback, exactly as the skill did it, but only where Street View failed. */
+async function serpImage(school) {
+  if (!LIVE || !SERP_KEY) return null;
+  if (budgetLeft() < USD_SERPAPI) return null;
+
+  const q = `${school.name} ${school.city} ${school.state} building exterior`;
+  const url = 'https://serpapi.com/search.json?engine=google_images'
+    + `&q=${encodeURIComponent(q)}&api_key=${SERP_KEY}`;
+  const res = await fetch(url);
+  spend.serpapi++; spend.usd += USD_SERPAPI;
+  if (!res.ok) return null;
+  const j = await res.json();
+  const first = (j.images_results || []).find((r) => r.original
+    && /\.(jpg|jpeg|png|webp)(\?|$)/i.test(r.original));
+  if (!first) return null;
+
+  const f = path.join(CACHE, 'img', key(school.slug) + '.jpg');
+  const img = await fetch(first.original, { headers: { 'User-Agent': 'moov-schools-pipeline/1.0' } });
+  if (!img.ok) return null;
+  const buf = Buffer.from(await img.arrayBuffer());
+  if (buf.length < 4000) return null;
+  fs.writeFileSync(f, buf);
+  return f;
+}
+
+function upload(file, slug) {
+  if (!UPLOAD || !LIVE) return null;
+  const dest = `gs://${BUCKET}/${BG_PREFIX}/${slug}.jpg`;
+  execFileSync('gcloud', ['storage', 'cp', file, dest], { stdio: 'pipe' });
+  return `https://firebasestorage.googleapis.com/v0/b/${BUCKET}/o/`
+    + encodeURIComponent(`${BG_PREFIX}/${slug}.jpg`)
+    + '?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd';
+}
+
+async function main() {
+  const natFile = path.join(ROOT, 'data', 'national', `${ST}.json`);
+  const schools = JSON.parse(fs.readFileSync(natFile, 'utf8')).schools;
+
+  // Coordinates live in the CCD cache, not the manifest.
+  const { STATES, fetchStateLevel } = require('./ccd');
+  const fips = (STATES.find(([s]) => s === ST) || [])[1];
+  const coords = new Map();
+  for (const lvl of [2, 3]) {
+    for (const r of await fetchStateLevel(ST, fips, lvl)) {
+      if (r.latitude && r.longitude) coords.set(String(r.ncessch), { latitude: r.latitude, longitude: r.longitude });
+    }
+  }
+
+  let list = schools.map((s) => ({ ...s, ...(coords.get(s.nces) || {}) }))
+    .filter((s) => s.latitude && s.longitude);
+  if (SLUGS.length) list = list.filter((s) => SLUGS.includes(s.slug));
+  if (LIMIT) list = list.slice(0, LIMIT);
+
+  console.error(`${ST}: ${list.length} schools with coordinates`
+    + `${LIVE ? '' : '  (DRY RUN — free metadata only, nothing spent)'}`);
+  if (!MAPS_KEY) console.error('  GOOGLE_MAPS_API_KEY is not set: cannot check Street View at all.');
+
+  const out = {};
+  const review = [];
+  let ok = 0, viaSV = 0, viaSerp = 0;
+
+  for (const s of list) {
+    const meta = await svMeta(s);
+    if (meta.status === 'NO_KEY') { review.push({ ...s, why: 'no Maps key' }); continue; }
+
+    let file = null, source = null, metres = null;
+    if (meta.status === 'OK' && meta.location) {
+      metres = Math.round(metresBetween(s.latitude, s.longitude, meta.location.lat, meta.location.lng));
+      if (metres > SV_TRUST_METRES) {
+        // Imagery exists, but too far away to be looking at this school.
+        review.push({ slug: s.slug, name: s.name, city: s.city, state: s.state,
+          why: `street view panorama is ${metres}m away — probably not this building`,
+          metres, needsEyes: true });
+        continue;
+      }
+      file = await svImage(s);
+      if (file) { source = 'streetview'; viaSV++; }
+    }
+    if (!file && meta.status !== 'OK') {
+      file = await serpImage(s);
+      if (file) { source = 'serpapi'; viaSerp++; }
+    }
+    if (!file) {
+      review.push({ slug: s.slug, name: s.name, city: s.city, state: s.state,
+        why: LIVE ? `no photo (street view: ${meta.status})` : `would try: ${meta.status}` });
+      continue;
+    }
+    ok++;
+    out[s.slug] = {
+      backgroundImage: upload(file, s.slug) || `file://${file}`,
+      backgroundImageSource: source,
+      // Google's terms require their attribution to stay visible. The card
+      // crops it off, so the page has to carry the credit instead.
+      attribution: source === 'streetview' ? '© Google Street View' : null,
+      panoramaMetres: metres,
+      localFile: file,
+    };
+  }
+
+  const dir = path.join(ROOT, 'data', 'photos');
+  fs.mkdirSync(dir, { recursive: true });
+  if (LIVE) {
+    fs.writeFileSync(path.join(dir, `${ST}.json`),
+      JSON.stringify({ state: ST, count: Object.keys(out).length, photos: out }, null, 1) + '\n');
+  }
+  fs.writeFileSync(path.join(dir, `${ST}-no-photo.json`),
+    JSON.stringify({ state: ST, count: review.length, schools: review }, null, 1) + '\n');
+
+  const covered = list.length ? (100 * (ok || list.filter((s) => true).length * 0) / list.length) : 0;
+  console.log(JSON.stringify({
+    state: ST, live: LIVE, schools: list.length,
+    streetViewAvailable: spend.metadata
+      ? list.length - review.filter((r) => /ZERO_RESULTS|NOT_FOUND/.test(r.why || '')).length : null,
+    got: ok, viaStreetView: viaSV, viaSerpApi: viaSerp, needReview: review.length,
+    spend: { ...spend, usd: Number(spend.usd.toFixed(2)) },
+    estimatedFullStateUsd: Number((list.length * USD_STREETVIEW).toFixed(2)),
+  }, null, 2));
+}
+
+main().catch((e) => { console.error(e); process.exit(1); });
