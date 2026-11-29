@@ -1349,11 +1349,26 @@
                 sisEl.style.display = 'block';
             }
 
-            // Kiosk abbreviation letters
-            if (school.abbreviation) {
+            // Kiosk abbreviation letters. Hand-made records carry their own;
+            // every other page (district-promoted and Tier 0) derives them the
+            // same way: initials of each word, skipping small words and
+            // "Central" (Valley Stream Central High School -> VSHS), max 5.
+            function deriveAbbreviation(name) {
+                const skip = new Set(['of', 'and', 'the', 'at', 'for', 'in', 'on', 'a', 'central']);
+                return String(name || '')
+                    .replace(/&/g, ' ')
+                    .split(/[\s\-\/.,:()]+/)
+                    .filter((w, i) => w && /[a-z]/i.test(w)
+                        && !(skip.has(w.toLowerCase()) && !(i === 0 && w.toLowerCase() === 'central')))
+                    .map(w => w.match(/[a-z]/i)[0].toUpperCase())
+                    .join('')
+                    .slice(0, 5);
+            }
+            const kioskLetters = school.abbreviation || deriveAbbreviation(school.name);
+            if (kioskLetters) {
                 const abbrEl = document.getElementById('kioskAbbreviation');
                 abbrEl.style.display = 'flex';
-                school.abbreviation.split('').forEach(letter => {
+                kioskLetters.split('').forEach(letter => {
                     const span = document.createElement('span');
                     span.textContent = letter;
                     span.style.color = '#fff';
