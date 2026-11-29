@@ -205,31 +205,68 @@ async function svImage(school) {
 }
 
 /** The fallback, exactly as the skill did it, but only where Street View failed. */
+/**
+ * Samera's method, with a size and shape floor.
+ *
+ * The first round took the first image of any size, and 19 of 170 came back
+ * too small for the card (website banner crops, Wikimedia thumbnails, Yelp
+ * squares). SerpAPI reports each result's original_width/height, so the
+ * picker now skips anything narrower than MIN_W or taller than it is wide
+ * without downloading it, and skips any URL listed in --exclude (images a
+ * reviewer already rejected). Search results are cached on disk, so a second
+ * pass over the same school costs nothing.
+ */
+const MIN_W = Number(val('min-width', 800));
+const EXCLUDE = new Set();
+{
+  const ex = val('exclude', '');
+  if (ex && fs.existsSync(ex)) fs.readFileSync(ex, 'utf8').split('\n').map((x) => x.trim()).filter(Boolean).forEach((u) => EXCLUDE.add(u));
+}
+const REFETCH = has('refetch');
+
 async function serpImage(school) {
   if (!LIVE || !SERP_KEY) return null;
-  if (budgetLeft() < USD_SERPAPI) return null;
+
+  const f = path.join(CACHE, 'img', key(school.slug) + '.jpg');
+  if (fs.existsSync(f) && !REFETCH) return f;
 
   // Samera's template, scoped with the town and state: "Lincoln High School
   // building exterior" has no idea which of several hundred Lincolns is meant.
   const q = `${school.name} ${school.city} ${school.state} building exterior`;
-  const url = 'https://serpapi.com/search.json?engine=google_images'
-    + `&q=${encodeURIComponent(q)}&api_key=${SERP_KEY}`;
-  const res = await fetch(url);
-  spend.serpapi++; spend.usd += USD_SERPAPI;
-  if (!res.ok) return null;
-  const j = await res.json();
-  const first = (j.images_results || []).find((r) => r.original
-    && /\.(jpg|jpeg|png|webp)(\?|$)/i.test(r.original));
-  if (!first) return null;
-  lastSerpUrl = first.original;
+  const sdir = path.join(CACHE, 'serp'); fs.mkdirSync(sdir, { recursive: true });
+  const sfile = path.join(sdir, key(school.slug) + '.json');
+  let j;
+  if (fs.existsSync(sfile)) {
+    j = JSON.parse(fs.readFileSync(sfile, 'utf8'));
+  } else {
+    if (budgetLeft() < USD_SERPAPI) return null;
+    const url = 'https://serpapi.com/search.json?engine=google_images'
+      + `&q=${encodeURIComponent(q)}&api_key=${SERP_KEY}`;
+    const res = await fetch(url);
+    spend.serpapi++; spend.usd += USD_SERPAPI;
+    if (!res.ok) return null;
+    j = await res.json();
+    fs.writeFileSync(sfile, JSON.stringify(j));
+  }
 
-  const f = path.join(CACHE, 'img', key(school.slug) + '.jpg');
-  const img = await fetch(first.original, { headers: { 'User-Agent': 'moov-schools-pipeline/1.0' } });
-  if (!img.ok) return null;
-  const buf = Buffer.from(await img.arrayBuffer());
-  if (buf.length < 4000) return null;
-  fs.writeFileSync(f, buf);
-  return f;
+  const candidates = (j.images_results || []).filter((r) => r.original
+    && /\.(jpg|jpeg|png|webp)(\?|$)/i.test(r.original)
+    && !EXCLUDE.has(r.original)
+    && (!r.original_width || (r.original_width >= MIN_W
+        && (!r.original_height || r.original_width / r.original_height >= 1.15))));
+
+  for (const c of candidates.slice(0, 6)) {
+    try {
+      const img = await fetch(c.original, { headers: { 'User-Agent': 'moov-schools-pipeline/1.0' } });
+      if (!img.ok) continue;
+      const buf = Buffer.from(await img.arrayBuffer());
+      if (buf.length < 4000) continue;
+      fs.writeFileSync(f, buf);
+      lastSerpUrl = c.original;
+      return f;
+    } catch (_) { /* try the next result */ }
+  }
+  return null;
 }
 
 function upload(file, slug) {
