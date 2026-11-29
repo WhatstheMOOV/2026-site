@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>MOOV — school coverage</title>
+<style>
+  :root{
+    --bg:#f6f7f9; --card:#fff; --ink:#15182b; --muted:#6b7280; --line:#e5e7eb;
+    --ok:#16a34a; --warn:#d97706; --block:#7c3aed; --bad:#dc2626; --accent:#2563eb;
+  }
+  @media (prefers-color-scheme:dark){
+    :root:not([data-theme="light"]){
+      --bg:#0f1117; --card:#171a23; --ink:#e8eaf2; --muted:#9aa3b2; --line:#272b36;
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#0f1117; --card:#171a23; --ink:#e8eaf2; --muted:#9aa3b2; --line:#272b36;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif;
+    padding:28px 16px 64px}
+  .wrap{max-width:1060px;margin:0 auto}
+  h1{font-size:24px;margin:0 0 4px}
+  .sub{color:var(--muted);margin:0 0 24px;font-size:14px}
+  .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:26px}
+  .tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+  .tile .n{font-size:26px;font-weight:650;letter-spacing:-.02em}
+  .tile .l{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.05em;margin-top:2px}
+  .bar{display:flex;height:9px;border-radius:5px;overflow:hidden;background:var(--line);margin:4px 0 0}
+  .bar i{display:block;height:100%}
+  table{width:100%;border-collapse:collapse;background:var(--card);
+    border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:14px}
+  th,td{padding:9px 12px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+  th:first-child,td:first-child{text-align:left}
+  th{background:color-mix(in srgb,var(--card) 80%,var(--line));font-size:11px;
+    text-transform:uppercase;letter-spacing:.05em;color:var(--muted);
+    cursor:pointer;user-select:none;position:sticky;top:0}
+  tbody tr:hover{background:color-mix(in srgb,var(--card) 88%,var(--accent))}
+  tr.done td:first-child::before{content:"● ";color:var(--ok)}
+  tr.todo td:first-child::before{content:"○ ";color:var(--muted)}
+  .pill{display:inline-block;padding:1px 7px;border-radius:99px;font-size:12px;font-weight:600}
+  .ok{color:var(--ok)} .warn{color:var(--warn)} .block{color:var(--block)} .bad{color:var(--bad)}
+  .muted{color:var(--muted)}
+  .legend{display:flex;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:12.5px;margin:10px 2px 22px}
+  .legend b{font-weight:600}
+  .sec{margin:30px 0 10px;font-size:15px;font-weight:650}
+  a{color:var(--accent)}
+  .note{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--warn);
+    border-radius:8px;padding:12px 14px;color:var(--muted);font-size:13.5px;margin-top:14px}
+  @media (max-width:640px){ th,td{padding:7px 8px;font-size:13px} .hideSm{display:none} }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>School coverage</h1>
+  <p class="sub" id="sub">loading…</p>
+
+  <div class="tiles" id="tiles"></div>
+  <div class="bar" id="globalBar" title="district enrichment progress"></div>
+  <div class="legend">
+    <span><b class="ok">●</b> accepted</span>
+    <span><b class="warn">●</b> needs review</span>
+    <span><b class="block">●</b> blocked by bot protection</span>
+    <span><b class="bad">●</b> unresolved</span>
+    <span><b class="muted">●</b> not started</span>
+  </div>
+
+  <div class="sec">By state <span class="muted" style="font-weight:400">— click a heading to sort</span></div>
+  <table id="tbl">
+    <thead><tr>
+      <th data-k="state">State</th>
+      <th data-k="schools">Schools</th>
+      <th data-k="districts">Districts</th>
+      <th data-k="accepted">Accepted</th>
+      <th data-k="tier05Schools">Branded</th>
+      <th data-k="review" class="hideSm">Review</th>
+      <th data-k="blocked" class="hideSm">Blocked</th>
+      <th data-k="unresolved" class="hideSm">Unresolved</th>
+      <th data-k="pct">Done</th>
+      <th data-k="estCreditsToDo">Est. credits</th>
+    </tr></thead>
+    <tbody></tbody>
+  </table>
+
+  <div class="note" id="note"></div>
+</div>
+
+<script>
+const fmt = n => (n ?? 0).toLocaleString();
+let DATA = null, sortKey = 'schools', sortDir = -1;
+
+function tiles(t, d){
+  const el = document.getElementById('tiles');
+  const done = t.resolvedDistricts, pct = (100*done/t.districts);
+  el.innerHTML = [
+    ['Schools live (Tier 0)', fmt(t.schools)],
+    ['Districts in the US', fmt(t.districts)],
+    ['Districts enriched', fmt(done) + ' <span class="muted" style="font-size:14px">(' + pct.toFixed(1) + '%)</span>'],
+    ['Accepted domains', fmt(t.accepted)],
+    ['Schools branded', fmt(t.brandedSchools) + ' <span class="muted" style="font-size:14px">(' + (100*t.brandedSchools/t.schools).toFixed(1) + '%)</span>'],
+    ['Credits spent', fmt(t.creditsSpent)],
+    ['Credits to finish US', fmt(t.estCreditsRemaining)],
+  ].map(([l,n]) => `<div class="tile"><div class="n">${n}</div><div class="l">${l}</div></div>`).join('');
+
+  const b = document.getElementById('globalBar');
+  const seg = (v,c) => v ? `<i style="width:${100*v/t.districts}%;background:${c}"></i>` : '';
+  b.innerHTML = seg(t.accepted,'var(--ok)') + seg(t.review,'var(--warn)')
+              + seg(t.blocked,'var(--block)') + seg(t.unresolved,'var(--bad)');
+}
+
+function rows(){
+  const tb = document.querySelector('#tbl tbody');
+  const list = DATA.states.slice().sort((a,b)=>{
+    const k = sortKey;
+    const av = k==='pct' ? (a.resolved? a.accepted/a.districts:-1) : a[k];
+    const bv = k==='pct' ? (b.resolved? b.accepted/b.districts:-1) : b[k];
+    if (typeof av === 'string') return sortDir * av.localeCompare(bv);
+    return sortDir * ((av??0) - (bv??0));
+  });
+  tb.innerHTML = list.map(s => {
+    const done = s.status === 'resolved';
+    const pct = done ? (100*s.accepted/s.districts) : 0;
+    const seg = (v,c)=> v? `<i style="width:${100*v/s.districts}%;background:${c}"></i>`:'';
+    return `<tr class="${done?'done':'todo'}">
+      <td><b>${s.state}</b>${done?'':' <span class="muted" style="font-size:12px">not started</span>'}</td>
+      <td>${fmt(s.schools)}</td>
+      <td>${fmt(s.districts)}</td>
+      <td class="ok">${done?fmt(s.accepted):'—'}</td>
+      <td>${(s.tier1Schools+s.tier05Schools)?fmt(s.tier1Schools+s.tier05Schools):'<span class="muted">—</span>'}</td>
+      <td class="warn hideSm">${done?fmt(s.review):'—'}</td>
+      <td class="block hideSm">${done?fmt(s.blocked):'—'}</td>
+      <td class="bad hideSm">${done?fmt(s.unresolved):'—'}</td>
+      <td>${done?`${pct.toFixed(0)}%<div class="bar" style="height:6px;margin-top:3px">
+           ${seg(s.accepted,'var(--ok)')}${seg(s.review,'var(--warn)')}${seg(s.blocked,'var(--block)')}${seg(s.unresolved,'var(--bad)')}</div>`:'<span class="muted">—</span>'}</td>
+      <td class="${done?'muted':''}">${done?'done':fmt(s.estCreditsToDo)}</td>
+    </tr>`;
+  }).join('');
+}
+
+document.querySelectorAll('#tbl th').forEach(th => th.onclick = () => {
+  const k = th.dataset.k;
+  sortDir = (k === sortKey) ? -sortDir : (k === 'state' ? 1 : -1);
+  sortKey = k; rows();
+});
+
+fetch('/data/coverage.json').then(r=>r.json()).then(d=>{
+  DATA = d;
+  document.getElementById('sub').textContent =
+    `NCES ${d.ccdYear} data · built ${d.builtAt} · ${d.creditsPerDistrict} credits per district, measured over Connecticut`;
+  tiles(d.totals, d);
+  rows();
+  const t = d.totals;
+  document.getElementById('note').innerHTML =
+    `<b>Reading this:</b> every one of the ${fmt(t.schools)} schools already has a working
+     <code>/example/</code> page (Tier 0 — name, district, town, enrollment). The table tracks
+     <i>district enrichment</i> — finding each district's website, colours and logo, which is what
+     turns a plain page into a branded one. Enrichment is per district, not per school, so the
+     denominator is ${fmt(t.districts)}, not ${fmt(t.schools)}.
+     <br><br><b>Blocked</b> means the domain is almost certainly right but the site served a bot
+     challenge, so nothing could be confirmed — those are a few seconds each to check by hand.
+     Nothing in <b>review</b> or <b>blocked</b> reaches a page.
+     <br><br><b>Branded</b> counts schools that render with real colours and a logo:
+     the hand-made records plus the ones that inherit their district's branding from an
+     accepted domain. Those cost no extra credits beyond the district lookup.`;
+}).catch(e=>{
+  document.getElementById('sub').textContent =
+    'Could not load /data/coverage.json — run: node scripts/build-coverage.js';
+});
+</script>
+</body>
+</html>
