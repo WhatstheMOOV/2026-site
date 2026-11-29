@@ -55,6 +55,7 @@ def main() -> int:
             "district": (f.get("district") or {}).get("stringValue"),
             "districtId": (f.get("districtId") or {}).get("stringValue"),
             "state": (f.get("state") or {}).get("stringValue"),
+            "sis": (f.get("sis") or {}).get("stringValue"),
         })
     OUT.write_text(json.dumps({
         "school": SCHOOL,

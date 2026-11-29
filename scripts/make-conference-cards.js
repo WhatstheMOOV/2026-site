@@ -155,6 +155,11 @@ function cardJson(rec) {
   return j;
 }
 
+let sisByLeaid = {};
+try {
+  sisByLeaid = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'national', 'sis-by-leaid.json'), 'utf8'));
+} catch (_) { /* not built */ }
+
 const natCache = {};
 function natBySlug(st, slug) {
   if (!st) return null;
@@ -222,6 +227,9 @@ function main() {
       state: rec.state || nat.state || STATE || null,
       district: nat.district || rec.district || null,
       districtId: nat.leaid || (rec.nces ? String(rec.nces).slice(0, 7) : null),
+      // The SIS the school's page names: its own (hand-made), else its
+      // district's from Kevin's tracker (data/national/sis-by-leaid.json).
+      sis: rec.sis || sisByLeaid[String(rec.nces || nat.nces || '').slice(0, 7)] || null,
       tapUrl: `${SITE}/example/${m.slug}`,
     };
   }

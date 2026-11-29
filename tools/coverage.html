@@ -160,7 +160,7 @@ function tiles(t, d){
     ['Awaiting a photo', fmt(t.awaitingPhoto)],
     ['Credits spent', fmt(t.creditsSpent)],
     ['Credits to finish US', fmt(t.estCreditsRemaining)],
-    ['On quahog', fmt(t.onQuahog) + ' <span class="muted" style="font-size:14px">(' + fmt(t.quahogWithTapUrl) + ' with tapUrl)</span>'],
+    ['On quahog', fmt(t.onQuahog) + ' <span class="muted" style="font-size:14px">(' + fmt(t.quahogWithTapUrl) + ' with tapUrl, ' + fmt(t.quahogWithSis || 0) + ' with SIS)</span>'],
     ['Printed in moov-print', fmt(t.printed)],
     ['SIS known', fmt(t.sisSchools) + ' <span class="muted" style="font-size:14px">(' + (100*t.sisSchools/t.schools).toFixed(0) + '% of schools, ' + fmt(t.sisDistricts) + ' districts)</span>'],
     ['Slugs tracked', fmt(t.slugs)],

@@ -82,6 +82,7 @@ let totals = {
   onQuahog: quahog ? quahog.records.length : 0,
   printed: quahog ? quahog.records.filter((r) => r.printedAt).length : 0,
   quahogWithTapUrl: quahog ? quahog.records.filter((r) => r.hasTapUrl).length : 0,
+  quahogWithSis: quahog ? quahog.records.filter((r) => r.sis).length : 0,
   quahogOther, printedOther,
   quahogSnapshotAt: quahog ? quahog.snapshotAt : null,
   slugs: 0,
