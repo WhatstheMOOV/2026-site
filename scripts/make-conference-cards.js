@@ -1,0 +1,133 @@
+'use strict';
+
+/**
+ * Print-ready conference cards, one PNG per school, for the quahog demo roster.
+ *
+ * quahog's template binds the whole printed card to a single image
+ * (`background: "{fields[cardImage]}"`), so each school needs one finished PNG
+ * named by its slug — exactly what conference_roster.py expects to find in
+ * Storage under public/conferences/.
+ *
+ * Cards are rendered at 1360px wide. moov-print prints at 1013x638
+ * (CARD_W/CARD_H in moovprint/render/artwork.py, standard CR80 at 1.588:1),
+ * and 1360 keeps the same ratio with headroom to downsample cleanly rather
+ * than upscale.
+ *
+ *   node scripts/make-conference-cards.js --slugs a,b,c --out <dir>
+ *   node scripts/make-conference-cards.js --state FL --out <dir>
+ *
+ * Records are read with the same precedence the site uses: hand-made
+ * data/schools.json first, then district-enriched, then Tier 0.
+ */
+
+const fs = require('fs');
+const path = require('path');
+const { execFileSync } = require('child_process');
+
+const ROOT = path.join(__dirname, '..');
+const argv = process.argv.slice(2);
+const val = (f, d) => { const i = argv.indexOf('--' + f); return i >= 0 ? argv[i + 1] : d; };
+
+const SKILL = val('skill', process.env.ID_CARD_SKILL
+  || '/Users/kevincamson/Library/Application Support/Claude/local-agent-mode-sessions'
+   + '/325c8238-2f55-4131-9325-dc0c6577671d/c798475f-713c-41e6-bea0-abffac766cbf'
+   + '/rpm/plugin_016q2nd5MKbZGnaWEmwZZfMV');
+// The skill's own docs give a path that omits skills/id-card-generator/, so
+// look in both places rather than trusting either.
+const GEN = [
+  path.join(SKILL, 'skills', 'id-card-generator', 'scripts', 'generate_id_card.py'),
+  path.join(SKILL, 'scripts', 'generate_id_card.py'),
+].find((p2) => fs.existsSync(p2));
+if (!GEN) {
+  console.error('cannot find generate_id_card.py under ' + SKILL);
+  process.exit(1);
+}
+
+const OUT = val('out', path.join(process.env.TMPDIR || '/tmp', 'conference-cards'));
+const SLUGS = (val('slugs', '') || '').split(',').filter(Boolean);
+const STATE = (val('state', '') || '').toUpperCase();
+const STUDENT = val('student', 'Bart Simpson');
+const YEAR_L = val('year-left', '2026');
+const YEAR_R = val('year-right', '2027');
+const WIDTH = Number(val('width', 1360));
+
+const enriched = require('../data/schools.json');
+let promoted = {};
+try { promoted = require('../data/schools-district.json').schools || {}; } catch (_) {}
+
+/** Same precedence as lib/schools.js: hand-made, then district, then Tier 0. */
+function recordFor(slug) {
+  if (enriched[slug]) return { ...enriched[slug], slug, tier: 1 };
+  if (promoted[slug]) return { ...promoted[slug], slug, tier: 0.5 };
+  if (STATE) {
+    const nat = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'national', `${STATE}.json`), 'utf8'));
+    const s = nat.schools.find((x) => x.slug === slug);
+    if (s) return { ...s, tier: 0 };
+  }
+  return null;
+}
+
+function cardJson(rec) {
+  const logo = rec.logo || rec.logoAny || null;
+  const j = {
+    schoolName: rec.name,
+    studentName: STUDENT,
+    yearLeft: YEAR_L,
+    yearRight: YEAR_R,
+    barcodeValue: (rec.nces || rec.slug).toString().slice(-10).toUpperCase(),
+    footerText: 'Earn rewards at student.joinmoov.com',
+    width: WIDTH,
+    showColors: Boolean(rec.colors),
+    showLogo: Boolean(logo),
+  };
+  if (rec.colors) {
+    j.colors = { primary: rec.colors.primary, secondary: rec.colors.secondary || '#666666' };
+  }
+  if (logo) j.logoUrl = logo;
+  if (rec.backgroundImage) j.backgroundImageUrl = rec.backgroundImage;
+  return j;
+}
+
+function main() {
+  let slugs = SLUGS;
+  if (!slugs.length && STATE) {
+    const nat = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'national', `${STATE}.json`), 'utf8'));
+    slugs = nat.schools.map((s) => s.slug);
+  }
+  if (!slugs.length) {
+    console.error('usage: --slugs a,b,c  or  --state FL   [--out <dir>]');
+    process.exit(1);
+  }
+
+  fs.mkdirSync(OUT, { recursive: true });
+  const tmp = path.join(OUT, '.json');
+  fs.mkdirSync(tmp, { recursive: true });
+
+  const made = [], missing = [], plain = [];
+  for (const slug of slugs) {
+    const rec = recordFor(slug);
+    if (!rec) { missing.push(slug); continue; }
+    if (!rec.colors) plain.push(slug);
+
+    const jf = path.join(tmp, `${slug}.json`);
+    fs.writeFileSync(jf, JSON.stringify(cardJson(rec), null, 1));
+    const png = path.join(OUT, `${slug}.png`);
+    try {
+      execFileSync('python3', [GEN, '--json', jf, '--output', png], { stdio: 'pipe' });
+      made.push({ slug, png, tier: rec.tier, colors: Boolean(rec.colors), logo: Boolean(rec.logo || rec.logoAny) });
+    } catch (err) {
+      missing.push(slug + ' (render failed: ' + String(err.stderr || err.message).slice(0, 120) + ')');
+    }
+  }
+
+  console.log(JSON.stringify({
+    out: OUT,
+    made: made.length,
+    withColors: made.filter((m) => m.colors).length,
+    withLogo: made.filter((m) => m.logo).length,
+    plainCards: plain.length,
+    failed: missing,
+  }, null, 2));
+}
+
+main();
