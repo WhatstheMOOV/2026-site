@@ -77,7 +77,7 @@ for (const ST of states) {
     if (!d) continue;
     if (enriched[s.slug]) { skippedHand++; continue; }   // hand-made wins; do not shadow it
     if (!d.colors && !d.logo) { noColor++; continue; }   // nothing to add over Tier 0
-    const logoUrl = logoOverrides[s.slug] || d.logo;
+    const logoUrl = s.slug in logoOverrides ? logoOverrides[s.slug] : d.logo;
 
     out[s.slug] = {
       name: s.name,
