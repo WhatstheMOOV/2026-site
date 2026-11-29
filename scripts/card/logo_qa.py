@@ -11,7 +11,7 @@ hand-made record wins over the district one, as on the page and the card),
 measures it after trimming transparent and white margins, and records:
 
   issues   what stops the card being made: missing, svg, unreadable,
-           small (short side under MIN_PX), wide (aspect outside 0.6-1.6)
+           small (long side under MIN_PX), wide (aspect outside 0.42-2.4)
   fill     a tile logo (mark on a solid square) cropped to a disc, so it fills
            the badge instead of sitting in it as a square. Not an issue: it
            is fixed here, published with --upload, and both cards use it.
@@ -42,7 +42,9 @@ from PIL import Image, ImageDraw
 
 ROOT = Path(__file__).resolve().parents[2]
 MIN_PX = 100          # the badge prints ~0.4in wide: 100px is ~250dpi, below that it blurs
-WIDE = (0.6, 1.6)
+# A mark up to ~2.4:1 (Hartford's sprout, Stamford's S, Waterbury's cap) reads
+# fine inside the circle; wordmarks run wider (Windsor 2.6, Woodland 3.3).
+WIDE = (0.42, 2.4)
 BUCKET = "whatsthemoov-app.appspot.com"
 FILL_PREFIX = "public/school-logos/fill"
 TOKEN = "f7150f52-3c80-4bc1-9e66-551b7409a7cd"   # as the hand-made records use
@@ -196,7 +198,8 @@ def check(url):
     w, h = t.size
     a = w / max(1, h)
     out = {"w": w, "h": h, "aspect": round(a, 2), "issues": []}
-    if min(w, h) < MIN_PX:
+    # The long side is what fills the badge, so it decides sharpness.
+    if max(w, h) < MIN_PX:
         out["issues"].append("small")
     if not WIDE[0] <= a <= WIDE[1]:
         out["issues"].append("wide")
