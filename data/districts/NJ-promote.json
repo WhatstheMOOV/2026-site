@@ -1,0 +1,3045 @@
+{
+ "state": "NJ",
+ "note": "Branded by research agents from the districts' own sites (scripts/merge-agent-districts.js); every logo still goes through scripts/card/logo_qa.py.",
+ "districts": {
+  "3400007": {
+   "district": "South Bergen Jointure Commission School District",
+   "state": "NJ",
+   "domain": "njsbjc.org",
+   "url": "https://www.njsbjc.org/",
+   "colors": {
+    "primary": "#0067a6",
+    "secondary": "#000000"
+   },
+   "logo": null,
+   "logoNote": "no acceptable logo: SBJC header is a long wordmark (1261x241) with small sb/jc monogram; favicon 63px",
+   "evidence": [
+    "South Bergen Jointure Commission name; listed as official site by NJ sources; Genesis portal /sbjc"
+   ],
+   "source": "agent"
+  },
+  "3400019": {
+   "district": "Chartertech High School for the Performing Arts",
+   "state": "NJ",
+   "domain": "chartertech.org",
+   "url": "https://www.chartertech.org/",
+   "colors": {
+    "primary": "#a549b3",
+    "secondary": "#00b25b"
+   },
+   "logo": null,
+   "logoNote": "no acceptable logo: header_logo.png is white wordmark text with a small multicolour swoosh (icon part only 64x117), footer_logo is a long wordmark 391x105",
+   "evidence": [
+    "own-zip:08244",
+    "own-phone:(609)926-7694",
+    "Somers Point, NJ on homepage"
+   ],
+   "source": "agent"
+  },
+  "3400048": {
+   "district": "Academy Charter High School",
+   "state": "NJ",
+   "domain": "academycharterhs.org",
+   "url": "https://academycharterhs.org/",
+   "colors": {
+    "primary": "#0b1f5c",
+    "secondary": "#b3b2b2"
+   },
+   "logo": "https://academycharterhs.org/assets/img/logo-320.png",
+   "logoNote": "circular mascot badge (Academy Charter wordmark ring around P/hawk), 317x314 after trim",
+   "evidence": [
+    "own-zip:07719",
+    "own-phone:(732)681-8377",
+    "Lake Como, NJ on homepage"
+   ],
+   "source": "agent"
+  },
+  "3400050": {
+   "district": "Hunterdon County Vocational School District",
+   "state": "NJ",
+   "domain": "hcvsd.org",
+   "url": "https://www.hcvsd.org/",
+   "colors": {
+    "primary": "#085f00",
+    "secondary": "#808285"
+   },
+   "logo": null,
+   "logoNote": "no logo passes: district hexagon mark is 99x114 (header) / 120x133 (footer); 147px seals belong to individual academies",
+   "evidence": [
+    "own-zip:08801",
+    "own-zip:08822",
+    "own-phone:(908)284-1444",
+    "town+NJ:Annandale"
+   ],
+   "source": "agent"
+  },
+  "3400052": {
+   "district": "Classical Academy Charter School of Clifton",
+   "state": "NJ",
+   "domain": "classicalacademy.org",
+   "url": "https://www.classicalacademy.org/",
+   "colors": {
+    "primary": "#0f2447",
+    "secondary": "#b69b44"
+   },
+   "logo": "https://resources.finalsite.net/images/v1744996337/classicalacademyorg/y59pd9pgfqkl215dcine/ClassicalAcademyLogo1.png",
+   "logoNote": "circular seal/crest, 298x298 after trim",
+   "evidence": [
+    "own-zip:07011",
+    "own-phone:(973)278-7707",
+    "Clifton, NJ on homepage"
+   ],
+   "source": "agent"
+  },
+  "3400740": {
+   "district": "The Barack Obama Green Charter High School District",
+   "state": "NJ",
+   "domain": "barackobamagreencharterschool.org",
+   "url": "https://barackobamagreencharterschool.org/",
+   "colors": {
+    "primary": "#24602a",
+    "secondary": "#c4bf19"
+   },
+   "logo": "https://files.smartsites.parentsquare.com/5296/header_logo_img_d8dcqcoaf83bakbhggb.png",
+   "logoNote": "circular seal with oak tree 'The Barack Obama Green Charter School', 975x978 trimmed",
+   "evidence": [
+    "own-zip:07060",
+    "town+NJ:Plainfield"
+   ],
+   "source": "agent"
+  },
+  "3400750": {
+   "district": "Allendale Public School District",
+   "state": "NJ",
+   "domain": "allendalek8.com",
+   "url": "https://www.allendalek8.com/",
+   "colors": {
+    "primary": "#0b4e11",
+    "secondary": "#b4aa2e"
+   },
+   "logo": "https://files.smartsites.parentsquare.com/4477/favicon.ico",
+   "logoNote": "monogram: green 'A' with gold Excellence banner (site favicon.ico is a 190x131 JPEG of the district mark), 167x112 trimmed",
+   "evidence": [
+    "own-zip:07401",
+    "own-phone:(201)327-2020",
+    "town+NJ:Allendale"
+   ],
+   "source": "agent"
+  },
+  "3400778": {
+   "district": "Marie H. Katzenbach School for the Deaf",
+   "state": "NJ",
+   "domain": "mksd.org",
+   "url": "https://www.nj.gov/education/mksd/",
+   "colors": {
+    "primary": "#164695",
+    "secondary": "#f8ce53"
+   },
+   "logo": "https://www.nj.gov/education/mksd/images/mksdlogosmall.png",
+   "logoNote": "school seal/crest (blue and gold), 305x268 trimmed",
+   "evidence": [
+    "own-zip:08628",
+    "own-phone:(609)530-3130",
+    "town+NJ:Trenton",
+    "mksd.org redirects to the school's own section of nj.gov"
+   ],
+   "source": "agent"
+  },
+  "3400990": {
+   "district": "Atlantic County Vocational School District",
+   "state": "NJ",
+   "domain": "acitech.org",
+   "url": "https://www.acitech.org/",
+   "colors": {
+    "primary": "#9b1b1e",
+    "secondary": "#fdd006"
+   },
+   "logo": "https://www.acitech.org/pics/school_logo.png",
+   "logoNote": "mascot (Red Hawks) with ACIT lettering, 2443x2659 after trim",
+   "evidence": [
+    "own-zip:08330",
+    "own-phone:(609)625-2249",
+    "Mays Landing, NJ on homepage"
+   ],
+   "source": "agent"
+  },
+  "3401260": {
+   "district": "Bayonne School District",
+   "state": "NJ",
+   "domain": "bboed.org",
+   "url": "https://www.bboed.org/",
+   "colors": {
+    "primary": "#650d06",
+    "secondary": "#636363"
+   },
+   "logo": "https://image.maxpreps.io/school-mascot/2/1/3/21357be6-e4c9-4b64-b596-a3c169abe5fc.gif?version=636082470600000000&format=png",
+   "logoNote": "mascot (cartoon bee), Bayonne HS Bees via MaxPreps; district header B monogram is only 138x101, 392x396 after trim",
+   "evidence": [
+    "own-zip:07002",
+    "Bayonne, NJ on homepage"
+   ],
+   "source": "agent"
+  },
+  "3401440": {
+   "district": "Belvidere School District",
+   "state": "NJ",
+   "domain": "belvideresd.org",
+   "url": "https://www.belvideresd.org/",
+   "colors": {
+    "primary": "#ce001c",
+    "secondary": "#231f20"
+   },
+   "logo": "https://www.belvideresd.org/pics/school_logo.png",
+   "logoNote": "monogram: red block 'B', 148x216 trimmed",
+   "evidence": [
+    "own-zip:07823",
+    "town+NJ:Belvidere"
+   ],
+   "source": "agent"
+  },
+  "3401470": {
+   "district": "Bergen County Vocational Technical School District",
+   "state": "NJ",
+   "domain": "bergen.org",
+   "url": "https://www.bergen.org/",
+   "colors": {
+    "primary": "#051f41",
+    "secondary": "#c5b358"
+   },
+   "logo": null,
+   "logoNote": "no acceptable logo: bergen.org header BergenN.png is a 408x93 wordmark with small seal (shared Bergen County Technical Schools / Special Services site)",
+   "evidence": [
+    "own-zip:07652",
+    "own-phone:(201)343-6000",
+    "bergen.org serves both Bergen County Technical Schools and Bergen County Special Services (shared administration)"
+   ],
+   "source": "agent"
+  },
+  "3401560": {
+   "district": "Berkeley Township School District",
+   "state": "NJ",
+   "domain": "btboe.org",
+   "url": "https://www.btboe.org/",
+   "colors": {
+    "primary": "#522d6e",
+    "secondary": "#245999"
+   },
+   "logo": "https://www.btboe.org/pics/school_logo.png",
+   "logoNote": "district seal with four school mascots, 198x198 trimmed",
+   "evidence": [
+    "own-zip:08721",
+    "town+NJ:Bayville"
+   ],
+   "source": "agent"
+  },
+  "3401650": {
+   "district": "Bernards Township School District",
+   "state": "NJ",
+   "domain": "bernardsboe.com",
+   "url": "https://www.bernardsboe.com/",
+   "colors": {
+    "primary": "#526e51",
+    "secondary": "#556993"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/26198/logo/29011/0.png",
+   "logoNote": "circular seal (tree), 1228x1228 after trim",
+   "evidence": [
+    "own-zip:07920",
+    "Basking Ridge, NJ on homepage"
+   ],
+   "source": "agent"
+  },
+  "3401830": {
+   "district": "Bloomfield Township School District",
+   "state": "NJ",
+   "domain": "bloomfield.k12.nj.us",
+   "url": "https://www.bloomfield.k12.nj.us/",
+   "colors": {
+    "primary": "#ab1e1a",
+    "secondary": "#231f20"
+   },
+   "logo": null,
+   "logoNote": "no logo passes: district paw mark is 94x95 (header/footer), MaxPreps Bengal is 120x82",
+   "evidence": [
+    "own-zip:07003",
+    "own-phone:(973)680-8500",
+    "own-phone:(973)680-8620",
+    "town+NJ:Bloomfield"
+   ],
+   "source": "agent"
+  },
+  "3401920": {
+   "district": "Bogota Public School District",
+   "state": "NJ",
+   "domain": "bogotaboe.com",
+   "url": "https://www.bogotaboe.com/",
+   "colors": {
+    "primary": "#6d2a84",
+    "secondary": "#edbe38"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/24629/logo/27442/BPS_Logo_Circle.png",
+   "logoNote": "circular seal (tree), 637x637 after trim",
+   "evidence": [
+    "own-zip:07603",
+    "own-phone:(201)441-4800",
+    "Bogota, NJ on homepage"
+   ],
+   "source": "agent"
+  },
+  "3402100": {
+   "district": "Bound Brook School District",
+   "state": "NJ",
+   "domain": "bbrook.org",
+   "url": "https://www.bbrook.org/",
+   "colors": {
+    "primary": "#bb271a",
+    "secondary": "#040606"
+   },
+   "logo": "https://files.smartsites.parentsquare.com/9630/_variants/contain-2048w/Welcome%20Logo_1751993091.png",
+   "logoNote": "circular seal with knight mascot, 962x962 trimmed",
+   "evidence": [
+    "own-zip:08805",
+    "town+NJ:Bound Brook"
+   ],
+   "source": "agent"
+  },
+  "3402220": {
+   "district": "Brick Township Public School District",
+   "state": "NJ",
+   "domain": "brickschools.org",
+   "url": "https://www.brickschools.org/",
+   "colors": {
+    "primary": "#00843d",
+    "secondary": "#e3d28f"
+   },
+   "logo": "https://resources.finalsite.net/images/f_auto,q_auto/v1786455580/brickschoolsorg/zymsvnchy3zapza7csgy/Larger-Logo-3000x3000px_1.png",
+   "logoNote": "shield crest with B, 2665x2871 after trim",
+   "evidence": [
+    "own-zip:08723",
+    "own-zip:08724",
+    "own-phone:(732)785-3000"
+   ],
+   "source": "agent"
+  },
+  "3402400": {
+   "district": "Buena Regional School District",
+   "state": "NJ",
+   "domain": "buenaschools.org",
+   "url": "https://buenaschools.org/",
+   "colors": {
+    "primary": "#1b4caf",
+    "secondary": "#fdcf01"
+   },
+   "logo": "https://buenaschools.org/downloads/logos-assets/header_logo_icon.png",
+   "logoNote": "monogram: blue/gold 'B' with feathers, 145x165 trimmed",
+   "evidence": [
+    "own-zip:08310",
+    "town+NJ:Buena"
+   ],
+   "source": "agent"
+  },
+  "3402490": {
+   "district": "Burlington County Institute of Technology School District",
+   "state": "NJ",
+   "domain": "bcit.cc",
+   "url": "https://www.bcit.cc/",
+   "colors": {
+    "primary": "#c41230",
+    "secondary": "#1c3f95"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/20307/logo/23190/Burlington_County_Institute_of_Technology_NJ_Logo.png",
+   "logoNote": "monogram B shield with BCIT, 723x1103 after trim",
+   "evidence": [
+    "own-zip:08060",
+    "own-phone:(609)267-4226",
+    "Westampton, NJ on homepage"
+   ],
+   "source": "agent"
+  },
+  "3402520": {
+   "district": "Butler Public School District",
+   "state": "NJ",
+   "domain": "butlerboe.org",
+   "url": "https://www.butlerboe.org/",
+   "colors": {
+    "primary": "#0504aa",
+    "secondary": "#efbf04"
+   },
+   "logo": "https://resources.finalsite.net/images/f_auto,q_auto,t_image_size_6/v1752243828/butlerboeorg/fzefviktdktb0oaxovp1/ButlerBulldogsLogo.png",
+   "logoNote": "mascot: bulldog head with 'B' collar tag (black/white art; colours from site theme CSS), 1840x1736 trimmed",
+   "evidence": [
+    "own-zip:07405",
+    "own-phone:(973)492-2000",
+    "own-phone:(973)492-2079",
+    "town+NJ:Butler"
+   ],
+   "source": "agent"
+  },
+  "3402580": {
+   "district": "Caldwell-West School District",
+   "state": "NJ",
+   "domain": "cwcboe.org",
+   "url": "https://www.cwcboe.org/",
+   "colors": {
+    "primary": "#110199",
+    "secondary": "#c8c8c9"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/15161/logo/16741/logo_template_300.png",
+   "logoNote": "diamond monogram CWC, 1032x1156 after trim",
+   "evidence": [
+    "own-zip:07006",
+    "own-phone:(973)228-6981",
+    "own-phone:(973)228-9115",
+    "Caldwell, NJ on homepage",
+    "West Caldwell, NJ on homepage"
+   ],
+   "source": "agent"
+  },
+  "3402670": {
+   "district": "Camden County Technical School District",
+   "state": "NJ",
+   "domain": "ccts.org",
+   "url": "https://www.ccts.org/",
+   "colors": {
+    "primary": "#323b42",
+    "secondary": "#920605"
+   },
+   "logo": "https://www.ccts.org/pics/header_logo.png",
+   "logoNote": "circular seal 'Camden County Technical Schools', 169x169 trimmed",
+   "evidence": [
+    "own-zip:08081",
+    "own-zip:08109",
+    "own-phone:(856)663-1040",
+    "own-phone:(856)767-7000",
+    "town+NJ:Pennsauken"
+   ],
+   "source": "agent"
+  },
+  "3402730": {
+   "district": "Cape May County Technical High School District",
+   "state": "NJ",
+   "domain": "capemaytech.com",
+   "url": "https://capemaytech.com/",
+   "colors": {
+    "primary": "#326632",
+    "secondary": "#4f5250"
+   },
+   "logo": null,
+   "logoNote": "no acceptable logo: only mark is the 'capetech' wordmark with hawk swoosh, 500x201 (aspect 2.5, a wordmark); other images are partner badges (SkillsUSA, PLTW, JROTC)",
+   "evidence": [
+    "own-zip:08210",
+    "own-phone:(609)380-0200",
+    "Cape May Court House, NJ on homepage"
+   ],
+   "source": "agent"
+  },
+  "3402850": {
+   "district": "Cedar Grove Township School District",
+   "state": "NJ",
+   "domain": "cgschools.org",
+   "url": "https://www.cgschools.org/",
+   "colors": {
+    "primary": "#030302",
+    "secondary": "#fdc13e"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/26345/logo/29158/CG-Logo.png",
+   "logoNote": "monogram: interlocking 'CG' black with gold outline, 967x1092 trimmed",
+   "evidence": [
+    "own-zip:07009",
+    "town+NJ:Cedar Grove"
+   ],
+   "source": "agent"
+  },
+  "3403120": {
+   "district": "Cinnaminson Township School District",
+   "state": "NJ",
+   "domain": "cinnaminson.com",
+   "url": "https://www.cinnaminson.com/",
+   "colors": {
+    "primary": "#9a0000",
+    "secondary": "#000000"
+   },
+   "logo": "https://image.maxpreps.io/school-mascot/0/6/a/06a1301b-f18c-452b-885c-9f8d0ac25470.gif?format=png",
+   "logoNote": "monogram: black Old English 'C' (MaxPreps Cinnaminson HS; the district's red/black block C is only 101x140), 215x238 trimmed",
+   "evidence": [
+    "own-zip:08077",
+    "town+NJ:Cinnaminson"
+   ],
+   "source": "agent"
+  },
+  "3403270": {
+   "district": "Cliffside Park School District",
+   "state": "NJ",
+   "domain": "cliffsidepark.edu",
+   "url": "https://www.cliffsidepark.edu/",
+   "colors": {
+    "primary": "#b20837",
+    "secondary": "#231e20"
+   },
+   "logo": "https://files.smartsites.parentsquare.com/10252/_variants/contain-1440w/footer_logo_img_04a9276p2ikn4cdlcel.png",
+   "logoNote": "circular seal with Red Raider mascot, 156x156 trimmed",
+   "evidence": [
+    "own-zip:07010",
+    "town+NJ:Cliffside Park"
+   ],
+   "source": "agent"
+  },
+  "3403360": {
+   "district": "Clinton Township School District",
+   "state": "NJ",
+   "domain": "ctsdnj.org",
+   "url": "https://www.ctsdnj.org/",
+   "colors": {
+    "primary": "#2b3d5b",
+    "secondary": "#d33548"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/23134/logo/25947/CTSD_District_Logo.png",
+   "logoNote": "circular district badge (CTSD), 1130x1131 after trim",
+   "evidence": [
+    "own-zip:08809",
+    "Clinton, NJ on homepage"
+   ],
+   "source": "agent"
+  },
+  "3403450": {
+   "district": "Colts Neck Township School District",
+   "state": "NJ",
+   "domain": "coltsneckschools.org",
+   "url": "https://www.coltsneckschools.org/",
+   "colors": {
+    "primary": "#172039",
+    "secondary": "#d3a100"
+   },
+   "logo": "https://resources.finalsite.net/images/f_auto,q_auto,t_image_size_6/v1736992126/coltsneckschoolsorg/jho7klwfodjv5ewwyrhj/ColtsLogo_HorseShoe_v5_.png",
+   "logoNote": "mascot: horse inside gold horseshoe C with small wordmark, 2200x2010 trimmed",
+   "evidence": [
+    "own-zip:07722",
+    "own-phone:(732)946-0055",
+    "town+NJ:Colts Neck"
+   ],
+   "source": "agent"
+  },
+  "3403620": {
+   "district": "Cumberland Regional School District",
+   "state": "NJ",
+   "domain": "crhsd.org",
+   "url": "https://www.crhsd.org/",
+   "colors": {
+    "primary": "#c24a1f",
+    "secondary": "#2f1b15"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/31224/watermark/34239/logo_CumberlandNJ_web.png",
+   "logoNote": "mascot: colt in orange C, 1106x1154 trimmed",
+   "evidence": [
+    "own-zip:08302",
+    "own-phone:(856)451-9400",
+    "town+NJ:Bridgeton"
+   ],
+   "source": "agent"
+  },
+  "3403780": {
+   "district": "Delran Township School District",
+   "state": "NJ",
+   "domain": "delranschools.org",
+   "url": "https://www.delranschools.org/",
+   "colors": {
+    "primary": "#83593b",
+    "secondary": "#674120"
+   },
+   "logo": "https://image.maxpreps.io/school-mascot/3/7/7/3774ec98-501f-49f2-84a7-a0ae757f5cf4.gif?version=639258419778871510&format=png",
+   "logoNote": "mascot monogram (bear in D), Delran HS Bears via MaxPreps (district header shows the same bear mascot at 106px), 310x376 after trim",
+   "evidence": [
+    "own-zip:08075",
+    "Delran, NJ on homepage"
+   ],
+   "source": "agent"
+  },
+  "3403840": {
+   "district": "Dennis Township School District",
+   "state": "NJ",
+   "domain": "dtschools.org",
+   "url": "https://www.dtschools.org/",
+   "colors": {
+    "primary": "#275a99",
+    "secondary": "#007aaf"
+   },
+   "logo": null,
+   "logoNote": "no logo passes: 'DT Hawks' shield is only 103x100 (apple-touch-icon padded to 180)",
+   "evidence": [
+    "own-phone:(609)861-2821"
+   ],
+   "source": "agent"
+  },
+  "3403900": {
+   "district": "Deptford Township Public School District",
+   "state": "NJ",
+   "domain": "deptfordschools.org",
+   "url": "https://www.deptfordschools.org/",
+   "colors": {
+    "primary": "#252223",
+    "secondary": "#af8623"
+   },
+   "logo": "https://image.maxpreps.io/school-mascot/3/6/2/362e9f2a-fe07-450f-83b8-2b0a6a2b6cd3.gif?version=635444940000000000&format=png",
+   "logoNote": "mascot (Spartan helmet) on black square, Deptford HS via MaxPreps (district favicon shows same helmet), 320x320 after trim",
+   "evidence": [
+    "own-zip:08080",
+    "Sewell, NJ on homepage"
+   ],
+   "source": "agent"
+  },
+  "3403990": {
+   "district": "Dumont Public School District",
+   "state": "NJ",
+   "domain": "dumontnj.org",
+   "url": "https://www.dumontnj.org/",
+   "colors": {
+    "primary": "#e26d37",
+    "secondary": "#3c2917"
+   },
+   "logo": "https://www.dumontnj.org/pics/school_logo.png",
+   "logoNote": "circular seal 'Dumont Public School District' with open book, 409x410 trimmed",
+   "evidence": [
+    "own-zip:07628",
+    "town+NJ:Dumont"
+   ],
+   "source": "agent"
+  },
+  "3404110": {
+   "district": "East Brunswick Township School District",
+   "state": "NJ",
+   "domain": "ebnet.org",
+   "url": "https://www.ebnet.org/",
+   "colors": {
+    "primary": "#1c4508",
+    "secondary": "#6a906c"
+   },
+   "logo": "https://resources.finalsite.net/images/v1723520508/ebnetorg/efspj799bypsbbwqbiow/ebpsseal2.png",
+   "logoNote": "circular seal (eagle), 373x369 after trim",
+   "evidence": [
+    "own-zip:08816"
+   ],
+   "source": "agent"
+  },
+  "3404290": {
+   "district": "East Rutherford School District",
+   "state": "NJ",
+   "domain": "erboe.net",
+   "url": "https://www.erboe.net/",
+   "colors": {
+    "primary": "#521324",
+    "secondary": "#737172"
+   },
+   "logo": "https://resources.finalsite.net/images/f_auto,q_auto/v1731942816/erboenet/paxskpxghitfifpkah8r/ERWildcatsLOGOVECTOROUTLINED-1.jpg",
+   "logoNote": "mascot monogram: maroon W with wildcat, 'East Rutherford Wildcats', 523x370 trimmed",
+   "evidence": [
+    "own-zip:07073",
+    "town+NJ:East Rutherford"
+   ],
+   "source": "agent"
+  },
+  "3404380": {
+   "district": "Eastern Camden County Regional School District",
+   "state": "NJ",
+   "domain": "eccrsd.us",
+   "url": "https://www.eccrsd.us/",
+   "colors": {
+    "primary": "#003e7e",
+    "secondary": "#7b1722"
+   },
+   "logo": "https://resources.finalsite.net/images/v1759747844/eccrsdus/hrqmai1q6ugg7b1qn9yx/viking_logopng.webp",
+   "logoNote": "mascot (Viking) in circle, 150x151 after trim",
+   "evidence": [
+    "own-zip:08043",
+    "own-phone:(856)784-4441"
+   ],
+   "source": "agent"
+  },
+  "3404500": {
+   "district": "Edison Township School District",
+   "state": "NJ",
+   "domain": "edison.k12.nj.us",
+   "url": "https://www.edison.k12.nj.us/",
+   "colors": {
+    "primary": "#211e38",
+    "secondary": "#014990"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/20425/logo/23239/Edisons_Township_Public_School_logo_template_300.png",
+   "logoNote": "circular seal 'Edison Township Public Schools', 1168x1164 trimmed",
+   "evidence": [
+    "own-zip:08817",
+    "own-zip:08837",
+    "town+NJ:Edison"
+   ],
+   "source": "agent"
+  },
+  "3404560": {
+   "district": "Egg Harbor Township School District",
+   "state": "NJ",
+   "domain": "eht.k12.nj.us",
+   "url": "https://www.eht.k12.nj.us/",
+   "colors": {
+    "primary": "#222222",
+    "secondary": "#737272"
+   },
+   "logo": "https://files.smartsites.parentsquare.com/10854/header_logo_img_cfbs80q8arlfflacenj.png",
+   "logoNote": "crest (eagle over shield), black and white, 250x300 after trim",
+   "evidence": [
+    "eht.k12.nj.us footer: 13 Swift Drive, Egg Harbor Township, NJ 08234 (own ZIP)"
+   ],
+   "source": "agent"
+  },
+  "3404710": {
+   "district": "Emerson Public School District",
+   "state": "NJ",
+   "domain": "emersonschools.org",
+   "url": "https://www.emersonschools.org/",
+   "colors": {
+    "primary": "#9d2235",
+    "secondary": "#707070"
+   },
+   "logo": "https://s3.amazonaws.com/ps-feeds-production/inline_images_1756064184488-Emerson+Logo+-+with+Sabers+%282%29.jpg",
+   "logoNote": "monogram: red 'E' with crossed sabres, 2422x1551 trimmed",
+   "evidence": [
+    "own-zip:07630",
+    "town+NJ:Emerson"
+   ],
+   "source": "agent"
+  },
+  "3404740": {
+   "district": "Englewood Public School District",
+   "state": "NJ",
+   "domain": "epsd.org",
+   "url": "https://www.epsd.org/",
+   "colors": {
+    "primary": "#60101a",
+    "secondary": "#393939"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/3151/logo/6173/logo.png",
+   "logoNote": "circular seal, 1386x1383 after trim",
+   "evidence": [
+    "own-zip:07631",
+    "own-phone:(201)862-6005",
+    "own-phone:(201)862-6155",
+    "Englewood, NJ on homepage"
+   ],
+   "source": "agent"
+  },
+  "3404920": {
+   "district": "Ewing Township School District",
+   "state": "NJ",
+   "domain": "ewing.k12.nj.us",
+   "url": "https://www.ewing.k12.nj.us/",
+   "colors": {
+    "primary": "#000066",
+    "secondary": "#6699ff"
+   },
+   "logo": "https://resources.finalsite.net/images/v1727334816/ewingk12njus/swohdjprwu5fvb4efnaq/district-logo.png",
+   "logoNote": "shield crest with E monogram and wordmark, 398x326 after trim",
+   "evidence": [
+    "own-phone:(609)538-9800"
+   ],
+   "source": "agent"
+  },
+  "3405070": {
+   "district": "Fairview Public School District",
+   "state": "NJ",
+   "domain": "fairviewps.org",
+   "url": "https://www.fairviewps.org/",
+   "colors": {
+    "primary": "#0123b6",
+    "secondary": "#fcd406"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/25695/logo/28508/logo_Fairview_web.png",
+   "logoNote": "circular seal with tiger 'FPS Est. 1908', 1163x1164 trimmed",
+   "evidence": [
+    "own-zip:07022",
+    "town+NJ:Fairview"
+   ],
+   "source": "agent"
+  },
+  "3405220": {
+   "district": "Florence Township School District",
+   "state": "NJ",
+   "domain": "florence.k12.nj.us",
+   "url": "https://www.florence.k12.nj.us/",
+   "colors": {
+    "primary": "#142338",
+    "secondary": "#ffcb08"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/32345/logo/35372/logo_Florence_web.png",
+   "logoNote": "circular seal with F monogram, 1180x1176 after trim",
+   "evidence": [
+    "own-zip:08518",
+    "own-phone:(609)499-4647",
+    "Florence, NJ on homepage"
+   ],
+   "source": "agent"
+  },
+  "3405370": {
+   "district": "Franklin Lakes School District",
+   "state": "NJ",
+   "domain": "district.franklinlakes.k12.nj.us",
+   "url": "https://district.franklinlakes.k12.nj.us/",
+   "colors": {
+    "primary": "#012169",
+    "secondary": "#f2d02f"
+   },
+   "logo": "https://1.cdn.edl.io/U7aBAxPsj6cBiSUFLh73xuGOO2PbCTFN6N5YCsC5sOTFoxke.png",
+   "logoNote": "monogram 'FLPS' with gold ribbon, 840x446 trimmed (1.88:1; mark-style, not a single-line name)",
+   "evidence": [
+    "own-zip:07417",
+    "town+NJ:Franklin Lakes"
+   ],
+   "source": "agent"
+  },
+  "3405580": {
+   "district": "Freehold Borough School District",
+   "state": "NJ",
+   "domain": "freeholdboro.k12.nj.us",
+   "url": "https://www.freeholdboro.k12.nj.us/",
+   "colors": {
+    "primary": "#0a3764",
+    "secondary": "#e6d090"
+   },
+   "logo": "https://resources.finalsite.net/images/v1723045705/freeholdborok12njus/qyqwsamndfmt4makklav/Highqualtiylogo-GOLD.png",
+   "logoNote": "circular seal with FB monogram, 2195x2194 after trim",
+   "evidence": [
+    "own-zip:07728"
+   ],
+   "source": "agent"
+  },
+  "3405730": {
+   "district": "Galloway Township Public School District",
+   "state": "NJ",
+   "domain": "gtps.k12.nj.us",
+   "url": "https://www.gtps.k12.nj.us/",
+   "colors": {
+    "primary": "#0a2b80",
+    "secondary": "#ab0137"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/24824/logo/27637/GTPS_Logo_Circle.png",
+   "logoNote": "circular monogram 'GT' with apple, ring of values words, 1172x1169 trimmed",
+   "evidence": [
+    "own-zip:08205",
+    "own-phone:(609)748-1250",
+    "town+NJ:Galloway"
+   ],
+   "source": "agent"
+  },
+  "3405820": {
+   "district": "Gateway Regional High School District",
+   "state": "NJ",
+   "domain": "gatewayhs.com",
+   "url": "https://www.gatewayhs.com/",
+   "colors": {
+    "primary": "#034cb2",
+    "secondary": "#030303"
+   },
+   "logo": "https://cdnsm5-ss16.sharpschool.com/UserFiles/Servers/Server_26559081/Image/logo.png",
+   "logoNote": "crest (Gateway Regional), 277x286 after trim",
+   "evidence": [
+    "own-zip:08096",
+    "own-phone:(856)848-8200"
+   ],
+   "source": "agent"
+  },
+  "3405970": {
+   "district": "Glen Rock Public School District",
+   "state": "NJ",
+   "domain": "glenrocknj.org",
+   "url": "https://www.glenrocknj.org/",
+   "colors": {
+    "primary": "#cd2027",
+    "secondary": "#231f20"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/31031/logo/33847/glen_rock_logo.png",
+   "logoNote": "crest: shield with 'GR' and laurels, banner 'Glen Rock Public Schools', 1014x1147 trimmed",
+   "evidence": [
+    "own-zip:07452",
+    "own-phone:(201)445-7700",
+    "town+NJ:Glen Rock"
+   ],
+   "source": "agent"
+  },
+  "3406040": {
+   "district": "Gloucester County Vocational-Technical School District",
+   "state": "NJ",
+   "domain": "gcit.org",
+   "url": "https://www.gcit.org/",
+   "colors": {
+    "primary": "#002855",
+    "secondary": "#999999"
+   },
+   "logo": "https://resources.finalsite.net/images/v1688665031/gcitorg/fv8sfhbirnmilhmy03rn/GCITcheetah.png",
+   "logoNote": "mascot (cheetah) with GCIT monogram, 535x494 after trim",
+   "evidence": [
+    "own-zip:08080",
+    "own-phone:(856)468-1445"
+   ],
+   "source": "agent"
+  },
+  "3406060": {
+   "district": "Greater Egg Harbor Regional High School District",
+   "state": "NJ",
+   "domain": "gehrhsd.net",
+   "url": "https://www.gehrhsd.net/",
+   "colors": {
+    "primary": "#181750",
+    "secondary": "#a11c21"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/9007/logo/10374/gehr_logo.png",
+   "logoNote": "boxed stacked wordmark 'Greater Egg Harbor Regional' (square-ish, 268x237), 268x237 trimmed",
+   "evidence": [
+    "own-zip:08330",
+    "town+NJ:Egg Harbor City"
+   ],
+   "source": "agent"
+  },
+  "3406180": {
+   "district": "Greenwich Township School District",
+   "state": "NJ",
+   "domain": "gtsdk8.us",
+   "url": "https://www.gtsdk8.us/",
+   "colors": {
+    "primary": "#7f383e",
+    "secondary": "#fcb611"
+   },
+   "logo": null,
+   "logoNote": "no acceptable logo: header logo is a white wordmark plus district seal only ~129x127px; no larger seal found",
+   "evidence": [
+    "own-zip:08027",
+    "own-phone:(856)224-4900",
+    "Gibbstown, NJ on homepage"
+   ],
+   "source": "agent"
+  },
+  "3406270": {
+   "district": "Hackensack School District",
+   "state": "NJ",
+   "domain": "hackensackschools.org",
+   "url": "https://www.hackensackschools.org/",
+   "colors": {
+    "primary": "#000244",
+    "secondary": "#eda823"
+   },
+   "logo": "https://image.maxpreps.io/school-mascot/0/3/9/0395a9f9-cf95-4720-931f-72062e56d8ba.gif?format=png",
+   "logoNote": "mascot: navy 'H' with gold 'Comets' swoosh (MaxPreps Hackensack HS; district's own copy is only 134x145), 725x571 trimmed",
+   "evidence": [
+    "own-zip:07601",
+    "town+NJ:Hackensack"
+   ],
+   "source": "agent"
+  },
+  "3406360": {
+   "district": "Haddon Township School District",
+   "state": "NJ",
+   "domain": "htsd.us",
+   "url": "https://www.htsd.us/",
+   "colors": {
+    "primary": "#960404",
+    "secondary": "#535353"
+   },
+   "logo": "https://resources.finalsite.net/images/v1698772504/haddontwpschoolscom/mcnomvqowuxahcdbxjfo/HTSDCrestHighRes.png",
+   "logoNote": "crest (eagle over shield), 2297x3158 after trim",
+   "evidence": [
+    "own-zip:08108",
+    "own-phone:(856)869-7750",
+    "Westmont, NJ on homepage"
+   ],
+   "source": "agent"
+  },
+  "3406510": {
+   "district": "Hamilton Township School District",
+   "state": "NJ",
+   "domain": "hamiltonschools.org",
+   "url": "https://www.hamiltonschools.org/",
+   "colors": {
+    "primary": "#a61919",
+    "secondary": "#000000"
+   },
+   "logo": "https://files.smartsites.parentsquare.com/9936/_variants/contain-1440w/header_logo_img_df6fsgr2m28l2llickm.png",
+   "logoNote": "circular seal 'HT Est. 1927', 188x189 trimmed",
+   "evidence": [
+    "own-zip:08330",
+    "town+NJ:Mays Landing"
+   ],
+   "source": "agent"
+  },
+  "3406660": {
+   "district": "Hanover Park Regional High School District",
+   "state": "NJ",
+   "domain": "hpreg.org",
+   "url": "https://www.hpreg.org/",
+   "colors": {
+    "primary": "#052f77",
+    "secondary": "#fed720"
+   },
+   "logo": null,
+   "logoNote": "no acceptable logo: header is a long wordmark (2421x272); square graphic on site is a composite of the two high-school seals on a blue gradient; favicon 32px",
+   "evidence": [
+    "own-zip:07936",
+    "own-zip:07981",
+    "own-phone:(973)887-0300",
+    "own-phone:(973)887-3004"
+   ],
+   "source": "agent"
+  },
+  "3406870": {
+   "district": "Harrison Public Schools",
+   "state": "NJ",
+   "domain": "harrisonschools.org",
+   "url": "https://www.harrisonschools.org/",
+   "colors": {
+    "primary": "#2a2a50",
+    "secondary": "#214aca"
+   },
+   "logo": "https://cdnsm5-ss18.sharpschool.com/UserFiles/Servers/Server_83643/Image/Home/HPS-Logo.png",
+   "logoNote": "circular seal 'Harrison Public Schools' with torch, 191x188 trimmed",
+   "evidence": [
+    "own-zip:07029",
+    "own-phone:(973)482-5050",
+    "own-phone:(973)483-2285",
+    "town+NJ:Harrison"
+   ],
+   "source": "agent"
+  },
+  "3406930": {
+   "district": "Hasbrouck Heights School District",
+   "state": "NJ",
+   "domain": "hhschools.org",
+   "url": "https://www.hhschools.org/",
+   "colors": {
+    "primary": "#fe6500",
+    "secondary": "#231f20"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/27196/logo/30009/HH__1_.png",
+   "logoNote": "monogram HH (mascot lettering), 181x132 after trim",
+   "evidence": [
+    "own-zip:07604",
+    "own-phone:(201)288-6150",
+    "Hasbrouck Heights, NJ on homepage"
+   ],
+   "source": "agent"
+  },
+  "3407140": {
+   "district": "High Point Regional High School District",
+   "state": "NJ",
+   "domain": "hpregional.org",
+   "url": "https://www.hpregional.org/",
+   "colors": {
+    "primary": "#af0903",
+    "secondary": "#000000"
+   },
+   "logo": "https://www.hpregional.org/pics/footer_logo.png",
+   "logoNote": "circular seal (monument), 232x232 after trim",
+   "evidence": [
+    "own-zip:07461",
+    "own-phone:(973)875-3101",
+    "Sussex, NJ on homepage"
+   ],
+   "source": "agent"
+  },
+  "3407260": {
+   "district": "Hillsdale School District",
+   "state": "NJ",
+   "domain": "hillsdaleschools.com",
+   "url": "https://www.hillsdaleschools.com/",
+   "colors": {
+    "primary": "#0b4d3e",
+    "secondary": "#fcb314"
+   },
+   "logo": "https://www.hillsdaleschools.com/_MASTER/common_pics/header_logo.png",
+   "logoNote": "circular seal with gold 'H', 199x199 trimmed",
+   "evidence": [
+    "own-zip:07642",
+    "own-phone:(201)664-0286",
+    "town+NJ:Hillsdale"
+   ],
+   "source": "agent"
+  },
+  "3407350": {
+   "district": "Hoboken Public School District",
+   "state": "NJ",
+   "domain": "hoboken.k12.nj.us",
+   "url": "https://www.hoboken.k12.nj.us/",
+   "colors": {
+    "primary": "#c70121",
+    "secondary": "#030606"
+   },
+   "logo": "https://image.maxpreps.io/school-mascot/e/c/b/ecb5c1f0-51b0-49b5-bc60-3909a4cff11b.gif?version=635314342800000000&format=png",
+   "logoNote": "mascot monogram (winged H, REDWINGS), Hoboken HS via MaxPreps; district header is a long wordmark with tiny seal, 456x224 after trim",
+   "evidence": [
+    "own-zip:07030",
+    "own-phone:(201)356-3700",
+    "own-phone:(201)356-3750",
+    "Hoboken, NJ on homepage"
+   ],
+   "source": "agent"
+  },
+  "3407530": {
+   "district": "Hopewell Valley Regional School District",
+   "state": "NJ",
+   "domain": "hvrsd.org",
+   "url": "https://www.hvrsd.org/",
+   "colors": {
+    "primary": "#761613",
+    "secondary": "#d4af37"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/3990/file/603031/6516c8c8-bd37-4bfa-b380-fb95228061a4.png",
+   "logoNote": "crest with bulldog and Hopewell Valley banner, 392x344 trimmed",
+   "evidence": [
+    "own-zip:08534",
+    "own-phone:(609)737-4003",
+    "own-phone:(609)737-4004",
+    "town+NJ:Pennington"
+   ],
+   "source": "agent"
+  },
+  "3407570": {
+   "district": "Hudson County Schools of Technology School District",
+   "state": "NJ",
+   "domain": "hcstonline.org",
+   "url": "https://hcstonline.org/",
+   "colors": {
+    "primary": "#030606",
+    "secondary": "#cfb97c"
+   },
+   "logo": "https://hcstonline.org/wp-content/uploads/2018/04/hcst-logo-district-300x298.png",
+   "logoNote": "circular seal HCST, 293x294 after trim",
+   "evidence": [
+    "HCST name and Hudson County schools listed; NJ county vocational district with unique name"
+   ],
+   "source": "agent"
+  },
+  "3407740": {
+   "district": "Jackson Township School District",
+   "state": "NJ",
+   "domain": "jacksonsd.org",
+   "url": "https://www.jacksonsd.org/",
+   "colors": {
+    "primary": "#cc0000",
+    "secondary": "#000000"
+   },
+   "logo": "https://resources.finalsite.net/images/v1789403318/jacksonsdorg/yklyv9iv6rrnrasqh2hn/JacksonSchoolDistrctfavicon.png",
+   "logoNote": "circular seal, 1220x1239 after trim",
+   "evidence": [
+    "own-zip:08527",
+    "own-phone:(732)833-4670"
+   ],
+   "source": "agent"
+  },
+  "3407830": {
+   "district": "Jersey City Public Schools",
+   "state": "NJ",
+   "domain": "jcboe.org",
+   "url": "https://www.jcboe.org/",
+   "colors": {
+    "primary": "#171214",
+    "secondary": "#8f8d8e"
+   },
+   "logo": "https://www.jcboe.org/pics/school_logo.png",
+   "logoNote": "circular seal with Statue of Liberty (mostly black/grey art); colours low confidence, 267x267 trimmed",
+   "evidence": [
+    "own-zip:07305",
+    "town+NJ:Jersey City"
+   ],
+   "source": "agent"
+  },
+  "3407890": {
+   "district": "Kearny",
+   "state": "NJ",
+   "domain": "kearnyschools.com",
+   "url": "https://www.kearnyschools.com/",
+   "colors": {
+    "primary": "#e02a23",
+    "secondary": "#241e1f"
+   },
+   "logo": "https://image.maxpreps.io/school-mascot/6/1/2/612db090-9f3b-4a4d-9d16-1150bdbd1ae8.gif?version=637750791000000000&format=png",
+   "logoNote": "mascot (cardinal head), Kearny HS via MaxPreps; same cardinal as district header wordmark, 198x177 after trim",
+   "evidence": [
+    "own-zip:07032",
+    "own-phone:(201)955-5050",
+    "own-phone:(201)955-5095",
+    "Kearny, NJ on homepage"
+   ],
+   "source": "agent"
+  },
+  "3408040": {
+   "district": "Kinnelon School District",
+   "state": "NJ",
+   "domain": "kinnelonpublicschools.org",
+   "url": "https://www.kinnelonpublicschools.org/",
+   "colors": {
+    "primary": "#165135",
+    "secondary": "#000000"
+   },
+   "logo": "https://resources.finalsite.net/images/v1708697802/kinnelonpublicschoolsorg/vpknabmh2jqlkcbofyvn/Logo.png",
+   "logoNote": "circular seal, 480x480 after trim",
+   "evidence": [
+    "own-zip:07405"
+   ],
+   "source": "agent"
+  },
+  "3408190": {
+   "district": "Lakeland Regional High School District",
+   "state": "NJ",
+   "domain": "lakeland.k12.nj.us",
+   "url": "https://www.lakeland.k12.nj.us/",
+   "colors": {
+    "primary": "#be1d2d",
+    "secondary": "#000000"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/2468/logo/1618/LancersType_Lakeland-header.png",
+   "logoNote": "mascot (Lancer on horse) with LANCERS lettering, slight drop shadow, 229x285 after trim",
+   "evidence": [
+    "own-zip:07465",
+    "own-phone:(973)835-1900",
+    "Wanaque, NJ on homepage"
+   ],
+   "source": "agent"
+  },
+  "3408460": {
+   "district": "Lebanon Township School District",
+   "state": "NJ",
+   "domain": "lebtwpk8.org",
+   "url": "https://www.lebtwpk8.org/",
+   "colors": {
+    "primary": "#a5182c",
+    "secondary": "#231f20"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/33852/file/6165272/403a9b1a-d994-42d8-b6ab-ff3c721aa3af.png",
+   "logoNote": "circular wildcat mascot 'Lebanon Township Wildcats', 860x859 trimmed",
+   "evidence": [
+    "own-zip:07830",
+    "town+NJ:Califon"
+   ],
+   "source": "agent"
+  },
+  "3408500": {
+   "district": "Lenape Valley Regional High School District",
+   "state": "NJ",
+   "domain": "lvhs.org",
+   "url": "https://www.lvhs.org/",
+   "colors": {
+    "primary": "#243780",
+    "secondary": "#da0324"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/18489/logo/19757/Lenape-Valley-HS.png",
+   "logoNote": "circular mascot badge (Patriot), 350x350 after trim",
+   "evidence": [
+    "own-zip:07874",
+    "own-phone:(973)347-7600",
+    "Stanhope, NJ on homepage"
+   ],
+   "source": "agent"
+  },
+  "3408610": {
+   "district": "Linden Public School District",
+   "state": "NJ",
+   "domain": "lindenps.org",
+   "url": "https://www.lindenps.org/",
+   "colors": {
+    "primary": "#ff6101",
+    "secondary": "#100d0e"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/24883/logo/27696/LPS_Logo.png",
+   "logoNote": "crest with tiger 'Linden Public Schools', 806x1014 trimmed",
+   "evidence": [
+    "own-zip:07036",
+    "town+NJ:Linden"
+   ],
+   "source": "agent"
+  },
+  "3408670": {
+   "district": "Linwood City School District",
+   "state": "NJ",
+   "domain": "linwoodschools.org",
+   "url": "https://www.linwoodschools.org/",
+   "colors": {
+    "primary": "#0a113b",
+    "secondary": "#f6c34d"
+   },
+   "logo": "https://files.smartsites.parentsquare.com/9832/footer_logo_img_8khe98lv9ldpampnbdj.png",
+   "logoNote": "shield crest, 128x151 after trim",
+   "evidence": [
+    "own-zip:08221",
+    "own-phone:(609)926-6700",
+    "Linwood, NJ on homepage"
+   ],
+   "source": "agent"
+  },
+  "3408790": {
+   "district": "Little Silver Boro School District",
+   "state": "NJ",
+   "domain": "littlesilverschools.org",
+   "url": "https://www.littlesilverschools.org/",
+   "colors": {
+    "primary": "#1f2868",
+    "secondary": "#b2b2b2"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/20144/watermark/22883/Little_Silver_Logo.png",
+   "logoNote": "mascot: knight helmet with 'LS' shield and 'Warriors', 1084x1124 trimmed",
+   "evidence": [
+    "own-zip:07739",
+    "town+NJ:Little Silver"
+   ],
+   "source": "agent"
+  },
+  "3408850": {
+   "district": "Lodi School District",
+   "state": "NJ",
+   "domain": "lodinjschools.org",
+   "url": "https://www.lodinjschools.org/",
+   "colors": {
+    "primary": "#033395",
+    "secondary": "#fd6c01"
+   },
+   "logo": "https://resources.finalsite.net/images/v1755625786/lodinjschoolsorg/xhbb8ygo158cnwpt620n/LodiSchoolDistrictPrimaryLogoImage.png",
+   "logoNote": "circular seal with L monogram, 300x300 after trim",
+   "evidence": [
+    "own-zip:07644",
+    "Lodi, NJ on homepage",
+    "NJ DOE 2023-24 report lists www.lodinjschools.org"
+   ],
+   "source": "agent"
+  },
+  "3408940": {
+   "district": "LONG BRANCH PUBLIC SCHOOL District",
+   "state": "NJ",
+   "domain": "longbranch.k12.nj.us",
+   "url": "https://www.longbranch.k12.nj.us/",
+   "colors": {
+    "primary": "#00684a",
+    "secondary": "#000101"
+   },
+   "logo": "https://resources.finalsite.net/images/f_auto,q_auto/v1751416214/longbranchps/su7j4w1oq4sv70hxd9il/LBPSLogo.png",
+   "logoNote": "monogram: 'LB' with green wave in circle, 300x299 trimmed",
+   "evidence": [
+    "own-zip:07740",
+    "town+NJ:Long Branch"
+   ],
+   "source": "agent"
+  },
+  "3409000": {
+   "district": "Lopatcong Township School District",
+   "state": "NJ",
+   "domain": "lopatcongschool.org",
+   "url": "https://www.lopatcongschool.org/",
+   "colors": {
+    "primary": "#012087",
+    "secondary": "#d5c000"
+   },
+   "logo": "https://www.lopatcongschool.org/wp-content/uploads/2025/09/cropped-Panther-Logo-Transparent-270x270.png",
+   "logoNote": "mascot: panther head (blue/gold), 266x226 trimmed",
+   "evidence": [
+    "own-zip:08865",
+    "own-phone:(908)213-2995",
+    "town+NJ:Phillipsburg"
+   ],
+   "source": "agent"
+  },
+  "3409150": {
+   "district": "Lower Township Elementary School District",
+   "state": "NJ",
+   "domain": "lowertwpschools.com",
+   "url": "https://www.lowertwpschools.com/",
+   "colors": {
+    "primary": "#5a8c2d",
+    "secondary": "#e95f28"
+   },
+   "logo": null,
+   "logoNote": "no acceptable logo: header 'Cubs' image is a photo of a tiger cub in a circle (photo, rejected)",
+   "evidence": [
+    "own-zip:08204",
+    "Cape May, NJ on homepage"
+   ],
+   "source": "agent"
+  },
+  "3409240": {
+   "district": "Madison Public School District",
+   "state": "NJ",
+   "domain": "madisonpublicschools.org",
+   "url": "https://www.madisonpublicschools.org/",
+   "colors": {
+    "primary": "#990000",
+    "secondary": "#fac702"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/4700/logo/1900/logo_madison.png",
+   "logoNote": "circular seal with gold 'M', 519x519 trimmed",
+   "evidence": [
+    "own-zip:07940",
+    "own-phone:(973)593-3117",
+    "own-phone:(973)593-3149",
+    "town+NJ:Madison"
+   ],
+   "source": "agent"
+  },
+  "3409270": {
+   "district": "Old Bridge Township School District",
+   "state": "NJ",
+   "domain": "oldbridgeadmin.org",
+   "url": "https://www.oldbridgeadmin.org/",
+   "colors": {
+    "primary": "#391a52",
+    "secondary": "#4a4751"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/5183/logo/1306/logo.png",
+   "logoNote": "monogram OB block, 1235x1106 after trim",
+   "evidence": [
+    "own-zip:07747",
+    "own-zip:08857",
+    "own-phone:(732)290-3900",
+    "own-phone:(732)360-4400",
+    "Matawan, NJ on homepage",
+    "Old Bridge, NJ on homepage"
+   ],
+   "source": "agent"
+  },
+  "3409360": {
+   "district": "Mainland Regional High School",
+   "state": "NJ",
+   "domain": "mainlandregional.net",
+   "url": "https://www.mainlandregional.net/",
+   "colors": {
+    "primary": "#117e02",
+    "secondary": "#020202"
+   },
+   "logo": "https://3.files.edl.io/e7b6/26/07/06/125205-9d6f74bf-9ceb-47da-baa5-32c949c63124.jpg",
+   "logoNote": "mascot monogram M (mustang), 734x462 after trim",
+   "evidence": [
+    "own-zip:08221",
+    "own-phone:(609)927-4151",
+    "Linwood, NJ on homepage"
+   ],
+   "source": "agent"
+  },
+  "3409450": {
+   "district": "Manchester Township School District",
+   "state": "NJ",
+   "domain": "manchestertwp.org",
+   "url": "https://www.manchestertwp.org/",
+   "colors": {
+    "primary": "#103797",
+    "secondary": "#f7c70e"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/17437/file/2121611/94251f50-cbe0-4d4d-8fc4-c25d03357a02.png",
+   "logoNote": "crest/seal 'Manchester Township School District', 959x826 trimmed",
+   "evidence": [
+    "own-zip:08759",
+    "own-phone:(732)657-2121",
+    "town+NJ:Manchester"
+   ],
+   "source": "agent"
+  },
+  "3409550": {
+   "district": "North Warren Regional",
+   "state": "NJ",
+   "domain": "northwarren.org",
+   "url": "https://www.northwarren.org/",
+   "colors": {
+    "primary": "#01235e",
+    "secondary": "#830b1c"
+   },
+   "logo": "https://files.smartsites.parentsquare.com/11736/footer_logo_img_tf3hmvd07nss8abmjbd.png",
+   "logoNote": "crest (patriot over shield), 141x209 after trim",
+   "evidence": [
+    "own-zip:07825",
+    "own-phone:(908)362-8211",
+    "Blairstown, NJ on homepage"
+   ],
+   "source": "agent"
+  },
+  "3409630": {
+   "district": "Manville School District",
+   "state": "NJ",
+   "domain": "manvilleschools.org",
+   "url": "https://www.manvilleschools.org/",
+   "colors": {
+    "primary": "#001e8e",
+    "secondary": "#f5aa0f"
+   },
+   "logo": "https://resources.finalsite.net/images/v1709307773/manvilleschoolsorg/nwmpuyac5zuupnh3kju6/ManvilleSchoolDistrictLogo.png",
+   "logoNote": "circular seal, 1800x1465 after trim",
+   "evidence": [
+    "own-zip:08835",
+    "Manville, NJ on homepage"
+   ],
+   "source": "agent"
+  },
+  "3409750": {
+   "district": "Matawan-Aberdeen Regional School District",
+   "state": "NJ",
+   "domain": "marsd.org",
+   "url": "https://www.marsd.org/",
+   "colors": {
+    "primary": "#5c000c",
+    "secondary": "#97999d"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/34284/logo/37363/MARSD.png",
+   "logoNote": "circular monogram MA, 306x306 after trim",
+   "evidence": [
+    "own-zip:07747"
+   ],
+   "source": "agent"
+  },
+  "3409870": {
+   "district": "Medford Township School District",
+   "state": "NJ",
+   "domain": "medford.k12.nj.us",
+   "url": "https://www.medford.k12.nj.us/",
+   "colors": {
+    "primary": "#18552e",
+    "secondary": "#272424"
+   },
+   "logo": "https://www.medford.k12.nj.us/apple-touch-icon.png",
+   "logoNote": "circular seal with 'M' and banner 'Excellence in Education', 160x134 trimmed",
+   "evidence": [
+    "own-zip:08055",
+    "town+NJ:Medford"
+   ],
+   "source": "agent"
+  },
+  "3409930": {
+   "district": "Mendham Township School District",
+   "state": "NJ",
+   "domain": "mendhamtwp.org",
+   "url": "https://www.mendhamtwp.org/",
+   "colors": {
+    "primary": "#1a305b",
+    "secondary": "#7f8588"
+   },
+   "logo": "https://resources.finalsite.net/images/v1718964128/mendhamtwporg/jekf88rjmnxgawkxnnu2/Logo-SVG.svg",
+   "logoNote": "SVG ONLY (flagged): circular district seal, 175x172 viewBox; no raster version found on the site (favicon is 48px ICO)",
+   "evidence": [
+    "own-zip:07926",
+    "own-phone:(973)543-7107"
+   ],
+   "source": "agent"
+  },
+  "3409950": {
+   "district": "Area Vocational Technical School District of Mercer County",
+   "state": "NJ",
+   "domain": "mcts.edu",
+   "url": "https://www.mcts.edu/",
+   "colors": {
+    "primary": "#4567a9",
+    "secondary": "#508137"
+   },
+   "logo": "https://resources.finalsite.net/images/v1694605020/mctsedu/k2lmysbjye5mf03z8pdl/WhiteRoundedMCTSLogowithWhiteRoundedBackgroundpng1.png",
+   "logoNote": "monogram/emblem (triangles) with Mercer County Technical Schools text, 213x133 after trim",
+   "evidence": [
+    "own-zip:08534",
+    "own-zip:08690",
+    "own-phone:(609)586-5144",
+    "own-phone:(609)737-9784"
+   ],
+   "source": "agent"
+  },
+  "3410020": {
+   "district": "Middle Township Public School District",
+   "state": "NJ",
+   "domain": "middletownshippublicschools.org",
+   "url": "https://middletownshippublicschools.org/",
+   "colors": {
+    "primary": "#f15223",
+    "secondary": "#040607"
+   },
+   "logo": "https://middletownshippublicschools.org/wp-content/uploads/2021/08/MTPS-District-Logo-FINAL.png",
+   "logoNote": "circular seal with orange paw 'Panthers', 938x938 trimmed",
+   "evidence": [
+    "own-zip:08210",
+    "own-phone:(609)465-1834",
+    "own-phone:(609)465-1852",
+    "town+NJ:Cape May Court House"
+   ],
+   "source": "agent"
+  },
+  "3410140": {
+   "district": "Midland Park School District",
+   "state": "NJ",
+   "domain": "mpsnj.org",
+   "url": "https://www.mpsnj.org/",
+   "colors": {
+    "primary": "#047835",
+    "secondary": "#000000"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/25951/watermark/28764/Midland_Park_Public_Schools_NJ_logo_template_300.png",
+   "logoNote": "mascot: black panther head (logo is monochrome; green from site CSS), 1178x1176 trimmed",
+   "evidence": [
+    "own-zip:07432",
+    "town+NJ:Midland Park"
+   ],
+   "source": "agent"
+  },
+  "3410230": {
+   "district": "Millstone Township School District",
+   "state": "NJ",
+   "domain": "millstone.k12.nj.us",
+   "url": "https://www.millstone.k12.nj.us/",
+   "colors": {
+    "primary": "#172e73",
+    "secondary": "#cecece"
+   },
+   "logo": "https://resources.finalsite.net/images/v1778243440/millstonek12njus/j0hwyvcysaego0he2soi/MillstoneLogo.png",
+   "logoNote": "circular seal (eagle), 1905x1934 after trim",
+   "evidence": [
+    "own-zip:08535",
+    "own-phone:(732)786-0950"
+   ],
+   "source": "agent"
+  },
+  "3410560": {
+   "district": "Montclair Public School District",
+   "state": "NJ",
+   "domain": "montclairps.org",
+   "url": "https://www.montclairps.org/",
+   "colors": {
+    "primary": "#193664",
+    "secondary": "#4e8dcc"
+   },
+   "logo": "https://cdnsm5-ss19.sharpschool.com/UserFiles/Servers/Server_889476/Image/District/Images%20for%20Website/district_logo300X300.jpg",
+   "logoNote": "icon: figures around a globe (header img alt 'Logo for Montclair Public Schools'), JPEG 300x300 on white",
+   "evidence": [
+    "own-zip:07042",
+    "town+NJ:Montclair"
+   ],
+   "source": "agent"
+  },
+  "3410620": {
+   "district": "Montvale Board of Education School District",
+   "state": "NJ",
+   "domain": "montvalek8.org",
+   "url": "https://www.montvalek8.org/",
+   "colors": {
+    "primary": "#561630",
+    "secondary": "#747476"
+   },
+   "logo": "https://resources.finalsite.net/images/v1594624156/montvalek12njus/qxf8cjpetsfwhbuh0wr3/MontvaleLogo.jpg",
+   "logoNote": "monogram M, 577x547 after trim",
+   "evidence": [
+    "own-zip:07645",
+    "NJ DOE 2023-24 report lists www.montvalek8.org"
+   ],
+   "source": "agent"
+  },
+  "3410740": {
+   "district": "Morris Hills Regional School District",
+   "state": "NJ",
+   "domain": "mhrd.org",
+   "url": "https://www.mhrd.org/",
+   "colors": {
+    "primary": "#003399",
+    "secondary": "#a0a0a0"
+   },
+   "logo": "https://resources.finalsite.net/images/v1734255137/mhrdorg/e29v9xuzxeytpjaocrxb/district-logo.png",
+   "logoNote": "shield crest MHRD, 1483x1763 after trim",
+   "evidence": [
+    "own-zip:07866",
+    "Rockaway, NJ on homepage"
+   ],
+   "source": "agent"
+  },
+  "3410860": {
+   "district": "Mount Arlington Public School District",
+   "state": "NJ",
+   "domain": "mtarlingtonk8.org",
+   "url": "https://www.mtarlingtonk8.org/",
+   "colors": {
+    "primary": "#067039",
+    "secondary": "#2c2c2d"
+   },
+   "logo": "https://resources.finalsite.net/images/f_auto,q_auto,t_image_size_6/v1674559630/mtarlingtonk8org/gnznrktw7gnwkvz3ycbv/MTA-Logo-Vert-Color1.png",
+   "logoNote": "crest above 'Mount Arlington Public Schools' wordmark (1.42:1), 2200x1552 trimmed",
+   "evidence": [
+    "own-zip:07856",
+    "own-phone:(973)398-4400"
+   ],
+   "source": "agent"
+  },
+  "3410950": {
+   "district": "Mount Laurel Township School District",
+   "state": "NJ",
+   "domain": "mtlaurelschools.org",
+   "url": "https://www.mtlaurelschools.org/",
+   "colors": {
+    "primary": "#6a9a85",
+    "secondary": "#020302"
+   },
+   "logo": null,
+   "logoNote": "no acceptable logo: logo2.png is a 167x79 wordmark with small tree; no square mark found",
+   "evidence": [
+    "own-zip:08054",
+    "Mount Laurel, NJ on homepage"
+   ],
+   "source": "agent"
+  },
+  "3411040": {
+   "district": "Mountainside School District",
+   "state": "NJ",
+   "domain": "mountainsideschools.org",
+   "url": "https://www.mountainsideschools.org/",
+   "colors": {
+    "primary": "#007700",
+    "secondary": "#004500"
+   },
+   "logo": "https://resources.finalsite.net/images/f_auto,q_auto/v1747267158/mountainsideschoolsorg/wxsfazcs3ejcoqhhqump/Logo.png",
+   "logoNote": "circular badge with tree and family silhouettes (monochrome black; colours from site theme CSS), 497x499 trimmed",
+   "evidence": [
+    "own-zip:07092",
+    "town+NJ:Mountainside"
+   ],
+   "source": "agent"
+  },
+  "3411070": {
+   "district": "Mullica Township School District",
+   "state": "NJ",
+   "domain": "mullicaschools.com",
+   "url": "https://mullicaschools.com/",
+   "colors": {
+    "primary": "#274f37",
+    "secondary": "#000000"
+   },
+   "logo": null,
+   "logoNote": "no acceptable logo: header is a 288x64 wordmark with tiny seal; school images are chalkboard graphics",
+   "evidence": [
+    "own-phone:(609)561-3868"
+   ],
+   "source": "agent"
+  },
+  "3411280": {
+   "district": "New Milford Public School District",
+   "state": "NJ",
+   "domain": "nmpsd.org",
+   "url": "https://www.nmpsd.org/",
+   "colors": {
+    "primary": "#0c422f",
+    "secondary": "#c69714"
+   },
+   "logo": "https://resources.finalsite.net/images/v1703794554/newmilfordschoolsorg/nxq136z4zi2h3lcafbqt/Crest.png",
+   "logoNote": "oval crest 'New Milford Public Schools', 193x236 trimmed",
+   "evidence": [
+    "own-zip:07646",
+    "town+NJ:New Milford"
+   ],
+   "source": "agent"
+  },
+  "3411340": {
+   "district": "Newark Public School District",
+   "state": "NJ",
+   "domain": "nps.k12.nj.us",
+   "url": "https://www.nps.k12.nj.us/",
+   "colors": {
+    "primary": "#0f3b60",
+    "secondary": "#8e0a0b"
+   },
+   "logo": null,
+   "logoNote": "no acceptable logo: WordPress site exposes no logo image in HTML (header logo likely inline/CSS); only slides and a WordPress icon found",
+   "evidence": [
+    "own-zip:07102",
+    "own-phone:(973)733-7333",
+    "Newark, NJ on homepage"
+   ],
+   "source": "agent"
+  },
+  "3411460": {
+   "district": "North Bergen School District",
+   "state": "NJ",
+   "domain": "northbergen.k12.nj.us",
+   "url": "https://www.northbergen.k12.nj.us/",
+   "colors": {
+    "primary": "#cc0000",
+    "secondary": "#ffcc33"
+   },
+   "logo": "https://image.maxpreps.io/school-mascot/a/8/6/a86a5dd3-c59b-48c1-977d-0d11b3622f0f.gif?format=png",
+   "logoNote": "mascot: bear in circle 'North Bergen Bruins' (MaxPreps; district 'NB' seal is only 116px), 283x285 trimmed",
+   "evidence": [
+    "own-zip:07047"
+   ],
+   "source": "agent"
+  },
+  "3411520": {
+   "district": "North Caldwell School District",
+   "state": "NJ",
+   "domain": "ncboe.org",
+   "url": "https://www.ncboe.org/",
+   "colors": {
+    "primary": "#19185f",
+    "secondary": "#f8cb55"
+   },
+   "logo": "https://resources.finalsite.net/images/v1712772865/ncboeorg/amb5bsllmjfp0hsrn8uv/North-Caldwell_Logo-Large.png",
+   "logoNote": "circular seal NC monogram, 590x556 after trim",
+   "evidence": [
+    "own-zip:07006",
+    "own-phone:(973)712-4400",
+    "NJ DOE 2023-24 report lists www.ncboe.org"
+   ],
+   "source": "agent"
+  },
+  "3411610": {
+   "district": "North Hunterdon-Voorhees Regional High School District",
+   "state": "NJ",
+   "domain": "nhvweb.net",
+   "url": "https://www.nhvweb.net/",
+   "colors": {
+    "primary": "#2b56a2",
+    "secondary": "#e4be20"
+   },
+   "logo": "https://www.nhvweb.net/wp-content/uploads/2026/03/cropped-NHV-Logo_Boxed_Square_Large-270x270.png",
+   "logoNote": "monogram: boxed 'NHV' (1.8:1), 260x144 trimmed",
+   "evidence": [
+    "own-zip:08801",
+    "town+NJ:Annandale"
+   ],
+   "source": "agent"
+  },
+  "3411790": {
+   "district": "Northfield City School District",
+   "state": "NJ",
+   "domain": "ncs-nj.org",
+   "url": "https://www.ncs-nj.org/",
+   "colors": {
+    "primary": "#0066cc",
+    "secondary": "#ecca43"
+   },
+   "logo": "https://resources.finalsite.net/images/v1723740374/ncsnjorg/bb6csbn32hjpvp1jph2b/logo3.png",
+   "logoNote": "mascot mark (wing), 416x605 after trim",
+   "evidence": [
+    "own-zip:08225",
+    "NJ ACFR lists www.ncs-nj.org"
+   ],
+   "source": "agent"
+  },
+  "3411910": {
+   "district": "Oakland Public School District",
+   "state": "NJ",
+   "domain": "oaklandschoolsnj.org",
+   "url": "https://www.oaklandschoolsnj.org/",
+   "colors": {
+    "primary": "#f40008",
+    "secondary": "#020000"
+   },
+   "logo": "https://resources.finalsite.net/images/f_auto,q_auto/v1722866191/oaklandschoolsnjorg/uejuyqzmqkdynvz2kxfb/DistrictLogo.png",
+   "logoNote": "circular seal 'Oakland OPS Public Schools K-8', 398x398 trimmed",
+   "evidence": [
+    "own-zip:07436",
+    "town+NJ:Oakland"
+   ],
+   "source": "agent"
+  },
+  "3411980": {
+   "district": "Ocean County Vocational Technical School District",
+   "state": "NJ",
+   "domain": "ocvts.org",
+   "url": "https://www.ocvts.org/",
+   "colors": {
+    "primary": "#15355d",
+    "secondary": "#12b3f9"
+   },
+   "logo": "https://static.wixstatic.com/media/c9df80_9b24db00ccd74aeea4d566d4536e2601%7Emv2.png/v1/fit/w_2500,h_1330,al_c/c9df80_9b24db00ccd74aeea4d566d4536e2601%7Emv2.png",
+   "logoNote": "square navy tile with OCVTS wordmark and small seal (og:image); judgement call, wordmark-based, 320x320 after trim",
+   "evidence": [
+    "own-zip:08050",
+    "own-zip:08723",
+    "own-zip:08753",
+    "own-zip:08754",
+    "own-zip:08758",
+    "own-phone:(732)286-5670",
+    "own-phone:(732)473-3100",
+    "Brick, NJ on homepage",
+    "Manahawkin, NJ on homepage",
+    "Toms River, NJ on homepage",
+    "Waretown, NJ on homepage"
+   ],
+   "source": "agent"
+  },
+  "3412060": {
+   "district": "Township of Ocean School District",
+   "state": "NJ",
+   "domain": "oceanschools.org",
+   "url": "https://www.oceanschools.org/",
+   "colors": {
+    "primary": "#ce0304",
+    "secondary": "#26428b"
+   },
+   "logo": "https://resources.finalsite.net/images/v1750862446/oceanschoolsorg/xn8ohwkz3p7rxtndjuyd/TownshipofOceanSchoolDistrictfavicon.png",
+   "logoNote": "mascot: Spartan head (red), 250x295 trimmed",
+   "evidence": [
+    "own-zip:07755",
+    "town+NJ:Oakhurst"
+   ],
+   "source": "agent"
+  },
+  "3412390": {
+   "district": "Palmyra Public School District",
+   "state": "NJ",
+   "domain": "palmyraschools.com",
+   "url": "https://www.palmyraschools.com/",
+   "colors": {
+    "primary": "#b71616",
+    "secondary": "#231f20"
+   },
+   "logo": "https://files.smartsites.parentsquare.com/9795/favicon.ico",
+   "logoNote": "crest 'Palmyra', 234x292 trimmed",
+   "evidence": [
+    "own-zip:08065",
+    "own-phone:(856)786-9300",
+    "town+NJ:Palmyra"
+   ],
+   "source": "agent"
+  },
+  "3412450": {
+   "district": "Park Ridge School District",
+   "state": "NJ",
+   "domain": "parkridgeschools.org",
+   "url": "https://www.parkridgeschools.org/",
+   "colors": {
+    "primary": "#6a2d42",
+    "secondary": "#ccb53d"
+   },
+   "logo": "https://resources.finalsite.net/images/v1682788412/parkridgeschoolsorg/d1d0qglfmztz7apliujm/DistrictSeal.png",
+   "logoNote": "circular seal, 1026x985 after trim",
+   "evidence": [
+    "own-zip:07656",
+    "own-phone:(201)573-6000"
+   ],
+   "source": "agent"
+  },
+  "3412540": {
+   "district": "Passaic City School District",
+   "state": "NJ",
+   "domain": "passaicschools.org",
+   "url": "https://www.passaicschools.org/",
+   "colors": {
+    "primary": "#274376",
+    "secondary": "#c51000"
+   },
+   "logo": "https://cmsv2-shared-assets.apptegy.net/Schools/Passaic-City-Public-Schools-6122/images/PPS2_Logo.png",
+   "logoNote": "icon: tree/reader mark from Passaic Public Schools logo, 795x975 trimmed",
+   "evidence": [
+    "own-zip:07055",
+    "own-phone:(973)470-5500",
+    "town+NJ:Passaic"
+   ],
+   "source": "agent"
+  },
+  "3412630": {
+   "district": "Passaic County Technical-Vocational School District",
+   "state": "NJ",
+   "domain": "pcti.tec.nj.us",
+   "url": "https://www.pcti.tec.nj.us/",
+   "colors": {
+    "primary": "#165cb9",
+    "secondary": "#4c4c4c"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/24501/file/5983942/d9d81549-c9d2-4d01-8b91-d5fb64328ae4.png",
+   "logoNote": "mascot (bulldog), 392x374 after trim",
+   "evidence": [
+    "own-zip:07470",
+    "own-phone:(973)790-6000",
+    "Wayne, NJ on homepage"
+   ],
+   "source": "agent"
+  },
+  "3412720": {
+   "district": "Paulsboro School District",
+   "state": "NJ",
+   "domain": "paulsboroschools.org",
+   "url": "https://paulsboroschools.org/",
+   "colors": {
+    "primary": "#a42832",
+    "secondary": "#231f20"
+   },
+   "logo": "https://www.paulsboroschools.org/wp-content/uploads/2026/06/New-Circle-Logo-Web-Version.png",
+   "logoNote": "circular seal 'Paulsboro Public Schools Established 1907' with P and pegasus, 978x966 trimmed",
+   "evidence": [
+    "own-zip:08066",
+    "town+NJ:Paulsboro"
+   ],
+   "source": "agent"
+  },
+  "3412840": {
+   "district": "Penns Grove-Carneys Point Regional School District",
+   "state": "NJ",
+   "domain": "pgcpschools.org",
+   "url": "https://www.pgcpschools.org/",
+   "colors": {
+    "primary": "#ae0400",
+    "secondary": "#000000"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/12037/logo/13531/pennsgrovenj_logo_web.png",
+   "logoNote": "crest with Red Devil mascot, 302x358 after trim",
+   "evidence": [
+    "own-zip:08069",
+    "own-phone:(856)299-0576",
+    "own-phone:(856)299-6300",
+    "Penns Grove, NJ on homepage"
+   ],
+   "source": "agent"
+  },
+  "3412900": {
+   "district": "Pequannock Township School District",
+   "state": "NJ",
+   "domain": "pequannock.org",
+   "url": "https://www.pequannock.org/",
+   "colors": {
+    "primary": "#002a5f",
+    "secondary": "#edc349"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/33081/logo/36183/Pequannock_Logo.png",
+   "logoNote": "circular seal with gold paw 'Pequannock Township School District', 1161x1159 trimmed",
+   "evidence": [
+    "own-zip:07444",
+    "town+NJ:Pompton Plains"
+   ],
+   "source": "agent"
+  },
+  "3412960": {
+   "district": "Phillipsburg School District",
+   "state": "NJ",
+   "domain": "pburgsd.net",
+   "url": "https://www.pburgsd.net/",
+   "colors": {
+    "primary": "#5a0129",
+    "secondary": "#5d6772"
+   },
+   "logo": "https://www.pburgsd.net/pics/school_logo.png",
+   "logoNote": "monogram P, 648x839 after trim",
+   "evidence": [
+    "own-zip:08865",
+    "own-phone:(908)454-3400",
+    "Phillipsburg, NJ on homepage"
+   ],
+   "source": "agent"
+  },
+  "3413050": {
+   "district": "Piscataway Township School District",
+   "state": "NJ",
+   "domain": "piscatawayschools.org",
+   "url": "https://www.piscatawayschools.org/",
+   "colors": {
+    "primary": "#312d2e",
+    "secondary": "#fdcd65"
+   },
+   "logo": "https://files.smartsites.parentsquare.com/5699/header_logo_img_ew8lwx.png",
+   "logoNote": "stacked wordmark 'Piscataway Township Schools' with small book/stars icon, 1250x600 (2.08:1) - borderline, only district mark found",
+   "evidence": [
+    "own-zip:08854",
+    "town+NJ:Piscataway"
+   ],
+   "source": "agent"
+  },
+  "3413110": {
+   "district": "Pittsgrove Township School District",
+   "state": "NJ",
+   "domain": "pittsgrove.net",
+   "url": "https://www.pittsgrove.net/",
+   "colors": {
+    "primary": "#00824b",
+    "secondary": "#c8880a"
+   },
+   "logo": "https://image.maxpreps.io/school-mascot/3/5/6/35687e4c-5c81-4684-ae32-1d105f857230.gif?version=638179510200000000&format=png",
+   "logoNote": "mascot (cougar head outline), Arthur P. Schalick HS (the district's high school) via MaxPreps, 1158x1024 after trim",
+   "evidence": [
+    "own-zip:08318",
+    "Pittsgrove, NJ on homepage"
+   ],
+   "source": "agent"
+  },
+  "3413230": {
+   "district": "Plumsted Township School District",
+   "state": "NJ",
+   "domain": "newegypt.us",
+   "url": "https://www.newegypt.us/",
+   "colors": {
+    "primary": "#222245",
+    "secondary": "#dbb235"
+   },
+   "logo": "https://resources.finalsite.net/images/v1729814294/newegyptus/zyaadu6vzl56skoe6yqc/primarytransparent2x1.png",
+   "logoNote": "circular seal 'Plumsted Township School District' with school building (monochrome dark brown; colours from site theme CSS), 1771x1771 trimmed",
+   "evidence": [
+    "own-zip:08533",
+    "own-phone:(609)758-6800",
+    "town+NJ:New Egypt"
+   ],
+   "source": "agent"
+  },
+  "3413290": {
+   "district": "Point Pleasant Borough School District",
+   "state": "NJ",
+   "domain": "pointpleasant.k12.nj.us",
+   "url": "https://www.pointpleasant.k12.nj.us/",
+   "colors": {
+    "primary": "#231f20",
+    "secondary": "#c5b457"
+   },
+   "logo": "https://image.maxpreps.io/school-mascot/7/2/a/72a3b871-2ef2-4459-b9f7-c079dc73259a.gif?version=634840650000000000&format=png",
+   "logoNote": "mascot (panther), Point Pleasant Boro HS via MaxPreps; district header panther head only 138x130, 462x314 after trim",
+   "evidence": [
+    "own-zip:08742",
+    "own-phone:(732)701-1900",
+    "Point Pleasant, NJ on homepage"
+   ],
+   "source": "agent"
+  },
+  "3413410": {
+   "district": "Princeton Public School District",
+   "state": "NJ",
+   "domain": "princetonk12.org",
+   "url": "https://www.princetonk12.org/",
+   "colors": {
+    "primary": "#20437b",
+    "secondary": "#58a1d1"
+   },
+   "logo": "https://resources.finalsite.net/images/f_auto,q_auto,t_image_size_6/v1784820583/princetonk12org/ltkqrq4owath7jaxyhkk/pps_logo.png",
+   "logoNote": "stacked wordmark with wave mark 'Princeton Public Schools' (1.21:1), 2192x1806 trimmed",
+   "evidence": [
+    "own-zip:08540",
+    "town+NJ:Princeton"
+   ],
+   "source": "agent"
+  },
+  "3413530": {
+   "district": "Rahway Public School District",
+   "state": "NJ",
+   "domain": "rahway.net",
+   "url": "https://www.rahway.net/",
+   "colors": {
+    "primary": "#c41c0c",
+    "secondary": "#000000"
+   },
+   "logo": "https://resources.finalsite.net/images/v1723480668/rahwaynet/u10e854ggukpgumjokuz/RahwayLogo.png",
+   "logoNote": "monogram R with feathers (mascot), 1253x1101 after trim",
+   "evidence": [
+    "own-zip:07065",
+    "Rahway, NJ on homepage"
+   ],
+   "source": "agent"
+  },
+  "3413620": {
+   "district": "Rancocas Valley Regional High School District",
+   "state": "NJ",
+   "domain": "rvrhs.com",
+   "url": "https://www.rvrhs.com/",
+   "colors": {
+    "primary": "#cc0031",
+    "secondary": "#000000"
+   },
+   "logo": "https://image.maxpreps.io/school-mascot/1/2/a/12a47ef1-f192-42d7-b961-b0e2eea15e16.gif?format=png",
+   "logoNote": "mascot: red devil head (same art as the district's 134x148 header icon, MaxPreps copy is larger), 342x375 trimmed",
+   "evidence": [
+    "own-zip:08060",
+    "own-phone:(609)267-0830",
+    "town+NJ:Mount Holly"
+   ],
+   "source": "agent"
+  },
+  "3413710": {
+   "district": "Readington Township School District",
+   "state": "NJ",
+   "domain": "readington.k12.nj.us",
+   "url": "https://www.readington.k12.nj.us/",
+   "colors": {
+    "primary": "#a60014",
+    "secondary": "#c59298"
+   },
+   "logo": "https://resources.finalsite.net/images/v1745847213/readingtonk12njus/zfnpddek9m7by1naedmr/DistrictLogo.jpg",
+   "logoNote": "circular tree emblem with arched name, 663x698 after trim",
+   "evidence": [
+    "own-zip:08889"
+   ],
+   "source": "agent"
+  },
+  "3413800": {
+   "district": "Ridgefield Park Public School District",
+   "state": "NJ",
+   "domain": "rpps.net",
+   "url": "https://www.rpps.net/",
+   "colors": {
+    "primary": "#e81728",
+    "secondary": "#231f20"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/28015/logo/30828/District_Logo_new.png",
+   "logoNote": "monogram: red 'RP', 299x299 trimmed",
+   "evidence": [
+    "own-zip:07660",
+    "town+NJ:Ridgefield Park"
+   ],
+   "source": "agent"
+  },
+  "3413830": {
+   "district": "Ridgewood Public School District",
+   "state": "NJ",
+   "domain": "rpsnj.us",
+   "url": "https://www.rpsnj.us/",
+   "colors": {
+    "primary": "#76232f",
+    "secondary": "#707070"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/19764/logo/22237/District_Logo.png",
+   "logoNote": "shield monogram R, 870x1001 after trim",
+   "evidence": [
+    "Ridgewood, NJ on homepage"
+   ],
+   "source": "agent"
+  },
+  "3413950": {
+   "district": "River Vale Public School District",
+   "state": "NJ",
+   "domain": "rivervaleschools.com",
+   "url": "https://www.rivervaleschools.com/",
+   "colors": {
+    "primary": "#0f2f49",
+    "secondary": "#f7d000"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/27118/logo/29931/RVPS_Logo.png",
+   "logoNote": "seal 'River Vale Public School District' with banner (1.32:1), 1173x888 trimmed",
+   "evidence": [
+    "own-zip:07675",
+    "town+NJ:River Vale"
+   ],
+   "source": "agent"
+  },
+  "3414310": {
+   "district": "Roselle Park Public School District",
+   "state": "NJ",
+   "domain": "rpsd.org",
+   "url": "https://www.rpsd.org/",
+   "colors": {
+    "primary": "#800000",
+    "secondary": "#1d1d1d"
+   },
+   "logo": "https://files.smartsites.parentsquare.com/10033/favicon.ico",
+   "logoNote": "circular seal 'Roselle Park Board of Education' on maroon square, 160x160 trimmed",
+   "evidence": [
+    "own-zip:07204",
+    "town+NJ:Roselle Park"
+   ],
+   "source": "agent"
+  },
+  "3414340": {
+   "district": "Roxbury Township School District",
+   "state": "NJ",
+   "domain": "roxbury.org",
+   "url": "https://www.roxbury.org/",
+   "colors": {
+    "primary": "#00205c",
+    "secondary": "#d5ba8c"
+   },
+   "logo": "https://resources.finalsite.net/images/v1719928689/roxburyorg/kimlyrnvwixpo8gxjon2/Roxbury.png",
+   "logoNote": "shield crest (silhouette), 251x312 after trim",
+   "evidence": [
+    "own-zip:07876"
+   ],
+   "source": "agent"
+  },
+  "3414430": {
+   "district": "Runnemede Public School District",
+   "state": "NJ",
+   "domain": "runnemedeschools.org",
+   "url": "https://www.runnemedeschools.org/",
+   "colors": {
+    "primary": "#023a8a",
+    "secondary": "#b2b5b6"
+   },
+   "logo": "https://www.runnemedeschools.org/pics/footer_logo.png",
+   "logoNote": "mascot: eagle with spread wings (1.68:1), 322x192 trimmed",
+   "evidence": [
+    "own-zip:08078",
+    "own-phone:(856)931-5353",
+    "town+NJ:Runnemede"
+   ],
+   "source": "agent"
+  },
+  "3414490": {
+   "district": "Saddle Brook School District",
+   "state": "NJ",
+   "domain": "sbpsnj.org",
+   "url": "https://www.sbpsnj.org/",
+   "colors": {
+    "primary": "#013264",
+    "secondary": "#c48f1c"
+   },
+   "logo": "https://resources.finalsite.net/images/v1716915721/saddlebrookschoolsorg/nm9dwmm3lq7k5n5nhgof/SBLogoSept2015.png",
+   "logoNote": "circular seal SB monogram, 840x839 after trim",
+   "evidence": [
+    "own-zip:07663"
+   ],
+   "source": "agent"
+  },
+  "3414640": {
+   "district": "Sayreville School District",
+   "state": "NJ",
+   "domain": "sayrevillek12.net",
+   "url": "https://www.sayrevillek12.net/",
+   "colors": {
+    "primary": "#033669",
+    "secondary": "#919292"
+   },
+   "logo": "https://image.maxpreps.io/school-mascot/e/5/0/e50ddff7-3875-4b71-904c-3e799b7ed370.gif?format=png",
+   "logoNote": "monogram: navy 'S' with bomber plane on silver disc (MaxPreps Sayreville Bombers; district site only has an SVG), 737x737 trimmed",
+   "evidence": [
+    "NJ",
+    "sayrevillek12.net footer: Sayreville NJ 08871, 732-525-5200",
+    "swmhs.sayrevillek12.net: 820 Washington Road, Parlin NJ 08859, own-phone:(732)525-5252"
+   ],
+   "source": "agent"
+  },
+  "3414670": {
+   "district": "Scotch Plains-Fanwood School District",
+   "state": "NJ",
+   "domain": "spfk12.org",
+   "url": "https://www.spfk12.org/",
+   "colors": {
+    "primary": "#1125b8",
+    "secondary": "#97989b"
+   },
+   "logo": "https://resources.finalsite.net/images/v1688998951/spfk12org/tq0fo8d9tsihrk4eeajf/SPFPS_Crest.png",
+   "logoNote": "circular seal crest, 1001x1000 after trim",
+   "evidence": [
+    "own-zip:07076",
+    "own-phone:(908)889-8600",
+    "Scotch Plains, NJ on homepage"
+   ],
+   "source": "agent"
+  },
+  "3414940": {
+   "district": "Shore Regional High School District",
+   "state": "NJ",
+   "domain": "shoreregional.org",
+   "url": "https://www.shoreregional.org/",
+   "colors": {
+    "primary": "#041c58",
+    "secondary": "#005bbe"
+   },
+   "logo": "https://www.shoreregional.org/pics/footer_logo.png",
+   "logoNote": "crest 'Shore Regional' with ship and 'SR', 239x210 trimmed",
+   "evidence": [
+    "own-zip:07764",
+    "own-phone:(732)222-9300",
+    "town+NJ:West Long Branch"
+   ],
+   "source": "agent"
+  },
+  "3415090": {
+   "district": "Somerville Public School District",
+   "state": "NJ",
+   "domain": "somervilleschools.org",
+   "url": "https://www.somervilleschools.org/",
+   "colors": {
+    "primary": "#ef7936",
+    "secondary": "#0c0b0c"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/10942/logo/12342/Somerville_Public_logo.png",
+   "logoNote": "monogram: orange 'S' with 'The Ville' in circle, 808x889 trimmed",
+   "evidence": [
+    "own-zip:08876",
+    "own-phone:(908)218-4107",
+    "own-phone:(908)218-4108",
+    "town+NJ:Somerville"
+   ],
+   "source": "agent"
+  },
+  "3415330": {
+   "district": "South Orange-Maplewood School District",
+   "state": "NJ",
+   "domain": "somsdk12.org",
+   "url": "https://www.somsdk12.org/",
+   "colors": {
+    "primary": "#ba0c2f",
+    "secondary": "#a2aaad"
+   },
+   "logo": "https://resources.finalsite.net/images/v1737014506/somsdk12njus/pbsuwoucpiiygrqkoufb/SOMSD-ColumbiaHighSchool-PrimarySeal.png",
+   "logoNote": "circular seal 'Columbia High School Founded 1885' hosted on the district site; district's own tower mark is only a 96px favicon or a 3.4:1 header lockup. Judgement call: HS seal used for the whole district, 876x876 trimmed",
+   "evidence": [
+    "own-zip:07040",
+    "own-phone:(973)762-5600",
+    "town+NJ:Maplewood"
+   ],
+   "source": "agent"
+  },
+  "3415390": {
+   "district": "South River Public School District",
+   "state": "NJ",
+   "domain": "srivernj.org",
+   "url": "https://www.srivernj.org/",
+   "colors": {
+    "primary": "#590106",
+    "secondary": "#66777f"
+   },
+   "logo": "https://resources.finalsite.net/images/v1686133725/srivernjorg/gva2fpgbtttfl5nskdes/SR_rams_logo.jpg",
+   "logoNote": "circular seal (ram), 167x169 after trim",
+   "evidence": [
+    "own-zip:08882"
+   ],
+   "source": "agent"
+  },
+  "3415510": {
+   "district": "Sparta Township Public School District",
+   "state": "NJ",
+   "domain": "sparta.org",
+   "url": "https://www.sparta.org/",
+   "colors": {
+    "primary": "#033a70",
+    "secondary": "#4598c4"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/24176/watermark/26989/Sparta_Township_Public_School_District_NJ_logo.png",
+   "logoNote": "mascot: Spartan helmet, 787x972 trimmed",
+   "evidence": [
+    "own-zip:07871",
+    "own-phone:(973)729-6191",
+    "town+NJ:Sparta"
+   ],
+   "source": "agent"
+  },
+  "3415630": {
+   "district": "Springfield Public School District",
+   "state": "NJ",
+   "domain": "springfieldschools.com",
+   "url": "https://www.springfieldschools.com/",
+   "colors": {
+    "primary": "#003f7d",
+    "secondary": "#fd7702"
+   },
+   "logo": "https://resources.finalsite.net/images/v1681473801/springfieldschoolscom/kvgtyqxqx4iwdrbvcnrn/FinalLogoBlack.png",
+   "logoNote": "circular seal (minuteman), 1572x1573 after trim",
+   "evidence": [
+    "own-zip:07081",
+    "own-phone:(973)376-1025",
+    "Springfield, NJ on homepage"
+   ],
+   "source": "agent"
+  },
+  "3415870": {
+   "district": "Stratford School District",
+   "state": "NJ",
+   "domain": "stratford.k12.nj.us",
+   "url": "https://www.stratford.k12.nj.us/",
+   "colors": {
+    "primary": "#0d2275",
+    "secondary": "#f8b810"
+   },
+   "logo": "https://www.stratford.k12.nj.us/favicon.ico",
+   "logoNote": "circular seal 'Stratford Yellin Parkview' with S, 247x247 trimmed",
+   "evidence": [
+    "own-zip:08084",
+    "town+NJ:Stratford"
+   ],
+   "source": "agent"
+  },
+  "3415930": {
+   "district": "Sussex County Technical School District",
+   "state": "NJ",
+   "domain": "sussextech.org",
+   "url": "https://www.sussextech.org/",
+   "colors": {
+    "primary": "#1e853c",
+    "secondary": "#e4c754"
+   },
+   "logo": "https://www.sussextech.org/pics/school_logo.png",
+   "logoNote": "mascot (mustang head), 274x200 after trim",
+   "evidence": [
+    "own-zip:07871",
+    "own-phone:(973)383-6700",
+    "Sparta, NJ on homepage"
+   ],
+   "source": "agent"
+  },
+  "3415990": {
+   "district": "Swedesboro-Woolwich School District",
+   "state": "NJ",
+   "domain": "swedesboro-woolwich.com",
+   "url": "https://www.swedesboro-woolwich.com/",
+   "colors": {
+    "primary": "#052d58",
+    "secondary": "#facb06"
+   },
+   "logo": "https://resources.finalsite.net/images/v1687938608/swedesborowoolwichcom/sprulytjhgeywqpkbawv/Comets_NoBkg.png",
+   "logoNote": "mascot mark 'Swedesboro-Woolwich Comets' with comet, 336x295 trimmed",
+   "evidence": [
+    "own-zip:08085",
+    "own-phone:(856)241-1552",
+    "town+NJ:Swedesboro"
+   ],
+   "source": "agent"
+  },
+  "3416080": {
+   "district": "Teaneck School District",
+   "state": "NJ",
+   "domain": "teaneckschools.org",
+   "url": "https://www.teaneckschools.org/",
+   "colors": {
+    "primary": "#e1072d",
+    "secondary": "#0000af"
+   },
+   "logo": "https://www.teaneckschools.org/sysimages/LogoHeader3.png",
+   "logoNote": "circular emblem (apple, arched text), 200x202 after trim",
+   "evidence": [
+    "own-zip:07666",
+    "Teaneck, NJ on homepage"
+   ],
+   "source": "agent"
+  },
+  "3416230": {
+   "district": "Toms River Regional School District",
+   "state": "NJ",
+   "domain": "trschools.com",
+   "url": "https://www.trschools.com/",
+   "colors": {
+    "primary": "#003366",
+    "secondary": "#ffd700"
+   },
+   "logo": "https://www.trschools.com/Content/imgs/trschools_compass_LARGE.png",
+   "logoNote": "compass seal, 642x687 after trim",
+   "evidence": [
+    "Toms River Regional Schools name, Genesis at genesis.trschools.com, Toms River school list"
+   ],
+   "source": "agent"
+  },
+  "3416290": {
+   "district": "Trenton Public School District",
+   "state": "NJ",
+   "domain": "trentonk12.org",
+   "url": "https://www.trentonk12.org/",
+   "colors": {
+    "primary": "#e60424",
+    "secondary": "#010101"
+   },
+   "logo": "https://cdnsm5-ss20.sharpschool.com/UserFiles/Servers/Server_641258/Image/Logo/SKYE_TPS_Seal_WhiteBg_NoOutline.png",
+   "logoNote": "circular seal, 1732x1731 after trim",
+   "evidence": [
+    "own-zip:08609",
+    "own-phone:(609)656-4900",
+    "Trenton, NJ on homepage"
+   ],
+   "source": "agent"
+  },
+  "3416400": {
+   "district": "Union County Educational Services Commission",
+   "state": "NJ",
+   "domain": "ucesc.org",
+   "url": "https://www.ucesc.org/",
+   "colors": {
+    "primary": "#0937b2",
+    "secondary": "#29292b"
+   },
+   "logo": "https://resources.finalsite.net/images/f_auto,q_auto/v1679943261/ucescorg/kodbgegrpuagzwermcr0/ucesc-logo.png",
+   "logoNote": "acronym mark 'UCESC' with figures (2.07:1), 221x107 trimmed",
+   "evidence": [
+    "own-zip:07090",
+    "town+NJ:Union"
+   ],
+   "source": "agent"
+  },
+  "3416440": {
+   "district": "Union Township School District",
+   "state": "NJ",
+   "domain": "uniontwpschool.org",
+   "url": "https://www.uniontwpschool.org/",
+   "colors": {
+    "primary": "#fad106",
+    "secondary": "#000000"
+   },
+   "logo": "https://www.uniontwpschool.org/pics/school_logo.png",
+   "logoNote": "monogram U (Union tiger stripes), 247x180 after trim",
+   "evidence": [
+    "own-zip:08827",
+    "own-phone:(908)735-5511",
+    "Hampton, NJ on homepage"
+   ],
+   "source": "agent"
+  },
+  "3416470": {
+   "district": "Barnegat Township School District",
+   "state": "NJ",
+   "domain": "barnegatschools.com",
+   "url": "https://www.barnegatschools.com/",
+   "colors": {
+    "primary": "#e97e25",
+    "secondary": "#000000"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/26847/logo/29660/Barnegat_Schools_NJ_Logo.png",
+   "logoNote": "monogram: black 'B' with orange paws, 1150x872 trimmed",
+   "evidence": [
+    "own-zip:08005",
+    "town+NJ:Barnegat"
+   ],
+   "source": "agent"
+  },
+  "3416560": {
+   "district": "Upper Freehold Regional School District",
+   "state": "NJ",
+   "domain": "ufrsd.net",
+   "url": "https://www.ufrsd.net/",
+   "colors": {
+    "primary": "#c90602",
+    "secondary": "#0a0a0a"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/25534/logo/28347/District.SBMS.NESLOGO.png",
+   "logoNote": "circular seal 'Upper Freehold Regional Schools' with hawk, 287x286 trimmed",
+   "evidence": [
+    "own-zip:08501",
+    "own-phone:(609)259-7292",
+    "town+NJ:Allentown"
+   ],
+   "source": "agent"
+  },
+  "3416650": {
+   "district": "Upper Township School District",
+   "state": "NJ",
+   "domain": "upperschools.org",
+   "url": "https://www.upperschools.org/",
+   "colors": {
+    "primary": "#006244",
+    "secondary": "#000000"
+   },
+   "logo": "https://resources.finalsite.net/images/v1715926900/upperschoolsorg/exj5sx7hj0ekyyehdxql/PrimaryLogo.png",
+   "logoNote": "mascot (Ospreys) with wordmark, 828x433 after trim",
+   "evidence": [
+    "own-zip:08270",
+    "own-phone:(609)628-3500"
+   ],
+   "source": "agent"
+  },
+  "3416740": {
+   "district": "Verona Public School District",
+   "state": "NJ",
+   "domain": "veronaschools.org",
+   "url": "https://www.veronaschools.org/",
+   "colors": {
+    "primary": "#70000c",
+    "secondary": "#152635"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/28717/logo/31530/Verona_Logo.png",
+   "logoNote": "circular seal 'The Verona Public Schools Established 1770', 505x504 trimmed",
+   "evidence": [
+    "own-zip:07044",
+    "town+NJ:Verona"
+   ],
+   "source": "agent"
+  },
+  "3416830": {
+   "district": "Voorhees Township School District",
+   "state": "NJ",
+   "domain": "voorhees.k12.nj.us",
+   "url": "https://www.voorhees.k12.nj.us/",
+   "colors": {
+    "primary": "#004252",
+    "secondary": "#b3114d"
+   },
+   "logo": null,
+   "logoNote": "no acceptable logo: VTSDLogo-White1.png is a white wordmark (2634x1332) meant for dark backgrounds; no seal found",
+   "evidence": [
+    "own-zip:08043"
+   ],
+   "source": "agent"
+  },
+  "3416920": {
+   "district": "Wallington Boro School District",
+   "state": "NJ",
+   "domain": "wboe.org",
+   "url": "https://www.wboe.org/",
+   "colors": {
+    "primary": "#002143",
+    "secondary": "#7ab8f5"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/24290/logo/27103/logo_wallington-web.png",
+   "logoNote": "mascot: panther (1.86:1), 1171x631 trimmed",
+   "evidence": [
+    "own-zip:07057",
+    "town+NJ:Wallington"
+   ],
+   "source": "agent"
+  },
+  "3417070": {
+   "district": "Washington Township School District",
+   "state": "NJ",
+   "domain": "wtps.org",
+   "url": "https://www.wtps.org/",
+   "colors": {
+    "primary": "#0f223a",
+    "secondary": "#d11121"
+   },
+   "logo": "https://resources.finalsite.net/images/v1728551018/wtpsorg/aqxugovwfni93ww0lsk0/WashingtonTownshipSchoolDistrict.png",
+   "logoNote": "circular seal 'Washington Township Public Schools 1836' with 'Wt' and stars, 218x219 trimmed",
+   "evidence": [
+    "own-zip:08080",
+    "town+NJ:Sewell"
+   ],
+   "source": "agent"
+  },
+  "3417100": {
+   "district": "Robbinsville Public School District",
+   "state": "NJ",
+   "domain": "robbinsville.k12.nj.us",
+   "url": "https://www.robbinsville.k12.nj.us/",
+   "colors": {
+    "primary": "#a6172f",
+    "secondary": "#000000"
+   },
+   "logo": "https://files.smartsites.parentsquare.com/7708/header_logo_img_l4gk58dl4nmq7jbnhnj.png",
+   "logoNote": "monogram R with torch, 240x293 after trim",
+   "evidence": [
+    "own-zip:08691",
+    "Robbinsville, NJ on homepage"
+   ],
+   "source": "agent"
+  },
+  "3417190": {
+   "district": "Watchung Borough School District",
+   "state": "NJ",
+   "domain": "watchungschools.com",
+   "url": "https://www.watchungschools.com/",
+   "colors": {
+    "primary": "#00296f",
+    "secondary": "#667098"
+   },
+   "logo": "https://resources.finalsite.net/images/v1663942639/watchungschoolscom/nn22csq1pxjgil1lh64l/WSDLogo2-900x550.png",
+   "logoNote": "circular seal W monogram, 421x421 after trim",
+   "evidence": [
+    "own-zip:07069",
+    "Watchung, NJ on homepage"
+   ],
+   "source": "agent"
+  },
+  "3417310": {
+   "district": "Weehawken Public School District",
+   "state": "NJ",
+   "domain": "weehawkenschools.net",
+   "url": "https://www.weehawkenschools.net/",
+   "colors": {
+    "primary": "#a80101",
+    "secondary": "#0e0909"
+   },
+   "logo": "https://www.weehawkenschools.net/apple-touch-icon.png",
+   "logoNote": "circular seal with red 'W' 'Weehawken Township School District', 156x156 trimmed",
+   "evidence": [
+    "own-zip:07086",
+    "own-phone:(201)422-6130",
+    "town+NJ:Weehawken"
+   ],
+   "source": "agent"
+  },
+  "3417460": {
+   "district": "West Essex Regional School District",
+   "state": "NJ",
+   "domain": "westex.org",
+   "url": "https://www.westex.org/",
+   "colors": {
+    "primary": "#dc1f1c",
+    "secondary": "#000000"
+   },
+   "logo": "https://resources.finalsite.net/images/v1755716922/westexorg/giumvqjtrh808vsx9gjq/WECircleLogoWhiteCircleZoomed.png",
+   "logoNote": "circular monogram WE, 534x534 after trim",
+   "evidence": [
+    "own-zip:07006",
+    "own-phone:(973)228-1200",
+    "North Caldwell, NJ on homepage"
+   ],
+   "source": "agent"
+  },
+  "3417500": {
+   "district": "Monmouth County Vocational School District",
+   "state": "NJ",
+   "domain": "mcvsd.org",
+   "url": "https://www.mcvsd.org/",
+   "colors": {
+    "primary": "#151f6d",
+    "secondary": "#007a3e"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/23226/file/3495585/56ed9638-532a-44b3-aa48-d5976ca730cb.png",
+   "logoNote": "acronym mark 'MCVSD' over county outline (1.41:1), 1191x843 trimmed",
+   "evidence": [
+    "own-zip:07728",
+    "own-phone:(732)431-7942",
+    "town+NJ:Freehold"
+   ],
+   "source": "agent"
+  },
+  "3417550": {
+   "district": "West Morris Regional High School District",
+   "state": "NJ",
+   "domain": "wmrhsd.org",
+   "url": "https://www.wmrhsd.org/",
+   "colors": {
+    "primary": "#023051",
+    "secondary": "#ee0101"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/15892/logo/16815/District-Logo-_1_.png",
+   "logoNote": "circular seal with starburst 'WM', 1338x1283 trimmed",
+   "evidence": [
+    "own-zip:07930",
+    "own-zip:07945",
+    "own-phone:(908)879-5212",
+    "own-phone:(973)543-2501",
+    "town+NJ:Chester"
+   ],
+   "source": "agent"
+  },
+  "3417610": {
+   "district": "West Orange Public Schools",
+   "state": "NJ",
+   "domain": "woboe.org",
+   "url": "https://www.woboe.org/",
+   "colors": {
+    "primary": "#003e7e",
+    "secondary": "#a63b2c"
+   },
+   "logo": "https://resources.finalsite.net/images/v1764717792/woboeorg/fkwcqr2cyfgt0iz79hpo/WestOrangePublicSchoolLogo.png",
+   "logoNote": "circular seal (mountain), 1605x1605 after trim",
+   "evidence": [
+    "own-zip:07052"
+   ],
+   "source": "agent"
+  },
+  "3417640": {
+   "district": "Woodland Park School District",
+   "state": "NJ",
+   "domain": "wpschools.org",
+   "url": "https://www.wpschools.org/",
+   "colors": {
+    "primary": "#01457c",
+    "secondary": "#eed01b"
+   },
+   "logo": "https://resources.finalsite.net/images/f_auto,q_auto/v1751629143/wpschoolsorg/n0obr83iyuyhqruoi2c9/WoodlandParkSchoolDistrictPrimaryLogoImage.jpg",
+   "logoNote": "monogram 'WP' with 'Public Schools' (1.38:1), 285x206 trimmed",
+   "evidence": [
+    "own-zip:07424",
+    "town+NJ:Woodland Park"
+   ],
+   "source": "agent"
+  },
+  "3417760": {
+   "district": "Westfield Public School District",
+   "state": "NJ",
+   "domain": "westfieldnjk12.org",
+   "url": "https://www.westfieldnjk12.org/",
+   "colors": {
+    "primary": "#00429c",
+    "secondary": "#a7a9ac"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/10235/logo/11648/District_Logo.Transparent_1.png",
+   "logoNote": "circular seal 'Westfield Public Schools' with torch and book, 760x760 trimmed",
+   "evidence": [
+    "own-zip:07090",
+    "own-phone:(908)789-4470",
+    "own-phone:(908)789-4500",
+    "own-phone:(908)789-4560",
+    "town+NJ:Westfield"
+   ],
+   "source": "agent"
+  },
+  "3417880": {
+   "district": "Wharton Borough School District",
+   "state": "NJ",
+   "domain": "wbps.org",
+   "url": "https://www.wbps.org/",
+   "colors": {
+    "primary": "#1c7c0a",
+    "secondary": "#c79806"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/30286/logo/33100/Wharton_Borough_Public_Schools_NJ_Logo.png",
+   "logoNote": "shield crest WBPS with laurels, 628x632 after trim",
+   "evidence": [
+    "own-zip:07885",
+    "own-phone:(973)361-1253",
+    "Wharton, NJ on homepage"
+   ],
+   "source": "agent"
+  },
+  "3417920": {
+   "district": "Warren County Vocational Technical School",
+   "state": "NJ",
+   "domain": "wctech.org",
+   "url": "https://wctech.org/",
+   "colors": {
+    "primary": "#27156d",
+    "secondary": "#897fad"
+   },
+   "logo": "https://wctech.org/wp-content/uploads/2026/06/wclogo2021.png",
+   "logoNote": "circular crest (crossed swords), 224x220 after trim",
+   "evidence": [
+    "own-zip:07882",
+    "own-phone:(908)689-0122",
+    "Washington, NJ on homepage"
+   ],
+   "source": "agent"
+  },
+  "3418060": {
+   "district": "Winslow Township School District",
+   "state": "NJ",
+   "domain": "winslow-schools.com",
+   "url": "https://www.winslow-schools.com/",
+   "colors": {
+    "primary": "#258739",
+    "secondary": "#0e463c"
+   },
+   "logo": "https://www.winslow-schools.com/pics/header_logo.png",
+   "logoNote": "circular seal 'Winslow Township Board of Education', 201x200 trimmed",
+   "evidence": [
+    "own-zip:08004",
+    "own-zip:08009",
+    "own-zip:08081",
+    "own-phone:(856)767-1850",
+    "own-phone:(856)767-7222",
+    "town+NJ:Atco"
+   ],
+   "source": "agent"
+  },
+  "3418120": {
+   "district": "Woodbridge Township School District",
+   "state": "NJ",
+   "domain": "woodbridge.k12.nj.us",
+   "url": "https://www.woodbridge.k12.nj.us/",
+   "colors": {
+    "primary": "#000000",
+    "secondary": "#ffd500"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/5059/logo/3418/woodbridge_logo.png",
+   "logoNote": "circular seal, 1004x1004 after trim",
+   "evidence": [
+    "own-zip:07001",
+    "own-zip:07067",
+    "own-zip:07095",
+    "own-zip:08830",
+    "own-zip:08863",
+    "own-phone:(732)396-7000",
+    "own-phone:(732)596-4200",
+    "own-phone:(732)596-4210",
+    "own-phone:(732)602-8450",
+    "own-phone:(732)602-8600",
+    "own-phone:(732)602-8650",
+    "own-phone:(732)602-8690",
+    "Woodbridge, NJ on homepage"
+   ],
+   "source": "agent"
+  },
+  "3418360": {
+   "district": "Wyckoff Township Public School District",
+   "state": "NJ",
+   "domain": "wyckoffps.org",
+   "url": "https://www.wyckoffps.org/",
+   "colors": {
+    "primary": "#365897",
+    "secondary": "#feba2a"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/10654/file/1088595/01152cba-00ad-4bd3-9e67-e1006bce3221.png",
+   "logoNote": "shield monogram W, 899x887 after trim",
+   "evidence": [
+    "own-zip:07481",
+    "own-phone:(201)848-5750",
+    "Wyckoff, NJ on homepage"
+   ],
+   "source": "agent"
+  },
+  "3480240": {
+   "district": "Monmouth-Ocean Educational Services Commission School Distri",
+   "state": "NJ",
+   "domain": "moesc.org",
+   "url": "https://www.moesc.org/",
+   "colors": {
+    "primary": "#003466",
+    "secondary": "#3f5168"
+   },
+   "logo": "https://resources.finalsite.net/images/v1686928624/moescorg/waeadudvrhprxjuuls1t/MOESClogo1.png",
+   "logoNote": "circular monogram MOESC, 398x398 after trim",
+   "evidence": [
+    "own-zip:07712"
+   ],
+   "source": "agent"
+  },
+  "3480280": {
+   "district": "Somerset County Educational Services Commission School Distr",
+   "state": "NJ",
+   "domain": "somersetcountyesc.org",
+   "url": "https://www.somersetcountyesc.org/",
+   "colors": {
+    "primary": "#344a9e",
+    "secondary": "#69a182"
+   },
+   "logo": null,
+   "logoNote": "no acceptable logo: SCESC wordmark only (256x64, aspect 4); apple-touch-icon is the same wordmark 162x40",
+   "evidence": [
+    "own-zip:08807",
+    "own-phone:(908)707-0070",
+    "Bridgewater, NJ on homepage"
+   ],
+   "source": "agent"
+  },
+  "3480300": {
+   "district": "Essex Regional Educational Services Commission",
+   "state": "NJ",
+   "domain": "eresc.org",
+   "url": "https://www.eresc.org/",
+   "colors": {
+    "primary": "#0f246e",
+    "secondary": "#78afd5"
+   },
+   "logo": "https://www.eresc.org/wp-content/uploads/2023/06/cropped-eresc-logo-1-1-270x270.png",
+   "logoNote": "circular seal 'ERESC', 257x256 trimmed",
+   "evidence": [
+    "town+NJ:Fairfield",
+    "own-zip:07004 and own-phone:(973)815-1389 on eresc.org/contact-us",
+    "name match: ERESC - Essex Regional Educational Services Commission"
+   ],
+   "source": "agent"
+  },
+  "3480364": {
+   "district": "Northern Region Educational Services Commission",
+   "state": "NJ",
+   "domain": "nresc.org",
+   "url": "https://www.nresc.org/",
+   "colors": {
+    "primary": "#003057",
+    "secondary": "#74aca3"
+   },
+   "logo": "https://resources.finalsite.net/images/v1758545284/nrescorg/daumw8dza8ejcm9b3iqi/avatar.png",
+   "logoNote": "icon: compass star in arches (NRESC mark), 180x183 trimmed",
+   "evidence": [
+    "name match: Northern Region Educational Services Commission",
+    "NJ address in footer (Wayne, NJ 07470); CCD zip 07055 Passaic not on homepage"
+   ],
+   "source": "agent"
+  },
+  "3480366": {
+   "district": "Kindle Education Public Charter School",
+   "state": "NJ",
+   "domain": "kindleeducation.org",
+   "url": "https://www.kindleeducation.org/",
+   "colors": {
+    "primary": "#ff6300",
+    "secondary": "#57a1a0"
+   },
+   "logo": "https://images.squarespace-cdn.com/content/v1/632fd47c6695d574095f511f/947a9b64-46c2-4575-b420-0c4feb5b2459/LogoOrange.png?format=1500w",
+   "logoNote": "icon: orange flame (Kindle Education mark), 558x828 trimmed",
+   "evidence": [
+    "own-phone:(551)350-1520",
+    "town+NJ:Jersey City"
+   ],
+   "source": "agent"
+  },
+  "3480370": {
+   "district": "Henry Hudson Regional School District",
+   "state": "NJ",
+   "domain": "tridistrict.org",
+   "url": "https://www.tridistrict.org/",
+   "colors": {
+    "primary": "#0a0c2b",
+    "secondary": "#969751"
+   },
+   "logo": "https://image.maxpreps.io/school-mascot/2/b/8/2b845618-a03c-4e78-961f-54b680603539.gif?format=png",
+   "logoNote": "mascot: 'HH' admiral in rope oval (MaxPreps Henry Hudson Admirals; district site only has an SVG), 268x357 trimmed",
+   "evidence": [
+    "own-zip:07732",
+    "town+NJ:Highlands"
+   ],
+   "source": "agent"
+  }
+ },
+ "unresolved": {
+  "3400089": "Office of Education, NJ Juvenile Justice Commission: a state agency program (nj.gov/oag/jjc), not a district with its own site; state-wide portal rejected.",
+  "3400799": "Middlesex County Juvenile Detention Center school: no website of its own found; only the county government youth-services page (municipal/county site, rejected)",
+  "3400803": "Atlantic County Juvenile Detention Center (Harborfields): education is run inside a county facility by the Atlantic County Special Services SD; no own website, only the county government page (rejected as municipal/government).",
+  "3400804": "Morris County Juvenile Detention Center: only an 'Education' page on morriscountynj.gov (county government site, rejected); no district website.",
+  "3400805": "Creativity CoLaboratory Charter School (Elmer): no own site found; directories point to a page on appelfarm.org (Appel Farm Arts & Music Center, the host organisation), which now 404s"
+ }
+}

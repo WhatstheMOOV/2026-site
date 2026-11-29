@@ -113,11 +113,21 @@ function logoQa(st) {
   return qaCache[st];
 }
 
+// --preview-photos <dir>: render with a local photo (<dir>/<slug>.jpg) that has
+// been checked by eye but not published yet, so a new state can be shown before
+// its photo review is finished. Preview cards are for looking at, not quahog.
+const PREVIEW_PHOTOS = val('preview-photos', '');
+const previewPhoto = (slug) => {
+  if (!PREVIEW_PHOTOS) return null;
+  const f = path.join(PREVIEW_PHOTOS, `${slug}.jpg`);
+  return fs.existsSync(f) ? f : null;
+};
+
 /** Why this card should not be made, or [] when it is clean. */
 function blockers(slug, rec) {
   const why = [];
   if (!rec.colors || !rec.colors.primary) why.push('no colours');
-  if (!rec.backgroundImage) why.push('no approved photo');
+  if (!rec.backgroundImage && !previewPhoto(slug)) why.push('no approved photo');
   const qa = logoQa(rec.state || STATE);
   if (!qa) why.push(`no logo check for ${rec.state || STATE} -- run scripts/card/logo_qa.py`);
   else if (!qa[slug]) why.push('logo not checked');
@@ -152,6 +162,7 @@ function cardJson(rec) {
   if (logo) j.logoUrl = logo;
   if (qa.fill) j.logoFill = true;
   if (rec.backgroundImage) j.backgroundImageUrl = rec.backgroundImage;
+  else if (previewPhoto(rec.slug)) j.backgroundImagePath = previewPhoto(rec.slug);
   return j;
 }
 
