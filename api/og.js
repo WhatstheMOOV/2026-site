@@ -39,7 +39,7 @@ const G = {
   classOf: { center: 0.165, font: 0.0637 },
   year:    { center: 0.761, font: 0.0929 },
   circle:  { center: 0.457, dia: 0.312, offsetY: 0.016 },
-  name:    { x: 0.040, centerY: 0.763, font: 0.0788 },
+  name:    { x: 0.040, centerY: 0.763, font: 0.0893 },
   nfc:     { right: 0.042, top: 0.765, size: 0.12 },
 };
 
@@ -363,7 +363,7 @@ function card({ name, accent, logo, background, studentId, now }) {
   // Student name.
   inner.push(textRow({
     left: px(G.name.x, CW), width: CW, centerY: px(G.name.centerY, CH), font: nameFont,
-    extra: { fontWeight: 900, color: INK, textShadow: outline('#ffffff', 2) },
+    extra: { fontWeight: 900, color: accent, textShadow: outline('#ffffff', 2) },
   }, 'BART SIMPSON'));
 
   // NFC mark, bottom right.
