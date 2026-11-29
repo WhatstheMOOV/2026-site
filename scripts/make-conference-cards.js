@@ -131,8 +131,27 @@ function main() {
     }
   }
 
+  // A manifest beside the PNGs, for moov-print's conference_roster.py. The
+  // roster used to derive the booth's display name from the filename, which
+  // stopped working once slugs were abbreviated to fit the chip:
+  // greenwich-hs.png would show in the booth search as "Greenwich Hs".
+  const manifest = {};
+  for (const m of made) {
+    const rec = recordFor(m.slug);
+    manifest[m.slug] = {
+      name: rec.name,
+      nces: rec.nces || null,
+      tapUrl: `${SITE}/example/${m.slug}`,
+    };
+  }
+  const mfile = path.join(OUT, 'manifest.json');
+  let prior = {};
+  try { prior = JSON.parse(fs.readFileSync(mfile, 'utf8')); } catch (_) {}
+  fs.writeFileSync(mfile, JSON.stringify({ ...prior, ...manifest }, null, 1) + '\n');
+
   console.log(JSON.stringify({
     out: OUT,
+    manifest: mfile,
     made: made.length,
     withColors: made.filter((m) => m.colors).length,
     withLogo: made.filter((m) => m.logo).length,
