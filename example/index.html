@@ -1195,10 +1195,10 @@
             const toHex = (c) => '#' + c.map(v => Math.max(0, Math.min(255, Math.round(v))).toString(16).padStart(2, '0')).join('');
             let inkRgb = rgbOf(primary);
             if (inkRgb.some(isNaN)) inkRgb = [17, 17, 17];
-            for (let i = 0; i < 40 && ratio(inkRgb, [255, 255, 255]) < 3; i++) inkRgb = inkRgb.map(v => Math.floor(v * 0.9));
+            for (let i = 0; i < 40 && ratio(inkRgb, [255, 255, 255]) < 4.5; i++) inkRgb = inkRgb.map(v => Math.floor(v * 0.9));
             const bandRgb = rgbOf(primary).map(v => Math.floor(v * 0.35));
-            const stripInk = ratio(rgbOf(primary), bandRgb) >= 3 ? primary
-                : (!rgbOf(secondary).some(isNaN) && ratio(rgbOf(secondary), bandRgb) >= 3) ? secondary : '#ffffff';
+            const stripInk = ratio(rgbOf(primary), bandRgb) >= 4.5 ? primary
+                : (!rgbOf(secondary).some(isNaN) && ratio(rgbOf(secondary), bandRgb) >= 4.5) ? secondary : '#ffffff';
             const inkColor = school.showColors ? toHex(inkRgb) : '#111';
             const stripColor = school.showColors ? stripInk : '#fff';
             function mixWithWhite(hex, amt) {

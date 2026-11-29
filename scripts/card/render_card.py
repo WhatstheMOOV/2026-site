@@ -95,7 +95,7 @@ def contrast(a, b):
     return (la + 0.05) / (lb + 0.05)
 
 
-def readable_ink(rgb, against=(255, 255, 255), target=3.0):
+def readable_ink(rgb, against=(255, 255, 255), target=4.5):
     """Darken `rgb` until it reads against `against` (a pale wash)."""
     out = tuple(rgb[:3])
     for _ in range(40):
@@ -705,9 +705,9 @@ def render_card(data, output_path):
     # Lyme) left black text on a black strip. Both are fixed by contrast, not
     # by hand.
     ink = readable_ink(primary)
-    if contrast(primary, dark_primary) >= 3.0:
+    if contrast(primary, dark_primary) >= 4.5:
         strip_ink = primary
-    elif contrast(secondary, dark_primary) >= 3.0:
+    elif contrast(secondary, dark_primary) >= 4.5:
         strip_ink = secondary
     else:
         strip_ink = (255, 255, 255)
