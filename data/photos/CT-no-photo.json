@@ -1,6 +1,6 @@
 {
  "state": "CT",
- "count": 381,
+ "count": 378,
  "schools": [
   {
    "slug": "a-baldwin-middle-school",
@@ -110,13 +110,6 @@
    "why": "street view panorama is 130m away — probably not this building",
    "metres": 130,
    "needsEyes": true
-  },
-  {
-   "slug": "bacon-academy",
-   "name": "Bacon Academy",
-   "city": "Colchester",
-   "state": "CT",
-   "why": "would try: ZERO_RESULTS"
   },
   {
    "slug": "bassick-high-school",
@@ -459,13 +452,6 @@
    "why": "would try: OK"
   },
   {
-   "slug": "cloonan-school",
-   "name": "Cloonan School",
-   "city": "Stamford",
-   "state": "CT",
-   "why": "would try: OK"
-  },
-  {
    "slug": "coginchaug-regional-high-school",
    "name": "Coginchaug Regional High School",
    "city": "Durham",
@@ -629,15 +615,6 @@
    "city": "Cheshire",
    "state": "CT",
    "why": "would try: OK"
-  },
-  {
-   "slug": "dolan-school",
-   "name": "Dolan School",
-   "city": "Stamford",
-   "state": "CT",
-   "why": "street view panorama is 62m away — probably not this building",
-   "metres": 62,
-   "needsEyes": true
   },
   {
    "slug": "dr-helen-baldwin-middle-school",
@@ -864,13 +841,6 @@
    "slug": "engineering-science-university-magnet-school",
    "name": "Engineering - Science University Magnet School",
    "city": "West Haven",
-   "state": "CT",
-   "why": "would try: OK"
-  },
-  {
-   "slug": "explorations",
-   "name": "Explorations",
-   "city": "Winsted",
    "state": "CT",
    "why": "would try: OK"
   },
@@ -1963,15 +1933,6 @@
    "needsEyes": true
   },
   {
-   "slug": "p-tech-norwalk",
-   "name": "P-TECH Norwalk",
-   "city": "Norwalk",
-   "state": "CT",
-   "why": "street view panorama is 90m away — probably not this building",
-   "metres": 90,
-   "needsEyes": true
-  },
-  {
    "slug": "parish-hill-high-school",
    "name": "Parish Hill High School",
    "city": "Chaplin",
@@ -3043,6 +3004,22 @@
    "state": "CT",
    "why": "street view panorama is 87m away — probably not this building",
    "metres": 87,
+   "needsEyes": true
+  },
+  {
+   "slug": "thomaston-center",
+   "name": "Thomaston Center School",
+   "city": "Thomaston",
+   "state": "CT",
+   "why": "no usable image search result",
+   "needsEyes": true
+  },
+  {
+   "slug": "woodbury-ms-ct",
+   "name": "Woodbury Middle School",
+   "city": "Woodbury",
+   "state": "CT",
+   "why": "no usable image search result",
    "needsEyes": true
   }
  ]

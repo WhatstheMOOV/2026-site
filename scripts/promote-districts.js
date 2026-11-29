@@ -51,6 +51,12 @@ for (const ST of states) {
 
   const promote = JSON.parse(fs.readFileSync(pFile, 'utf8')).districts || {};
   const nat = JSON.parse(fs.readFileSync(nFile, 'utf8')).schools;
+  // Published building photos (scripts/upload-photos.js), so the website shows
+  // the same photo the printed card does.
+  let published = {};
+  try {
+    published = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'photos', `${ST}.json`), 'utf8')).photos || {};
+  } catch (_) { /* none yet */ }
 
   // Drop this state's previous rows first, so a re-run after a rules change
   // removes records for districts that are no longer accepted.
@@ -80,6 +86,8 @@ for (const ST of states) {
       // will not load a remote SVG, and a broken logo there is worse than none.
       logo: d.logo && /\.(png|jpg|jpeg|webp)(\?|$)/i.test(d.logo) ? d.logo : null,
       logoAny: d.logo || null,          // kept for the HTML page, which can use SVG
+      backgroundImage: (published[s.slug] && published[s.slug].firebaseUrl) || null,
+      backgroundImageSource: (published[s.slug] && published[s.slug].sourceUrl) || null,
       showColors: Boolean(d.colors),
       showLogo: Boolean(d.logo),
       tier: 0.5,
