@@ -56,7 +56,7 @@
    "level": "high"
   },
   {
-   "slug": "ad-astra-alternative-acad",
+   "slug": "ad-astra-alterna-ks",
    "name": "Ad Astra Alternative Academy",
    "nces": "200420002170",
    "state": "KS",
@@ -82,7 +82,7 @@
    "level": "high"
   },
   {
-   "slug": "allison-traditional-magnet-ms",
+   "slug": "allison-traditio-ks",
    "name": "Allison Traditional Magnet Middle",
    "nces": "201299000326",
    "state": "KS",
@@ -121,7 +121,7 @@
    "level": "high"
   },
   {
-   "slug": "anderson-co-jr-sr-hs",
+   "slug": "anderson-co-jr-s-ks",
    "name": "Anderson County Jr/Sr High School",
    "nces": "200645000206",
    "state": "KS",
@@ -225,7 +225,7 @@
    "level": "high"
   },
   {
-   "slug": "arkansas-city-middle-sch",
+   "slug": "arkansas-city-mi-ks",
    "name": "Arkansas City Middle Sch",
    "nces": "200345001240",
    "state": "KS",
@@ -277,7 +277,7 @@
    "level": "middle"
   },
   {
-   "slug": "atchison-co-comm-jr-sr-hs",
+   "slug": "atchison-co-comm-ks",
    "name": "Atchison County Community JR/SR High",
    "nces": "200570001957",
    "state": "KS",
@@ -498,7 +498,7 @@
    "level": "high"
   },
   {
-   "slug": "bennington-jr-high-hs",
+   "slug": "bennington-jr-hi-ks",
    "name": "Bennington Junior High/High School",
    "nces": "200396000165",
    "state": "KS",
@@ -511,7 +511,7 @@
    "level": "high"
   },
   {
-   "slug": "bernadine-sitts-intermediate-ctr",
+   "slug": "bernadine-sitts-ks",
    "name": "Bernadine Sitts Intermediate Ctr",
    "nces": "200639001207",
    "state": "KS",
@@ -550,7 +550,7 @@
    "level": "middle"
   },
   {
-   "slug": "blue-valley-high-randolph-ks",
+   "slug": "blue-vall-randol-ks",
    "name": "Blue Valley High",
    "nces": "201098000857",
    "state": "KS",
@@ -563,7 +563,7 @@
    "level": "high"
   },
   {
-   "slug": "blue-valley-high-stilwell-ks",
+   "slug": "blue-vall-stilwe-ks",
    "name": "Blue Valley High",
    "nces": "201200000112",
    "state": "KS",
@@ -628,7 +628,7 @@
    "level": "high"
   },
   {
-   "slug": "blue-valley-virtual-program",
+   "slug": "blue-valley-virt-ks",
    "name": "Blue Valley Virtual Program",
    "nces": "201200002168",
    "state": "KS",
@@ -771,7 +771,7 @@
    "level": "high"
   },
   {
-   "slug": "burlington-middle-5-8",
+   "slug": "burlington-middl-ks",
    "name": "Burlington Middle School 5 - 8",
    "nces": "200429001994",
    "state": "KS",
@@ -797,6 +797,19 @@
    "level": "high"
   },
   {
+   "slug": "caldwell-seconda-ks",
+   "name": "Caldwell Secondary School-Chisholm Trail eLea",
+   "nces": "200438002143",
+   "state": "KS",
+   "city": "Caldwell",
+   "district": "Caldwell",
+   "leaid": "2004380",
+   "zip": "67022",
+   "phone": "(620)845-2585",
+   "enrollment": 3,
+   "level": "high"
+  },
+  {
    "slug": "caldwell-secondary",
    "name": "Caldwell Secondary School",
    "nces": "200438000744",
@@ -807,19 +820,6 @@
    "zip": "67022",
    "phone": "(620)845-2585",
    "enrollment": 109,
-   "level": "high"
-  },
-  {
-   "slug": "caldwell-secondary-chisholm-trail-elea",
-   "name": "Caldwell Secondary School-Chisholm Trail eLea",
-   "nces": "200438002143",
-   "state": "KS",
-   "city": "Caldwell",
-   "district": "Caldwell",
-   "leaid": "2004380",
-   "zip": "67022",
-   "phone": "(620)845-2585",
-   "enrollment": 3,
    "level": "high"
   },
   {
@@ -836,7 +836,7 @@
    "level": "middle"
   },
   {
-   "slug": "campus-high-haysville",
+   "slug": "campus-high-hays-ks",
    "name": "Campus High Haysville",
    "nces": "200705000362",
    "state": "KS",
@@ -849,7 +849,7 @@
    "level": "high"
   },
   {
-   "slug": "caney-valley-ch-acad",
+   "slug": "caney-valley-ch-ks",
    "name": "Caney Valley Charter Academy",
    "nces": "200441001961",
    "state": "KS",
@@ -875,7 +875,7 @@
    "level": "high"
   },
   {
-   "slug": "canton-galva-jr-sr-hs",
+   "slug": "canton-galva-jr-ks",
    "name": "Canton-Galva Jr./Sr. High",
    "nces": "200444001002",
    "state": "KS",
@@ -901,7 +901,7 @@
    "level": "high"
   },
   {
-   "slug": "carbondale-attendance-ctr",
+   "slug": "carbondale-atten-ks",
    "name": "Carbondale Attendance Center",
    "nces": "201041001054",
    "state": "KS",
@@ -979,7 +979,7 @@
    "level": "middle"
   },
   {
-   "slug": "central-plains-adult-diploma-program",
+   "slug": "central-plains-a-ks",
    "name": "Central Plains Adult Diploma Program",
    "nces": "200034902118",
    "state": "KS",
@@ -992,7 +992,7 @@
    "level": "high"
   },
   {
-   "slug": "central-plains-jr-sr-hs",
+   "slug": "central-plains-j-ks",
    "name": "Central Plains Jr. Sr. High School",
    "nces": "200034902043",
    "state": "KS",
@@ -1096,7 +1096,7 @@
    "level": "middle"
   },
   {
-   "slug": "charles-stones-intermediate-ctr",
+   "slug": "charles-stones-i-ks",
    "name": "Charles O Stones Intermediate Ctr",
    "nces": "200639001227",
    "state": "KS",
@@ -1213,7 +1213,7 @@
    "level": "high"
   },
   {
-   "slug": "chisholm-life-skills-ctr",
+   "slug": "chisholm-life-sk-ks",
    "name": "Chisholm Life Skills Center",
    "nces": "201299001104",
    "state": "KS",
@@ -1239,7 +1239,7 @@
    "level": "middle"
   },
   {
-   "slug": "chisholm-trail-ms-ks",
+   "slug": "chisholm-trail-m-ks",
    "name": "Chisholm Trail Middle School",
    "nces": "201014001548",
    "state": "KS",
@@ -1330,7 +1330,7 @@
    "level": "high"
   },
   {
-   "slug": "clearwater-intermediate-ms",
+   "slug": "clearwater-inter-ks",
    "name": "Clearwater Intermediate - Middle School",
    "nces": "200492000376",
    "state": "KS",
@@ -1369,7 +1369,7 @@
    "level": "high"
   },
   {
-   "slug": "coffeyville-virtual-program",
+   "slug": "coffeyville-virt-ks",
    "name": "Coffeyville Virtual Program",
    "nces": "200498002155",
    "state": "KS",
@@ -1499,7 +1499,7 @@
    "level": "middle"
   },
   {
-   "slug": "council-grove-jr-shs",
+   "slug": "council-grove-jr-ks",
    "name": "Council Grove Junior Senior High School",
    "nces": "200528000988",
    "state": "KS",
@@ -1577,7 +1577,7 @@
    "level": "high"
   },
   {
-   "slug": "decatur-comm-jr-sr-hs",
+   "slug": "decatur-comm-jr-ks",
    "name": "Decatur Community Jr/Sr High",
    "nces": "201008000477",
    "state": "KS",
@@ -1746,7 +1746,7 @@
    "level": "high"
   },
   {
-   "slug": "dwight-eisenhower-ms-goddard-ks",
+   "slug": "dwight-ei-goddar-ks",
    "name": "Dwight D. Eisenhower Middle School",
    "nces": "200654001732",
    "state": "KS",
@@ -1759,7 +1759,7 @@
    "level": "middle"
   },
   {
-   "slug": "dwight-eisenhower-ms-manhattan-ks",
+   "slug": "dwight-ei-manhat-ks",
    "name": "Dwight D Eisenhower Middle School",
    "nces": "200918001067",
    "state": "KS",
@@ -1785,20 +1785,7 @@
    "level": "high"
   },
   {
-   "slug": "eisenhower-hs-ks",
-   "name": "Eisenhower High School",
-   "nces": "200654002052",
-   "state": "KS",
-   "city": "Goddard",
-   "district": "Goddard",
-   "leaid": "2006540",
-   "zip": "67052",
-   "phone": "(316)794-4190",
-   "enrollment": 991,
-   "level": "high"
-  },
-  {
-   "slug": "eisenhower-ms-liberal-ks",
+   "slug": "eisenhowe-libera-ks",
    "name": "Eisenhower Middle School",
    "nces": "200873002080",
    "state": "KS",
@@ -1811,7 +1798,7 @@
    "level": "middle"
   },
   {
-   "slug": "eisenhower-ms-topeka-ks",
+   "slug": "eisenhowe-topeka-ks",
    "name": "Eisenhower Middle School",
    "nces": "201226001469",
    "state": "KS",
@@ -1822,6 +1809,19 @@
    "phone": "(785)274-6160",
    "enrollment": 440,
    "level": "middle"
+  },
+  {
+   "slug": "eisenhower-hs-ks",
+   "name": "Eisenhower High School",
+   "nces": "200654002052",
+   "state": "KS",
+   "city": "Goddard",
+   "district": "Goddard",
+   "leaid": "2006540",
+   "zip": "67052",
+   "phone": "(316)794-4190",
+   "enrollment": 991,
+   "level": "high"
   },
   {
    "slug": "el-dorado-high-ks",
@@ -2019,7 +2019,7 @@
    "level": "middle"
   },
   {
-   "slug": "eudora-virtual-learning",
+   "slug": "eudora-virtual-l-ks",
    "name": "Eudora Schools Virtual Learning",
    "nces": "200609002165",
    "state": "KS",
@@ -2188,7 +2188,7 @@
    "level": "high"
   },
   {
-   "slug": "frederic-remington-hs",
+   "slug": "frederic-remingt-ks",
    "name": "Frederic Remington High",
    "nces": "200624000042",
    "state": "KS",
@@ -2734,7 +2734,7 @@
    "level": "high"
   },
   {
-   "slug": "herington-middle-sch",
+   "slug": "herington-middle-ks",
    "name": "Herington Middle Sch",
    "nces": "200711001308",
    "state": "KS",
@@ -3020,7 +3020,7 @@
    "level": "high"
   },
   {
-   "slug": "hugoton-learning-acad",
+   "slug": "hugoton-learning-ks",
    "name": "Hugoton Learning Academy",
    "nces": "200756001965",
    "state": "KS",
@@ -3072,7 +3072,7 @@
    "level": "middle"
   },
   {
-   "slug": "humboldt-virtual-education",
+   "slug": "humboldt-virtual-ks",
    "name": "Humboldt Virtual Education",
    "nces": "200759002128",
    "state": "KS",
@@ -3280,7 +3280,7 @@
    "level": "high"
   },
   {
-   "slug": "jackson-heights-high-ms",
+   "slug": "jackson-heights-ks",
    "name": "Jackson Heights High School and Middle School",
    "nces": "200483001936",
    "state": "KS",
@@ -3397,7 +3397,7 @@
    "level": "middle"
   },
   {
-   "slug": "kenneth-henderson-ms",
+   "slug": "kenneth-henderso-ks",
    "name": "Kenneth Henderson Middle",
    "nces": "200639001180",
    "state": "KS",
@@ -3657,7 +3657,7 @@
    "level": "high"
   },
   {
-   "slug": "lawrence-free-state-hs",
+   "slug": "lawrence-free-st-ks",
    "name": "Lawrence Free State High",
    "nces": "200840001189",
    "state": "KS",
@@ -3696,7 +3696,7 @@
    "level": "high"
   },
   {
-   "slug": "lawrence-liberty-mem-central-mid",
+   "slug": "lawrence-liberty-ks",
    "name": "Lawrence Liberty Memorial Central Mid School",
    "nces": "200840001375",
    "state": "KS",
@@ -3930,7 +3930,7 @@
    "level": "middle"
   },
   {
-   "slug": "louisburg-virtual-program",
+   "slug": "louisburg-virtua-ks",
    "name": "Louisburg Virtual Program",
    "nces": "200897002153",
    "state": "KS",
@@ -4099,20 +4099,7 @@
    "level": "high"
   },
   {
-   "slug": "marais-des-cygnes-valley-hs",
-   "name": "Marais Des Cygnes Valley High",
-   "nces": "200948001165",
-   "state": "KS",
-   "city": "Melvern",
-   "district": "Marais Des Cygnes Valley",
-   "leaid": "2009480",
-   "zip": "66510",
-   "phone": "(785)549-3313",
-   "enrollment": 53,
-   "level": "high"
-  },
-  {
-   "slug": "marais-des-cygnes-valley-ms",
+   "slug": "marais-de-melver-ks",
    "name": "Marais Des Cygnes Valley Middle",
    "nces": "200948001167",
    "state": "KS",
@@ -4123,6 +4110,19 @@
    "phone": "(785)549-3313",
    "enrollment": 35,
    "level": "middle"
+  },
+  {
+   "slug": "marais-des-cygne-ks",
+   "name": "Marais Des Cygnes Valley High",
+   "nces": "200948001165",
+   "state": "KS",
+   "city": "Melvern",
+   "district": "Marais Des Cygnes Valley",
+   "leaid": "2009480",
+   "zip": "66510",
+   "phone": "(785)549-3313",
+   "enrollment": 53,
+   "level": "high"
   },
   {
    "slug": "marion-high-ks",
@@ -4177,7 +4177,7 @@
    "level": "high"
   },
   {
-   "slug": "marmaton-valley-virtual",
+   "slug": "marmaton-valley-ks",
    "name": "Marmaton Valley Virtual School",
    "nces": "200966002126",
    "state": "KS",
@@ -4229,7 +4229,7 @@
    "level": "high"
   },
   {
-   "slug": "mayberry-cultural-fine-arts-magnet-ms",
+   "slug": "mayberry-cultura-ks",
    "name": "Mayberry Cultural and Fine Arts Magnet Middle",
    "nces": "201299000337",
    "state": "KS",
@@ -4320,7 +4320,7 @@
    "level": "high"
   },
   {
-   "slug": "medicine-lodge-jr-sr-hs",
+   "slug": "medicine-lodge-j-ks",
    "name": "Medicine Lodge Jr/Sr High School",
    "nces": "200945001931",
    "state": "KS",
@@ -4359,7 +4359,7 @@
    "level": "high"
   },
   {
-   "slug": "minneapolis-jr-sr-hs",
+   "slug": "minneapolis-jr-s-ks",
    "name": "Minneapolis Jr-Sr High School",
    "nces": "200957000163",
    "state": "KS",
@@ -4398,7 +4398,7 @@
    "level": "middle"
   },
   {
-   "slug": "mission-valley-jr-shs",
+   "slug": "mission-valley-j-ks",
    "name": "Mission Valley Junior and Senior High School",
    "nces": "200606000626",
    "state": "KS",
@@ -4411,7 +4411,7 @@
    "level": "high"
   },
   {
-   "slug": "monticello-trails-ms",
+   "slug": "monticello-trail-ks",
    "name": "Monticello Trails Middle School",
    "nces": "200549000898",
    "state": "KS",
@@ -5035,7 +5035,7 @@
    "level": "high"
   },
   {
-   "slug": "overland-trail-ms-ks",
+   "slug": "overland-trail-m-ks",
    "name": "Overland Trail Middle",
    "nces": "201200001686",
    "state": "KS",
@@ -5165,7 +5165,7 @@
    "level": "middle"
   },
   {
-   "slug": "pauline-intermediate",
+   "slug": "pauline-intermed-ks",
    "name": "Pauline South Intermediate",
    "nces": "200320001070",
    "state": "KS",
@@ -5178,7 +5178,7 @@
    "level": "middle"
   },
   {
-   "slug": "peabody-burns-jr-sr-hs",
+   "slug": "peabody-burns-jr-ks",
    "name": "Peabody-Burns Jr/Sr High School",
    "nces": "201059000902",
    "state": "KS",
@@ -5360,6 +5360,32 @@
    "level": "high"
   },
   {
+   "slug": "pleasant-easton-ks",
+   "name": "Pleasant Ridge Middle",
+   "nces": "200564001130",
+   "state": "KS",
+   "city": "Easton",
+   "district": "Easton",
+   "leaid": "2005640",
+   "zip": "66020",
+   "phone": "(913)651-5522",
+   "enrollment": 173,
+   "level": "middle"
+  },
+  {
+   "slug": "pleasant-overla-ks",
+   "name": "Pleasant Ridge Middle",
+   "nces": "201200001291",
+   "state": "KS",
+   "city": "Overland Park",
+   "district": "Blue Valley",
+   "leaid": "2012000",
+   "zip": "66085",
+   "phone": "(913)239-5700",
+   "enrollment": 581,
+   "level": "middle"
+  },
+  {
    "slug": "pleasant-ridge-hs",
    "name": "Pleasant Ridge High",
    "nces": "200564001131",
@@ -5373,33 +5399,7 @@
    "level": "high"
   },
   {
-   "slug": "pleasant-ridge-ms-easton-ks",
-   "name": "Pleasant Ridge Middle",
-   "nces": "200564001130",
-   "state": "KS",
-   "city": "Easton",
-   "district": "Easton",
-   "leaid": "2005640",
-   "zip": "66020",
-   "phone": "(913)651-5522",
-   "enrollment": 173,
-   "level": "middle"
-  },
-  {
-   "slug": "pleasant-ridge-ms-overland-park-ks",
-   "name": "Pleasant Ridge Middle",
-   "nces": "201200001291",
-   "state": "KS",
-   "city": "Overland Park",
-   "district": "Blue Valley",
-   "leaid": "2012000",
-   "zip": "66085",
-   "phone": "(913)239-5700",
-   "enrollment": 581,
-   "level": "middle"
-  },
-  {
-   "slug": "pleasant-valley-ms-ks",
+   "slug": "pleasant-valley-ks",
    "name": "Pleasant Valley Middle School",
    "nces": "201299000339",
    "state": "KS",
@@ -5425,7 +5425,7 @@
    "level": "high"
   },
   {
-   "slug": "point-rock-alternative-learning-ctr",
+   "slug": "point-rock-alter-ks",
    "name": "Point Rock Alternative Learning Center",
    "nces": "200579002003",
    "state": "KS",
@@ -5620,7 +5620,7 @@
    "level": "middle"
   },
   {
-   "slug": "republic-co-jr-sr-hs",
+   "slug": "republic-co-jr-s-ks",
    "name": "Republic County Jr./Sr. High School",
    "nces": "200003001958",
    "state": "KS",
@@ -5698,7 +5698,7 @@
    "level": "middle"
   },
   {
-   "slug": "riverside-virtual-hs",
+   "slug": "riverside-virtua-ks",
    "name": "Riverside Virtual High School",
    "nces": "200035102051",
    "state": "KS",
@@ -5750,7 +5750,7 @@
    "level": "middle"
   },
   {
-   "slug": "robinson-ms-topeka-ks",
+   "slug": "robinson-topeka-ks",
    "name": "Robinson Middle School",
    "nces": "201226001442",
    "state": "KS",
@@ -5763,7 +5763,7 @@
    "level": "middle"
   },
   {
-   "slug": "robinson-ms-wichita-ks",
+   "slug": "robinson-wichit-ks",
    "name": "Robinson Middle School",
    "nces": "201299000340",
    "state": "KS",
@@ -6010,7 +6010,7 @@
    "level": "middle"
   },
   {
-   "slug": "salina-virtual-innovation-acad",
+   "slug": "salina-virtual-i-ks",
    "name": "Salina Virtual Innovation Academy",
    "nces": "201137002135",
    "state": "KS",
@@ -6127,6 +6127,32 @@
    "level": "middle"
   },
   {
+   "slug": "se-hs-cherok-ks",
+   "name": "Southeast High",
+   "nces": "200471000188",
+   "state": "KS",
+   "city": "Cherokee",
+   "district": "Cherokee",
+   "leaid": "2004710",
+   "zip": "66724",
+   "phone": "(620)457-8365",
+   "enrollment": 152,
+   "level": "high"
+  },
+  {
+   "slug": "se-hs-wichit-ks",
+   "name": "Southeast High",
+   "nces": "201299000348",
+   "state": "KS",
+   "city": "Wichita",
+   "district": "Wichita",
+   "leaid": "2012990",
+   "zip": "67207",
+   "phone": "(316)973-2700",
+   "enrollment": 2066,
+   "level": "high"
+  },
+  {
    "slug": "se-saline-hs",
    "name": "Southeast Saline High",
    "nces": "200000100523",
@@ -6231,46 +6257,7 @@
    "level": "middle"
   },
   {
-   "slug": "shawnee-mission-hs-overland-park-ks-1575",
-   "name": "Shawnee Mission North High",
-   "nces": "201164001575",
-   "state": "KS",
-   "city": "Overland Park",
-   "district": "Shawnee Mission Pub Sch",
-   "leaid": "2011640",
-   "zip": "66202",
-   "phone": "(913)993-6900",
-   "enrollment": 1502,
-   "level": "high"
-  },
-  {
-   "slug": "shawnee-mission-hs-overland-park-ks-1577",
-   "name": "Shawnee Mission South High",
-   "nces": "201164001577",
-   "state": "KS",
-   "city": "Overland Park",
-   "district": "Shawnee Mission Pub Sch",
-   "leaid": "2011640",
-   "zip": "66207",
-   "phone": "(913)993-7500",
-   "enrollment": 1574,
-   "level": "high"
-  },
-  {
-   "slug": "shawnee-mission-hs-overland-park-ks-1578",
-   "name": "Shawnee Mission West High",
-   "nces": "201164001578",
-   "state": "KS",
-   "city": "Overland Park",
-   "district": "Shawnee Mission Pub Sch",
-   "leaid": "2011640",
-   "zip": "66212",
-   "phone": "(913)993-7800",
-   "enrollment": 1599,
-   "level": "high"
-  },
-  {
-   "slug": "shawnee-mission-hs-prairie-village-ks",
+   "slug": "shawnee-m-prairi-ks",
    "name": "Shawnee Mission East High",
    "nces": "201164001574",
    "state": "KS",
@@ -6283,7 +6270,7 @@
    "level": "high"
   },
   {
-   "slug": "shawnee-mission-nw-hs",
+   "slug": "shawnee-mission-ks",
    "name": "Shawnee Mission Northwest High",
    "nces": "201164001576",
    "state": "KS",
@@ -6296,7 +6283,46 @@
    "level": "high"
   },
   {
-   "slug": "silver-lake-jr-sr-hs",
+   "slug": "shawnee-mission-p0n",
+   "name": "Shawnee Mission North High",
+   "nces": "201164001575",
+   "state": "KS",
+   "city": "Overland Park",
+   "district": "Shawnee Mission Pub Sch",
+   "leaid": "2011640",
+   "zip": "66202",
+   "phone": "(913)993-6900",
+   "enrollment": 1502,
+   "level": "high"
+  },
+  {
+   "slug": "shawnee-mission-p0p",
+   "name": "Shawnee Mission South High",
+   "nces": "201164001577",
+   "state": "KS",
+   "city": "Overland Park",
+   "district": "Shawnee Mission Pub Sch",
+   "leaid": "2011640",
+   "zip": "66207",
+   "phone": "(913)993-7500",
+   "enrollment": 1574,
+   "level": "high"
+  },
+  {
+   "slug": "shawnee-mission-p0q",
+   "name": "Shawnee Mission West High",
+   "nces": "201164001578",
+   "state": "KS",
+   "city": "Overland Park",
+   "district": "Shawnee Mission Pub Sch",
+   "leaid": "2011640",
+   "zip": "66212",
+   "phone": "(913)993-7800",
+   "enrollment": 1599,
+   "level": "high"
+  },
+  {
+   "slug": "silver-lake-jr-s-ks",
    "name": "Silver Lake Jr-Sr High",
    "nces": "201170000785",
    "state": "KS",
@@ -6452,32 +6478,6 @@
    "level": "high"
   },
   {
-   "slug": "southeast-high-cherokee-ks",
-   "name": "Southeast High",
-   "nces": "200471000188",
-   "state": "KS",
-   "city": "Cherokee",
-   "district": "Cherokee",
-   "leaid": "2004710",
-   "zip": "66724",
-   "phone": "(620)457-8365",
-   "enrollment": 152,
-   "level": "high"
-  },
-  {
-   "slug": "southeast-high-wichita-ks",
-   "name": "Southeast High",
-   "nces": "201299000348",
-   "state": "KS",
-   "city": "Wichita",
-   "district": "Wichita",
-   "leaid": "2012990",
-   "zip": "67207",
-   "phone": "(316)973-2700",
-   "enrollment": 2066,
-   "level": "high"
-  },
-  {
    "slug": "southeast-ms-ks",
    "name": "Southeast Middle School",
    "nces": "200471000185",
@@ -6491,20 +6491,7 @@
    "level": "middle"
   },
   {
-   "slug": "southern-coffey-co-hs",
-   "name": "Southern Coffey County High School",
-   "nces": "200867000180",
-   "state": "KS",
-   "city": "LeRoy",
-   "district": "LeRoy-Gridley",
-   "leaid": "2008670",
-   "zip": "66857",
-   "phone": "(620)964-2217",
-   "enrollment": 37,
-   "level": "high"
-  },
-  {
-   "slug": "southern-coffey-co-ms",
+   "slug": "southern-c-leroy-ks",
    "name": "Southern Coffey County Middle School",
    "nces": "200867001794",
    "state": "KS",
@@ -6517,7 +6504,20 @@
    "level": "middle"
   },
   {
-   "slug": "southwestern-heights-jr-sr-hs",
+   "slug": "southern-coffey-ks",
+   "name": "Southern Coffey County High School",
+   "nces": "200867000180",
+   "state": "KS",
+   "city": "LeRoy",
+   "district": "LeRoy-Gridley",
+   "leaid": "2008670",
+   "zip": "66857",
+   "phone": "(620)964-2217",
+   "enrollment": 37,
+   "level": "high"
+  },
+  {
+   "slug": "southwestern-hei-ks",
    "name": "Southwestern Heights Jr/Sr High",
    "nces": "200819001300",
    "state": "KS",
@@ -6530,7 +6530,7 @@
    "level": "high"
   },
   {
-   "slug": "sowers-alternative-hs",
+   "slug": "sowers-alternati-ks",
    "name": "Sowers Alternative High School",
    "nces": "201299000316",
    "state": "KS",
@@ -6686,7 +6686,7 @@
    "level": "high"
   },
   {
-   "slug": "sterling-jr-high-shs",
+   "slug": "sterling-jr-high-ks",
    "name": "Sterling Junior High/Senior High",
    "nces": "201203000809",
    "state": "KS",
@@ -6764,7 +6764,7 @@
    "level": "middle"
   },
   {
-   "slug": "sumner-acad-arts-sci",
+   "slug": "sumner-acad-arts-ks",
    "name": "Sumner Academy of Arts & Science",
    "nces": "200795001419",
    "state": "KS",
@@ -6790,7 +6790,7 @@
    "level": "middle"
   },
   {
-   "slug": "sylvan-lucas-unified-jr-sr",
+   "slug": "sylvan-lucas-uni-ks",
    "name": "Sylvan-Lucas Unified Jr. sr",
    "nces": "201212001976",
    "state": "KS",
@@ -6998,7 +6998,7 @@
    "level": "middle"
   },
   {
-   "slug": "turner-sixth-grade-acad",
+   "slug": "turner-sixth-gra-ks",
    "name": "Turner Sixth Grade Academy",
    "nces": "201236001859",
    "state": "KS",
@@ -7050,7 +7050,7 @@
    "level": "high"
   },
   {
-   "slug": "ulysses-comm-learning-ctr-uclc",
+   "slug": "ulysses-comm-lea-ks",
    "name": "Ulysses Community Learning Center (UCLC)",
    "nces": "201242002120",
    "state": "KS",
@@ -7102,7 +7102,7 @@
    "level": "high"
   },
   {
-   "slug": "usd-363-virtual-acad",
+   "slug": "usd-363-virtual-ks",
    "name": "USD 363 Virtual Academy",
    "nces": "200735002173",
    "state": "KS",
@@ -7115,7 +7115,7 @@
    "level": "high"
   },
   {
-   "slug": "usd-457-virtual-acad",
+   "slug": "usd-457-virtual-ks",
    "name": "USD 457 Virtual Academy",
    "nces": "200639002158",
    "state": "KS",
@@ -7180,7 +7180,7 @@
    "level": "high"
   },
   {
-   "slug": "valley-heights-jr-sr-hs",
+   "slug": "valley-heights-j-ks",
    "name": "Valley Heights Jr/Sr High",
    "nces": "201278001383",
    "state": "KS",
@@ -7206,7 +7206,7 @@
    "level": "high"
   },
   {
-   "slug": "virtual-education-program",
+   "slug": "virtual-educatio-ks",
    "name": "Virtual Education Program",
    "nces": "200549002122",
    "state": "KS",
@@ -7414,7 +7414,7 @@
    "level": "high"
   },
   {
-   "slug": "wells-alternative-ms",
+   "slug": "wells-alternativ-ks",
    "name": "Wells Alternative Middle School",
    "nces": "201299000321",
    "state": "KS",
@@ -7570,7 +7570,7 @@
    "level": "high"
   },
   {
-   "slug": "wichita-alternative-hs",
+   "slug": "wichita-alternat-ks",
    "name": "Wichita Alternative High",
    "nces": "201299000345",
    "state": "KS",

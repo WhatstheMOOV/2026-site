@@ -4,6 +4,32 @@
  "count": 669,
  "schools": [
   {
+   "slug": "academy-frankf-ky",
+   "name": "The Academy",
+   "nces": "210201001917",
+   "state": "KY",
+   "city": "Frankfort",
+   "district": "Franklin County",
+   "leaid": "2102010",
+   "zip": "40601",
+   "phone": "(502)695-6720",
+   "enrollment": 38,
+   "level": "high"
+  },
+  {
+   "slug": "academy-russel-ky",
+   "name": "The Academy",
+   "nces": "210354002396",
+   "state": "KY",
+   "city": "Russellville",
+   "district": "Logan County",
+   "leaid": "2103540",
+   "zip": "42276",
+   "phone": "(270)726-8454",
+   "enrollment": 69,
+   "level": "high"
+  },
+  {
    "slug": "academy-shawnee",
    "name": "The Academy @ Shawnee",
    "nces": "210299000777",
@@ -82,7 +108,7 @@
    "level": "high"
   },
   {
-   "slug": "ahrens-educational-resource-ctr",
+   "slug": "ahrens-education-ky",
    "name": "Ahrens Educational Resource Center",
    "nces": "210299001447",
    "state": "KY",
@@ -95,7 +121,7 @@
    "level": "high"
   },
   {
-   "slug": "alexandria-educational-ctr",
+   "slug": "alexandria-educa-ky",
    "name": "Alexandria Educational Center",
    "nces": "210090001398",
    "state": "KY",
@@ -108,7 +134,7 @@
    "level": "high"
   },
   {
-   "slug": "allen-co-career-tech-ctr",
+   "slug": "allen-co-career-ky",
    "name": "Allen County Career and Technical Center",
    "nces": "210007002061",
    "state": "KY",
@@ -121,7 +147,7 @@
    "level": "high"
   },
   {
-   "slug": "allen-co-intermediate-ctr",
+   "slug": "allen-co-interme-ky",
    "name": "Allen County Intermediate Center",
    "nces": "210007000013",
    "state": "KY",
@@ -134,7 +160,7 @@
    "level": "middle"
   },
   {
-   "slug": "allen-co-scottsville-hs",
+   "slug": "allen-co-scottsv-ky",
    "name": "Allen County-Scottsville High School",
    "nces": "210007000010",
    "state": "KY",
@@ -199,7 +225,7 @@
    "level": "high"
   },
   {
-   "slug": "appalachian-challenge-acad",
+   "slug": "appalachian-chal-ky",
    "name": "Appalachian Challenge Academy",
    "nces": "210600102582",
    "state": "KY",
@@ -290,7 +316,7 @@
    "level": "high"
   },
   {
-   "slug": "b-michael-caudill-ms",
+   "slug": "b-michael-caudil-ky",
    "name": "B. Michael Caudill Middle School",
    "nces": "210372002217",
    "state": "KY",
@@ -303,7 +329,7 @@
    "level": "middle"
   },
   {
-   "slug": "ballard-co-career-technology-ctr",
+   "slug": "ballard-co-caree-ky",
    "name": "Ballard County Career and Technology Ctr",
    "nces": "210021002404",
    "state": "KY",
@@ -368,7 +394,7 @@
    "level": "middle"
   },
   {
-   "slug": "barbourville-learning-ctr",
+   "slug": "barbourville-lea-ky",
    "name": "Barbourville Learning Center",
    "nces": "210024002542",
    "state": "KY",
@@ -433,7 +459,7 @@
    "level": "middle"
   },
   {
-   "slug": "barren-co-area-technology-ctr",
+   "slug": "barren-co-area-t-ky",
    "name": "Barren County Area Technology Center",
    "nces": "210028902161",
    "state": "KY",
@@ -472,7 +498,7 @@
    "level": "middle"
   },
   {
-   "slug": "barret-traditional-ms",
+   "slug": "barret-tradition-ky",
    "name": "Barret Traditional Middle",
    "nces": "210299000641",
    "state": "KY",
@@ -485,7 +511,7 @@
    "level": "middle"
   },
   {
-   "slug": "bartlett-educational-ctr",
+   "slug": "bartlett-educati-ky",
    "name": "Bartlett Educational Center",
    "nces": "210174002313",
    "state": "KY",
@@ -563,7 +589,7 @@
    "level": "high"
   },
   {
-   "slug": "belfry-area-technology-ctr",
+   "slug": "belfry-area-tech-ky",
    "name": "Belfry Area Technology Center",
    "nces": "210028902107",
    "state": "KY",
@@ -602,7 +628,7 @@
    "level": "middle"
   },
   {
-   "slug": "bell-co-area-technology-ctr",
+   "slug": "bell-co-area-tec-ky",
    "name": "Bell County Area Technology Center",
    "nces": "210028902183",
    "state": "KY",
@@ -641,7 +667,7 @@
    "level": "high"
   },
   {
-   "slug": "bellevue-transitional",
+   "slug": "bellevue-transit-ky",
    "name": "Bellevue Transitional School",
    "nces": "210372002484",
    "state": "KY",
@@ -719,7 +745,7 @@
    "level": "middle"
   },
   {
-   "slug": "bluegrass-challenge-acad",
+   "slug": "bluegrass-challe-ky",
    "name": "Bluegrass Challenge Academy",
    "nces": "210600102583",
    "state": "KY",
@@ -732,7 +758,7 @@
    "level": "high"
   },
   {
-   "slug": "bluegrass-learning-acad",
+   "slug": "bluegrass-learni-ky",
    "name": "Bluegrass Learning Academy",
    "nces": "210115001402",
    "state": "KY",
@@ -771,7 +797,7 @@
    "level": "middle"
   },
   {
-   "slug": "boone-co-area-technology-ctr",
+   "slug": "boone-co-area-te-ky",
    "name": "Boone County Area Technology Center",
    "nces": "210028902164",
    "state": "KY",
@@ -849,7 +875,7 @@
    "level": "middle"
   },
   {
-   "slug": "bowling-green-learning-ctr",
+   "slug": "bowling-green-le-ky",
    "name": "Bowling Green Learning Center",
    "nces": "210057001696",
    "state": "KY",
@@ -862,7 +888,7 @@
    "level": "high"
   },
   {
-   "slug": "boyd-co-career-tech-educ-ctr-voc-sch",
+   "slug": "boyd-co-career-t-ky",
    "name": "Boyd Co Career & Tech Educ Ctr Voc Sch",
    "nces": "210062001479",
    "state": "KY",
@@ -914,7 +940,7 @@
    "level": "middle"
   },
   {
-   "slug": "boyle-co-day-treatment",
+   "slug": "boyle-co-day-tre-ky",
    "name": "Boyle County Day Treatment",
    "nces": "210063001713",
    "state": "KY",
@@ -992,7 +1018,7 @@
    "level": "middle"
   },
   {
-   "slug": "breathitt-co-area-technology-ctr",
+   "slug": "breathitt-co-are-ky",
    "name": "Breathitt County Area Technology Center",
    "nces": "210028902153",
    "state": "KY",
@@ -1018,7 +1044,7 @@
    "level": "high"
   },
   {
-   "slug": "breathitt-learning-acad",
+   "slug": "breathitt-learni-ky",
    "name": "Breathitt Learning Academy",
    "nces": "210069001842",
    "state": "KY",
@@ -1044,19 +1070,6 @@
    "level": "high"
   },
   {
-   "slug": "breckinridge-co-area-technology-ctr",
-   "name": "Breckinridge County Area Technology Ctr",
-   "nces": "210028902094",
-   "state": "KY",
-   "city": "Harned",
-   "district": "Kentucky Tech System",
-   "leaid": "2100289",
-   "zip": "40144",
-   "phone": "(270)756-2138",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
    "slug": "breckinridge-co-hs",
    "name": "Breckinridge County High School",
    "nces": "210072000137",
@@ -1067,6 +1080,19 @@
    "zip": "40144",
    "phone": "(270)756-3080",
    "enrollment": 875,
+   "level": "high"
+  },
+  {
+   "slug": "breckinridge-co-ky",
+   "name": "Breckinridge County Area Technology Ctr",
+   "nces": "210028902094",
+   "state": "KY",
+   "city": "Harned",
+   "district": "Kentucky Tech System",
+   "leaid": "2100289",
+   "zip": "40144",
+   "phone": "(270)756-2138",
+   "enrollment": null,
    "level": "high"
   },
   {
@@ -1083,7 +1109,7 @@
    "level": "middle"
   },
   {
-   "slug": "breckinridge-metropolitan-hs",
+   "slug": "breckinridge-met-ky",
    "name": "Breckinridge Metropolitan High",
    "nces": "210299001965",
    "state": "KY",
@@ -1148,7 +1174,7 @@
    "level": "middle"
   },
   {
-   "slug": "bullitt-alternative-ctr",
+   "slug": "bullitt-alternat-ky",
    "name": "Bullitt Alternative Center",
    "nces": "210075000929",
    "state": "KY",
@@ -1174,7 +1200,7 @@
    "level": "high"
   },
   {
-   "slug": "bullitt-co-area-technology-ctr",
+   "slug": "bullitt-co-area-ky",
    "name": "Bullitt County Area Technology Center",
    "nces": "210028902176",
    "state": "KY",
@@ -1213,7 +1239,7 @@
    "level": "middle"
   },
   {
-   "slug": "butler-co-area-technology-ctr",
+   "slug": "butler-co-area-t-ky",
    "name": "Butler Co. Area Technology Center",
    "nces": "210028902116",
    "state": "KY",
@@ -1226,7 +1252,7 @@
    "level": "high"
   },
   {
-   "slug": "butler-co-learning-ctr",
+   "slug": "butler-co-learni-ky",
    "name": "Butler County Learning Center",
    "nces": "210081001977",
    "state": "KY",
@@ -1265,7 +1291,7 @@
    "level": "middle"
   },
   {
-   "slug": "butler-traditional-hs",
+   "slug": "butler-tradition-ky",
    "name": "Butler Traditional High",
    "nces": "210299000644",
    "state": "KY",
@@ -1278,7 +1304,7 @@
    "level": "high"
   },
   {
-   "slug": "caldwell-co-area-technology-ctr",
+   "slug": "caldwell-co-area-ky",
    "name": "Caldwell County Area Technology Center",
    "nces": "210028902057",
    "state": "KY",
@@ -1317,7 +1343,7 @@
    "level": "middle"
   },
   {
-   "slug": "calloway-co-alternative-program",
+   "slug": "calloway-co-alte-ky",
    "name": "Calloway County Alternative Program",
    "nces": "210087002370",
    "state": "KY",
@@ -1330,7 +1356,7 @@
    "level": "high"
   },
   {
-   "slug": "calloway-co-day-treatment",
+   "slug": "calloway-co-day-ky",
    "name": "Calloway County Day Treatment",
    "nces": "210087002366",
    "state": "KY",
@@ -1382,7 +1408,7 @@
    "level": "middle"
   },
   {
-   "slug": "campbell-co-area-technology-ctr",
+   "slug": "campbell-co-area-ky",
    "name": "Campbell County Area Technology Center",
    "nces": "210028902142",
    "state": "KY",
@@ -1421,7 +1447,7 @@
    "level": "middle"
   },
   {
-   "slug": "campbellsville-eagle-acad",
+   "slug": "campbellsville-e-ky",
    "name": "Campbellsville Eagle Academy",
    "nces": "210093001653",
    "state": "KY",
@@ -1460,7 +1486,7 @@
    "level": "middle"
   },
   {
-   "slug": "cardinal-virtual-acad",
+   "slug": "cardinal-virtual-ky",
    "name": "Cardinal Virtual Academy",
    "nces": "210120002567",
    "state": "KY",
@@ -1512,7 +1538,7 @@
    "level": "middle"
   },
   {
-   "slug": "carroll-co-area-technology-ctr",
+   "slug": "carroll-co-area-ky",
    "name": "Carroll County Area Technology Center",
    "nces": "210028902097",
    "state": "KY",
@@ -1551,7 +1577,7 @@
    "level": "middle"
   },
   {
-   "slug": "carter-co-career-tech-ctr",
+   "slug": "carter-co-career-ky",
    "name": "Carter County Career and Technical Center",
    "nces": "210102001439",
    "state": "KY",
@@ -1577,7 +1603,7 @@
    "level": "high"
   },
   {
-   "slug": "casey-co-area-technology-ctr",
+   "slug": "casey-co-area-te-ky",
    "name": "Casey County Area Technology Center",
    "nces": "210028902105",
    "state": "KY",
@@ -1668,7 +1694,7 @@
    "level": "high"
   },
   {
-   "slug": "central-high-magnet-career-acad",
+   "slug": "central-high-mag-ky",
    "name": "Central High Magnet Career Academy",
    "nces": "210299000730",
    "state": "KY",
@@ -1681,7 +1707,7 @@
    "level": "high"
   },
   {
-   "slug": "central-kentucky-career-acad",
+   "slug": "central-kentucky-ky",
    "name": "Central Kentucky Career Academy",
    "nces": "210552002501",
    "state": "KY",
@@ -1694,7 +1720,7 @@
    "level": "high"
   },
   {
-   "slug": "chapman-voc-education-ctr",
+   "slug": "chapman-voc-educ-ky",
    "name": "Chapman Vocational Education Center",
    "nces": "210135002338",
    "state": "KY",
@@ -1707,7 +1733,7 @@
    "level": "high"
   },
   {
-   "slug": "christian-co-day-treatment",
+   "slug": "christian-co-day-ky",
    "name": "Christian County Day Treatment",
    "nces": "210115000234",
    "state": "KY",
@@ -1746,7 +1772,7 @@
    "level": "middle"
   },
   {
-   "slug": "clark-co-area-technology-ctr",
+   "slug": "clark-co-area-te-ky",
    "name": "Clark County Area Technology Center",
    "nces": "210028902062",
    "state": "KY",
@@ -1772,7 +1798,7 @@
    "level": "middle"
   },
   {
-   "slug": "clay-co-area-technology-ctr",
+   "slug": "clay-co-area-tec-ky",
    "name": "Clay County Area Technology Center",
    "nces": "210028902070",
    "state": "KY",
@@ -1928,7 +1954,7 @@
    "level": "middle"
   },
   {
-   "slug": "corbin-area-technology-ctr",
+   "slug": "corbin-area-tech-ky",
    "name": "Corbin Area Technology Center",
    "nces": "210028902104",
    "state": "KY",
@@ -1993,7 +2019,7 @@
    "level": "middle"
   },
   {
-   "slug": "creative-performing-arts-ky",
+   "slug": "creative-perform-ky",
    "name": "Creative and Performing Arts",
    "nces": "210453002503",
    "state": "KY",
@@ -2045,7 +2071,7 @@
    "level": "middle"
   },
   {
-   "slug": "ctr-academic-improvement",
+   "slug": "ctr-academic-imp-ky",
    "name": "The Center for Academic Improvement",
    "nces": "210147002470",
    "state": "KY",
@@ -2058,7 +2084,7 @@
    "level": "high"
   },
   {
-   "slug": "cultivate-virtual-learning-acad",
+   "slug": "cultivate-virtua-ky",
    "name": "Cultivate Virtual Learning Academy",
    "nces": "210532002593",
    "state": "KY",
@@ -2149,7 +2175,7 @@
    "level": "middle"
   },
   {
-   "slug": "dawson-springs-jr-sr-hs",
+   "slug": "dawson-springs-j-ky",
    "name": "Dawson Springs Jr/Sr High School",
    "nces": "210150002203",
    "state": "KY",
@@ -2305,7 +2331,7 @@
    "level": "high"
   },
   {
-   "slug": "early-college-career-ctr",
+   "slug": "early-college-ca-ky",
    "name": "Early College and Career Center",
    "nces": "210249002373",
    "state": "KY",
@@ -2461,7 +2487,7 @@
    "level": "middle"
   },
   {
-   "slug": "edythe-jones-hayes-ms",
+   "slug": "edythe-jones-hay-ky",
    "name": "Edythe Jones Hayes Middle School",
    "nces": "210186001957",
    "state": "KY",
@@ -2565,7 +2591,7 @@
    "level": "high"
   },
   {
-   "slug": "estill-co-area-technology-ctr",
+   "slug": "estill-co-area-t-ky",
    "name": "Estill County Area Technology Center",
    "nces": "210028902519",
    "state": "KY",
@@ -2578,7 +2604,7 @@
    "level": "high"
   },
   {
-   "slug": "estill-co-success-acad",
+   "slug": "estill-co-succes-ky",
    "name": "Estill County Success Academy",
    "nces": "210176002406",
    "state": "KY",
@@ -2708,7 +2734,7 @@
    "level": "middle"
   },
   {
-   "slug": "fayette-co-learning-ctr",
+   "slug": "fayette-co-learn-ky",
    "name": "Fayette County Learning Center",
    "nces": "210186002251",
    "state": "KY",
@@ -2786,7 +2812,7 @@
    "level": "high"
   },
   {
-   "slug": "floyd-co-area-technology-ctr",
+   "slug": "floyd-co-area-te-ky",
    "name": "Floyd County Area Technology Center",
    "nces": "210028902090",
    "state": "KY",
@@ -2825,7 +2851,7 @@
    "level": "high"
   },
   {
-   "slug": "four-rivers-career-acad",
+   "slug": "four-rivers-care-ky",
    "name": "Four Rivers Career Academy",
    "nces": "210028902172",
    "state": "KY",
@@ -2851,7 +2877,7 @@
    "level": "high"
   },
   {
-   "slug": "franklin-co-career-tech-ctr-ky",
+   "slug": "franklin-co-care-ky",
    "name": "Franklin County Career and Technical Ctr",
    "nces": "210201002055",
    "state": "KY",
@@ -2877,19 +2903,6 @@
    "level": "high"
   },
   {
-   "slug": "franklin-simpson-high-w",
-   "name": "Franklin-Simpson High School West Campus",
-   "nces": "210540001652",
-   "state": "KY",
-   "city": "Franklin",
-   "district": "Simpson County",
-   "leaid": "2105400",
-   "zip": "42135",
-   "phone": "(270)586-2039",
-   "enrollment": 70,
-   "level": "high"
-  },
-  {
    "slug": "franklin-simpson-hs",
    "name": "Franklin-Simpson High School",
    "nces": "210540001301",
@@ -2900,6 +2913,19 @@
    "zip": "42135",
    "phone": "(270)586-3273",
    "enrollment": 830,
+   "level": "high"
+  },
+  {
+   "slug": "franklin-simpson-ky",
+   "name": "Franklin-Simpson High School West Campus",
+   "nces": "210540001652",
+   "state": "KY",
+   "city": "Franklin",
+   "district": "Simpson County",
+   "leaid": "2105400",
+   "zip": "42135",
+   "phone": "(270)586-2039",
+   "enrollment": 70,
    "level": "high"
   },
   {
@@ -2916,7 +2942,7 @@
    "level": "middle"
   },
   {
-   "slug": "frederick-douglass-hs-ky",
+   "slug": "frederick-dougla-ky",
    "name": "Frederick Douglass High School",
    "nces": "210186002459",
    "state": "KY",
@@ -2929,7 +2955,7 @@
    "level": "high"
   },
   {
-   "slug": "frederick-law-olmsted-acad-n",
+   "slug": "frederick-law-ol-ky",
    "name": "Frederick Law Olmsted Academy North",
    "nces": "210299000781",
    "state": "KY",
@@ -2942,7 +2968,7 @@
    "level": "middle"
   },
   {
-   "slug": "frederick-law-olmsted-acad-s",
+   "slug": "frederick-louisv-ky",
    "name": "Frederick Law Olmsted Academy South",
    "nces": "210299001425",
    "state": "KY",
@@ -2955,7 +2981,7 @@
    "level": "middle"
   },
   {
-   "slug": "frenchburg-success-acad",
+   "slug": "frenchburg-succe-ky",
    "name": "Frenchburg Success Academy",
    "nces": "210408002496",
    "state": "KY",
@@ -2994,7 +3020,7 @@
    "level": "middle"
   },
   {
-   "slug": "future-forward-education-career-ctr",
+   "slug": "future-forward-e-ky",
    "name": "Future Forward Education & Career Center",
    "nces": "210201002518",
    "state": "KY",
@@ -3033,7 +3059,7 @@
    "level": "middle"
   },
   {
-   "slug": "garrard-co-area-technology-ctr",
+   "slug": "garrard-co-area-ky",
    "name": "Garrard County Area Technology Center",
    "nces": "210028902042",
    "state": "KY",
@@ -3085,7 +3111,7 @@
    "level": "high"
   },
   {
-   "slug": "gateway-acad-to-innovation-tech",
+   "slug": "gateway-acad-to-ky",
    "name": "Gateway Academy to Innovation & Tech.",
    "nces": "210115001938",
    "state": "KY",
@@ -3098,7 +3124,7 @@
    "level": "high"
   },
   {
-   "slug": "gateway-children-services",
+   "slug": "gateway-children-ky",
    "name": "Gateway Children's Services",
    "nces": "210425001868",
    "state": "KY",
@@ -3124,7 +3150,7 @@
    "level": "high"
   },
   {
-   "slug": "george-rogers-clark-hs",
+   "slug": "george-rogers-cl-ky",
    "name": "George Rogers Clark High School",
    "nces": "210120000237",
    "state": "KY",
@@ -3150,7 +3176,7 @@
    "level": "middle"
   },
   {
-   "slug": "georgia-chaffee-teenage-parent-program",
+   "slug": "georgia-chaffee-ky",
    "name": "Georgia Chaffee Teenage Parent Program",
    "nces": "210299001612",
    "state": "KY",
@@ -3202,7 +3228,7 @@
    "level": "high"
   },
   {
-   "slug": "grace-james-acad-excellence",
+   "slug": "grace-james-acad-ky",
    "name": "Grace M. James Academy of Excellence",
    "nces": "210299002507",
    "state": "KY",
@@ -3280,7 +3306,7 @@
    "level": "middle"
   },
   {
-   "slug": "grayson-co-alternative-education",
+   "slug": "grayson-co-alter-ky",
    "name": "Grayson Co. Alternative Education",
    "nces": "210230001852",
    "state": "KY",
@@ -3293,7 +3319,7 @@
    "level": "high"
   },
   {
-   "slug": "grayson-co-area-voc-ed-ctr",
+   "slug": "grayson-co-area-ky",
    "name": "Grayson County Area Vocational Ed Center",
    "nces": "210230002381",
    "state": "KY",
@@ -3384,7 +3410,7 @@
    "level": "middle"
   },
   {
-   "slug": "greenup-co-area-technology-ctr",
+   "slug": "greenup-co-area-ky",
    "name": "Greenup County Area Technology Center",
    "nces": "210028902170",
    "state": "KY",
@@ -3423,7 +3449,7 @@
    "level": "high"
   },
   {
-   "slug": "hancock-co-alternative-program",
+   "slug": "hancock-co-alter-ky",
    "name": "Hancock County Alternative Program",
    "nces": "210246002540",
    "state": "KY",
@@ -3462,7 +3488,7 @@
    "level": "middle"
   },
   {
-   "slug": "happy-valley-learning-ctr",
+   "slug": "happy-valley-lea-ky",
    "name": "Happy Valley Learning Center",
    "nces": "210222002101",
    "state": "KY",
@@ -3488,7 +3514,7 @@
    "level": "high"
   },
   {
-   "slug": "hardin-co-day-treatment-ctr",
+   "slug": "hardin-co-day-tr-ky",
    "name": "Hardin County Day Treatment Center",
    "nces": "210249000656",
    "state": "KY",
@@ -3527,7 +3553,7 @@
    "level": "high"
   },
   {
-   "slug": "harrison-co-area-technology-ctr",
+   "slug": "harrison-co-area-ky",
    "name": "Harrison County Area Technology Center",
    "nces": "210028902143",
    "state": "KY",
@@ -3553,7 +3579,7 @@
    "level": "high"
   },
   {
-   "slug": "harrison-co-learning-ctr",
+   "slug": "harrison-co-lear-ky",
    "name": "Harrison County Learning Center",
    "nces": "210258001995",
    "state": "KY",
@@ -3618,7 +3644,7 @@
    "level": "middle"
   },
   {
-   "slug": "heartland-youth-village",
+   "slug": "heartland-youth-ky",
    "name": "Heartland Youth Village",
    "nces": "210441002579",
    "state": "KY",
@@ -3670,7 +3696,7 @@
    "level": "high"
   },
   {
-   "slug": "henderson-co-ms-henderson-ky-0578",
+   "slug": "henderson-co-ms-af6",
    "name": "Henderson County North Middle School",
    "nces": "210271000578",
    "state": "KY",
@@ -3683,7 +3709,7 @@
    "level": "middle"
   },
   {
-   "slug": "henderson-co-ms-henderson-ky-0585",
+   "slug": "henderson-co-ms-afd",
    "name": "Henderson County South Middle School",
    "nces": "210271000585",
    "state": "KY",
@@ -3891,7 +3917,7 @@
    "level": "high"
   },
   {
-   "slug": "hopkins-co-career-technology-ctr",
+   "slug": "hopkins-co-caree-ky",
    "name": "Hopkins Co Career & Technology Center",
    "nces": "210286002425",
    "state": "KY",
@@ -3904,7 +3930,7 @@
    "level": "high"
   },
   {
-   "slug": "hopkins-co-central-hs",
+   "slug": "hopkins-co-centr-ky",
    "name": "Hopkins County Central High School",
    "nces": "210286001473",
    "state": "KY",
@@ -3917,7 +3943,7 @@
    "level": "high"
   },
   {
-   "slug": "hopkins-co-day-treatment",
+   "slug": "hopkins-co-day-t-ky",
    "name": "Hopkins County Day Treatment",
    "nces": "210286001586",
    "state": "KY",
@@ -3969,7 +3995,7 @@
    "level": "high"
   },
   {
-   "slug": "hub-innovation-leadership",
+   "slug": "hub-innovation-l-ky",
    "name": "The Hub for Innovation and Leadership",
    "nces": "210186002588",
    "state": "KY",
@@ -4021,7 +4047,7 @@
    "level": "high"
   },
   {
-   "slug": "ilead-academy-carrollton-ky-2468",
+   "slug": "ilead-academy-abo",
    "name": "ILEAD Academy",
    "nces": "210028902468",
    "state": "KY",
@@ -4034,7 +4060,7 @@
    "level": "high"
   },
   {
-   "slug": "ilead-academy-carrollton-ky-2537",
+   "slug": "ilead-academy-rvt",
    "name": "ILead Academy School",
    "nces": "210099002537",
    "state": "KY",
@@ -4060,7 +4086,7 @@
    "level": "high"
   },
   {
-   "slug": "jackson-area-technology-ctr",
+   "slug": "jackson-area-tec-ky",
    "name": "Jackson Area Technology Center",
    "nces": "210028902106",
    "state": "KY",
@@ -4086,7 +4112,7 @@
    "level": "high"
   },
   {
-   "slug": "jackson-co-learning-ctr",
+   "slug": "jackson-co-learn-ky",
    "name": "Jackson Co Schools Learning Center",
    "nces": "210294002461",
    "state": "KY",
@@ -4177,7 +4203,7 @@
    "level": "middle"
   },
   {
-   "slug": "jefferson-co-traditional-ms",
+   "slug": "jefferson-co-tra-ky",
    "name": "Jefferson County Traditional Middle",
    "nces": "210299000760",
    "state": "KY",
@@ -4203,7 +4229,7 @@
    "level": "high"
   },
   {
-   "slug": "jessamine-career-technology-ctr",
+   "slug": "jessamine-career-ky",
    "name": "Jessamine Career and Technology Center",
    "nces": "210303002028",
    "state": "KY",
@@ -4281,7 +4307,7 @@
    "level": "middle"
   },
   {
-   "slug": "johnson-traditional-ms",
+   "slug": "johnson-traditio-ky",
    "name": "Johnson Traditional Middle",
    "nces": "210299000769",
    "state": "KY",
@@ -4333,7 +4359,7 @@
    "level": "middle"
   },
   {
-   "slug": "knott-co-area-technology-ctr",
+   "slug": "knott-co-area-te-ky",
    "name": "Knott County Area Technology Center",
    "nces": "210028902174",
    "state": "KY",
@@ -4385,7 +4411,7 @@
    "level": "high"
   },
   {
-   "slug": "knox-co-career-tech-ctr",
+   "slug": "knox-co-career-t-ky",
    "name": "Knox County Career and Technical Center",
    "nces": "210315002545",
    "state": "KY",
@@ -4398,7 +4424,7 @@
    "level": "high"
   },
   {
-   "slug": "knox-co-learning-acad",
+   "slug": "knox-co-learning-ky",
    "name": "Knox County Learning Academy",
    "nces": "210315000709",
    "state": "KY",
@@ -4437,20 +4463,7 @@
    "level": "high"
   },
   {
-   "slug": "lake-cumberland-area-technology-ctr",
-   "name": "Lake Cumberland Area Technology Center",
-   "nces": "210028902069",
-   "state": "KY",
-   "city": "Russell Springs",
-   "district": "Kentucky Tech System",
-   "leaid": "2100289",
-   "zip": "42642",
-   "phone": "(270)866-6175",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "lake-cumberland-youth-development-ctr",
+   "slug": "lake-cumb-montic-ky",
    "name": "Lake Cumberland Youth Development Center",
    "nces": "210579001361",
    "state": "KY",
@@ -4460,6 +4473,19 @@
    "zip": "42633",
    "phone": "(606)348-1482",
    "enrollment": 30,
+   "level": "high"
+  },
+  {
+   "slug": "lake-cumberland-ky",
+   "name": "Lake Cumberland Area Technology Center",
+   "nces": "210028902069",
+   "state": "KY",
+   "city": "Russell Springs",
+   "district": "Kentucky Tech System",
+   "leaid": "2100289",
+   "zip": "42642",
+   "phone": "(270)866-6175",
+   "enrollment": null,
    "level": "high"
   },
   {
@@ -4528,7 +4554,7 @@
    "level": "middle"
   },
   {
-   "slug": "laurel-co-ctr-innovation",
+   "slug": "laurel-co-ctr-in-ky",
    "name": "Laurel Co Schools Center for Innovation",
    "nces": "210321002400",
    "state": "KY",
@@ -4541,7 +4567,7 @@
    "level": "high"
   },
   {
-   "slug": "laurel-co-day-treatment",
+   "slug": "laurel-co-day-tr-ky",
    "name": "Laurel County Day Treatment",
    "nces": "210321001677",
    "state": "KY",
@@ -4593,7 +4619,7 @@
    "level": "middle"
   },
   {
-   "slug": "lee-co-area-technology-ctr",
+   "slug": "lee-co-area-tech-ky",
    "name": "Lee County Area Technology Center",
    "nces": "210028902118",
    "state": "KY",
@@ -4632,7 +4658,7 @@
    "level": "middle"
   },
   {
-   "slug": "leslie-co-area-technology-ctr",
+   "slug": "leslie-co-area-t-ky",
    "name": "Leslie County Area Technology Center",
    "nces": "210028902059",
    "state": "KY",
@@ -4658,7 +4684,7 @@
    "level": "high"
   },
   {
-   "slug": "letcher-co-alternative-education-ctr",
+   "slug": "letcher-co-alter-ky",
    "name": "Letcher County Alternative Education Ctr",
    "nces": "210336002344",
    "state": "KY",
@@ -4671,7 +4697,7 @@
    "level": "high"
   },
   {
-   "slug": "letcher-co-area-technology-ctr",
+   "slug": "letcher-co-area-ky",
    "name": "Letcher County Area Technology Center",
    "nces": "210028902136",
    "state": "KY",
@@ -4684,7 +4710,7 @@
    "level": "high"
   },
   {
-   "slug": "letcher-co-central-hs",
+   "slug": "letcher-co-centr-ky",
    "name": "Letcher County Central High School",
    "nces": "210336001998",
    "state": "KY",
@@ -4697,7 +4723,7 @@
    "level": "high"
   },
   {
-   "slug": "lewis-co-career-tech-ctr",
+   "slug": "lewis-co-career-ky",
    "name": "Lewis County Career & Technical Center",
    "nces": "210339002377",
    "state": "KY",
@@ -4736,7 +4762,7 @@
    "level": "middle"
   },
   {
-   "slug": "lexington-trad-magnet",
+   "slug": "lexington-trad-m-ky",
    "name": "Lexington Trad Magnet School",
    "nces": "210186000370",
    "state": "KY",
@@ -4788,7 +4814,7 @@
    "level": "high"
   },
   {
-   "slug": "lincoln-co-area-technology-ctr",
+   "slug": "lincoln-co-area-ky",
    "name": "Lincoln County Area Technology Center",
    "nces": "210028902145",
    "state": "KY",
@@ -4827,7 +4853,7 @@
    "level": "middle"
   },
   {
-   "slug": "livingston-central-hs",
+   "slug": "livingston-centr-ky",
    "name": "Livingston Central High School",
    "nces": "210351000924",
    "state": "KY",
@@ -4866,7 +4892,7 @@
    "level": "high"
   },
   {
-   "slug": "locust-trace-agriscience-ctr",
+   "slug": "locust-trace-agr-ky",
    "name": "Locust Trace AgriScience Center",
    "nces": "210186002362",
    "state": "KY",
@@ -4879,7 +4905,7 @@
    "level": "high"
   },
   {
-   "slug": "logan-co-career-tech-ctr",
+   "slug": "logan-co-career-ky",
    "name": "Logan County Career and Technical Center",
    "nces": "210028902160",
    "state": "KY",
@@ -4996,7 +5022,7 @@
    "level": "middle"
   },
   {
-   "slug": "madison-central-hs-ky",
+   "slug": "madison-central-ky",
    "name": "Madison Central High School",
    "nces": "210372000949",
    "state": "KY",
@@ -5009,7 +5035,7 @@
    "level": "high"
   },
   {
-   "slug": "madison-co-day-treatment",
+   "slug": "madison-co-day-t-ky",
    "name": "Madison County Day Treatment",
    "nces": "210372001678",
    "state": "KY",
@@ -5048,7 +5074,7 @@
    "level": "high"
   },
   {
-   "slug": "madisonville-hopkins-hs",
+   "slug": "madisonville-hop-ky",
    "name": "Madisonville North Hopkins High School",
    "nces": "210286000602",
    "state": "KY",
@@ -5087,7 +5113,7 @@
    "level": "high"
   },
   {
-   "slug": "marion-co-area-technology-ctr",
+   "slug": "marion-co-area-t-ky",
    "name": "Marion County Area Technology Center",
    "nces": "210028902064",
    "state": "KY",
@@ -5139,7 +5165,7 @@
    "level": "high"
   },
   {
-   "slug": "marshall-co-tech-ctr",
+   "slug": "marshall-co-tech-ky",
    "name": "Marshall County Technical Center",
    "nces": "210381001509",
    "state": "KY",
@@ -5152,7 +5178,7 @@
    "level": "high"
   },
   {
-   "slug": "martha-layne-collins-hs",
+   "slug": "martha-layne-col-ky",
    "name": "Martha Layne Collins High School",
    "nces": "210532002253",
    "state": "KY",
@@ -5165,7 +5191,7 @@
    "level": "high"
   },
   {
-   "slug": "martin-co-area-technology-ctr",
+   "slug": "martin-co-area-t-ky",
    "name": "Martin County Area Technology Center",
    "nces": "210028902147",
    "state": "KY",
@@ -5204,7 +5230,7 @@
    "level": "middle"
   },
   {
-   "slug": "martin-king-acad-excellence-alt",
+   "slug": "martin-king-acad-ky",
    "name": "Martin L King Acad for Excellence Alt",
    "nces": "210186001848",
    "state": "KY",
@@ -5217,7 +5243,7 @@
    "level": "high"
   },
   {
-   "slug": "mary-jo-william-macdonald-maryhurst",
+   "slug": "mary-jo-william-ky",
    "name": "Mary Jo and William MacDonald Maryhurst",
    "nces": "210299001492",
    "state": "KY",
@@ -5243,7 +5269,7 @@
    "level": "high"
   },
   {
-   "slug": "mason-co-career-magnet",
+   "slug": "mason-co-career-ky",
    "name": "Mason County Career Magnet School",
    "nces": "210028902088",
    "state": "KY",
@@ -5295,7 +5321,7 @@
    "level": "middle"
   },
   {
-   "slug": "mayfield-graves-co-area-tech-ctr",
+   "slug": "mayfield-graves-ky",
    "name": "Mayfield/Graves County Area Tech Center",
    "nces": "210028902138",
    "state": "KY",
@@ -5334,7 +5360,7 @@
    "level": "middle"
   },
   {
-   "slug": "mayfield-youth-development-ctr",
+   "slug": "mayfield-youth-d-ky",
    "name": "Mayfield Youth Development Center",
    "nces": "210228001754",
    "state": "KY",
@@ -5399,7 +5425,7 @@
    "level": "middle"
   },
   {
-   "slug": "mcdaniel-learning-ctr",
+   "slug": "mcdaniel-learnin-ky",
    "name": "McDaniel Learning Center",
    "nces": "210321002224",
    "state": "KY",
@@ -5425,7 +5451,7 @@
    "level": "middle"
   },
   {
-   "slug": "mclean-co-alternative-ctr",
+   "slug": "mclean-co-altern-ky",
    "name": "McLean County Alternative Center",
    "nces": "210402002508",
    "state": "KY",
@@ -5477,7 +5503,7 @@
    "level": "middle"
   },
   {
-   "slug": "meade-co-college-career-ctr",
+   "slug": "meade-co-college-ky",
    "name": "Meade County College and Career Center",
    "nces": "210028902126",
    "state": "KY",
@@ -5542,7 +5568,7 @@
    "level": "high"
   },
   {
-   "slug": "mercer-co-day-treatment",
+   "slug": "mercer-co-day-tr-ky",
    "name": "Mercer County Day Treatment",
    "nces": "210411001491",
    "state": "KY",
@@ -5607,7 +5633,7 @@
    "level": "middle"
   },
   {
-   "slug": "middlesboro-alternative",
+   "slug": "middlesboro-alte-ky",
    "name": "Middlesboro Alternative School",
    "nces": "210417001680",
    "state": "KY",
@@ -5620,7 +5646,7 @@
    "level": "high"
   },
   {
-   "slug": "middlesboro-group-home",
+   "slug": "middlesboro-grou-ky",
    "name": "Middlesboro Group Home School",
    "nces": "210417002521",
    "state": "KY",
@@ -5659,7 +5685,7 @@
    "level": "middle"
   },
   {
-   "slug": "millard-area-technology-ctr",
+   "slug": "millard-area-tec-ky",
    "name": "Millard Area Technology Center",
    "nces": "210028902182",
    "state": "KY",
@@ -5685,7 +5711,7 @@
    "level": "high"
   },
   {
-   "slug": "monroe-co-area-technology-ctr",
+   "slug": "monroe-co-area-t-ky",
    "name": "Monroe County Area Technology Center",
    "nces": "210028902173",
    "state": "KY",
@@ -5724,7 +5750,7 @@
    "level": "middle"
   },
   {
-   "slug": "montgomery-co-area-technology-ctr",
+   "slug": "montgomery-co-ar-ky",
    "name": "Montgomery County Area Technology Center",
    "nces": "210028902115",
    "state": "KY",
@@ -5750,7 +5776,7 @@
    "level": "high"
   },
   {
-   "slug": "morehead-transition-acad",
+   "slug": "morehead-transit-ky",
    "name": "Morehead Transition Academy",
    "nces": "210510002592",
    "state": "KY",
@@ -5763,7 +5789,7 @@
    "level": "high"
   },
   {
-   "slug": "morehead-youth-development-ctr",
+   "slug": "morehead-youth-d-ky",
    "name": "Morehead Youth Development Center",
    "nces": "210510001258",
    "state": "KY",
@@ -5776,7 +5802,7 @@
    "level": "high"
   },
   {
-   "slug": "morgan-co-area-technology-ctr",
+   "slug": "morgan-co-area-t-ky",
    "name": "Morgan County Area Technology Center",
    "nces": "210028902043",
    "state": "KY",
@@ -5854,7 +5880,7 @@
    "level": "middle"
   },
   {
-   "slug": "muhlenberg-co-career-tech-ctr",
+   "slug": "muhlenberg-co-ca-ky",
    "name": "Muhlenberg County Career & Tech Center",
    "nces": "210008102139",
    "state": "KY",
@@ -5893,7 +5919,7 @@
    "level": "middle"
   },
   {
-   "slug": "murray-calloway-co-area-tech-ctr",
+   "slug": "murray-calloway-ky",
    "name": "Murray/Calloway County Area Tech Center",
    "nces": "210028902134",
    "state": "KY",
@@ -6127,7 +6153,7 @@
    "level": "middle"
   },
   {
-   "slug": "northern-ky-health-technology-ctr",
+   "slug": "northern-ky-heal-ky",
    "name": "Northern Ky Health Technology Center",
    "nces": "210309002166",
    "state": "KY",
@@ -6140,7 +6166,7 @@
    "level": "high"
   },
   {
-   "slug": "northern-ky-youth-dev-ctr",
+   "slug": "northern-ky-yout-ky",
    "name": "Northern Ky Youth Dev Center",
    "nces": "210309000814",
    "state": "KY",
@@ -6192,7 +6218,7 @@
    "level": "middle"
   },
   {
-   "slug": "ohio-co-alternative-learning-program",
+   "slug": "ohio-co-alternat-ky",
    "name": "Ohio County Alternative Learning Program",
    "nces": "210450002353",
    "state": "KY",
@@ -6205,7 +6231,7 @@
    "level": "high"
   },
   {
-   "slug": "ohio-co-area-technology-ctr",
+   "slug": "ohio-co-area-tec-ky",
    "name": "Ohio County Area Technology Center",
    "nces": "210028902096",
    "state": "KY",
@@ -6218,7 +6244,7 @@
    "level": "high"
   },
   {
-   "slug": "ohio-co-day-treatment",
+   "slug": "ohio-co-day-trea-ky",
    "name": "Ohio County Day Treatment",
    "nces": "210450002361",
    "state": "KY",
@@ -6257,7 +6283,7 @@
    "level": "middle"
   },
   {
-   "slug": "old-kentucky-home-ms",
+   "slug": "old-kentucky-hom-ky",
    "name": "Old Kentucky Home Middle School",
    "nces": "210441001095",
    "state": "KY",
@@ -6296,7 +6322,7 @@
    "level": "middle"
   },
   {
-   "slug": "opportunity-middle-college",
+   "slug": "opportunity-midd-ky",
    "name": "Opportunity Middle College",
    "nces": "210186002242",
    "state": "KY",
@@ -6335,7 +6361,7 @@
    "level": "high"
   },
   {
-   "slug": "owensboro-day-treatment",
+   "slug": "owensboro-day-tr-ky",
    "name": "Owensboro Day Treatment",
    "nces": "210147000312",
    "state": "KY",
@@ -6361,7 +6387,7 @@
    "level": "high"
   },
   {
-   "slug": "owensboro-innovation-acad",
+   "slug": "owensboro-innova-ky",
    "name": "Owensboro Innovation Academy",
    "nces": "210459002411",
    "state": "KY",
@@ -6374,19 +6400,6 @@
    "level": "high"
   },
   {
-   "slug": "owensboro-innovation-ms",
-   "name": "Owensboro Innovation Middle School",
-   "nces": "210459002304",
-   "state": "KY",
-   "city": "Owensboro",
-   "district": "Owensboro Independent",
-   "leaid": "2104590",
-   "zip": "42301",
-   "phone": "(270)686-1128",
-   "enrollment": 311,
-   "level": "middle"
-  },
-  {
    "slug": "owensboro-ms",
    "name": "Owensboro Middle School",
    "nces": "210459002305",
@@ -6397,6 +6410,19 @@
    "zip": "42301",
    "phone": "(270)686-1130",
    "enrollment": 790,
+   "level": "middle"
+  },
+  {
+   "slug": "owensboro-owensb-ky",
+   "name": "Owensboro Innovation Middle School",
+   "nces": "210459002304",
+   "state": "KY",
+   "city": "Owensboro",
+   "district": "Owensboro Independent",
+   "leaid": "2104590",
+   "zip": "42301",
+   "phone": "(270)686-1128",
+   "enrollment": 311,
    "level": "middle"
   },
   {
@@ -6413,7 +6439,7 @@
    "level": "high"
   },
   {
-   "slug": "paducah-area-technology-ctr",
+   "slug": "paducah-area-tec-ky",
    "name": "Paducah Area Technology Center",
    "nces": "210028902040",
    "state": "KY",
@@ -6465,7 +6491,7 @@
    "level": "high"
   },
   {
-   "slug": "panther-transition-acad",
+   "slug": "panther-transiti-ky",
    "name": "Panther Transition Academy",
    "nces": "210198001524",
    "state": "KY",
@@ -6530,7 +6556,7 @@
    "level": "high"
   },
   {
-   "slug": "paul-laurence-dunbar-hs-ky",
+   "slug": "paul-laurence-du-ky",
    "name": "Paul Laurence Dunbar High School",
    "nces": "210186001669",
    "state": "KY",
@@ -6608,7 +6634,7 @@
    "level": "high"
   },
   {
-   "slug": "phoenix-horizon-comm",
+   "slug": "phoenix-horizon-ky",
    "name": "Phoenix Horizon Community",
    "nces": "210526002432",
    "state": "KY",
@@ -6634,7 +6660,7 @@
    "level": "high"
   },
   {
-   "slug": "pike-co-day-treatment",
+   "slug": "pike-co-day-trea-ky",
    "name": "Pike County Day Treatment",
    "nces": "210480002444",
    "state": "KY",
@@ -6647,7 +6673,7 @@
    "level": "high"
   },
   {
-   "slug": "pike-co-virtual-acad",
+   "slug": "pike-co-virtual-ky",
    "name": "Pike County Virtual Academy",
    "nces": "210480002532",
    "state": "KY",
@@ -6673,7 +6699,7 @@
    "level": "high"
   },
   {
-   "slug": "pleasure-ridge-park-hs",
+   "slug": "pleasure-ridge-p-ky",
    "name": "Pleasure Ridge Park High",
    "nces": "210299000668",
    "state": "KY",
@@ -6751,7 +6777,7 @@
    "level": "high"
   },
   {
-   "slug": "pulaski-co-area-technology-ctr",
+   "slug": "pulaski-co-area-ky",
    "name": "Pulaski County Area Technology Center",
    "nces": "210028902072",
    "state": "KY",
@@ -6777,20 +6803,7 @@
    "level": "high"
   },
   {
-   "slug": "raceland-worthington-a",
-   "name": "Raceland-Worthington Schools Campus A",
-   "nces": "210498001465",
-   "state": "KY",
-   "city": "Ashland",
-   "district": "Raceland-Worthington Independent",
-   "leaid": "2104980",
-   "zip": "41101",
-   "phone": "(606)836-7141",
-   "enrollment": 5,
-   "level": "high"
-  },
-  {
-   "slug": "raceland-worthington-hs",
+   "slug": "raceland-racela-ky",
    "name": "Raceland-Worthington High School",
    "nces": "210498001240",
    "state": "KY",
@@ -6803,7 +6816,7 @@
    "level": "high"
   },
   {
-   "slug": "raceland-worthington-ms",
+   "slug": "raceland-worthi-p95",
    "name": "Raceland-Worthington Middle School",
    "nces": "210498001241",
    "state": "KY",
@@ -6814,6 +6827,19 @@
    "phone": "(606)836-7141",
    "enrollment": 391,
    "level": "middle"
+  },
+  {
+   "slug": "raceland-worthin-ky",
+   "name": "Raceland-Worthington Schools Campus A",
+   "nces": "210498001465",
+   "state": "KY",
+   "city": "Ashland",
+   "district": "Raceland-Worthington Independent",
+   "leaid": "2104980",
+   "zip": "41101",
+   "phone": "(606)836-7141",
+   "enrollment": 5,
+   "level": "high"
   },
   {
    "slug": "ramsey-middle",
@@ -6881,7 +6907,7 @@
    "level": "high"
   },
   {
-   "slug": "rev-henry-baker-sr-interm",
+   "slug": "rev-henry-baker-ky",
    "name": "Rev. Henry E. Baker Sr. Interm. School",
    "nces": "210120002389",
    "state": "KY",
@@ -6894,7 +6920,7 @@
    "level": "middle"
   },
   {
-   "slug": "ridge-hospital-alt-hs",
+   "slug": "ridge-hospital-a-ky",
    "name": "Ridge Hospital Alt. High School",
    "nces": "210186001424",
    "state": "KY",
@@ -6933,7 +6959,7 @@
    "level": "high"
   },
   {
-   "slug": "robert-arvin-education-ctr",
+   "slug": "robert-arvin-edu-ky",
    "name": "The Robert L. Arvin Education Center",
    "nces": "210453001818",
    "state": "KY",
@@ -6946,7 +6972,7 @@
    "level": "high"
   },
   {
-   "slug": "robert-campbell-jr-hs",
+   "slug": "robert-campbell-ky",
    "name": "Robert D. Campbell Jr. High",
    "nces": "210120002402",
    "state": "KY",
@@ -6959,7 +6985,7 @@
    "level": "middle"
   },
   {
-   "slug": "rockcastle-acad-academic-achievement",
+   "slug": "rockcastle-acad-ky",
    "name": "Rockcastle Academy for Academic Achievement",
    "nces": "210507001906",
    "state": "KY",
@@ -6972,7 +6998,7 @@
    "level": "high"
   },
   {
-   "slug": "rockcastle-co-area-technology-ctr",
+   "slug": "rockcastle-co-ar-ky",
    "name": "Rockcastle County Area Technology Center",
    "nces": "210028902163",
    "state": "KY",
@@ -7011,7 +7037,7 @@
    "level": "middle"
   },
   {
-   "slug": "rowan-acad-bluegrass-discovery",
+   "slug": "rowan-acad-blueg-ky",
    "name": "Rowan Academy - Bluegrass Discovery",
    "nces": "210510002342",
    "state": "KY",
@@ -7063,7 +7089,7 @@
    "level": "middle"
   },
   {
-   "slug": "russell-area-technology-ctr",
+   "slug": "russell-area-tec-ky",
    "name": "Russell Area Technology Center",
    "nces": "210028902177",
    "state": "KY",
@@ -7115,7 +7141,7 @@
    "level": "high"
   },
   {
-   "slug": "russell-ind-alternative",
+   "slug": "russell-ind-alte-ky",
    "name": "Russell Independent Alternative School",
    "nces": "210513002514",
    "state": "KY",
@@ -7258,7 +7284,7 @@
    "level": "high"
   },
   {
-   "slug": "second-chance-acad-ky",
+   "slug": "second-chance-ac-ky",
    "name": "Second Chance Academy",
    "nces": "210033002335",
    "state": "KY",
@@ -7284,7 +7310,7 @@
    "level": "high"
   },
   {
-   "slug": "shelby-co-area-technology-ctr",
+   "slug": "shelby-co-area-t-ky",
    "name": "Shelby County Area Technology Center",
    "nces": "210028902152",
    "state": "KY",
@@ -7492,7 +7518,7 @@
    "level": "high"
   },
   {
-   "slug": "southern-kentucky-early-cca",
+   "slug": "southern-kentuck-ky",
    "name": "Southern Kentucky Early CCA",
    "nces": "210028902102",
    "state": "KY",
@@ -7505,7 +7531,7 @@
    "level": "high"
   },
   {
-   "slug": "southern-ms-lexington-ky",
+   "slug": "southern-lexing-ky",
    "name": "Southern Middle School",
    "nces": "210186000394",
    "state": "KY",
@@ -7518,7 +7544,7 @@
    "level": "middle"
   },
   {
-   "slug": "southern-ms-somerset-ky",
+   "slug": "southern-somers-ky",
    "name": "Southern Middle School",
    "nces": "210495001572",
    "state": "KY",
@@ -7648,7 +7674,7 @@
    "level": "middle"
   },
   {
-   "slug": "success-academy-glasgow-ky",
+   "slug": "success-a-glasgo-ky",
    "name": "Success Academy",
    "nces": "210222002215",
    "state": "KY",
@@ -7661,7 +7687,7 @@
    "level": "high"
   },
   {
-   "slug": "success-academy-lexington-ky",
+   "slug": "success-a-lexing-ky",
    "name": "Success Academy",
    "nces": "210186002463",
    "state": "KY",
@@ -7674,7 +7700,7 @@
    "level": "high"
   },
   {
-   "slug": "success-academy-pine-ridge-ky",
+   "slug": "success-a-pine-r-ky",
    "name": "Success Academy",
    "nces": "210597002369",
    "state": "KY",
@@ -7752,32 +7778,6 @@
    "level": "middle"
   },
   {
-   "slug": "the-academy-frankfort-ky",
-   "name": "The Academy",
-   "nces": "210201001917",
-   "state": "KY",
-   "city": "Frankfort",
-   "district": "Franklin County",
-   "leaid": "2102010",
-   "zip": "40601",
-   "phone": "(502)695-6720",
-   "enrollment": 38,
-   "level": "high"
-  },
-  {
-   "slug": "the-academy-russellville-ky",
-   "name": "The Academy",
-   "nces": "210354002396",
-   "state": "KY",
-   "city": "Russellville",
-   "district": "Logan County",
-   "leaid": "2103540",
-   "zip": "42276",
-   "phone": "(270)726-8454",
-   "enrollment": 69,
-   "level": "high"
-  },
-  {
    "slug": "the-brook-kmi",
    "name": "The Brook-KMI",
    "nces": "210299001474",
@@ -7817,7 +7817,7 @@
    "level": "high"
   },
   {
-   "slug": "thomas-jefferson-ms-ky",
+   "slug": "thomas-jefferson-ky",
    "name": "Thomas Jefferson Middle",
    "nces": "210299000682",
    "state": "KY",
@@ -7869,7 +7869,7 @@
    "level": "high"
   },
   {
-   "slug": "todd-co-day-treatment",
+   "slug": "todd-co-day-trea-ky",
    "name": "Todd County Day Treatment",
    "nces": "210555002581",
    "state": "KY",
@@ -7882,7 +7882,7 @@
    "level": "high"
   },
   {
-   "slug": "todd-co-virtual-acad",
+   "slug": "todd-co-virtual-ky",
    "name": "Todd County Virtual Academy",
    "nces": "210555002580",
    "state": "KY",
@@ -7921,7 +7921,7 @@
    "level": "high"
   },
   {
-   "slug": "trigg-co-career-tech-ctr",
+   "slug": "trigg-co-career-ky",
    "name": "Trigg County Career and Technical Center",
    "nces": "210558002594",
    "state": "KY",
@@ -8012,7 +8012,7 @@
    "level": "high"
   },
   {
-   "slug": "union-co-area-voc-ed-ctr",
+   "slug": "union-co-area-vo-ky",
    "name": "Union County Area Vocational Ed Center",
    "nces": "210564002175",
    "state": "KY",
@@ -8025,7 +8025,7 @@
    "level": "high"
   },
   {
-   "slug": "union-co-learning-acad",
+   "slug": "union-co-learnin-ky",
    "name": "Union County Learning Academy",
    "nces": "210564001872",
    "state": "KY",
@@ -8194,7 +8194,7 @@
    "level": "middle"
   },
   {
-   "slug": "warren-central-hs-ky",
+   "slug": "warren-central-h-ky",
    "name": "Warren Central High School",
    "nces": "210573001353",
    "state": "KY",
@@ -8207,7 +8207,7 @@
    "level": "high"
   },
   {
-   "slug": "warren-co-area-technology-ctr",
+   "slug": "warren-co-area-t-ky",
    "name": "Warren Co. Area Technology Center",
    "nces": "210028902141",
    "state": "KY",
@@ -8220,7 +8220,7 @@
    "level": "high"
   },
   {
-   "slug": "warren-co-day-treatment",
+   "slug": "warren-co-day-tr-ky",
    "name": "Warren County Day Treatment",
    "nces": "210573001540",
    "state": "KY",
@@ -8259,7 +8259,7 @@
    "level": "middle"
   },
   {
-   "slug": "warren-reg-juvenile-detention-ctr",
+   "slug": "warren-reg-juven-ky",
    "name": "Warren Regional Juvenile Detention Ctr",
    "nces": "210057001911",
    "state": "KY",
@@ -8298,7 +8298,7 @@
    "level": "middle"
   },
   {
-   "slug": "wayne-co-area-technology-ctr",
+   "slug": "wayne-co-area-te-ky",
    "name": "Wayne County Area Technology Center",
    "nces": "210028902156",
    "state": "KY",
@@ -8311,7 +8311,7 @@
    "level": "high"
   },
   {
-   "slug": "wayne-co-learning-acad",
+   "slug": "wayne-co-learnin-ky",
    "name": "Wayne County Learning Academy",
    "nces": "210579002403",
    "state": "KY",
@@ -8363,7 +8363,7 @@
    "level": "high"
   },
   {
-   "slug": "webster-co-area-technology-ctr",
+   "slug": "webster-co-area-ky",
    "name": "Webster County Area Technology Center",
    "nces": "210028902095",
    "state": "KY",
@@ -8493,7 +8493,7 @@
    "level": "middle"
   },
   {
-   "slug": "whitley-co-alternative",
+   "slug": "whitley-co-alter-ky",
    "name": "Whitley County Alternative School",
    "nces": "210588001262",
    "state": "KY",
@@ -8636,7 +8636,7 @@
    "level": "middle"
   },
   {
-   "slug": "woodford-virtual-learning-acad",
+   "slug": "woodford-virtual-ky",
    "name": "Woodford Virtual Learning Academy",
    "nces": "210600002595",
    "state": "KY",
@@ -8662,7 +8662,7 @@
    "level": "middle"
   },
   {
-   "slug": "woodsbend-youth-development-ctr",
+   "slug": "woodsbend-youth-ky",
    "name": "Woodsbend Youth Development Center",
    "nces": "210429001070",
    "state": "KY",

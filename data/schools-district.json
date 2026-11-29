@@ -24,7 +24,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "acad-advanced-academics": {
+  "acad-advanced-ac-fl": {
    "name": "Academy for Advanced Academics",
    "nces": "120039010743",
    "state": "FL",
@@ -45,7 +45,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "acad-information-technology-eng": {
+  "acad-information-ct": {
    "name": "The Academy of Information Technology & Engineering",
    "nces": "090432001468",
    "state": "CT",
@@ -66,13 +66,13 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "academic-solutions-acad-a": {
-   "name": "Academic Solutions Academy A",
-   "nces": "120018008534",
+  "academic-s-coral-fl": {
+   "name": "Academic Solutions High School",
+   "nces": "120018008260",
    "state": "FL",
    "city": "Coral Springs",
    "district": "Broward",
-   "enrollment": 204,
+   "enrollment": 224,
    "level": "high",
    "domain": "browardschools.com",
    "url": "https://www.browardschools.com/",
@@ -87,13 +87,13 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "academic-solutions-hs": {
-   "name": "Academic Solutions High School",
-   "nces": "120018008260",
+  "academic-solutio-fl": {
+   "name": "Academic Solutions Academy A",
+   "nces": "120018008534",
    "state": "FL",
    "city": "Coral Springs",
    "district": "Broward",
-   "enrollment": 224,
+   "enrollment": 204,
    "level": "high",
    "domain": "browardschools.com",
    "url": "https://www.browardschools.com/",
@@ -150,7 +150,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "academir-middle-math-sci": {
+  "academir-middle-fl": {
    "name": "Academir Middle School of Math and Science",
    "nces": "120039010717",
    "state": "FL",
@@ -192,13 +192,13 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "acceleration-academies-central-miami": {
-   "name": "Acceleration Academies-Central Miami",
-   "nces": "120039008814",
+  "accelerat-chicag-fl": {
+   "name": "Acceleration Academies Llc Homestead",
+   "nces": "120039008738",
    "state": "FL",
-   "city": "Miami",
+   "city": "Chicago",
    "district": "Miami-Dade",
-   "enrollment": 375,
+   "enrollment": 170,
    "level": "high",
    "domain": "dadeschools.net",
    "url": "https://www.dadeschools.net/",
@@ -213,7 +213,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "acceleration-academies-llc": {
+  "accelerat-homest-fl": {
    "name": "Acceleration Academies Llc",
    "nces": "120039008647",
    "state": "FL",
@@ -234,13 +234,13 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "acceleration-academies-llc-homestead": {
-   "name": "Acceleration Academies Llc Homestead",
-   "nces": "120039008738",
+  "accelerati-miami-fl": {
+   "name": "Acceleration Academies-Central Miami",
+   "nces": "120039008814",
    "state": "FL",
-   "city": "Chicago",
+   "city": "Miami",
    "district": "Miami-Dade",
-   "enrollment": 170,
+   "enrollment": 375,
    "level": "high",
    "domain": "dadeschools.net",
    "url": "https://www.dadeschools.net/",
@@ -318,7 +318,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "alexander-dreyfoos-jr-arts": {
+  "alexander-dreyfo-fl": {
    "name": "Alexander W Dreyfoos Junior School of the Arts",
    "nces": "120150002783",
    "state": "FL",
@@ -360,7 +360,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "alonzo-tracy-mourning-shs": {
+  "alonzo-tracy-mou-fl": {
    "name": "Alonzo & Tracy Mourning Senior High School",
    "nces": "120039007635",
    "state": "FL",
@@ -402,7 +402,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "amity-middle-bethany": {
+  "amity-middle-bet-ct": {
    "name": "Amity Middle School: Bethany",
    "nces": "090366001114",
    "state": "CT",
@@ -633,7 +633,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "archimedean-middle-conservatory": {
+  "archimedean-midd-fl": {
    "name": "Archimedean Middle Conservatory",
    "nces": "120039005485",
    "state": "FL",
@@ -654,7 +654,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "archimedean-upper-conservatory": {
+  "archimedean-uppe-fl": {
    "name": "Archimedean Upper Conservatory",
    "nces": "120039007456",
    "state": "FL",
@@ -675,7 +675,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "arthur-polly-mays-conservatory-arts": {
+  "arthur-polly-may-fl": {
    "name": "Arthur and Polly Mays Conservatory of the Arts",
    "nces": "120039007972",
    "state": "FL",
@@ -738,7 +738,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "atlantic-hs-delray-beach-fl": {
+  "atlantic-delray-fl": {
    "name": "Atlantic High School",
    "nces": "120150001527",
    "state": "FL",
@@ -759,7 +759,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "atlantic-tech-college": {
+  "atlantic-tech-co-fl": {
    "name": "Atlantic Technical College",
    "nces": "120018000270",
    "state": "FL",
@@ -822,7 +822,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "avant-garde-acad-broward": {
+  "avant-garde-acad-fl": {
    "name": "Avant Garde Academy of Broward",
    "nces": "120018008361",
    "state": "FL",
@@ -1032,7 +1032,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "bennie-dover-jackson-ms": {
+  "bennie-dover-jac-ct": {
    "name": "Bennie Dover Jackson Middle School",
    "nces": "090282000596",
    "state": "CT",
@@ -1137,7 +1137,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "biotech-richmond-heights-9-12-hs": {
+  "biotech-richmond-fl": {
    "name": "Biotech@Richmond Heights 9-12 High School",
    "nces": "120039008336",
    "state": "FL",
@@ -1242,7 +1242,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "booker-washington-shs": {
+  "booker-washingto-fl": {
    "name": "Booker T. Washington Senior High",
    "nces": "120039003562",
    "state": "FL",
@@ -1284,7 +1284,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "boynton-beach-comm-hs": {
+  "boynton-beach-co-fl": {
    "name": "Boynton Beach Community High",
    "nces": "120150003755",
    "state": "FL",
@@ -1326,7 +1326,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "bridgeprep-acad-village-green-mhs": {
+  "bridgeprep-miami-fl": {
    "name": "Bridgeprep Academy of Village Green Middle High School",
    "nces": "120039010630",
    "state": "FL",
@@ -1389,7 +1389,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "bristol-arts-innovation-magnet": {
+  "bristol-arts-inn-ct": {
    "name": "Bristol Arts and Innovation Magnet School",
    "nces": "090051001945",
    "state": "CT",
@@ -1536,7 +1536,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "broward-co-acceleration-academies": {
+  "broward-co-accel-fl": {
    "name": "Broward County Acceleration Academies",
    "nces": "120018010845",
    "state": "FL",
@@ -1557,7 +1557,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "broward-detention-ctr": {
+  "broward-detentio-fl": {
    "name": "Broward Detention Center",
    "nces": "120018003320",
    "state": "FL",
@@ -1578,7 +1578,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "broward-virtual-franchise": {
+  "broward-virtual-fl": {
    "name": "Broward Virtual Franchise",
    "nces": "120018004058",
    "state": "FL",
@@ -1725,7 +1725,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "career-acad-palm-beaches": {
+  "career-acad-palm-fl": {
    "name": "Career Academy of the Palm Beaches",
    "nces": "120150005683",
    "state": "FL",
@@ -1809,7 +1809,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "carver-ms-delray-beach-fl": {
+  "carver-ms-delray-fl": {
    "name": "Carver Middle School",
    "nces": "120150002932",
    "state": "FL",
@@ -1851,7 +1851,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "central-florida-leadership-acad-ch": {
+  "central-florida-fl": {
    "name": "Central Florida Leadership Academy Charter",
    "nces": "120144007869",
    "state": "FL",
@@ -1914,7 +1914,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "ch-high-americas-florida-city": {
+  "ch-high-americas-fl": {
    "name": "Charter High School of the Americas (Florida City Campus)",
    "nces": "120039008703",
    "state": "FL",
@@ -1977,7 +1977,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "championship-acad-distinction-ms": {
+  "championship-aca-fl": {
    "name": "Championship Academy of Distinction Middle School",
    "nces": "120018008513",
    "state": "FL",
@@ -2103,7 +2103,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "christa-mcauliffe-ms-fl": {
+  "christa-mcauliff-fl": {
    "name": "Christa Mcauliffe Middle School",
    "nces": "120150002523",
    "state": "FL",
@@ -2124,7 +2124,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "city-hialeah-educational-acad": {
+  "city-hialeah-edu-fl": {
    "name": "City of Hialeah Educational Academy",
    "nces": "120039007454",
    "state": "FL",
@@ -2166,14 +2166,14 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "city-pembroke-pines-ch-hs": {
-   "name": "City/Pembroke Pines Charter High School",
-   "nces": "120018004318",
+  "city-pemb-pembro-fl": {
+   "name": "City/Pembroke Pines Charter Middle School",
+   "nces": "120018003544",
    "state": "FL",
    "city": "Pembroke Pines",
    "district": "Broward",
-   "enrollment": 2168,
-   "level": "high",
+   "enrollment": 1353,
+   "level": "middle",
    "domain": "browardschools.com",
    "url": "https://www.browardschools.com/",
    "colors": {
@@ -2187,14 +2187,14 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "city-pembroke-pines-ch-ms": {
-   "name": "City/Pembroke Pines Charter Middle School",
-   "nces": "120018003544",
+  "city-pembroke-pi-fl": {
+   "name": "City/Pembroke Pines Charter High School",
+   "nces": "120018004318",
    "state": "FL",
    "city": "Pembroke Pines",
    "district": "Broward",
-   "enrollment": 1353,
-   "level": "middle",
+   "enrollment": 2168,
+   "level": "high",
    "domain": "browardschools.com",
    "url": "https://www.browardschools.com/",
    "colors": {
@@ -2313,7 +2313,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "college-acad-at-broward-college": {
+  "college-acad-at-fl": {
    "name": "College Academy at Broward College",
    "nces": "120018003684",
    "state": "FL",
@@ -2670,7 +2670,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "cornerstone-ch-acad-hs": {
+  "cornerstone-ch-a-fl": {
    "name": "Cornerstone Charter Academy High",
    "nces": "120144007822",
    "state": "FL",
@@ -2775,7 +2775,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "crooms-acad-information-technology": {
+  "crooms-acad-info-fl": {
    "name": "Crooms Academy of Information Technology",
    "nces": "120171002533",
    "state": "FL",
@@ -2859,7 +2859,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "crystal-lake-ms-pompano-beach-fl": {
+  "crystal-l-pompan-fl": {
    "name": "Crystal Lake Middle School",
    "nces": "120018000261",
    "state": "FL",
@@ -2901,7 +2901,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "ctr-intl-education-cambridge-associate-sc": {
+  "ctr-intl-educati-fl": {
    "name": "Center for International Education A Cambridge Associate Sc",
    "nces": "120039008388",
    "state": "FL",
@@ -2985,7 +2985,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "cypress-creek-hs-orlando-fl": {
+  "cypress-c-orland-fl": {
    "name": "Cypress Creek High",
    "nces": "120144000865",
    "state": "FL",
@@ -3006,7 +3006,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "d-dorsey-tech-college": {
+  "d-dorsey-tech-co-fl": {
    "name": "D.A. Dorsey Technical College",
    "nces": "120039002141",
    "state": "FL",
@@ -3111,7 +3111,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "dave-thomas-education-ctr-w": {
+  "dave-thomas-educ-fl": {
    "name": "Dave Thomas Education Center West",
    "nces": "120018003543",
    "state": "FL",
@@ -3216,7 +3216,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "design-architecture-shs": {
+  "design-architect-fl": {
    "name": "Design & Architecture Senior High",
    "nces": "120039002736",
    "state": "FL",
@@ -3279,7 +3279,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "doctors-ch-miami-shores": {
+  "doctors-ch-miami-fl": {
    "name": "Doctors Charter School of Miami Shores",
    "nces": "120039003164",
    "state": "FL",
@@ -3342,7 +3342,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "don-estridge-high-tech-ms": {
+  "don-estridge-hig-fl": {
    "name": "Don Estridge High Tech Middle School",
    "nces": "120150004015",
    "state": "FL",
@@ -3363,7 +3363,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "don-soffer-aventura-ch-hs": {
+  "don-soffer-avent-fl": {
    "name": "Don Soffer Aventura Charter High School",
    "nces": "120039008751",
    "state": "FL",
@@ -3426,7 +3426,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "doral-acad-technology": {
+  "doral-acad-techn-fl": {
    "name": "Doral Academy of Technology",
    "nces": "120039007892",
    "state": "FL",
@@ -3468,7 +3468,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "doral-performing-arts-entertainment-acad": {
+  "doral-performing-fl": {
    "name": "Doral Performing Arts & Entertainment Academy",
    "nces": "120039005493",
    "state": "FL",
@@ -3489,7 +3489,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "dorothy-wallace-cope-ctr": {
+  "dorothy-wallace-fl": {
    "name": "Dorothy M. Wallace Cope Center",
    "nces": "120039010618",
    "state": "FL",
@@ -3510,7 +3510,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "downtown-doral-ch-upper": {
+  "downtown-doral-c-fl": {
    "name": "Downtown Doral Charter Upper School",
    "nces": "120039008658",
    "state": "FL",
@@ -3552,7 +3552,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "dr-joaquin-garcia-hs": {
+  "dr-joaquin-garci-fl": {
    "name": "Dr. Joaquin Garcia High School",
    "nces": "120150010693",
    "state": "FL",
@@ -3573,7 +3573,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "dr-marvin-dunn-acad-comm-education": {
+  "dr-marvin-dunn-a-fl": {
    "name": "Dr. Marvin Dunn Academy for Community Education.",
    "nces": "120039002812",
    "state": "FL",
@@ -3678,7 +3678,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "eagles-nest-middle-ch": {
+  "eagles-nest-midd-fl": {
    "name": "Eagles Nest Middle Charter School",
    "nces": "120018005454",
    "state": "FL",
@@ -3993,13 +3993,13 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "educational-services-program-e": {
-   "name": "Educational Services Program-East",
-   "nces": "120150008018",
+  "educationa-belle-fl": {
+   "name": "Educational Services Program-West",
+   "nces": "120150008020",
    "state": "FL",
-   "city": "West Palm Beach",
+   "city": "Belle Glade",
    "district": "Palm Beach",
-   "enrollment": null,
+   "enrollment": 5,
    "level": "high",
    "domain": "palmbeachschools.org",
    "url": "https://www.palmbeachschools.org/",
@@ -4014,13 +4014,13 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "educational-services-program-w": {
-   "name": "Educational Services Program-West",
-   "nces": "120150008020",
+  "educational-serv-fl": {
+   "name": "Educational Services Program-East",
+   "nces": "120150008018",
    "state": "FL",
-   "city": "Belle Glade",
+   "city": "West Palm Beach",
    "district": "Palm Beach",
-   "enrollment": 5,
+   "enrollment": null,
    "level": "high",
    "domain": "palmbeachschools.org",
    "url": "https://www.palmbeachschools.org/",
@@ -4161,7 +4161,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "ese-other-teaching-services": {
+  "ese-other-teachi-fl": {
    "name": "Ese Other Teaching Services",
    "nces": "120150002878",
    "state": "FL",
@@ -4224,6 +4224,48 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
+  "everglade-homest-fl": {
+   "name": "Everglades Preparatory Academy",
+   "nces": "120039008161",
+   "state": "FL",
+   "city": "Homestead",
+   "district": "Miami-Dade",
+   "enrollment": 374,
+   "level": "middle",
+   "domain": "dadeschools.net",
+   "url": "https://www.dadeschools.net/",
+   "colors": {
+    "primary": "#189df7",
+    "secondary": "#73c3f9"
+   },
+   "logo": "https://media.brand.dev/490d2464-7789-421a-ab86-d51d9528c28d.png",
+   "logoAny": "https://media.brand.dev/490d2464-7789-421a-ab86-d51d9528c28d.png",
+   "showColors": true,
+   "showLogo": true,
+   "tier": 0.5,
+   "source": "district-enrichment"
+  },
+  "everglade-pahoke-fl": {
+   "name": "Everglades Preparatory Academy",
+   "nces": "120150003909",
+   "state": "FL",
+   "city": "Pahokee",
+   "district": "Palm Beach",
+   "enrollment": 116,
+   "level": "high",
+   "domain": "palmbeachschools.org",
+   "url": "https://www.palmbeachschools.org/",
+   "colors": {
+    "primary": "#1c2d5d",
+    "secondary": "#aa0d34"
+   },
+   "logo": "https://media.brand.dev/29a59f33-7efc-455e-978d-af339859855b.png",
+   "logoAny": "https://media.brand.dev/29a59f33-7efc-455e-978d-af339859855b.png",
+   "showColors": true,
+   "showLogo": true,
+   "tier": 0.5,
+   "source": "district-enrichment"
+  },
   "everglades-hs": {
    "name": "Everglades High School",
    "nces": "120018004052",
@@ -4245,28 +4287,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "everglades-prep-acad-homestead-fl": {
-   "name": "Everglades Preparatory Academy",
-   "nces": "120039008161",
-   "state": "FL",
-   "city": "Homestead",
-   "district": "Miami-Dade",
-   "enrollment": 374,
-   "level": "middle",
-   "domain": "dadeschools.net",
-   "url": "https://www.dadeschools.net/",
-   "colors": {
-    "primary": "#189df7",
-    "secondary": "#73c3f9"
-   },
-   "logo": "https://media.brand.dev/490d2464-7789-421a-ab86-d51d9528c28d.png",
-   "logoAny": "https://media.brand.dev/490d2464-7789-421a-ab86-d51d9528c28d.png",
-   "showColors": true,
-   "showLogo": true,
-   "tier": 0.5,
-   "source": "district-enrichment"
-  },
-  "everglades-prep-acad-hs": {
+  "everglades-prep-fl": {
    "name": "Everglades Preparatory Academy High School",
    "nces": "120039008138",
    "state": "FL",
@@ -4282,27 +4303,6 @@
    },
    "logo": "https://media.brand.dev/490d2464-7789-421a-ab86-d51d9528c28d.png",
    "logoAny": "https://media.brand.dev/490d2464-7789-421a-ab86-d51d9528c28d.png",
-   "showColors": true,
-   "showLogo": true,
-   "tier": 0.5,
-   "source": "district-enrichment"
-  },
-  "everglades-prep-acad-pahokee-fl": {
-   "name": "Everglades Preparatory Academy",
-   "nces": "120150003909",
-   "state": "FL",
-   "city": "Pahokee",
-   "district": "Palm Beach",
-   "enrollment": 116,
-   "level": "high",
-   "domain": "palmbeachschools.org",
-   "url": "https://www.palmbeachschools.org/",
-   "colors": {
-    "primary": "#1c2d5d",
-    "secondary": "#aa0d34"
-   },
-   "logo": "https://media.brand.dev/29a59f33-7efc-455e-978d-af339859855b.png",
-   "logoAny": "https://media.brand.dev/29a59f33-7efc-455e-978d-af339859855b.png",
    "showColors": true,
    "showLogo": true,
    "tier": 0.5,
@@ -4392,7 +4392,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "florida-futures-acad": {
+  "florida-futures-fl": {
    "name": "Florida Futures Academy",
    "nces": "120150008496",
    "state": "FL",
@@ -4518,7 +4518,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "franklin-acad-pembroke-pines-hs": {
+  "franklin-acad-pe-fl": {
    "name": "Franklin Academy Pembroke Pines High School",
    "nces": "120018008456",
    "state": "FL",
@@ -4602,7 +4602,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "g-holmes-braddock-shs": {
+  "g-holmes-braddoc-fl": {
    "name": "G. Holmes Braddock Senior High",
    "nces": "120039002735",
    "state": "FL",
@@ -4644,7 +4644,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "george-baker-aviation-tech-college": {
+  "george-baker-avi-fl": {
    "name": "George T. Baker Aviation Technical College",
    "nces": "120039007221",
    "state": "FL",
@@ -4665,7 +4665,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "george-washington-carver-ms-fl": {
+  "george-washingto-fl": {
    "name": "George Washington Carver Middle School",
    "nces": "120039000546",
    "state": "FL",
@@ -4686,7 +4686,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "georgia-jones-ayers-ms": {
+  "georgia-jones-ay-fl": {
    "name": "Georgia Jones Ayers Middle School",
    "nces": "120039000541",
    "state": "FL",
@@ -4770,7 +4770,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "glades-construction-acad-at-tech": {
+  "glades-construct-fl": {
    "name": "Glades Construction Academy at West Tech",
    "nces": "120150008378",
    "state": "FL",
@@ -4812,7 +4812,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "glades-ms-miramar-fl": {
+  "glades-ms-mirama-fl": {
    "name": "Glades Middle School",
    "nces": "120018004038",
    "state": "FL",
@@ -4896,7 +4896,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "graduation-alliance13": {
+  "graduation-allia-fl": {
    "name": "Graduation Alliance13",
    "nces": "120039007986",
    "state": "FL",
@@ -5022,7 +5022,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "griswold-soule-street-acad": {
+  "griswold-soule-s-ct": {
    "name": "Griswold Soule Street Academy",
    "nces": "090174001721",
    "state": "CT",
@@ -5064,14 +5064,14 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "haddam-killingworth-hs": {
-   "name": "Haddam-Killingworth High School",
-   "nces": "090353900759",
+  "haddam-ki-killin-ct": {
+   "name": "Haddam-Killingworth Middle School",
+   "nces": "090353901201",
    "state": "CT",
-   "city": "Higganum",
+   "city": "Killingworth",
    "district": "Regional School District 17",
-   "enrollment": 466,
-   "level": "high",
+   "enrollment": 423,
+   "level": "middle",
    "domain": "rsd.smartsiteshost.com",
    "url": "https://rsd.smartsiteshost.com/",
    "colors": {
@@ -5085,14 +5085,14 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "haddam-killingworth-ms": {
-   "name": "Haddam-Killingworth Middle School",
-   "nces": "090353901201",
+  "haddam-killingwo-ct": {
+   "name": "Haddam-Killingworth High School",
+   "nces": "090353900759",
    "state": "CT",
-   "city": "Killingworth",
+   "city": "Higganum",
    "district": "Regional School District 17",
-   "enrollment": 423,
-   "level": "middle",
+   "enrollment": 466,
+   "level": "high",
    "domain": "rsd.smartsiteshost.com",
    "url": "https://rsd.smartsiteshost.com/",
    "colors": {
@@ -5421,7 +5421,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "hialeah-miami-lakes-shs": {
+  "hialeah-miami-la-fl": {
    "name": "Hialeah-Miami Lakes Senior High",
    "nces": "120039000592",
    "state": "FL",
@@ -5568,7 +5568,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "hollywood-acad-arts-sci-ms": {
+  "hollywood-acad-a-fl": {
    "name": "Hollywood Academy of Arts and Science Middle School",
    "nces": "120018005456",
    "state": "FL",
@@ -5883,7 +5883,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "indian-trails-ms-winter-springs-fl": {
+  "indian-tr-winter-fl": {
    "name": "Indian Trails Middle School",
    "nces": "120171001179",
    "state": "FL",
@@ -5967,7 +5967,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "innovations-middle-ch": {
+  "innovations-midd-fl": {
    "name": "Innovations Middle Charter",
    "nces": "120144007785",
    "state": "FL",
@@ -5988,7 +5988,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "interdistrict-arts-communication": {
+  "interdistrict-ar-ct": {
    "name": "Interdistrict School for Arts and Communication",
    "nces": "090001100797",
    "state": "CT",
@@ -6051,14 +6051,14 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "intl-studies-acad-hs": {
-   "name": "International Studies Academy High School",
-   "nces": "120018008962",
+  "intl-studi-miami-fl": {
+   "name": "International Studies Academy Middle School",
+   "nces": "120018008963",
    "state": "FL",
    "city": "Miami",
    "district": "Broward",
-   "enrollment": 234,
-   "level": "high",
+   "enrollment": 288,
+   "level": "middle",
    "domain": "browardschools.com",
    "url": "https://www.browardschools.com/",
    "colors": {
@@ -6072,14 +6072,14 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "intl-studies-acad-ms": {
-   "name": "International Studies Academy Middle School",
-   "nces": "120018008963",
+  "intl-studies-aca-fl": {
+   "name": "International Studies Academy High School",
+   "nces": "120018008962",
    "state": "FL",
    "city": "Miami",
    "district": "Broward",
-   "enrollment": 288,
-   "level": "middle",
+   "enrollment": 234,
+   "level": "high",
    "domain": "browardschools.com",
    "url": "https://www.browardschools.com/",
    "colors": {
@@ -6135,7 +6135,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "intl-studies-prep-acad": {
+  "intl-studies-pre-fl": {
    "name": "International Studies Preparatory Academy",
    "nces": "120039007811",
    "state": "FL",
@@ -6156,7 +6156,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "intl-studies-virtual-acad": {
+  "intl-studies-vir-fl": {
    "name": "International Studies Virtual Academy",
    "nces": "120039008379",
    "state": "FL",
@@ -6219,7 +6219,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "itech-thomas-edison-educational-ctr": {
+  "itech-thomas-edi-fl": {
    "name": "Itech@Thomas A Edison Educational Center",
    "nces": "120039008412",
    "state": "FL",
@@ -6240,7 +6240,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "j-bermudez-doral-shs": {
+  "j-bermudez-doral-fl": {
    "name": "J.C. Bermudez Doral Senior High",
    "nces": "120039008921",
    "state": "FL",
@@ -6429,28 +6429,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "john-kennedy-hs-ct": {
-   "name": "John F. Kennedy High School",
-   "nces": "090483000979",
-   "state": "CT",
-   "city": "Waterbury",
-   "district": "Waterbury School District",
-   "enrollment": 1391,
-   "level": "high",
-   "domain": "waterbury.k12.ct.us",
-   "url": "https://www.waterbury.k12.ct.us/",
-   "colors": {
-    "primary": "#a51c45",
-    "secondary": "#2b4e7e"
-   },
-   "logo": null,
-   "logoAny": "https://media.brand.dev/48e49e02-4280-4cff-81bf-952c080b50ec.svg",
-   "showColors": true,
-   "showLogo": true,
-   "tier": 0.5,
-   "source": "district-enrichment"
-  },
-  "john-kennedy-ms-enfield-ct": {
+  "john-kenn-enfiel-ct": {
    "name": "John F. Kennedy Middle School",
    "nces": "090147000249",
    "state": "CT",
@@ -6471,7 +6450,28 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "john-kennedy-ms-north-miami-beach-fl": {
+  "john-kenn-rivier-fl": {
+   "name": "John F. Kennedy Middle School",
+   "nces": "120150001486",
+   "state": "FL",
+   "city": "Riviera Beach",
+   "district": "Palm Beach",
+   "enrollment": 821,
+   "level": "middle",
+   "domain": "palmbeachschools.org",
+   "url": "https://www.palmbeachschools.org/",
+   "colors": {
+    "primary": "#1c2d5d",
+    "secondary": "#aa0d34"
+   },
+   "logo": "https://media.brand.dev/29a59f33-7efc-455e-978d-af339859855b.png",
+   "logoAny": "https://media.brand.dev/29a59f33-7efc-455e-978d-af339859855b.png",
+   "showColors": true,
+   "showLogo": true,
+   "tier": 0.5,
+   "source": "district-enrichment"
+  },
+  "john-kenne-north-fl": {
    "name": "John F. Kennedy Middle School",
    "nces": "120039000558",
    "state": "FL",
@@ -6492,22 +6492,22 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "john-kennedy-ms-riviera-beach-fl": {
-   "name": "John F. Kennedy Middle School",
-   "nces": "120150001486",
-   "state": "FL",
-   "city": "Riviera Beach",
-   "district": "Palm Beach",
-   "enrollment": 821,
-   "level": "middle",
-   "domain": "palmbeachschools.org",
-   "url": "https://www.palmbeachschools.org/",
+  "john-kennedy-hs-ct": {
+   "name": "John F. Kennedy High School",
+   "nces": "090483000979",
+   "state": "CT",
+   "city": "Waterbury",
+   "district": "Waterbury School District",
+   "enrollment": 1391,
+   "level": "high",
+   "domain": "waterbury.k12.ct.us",
+   "url": "https://www.waterbury.k12.ct.us/",
    "colors": {
-    "primary": "#1c2d5d",
-    "secondary": "#aa0d34"
+    "primary": "#a51c45",
+    "secondary": "#2b4e7e"
    },
-   "logo": "https://media.brand.dev/29a59f33-7efc-455e-978d-af339859855b.png",
-   "logoAny": "https://media.brand.dev/29a59f33-7efc-455e-978d-af339859855b.png",
+   "logo": null,
+   "logoAny": "https://media.brand.dev/48e49e02-4280-4cff-81bf-952c080b50ec.svg",
    "showColors": true,
    "showLogo": true,
    "tier": 0.5,
@@ -6534,7 +6534,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "john-polk-alternative": {
+  "john-polk-altern-fl": {
    "name": "John Polk Alternative School",
    "nces": "120171003668",
    "state": "FL",
@@ -6639,7 +6639,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "jose-marti-mast-6-12-acad": {
+  "jose-marti-mast-fl": {
    "name": "Jose Marti Mast 6-12 Academy",
    "nces": "120039007981",
    "state": "FL",
@@ -6744,7 +6744,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "just-arts-management-ch-ms": {
+  "just-arts-manage-fl": {
    "name": "Just Arts and Management Charter Middle School",
    "nces": "120039008165",
    "state": "FL",
@@ -6765,7 +6765,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "juvenile-justice-ctr-alt-ed": {
+  "juvenile-justice-fl": {
    "name": "Juvenile Justice Center Alt Ed",
    "nces": "120039002555",
    "state": "FL",
@@ -6786,7 +6786,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "juvenile-offenders-program": {
+  "juvenile-offende-fl": {
    "name": "Juvenile Offenders Program",
    "nces": "120144004006",
    "state": "FL",
@@ -7080,7 +7080,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "lake-shore-ms-belle-glade-fl": {
+  "lake-shore-belle-fl": {
    "name": "Lake Shore Middle School",
    "nces": "120150001543",
    "state": "FL",
@@ -7185,7 +7185,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "lamar-louise-curry-ms": {
+  "lamar-louise-cur-fl": {
    "name": "Lamar Louise Curry Middle School",
    "nces": "120039004076",
    "state": "FL",
@@ -7269,7 +7269,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "law-enforcement-officers-mem-hs": {
+  "law-enforcement-fl": {
    "name": "Law Enforcement Officers Memorial High School",
    "nces": "120039007496",
    "state": "FL",
@@ -7458,7 +7458,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "lindsey-hopkins-tech-college": {
+  "lindsey-hopkins-fl": {
    "name": "Lindsey Hopkins Technical College",
    "nces": "120039002138",
    "state": "FL",
@@ -7689,7 +7689,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "marjory-stoneman-douglas-hs": {
+  "marjory-stoneman-fl": {
    "name": "Marjory Stoneman Douglas High School",
    "nces": "120018002721",
    "state": "FL",
@@ -7962,7 +7962,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "mater-acad-narcoossee-hs": {
+  "mater-acad-narco-fl": {
    "name": "Mater Academy Narcoossee High School",
    "nces": "120144009026",
    "state": "FL",
@@ -7983,28 +7983,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "mater-biscayne-acad-miami-hs": {
-   "name": "Mater Biscayne Academy North Miami High School",
-   "nces": "120039010632",
-   "state": "FL",
-   "city": "Miami",
-   "district": "Miami-Dade",
-   "enrollment": 308,
-   "level": "high",
-   "domain": "dadeschools.net",
-   "url": "https://www.dadeschools.net/",
-   "colors": {
-    "primary": "#189df7",
-    "secondary": "#73c3f9"
-   },
-   "logo": "https://media.brand.dev/490d2464-7789-421a-ab86-d51d9528c28d.png",
-   "logoAny": "https://media.brand.dev/490d2464-7789-421a-ab86-d51d9528c28d.png",
-   "showColors": true,
-   "showLogo": true,
-   "tier": 0.5,
-   "source": "district-enrichment"
-  },
-  "mater-biscayne-acad-miami-ms": {
+  "mater-bisc-north-fl": {
    "name": "Mater Biscayne Academy North Miami Middle School",
    "nces": "120039010631",
    "state": "FL",
@@ -8025,13 +8004,13 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "mater-brickell-acad-hs": {
-   "name": "Mater Brickell Academy High",
-   "nces": "120039010718",
+  "mater-biscayne-a-fl": {
+   "name": "Mater Biscayne Academy North Miami High School",
+   "nces": "120039010632",
    "state": "FL",
    "city": "Miami",
    "district": "Miami-Dade",
-   "enrollment": 487,
+   "enrollment": 308,
    "level": "high",
    "domain": "dadeschools.net",
    "url": "https://www.dadeschools.net/",
@@ -8046,7 +8025,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "mater-brickell-acad-ms": {
+  "mater-bric-miami-fl": {
    "name": "Mater Brickell Academy Middle",
    "nces": "120039008984",
    "state": "FL",
@@ -8054,6 +8033,27 @@
    "district": "Miami-Dade",
    "enrollment": 525,
    "level": "middle",
+   "domain": "dadeschools.net",
+   "url": "https://www.dadeschools.net/",
+   "colors": {
+    "primary": "#189df7",
+    "secondary": "#73c3f9"
+   },
+   "logo": "https://media.brand.dev/490d2464-7789-421a-ab86-d51d9528c28d.png",
+   "logoAny": "https://media.brand.dev/490d2464-7789-421a-ab86-d51d9528c28d.png",
+   "showColors": true,
+   "showLogo": true,
+   "tier": 0.5,
+   "source": "district-enrichment"
+  },
+  "mater-brickell-a-fl": {
+   "name": "Mater Brickell Academy High",
+   "nces": "120039010718",
+   "state": "FL",
+   "city": "Miami",
+   "district": "Miami-Dade",
+   "enrollment": 487,
+   "level": "high",
    "domain": "dadeschools.net",
    "url": "https://www.dadeschools.net/",
    "colors": {
@@ -8088,28 +8088,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "mater-lakes-collegiate-acad-hs": {
-   "name": "Mater Lakes Collegiate Academy High School",
-   "nces": "120039008979",
-   "state": "FL",
-   "city": "Miami",
-   "district": "Miami-Dade",
-   "enrollment": 288,
-   "level": "high",
-   "domain": "dadeschools.net",
-   "url": "https://www.dadeschools.net/",
-   "colors": {
-    "primary": "#189df7",
-    "secondary": "#73c3f9"
-   },
-   "logo": "https://media.brand.dev/490d2464-7789-421a-ab86-d51d9528c28d.png",
-   "logoAny": "https://media.brand.dev/490d2464-7789-421a-ab86-d51d9528c28d.png",
-   "showColors": true,
-   "showLogo": true,
-   "tier": 0.5,
-   "source": "district-enrichment"
-  },
-  "mater-lakes-collegiate-acad-ms": {
+  "mater-lake-miami-fl": {
    "name": "Mater Lakes Collegiate Academy Middle School",
    "nces": "120039008983",
    "state": "FL",
@@ -8130,7 +8109,28 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "mater-performing-arts-entertainment-acad": {
+  "mater-lakes-coll-fl": {
+   "name": "Mater Lakes Collegiate Academy High School",
+   "nces": "120039008979",
+   "state": "FL",
+   "city": "Miami",
+   "district": "Miami-Dade",
+   "enrollment": 288,
+   "level": "high",
+   "domain": "dadeschools.net",
+   "url": "https://www.dadeschools.net/",
+   "colors": {
+    "primary": "#189df7",
+    "secondary": "#73c3f9"
+   },
+   "logo": "https://media.brand.dev/490d2464-7789-421a-ab86-d51d9528c28d.png",
+   "logoAny": "https://media.brand.dev/490d2464-7789-421a-ab86-d51d9528c28d.png",
+   "showColors": true,
+   "showLogo": true,
+   "tier": 0.5,
+   "source": "district-enrichment"
+  },
+  "mater-performing-fl": {
    "name": "Mater Performing Arts & Entertainment Academy",
    "nces": "120039005494",
    "state": "FL",
@@ -8193,7 +8193,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "mcfatter-tech-college": {
+  "mcfatter-tech-co-fl": {
    "name": "Mcfatter Technical College",
    "nces": "120018002488",
    "state": "FL",
@@ -8277,7 +8277,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "medical-acad-sci-technology-hom": {
+  "medical-acad-sci-fl": {
    "name": "Medical Academy for Science and Technology (M.A.S.T.) @ Hom",
    "nces": "120039007923",
    "state": "FL",
@@ -8340,7 +8340,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "metro-detention-facility": {
+  "metro-detention-fl": {
    "name": "Metro West Detention Facility",
    "nces": "120039008362",
    "state": "FL",
@@ -8382,7 +8382,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "miami-arts-studio-6-12-at-zelda-glazer": {
+  "miami-arts-studi-fl": {
    "name": "Miami Arts Studio 6-12 at Zelda Glazer",
    "nces": "120039007631",
    "state": "FL",
@@ -8403,7 +8403,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "miami-beach-nautilus-ms": {
+  "miami-beach-naut-fl": {
    "name": "Miami Beach Nautilus Middle School",
    "nces": "120039000570",
    "state": "FL",
@@ -8445,7 +8445,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "miami-carol-city-shs": {
+  "miami-carol-city-fl": {
    "name": "Miami Carol City Senior High",
    "nces": "120039000595",
    "state": "FL",
@@ -8529,7 +8529,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "miami-coral-park-shs": {
+  "miami-coral-park-fl": {
    "name": "Miami Coral Park Senior High",
    "nces": "120039000599",
    "state": "FL",
@@ -8613,13 +8613,13 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "miami-lakes-educational-ctr": {
-   "name": "Miami Lakes Educational Center",
-   "nces": "120039004339",
+  "miami-lake-miami-fl": {
+   "name": "Miami Lakes Educational Center and Technical College",
+   "nces": "120039007197",
    "state": "FL",
    "city": "Miami Lakes",
    "district": "Miami-Dade",
-   "enrollment": 1109,
+   "enrollment": null,
    "level": "high",
    "domain": "dadeschools.net",
    "url": "https://www.dadeschools.net/",
@@ -8634,13 +8634,13 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "miami-lakes-educational-ctr-tech-college": {
-   "name": "Miami Lakes Educational Center and Technical College",
-   "nces": "120039007197",
+  "miami-lakes-educ-fl": {
+   "name": "Miami Lakes Educational Center",
+   "nces": "120039004339",
    "state": "FL",
    "city": "Miami Lakes",
    "district": "Miami-Dade",
-   "enrollment": null,
+   "enrollment": 1109,
    "level": "high",
    "domain": "dadeschools.net",
    "url": "https://www.dadeschools.net/",
@@ -8697,7 +8697,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "miami-northwestern-shs": {
+  "miami-northweste-fl": {
    "name": "Miami Northwestern Senior High",
    "nces": "120039000604",
    "state": "FL",
@@ -8760,7 +8760,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "miami-southridge-shs": {
+  "miami-southridge-fl": {
    "name": "Miami Southridge Senior High",
    "nces": "120039000614",
    "state": "FL",
@@ -8844,7 +8844,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "miami-tech-at-mater-innovation-acad": {
+  "miami-tech-at-ma-fl": {
    "name": "Miami Tech at Mater Innovation Academy",
    "nces": "120039008989",
    "state": "FL",
@@ -8970,7 +8970,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "millennium-6-12-collegiate-acad": {
+  "millennium-6-12-fl": {
    "name": "Millennium 6-12 Collegiate Academy",
    "nces": "120018003822",
    "state": "FL",
@@ -9159,7 +9159,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "n-broward-acad-excellence-ms": {
+  "n-broward-acad-e-fl": {
    "name": "North Broward Academy of Excellence Middle",
    "nces": "120018005458",
    "state": "FL",
@@ -9285,6 +9285,27 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
+  "ne-hs-oaklan-fl": {
+   "name": "Northeast High School",
+   "nces": "120018000231",
+   "state": "FL",
+   "city": "Oakland Park",
+   "district": "Broward",
+   "enrollment": 1717,
+   "level": "high",
+   "domain": "browardschools.com",
+   "url": "https://www.browardschools.com/",
+   "colors": {
+    "primary": "#f4c436",
+    "secondary": "#1474a4"
+   },
+   "logo": "https://media.brand.dev/9704e121-323f-4c6a-bb8e-d3c825d215da.png",
+   "logoAny": "https://media.brand.dev/9704e121-323f-4c6a-bb8e-d3c825d215da.png",
+   "showColors": true,
+   "showLogo": true,
+   "tier": 0.5,
+   "source": "district-enrichment"
+  },
   "new-london-hs-ct": {
    "name": "New London High School",
    "nces": "090282000595",
@@ -9306,7 +9327,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "new-london-visual-performing-arts-magnet-pathway": {
+  "new-london-visua-ct": {
    "name": "New London Visual and Performing Arts Magnet Pathway",
    "nces": "090282001919",
    "state": "CT",
@@ -9684,27 +9705,6 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "northeast-hs-oakland-park-fl": {
-   "name": "Northeast High School",
-   "nces": "120018000231",
-   "state": "FL",
-   "city": "Oakland Park",
-   "district": "Broward",
-   "enrollment": 1717,
-   "level": "high",
-   "domain": "browardschools.com",
-   "url": "https://www.browardschools.com/",
-   "colors": {
-    "primary": "#f4c436",
-    "secondary": "#1474a4"
-   },
-   "logo": "https://media.brand.dev/9704e121-323f-4c6a-bb8e-d3c825d215da.png",
-   "logoAny": "https://media.brand.dev/9704e121-323f-4c6a-bb8e-d3c825d215da.png",
-   "showColors": true,
-   "showLogo": true,
-   "tier": 0.5,
-   "source": "district-enrichment"
-  },
   "northeast-ms-ct": {
    "name": "Northeast Middle School",
    "nces": "090051000104",
@@ -9978,7 +9978,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "olympic-heights-comm-hs": {
+  "olympic-heights-fl": {
    "name": "Olympic Heights Community High",
    "nces": "120150002876",
    "state": "FL",
@@ -10020,11 +10020,11 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "orange-tech-college": {
-   "name": "Orange Technical College",
-   "nces": "120144002227",
+  "orange-tec-ocoee-fl": {
+   "name": "Orange Technical College West Campus",
+   "nces": "120144002355",
    "state": "FL",
-   "city": "Orlando",
+   "city": "Ocoee",
    "district": "Orange",
    "enrollment": null,
    "level": "high",
@@ -10041,7 +10041,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "orange-tech-college-s": {
+  "orange-tech-coll-fl": {
    "name": "Orange Technical College South Campus",
    "nces": "120144002224",
    "state": "FL",
@@ -10062,11 +10062,11 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "orange-tech-college-w": {
-   "name": "Orange Technical College West Campus",
-   "nces": "120144002355",
+  "orange-tech-college": {
+   "name": "Orange Technical College",
+   "nces": "120144002227",
    "state": "FL",
-   "city": "Ocoee",
+   "city": "Orlando",
    "district": "Orange",
    "enrollment": null,
    "level": "high",
@@ -10104,7 +10104,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "orlando-sci-middle-high-ch": {
+  "orlando-sci-midd-fl": {
    "name": "Orlando Science Middle High Charter",
    "nces": "120144007458",
    "state": "FL",
@@ -10209,28 +10209,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "pace-ctr-girls-inc-wilton-manors-fl": {
-   "name": "Pace Center for Girls Inc.",
-   "nces": "120018003547",
-   "state": "FL",
-   "city": "Wilton Manors",
-   "district": "Broward",
-   "enrollment": 76,
-   "level": "high",
-   "domain": "browardschools.com",
-   "url": "https://www.browardschools.com/",
-   "colors": {
-    "primary": "#f4c436",
-    "secondary": "#1474a4"
-   },
-   "logo": "https://media.brand.dev/9704e121-323f-4c6a-bb8e-d3c825d215da.png",
-   "logoAny": "https://media.brand.dev/9704e121-323f-4c6a-bb8e-d3c825d215da.png",
-   "showColors": true,
-   "showLogo": true,
-   "tier": 0.5,
-   "source": "district-enrichment"
-  },
-  "pace-ctr-girls-miami-fl": {
+  "pace-ctr-g-miami-fl": {
    "name": "Pace Center for Girls",
    "nces": "120039008332",
    "state": "FL",
@@ -10251,7 +10230,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "pace-ctr-girls-orlando-fl": {
+  "pace-ctr-orland-fl": {
    "name": "Pace Center for Girls",
    "nces": "120144002928",
    "state": "FL",
@@ -10272,7 +10251,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "pace-ctr-girls-palm-beach-springs-fl": {
+  "pace-ctr-palm-b-fl": {
    "name": "Pace Center for Girls",
    "nces": "120150003236",
    "state": "FL",
@@ -10288,6 +10267,27 @@
    },
    "logo": "https://media.brand.dev/29a59f33-7efc-455e-978d-af339859855b.png",
    "logoAny": "https://media.brand.dev/29a59f33-7efc-455e-978d-af339859855b.png",
+   "showColors": true,
+   "showLogo": true,
+   "tier": 0.5,
+   "source": "district-enrichment"
+  },
+  "pace-ctr-wilton-fl": {
+   "name": "Pace Center for Girls Inc.",
+   "nces": "120018003547",
+   "state": "FL",
+   "city": "Wilton Manors",
+   "district": "Broward",
+   "enrollment": 76,
+   "level": "high",
+   "domain": "browardschools.com",
+   "url": "https://www.browardschools.com/",
+   "colors": {
+    "primary": "#f4c436",
+    "secondary": "#1474a4"
+   },
+   "logo": "https://media.brand.dev/9704e121-323f-4c6a-bb8e-d3c825d215da.png",
+   "logoAny": "https://media.brand.dev/9704e121-323f-4c6a-bb8e-d3c825d215da.png",
    "showColors": true,
    "showLogo": true,
    "tier": 0.5,
@@ -10314,7 +10314,28 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "palm-beach-central-hs": {
+  "palm-beac-palm-b-fl": {
+   "name": "Palm Beach Preparatory Charter Academy Middle School",
+   "nces": "120150010881",
+   "state": "FL",
+   "city": "Palm Beach",
+   "district": "Palm Beach",
+   "enrollment": 37,
+   "level": "middle",
+   "domain": "palmbeachschools.org",
+   "url": "https://www.palmbeachschools.org/",
+   "colors": {
+    "primary": "#1c2d5d",
+    "secondary": "#aa0d34"
+   },
+   "logo": "https://media.brand.dev/29a59f33-7efc-455e-978d-af339859855b.png",
+   "logoAny": "https://media.brand.dev/29a59f33-7efc-455e-978d-af339859855b.png",
+   "showColors": true,
+   "showLogo": true,
+   "tier": 0.5,
+   "source": "district-enrichment"
+  },
+  "palm-beach-centr-fl": {
    "name": "Palm Beach Central High School",
    "nces": "120150004121",
    "state": "FL",
@@ -10356,7 +10377,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "palm-beach-gardens-hs": {
+  "palm-beach-garde-fl": {
    "name": "Palm Beach Gardens High School",
    "nces": "120150001549",
    "state": "FL",
@@ -10398,7 +10419,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "palm-beach-maritime-acad-secondary": {
+  "palm-beach-marit-fl": {
    "name": "Palm Beach Maritime Academy Secondary",
    "nces": "120150008354",
    "state": "FL",
@@ -10419,7 +10440,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "palm-beach-prep-ch-acad": {
+  "palm-beach-prep-fl": {
    "name": "Palm Beach Preparatory Charter Academy",
    "nces": "120150008009",
    "state": "FL",
@@ -10440,28 +10461,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "palm-beach-prep-ch-acad-ms": {
-   "name": "Palm Beach Preparatory Charter Academy Middle School",
-   "nces": "120150010881",
-   "state": "FL",
-   "city": "Palm Beach",
-   "district": "Palm Beach",
-   "enrollment": 37,
-   "level": "middle",
-   "domain": "palmbeachschools.org",
-   "url": "https://www.palmbeachschools.org/",
-   "colors": {
-    "primary": "#1c2d5d",
-    "secondary": "#aa0d34"
-   },
-   "logo": "https://media.brand.dev/29a59f33-7efc-455e-978d-af339859855b.png",
-   "logoAny": "https://media.brand.dev/29a59f33-7efc-455e-978d-af339859855b.png",
-   "showColors": true,
-   "showLogo": true,
-   "tier": 0.5,
-   "source": "district-enrichment"
-  },
-  "palm-glades-prep-acad": {
+  "palm-glades-prep-fl": {
    "name": "Palm Glades Preparatory Academy",
    "nces": "120039007797",
    "state": "FL",
@@ -10503,7 +10503,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "palm-springs-ms-hialeah-fl": {
+  "palm-spri-hialea-fl": {
    "name": "Palm Springs Middle School",
    "nces": "120039000574",
    "state": "FL",
@@ -10524,7 +10524,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "palm-springs-ms-west-palm-beach-fl": {
+  "palm-spri-west-p-fl": {
    "name": "Palm Springs Middle School",
    "nces": "120150001510",
    "state": "FL",
@@ -10566,7 +10566,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "paragon-acad-technology": {
+  "paragon-acad-tec-fl": {
    "name": "Paragon Academy of Technology",
    "nces": "120018005460",
    "state": "FL",
@@ -10608,7 +10608,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "parkway-ms-lauderhill-fl": {
+  "parkway-m-lauder-fl": {
    "name": "Parkway Middle School",
    "nces": "120018000197",
    "state": "FL",
@@ -10671,13 +10671,13 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "phoenix-acad-excellence": {
-   "name": "Phoenix Academy of Excellence",
-   "nces": "120039008725",
+  "phoenix-ac-miami-fl": {
+   "name": "Phoenix Academy of Excellence North",
+   "nces": "120039008700",
    "state": "FL",
    "city": "Miami",
    "district": "Miami-Dade",
-   "enrollment": 27,
+   "enrollment": 45,
    "level": "middle",
    "domain": "dadeschools.net",
    "url": "https://www.dadeschools.net/",
@@ -10692,13 +10692,13 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "phoenix-acad-excellence-n": {
-   "name": "Phoenix Academy of Excellence North",
-   "nces": "120039008700",
+  "phoenix-acad-exc-fl": {
+   "name": "Phoenix Academy of Excellence",
+   "nces": "120039008725",
    "state": "FL",
    "city": "Miami",
    "district": "Miami-Dade",
-   "enrollment": 45,
+   "enrollment": 27,
    "level": "middle",
    "domain": "dadeschools.net",
    "url": "https://www.dadeschools.net/",
@@ -10734,7 +10734,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "pinecrest-acad-ch-ms": {
+  "pinecrest-acad-c-fl": {
    "name": "Pinecrest Academy Charter Middle School",
    "nces": "120039004075",
    "state": "FL",
@@ -10755,7 +10755,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "pinecrest-collegiate-acad": {
+  "pinecrest-colleg-fl": {
    "name": "Pinecrest Collegiate Academy",
    "nces": "120144008761",
    "state": "FL",
@@ -10776,7 +10776,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "pinecrest-glades-prep-acad-mhs": {
+  "pinecrest-glades-fl": {
    "name": "Pinecrest Glades Preparatory Academy Middle High School",
    "nces": "120039008576",
    "state": "FL",
@@ -10797,7 +10797,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "pinecrest-prep-acad-ch-hs": {
+  "pinecrest-prep-a-fl": {
    "name": "Pinecrest Preparatory Academy Charter High School",
    "nces": "120039007453",
    "state": "FL",
@@ -11112,7 +11112,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "ponus-ridge-steam-acad": {
+  "ponus-ridge-stea-ct": {
    "name": "Ponus Ridge STEAM Academy",
    "nces": "090309000656",
    "state": "CT",
@@ -11364,7 +11364,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "renaissance-middle-ch": {
+  "renaissance-midd-fl": {
    "name": "Renaissance Middle Charter School",
    "nces": "120039005489",
    "state": "FL",
@@ -11406,7 +11406,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "richmond-heights-ms-fl": {
+  "richmond-heights-fl": {
    "name": "Richmond Heights Middle School",
    "nces": "120039000579",
    "state": "FL",
@@ -11469,7 +11469,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "riviera-beach-prep-achievement-acad": {
+  "riviera-beach-pr-fl": {
    "name": "Riviera Beach Preparatory & Achievement Academy",
    "nces": "120150006502",
    "state": "FL",
@@ -11532,7 +11532,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "robert-morgan-educational-ctr-tech-college": {
+  "robert-morgan-ed-fl": {
    "name": "Robert Morgan Educational Center and Technical College",
    "nces": "120039002148",
    "state": "FL",
@@ -11574,7 +11574,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "roberto-clemente-ms-fl": {
+  "roberto-clemente-fl": {
    "name": "Roberto Clemente Middle",
    "nces": "120144001428",
    "state": "FL",
@@ -11700,7 +11700,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "ronald-reagan-doral-shs": {
+  "ronald-reagan-do-fl": {
    "name": "Ronald W. Reagan/Doral Senior High School",
    "nces": "120039004726",
    "state": "FL",
@@ -11805,7 +11805,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "s-area-secondary-intensive-transition-program": {
+  "s-area-secondary-fl": {
    "name": "South Area Secondary Intensive Transition Program",
    "nces": "120150003763",
    "state": "FL",
@@ -11889,7 +11889,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "sandra-marie-curtis-hs": {
+  "sandra-marie-cur-fl": {
    "name": "Sandra Marie Curtis High School",
    "nces": "120018007917",
    "state": "FL",
@@ -11994,28 +11994,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "school-advanced-studies": {
-   "name": "School for Advanced Studies",
-   "nces": "120039008558",
-   "state": "FL",
-   "city": "Doral",
-   "district": "Miami-Dade",
-   "enrollment": 119,
-   "level": "high",
-   "domain": "dadeschools.net",
-   "url": "https://www.dadeschools.net/",
-   "colors": {
-    "primary": "#189df7",
-    "secondary": "#73c3f9"
-   },
-   "logo": "https://media.brand.dev/490d2464-7789-421a-ab86-d51d9528c28d.png",
-   "logoAny": "https://media.brand.dev/490d2464-7789-421a-ab86-d51d9528c28d.png",
-   "showColors": true,
-   "showLogo": true,
-   "tier": 0.5,
-   "source": "district-enrichment"
-  },
-  "school-advanced-studies-homestead": {
+  "school-ad-homest-fl": {
    "name": "School for Advanced Studies Homestead",
    "nces": "120039007358",
    "state": "FL",
@@ -12036,7 +12015,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "school-advanced-studies-n": {
+  "school-adv-miami-fl": {
    "name": "School for Advanced Studies North",
    "nces": "120039002715",
    "state": "FL",
@@ -12057,7 +12036,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "school-advanced-studies-s": {
+  "school-advanced-ear": {
    "name": "School for Advanced Studies - South",
    "nces": "120039001443",
    "state": "FL",
@@ -12078,7 +12057,28 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "school-advanced-studies-wolfson": {
+  "school-advanced-fl": {
+   "name": "School for Advanced Studies",
+   "nces": "120039008558",
+   "state": "FL",
+   "city": "Doral",
+   "district": "Miami-Dade",
+   "enrollment": 119,
+   "level": "high",
+   "domain": "dadeschools.net",
+   "url": "https://www.dadeschools.net/",
+   "colors": {
+    "primary": "#189df7",
+    "secondary": "#73c3f9"
+   },
+   "logo": "https://media.brand.dev/490d2464-7789-421a-ab86-d51d9528c28d.png",
+   "logoAny": "https://media.brand.dev/490d2464-7789-421a-ab86-d51d9528c28d.png",
+   "showColors": true,
+   "showLogo": true,
+   "tier": 0.5,
+   "source": "district-enrichment"
+  },
+  "school-advanced-fxl": {
    "name": "School for Advanced Studies-Wolfson",
    "nces": "120039003561",
    "state": "FL",
@@ -12099,14 +12099,14 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "sci-technology-magnet-pathway-high-grades": {
-   "name": "Science and Technology Magnet Pathway for High School Grades",
-   "nces": "090282001913",
+  "sci-techn-new-lo-ct": {
+   "name": "Science and Technology Magnet Pathway for Middle Grades",
+   "nces": "090282001949",
    "state": "CT",
    "city": "New London",
    "district": "New London School District",
-   "enrollment": 171,
-   "level": "high",
+   "enrollment": 133,
+   "level": "middle",
    "domain": "newlondon.org",
    "url": "https://www.newlondon.org/",
    "colors": {
@@ -12120,14 +12120,14 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "sci-technology-magnet-pathway-middle-grades": {
-   "name": "Science and Technology Magnet Pathway for Middle Grades",
-   "nces": "090282001949",
+  "sci-technology-m-ct": {
+   "name": "Science and Technology Magnet Pathway for High School Grades",
+   "nces": "090282001913",
    "state": "CT",
    "city": "New London",
    "district": "New London School District",
-   "enrollment": 133,
-   "level": "middle",
+   "enrollment": 171,
+   "level": "high",
    "domain": "newlondon.org",
    "url": "https://www.newlondon.org/",
    "colors": {
@@ -12183,7 +12183,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "scps-consequence-unit": {
+  "scps-consequence-fl": {
    "name": "Scps Consequence Unit",
    "nces": "120171003510",
    "state": "FL",
@@ -12204,28 +12204,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "secondary-student-success-ctr-802": {
-   "name": "Secondary Student Success Center 802",
-   "nces": "120039007828",
-   "state": "FL",
-   "city": "Miami",
-   "district": "Miami-Dade",
-   "enrollment": 16,
-   "level": "high",
-   "domain": "dadeschools.net",
-   "url": "https://www.dadeschools.net/",
-   "colors": {
-    "primary": "#189df7",
-    "secondary": "#73c3f9"
-   },
-   "logo": "https://media.brand.dev/490d2464-7789-421a-ab86-d51d9528c28d.png",
-   "logoAny": "https://media.brand.dev/490d2464-7789-421a-ab86-d51d9528c28d.png",
-   "showColors": true,
-   "showLogo": true,
-   "tier": 0.5,
-   "source": "district-enrichment"
-  },
-  "secondary-student-success-ctr-803": {
+  "secondary-miami-fl": {
    "name": "Secondary Student Success Center 803",
    "nces": "120039007783",
    "state": "FL",
@@ -12246,13 +12225,34 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "secondary-student-success-ctr-804": {
+  "secondary-stude-jcb": {
    "name": "Secondary Student Success Center-804",
    "nces": "120039007979",
    "state": "FL",
    "city": "Miami",
    "district": "Miami-Dade",
    "enrollment": 24,
+   "level": "high",
+   "domain": "dadeschools.net",
+   "url": "https://www.dadeschools.net/",
+   "colors": {
+    "primary": "#189df7",
+    "secondary": "#73c3f9"
+   },
+   "logo": "https://media.brand.dev/490d2464-7789-421a-ab86-d51d9528c28d.png",
+   "logoAny": "https://media.brand.dev/490d2464-7789-421a-ab86-d51d9528c28d.png",
+   "showColors": true,
+   "showLogo": true,
+   "tier": 0.5,
+   "source": "district-enrichment"
+  },
+  "secondary-studen-fl": {
+   "name": "Secondary Student Success Center 802",
+   "nces": "120039007828",
+   "state": "FL",
+   "city": "Miami",
+   "district": "Miami-Dade",
+   "enrollment": 16,
    "level": "high",
    "domain": "dadeschools.net",
    "url": "https://www.dadeschools.net/",
@@ -12309,28 +12309,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "seminole-hs-sanford-fl": {
-   "name": "Seminole High School",
-   "nces": "120171001872",
-   "state": "FL",
-   "city": "Sanford",
-   "district": "Seminole",
-   "enrollment": 3807,
-   "level": "high",
-   "domain": "scps.k12.fl.us",
-   "url": "https://scps.k12.fl.us/",
-   "colors": {
-    "primary": "#ac0c00",
-    "secondary": "#ec0b31"
-   },
-   "logo": "https://media.brand.dev/4b025709-34a6-419b-86db-fcc948644550.png",
-   "logoAny": "https://media.brand.dev/4b025709-34a6-419b-86db-fcc948644550.png",
-   "showColors": true,
-   "showLogo": true,
-   "tier": 0.5,
-   "source": "district-enrichment"
-  },
-  "seminole-ms-plantation-fl": {
+  "seminole-planta-fl": {
    "name": "Seminole Middle School",
    "nces": "120018000263",
    "state": "FL",
@@ -12351,7 +12330,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "seminole-ridge-comm-hs": {
+  "seminole-ridge-c-fl": {
    "name": "Seminole Ridge Community High School",
    "nces": "120150003944",
    "state": "FL",
@@ -12367,6 +12346,27 @@
    },
    "logo": "https://media.brand.dev/29a59f33-7efc-455e-978d-af339859855b.png",
    "logoAny": "https://media.brand.dev/29a59f33-7efc-455e-978d-af339859855b.png",
+   "showColors": true,
+   "showLogo": true,
+   "tier": 0.5,
+   "source": "district-enrichment"
+  },
+  "seminole-sanfor-fl": {
+   "name": "Seminole High School",
+   "nces": "120171001872",
+   "state": "FL",
+   "city": "Sanford",
+   "district": "Seminole",
+   "enrollment": 3807,
+   "level": "high",
+   "domain": "scps.k12.fl.us",
+   "url": "https://scps.k12.fl.us/",
+   "colors": {
+    "primary": "#ac0c00",
+    "secondary": "#ec0b31"
+   },
+   "logo": "https://media.brand.dev/4b025709-34a6-419b-86db-fcc948644550.png",
+   "logoAny": "https://media.brand.dev/4b025709-34a6-419b-86db-fcc948644550.png",
    "showColors": true,
    "showLogo": true,
    "tier": 0.5,
@@ -12498,7 +12498,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "sheridan-tech-college": {
+  "sheridan-tech-co-fl": {
    "name": "Sheridan Technical College",
    "nces": "120018002048",
    "state": "FL",
@@ -12582,7 +12582,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "simon-youth-found-acad-at-outlet-mktplce": {
+  "simon-youth-foun-fl": {
    "name": "Simon Youth Found Acad at Outlet Mktplce",
    "nces": "120144002650",
    "state": "FL",
@@ -12624,7 +12624,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "slam-acad-high-palm-beach": {
+  "slam-acad-high-p-fl": {
    "name": "Slam Academy High School Palm Beach",
    "nces": "120150008752",
    "state": "FL",
@@ -12687,7 +12687,49 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "somerset-acad-bay-ms": {
+  "somerset-a-miami-fl": {
+   "name": "Somerset Academy Key Middle School",
+   "nces": "120018008232",
+   "state": "FL",
+   "city": "Miami",
+   "district": "Broward",
+   "enrollment": 370,
+   "level": "middle",
+   "domain": "browardschools.com",
+   "url": "https://www.browardschools.com/",
+   "colors": {
+    "primary": "#f4c436",
+    "secondary": "#1474a4"
+   },
+   "logo": "https://media.brand.dev/9704e121-323f-4c6a-bb8e-d3c825d215da.png",
+   "logoAny": "https://media.brand.dev/9704e121-323f-4c6a-bb8e-d3c825d215da.png",
+   "showColors": true,
+   "showLogo": true,
+   "tier": 0.5,
+   "source": "district-enrichment"
+  },
+  "somerset-a-south-fl": {
+   "name": "Somerset Academy Charter Middle School (South Miami Campus)",
+   "nces": "120039007554",
+   "state": "FL",
+   "city": "South Miami",
+   "district": "Miami-Dade",
+   "enrollment": 166,
+   "level": "middle",
+   "domain": "dadeschools.net",
+   "url": "https://www.dadeschools.net/",
+   "colors": {
+    "primary": "#189df7",
+    "secondary": "#73c3f9"
+   },
+   "logo": "https://media.brand.dev/490d2464-7789-421a-ab86-d51d9528c28d.png",
+   "logoAny": "https://media.brand.dev/490d2464-7789-421a-ab86-d51d9528c28d.png",
+   "showColors": true,
+   "showLogo": true,
+   "tier": 0.5,
+   "source": "district-enrichment"
+  },
+  "somerset-acad-ba-fl": {
    "name": "Somerset Academy Bay Middle School",
    "nces": "120039008153",
    "state": "FL",
@@ -12708,7 +12750,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "somerset-acad-boca-ms": {
+  "somerset-acad-bo-fl": {
    "name": "Somerset Academy Boca Middle School",
    "nces": "120150008275",
    "state": "FL",
@@ -12729,133 +12771,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "somerset-acad-canyons-hs": {
-   "name": "Somerset Academy Canyons High School",
-   "nces": "120150008231",
-   "state": "FL",
-   "city": "Boynton Beach",
-   "district": "Palm Beach",
-   "enrollment": 1024,
-   "level": "high",
-   "domain": "palmbeachschools.org",
-   "url": "https://www.palmbeachschools.org/",
-   "colors": {
-    "primary": "#1c2d5d",
-    "secondary": "#aa0d34"
-   },
-   "logo": "https://media.brand.dev/29a59f33-7efc-455e-978d-af339859855b.png",
-   "logoAny": "https://media.brand.dev/29a59f33-7efc-455e-978d-af339859855b.png",
-   "showColors": true,
-   "showLogo": true,
-   "tier": 0.5,
-   "source": "district-enrichment"
-  },
-  "somerset-acad-canyons-ms": {
-   "name": "Somerset Academy Canyons Middle School",
-   "nces": "120150008251",
-   "state": "FL",
-   "city": "Boynton Beach",
-   "district": "Palm Beach",
-   "enrollment": 597,
-   "level": "middle",
-   "domain": "palmbeachschools.org",
-   "url": "https://www.palmbeachschools.org/",
-   "colors": {
-    "primary": "#1c2d5d",
-    "secondary": "#aa0d34"
-   },
-   "logo": "https://media.brand.dev/29a59f33-7efc-455e-978d-af339859855b.png",
-   "logoAny": "https://media.brand.dev/29a59f33-7efc-455e-978d-af339859855b.png",
-   "showColors": true,
-   "showLogo": true,
-   "tier": 0.5,
-   "source": "district-enrichment"
-  },
-  "somerset-acad-ch-high-homestead": {
-   "name": "Somerset Academy Charter High School (South Homestead)",
-   "nces": "120039007971",
-   "state": "FL",
-   "city": "Homestead",
-   "district": "Miami-Dade",
-   "enrollment": 497,
-   "level": "high",
-   "domain": "dadeschools.net",
-   "url": "https://www.dadeschools.net/",
-   "colors": {
-    "primary": "#189df7",
-    "secondary": "#73c3f9"
-   },
-   "logo": "https://media.brand.dev/490d2464-7789-421a-ab86-d51d9528c28d.png",
-   "logoAny": "https://media.brand.dev/490d2464-7789-421a-ab86-d51d9528c28d.png",
-   "showColors": true,
-   "showLogo": true,
-   "tier": 0.5,
-   "source": "district-enrichment"
-  },
-  "somerset-acad-ch-high-miramar": {
-   "name": "Somerset Academy Charter High School Miramar Campus",
-   "nces": "120018007921",
-   "state": "FL",
-   "city": "Miramar",
-   "district": "Broward",
-   "enrollment": 325,
-   "level": "high",
-   "domain": "browardschools.com",
-   "url": "https://www.browardschools.com/",
-   "colors": {
-    "primary": "#f4c436",
-    "secondary": "#1474a4"
-   },
-   "logo": "https://media.brand.dev/9704e121-323f-4c6a-bb8e-d3c825d215da.png",
-   "logoAny": "https://media.brand.dev/9704e121-323f-4c6a-bb8e-d3c825d215da.png",
-   "showColors": true,
-   "showLogo": true,
-   "tier": 0.5,
-   "source": "district-enrichment"
-  },
-  "somerset-acad-ch-hs-homestead-fl": {
-   "name": "Somerset Academy Charter High School",
-   "nces": "120039003975",
-   "state": "FL",
-   "city": "Homestead",
-   "district": "Miami-Dade",
-   "enrollment": 971,
-   "level": "high",
-   "domain": "dadeschools.net",
-   "url": "https://www.dadeschools.net/",
-   "colors": {
-    "primary": "#189df7",
-    "secondary": "#73c3f9"
-   },
-   "logo": "https://media.brand.dev/490d2464-7789-421a-ab86-d51d9528c28d.png",
-   "logoAny": "https://media.brand.dev/490d2464-7789-421a-ab86-d51d9528c28d.png",
-   "showColors": true,
-   "showLogo": true,
-   "tier": 0.5,
-   "source": "district-enrichment"
-  },
-  "somerset-acad-ch-hs-pembroke-pines-fl": {
-   "name": "Somerset Academy Charter High",
-   "nces": "120018003823",
-   "state": "FL",
-   "city": "Pembroke Pines",
-   "district": "Broward",
-   "enrollment": 1450,
-   "level": "high",
-   "domain": "browardschools.com",
-   "url": "https://www.browardschools.com/",
-   "colors": {
-    "primary": "#f4c436",
-    "secondary": "#1474a4"
-   },
-   "logo": "https://media.brand.dev/9704e121-323f-4c6a-bb8e-d3c825d215da.png",
-   "logoAny": "https://media.brand.dev/9704e121-323f-4c6a-bb8e-d3c825d215da.png",
-   "showColors": true,
-   "showLogo": true,
-   "tier": 0.5,
-   "source": "district-enrichment"
-  },
-  "somerset-acad-ch-middle-homestead": {
+  "somerset-acad-c-ivv": {
    "name": "Somerset Academy Charter Middle School (South Homestead)",
    "nces": "120039007387",
    "state": "FL",
@@ -12876,14 +12792,35 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "somerset-acad-ch-middle-miami": {
-   "name": "Somerset Academy Charter Middle School (South Miami Campus)",
-   "nces": "120039007554",
+  "somerset-acad-ca-fl": {
+   "name": "Somerset Academy Canyons High School",
+   "nces": "120150008231",
    "state": "FL",
-   "city": "South Miami",
+   "city": "Boynton Beach",
+   "district": "Palm Beach",
+   "enrollment": 1024,
+   "level": "high",
+   "domain": "palmbeachschools.org",
+   "url": "https://www.palmbeachschools.org/",
+   "colors": {
+    "primary": "#1c2d5d",
+    "secondary": "#aa0d34"
+   },
+   "logo": "https://media.brand.dev/29a59f33-7efc-455e-978d-af339859855b.png",
+   "logoAny": "https://media.brand.dev/29a59f33-7efc-455e-978d-af339859855b.png",
+   "showColors": true,
+   "showLogo": true,
+   "tier": 0.5,
+   "source": "district-enrichment"
+  },
+  "somerset-acad-ch-fl": {
+   "name": "Somerset Academy Charter High School (South Homestead)",
+   "nces": "120039007971",
+   "state": "FL",
+   "city": "Homestead",
    "district": "Miami-Dade",
-   "enrollment": 166,
-   "level": "middle",
+   "enrollment": 497,
+   "level": "high",
    "domain": "dadeschools.net",
    "url": "https://www.dadeschools.net/",
    "colors": {
@@ -12918,7 +12855,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "somerset-acad-key-ch-hs": {
+  "somerset-acad-ke-fl": {
    "name": "Somerset Academy Key Charter High School",
    "nces": "120018008546",
    "state": "FL",
@@ -12939,28 +12876,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "somerset-acad-key-ms": {
-   "name": "Somerset Academy Key Middle School",
-   "nces": "120018008232",
-   "state": "FL",
-   "city": "Miami",
-   "district": "Broward",
-   "enrollment": 370,
-   "level": "middle",
-   "domain": "browardschools.com",
-   "url": "https://www.browardschools.com/",
-   "colors": {
-    "primary": "#f4c436",
-    "secondary": "#1474a4"
-   },
-   "logo": "https://media.brand.dev/9704e121-323f-4c6a-bb8e-d3c825d215da.png",
-   "logoAny": "https://media.brand.dev/9704e121-323f-4c6a-bb8e-d3c825d215da.png",
-   "showColors": true,
-   "showLogo": true,
-   "tier": 0.5,
-   "source": "district-enrichment"
-  },
-  "somerset-acad-middle-miramar": {
+  "somerset-acad-m-cxk": {
    "name": "Somerset Academy Middle (Miramar Campus)",
    "nces": "120018004472",
    "state": "FL",
@@ -13002,7 +12918,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "somerset-acad-riverside-ch-ms": {
+  "somerset-acad-ri-fl": {
    "name": "Somerset Academy Riverside Charter Middle School",
    "nces": "120018008195",
    "state": "FL",
@@ -13023,7 +12939,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "somerset-acad-village-ch-ms": {
+  "somerset-acad-vi-fl": {
    "name": "Somerset Academy Village Charter Middle School",
    "nces": "120018007806",
    "state": "FL",
@@ -13044,7 +12960,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "somerset-acad-wellington-hs": {
+  "somerset-acad-we-fl": {
    "name": "Somerset Academy Wellington High School",
    "nces": "120150010696",
    "state": "FL",
@@ -13065,7 +12981,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "somerset-arts-conservatory": {
+  "somerset-arts-co-fl": {
    "name": "Somerset Arts Conservatory",
    "nces": "120018004463",
    "state": "FL",
@@ -13086,7 +13002,28 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "somerset-college-prep-acad-hs": {
+  "somerset-boynto-fl": {
+   "name": "Somerset Academy Canyons Middle School",
+   "nces": "120150008251",
+   "state": "FL",
+   "city": "Boynton Beach",
+   "district": "Palm Beach",
+   "enrollment": 597,
+   "level": "middle",
+   "domain": "palmbeachschools.org",
+   "url": "https://www.palmbeachschools.org/",
+   "colors": {
+    "primary": "#1c2d5d",
+    "secondary": "#aa0d34"
+   },
+   "logo": "https://media.brand.dev/29a59f33-7efc-455e-978d-af339859855b.png",
+   "logoAny": "https://media.brand.dev/29a59f33-7efc-455e-978d-af339859855b.png",
+   "showColors": true,
+   "showLogo": true,
+   "tier": 0.5,
+   "source": "district-enrichment"
+  },
+  "somerset-c-miami-fl": {
    "name": "Somerset College Preparatory Academy South High School",
    "nces": "120039008993",
    "state": "FL",
@@ -13107,13 +13044,34 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "somerset-prep-acad-ch-high-at-lauderda": {
-   "name": "Somerset Preparatory Academy Charter High at North Lauderda",
-   "nces": "120018007912",
+  "somerset-homest-fl": {
+   "name": "Somerset Academy Charter High School",
+   "nces": "120039003975",
    "state": "FL",
-   "city": "North Lauderdale",
+   "city": "Homestead",
+   "district": "Miami-Dade",
+   "enrollment": 971,
+   "level": "high",
+   "domain": "dadeschools.net",
+   "url": "https://www.dadeschools.net/",
+   "colors": {
+    "primary": "#189df7",
+    "secondary": "#73c3f9"
+   },
+   "logo": "https://media.brand.dev/490d2464-7789-421a-ab86-d51d9528c28d.png",
+   "logoAny": "https://media.brand.dev/490d2464-7789-421a-ab86-d51d9528c28d.png",
+   "showColors": true,
+   "showLogo": true,
+   "tier": 0.5,
+   "source": "district-enrichment"
+  },
+  "somerset-mirama-fl": {
+   "name": "Somerset Academy Charter High School Miramar Campus",
+   "nces": "120018007921",
+   "state": "FL",
+   "city": "Miramar",
    "district": "Broward",
-   "enrollment": 349,
+   "enrollment": 325,
    "level": "high",
    "domain": "browardschools.com",
    "url": "https://www.browardschools.com/",
@@ -13128,7 +13086,49 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "somerset-prep-acad-high-homestead": {
+  "somerset-pembro-fl": {
+   "name": "Somerset Academy Charter High",
+   "nces": "120018003823",
+   "state": "FL",
+   "city": "Pembroke Pines",
+   "district": "Broward",
+   "enrollment": 1450,
+   "level": "high",
+   "domain": "browardschools.com",
+   "url": "https://www.browardschools.com/",
+   "colors": {
+    "primary": "#f4c436",
+    "secondary": "#1474a4"
+   },
+   "logo": "https://media.brand.dev/9704e121-323f-4c6a-bb8e-d3c825d215da.png",
+   "logoAny": "https://media.brand.dev/9704e121-323f-4c6a-bb8e-d3c825d215da.png",
+   "showColors": true,
+   "showLogo": true,
+   "tier": 0.5,
+   "source": "district-enrichment"
+  },
+  "somerset-prep-a-jw0": {
+   "name": "Somerset Preparatory Academy Middle School (Homestead)",
+   "nces": "120039008688",
+   "state": "FL",
+   "city": "Homestead",
+   "district": "Miami-Dade",
+   "enrollment": 385,
+   "level": "middle",
+   "domain": "dadeschools.net",
+   "url": "https://www.dadeschools.net/",
+   "colors": {
+    "primary": "#189df7",
+    "secondary": "#73c3f9"
+   },
+   "logo": "https://media.brand.dev/490d2464-7789-421a-ab86-d51d9528c28d.png",
+   "logoAny": "https://media.brand.dev/490d2464-7789-421a-ab86-d51d9528c28d.png",
+   "showColors": true,
+   "showLogo": true,
+   "tier": 0.5,
+   "source": "district-enrichment"
+  },
+  "somerset-prep-a-jxp": {
    "name": "Somerset Preparatory Academy High School Homestead",
    "nces": "120039008749",
    "state": "FL",
@@ -13149,22 +13149,22 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "somerset-prep-acad-middle-homestead": {
-   "name": "Somerset Preparatory Academy Middle School (Homestead)",
-   "nces": "120039008688",
+  "somerset-prep-ac-fl": {
+   "name": "Somerset Preparatory Academy Charter High at North Lauderda",
+   "nces": "120018007912",
    "state": "FL",
-   "city": "Homestead",
-   "district": "Miami-Dade",
-   "enrollment": 385,
-   "level": "middle",
-   "domain": "dadeschools.net",
-   "url": "https://www.dadeschools.net/",
+   "city": "North Lauderdale",
+   "district": "Broward",
+   "enrollment": 349,
+   "level": "high",
+   "domain": "browardschools.com",
+   "url": "https://www.browardschools.com/",
    "colors": {
-    "primary": "#189df7",
-    "secondary": "#73c3f9"
+    "primary": "#f4c436",
+    "secondary": "#1474a4"
    },
-   "logo": "https://media.brand.dev/490d2464-7789-421a-ab86-d51d9528c28d.png",
-   "logoAny": "https://media.brand.dev/490d2464-7789-421a-ab86-d51d9528c28d.png",
+   "logo": "https://media.brand.dev/9704e121-323f-4c6a-bb8e-d3c825d215da.png",
+   "logoAny": "https://media.brand.dev/9704e121-323f-4c6a-bb8e-d3c825d215da.png",
    "showColors": true,
    "showLogo": true,
    "tier": 0.5,
@@ -13401,7 +13401,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "spanish-river-comm-hs": {
+  "spanish-river-co-fl": {
    "name": "Spanish River Community High School",
    "nces": "120150002383",
    "state": "FL",
@@ -13422,28 +13422,28 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "sports-leadership-arts-management-ch-high-nort": {
-   "name": "Sports Leadership Arts Management Charter High School (Nort",
-   "nces": "120039008726",
+  "sports-le-west-p-fl": {
+   "name": "Sports Leadership and Management (Slam) Middle School Palm",
+   "nces": "120150008562",
    "state": "FL",
-   "city": "North Miami Beach",
-   "district": "Miami-Dade",
-   "enrollment": 278,
-   "level": "high",
-   "domain": "dadeschools.net",
-   "url": "https://www.dadeschools.net/",
+   "city": "West Palm Beach",
+   "district": "Palm Beach",
+   "enrollment": 324,
+   "level": "middle",
+   "domain": "palmbeachschools.org",
+   "url": "https://www.palmbeachschools.org/",
    "colors": {
-    "primary": "#189df7",
-    "secondary": "#73c3f9"
+    "primary": "#1c2d5d",
+    "secondary": "#aa0d34"
    },
-   "logo": "https://media.brand.dev/490d2464-7789-421a-ab86-d51d9528c28d.png",
-   "logoAny": "https://media.brand.dev/490d2464-7789-421a-ab86-d51d9528c28d.png",
+   "logo": "https://media.brand.dev/29a59f33-7efc-455e-978d-af339859855b.png",
+   "logoAny": "https://media.brand.dev/29a59f33-7efc-455e-978d-af339859855b.png",
    "showColors": true,
    "showLogo": true,
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "sports-leadership-arts-management-ch-hs": {
+  "sports-lea-miami-fl": {
    "name": "Sports Leadership Arts Management Charter High School",
    "nces": "120039007845",
    "state": "FL",
@@ -13464,28 +13464,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "sports-leadership-management-ch-middle-scho": {
-   "name": "Sports Leadership and Management Charter School Middle Scho",
-   "nces": "120039008248",
-   "state": "FL",
-   "city": "Miami",
-   "district": "Miami-Dade",
-   "enrollment": 893,
-   "level": "middle",
-   "domain": "dadeschools.net",
-   "url": "https://www.dadeschools.net/",
-   "colors": {
-    "primary": "#189df7",
-    "secondary": "#73c3f9"
-   },
-   "logo": "https://media.brand.dev/490d2464-7789-421a-ab86-d51d9528c28d.png",
-   "logoAny": "https://media.brand.dev/490d2464-7789-421a-ab86-d51d9528c28d.png",
-   "showColors": true,
-   "showLogo": true,
-   "tier": 0.5,
-   "source": "district-enrichment"
-  },
-  "sports-leadership-management-slam-middle-nor": {
+  "sports-lea-north-fl": {
    "name": "Sports Leadership and Management (Slam) Middle School - Nor",
    "nces": "120039008621",
    "state": "FL",
@@ -13506,22 +13485,43 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "sports-leadership-management-slam-middle-palm": {
-   "name": "Sports Leadership and Management (Slam) Middle School Palm",
-   "nces": "120150008562",
+  "sports-leadersh-jjs": {
+   "name": "Sports Leadership and Management Charter School Middle Scho",
+   "nces": "120039008248",
    "state": "FL",
-   "city": "West Palm Beach",
-   "district": "Palm Beach",
-   "enrollment": 324,
+   "city": "Miami",
+   "district": "Miami-Dade",
+   "enrollment": 893,
    "level": "middle",
-   "domain": "palmbeachschools.org",
-   "url": "https://www.palmbeachschools.org/",
+   "domain": "dadeschools.net",
+   "url": "https://www.dadeschools.net/",
    "colors": {
-    "primary": "#1c2d5d",
-    "secondary": "#aa0d34"
+    "primary": "#189df7",
+    "secondary": "#73c3f9"
    },
-   "logo": "https://media.brand.dev/29a59f33-7efc-455e-978d-af339859855b.png",
-   "logoAny": "https://media.brand.dev/29a59f33-7efc-455e-978d-af339859855b.png",
+   "logo": "https://media.brand.dev/490d2464-7789-421a-ab86-d51d9528c28d.png",
+   "logoAny": "https://media.brand.dev/490d2464-7789-421a-ab86-d51d9528c28d.png",
+   "showColors": true,
+   "showLogo": true,
+   "tier": 0.5,
+   "source": "district-enrichment"
+  },
+  "sports-leadershi-fl": {
+   "name": "Sports Leadership Arts Management Charter High School (Nort",
+   "nces": "120039008726",
+   "state": "FL",
+   "city": "North Miami Beach",
+   "district": "Miami-Dade",
+   "enrollment": 278,
+   "level": "high",
+   "domain": "dadeschools.net",
+   "url": "https://www.dadeschools.net/",
+   "colors": {
+    "primary": "#189df7",
+    "secondary": "#73c3f9"
+   },
+   "logo": "https://media.brand.dev/490d2464-7789-421a-ab86-d51d9528c28d.png",
+   "logoAny": "https://media.brand.dev/490d2464-7789-421a-ab86-d51d9528c28d.png",
    "showColors": true,
    "showLogo": true,
    "tier": 0.5,
@@ -13611,7 +13611,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "stellar-leadership-acad": {
+  "stellar-leadersh-fl": {
    "name": "Stellar Leadership Academy",
    "nces": "120039005495",
    "state": "FL",
@@ -13758,7 +13758,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "suned-high-broward-ft-lauderdale-fl": {
+  "suned-hig-ft-lau-fl": {
    "name": "Suned High of South Broward",
    "nces": "120018008861",
    "state": "FL",
@@ -13779,7 +13779,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "suned-high-broward-margate-fl": {
+  "suned-hig-margat-fl": {
    "name": "Suned High School of North Broward",
    "nces": "120018008386",
    "state": "FL",
@@ -13884,7 +13884,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "sunshine-high-greater-orlando": {
+  "sunshine-high-gr-fl": {
    "name": "Sunshine High School-Greater Orlando Campus",
    "nces": "120144008152",
    "state": "FL",
@@ -14010,7 +14010,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "terra-environmental-research-institute": {
+  "terra-environmen-fl": {
    "name": "Terra Environmental Research Institute",
    "nces": "120039007634",
    "state": "FL",
@@ -14367,7 +14367,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "turner-guilford-knight": {
+  "turner-guilford-fl": {
    "name": "Turner/Guilford/Knight",
    "nces": "120039007278",
    "state": "FL",
@@ -14451,7 +14451,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "ucp-transitional-learning-acad-ch": {
+  "ucp-transitional-fl": {
    "name": "Ucp Transitional Learning Academy Charter",
    "nces": "120144007944",
    "state": "FL",
@@ -14493,7 +14493,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "universal-education-ctr": {
+  "universal-educat-fl": {
    "name": "Universal Education Center",
    "nces": "120144007612",
    "state": "FL",
@@ -14682,7 +14682,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "waterbury-arts-magnet": {
+  "waterbury-arts-m-ct": {
    "name": "Waterbury Arts Magnet School",
    "nces": "090483001396",
    "state": "CT",
@@ -14703,7 +14703,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "waterbury-career-acad": {
+  "waterbury-career-ct": {
    "name": "Waterbury Career Academy",
    "nces": "090483001638",
    "state": "CT",
@@ -14808,7 +14808,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "wellington-landings-ms": {
+  "wellington-landi-fl": {
    "name": "Wellington Landings Middle",
    "nces": "120150002578",
    "state": "FL",
@@ -15018,7 +15018,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "western-pines-comm-ms": {
+  "western-pines-co-fl": {
    "name": "Western Pines Community Middle",
    "nces": "120150003225",
    "state": "FL",
@@ -15081,7 +15081,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "westland-hialeah-shs": {
+  "westland-hialeah-fl": {
    "name": "Westland Hialeah Senior High School",
    "nces": "120039005861",
    "state": "FL",
@@ -15186,7 +15186,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "westside-middle-acad": {
+  "westside-middle-ct": {
    "name": "Westside Middle School Academy",
    "nces": "090102001691",
    "state": "CT",
@@ -15249,7 +15249,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "whiddon-rodgers-education-ctr": {
+  "whiddon-rodgers-fl": {
    "name": "Whiddon Rodgers Education Center",
    "nces": "120018003027",
    "state": "FL",
@@ -15396,7 +15396,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "william-turner-tech-arts-hs": {
+  "william-turner-t-fl": {
    "name": "William H. Turner Technical Arts High School",
    "nces": "120039001478",
    "state": "FL",
@@ -15648,7 +15648,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "workforce-advantage-acad-ch": {
+  "workforce-advant-fl": {
    "name": "Workforce Advantage Academy Charter",
    "nces": "120144004011",
    "state": "FL",
@@ -15711,7 +15711,7 @@
    "tier": 0.5,
    "source": "district-enrichment"
   },
-  "young-womens-prep-acad": {
+  "young-womens-pre-fl": {
    "name": "Young Womens Preparatory Academy",
    "nces": "120039007016",
    "state": "FL",

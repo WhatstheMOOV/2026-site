@@ -4,7 +4,7 @@
  "count": 271,
  "schools": [
   {
-   "slug": "acad-arts-careers-tech",
+   "slug": "acad-arts-career-nv",
    "name": "Academy of Arts Careers & Tech",
    "nces": "320048000664",
    "state": "NV",
@@ -17,7 +17,7 @@
    "level": "high"
   },
   {
-   "slug": "acad-career-education",
+   "slug": "acad-career-educ-nv",
    "name": "Academy for Career Education",
    "nces": "320048000562",
    "state": "NV",
@@ -30,7 +30,7 @@
    "level": "high"
   },
   {
-   "slug": "acceleration-acad-nv",
+   "slug": "acceleration-aca-nv",
    "name": "Acceleration Academy",
    "nces": "320006000950",
    "state": "NV",
@@ -56,7 +56,7 @@
    "level": "middle"
   },
   {
-   "slug": "advanced-technologies-acad-hs",
+   "slug": "advanced-technol-nv",
    "name": "Advanced Technologies Academy HS",
    "nces": "320006000419",
    "state": "NV",
@@ -121,7 +121,7 @@
    "level": "high"
   },
   {
-   "slug": "archie-clayton-pre-acad",
+   "slug": "archie-clayton-p-nv",
    "name": "Archie Clayton Pre-A.P. Academy",
    "nces": "320048000204",
    "state": "NV",
@@ -147,7 +147,7 @@
    "level": "high"
   },
   {
-   "slug": "bailey-dr-william-ms",
+   "slug": "bailey-dr-willia-nv",
    "name": "Bailey Dr William H MS",
    "nces": "320006000663",
    "state": "NV",
@@ -160,7 +160,7 @@
    "level": "middle"
   },
   {
-   "slug": "basic-acad-int-studies-hs",
+   "slug": "basic-acad-int-s-nv",
    "name": "Basic Academy of Int'l Studies HS",
    "nces": "320006000007",
    "state": "NV",
@@ -173,7 +173,7 @@
    "level": "high"
   },
   {
-   "slug": "battle-born-youth-challenge-acad",
+   "slug": "battle-born-yout-nv",
    "name": "Battle Born Youth Challenge Academy",
    "nces": "320012000969",
    "state": "NV",
@@ -186,7 +186,7 @@
    "level": "high"
   },
   {
-   "slug": "battle-mountain-hs-nv",
+   "slug": "battle-mountain-nv",
    "name": "Battle Mountain High School",
    "nces": "320024000163",
    "state": "NV",
@@ -329,7 +329,7 @@
    "level": "middle"
   },
   {
-   "slug": "burk-horizon-sw-sunset-hs",
+   "slug": "burk-horizon-sw-nv",
    "name": "Burk Horizon-Southwest Sunset HS",
    "nces": "320006000313",
    "state": "NV",
@@ -342,7 +342,7 @@
    "level": "high"
   },
   {
-   "slug": "burkholder-lyal-acad-environmental-sci",
+   "slug": "burkholder-lyal-nv",
    "name": "Burkholder Lyal Academy of Environmental Science",
    "nces": "320006000738",
    "state": "NV",
@@ -368,7 +368,7 @@
    "level": "high"
   },
   {
-   "slug": "cadwallader-ralph-ms",
+   "slug": "cadwallader-ralp-nv",
    "name": "Cadwallader Ralph MS",
    "nces": "320006000590",
    "state": "NV",
@@ -381,7 +381,7 @@
    "level": "middle"
   },
   {
-   "slug": "canarelli-lawrence-heidi-ms",
+   "slug": "canarelli-lawren-nv",
    "name": "Canarelli Lawrence & Heidi MS",
    "nces": "320006000591",
    "state": "NV",
@@ -407,7 +407,7 @@
    "level": "middle"
   },
   {
-   "slug": "canyon-springs-hs-nv",
+   "slug": "canyon-springs-h-nv",
    "name": "Canyon Springs HS",
    "nces": "320006000567",
    "state": "NV",
@@ -511,7 +511,7 @@
    "level": "high"
   },
   {
-   "slug": "central-tech-training-acad",
+   "slug": "central-tech-tra-nv",
    "name": "Central Technical Training Academy",
    "nces": "320006000970",
    "state": "NV",
@@ -589,7 +589,7 @@
    "level": "high"
   },
   {
-   "slug": "clark-co-detention-ctr-shs",
+   "slug": "clark-co-detenti-nv",
    "name": "Clark County Detention Ctr J-SHS",
    "nces": "320006000294",
    "state": "NV",
@@ -667,7 +667,7 @@
    "level": "high"
   },
   {
-   "slug": "coral-acad-sandy-ridge",
+   "slug": "coral-acad-sandy-nv",
    "name": "Coral Academy Sandy Ridge",
    "nces": "320000100742",
    "state": "NV",
@@ -745,7 +745,7 @@
    "level": "middle"
   },
   {
-   "slug": "cowan-academic-ctr-shs",
+   "slug": "cowan-academic-c-nv",
    "name": "Cowan Academic Center J-SHS",
    "nces": "320006000597",
    "state": "NV",
@@ -849,7 +849,7 @@
    "level": "middle"
   },
   {
-   "slug": "del-sol-acad-performing-arts-hs",
+   "slug": "del-sol-acad-per-nv",
    "name": "Del Sol Academy of Performing Arts HS",
    "nces": "320006000571",
    "state": "NV",
@@ -875,20 +875,7 @@
    "level": "high"
   },
   {
-   "slug": "democracy-prep-at-agassi-hs",
-   "name": "Democracy Prep at Agassi High",
-   "nces": "320000100882",
-   "state": "NV",
-   "city": "Las Vegas",
-   "district": "State Sponsored Charter Schools",
-   "leaid": "3200001",
-   "zip": "89106",
-   "phone": "(646)574-6956",
-   "enrollment": 314,
-   "level": "high"
-  },
-  {
-   "slug": "democracy-prep-at-agassi-ms",
+   "slug": "democracy-las-ve-nv",
    "name": "Democracy Prep at Agassi Middle",
    "nces": "320000100884",
    "state": "NV",
@@ -899,6 +886,19 @@
    "phone": "(646)574-6956",
    "enrollment": 362,
    "level": "middle"
+  },
+  {
+   "slug": "democracy-prep-a-nv",
+   "name": "Democracy Prep at Agassi High",
+   "nces": "320000100882",
+   "state": "NV",
+   "city": "Las Vegas",
+   "district": "State Sponsored Charter Schools",
+   "leaid": "3200001",
+   "zip": "89106",
+   "phone": "(646)574-6956",
+   "enrollment": 314,
+   "level": "high"
   },
   {
    "slug": "desert-oasis-hs-nv",
@@ -979,7 +979,7 @@
    "level": "high"
   },
   {
-   "slug": "douglas-nevada-online",
+   "slug": "douglas-nevada-o-nv",
    "name": "Douglas Nevada Online",
    "nces": "320009000951",
    "state": "NV",
@@ -1005,7 +1005,7 @@
    "level": "high"
   },
   {
-   "slug": "e-career-tech-acad-hs",
+   "slug": "e-career-tech-ac-nv",
    "name": "East Career and Technical Academy HS",
    "nces": "320006000748",
    "state": "NV",
@@ -1161,7 +1161,7 @@
    "level": "high"
   },
   {
-   "slug": "escobedo-edmundo-eddie-sr-ms",
+   "slug": "escobedo-edmundo-nv",
    "name": "Escobedo Edmundo Eddie Sr MS",
    "nces": "320006000739",
    "state": "NV",
@@ -1174,7 +1174,7 @@
    "level": "middle"
   },
   {
-   "slug": "esmeralda-virtual-hs",
+   "slug": "esmeralda-virtua-nv",
    "name": "Esmeralda Virtual High School",
    "nces": "320015000943",
    "state": "NV",
@@ -1213,7 +1213,7 @@
    "level": "high"
   },
   {
-   "slug": "explore-knowledge-acad-shs",
+   "slug": "explore-knowledg-nv",
    "name": "Explore Knowledge Academy J-SHS",
    "nces": "320006000707",
    "state": "NV",
@@ -1226,7 +1226,7 @@
    "level": "high"
   },
   {
-   "slug": "faiss-wilbur-theresa-ms",
+   "slug": "faiss-wilbur-the-nv",
    "name": "Faiss Wilbur & Theresa MS",
    "nces": "320006000730",
    "state": "NV",
@@ -1265,7 +1265,7 @@
    "level": "middle"
   },
   {
-   "slug": "fertitta-victoria-ms",
+   "slug": "fertitta-victori-nv",
    "name": "Fertitta Victoria MS",
    "nces": "320006000554",
    "state": "NV",
@@ -1330,7 +1330,7 @@
    "level": "middle"
   },
   {
-   "slug": "fremont-john-professional-dev-ms",
+   "slug": "fremont-john-pro-nv",
    "name": "Fremont John C Professional Dev MS",
    "nces": "320006000059",
    "state": "NV",
@@ -1434,7 +1434,7 @@
    "level": "middle"
   },
   {
-   "slug": "george-dilworth-acad",
+   "slug": "george-dilworth-nv",
    "name": "George L. Dilworth S.T.E.M Academy",
    "nces": "320048000216",
    "state": "NV",
@@ -1460,7 +1460,7 @@
    "level": "high"
   },
   {
-   "slug": "gibson-robert-ms-leadership-acad",
+   "slug": "gibson-robert-ms-nv",
    "name": "Gibson Robert O MS Leadership Academy",
    "nces": "320006000094",
    "state": "NV",
@@ -1499,7 +1499,7 @@
    "level": "high"
   },
   {
-   "slug": "greenspun-barbara-hank-jhs",
+   "slug": "greenspun-barbar-nv",
    "name": "Greenspun Barbara & Hank JHS",
    "nces": "320006000402",
    "state": "NV",
@@ -1525,7 +1525,7 @@
    "level": "middle"
   },
   {
-   "slug": "gunderson-barry-june-ms",
+   "slug": "gunderson-barry-nv",
    "name": "Gunderson Barry and June MS",
    "nces": "320006000947",
    "state": "NV",
@@ -1538,7 +1538,7 @@
    "level": "middle"
   },
   {
-   "slug": "harney-kathleen-tim-ms",
+   "slug": "harney-kathleen-nv",
    "name": "Harney Kathleen & Tim MS",
    "nces": "320006000553",
    "state": "NV",
@@ -1564,7 +1564,7 @@
    "level": "middle"
   },
   {
-   "slug": "high-desert-state-prison-yop",
+   "slug": "high-desert-stat-nv",
    "name": "High Desert State Prison YOP",
    "nces": "320006000847",
    "state": "NV",
@@ -1577,7 +1577,7 @@
    "level": "high"
   },
   {
-   "slug": "hughes-charles-arthur-ms",
+   "slug": "hughes-charles-a-nv",
    "name": "Hughes Charles Arthur MS",
    "nces": "320006000592",
    "state": "NV",
@@ -1642,7 +1642,7 @@
    "level": "high"
   },
   {
-   "slug": "indian-springs-hs-nv",
+   "slug": "indian-springs-h-nv",
    "name": "Indian Springs HS",
    "nces": "320006000686",
    "state": "NV",
@@ -1655,7 +1655,7 @@
    "level": "high"
   },
   {
-   "slug": "indian-springs-ms-nv",
+   "slug": "indian-springs-m-nv",
    "name": "Indian Springs MS",
    "nces": "320006000699",
    "state": "NV",
@@ -1681,7 +1681,7 @@
    "level": "high"
   },
   {
-   "slug": "innovations-int-ch-shs",
+   "slug": "innovations-int-nv",
    "name": "Innovations Int'l Charter J-SHS",
    "nces": "320006000749",
    "state": "NV",
@@ -1733,7 +1733,7 @@
    "level": "high"
   },
   {
-   "slug": "johnson-walter-jhs-acad-int-studies",
+   "slug": "johnson-walter-j-nv",
    "name": "Johnson Walter JHS Academy of Int'l Studies",
    "nces": "320006000403",
    "state": "NV",
@@ -1746,7 +1746,7 @@
    "level": "middle"
   },
   {
-   "slug": "johnston-carroll-stem-acad-env-studies",
+   "slug": "johnston-carroll-nv",
    "name": "Johnston Carroll M STEM Academy of Env Studies",
    "nces": "320006000672",
    "state": "NV",
@@ -1759,7 +1759,7 @@
    "level": "middle"
   },
   {
-   "slug": "juvenile-detention-6-12-shs",
+   "slug": "juvenile-detenti-nv",
    "name": "Juvenile Detention 6-12 J-SHS",
    "nces": "320006000020",
    "state": "NV",
@@ -1811,7 +1811,7 @@
    "level": "middle"
   },
   {
-   "slug": "las-vegas-acad-arts-hs",
+   "slug": "las-vegas-acad-a-nv",
    "name": "Las Vegas Academy of the Arts HS",
    "nces": "320006000277",
    "state": "NV",
@@ -1850,7 +1850,7 @@
    "level": "high"
   },
   {
-   "slug": "lawrence-clifford-jhs",
+   "slug": "lawrence-cliffor-nv",
    "name": "Lawrence Clifford J JHS",
    "nces": "320006000490",
    "state": "NV",
@@ -1863,7 +1863,7 @@
    "level": "middle"
   },
   {
-   "slug": "leadership-acad-nevada",
+   "slug": "leadership-acad-nv",
    "name": "Leadership Academy of Nevada",
    "nces": "320000100886",
    "state": "NV",
@@ -1876,7 +1876,7 @@
    "level": "high"
   },
   {
-   "slug": "leavitt-justice-myron-ms",
+   "slug": "leavitt-justice-nv",
    "name": "Leavitt Justice Myron E MS",
    "nces": "320006000534",
    "state": "NV",
@@ -2019,7 +2019,7 @@
    "level": "middle"
   },
   {
-   "slug": "mannion-jack-terry-ms",
+   "slug": "mannion-jack-ter-nv",
    "name": "Mannion Jack & Terry MS",
    "nces": "320006000578",
    "state": "NV",
@@ -2097,7 +2097,7 @@
    "level": "middle"
   },
   {
-   "slug": "miley-achievement-ctr-shs",
+   "slug": "miley-achievemen-nv",
    "name": "Miley Achievement Ctr J-SHS",
    "nces": "320006000694",
    "state": "NV",
@@ -2175,7 +2175,7 @@
    "level": "high"
   },
   {
-   "slug": "molasky-irwin-susan-jhs",
+   "slug": "molasky-irwin-su-nv",
    "name": "Molasky Irwin & Susan JHS",
    "nces": "320006000474",
    "state": "NV",
@@ -2188,7 +2188,7 @@
    "level": "middle"
   },
   {
-   "slug": "monaco-mario-joanne-ms",
+   "slug": "monaco-mario-joa-nv",
    "name": "Monaco Mario C & JoAnne MS",
    "nces": "320006000536",
    "state": "NV",
@@ -2214,7 +2214,7 @@
    "level": "high"
   },
   {
-   "slug": "ne-career-tech-acad-hs",
+   "slug": "ne-career-tech-a-nv",
    "name": "Northeast Career and Technical Academy HS",
    "nces": "320006000977",
    "state": "NV",
@@ -2227,7 +2227,7 @@
    "level": "high"
   },
   {
-   "slug": "nevada-connections-acad",
+   "slug": "nevada-connectio-nv",
    "name": "Nevada Connections Academy",
    "nces": "320000100731",
    "state": "NV",
@@ -2240,20 +2240,7 @@
    "level": "high"
   },
   {
-   "slug": "nevada-state-high-downtown",
-   "name": "Nevada State High School Downtown",
-   "nces": "320000100900",
-   "state": "NV",
-   "city": "Las Vegas",
-   "district": "State Sponsored Charter Schools",
-   "leaid": "3200001",
-   "zip": "89101",
-   "phone": "(702)953-2600",
-   "enrollment": 22,
-   "level": "high"
-  },
-  {
-   "slug": "nevada-state-high-downtown-henderson",
+   "slug": "nevada-st-hender-nv",
    "name": "Nevada State High School Downtown Henderson",
    "nces": "320000100944",
    "state": "NV",
@@ -2266,46 +2253,7 @@
    "level": "high"
   },
   {
-   "slug": "nevada-state-high-henderson",
-   "name": "Nevada State High School Henderson",
-   "nces": "320000100608",
-   "state": "NV",
-   "city": "Henderson",
-   "district": "State Sponsored Charter Schools",
-   "leaid": "3200001",
-   "zip": "89074",
-   "phone": "(702)953-2600",
-   "enrollment": 182,
-   "level": "high"
-  },
-  {
-   "slug": "nevada-state-high-ii-meadowwood",
-   "name": "Nevada State High School II Meadowwood",
-   "nces": "320000100924",
-   "state": "NV",
-   "city": "Reno",
-   "district": "State Sponsored Charter Schools",
-   "leaid": "3200001",
-   "zip": "89511",
-   "phone": "(702)953-2600",
-   "enrollment": 12,
-   "level": "high"
-  },
-  {
-   "slug": "nevada-state-high-las-vegas",
-   "name": "Nevada State High School North Las Vegas",
-   "nces": "320000100965",
-   "state": "NV",
-   "city": "North Las Vegas",
-   "district": "State Sponsored Charter Schools",
-   "leaid": "3200001",
-   "zip": "89031",
-   "phone": "(702)953-2600",
-   "enrollment": 55,
-   "level": "high"
-  },
-  {
-   "slug": "nevada-state-high-nw",
+   "slug": "nevada-st-las-ve-nv",
    "name": "Nevada State High School Northwest",
    "nces": "320000100948",
    "state": "NV",
@@ -2318,7 +2266,46 @@
    "level": "high"
   },
   {
-   "slug": "nevada-state-high-summerlin",
+   "slug": "nevada-sta-north-nv",
+   "name": "Nevada State High School North Las Vegas",
+   "nces": "320000100965",
+   "state": "NV",
+   "city": "North Las Vegas",
+   "district": "State Sponsored Charter Schools",
+   "leaid": "3200001",
+   "zip": "89031",
+   "phone": "(702)953-2600",
+   "enrollment": 55,
+   "level": "high"
+  },
+  {
+   "slug": "nevada-stat-reno-nv",
+   "name": "Nevada State High School II Meadowwood",
+   "nces": "320000100924",
+   "state": "NV",
+   "city": "Reno",
+   "district": "State Sponsored Charter Schools",
+   "leaid": "3200001",
+   "zip": "89511",
+   "phone": "(702)953-2600",
+   "enrollment": 12,
+   "level": "high"
+  },
+  {
+   "slug": "nevada-state-hi-pvk",
+   "name": "Nevada State High School Henderson",
+   "nces": "320000100608",
+   "state": "NV",
+   "city": "Henderson",
+   "district": "State Sponsored Charter Schools",
+   "leaid": "3200001",
+   "zip": "89074",
+   "phone": "(702)953-2600",
+   "enrollment": 182,
+   "level": "high"
+  },
+  {
+   "slug": "nevada-state-hi-q3r",
    "name": "Nevada State High School Summerlin",
    "nces": "320000100903",
    "state": "NV",
@@ -2331,7 +2318,7 @@
    "level": "high"
   },
   {
-   "slug": "nevada-state-high-sunrise",
+   "slug": "nevada-state-hi-q4g",
    "name": "Nevada State High School Sunrise",
    "nces": "320000100928",
    "state": "NV",
@@ -2344,7 +2331,7 @@
    "level": "high"
   },
   {
-   "slug": "nevada-state-high-sw",
+   "slug": "nevada-state-hi-q4p",
    "name": "Nevada State High School Southwest",
    "nces": "320000100937",
    "state": "NV",
@@ -2354,6 +2341,19 @@
    "zip": "89113",
    "phone": "(702)953-2600",
    "enrollment": 145,
+   "level": "high"
+  },
+  {
+   "slug": "nevada-state-hig-nv",
+   "name": "Nevada State High School Downtown",
+   "nces": "320000100900",
+   "state": "NV",
+   "city": "Las Vegas",
+   "district": "State Sponsored Charter Schools",
+   "leaid": "3200001",
+   "zip": "89101",
+   "phone": "(702)953-2600",
+   "enrollment": 22,
    "level": "high"
   },
   {
@@ -2383,7 +2383,7 @@
    "level": "high"
   },
   {
-   "slug": "nv-learning-acad-shs",
+   "slug": "nv-learning-acad-nv",
    "name": "NV Learning Academy J-SHS",
    "nces": "320006000845",
    "state": "NV",
@@ -2396,7 +2396,7 @@
    "level": "high"
   },
   {
-   "slug": "nw-career-tech-acad-hs",
+   "slug": "nw-career-tech-a-nv",
    "name": "Northwest Career-Technical Academy HS",
    "nces": "320006000755",
    "state": "NV",
@@ -2409,7 +2409,7 @@
    "level": "high"
   },
   {
-   "slug": "o-callaghan-mike-ms-i3-learn-acad",
+   "slug": "o-callaghan-mike-nv",
    "name": "O'Callaghan Mike MS i3 Learn Academy",
    "nces": "320006000404",
    "state": "NV",
@@ -2487,20 +2487,7 @@
    "level": "middle"
   },
   {
-   "slug": "pahranagat-valley-hs",
-   "name": "Pahranagat Valley High School",
-   "nces": "320027000171",
-   "state": "NV",
-   "city": "Alamo",
-   "district": "Lincoln",
-   "leaid": "3200270",
-   "zip": "89001",
-   "phone": "(775)725-3321",
-   "enrollment": 90,
-   "level": "high"
-  },
-  {
-   "slug": "pahranagat-valley-ms",
+   "slug": "pahranagat-alamo-nv",
    "name": "Pahranagat Valley Middle School",
    "nces": "320027000423",
    "state": "NV",
@@ -2511,6 +2498,19 @@
    "phone": "(775)725-3321",
    "enrollment": 71,
    "level": "middle"
+  },
+  {
+   "slug": "pahranagat-valle-nv",
+   "name": "Pahranagat Valley High School",
+   "nces": "320027000171",
+   "state": "NV",
+   "city": "Alamo",
+   "district": "Lincoln",
+   "leaid": "3200270",
+   "zip": "89001",
+   "phone": "(775)725-3321",
+   "enrollment": 90,
+   "level": "high"
   },
   {
    "slug": "pahrump-valley-hs",
@@ -2604,7 +2604,7 @@
    "level": "middle"
   },
   {
-   "slug": "peterson-academic-ctr-shs",
+   "slug": "peterson-academi-nv",
    "name": "Peterson Academic Center J-SHS",
    "nces": "320006000598",
    "state": "NV",
@@ -2617,7 +2617,7 @@
    "level": "high"
   },
   {
-   "slug": "pinecrest-acad-nevada-virtual",
+   "slug": "pinecrest-acad-n-nv",
    "name": "Pinecrest Academy of Nevada Virtual",
    "nces": "320000100976",
    "state": "NV",
@@ -2799,7 +2799,7 @@
    "level": "middle"
   },
   {
-   "slug": "schofield-jack-lund-ms",
+   "slug": "schofield-jack-l-nv",
    "name": "Schofield Jack Lund MS",
    "nces": "320006000537",
    "state": "NV",
@@ -2812,7 +2812,7 @@
    "level": "middle"
   },
   {
-   "slug": "se-career-tech-acad-hs",
+   "slug": "se-career-tech-a-nv",
    "name": "Southeast Career Technical Academy HS",
    "nces": "320006000796",
    "state": "NV",
@@ -2916,7 +2916,7 @@
    "level": "middle"
   },
   {
-   "slug": "silvestri-charles-jhs",
+   "slug": "silvestri-charle-nv",
    "name": "Silvestri Charles JHS",
    "nces": "320006000475",
    "state": "NV",
@@ -3072,7 +3072,7 @@
    "level": "high"
   },
   {
-   "slug": "summit-view-youth-shs",
+   "slug": "summit-view-yout-nv",
    "name": "Summit View Youth J-SHS",
    "nces": "320006000518",
    "state": "NV",
@@ -3085,7 +3085,7 @@
    "level": "high"
   },
   {
-   "slug": "sunrise-mountain-hs-nv",
+   "slug": "sunrise-mountain-nv",
    "name": "Sunrise Mountain HS",
    "nces": "320006000777",
    "state": "NV",
@@ -3098,7 +3098,7 @@
    "level": "high"
   },
   {
-   "slug": "sw-career-tech-acad-hs",
+   "slug": "sw-career-tech-a-nv",
    "name": "Southwest Career & Technical Academy HS",
    "nces": "320006000780",
    "state": "NV",
@@ -3124,7 +3124,7 @@
    "level": "middle"
   },
   {
-   "slug": "tarkanian-lois-jerry-ms",
+   "slug": "tarkanian-lois-j-nv",
    "name": "Tarkanian Lois & Jerry MS",
    "nces": "320006000700",
    "state": "NV",
@@ -3215,7 +3215,7 @@
    "level": "high"
   },
   {
-   "slug": "veterans-tribute-cta-hs",
+   "slug": "veterans-tribute-nv",
    "name": "Veterans Tribute CTA HS",
    "nces": "320006000778",
    "state": "NV",
@@ -3280,7 +3280,7 @@
    "level": "middle"
   },
   {
-   "slug": "w-career-tech-acad-hs",
+   "slug": "w-career-tech-ac-nv",
    "name": "West Career & Technical Academy HS",
    "nces": "320006000812",
    "state": "NV",
@@ -3293,7 +3293,7 @@
    "level": "high"
   },
   {
-   "slug": "w-prep-institute-shs",
+   "slug": "w-prep-institute-nv",
    "name": "West Preparatory Institute J-SHS",
    "nces": "320006000460",
    "state": "NV",
@@ -3423,7 +3423,7 @@
    "level": "middle"
   },
   {
-   "slug": "white-thurman-acad-arts-ms",
+   "slug": "white-thurman-ac-nv",
    "name": "White Thurman Academy of the Arts MS",
    "nces": "320006000127",
    "state": "NV",
@@ -3501,7 +3501,7 @@
    "level": "middle"
   },
   {
-   "slug": "young-women-leadership-acad-las-vegas",
+   "slug": "young-women-lead-nv",
    "name": "Young Women's Leadership Academy of Las Vegas",
    "nces": "320000100972",
    "state": "NV",

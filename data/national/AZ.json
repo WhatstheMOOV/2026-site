@@ -43,7 +43,7 @@
    "level": "high"
   },
   {
-   "slug": "aaec-paradise-valley",
+   "slug": "aaec-paradise-va-az",
    "name": "AAEC - Paradise Valley",
    "nces": "040010601892",
    "state": "AZ",
@@ -82,7 +82,7 @@
    "level": "high"
   },
   {
-   "slug": "acad-building-industries",
+   "slug": "acad-building-in-az",
    "name": "Academy of Building Industries",
    "nces": "040041402412",
    "state": "AZ",
@@ -121,7 +121,7 @@
    "level": "middle"
   },
   {
-   "slug": "acad-with-comm-partners",
+   "slug": "acad-with-comm-p-az",
    "name": "Academy with Community Partners",
    "nces": "040027601841",
    "state": "AZ",
@@ -134,7 +134,7 @@
    "level": "high"
   },
   {
-   "slug": "accelerated-learning-ctr",
+   "slug": "accelerated-lear-az",
    "name": "Accelerated Learning Center",
    "nces": "040012101581",
    "state": "AZ",
@@ -251,7 +251,7 @@
    "level": "middle"
   },
   {
-   "slug": "alternative-computerized-education-ace-ch-hs",
+   "slug": "alternative-comp-az",
    "name": "Alternative Computerized Education (ACE) Charter High School",
    "nces": "040007901008",
    "state": "AZ",
@@ -264,7 +264,7 @@
    "level": "high"
   },
   {
-   "slug": "alternative-high-indian-oasis-hs",
+   "slug": "alternative-high-az",
    "name": "Alternative High School (Indian Oasis High School)",
    "nces": "040395003222",
    "state": "AZ",
@@ -277,7 +277,7 @@
    "level": "high"
   },
   {
-   "slug": "alternative-middle-indian-oasis-ms",
+   "slug": "alternative-midd-az",
    "name": "Alternative Middle School (Indian Oasis Middle School)",
    "nces": "040395003210",
    "state": "AZ",
@@ -316,7 +316,7 @@
    "level": "middle"
   },
   {
-   "slug": "andrada-polytechnic-hs",
+   "slug": "andrada-polytech-az",
    "name": "Andrada Polytechnic High School",
    "nces": "040885003272",
    "state": "AZ",
@@ -420,20 +420,46 @@
    "level": "high"
   },
   {
-   "slug": "arizona-agribusiness-equine-ctr-estrella",
-   "name": "Arizona Agribusiness & Equine Center - Estrella",
-   "nces": "040082803199",
+   "slug": "arizona-a-phoeni-az",
+   "name": "Arizona Autism Charter School Upper School Campus",
+   "nces": "040091303512",
    "state": "AZ",
-   "city": "Avondale",
-   "district": "Arizona Agribusiness & Equine Center Inc. (90779)",
-   "leaid": "0400828",
-   "zip": "85007",
-   "phone": "(623)535-0754",
-   "enrollment": 335,
+   "city": "Phoenix",
+   "district": "Arizona Autism Charter Schools Inc. (91958)",
+   "leaid": "0400913",
+   "zip": "85014",
+   "phone": "(602)882-5544",
+   "enrollment": 307,
    "level": "high"
   },
   {
-   "slug": "arizona-agribusiness-equine-ctr-inc-mesa",
+   "slug": "arizona-a-presco-az",
+   "name": "Arizona Agribusiness & Equine Center Inc. - Prescott Valley",
+   "nces": "040083803243",
+   "state": "AZ",
+   "city": "Prescott Valley",
+   "district": "Arizona Agribusiness & Equine Center Inc. (91131)",
+   "leaid": "0400838",
+   "zip": "86314",
+   "phone": "(928)775-3200",
+   "enrollment": 327,
+   "level": "high"
+  },
+  {
+   "slug": "arizona-a-tucson-az",
+   "name": "Arizona Autism Charter School -Tucson Upper School Campus",
+   "nces": "040091303846",
+   "state": "AZ",
+   "city": "Tucson",
+   "district": "Arizona Autism Charter Schools Inc. (91958)",
+   "leaid": "0400913",
+   "zip": "85711",
+   "phone": "(602)882-5544",
+   "enrollment": 62,
+   "level": "high"
+  },
+  {
+   "slug": "arizona-agr-mesa-az",
    "name": "Arizona Agribusiness & Equine Center Inc. - Mesa",
    "nces": "040096903543",
    "state": "AZ",
@@ -446,16 +472,16 @@
    "level": "high"
   },
   {
-   "slug": "arizona-agribusiness-equine-ctr-inc-prescott-valley",
-   "name": "Arizona Agribusiness & Equine Center Inc. - Prescott Valley",
-   "nces": "040083803243",
+   "slug": "arizona-agribusi-az",
+   "name": "Arizona Agribusiness & Equine Center - Estrella",
+   "nces": "040082803199",
    "state": "AZ",
-   "city": "Prescott Valley",
-   "district": "Arizona Agribusiness & Equine Center Inc. (91131)",
-   "leaid": "0400838",
-   "zip": "86314",
-   "phone": "(928)775-3200",
-   "enrollment": 327,
+   "city": "Avondale",
+   "district": "Arizona Agribusiness & Equine Center Inc. (90779)",
+   "leaid": "0400828",
+   "zip": "85007",
+   "phone": "(623)535-0754",
+   "enrollment": 335,
    "level": "high"
   },
   {
@@ -472,7 +498,7 @@
    "level": "high"
   },
   {
-   "slug": "arizona-autism-ch-online-hs",
+   "slug": "arizona-autism-c-az",
    "name": "Arizona Autism Charter - Online High School",
    "nces": "040091303795",
    "state": "AZ",
@@ -485,46 +511,7 @@
    "level": "high"
   },
   {
-   "slug": "arizona-autism-ch-tucson-upper",
-   "name": "Arizona Autism Charter School -Tucson Upper School Campus",
-   "nces": "040091303846",
-   "state": "AZ",
-   "city": "Tucson",
-   "district": "Arizona Autism Charter Schools Inc. (91958)",
-   "leaid": "0400913",
-   "zip": "85711",
-   "phone": "(602)882-5544",
-   "enrollment": 62,
-   "level": "high"
-  },
-  {
-   "slug": "arizona-autism-ch-upper",
-   "name": "Arizona Autism Charter School Upper School Campus",
-   "nces": "040091303512",
-   "state": "AZ",
-   "city": "Phoenix",
-   "district": "Arizona Autism Charter Schools Inc. (91958)",
-   "leaid": "0400913",
-   "zip": "85014",
-   "phone": "(602)882-5544",
-   "enrollment": 307,
-   "level": "high"
-  },
-  {
-   "slug": "arizona-college-prep-hs",
-   "name": "Arizona College Prep High School",
-   "nces": "040187002822",
-   "state": "AZ",
-   "city": "Chandler",
-   "district": "Chandler Unified District #80 (4242)",
-   "leaid": "0401870",
-   "zip": "85249",
-   "phone": "(480)424-8700",
-   "enrollment": 2271,
-   "level": "high"
-  },
-  {
-   "slug": "arizona-college-prep-ms",
+   "slug": "arizona-c-chandl-az",
    "name": "Arizona College Prep Middle School",
    "nces": "040187002995",
    "state": "AZ",
@@ -537,7 +524,20 @@
    "level": "middle"
   },
   {
-   "slug": "arizona-collegiate-hs",
+   "slug": "arizona-college-az",
+   "name": "Arizona College Prep High School",
+   "nces": "040187002822",
+   "state": "AZ",
+   "city": "Chandler",
+   "district": "Chandler Unified District #80 (4242)",
+   "leaid": "0401870",
+   "zip": "85249",
+   "phone": "(480)424-8700",
+   "enrollment": 2271,
+   "level": "high"
+  },
+  {
+   "slug": "arizona-collegia-az",
    "name": "Arizona Collegiate High School",
    "nces": "040082103226",
    "state": "AZ",
@@ -550,7 +550,7 @@
    "level": "high"
   },
   {
-   "slug": "arizona-conservatory-arts-academics",
+   "slug": "arizona-conserva-az",
    "name": "Arizona Conservatory for Arts and Academics",
    "nces": "040065303004",
    "state": "AZ",
@@ -563,7 +563,7 @@
    "level": "high"
   },
   {
-   "slug": "arizona-insight-acad",
+   "slug": "arizona-insight-az",
    "name": "Arizona Insight Academy",
    "nces": "040043203324",
    "state": "AZ",
@@ -628,7 +628,20 @@
    "level": "high"
   },
   {
-   "slug": "asu-prep-acad-casa-grande-hs",
+   "slug": "asu-prep-ac-mesa-az",
+   "name": "ASU Preparatory Academy-Polytechnic Middle School",
+   "nces": "040088403264",
+   "state": "AZ",
+   "city": "Mesa",
+   "district": "ASU Preparatory Academy (92327)",
+   "leaid": "0400884",
+   "zip": "85212",
+   "phone": "(480)727-5700",
+   "enrollment": 328,
+   "level": "middle"
+  },
+  {
+   "slug": "asu-prep-acad-ca-az",
    "name": "ASU Preparatory Academy - Casa Grande HS",
    "nces": "040094703526",
    "state": "AZ",
@@ -641,20 +654,7 @@
    "level": "high"
   },
   {
-   "slug": "asu-prep-acad-phoenix-hs-phoenix-az-3286",
-   "name": "ASU Preparatory Academy- Phoenix High School",
-   "nces": "040085803286",
-   "state": "AZ",
-   "city": "Phoenix",
-   "district": "ASU Preparatory Academy (91303)",
-   "leaid": "0400858",
-   "zip": "85006",
-   "phone": "(602)496-3100",
-   "enrollment": 360,
-   "level": "high"
-  },
-  {
-   "slug": "asu-prep-acad-phoenix-hs-phoenix-az-3375",
+   "slug": "asu-prep-acad-p-hyn",
    "name": "ASU Preparatory Academy - South Phoenix High School",
    "nces": "040094603375",
    "state": "AZ",
@@ -667,7 +667,20 @@
    "level": "high"
   },
   {
-   "slug": "asu-prep-acad-phoenix-ms",
+   "slug": "asu-prep-acad-p-vrq",
+   "name": "ASU Preparatory Academy- Phoenix High School",
+   "nces": "040085803286",
+   "state": "AZ",
+   "city": "Phoenix",
+   "district": "ASU Preparatory Academy (91303)",
+   "leaid": "0400858",
+   "zip": "85006",
+   "phone": "(602)496-3100",
+   "enrollment": 360,
+   "level": "high"
+  },
+  {
+   "slug": "asu-prep-acad-ph-az",
    "name": "ASU Preparatory Academy - Phoenix Middle School",
    "nces": "040089003367",
    "state": "AZ",
@@ -680,7 +693,7 @@
    "level": "middle"
   },
   {
-   "slug": "asu-prep-acad-polytechnic-hs",
+   "slug": "asu-prep-acad-po-az",
    "name": "ASU Preparatory Academy-Polytechnic High School",
    "nces": "040085903251",
    "state": "AZ",
@@ -691,19 +704,6 @@
    "phone": "(480)727-5769",
    "enrollment": 489,
    "level": "high"
-  },
-  {
-   "slug": "asu-prep-acad-polytechnic-ms",
-   "name": "ASU Preparatory Academy-Polytechnic Middle School",
-   "nces": "040088403264",
-   "state": "AZ",
-   "city": "Mesa",
-   "district": "ASU Preparatory Academy (92327)",
-   "leaid": "0400884",
-   "zip": "85212",
-   "phone": "(480)727-5700",
-   "enrollment": 328,
-   "level": "middle"
   },
   {
    "slug": "auhs-online-acadamy",
@@ -914,7 +914,7 @@
    "level": "high"
   },
   {
-   "slug": "benjamin-franklin-hs-az",
+   "slug": "benjamin-frankli-az",
    "name": "Benjamin Franklin High School",
    "nces": "040006503395",
    "state": "AZ",
@@ -927,7 +927,7 @@
    "level": "high"
   },
   {
-   "slug": "benson-digital-learning-ctr",
+   "slug": "benson-digital-l-az",
    "name": "Benson Digital Learning Center",
    "nces": "040021202444",
    "state": "AZ",
@@ -979,7 +979,7 @@
    "level": "high"
   },
   {
-   "slug": "billy-lane-lauffer-ms",
+   "slug": "billy-lane-lauff-az",
    "name": "Billy Lane Lauffer Middle School",
    "nces": "040817002549",
    "state": "AZ",
@@ -1005,7 +1005,7 @@
    "level": "high"
   },
   {
-   "slug": "blue-ridge-high-online",
+   "slug": "blue-ridge-high-az",
    "name": "Blue Ridge High School Online",
    "nces": "040658003564",
    "state": "AZ",
@@ -1057,7 +1057,7 @@
    "level": "middle"
   },
   {
-   "slug": "bostrom-alternative-ctr",
+   "slug": "bostrom-alternat-az",
    "name": "Bostrom Alternative Center",
    "nces": "040633001382",
    "state": "AZ",
@@ -1096,20 +1096,7 @@
    "level": "high"
   },
   {
-   "slug": "bradshaw-mountain-hs",
-   "name": "Bradshaw Mountain High School",
-   "nces": "040387000306",
-   "state": "AZ",
-   "city": "Prescott Valley",
-   "district": "Humboldt Unified District (4469)",
-   "leaid": "0403870",
-   "zip": "86314",
-   "phone": "(928)759-4100",
-   "enrollment": 1616,
-   "level": "high"
-  },
-  {
-   "slug": "bradshaw-mountain-ms",
+   "slug": "bradshaw-m-dewey-az",
    "name": "Bradshaw Mountain Middle School",
    "nces": "040387000307",
    "state": "AZ",
@@ -1120,6 +1107,19 @@
    "phone": "(928)759-4900",
    "enrollment": 417,
    "level": "middle"
+  },
+  {
+   "slug": "bradshaw-mountai-az",
+   "name": "Bradshaw Mountain High School",
+   "nces": "040387000306",
+   "state": "AZ",
+   "city": "Prescott Valley",
+   "district": "Humboldt Unified District (4469)",
+   "leaid": "0403870",
+   "zip": "86314",
+   "phone": "(928)759-4100",
+   "enrollment": 1616,
+   "level": "high"
   },
   {
    "slug": "buckeye-academy",
@@ -1161,7 +1161,7 @@
    "level": "high"
   },
   {
-   "slug": "buhsd-institute-online-learning",
+   "slug": "buhsd-institute-az",
    "name": "BUHSD Institute of Online Learning",
    "nces": "040141003320",
    "state": "AZ",
@@ -1252,7 +1252,7 @@
    "level": "high"
   },
   {
-   "slug": "camp-verde-accommodation",
+   "slug": "camp-verde-accom-az",
    "name": "Camp Verde Accommodation School",
    "nces": "040160003173",
    "state": "AZ",
@@ -1408,7 +1408,7 @@
    "level": "high"
   },
   {
-   "slug": "career-success-stem-acad-7-12",
+   "slug": "career-success-s-az",
    "name": "Career Success Schools - STEM Academy 7-12",
    "nces": "040021902328",
    "state": "AZ",
@@ -1460,7 +1460,7 @@
    "level": "middle"
   },
   {
-   "slug": "casa-grande-union-hs",
+   "slug": "casa-grande-unio-az",
    "name": "Casa Grande Union High School",
    "nces": "040174000113",
    "state": "AZ",
@@ -1486,7 +1486,7 @@
    "level": "middle"
   },
   {
-   "slug": "catalina-foothills-hs",
+   "slug": "catalina-foothil-az",
    "name": "Catalina Foothills High School",
    "nces": "040176000011",
    "state": "AZ",
@@ -1538,20 +1538,7 @@
    "level": "high"
   },
   {
-   "slug": "caviat-flagstaff-arts-leadership-acad",
-   "name": "CAVIAT - Flagstaff Arts and Leadership Academy",
-   "nces": "040034703568",
-   "state": "AZ",
-   "city": "Flagstaff",
-   "district": "Coconino Association for Vocation Industry and Tec (79381)",
-   "leaid": "0400347",
-   "zip": "86001",
-   "phone": "(928)645-2737",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "caviat-flagstaff-central",
+   "slug": "caviat-fl-flagst-az",
    "name": "CAVIAT - Flagstaff Central Campus",
    "nces": "040034703425",
    "state": "AZ",
@@ -1559,6 +1546,19 @@
    "district": "Coconino Association for Vocation Industry and Tec (79381)",
    "leaid": "0400347",
    "zip": "86004",
+   "phone": "(928)645-2737",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "caviat-flagstaff-az",
+   "name": "CAVIAT - Flagstaff Arts and Leadership Academy",
+   "nces": "040034703568",
+   "state": "AZ",
+   "city": "Flagstaff",
+   "district": "Coconino Association for Vocation Industry and Tec (79381)",
+   "leaid": "0400347",
+   "zip": "86001",
    "phone": "(928)645-2737",
    "enrollment": null,
    "level": "high"
@@ -1577,7 +1577,7 @@
    "level": "high"
   },
   {
-   "slug": "caviat-fredonia-central",
+   "slug": "caviat-fredonia-az",
    "name": "CAVIAT - Fredonia Central Campus",
    "nces": "040034703592",
    "state": "AZ",
@@ -1603,7 +1603,7 @@
    "level": "high"
   },
   {
-   "slug": "caviat-grand-canyon-hs",
+   "slug": "caviat-grand-can-az",
    "name": "CAVIAT - Grand Canyon High School",
    "nces": "040034702240",
    "state": "AZ",
@@ -1642,7 +1642,7 @@
    "level": "high"
   },
   {
-   "slug": "caviat-williams-central-program",
+   "slug": "caviat-williams-az",
    "name": "CAVIAT-Williams Central Program",
    "nces": "040034703270",
    "state": "AZ",
@@ -1668,7 +1668,7 @@
    "level": "high"
   },
   {
-   "slug": "cavit-casa-grande-union-hs",
+   "slug": "cavit-casa-grand-az",
    "name": "CAVIT - Casa Grande Union High School",
    "nces": "040034802279",
    "state": "AZ",
@@ -1681,7 +1681,7 @@
    "level": "high"
   },
   {
-   "slug": "cavit-central-arizona-valley-institute-technology",
+   "slug": "cavit-central-ar-az",
    "name": "CAVIT - Central Arizona Valley Institute of Technology",
    "nces": "040034802241",
    "state": "AZ",
@@ -1707,7 +1707,7 @@
    "level": "high"
   },
   {
-   "slug": "cavit-desert-sunrise-hs",
+   "slug": "cavit-desert-sun-az",
    "name": "CAVIT - Desert Sunrise High School",
    "nces": "040034803825",
    "state": "AZ",
@@ -1720,7 +1720,7 @@
    "level": "high"
   },
   {
-   "slug": "cavit-florence-unified",
+   "slug": "cavit-florence-u-az",
    "name": "CAVIT - Florence Unified",
    "nces": "040034802277",
    "state": "AZ",
@@ -1733,7 +1733,7 @@
    "level": "high"
   },
   {
-   "slug": "cavit-maricopa-unified",
+   "slug": "cavit-maricopa-u-az",
    "name": "CAVIT - Maricopa Unified",
    "nces": "040034802276",
    "state": "AZ",
@@ -1746,7 +1746,7 @@
    "level": "high"
   },
   {
-   "slug": "cavit-poston-butte-hs",
+   "slug": "cavit-poston-but-az",
    "name": "CAVIT - Poston Butte High School",
    "nces": "040034803019",
    "state": "AZ",
@@ -1759,7 +1759,7 @@
    "level": "high"
   },
   {
-   "slug": "cavit-san-tan-foothills-hs",
+   "slug": "cavit-san-tan-fo-az",
    "name": "CAVIT - San Tan Foothills High School",
    "nces": "040034802917",
    "state": "AZ",
@@ -1772,7 +1772,7 @@
    "level": "high"
   },
   {
-   "slug": "cavit-santa-cruz-valley-union-hs",
+   "slug": "cavit-santa-cruz-az",
    "name": "CAVIT - Santa Cruz Valley Union High School",
    "nces": "040034802275",
    "state": "AZ",
@@ -1798,7 +1798,7 @@
    "level": "high"
   },
   {
-   "slug": "ccasd-online-instruction",
+   "slug": "ccasd-online-ins-az",
    "name": "CCASD Online Instruction",
    "nces": "040016303711",
    "state": "AZ",
@@ -1876,7 +1876,7 @@
    "level": "middle"
   },
   {
-   "slug": "chandler-early-college-hs",
+   "slug": "chandler-early-c-az",
    "name": "Chandler Early College High School",
    "nces": "040187003873",
    "state": "AZ",
@@ -1902,7 +1902,7 @@
    "level": "high"
   },
   {
-   "slug": "chandler-learning-ctr",
+   "slug": "chandler-learnin-az",
    "name": "Chandler Learning Center",
    "nces": "040187003869",
    "state": "AZ",
@@ -1967,7 +1967,7 @@
    "level": "high"
   },
   {
-   "slug": "choice-learning-acad",
+   "slug": "choice-learning-az",
    "name": "Choice Learning Academy",
    "nces": "040060000015",
    "state": "AZ",
@@ -2110,20 +2110,7 @@
    "level": "high"
   },
   {
-   "slug": "combs-ctr-success-hs",
-   "name": "Combs Center for Success High School",
-   "nces": "040399003785",
-   "state": "AZ",
-   "city": "San Tan Vly",
-   "district": "J O Combs Unified School District (4445)",
-   "leaid": "0403990",
-   "zip": "85140",
-   "phone": "(480)882-3540",
-   "enrollment": 49,
-   "level": "high"
-  },
-  {
-   "slug": "combs-ctr-success-ms",
+   "slug": "combs-ctr-san-ta-az",
    "name": "Combs Center for Success Middle School",
    "nces": "040399003786",
    "state": "AZ",
@@ -2134,6 +2121,19 @@
    "phone": "(480)882-3540",
    "enrollment": 4,
    "level": "middle"
+  },
+  {
+   "slug": "combs-ctr-succes-az",
+   "name": "Combs Center for Success High School",
+   "nces": "040399003785",
+   "state": "AZ",
+   "city": "San Tan Vly",
+   "district": "J O Combs Unified School District (4445)",
+   "leaid": "0403990",
+   "zip": "85140",
+   "phone": "(480)882-3540",
+   "enrollment": 49,
+   "level": "high"
   },
   {
    "slug": "combs-hs",
@@ -2201,7 +2201,7 @@
    "level": "middle"
   },
   {
-   "slug": "coolidge-alternative-program",
+   "slug": "coolidge-alterna-az",
    "name": "Coolidge Alternative Program",
    "nces": "040232003449",
    "state": "AZ",
@@ -2331,7 +2331,7 @@
    "level": "middle"
   },
   {
-   "slug": "crestview-college-prep-hs",
+   "slug": "crestview-colleg-az",
    "name": "Crestview College Preparatory High School",
    "nces": "040038502016",
    "state": "AZ",
@@ -2357,7 +2357,7 @@
    "level": "high"
   },
   {
-   "slug": "crossroads-at-valley-acad",
+   "slug": "crossroads-at-va-az",
    "name": "Crossroads at East Valley Academy",
    "nces": "040497002678",
    "state": "AZ",
@@ -2461,7 +2461,7 @@
    "level": "high"
   },
   {
-   "slug": "ctd-cochise-technology",
+   "slug": "ctd-cochise-tech-az",
    "name": "CTD - Cochise Technology School",
    "nces": "040034502577",
    "state": "AZ",
@@ -2565,20 +2565,7 @@
    "level": "high"
   },
   {
-   "slug": "ctr-academic-success-1-sierra-vista-9-12",
-   "name": "Center for Academic Success #1 - Sierra Vista 9-12",
-   "nces": "040001600476",
-   "state": "AZ",
-   "city": "Sierra Vista",
-   "district": "Center for Academic Success Inc. (4191)",
-   "leaid": "0400016",
-   "zip": "85635",
-   "phone": "(520)439-3500",
-   "enrollment": 130,
-   "level": "high"
-  },
-  {
-   "slug": "ctr-academic-success-2-douglas-9-12",
+   "slug": "ctr-acade-dougla-az",
    "name": "Center for Academic Success #2 - Douglas 9-12",
    "nces": "040001600481",
    "state": "AZ",
@@ -2591,7 +2578,7 @@
    "level": "high"
   },
   {
-   "slug": "ctr-academic-success-4-douglas-5-8",
+   "slug": "ctr-academic-su-5ze",
    "name": "Center for Academic Success #4 - Douglas 5-8",
    "nces": "040001602442",
    "state": "AZ",
@@ -2604,20 +2591,20 @@
    "level": "middle"
   },
   {
-   "slug": "cvit-central-cac-aravaipa",
-   "name": "CVIT - Central Campus CAC Aravaipa",
-   "nces": "040031603670",
+   "slug": "ctr-academic-suc-az",
+   "name": "Center for Academic Success #1 - Sierra Vista 9-12",
+   "nces": "040001600476",
    "state": "AZ",
-   "city": "Winkelman",
-   "district": "Cobre Valley Institute of Technology District (79391)",
-   "leaid": "0400316",
-   "zip": "85192",
-   "phone": "(520)357-2800",
-   "enrollment": null,
+   "city": "Sierra Vista",
+   "district": "Center for Academic Success Inc. (4191)",
+   "leaid": "0400016",
+   "zip": "85635",
+   "phone": "(520)439-3500",
+   "enrollment": 130,
    "level": "high"
   },
   {
-   "slug": "cvit-central-cac-superior-enterprise-ctr",
+   "slug": "cvit-cent-superi-az",
    "name": "CVIT- Central Campus CAC Superior Enterprise Center",
    "nces": "040031603860",
    "state": "AZ",
@@ -2630,7 +2617,20 @@
    "level": "high"
   },
   {
-   "slug": "cvit-central-eac-gila-pueblo",
+   "slug": "cvit-central-cac-az",
+   "name": "CVIT - Central Campus CAC Aravaipa",
+   "nces": "040031603670",
+   "state": "AZ",
+   "city": "Winkelman",
+   "district": "Cobre Valley Institute of Technology District (79391)",
+   "leaid": "0400316",
+   "zip": "85192",
+   "phone": "(520)357-2800",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "cvit-central-eac-az",
    "name": "CVIT - Central Campus EAC Gila Pueblo",
    "nces": "040031602979",
    "state": "AZ",
@@ -2877,7 +2877,7 @@
    "level": "high"
   },
   {
-   "slug": "desert-sands-acad-mass-communication-journalism",
+   "slug": "desert-sands-aca-az",
    "name": "Desert Sands Academy of Mass Communication & Journalism",
    "nces": "040168000092",
    "state": "AZ",
@@ -2890,7 +2890,7 @@
    "level": "middle"
   },
   {
-   "slug": "desert-shadows-ms-nogales-az",
+   "slug": "desert-sh-nogale-az",
    "name": "Desert Shadows Middle School",
    "nces": "040553001238",
    "state": "AZ",
@@ -2903,7 +2903,7 @@
    "level": "middle"
   },
   {
-   "slug": "desert-shadows-ms-scottsdale-az",
+   "slug": "desert-sh-scotts-az",
    "name": "Desert Shadows Middle School",
    "nces": "040593000479",
    "state": "AZ",
@@ -2916,7 +2916,7 @@
    "level": "middle"
   },
   {
-   "slug": "desert-sky-ms-glendale-az",
+   "slug": "desert-sk-glenda-az",
    "name": "Desert Sky Middle School",
    "nces": "040775001147",
    "state": "AZ",
@@ -2929,7 +2929,7 @@
    "level": "middle"
   },
   {
-   "slug": "desert-sky-ms-tucson-az",
+   "slug": "desert-sk-tucson-az",
    "name": "Desert Sky Middle School",
    "nces": "040885002194",
    "state": "AZ",
@@ -2968,7 +2968,7 @@
    "level": "high"
   },
   {
-   "slug": "desert-view-middle-hs",
+   "slug": "desert-view-midd-az",
    "name": "Desert View Middle & High School",
    "nces": "040038102319",
    "state": "AZ",
@@ -3072,7 +3072,7 @@
    "level": "high"
   },
   {
-   "slug": "dr-camille-casteel-hs",
+   "slug": "dr-camille-caste-az",
    "name": "Dr. Camille Casteel High School",
    "nces": "040187003483",
    "state": "AZ",
@@ -3176,7 +3176,7 @@
    "level": "high"
   },
   {
-   "slug": "edge-high-himmel-park",
+   "slug": "edge-high-himmel-az",
    "name": "Edge High School - Himmel Park",
    "nces": "040007801006",
    "state": "AZ",
@@ -3202,7 +3202,7 @@
    "level": "high"
   },
   {
-   "slug": "edoptions-hs-learning-ctr",
+   "slug": "edoptions-hs-lea-az",
    "name": "EdOptions HS Learning Center",
    "nces": "040081603219",
    "state": "AZ",
@@ -3228,7 +3228,7 @@
    "level": "high"
   },
   {
-   "slug": "educational-opportunity-ctr-ch-hs",
+   "slug": "educational-oppo-az",
    "name": "Educational Opportunity Center Charter High School",
    "nces": "040009501114",
    "state": "AZ",
@@ -3293,7 +3293,7 @@
    "level": "high"
   },
   {
-   "slug": "empower-college-prep-hs",
+   "slug": "empower-college-az",
    "name": "Empower College Prep High School",
    "nces": "040087703522",
    "state": "AZ",
@@ -3332,7 +3332,7 @@
    "level": "middle"
   },
   {
-   "slug": "estrella-foothills-hs",
+   "slug": "estrella-foothil-az",
    "name": "Estrella Foothills High School",
    "nces": "040141002137",
    "state": "AZ",
@@ -3358,7 +3358,7 @@
    "level": "high"
   },
   {
-   "slug": "estrella-middle-college-career-prep",
+   "slug": "estrella-middle-az",
    "name": "Estrella Middle School College and Career Prep",
    "nces": "040168000093",
    "state": "AZ",
@@ -3371,46 +3371,7 @@
    "level": "middle"
   },
   {
-   "slug": "evit-american-leadership-acad-anthem-s",
-   "name": "EVIT - American Leadership Academy Anthem South",
-   "nces": "040973103858",
-   "state": "AZ",
-   "city": "Florence",
-   "district": "East Valley Institute of Technology (4516)",
-   "leaid": "0409731",
-   "zip": "85132",
-   "phone": "(480)896-9670",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "evit-american-leadership-acad-applied-technologies",
-   "name": "EVIT - American Leadership Academy of Applied Technologies",
-   "nces": "040973103863",
-   "state": "AZ",
-   "city": "Mesa",
-   "district": "East Valley Institute of Technology (4516)",
-   "leaid": "0409731",
-   "zip": "85212",
-   "phone": "(480)896-9960",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "evit-american-leadership-acad-foothills",
-   "name": "EVIT - American Leadership Academy West Foothills",
-   "nces": "040973103849",
-   "state": "AZ",
-   "city": "Waddell",
-   "district": "East Valley Institute of Technology (4516)",
-   "leaid": "0409731",
-   "zip": "85355",
-   "phone": "(623)288-6250",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "evit-american-leadership-acad-gilbert-n",
+   "slug": "evit-amer-gilber-az",
    "name": "EVIT - American Leadership Academy Gilbert North",
    "nces": "040973103847",
    "state": "AZ",
@@ -3423,7 +3384,20 @@
    "level": "high"
   },
   {
-   "slug": "evit-american-leadership-acad-ironwood-12",
+   "slug": "evit-amer-waddel-az",
+   "name": "EVIT - American Leadership Academy West Foothills",
+   "nces": "040973103849",
+   "state": "AZ",
+   "city": "Waddell",
+   "district": "East Valley Institute of Technology (4516)",
+   "leaid": "0409731",
+   "zip": "85355",
+   "phone": "(623)288-6250",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "evit-ameri-queen-az",
    "name": "EVIT American Leadership Academy Ironwood K-12",
    "nces": "040973103855",
    "state": "AZ",
@@ -3436,7 +3410,20 @@
    "level": "high"
   },
   {
-   "slug": "evit-american-leadership-acad-queen-creek",
+   "slug": "evit-americ-mesa-az",
+   "name": "EVIT - American Leadership Academy of Applied Technologies",
+   "nces": "040973103863",
+   "state": "AZ",
+   "city": "Mesa",
+   "district": "East Valley Institute of Technology (4516)",
+   "leaid": "0409731",
+   "zip": "85212",
+   "phone": "(480)896-9960",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "evit-american-l-t9t",
    "name": "EVIT - American Leadership Academy Queen Creek",
    "nces": "040973103857",
    "state": "AZ",
@@ -3449,20 +3436,20 @@
    "level": "high"
   },
   {
-   "slug": "evit-apache-junction",
-   "name": "EVIT East Apache Junction",
-   "nces": "040973103549",
+   "slug": "evit-american-le-az",
+   "name": "EVIT - American Leadership Academy Anthem South",
+   "nces": "040973103858",
    "state": "AZ",
-   "city": "Apache Jct",
+   "city": "Florence",
    "district": "East Valley Institute of Technology (4516)",
    "leaid": "0409731",
-   "zip": "85120",
-   "phone": "(480)982-1110",
+   "zip": "85132",
+   "phone": "(480)896-9670",
    "enrollment": null,
    "level": "high"
   },
   {
-   "slug": "evit-apache-junction-hs",
+   "slug": "evit-apac-apache-az",
    "name": "EVIT - Apache Junction High School",
    "nces": "040973102233",
    "state": "AZ",
@@ -3471,6 +3458,19 @@
    "leaid": "0409731",
    "zip": "85120",
    "phone": "(480)461-4000",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "evit-apache-junc-az",
+   "name": "EVIT East Apache Junction",
+   "nces": "040973103549",
+   "state": "AZ",
+   "city": "Apache Jct",
+   "district": "East Valley Institute of Technology (4516)",
+   "leaid": "0409731",
+   "zip": "85120",
+   "phone": "(480)982-1110",
    "enrollment": null,
    "level": "high"
   },
@@ -3488,7 +3488,7 @@
    "level": "high"
   },
   {
-   "slug": "evit-arizona-college-prep-erie",
+   "slug": "evit-arizona-col-az",
    "name": "EVIT - Arizona College Prep Erie Campus",
    "nces": "040973103468",
    "state": "AZ",
@@ -3514,7 +3514,7 @@
    "level": "high"
   },
   {
-   "slug": "evit-cactus-shadows-hs",
+   "slug": "evit-cactus-shad-az",
    "name": "EVIT Cactus Shadows High School",
    "nces": "040973103668",
    "state": "AZ",
@@ -3605,7 +3605,7 @@
    "level": "high"
   },
   {
-   "slug": "evit-corona-del-sol-hs",
+   "slug": "evit-corona-del-az",
    "name": "EVIT - Corona Del Sol High School",
    "nces": "040973102465",
    "state": "AZ",
@@ -3644,7 +3644,7 @@
    "level": "high"
   },
   {
-   "slug": "evit-desert-mountain-hs",
+   "slug": "evit-desert-moun-az",
    "name": "EVIT - Desert Mountain High School",
    "nces": "040973102505",
    "state": "AZ",
@@ -3657,7 +3657,7 @@
    "level": "high"
   },
   {
-   "slug": "evit-desert-ridge-hs",
+   "slug": "evit-desert-ridg-az",
    "name": "EVIT - Desert Ridge High School",
    "nces": "040973102887",
    "state": "AZ",
@@ -3670,7 +3670,7 @@
    "level": "high"
   },
   {
-   "slug": "evit-desert-vista-hs",
+   "slug": "evit-desert-vist-az",
    "name": "EVIT - Desert Vista High School",
    "nces": "040973102467",
    "state": "AZ",
@@ -3722,9 +3722,9 @@
    "level": "high"
   },
   {
-   "slug": "evit-fountain-hills",
-   "name": "EVIT North Fountain Hills",
-   "nces": "040973103544",
+   "slug": "evit-fountain-hi-az",
+   "name": "EVIT - Fountain Hills Vocational Center",
+   "nces": "040973102235",
    "state": "AZ",
    "city": "Fountain Hills",
    "district": "East Valley Institute of Technology (4516)",
@@ -3735,9 +3735,9 @@
    "level": "high"
   },
   {
-   "slug": "evit-fountain-hills-voc-ctr",
-   "name": "EVIT - Fountain Hills Vocational Center",
-   "nces": "040973102235",
+   "slug": "evit-fountain-hills",
+   "name": "EVIT North Fountain Hills",
+   "nces": "040973103544",
    "state": "AZ",
    "city": "Fountain Hills",
    "district": "East Valley Institute of Technology (4516)",
@@ -3774,7 +3774,7 @@
    "level": "high"
   },
   {
-   "slug": "evit-heritage-acad-gateway",
+   "slug": "evit-heritage-ac-az",
    "name": "EVIT - Heritage Academy Gateway",
    "nces": "040973103816",
    "state": "AZ",
@@ -3813,7 +3813,7 @@
    "level": "high"
   },
   {
-   "slug": "evit-marcos-de-niza-hs",
+   "slug": "evit-marcos-de-n-az",
    "name": "EVIT - Marcos De Niza High School",
    "nces": "040973102464",
    "state": "AZ",
@@ -3865,7 +3865,7 @@
    "level": "high"
   },
   {
-   "slug": "evit-mountain-pointe-hs",
+   "slug": "evit-mountain-po-az",
    "name": "EVIT - Mountain Pointe High School",
    "nces": "040973102466",
    "state": "AZ",
@@ -3878,7 +3878,7 @@
    "level": "high"
   },
   {
-   "slug": "evit-mountain-view-hs",
+   "slug": "evit-mountain-vi-az",
    "name": "EVIT - Mountain View High School",
    "nces": "040973102458",
    "state": "AZ",
@@ -3917,7 +3917,7 @@
    "level": "high"
   },
   {
-   "slug": "evit-red-mountain-hs",
+   "slug": "evit-red-mountai-az",
    "name": "EVIT - Red Mountain High School",
    "nces": "040973102460",
    "state": "AZ",
@@ -3982,7 +3982,7 @@
    "level": "high"
   },
   {
-   "slug": "evit-valley-institute-technology",
+   "slug": "evit-valley-inst-az",
    "name": "EVIT - East Valley Institute of Technology",
    "nces": "040973101514",
    "state": "AZ",
@@ -4008,7 +4008,7 @@
    "level": "high"
   },
   {
-   "slug": "evit-williams-field-hs",
+   "slug": "evit-williams-fi-az",
    "name": "EVIT - Williams Field High School",
    "nces": "040973102785",
    "state": "AZ",
@@ -4073,7 +4073,7 @@
    "level": "middle"
   },
   {
-   "slug": "fees-college-prep-ms",
+   "slug": "fees-college-pre-az",
    "name": "Fees College Preparatory Middle School",
    "nces": "040831001107",
    "state": "AZ",
@@ -4086,7 +4086,7 @@
    "level": "middle"
   },
   {
-   "slug": "flagstaff-arts-leadership-acad",
+   "slug": "flagstaff-arts-l-az",
    "name": "Flagstaff Arts and Leadership Academy",
    "nces": "040001900498",
    "state": "AZ",
@@ -4229,7 +4229,7 @@
    "level": "middle"
   },
   {
-   "slug": "franklin-police-fire-hs",
+   "slug": "franklin-police-az",
    "name": "Franklin Police and Fire High School",
    "nces": "040633002859",
    "state": "AZ",
@@ -4268,7 +4268,7 @@
    "level": "middle"
   },
   {
-   "slug": "future-investment-ms",
+   "slug": "future-investmen-az",
    "name": "Future Investment Middle School",
    "nces": "040034303003",
    "state": "AZ",
@@ -4281,7 +4281,7 @@
    "level": "middle"
   },
   {
-   "slug": "gallego-intermediate-fine-arts-magnet",
+   "slug": "gallego-intermed-az",
    "name": "Gallego Intermediate Fine Arts Magnet School",
    "nces": "040817003500",
    "state": "AZ",
@@ -4320,7 +4320,7 @@
    "level": "middle"
   },
   {
-   "slug": "gateway-early-college-hs",
+   "slug": "gateway-early-co-az",
    "name": "Gateway Early College High School",
    "nces": "040004100718",
    "state": "AZ",
@@ -4333,7 +4333,7 @@
    "level": "high"
   },
   {
-   "slug": "genesis-academy-phoenix-az",
+   "slug": "genesis-a-phoeni-az",
    "name": "Genesis Academy",
    "nces": "040012401589",
    "state": "AZ",
@@ -4346,7 +4346,7 @@
    "level": "high"
   },
   {
-   "slug": "genesis-academy-prescott-az",
+   "slug": "genesis-a-presco-az",
    "name": "Genesis Academy",
    "nces": "040673003812",
    "state": "AZ",
@@ -4359,7 +4359,7 @@
    "level": "high"
   },
   {
-   "slug": "geneva-epps-mosley-ms",
+   "slug": "geneva-epps-mosl-az",
    "name": "Geneva Epps Mosley Middle School",
    "nces": "040831000775",
    "state": "AZ",
@@ -4398,7 +4398,7 @@
    "level": "high"
   },
   {
-   "slug": "gift-gila-institute-technology",
+   "slug": "gift-gila-instit-az",
    "name": "GIFT - Gila Institute for Technology",
    "nces": "040034902242",
    "state": "AZ",
@@ -4437,7 +4437,7 @@
    "level": "high"
   },
   {
-   "slug": "gift-mt-turnbull-acad",
+   "slug": "gift-mt-turnbull-az",
    "name": "GIFT-Mt. Turnbull Academy",
    "nces": "040034903218",
    "state": "AZ",
@@ -4515,7 +4515,7 @@
    "level": "high"
   },
   {
-   "slug": "gila-valley-learning-ctr",
+   "slug": "gila-valley-lear-az",
    "name": "Gila Valley Learning Center",
    "nces": "040644003362",
    "state": "AZ",
@@ -4541,7 +4541,7 @@
    "level": "middle"
   },
   {
-   "slug": "gilbert-classical-acad-7-12",
+   "slug": "gilbert-classica-az",
    "name": "Gilbert Classical Academy 7-12",
    "nces": "040340002840",
    "state": "AZ",
@@ -4567,7 +4567,7 @@
    "level": "high"
   },
   {
-   "slug": "girls-leadership-acad-arizona",
+   "slug": "girls-leadership-az",
    "name": "Girls Leadership Academy of Arizona",
    "nces": "040014401717",
    "state": "AZ",
@@ -4606,7 +4606,7 @@
    "level": "high"
   },
   {
-   "slug": "glendale-union-high-online-learning-acad",
+   "slug": "glendale-union-h-az",
    "name": "Glendale Union High School District Online Learning Academy",
    "nces": "040345001574",
    "state": "AZ",
@@ -4619,7 +4619,7 @@
    "level": "high"
   },
   {
-   "slug": "glendale-union-online",
+   "slug": "glendale-union-o-az",
    "name": "Glendale Union Online",
    "nces": "040345003510",
    "state": "AZ",
@@ -4632,7 +4632,7 @@
    "level": "high"
   },
   {
-   "slug": "glenview-college-prep-hs",
+   "slug": "glenview-college-az",
    "name": "Glenview College Preparatory High School",
    "nces": "040014903386",
    "state": "AZ",
@@ -4684,20 +4684,7 @@
    "level": "high"
   },
   {
-   "slug": "great-hearts-academies-arete-prep",
-   "name": "Great Hearts Academies - Arete Prep",
-   "nces": "040075702820",
-   "state": "AZ",
-   "city": "Gilbert",
-   "district": "Arete Preparatory Academy (89486)",
-   "leaid": "0400757",
-   "zip": "85234",
-   "phone": "(480)222-4233",
-   "enrollment": 540,
-   "level": "high"
-  },
-  {
-   "slug": "great-hearts-academies-chandler-prep",
+   "slug": "great-hea-chandl-az",
    "name": "Great Hearts Academies - Chandler Prep",
    "nces": "040044002681",
    "state": "AZ",
@@ -4710,72 +4697,7 @@
    "level": "high"
   },
   {
-   "slug": "great-hearts-academies-cicero-prep",
-   "name": "Great Hearts Academies - Cicero Prep",
-   "nces": "040090003404",
-   "state": "AZ",
-   "city": "Scottsdale",
-   "district": "Cicero Preparatory Academy (92316)",
-   "leaid": "0400900",
-   "zip": "85258",
-   "phone": "(480)424-1790",
-   "enrollment": 507,
-   "level": "high"
-  },
-  {
-   "slug": "great-hearts-academies-glendale-prep",
-   "name": "Great Hearts Academies - Glendale Prep",
-   "nces": "040076002911",
-   "state": "AZ",
-   "city": "Peoria",
-   "district": "Glendale Preparatory Academy (89829)",
-   "leaid": "0400760",
-   "zip": "85383",
-   "phone": "(623)889-0822",
-   "enrollment": 657,
-   "level": "high"
-  },
-  {
-   "slug": "great-hearts-academies-lincoln-prep",
-   "name": "Great Hearts Academies - Lincoln Prep",
-   "nces": "040091903472",
-   "state": "AZ",
-   "city": "Chandler",
-   "district": "Lincoln Preparatory Academy (92657)",
-   "leaid": "0400919",
-   "zip": "85286",
-   "phone": "(480)424-1796",
-   "enrollment": 619,
-   "level": "high"
-  },
-  {
-   "slug": "great-hearts-academies-phoenix-prep",
-   "name": "Great Hearts Academies - North Phoenix Prep",
-   "nces": "040086103344",
-   "state": "AZ",
-   "city": "Phoenix",
-   "district": "North Phoenix Preparatory Academy (90879)",
-   "leaid": "0400861",
-   "zip": "85032",
-   "phone": "(602)996-4355",
-   "enrollment": 662,
-   "level": "high"
-  },
-  {
-   "slug": "great-hearts-academies-scottsdale-prep",
-   "name": "Great Hearts Academies - Scottsdale Prep",
-   "nces": "040074702795",
-   "state": "AZ",
-   "city": "Scottsdale",
-   "district": "Scottsdale Preparatory Academy (89756)",
-   "leaid": "0400747",
-   "zip": "85260",
-   "phone": "(480)776-1970",
-   "enrollment": 898,
-   "level": "high"
-  },
-  {
-   "slug": "great-hearts-academies-trivium-prep",
+   "slug": "great-hea-goodye-az",
    "name": "Great Hearts Academies - Trivium Prep",
    "nces": "040085103271",
    "state": "AZ",
@@ -4788,7 +4710,59 @@
    "level": "high"
   },
   {
-   "slug": "great-hearts-academies-veritas-prep",
+   "slug": "great-hea-peoria-az",
+   "name": "Great Hearts Academies - Glendale Prep",
+   "nces": "040076002911",
+   "state": "AZ",
+   "city": "Peoria",
+   "district": "Glendale Preparatory Academy (89829)",
+   "leaid": "0400760",
+   "zip": "85383",
+   "phone": "(623)889-0822",
+   "enrollment": 657,
+   "level": "high"
+  },
+  {
+   "slug": "great-hea-phoeni-az",
+   "name": "Great Hearts Academies - North Phoenix Prep",
+   "nces": "040086103344",
+   "state": "AZ",
+   "city": "Phoenix",
+   "district": "North Phoenix Preparatory Academy (90879)",
+   "leaid": "0400861",
+   "zip": "85032",
+   "phone": "(602)996-4355",
+   "enrollment": 662,
+   "level": "high"
+  },
+  {
+   "slug": "great-hea-scotts-az",
+   "name": "Great Hearts Academies - Cicero Prep",
+   "nces": "040090003404",
+   "state": "AZ",
+   "city": "Scottsdale",
+   "district": "Cicero Preparatory Academy (92316)",
+   "leaid": "0400900",
+   "zip": "85258",
+   "phone": "(480)424-1790",
+   "enrollment": 507,
+   "level": "high"
+  },
+  {
+   "slug": "great-hearts-ac-mpc",
+   "name": "Great Hearts Academies - Lincoln Prep",
+   "nces": "040091903472",
+   "state": "AZ",
+   "city": "Chandler",
+   "district": "Lincoln Preparatory Academy (92657)",
+   "leaid": "0400919",
+   "zip": "85286",
+   "phone": "(480)424-1796",
+   "enrollment": 619,
+   "level": "high"
+  },
+  {
+   "slug": "great-hearts-ac-s1k",
    "name": "Great Hearts Academies - Veritas Prep",
    "nces": "040065503096",
    "state": "AZ",
@@ -4798,6 +4772,32 @@
    "zip": "85018",
    "phone": "(602)263-1128",
    "enrollment": 781,
+   "level": "high"
+  },
+  {
+   "slug": "great-hearts-ac-ykr",
+   "name": "Great Hearts Academies - Scottsdale Prep",
+   "nces": "040074702795",
+   "state": "AZ",
+   "city": "Scottsdale",
+   "district": "Scottsdale Preparatory Academy (89756)",
+   "leaid": "0400747",
+   "zip": "85260",
+   "phone": "(480)776-1970",
+   "enrollment": 898,
+   "level": "high"
+  },
+  {
+   "slug": "great-hearts-aca-az",
+   "name": "Great Hearts Academies - Arete Prep",
+   "nces": "040075702820",
+   "state": "AZ",
+   "city": "Gilbert",
+   "district": "Arete Preparatory Academy (89486)",
+   "leaid": "0400757",
+   "zip": "85234",
+   "phone": "(480)222-4233",
+   "enrollment": 540,
    "level": "high"
   },
   {
@@ -4853,7 +4853,7 @@
    "level": "middle"
   },
   {
-   "slug": "ha-san-prep-leadership",
+   "slug": "ha-san-prep-lead-az",
    "name": "Ha:san Preparatory & Leadership School",
    "nces": "040014701787",
    "state": "AZ",
@@ -4905,7 +4905,7 @@
    "level": "high"
   },
   {
-   "slug": "heritage-acad-laveen",
+   "slug": "heritage-acad-la-az",
    "name": "Heritage Academy Laveen",
    "nces": "040092603451",
    "state": "AZ",
@@ -4918,7 +4918,7 @@
    "level": "high"
   },
   {
-   "slug": "heritage-acad-maricopa",
+   "slug": "heritage-acad-ma-az",
    "name": "Heritage Academy Maricopa",
    "nces": "040974603602",
    "state": "AZ",
@@ -4931,7 +4931,7 @@
    "level": "high"
   },
   {
-   "slug": "heritage-acad-pointe",
+   "slug": "heritage-acad-po-az",
    "name": "Heritage Academy Pointe",
    "nces": "040974703852",
    "state": "AZ",
@@ -5087,7 +5087,7 @@
    "level": "middle"
   },
   {
-   "slug": "hope-college-career-readiness-acad",
+   "slug": "hope-college-car-az",
    "name": "Hope College and Career Readiness Academy",
    "nces": "040386003535",
    "state": "AZ",
@@ -5126,7 +5126,7 @@
    "level": "high"
   },
   {
-   "slug": "horizon-honors-secondary",
+   "slug": "horizon-honors-s-az",
    "name": "Horizon Honors Secondary School",
    "nces": "040022501887",
    "state": "AZ",
@@ -5152,7 +5152,7 @@
    "level": "high"
   },
   {
-   "slug": "humanities-sci-acad-arizona",
+   "slug": "humanities-sci-a-az",
    "name": "Humanities and Sciences Academy Arizona",
    "nces": "040010803162",
    "state": "AZ",
@@ -5178,7 +5178,7 @@
    "level": "middle"
   },
   {
-   "slug": "ida-flood-dodge-traditional-middle-magnet",
+   "slug": "ida-flood-dodge-az",
    "name": "Ida Flood Dodge Traditional Middle Magnet School",
    "nces": "040880001455",
    "state": "AZ",
@@ -5204,7 +5204,7 @@
    "level": "middle"
   },
   {
-   "slug": "imagine-camelback-ms",
+   "slug": "imagine-camelbac-az",
    "name": "Imagine Camelback Middle",
    "nces": "040075602813",
    "state": "AZ",
@@ -5217,7 +5217,7 @@
    "level": "middle"
   },
   {
-   "slug": "imagine-cortez-park-ms",
+   "slug": "imagine-cortez-p-az",
    "name": "Imagine Cortez Park Middle",
    "nces": "040037602313",
    "state": "AZ",
@@ -5256,7 +5256,7 @@
    "level": "middle"
   },
   {
-   "slug": "imagine-prep-coolidge",
+   "slug": "imagine-prep-coo-az",
    "name": "Imagine Prep Coolidge",
    "nces": "040076902956",
    "state": "AZ",
@@ -5269,7 +5269,7 @@
    "level": "high"
   },
   {
-   "slug": "imagine-prep-superstition",
+   "slug": "imagine-prep-sup-az",
    "name": "Imagine Prep Superstition",
    "nces": "040078302932",
    "state": "AZ",
@@ -5282,7 +5282,7 @@
    "level": "high"
   },
   {
-   "slug": "imagine-prep-surprise",
+   "slug": "imagine-prep-sur-az",
    "name": "Imagine Prep Surprise",
    "nces": "040077002903",
    "state": "AZ",
@@ -5295,7 +5295,7 @@
    "level": "high"
   },
   {
-   "slug": "imagine-superstition-ms",
+   "slug": "imagine-supersti-az",
    "name": "Imagine Superstition Middle",
    "nces": "040081003026",
    "state": "AZ",
@@ -5334,7 +5334,7 @@
    "level": "high"
   },
   {
-   "slug": "indian-oasis-intermediate-es",
+   "slug": "indian-oasis-int-az",
    "name": "Indian Oasis Intermediate Elementary School",
    "nces": "040395003566",
    "state": "AZ",
@@ -5399,7 +5399,7 @@
    "level": "high"
   },
   {
-   "slug": "intelli-paradise-valley",
+   "slug": "intelli-paradise-az",
    "name": "Intelli-School - Paradise Valley",
    "nces": "040006101742",
    "state": "AZ",
@@ -5425,7 +5425,7 @@
    "level": "high"
   },
   {
-   "slug": "intellischool-online",
+   "slug": "intellischool-on-az",
    "name": "IntelliSchool Online",
    "nces": "040006103780",
    "state": "AZ",
@@ -5438,20 +5438,7 @@
    "level": "high"
   },
   {
-   "slug": "intl-commerce-high-mcg",
-   "name": "International Commerce High School MCG",
-   "nces": "040010803807",
-   "state": "AZ",
-   "city": "Mesa",
-   "district": "Humanities and Sciences Academy of the United Stat (4337)",
-   "leaid": "0400108",
-   "zip": "85210",
-   "phone": "(480)317-5900",
-   "enrollment": 50,
-   "level": "high"
-  },
-  {
-   "slug": "intl-commerce-high-phoenix",
+   "slug": "intl-comm-phoeni-az",
    "name": "International Commerce High School - Phoenix",
    "nces": "040010702650",
    "state": "AZ",
@@ -5464,7 +5451,7 @@
    "level": "high"
   },
   {
-   "slug": "intl-commerce-high-tempe",
+   "slug": "intl-comme-tempe-az",
    "name": "International Commerce High School - Tempe",
    "nces": "040010802145",
    "state": "AZ",
@@ -5474,6 +5461,19 @@
    "zip": "85282",
    "phone": "(480)317-5900",
    "enrollment": 290,
+   "level": "high"
+  },
+  {
+   "slug": "intl-commerce-hi-az",
+   "name": "International Commerce High School MCG",
+   "nces": "040010803807",
+   "state": "AZ",
+   "city": "Mesa",
+   "district": "Humanities and Sciences Academy of the United Stat (4337)",
+   "leaid": "0400108",
+   "zip": "85210",
+   "phone": "(480)317-5900",
+   "enrollment": 50,
    "level": "high"
   },
   {
@@ -5581,20 +5581,7 @@
    "level": "middle"
   },
   {
-   "slug": "kaizen-education-foundation-dba-el-dorado-hs",
-   "name": "Kaizen Education Foundation dba El Dorado High School",
-   "nces": "040014901897",
-   "state": "AZ",
-   "city": "Chandler",
-   "district": "Kaizen Education Foundation dba El Dorado High Sch (4342)",
-   "leaid": "0400149",
-   "zip": "85225",
-   "phone": "(480)726-9536",
-   "enrollment": 184,
-   "level": "high"
-  },
-  {
-   "slug": "kaizen-education-foundation-dba-maya-hs",
+   "slug": "kaizen-ed-phoeni-az",
    "name": "Kaizen Education Foundation dba Maya High School",
    "nces": "040038901737",
    "state": "AZ",
@@ -5607,20 +5594,7 @@
    "level": "high"
   },
   {
-   "slug": "kaizen-education-foundation-dba-quest-hs",
-   "name": "Kaizen Education Foundation dba Quest High School",
-   "nces": "040038701735",
-   "state": "AZ",
-   "city": "Phoenix",
-   "district": "Kaizen Education Foundation dba Tempe Accelerated (79878)",
-   "leaid": "0400387",
-   "zip": "85042",
-   "phone": "(602)243-8496",
-   "enrollment": 84,
-   "level": "high"
-  },
-  {
-   "slug": "kaizen-education-foundation-dba-summit-hs",
+   "slug": "kaizen-educatio-6xy",
    "name": "Kaizen Education Foundation dba Summit High School",
    "nces": "040038601894",
    "state": "AZ",
@@ -5633,7 +5607,33 @@
    "level": "high"
   },
   {
-   "slug": "ken-chief-hill-learning-acad",
+   "slug": "kaizen-educatio-bzb",
+   "name": "Kaizen Education Foundation dba Quest High School",
+   "nces": "040038701735",
+   "state": "AZ",
+   "city": "Phoenix",
+   "district": "Kaizen Education Foundation dba Tempe Accelerated (79878)",
+   "leaid": "0400387",
+   "zip": "85042",
+   "phone": "(602)243-8496",
+   "enrollment": 84,
+   "level": "high"
+  },
+  {
+   "slug": "kaizen-education-az",
+   "name": "Kaizen Education Foundation dba El Dorado High School",
+   "nces": "040014901897",
+   "state": "AZ",
+   "city": "Chandler",
+   "district": "Kaizen Education Foundation dba El Dorado High Sch (4342)",
+   "leaid": "0400149",
+   "zip": "85225",
+   "phone": "(480)726-9536",
+   "enrollment": 184,
+   "level": "high"
+  },
+  {
+   "slug": "ken-chief-hill-l-az",
    "name": "Ken 'Chief' Hill Learning Academy",
    "nces": "040187002939",
    "state": "AZ",
@@ -5646,20 +5646,7 @@
    "level": "high"
   },
   {
-   "slug": "kingman-acad-learning-hs",
-   "name": "Kingman Academy of Learning - High School",
-   "nces": "040007402185",
-   "state": "AZ",
-   "city": "Kingman",
-   "district": "Kingman Academy of Learning (4383)",
-   "leaid": "0400074",
-   "zip": "86409",
-   "phone": "(928)681-2900",
-   "enrollment": 361,
-   "level": "high"
-  },
-  {
-   "slug": "kingman-acad-learning-ms",
+   "slug": "kingman-a-kingma-az",
    "name": "Kingman Academy of Learning - Middle School",
    "nces": "040007401759",
    "state": "AZ",
@@ -5670,6 +5657,19 @@
    "phone": "(928)692-5265",
    "enrollment": 336,
    "level": "middle"
+  },
+  {
+   "slug": "kingman-acad-lea-az",
+   "name": "Kingman Academy of Learning - High School",
+   "nces": "040007402185",
+   "state": "AZ",
+   "city": "Kingman",
+   "district": "Kingman Academy of Learning (4383)",
+   "leaid": "0400074",
+   "zip": "86409",
+   "phone": "(928)681-2900",
+   "enrollment": 361,
+   "level": "high"
   },
   {
    "slug": "kingman-hs",
@@ -5698,20 +5698,7 @@
    "level": "middle"
   },
   {
-   "slug": "kingman-online-learning-acad-kola-hs",
-   "name": "Kingman Online Learning Academy (KOLA) High School",
-   "nces": "040029503741",
-   "state": "AZ",
-   "city": "Kingman",
-   "district": "Kingman Unified School District (79598)",
-   "leaid": "0400295",
-   "zip": "86401",
-   "phone": "(928)681-2900",
-   "enrollment": 302,
-   "level": "high"
-  },
-  {
-   "slug": "kingman-online-learning-acad-kola-ms",
+   "slug": "kingman-o-kingma-az",
    "name": "Kingman Online Learning Academy (KOLA) Middle School",
    "nces": "040029503747",
    "state": "AZ",
@@ -5722,6 +5709,19 @@
    "phone": "(928)692-5265",
    "enrollment": 37,
    "level": "middle"
+  },
+  {
+   "slug": "kingman-online-l-az",
+   "name": "Kingman Online Learning Academy (KOLA) High School",
+   "nces": "040029503741",
+   "state": "AZ",
+   "city": "Kingman",
+   "district": "Kingman Unified School District (79598)",
+   "leaid": "0400295",
+   "zip": "86401",
+   "phone": "(928)681-2900",
+   "enrollment": 302,
+   "level": "high"
   },
   {
    "slug": "kings-ridge",
@@ -5802,7 +5802,7 @@
    "level": "middle"
   },
   {
-   "slug": "kyrene-centennial-ms",
+   "slug": "kyrene-centennia-az",
    "name": "Kyrene Centennial Middle School",
    "nces": "040423001496",
    "state": "AZ",
@@ -5815,7 +5815,7 @@
    "level": "middle"
   },
   {
-   "slug": "kyrene-del-pueblo-ms",
+   "slug": "kyrene-del-puebl-az",
    "name": "Kyrene del Pueblo Middle School",
    "nces": "040423001300",
    "state": "AZ",
@@ -5906,7 +5906,7 @@
    "level": "middle"
   },
   {
-   "slug": "leading-edge-acad-gilbert-early-college",
+   "slug": "leading-edge-aca-az",
    "name": "Leading Edge Academy Gilbert Early College",
    "nces": "040039502536",
    "state": "AZ",
@@ -5919,7 +5919,7 @@
    "level": "high"
   },
   {
-   "slug": "learning-foundation-performing-arts-gilbert",
+   "slug": "learning-foundat-az",
    "name": "Learning Foundation and Performing Arts Gilbert",
    "nces": "040080302667",
    "state": "AZ",
@@ -5932,7 +5932,7 @@
    "level": "high"
   },
   {
-   "slug": "learning-institute-the",
+   "slug": "learning-institu-az",
    "name": "Learning Institute the",
    "nces": "040015301902",
    "state": "AZ",
@@ -5971,6 +5971,19 @@
    "level": "high"
   },
   {
+   "slug": "liberty-h-peoria-az",
+   "name": "Liberty High School",
+   "nces": "040625002586",
+   "state": "AZ",
+   "city": "Peoria",
+   "district": "Peoria Unified School District (4237)",
+   "leaid": "0406250",
+   "zip": "85383",
+   "phone": "(623)773-6525",
+   "enrollment": 2510,
+   "level": "high"
+  },
+  {
    "slug": "liberty-hs-globe-az",
    "name": "Liberty High School",
    "nces": "040009901182",
@@ -5984,20 +5997,7 @@
    "level": "high"
   },
   {
-   "slug": "liberty-hs-peoria-az",
-   "name": "Liberty High School",
-   "nces": "040625002586",
-   "state": "AZ",
-   "city": "Peoria",
-   "district": "Peoria Unified School District (4237)",
-   "leaid": "0406250",
-   "zip": "85383",
-   "phone": "(623)773-6525",
-   "enrollment": 2510,
-   "level": "high"
-  },
-  {
-   "slug": "linda-abril-educational-acad",
+   "slug": "linda-abril-educ-az",
    "name": "Linda Abril Educational Academy",
    "nces": "040633002138",
    "state": "AZ",
@@ -6036,7 +6036,7 @@
    "level": "middle"
   },
   {
-   "slug": "madison-highland-prep",
+   "slug": "madison-highland-az",
    "name": "Madison Highland Prep",
    "nces": "040090903461",
    "state": "AZ",
@@ -6088,7 +6088,7 @@
    "level": "middle"
   },
   {
-   "slug": "mansfeld-middle-magnet",
+   "slug": "mansfeld-middle-az",
    "name": "Mansfeld Middle Magnet School",
    "nces": "040880000864",
    "state": "AZ",
@@ -6140,7 +6140,7 @@
    "level": "middle"
   },
   {
-   "slug": "marc-atkinson-middle-gifted-acad",
+   "slug": "marc-atkinson-mi-az",
    "name": "Marc T. Atkinson Middle School & Gifted Academy",
    "nces": "040168002005",
    "state": "AZ",
@@ -6179,7 +6179,7 @@
    "level": "high"
   },
   {
-   "slug": "maricopa-institute-technology",
+   "slug": "maricopa-institu-az",
    "name": "Maricopa Institute of Technology",
    "nces": "040095503519",
    "state": "AZ",
@@ -6192,7 +6192,7 @@
    "level": "high"
   },
   {
-   "slug": "maricopa-institute-technology-mit",
+   "slug": "maricopa-phoeni-az",
    "name": "Maricopa Institute of Technology (MIT)",
    "nces": "040702003485",
    "state": "AZ",
@@ -6270,7 +6270,7 @@
    "level": "high"
   },
   {
-   "slug": "mckemy-acad-intl-studies",
+   "slug": "mckemy-acad-intl-az",
    "name": "McKemy Academy of International Studies",
    "nces": "040831003397",
    "state": "AZ",
@@ -6335,7 +6335,7 @@
    "level": "high"
   },
   {
-   "slug": "metropolitan-arts-institute",
+   "slug": "metropolitan-art-az",
    "name": "Metropolitan Arts Institute",
    "nces": "040023801854",
    "state": "AZ",
@@ -6400,7 +6400,7 @@
    "level": "high"
   },
   {
-   "slug": "micted-yavapai-college-ctec",
+   "slug": "micted-yavapai-c-az",
    "name": "MICTED - Yavapai College CTEC",
    "nces": "040077203033",
    "state": "AZ",
@@ -6452,7 +6452,7 @@
    "level": "high"
   },
   {
-   "slug": "mijted-bradshaw-mountain-hs",
+   "slug": "mijted-bradshaw-az",
    "name": "MIJTED - Bradshaw Mountain High School",
    "nces": "040077203006",
    "state": "AZ",
@@ -6465,7 +6465,7 @@
    "level": "high"
   },
   {
-   "slug": "mijted-chino-valley-hs",
+   "slug": "mijted-chino-val-az",
    "name": "MIJTED - Chino Valley High School",
    "nces": "040077202973",
    "state": "AZ",
@@ -6517,20 +6517,7 @@
    "level": "high"
   },
   {
-   "slug": "mijted-yavapai-college-agribusiness-technology-ctr",
-   "name": "MIJTED - Yavapai College Agribusiness & Technology Center",
-   "nces": "040077203610",
-   "state": "AZ",
-   "city": "Chino Valley",
-   "district": "Mountain Institute CTED #2 (90090)",
-   "leaid": "0400772",
-   "zip": "86323",
-   "phone": "(928)717-7720",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "mijted-yavapai-college-prescott-valley",
+   "slug": "mijted-ya-presco-az",
    "name": "MIJTED - Yavapai College Prescott Valley",
    "nces": "040077203601",
    "state": "AZ",
@@ -6539,6 +6526,19 @@
    "leaid": "0400772",
    "zip": "86314",
    "phone": "(928)717-7911",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "mijted-yavapai-c-az",
+   "name": "MIJTED - Yavapai College Agribusiness & Technology Center",
+   "nces": "040077203610",
+   "state": "AZ",
+   "city": "Chino Valley",
+   "district": "Mountain Institute CTED #2 (90090)",
+   "leaid": "0400772",
+   "zip": "86323",
+   "phone": "(928)717-7720",
    "enrollment": null,
    "level": "high"
   },
@@ -6582,7 +6582,7 @@
    "level": "high"
   },
   {
-   "slug": "mission-heights-prep-hs",
+   "slug": "mission-heights-az",
    "name": "Mission Heights Preparatory High School",
    "nces": "040082303296",
    "state": "AZ",
@@ -6595,7 +6595,7 @@
    "level": "high"
   },
   {
-   "slug": "mission-montessori-acad-middle-years-program",
+   "slug": "mission-montesso-az",
    "name": "Mission Montessori Academy's Middle Years Program",
    "nces": "040090203413",
    "state": "AZ",
@@ -6647,7 +6647,7 @@
    "level": "middle"
   },
   {
-   "slug": "mohave-accelerated-learning-ctr",
+   "slug": "mohave-accelerat-az",
    "name": "Mohave Accelerated Learning Center",
    "nces": "040028002186",
    "state": "AZ",
@@ -6686,7 +6686,7 @@
    "level": "middle"
   },
   {
-   "slug": "monument-valley-hs-az",
+   "slug": "monument-valley-az",
    "name": "Monument Valley High School",
    "nces": "040406000324",
    "state": "AZ",
@@ -6725,7 +6725,7 @@
    "level": "high"
   },
   {
-   "slug": "morris-udall-escuela-de-bellas-artes",
+   "slug": "morris-udall-esc-az",
    "name": "Morris K. Udall Escuela de Bellas Artes",
    "nces": "040396001876",
    "state": "AZ",
@@ -6764,7 +6764,7 @@
    "level": "high"
   },
   {
-   "slug": "mountain-ridge-hs-az",
+   "slug": "mountain-ridge-h-az",
    "name": "Mountain Ridge High School",
    "nces": "040775000636",
    "state": "AZ",
@@ -6816,20 +6816,7 @@
    "level": "middle"
   },
   {
-   "slug": "mountain-view-hs-mesa-az",
-   "name": "Mountain View High School",
-   "nces": "040497000406",
-   "state": "AZ",
-   "city": "Mesa",
-   "district": "Mesa Unified District (4235)",
-   "leaid": "0404970",
-   "zip": "85213",
-   "phone": "(480)472-6900",
-   "enrollment": 3421,
-   "level": "high"
-  },
-  {
-   "slug": "mountain-view-hs-tucson-az",
+   "slug": "mountain-tucson-az",
    "name": "Mountain View High School",
    "nces": "040463001372",
    "state": "AZ",
@@ -6839,6 +6826,19 @@
    "zip": "85742",
    "phone": "(520)579-4400",
    "enrollment": 1827,
+   "level": "high"
+  },
+  {
+   "slug": "mountain-vi-mesa-az",
+   "name": "Mountain View High School",
+   "nces": "040497000406",
+   "state": "AZ",
+   "city": "Mesa",
+   "district": "Mesa Unified District (4235)",
+   "leaid": "0404970",
+   "zip": "85213",
+   "phone": "(480)472-6900",
+   "enrollment": 3421,
    "level": "high"
   },
   {
@@ -6894,7 +6894,7 @@
    "level": "high"
   },
   {
-   "slug": "music-mountain-jr-sr-hs",
+   "slug": "music-mountain-j-az",
    "name": "Music Mountain Jr./Sr. High School",
    "nces": "040612002033",
    "state": "AZ",
@@ -6907,7 +6907,7 @@
    "level": "high"
   },
   {
-   "slug": "nadaburg-online-virtual-acad",
+   "slug": "nadaburg-online-az",
    "name": "Nadaburg Online Virtual Academy",
    "nces": "040546003623",
    "state": "AZ",
@@ -6985,7 +6985,7 @@
    "level": "high"
   },
   {
-   "slug": "native-monument-valley-hs",
+   "slug": "native-monument-az",
    "name": "NATIVE - Monument Valley High School",
    "nces": "040061203127",
    "state": "AZ",
@@ -7024,7 +7024,7 @@
    "level": "high"
   },
   {
-   "slug": "native-red-valley-cove-hs",
+   "slug": "native-red-valle-az",
    "name": "NATIVE - Red Valley/Cove High School",
    "nces": "040061203265",
    "state": "AZ",
@@ -7037,7 +7037,7 @@
    "level": "high"
   },
   {
-   "slug": "native-sanders-valley-hs",
+   "slug": "native-sanders-v-az",
    "name": "NATIVE - Sanders Valley High School",
    "nces": "040061203133",
    "state": "AZ",
@@ -7076,7 +7076,7 @@
    "level": "high"
   },
   {
-   "slug": "native-window-rock-hs",
+   "slug": "native-window-ro-az",
    "name": "NATIVE - Window Rock High School",
    "nces": "040061203132",
    "state": "AZ",
@@ -7089,7 +7089,7 @@
    "level": "high"
   },
   {
-   "slug": "navajo-co-instruction-success-ncis",
+   "slug": "navajo-co-instru-az",
    "name": "Navajo County Instruction for Success (NCIS)",
    "nces": "040550001237",
    "state": "AZ",
@@ -7128,7 +7128,7 @@
    "level": "high"
   },
   {
-   "slug": "navit-gila-comm-college",
+   "slug": "navit-gila-comm-az",
    "name": "NAVIT - Gila Community College",
    "nces": "040019703631",
    "state": "AZ",
@@ -7154,7 +7154,7 @@
    "level": "high"
   },
   {
-   "slug": "navit-joseph-city-hs",
+   "slug": "navit-joseph-cit-az",
    "name": "NAVIT - Joseph City High School",
    "nces": "040019703071",
    "state": "AZ",
@@ -7167,7 +7167,7 @@
    "level": "high"
   },
   {
-   "slug": "navit-mogollon-high-heber-overgaard",
+   "slug": "navit-mogollon-h-az",
    "name": "NAVIT - Mogollon High School (Heber-Overgaard)",
    "nces": "040019701947",
    "state": "AZ",
@@ -7193,20 +7193,7 @@
    "level": "high"
   },
   {
-   "slug": "navit-northland-pioneer-college-lcc",
-   "name": "NAVIT - Northland Pioneer College LCC",
-   "nces": "040019703632",
-   "state": "AZ",
-   "city": "Winslow",
-   "district": "Northern Arizona Vocational Institute of Technolog (78786)",
-   "leaid": "0400197",
-   "zip": "86047",
-   "phone": "(928)536-6100",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "navit-northland-pioneer-college-pdc",
+   "slug": "navit-nor-holbro-az",
    "name": "NAVIT - Northland Pioneer College PDC",
    "nces": "040019703626",
    "state": "AZ",
@@ -7219,7 +7206,20 @@
    "level": "high"
   },
   {
-   "slug": "navit-northland-pioneer-college-scc",
+   "slug": "navit-nor-show-l-az",
+   "name": "NAVIT - Northland Pioneer College WMC",
+   "nces": "040019703625",
+   "state": "AZ",
+   "city": "Show Low",
+   "district": "Northern Arizona Vocational Institute of Technolog (78786)",
+   "leaid": "0400197",
+   "zip": "85901",
+   "phone": "(928)536-6100",
+   "enrollment": 16,
+   "level": "high"
+  },
+  {
+   "slug": "navit-nor-snowfl-az",
    "name": "NAVIT - Northland Pioneer College SCC",
    "nces": "040019703629",
    "state": "AZ",
@@ -7232,7 +7232,7 @@
    "level": "high"
   },
   {
-   "slug": "navit-northland-pioneer-college-spe",
+   "slug": "navit-nor-spring-az",
    "name": "NAVIT - Northland Pioneer College SPE",
    "nces": "040019703627",
    "state": "AZ",
@@ -7245,7 +7245,7 @@
    "level": "high"
   },
   {
-   "slug": "navit-northland-pioneer-college-stj",
+   "slug": "navit-nor-st-joh-az",
    "name": "NAVIT - Northland Pioneer College STJ",
    "nces": "040019703633",
    "state": "AZ",
@@ -7258,16 +7258,16 @@
    "level": "high"
   },
   {
-   "slug": "navit-northland-pioneer-college-wmc",
-   "name": "NAVIT - Northland Pioneer College WMC",
-   "nces": "040019703625",
+   "slug": "navit-northland-az",
+   "name": "NAVIT - Northland Pioneer College LCC",
+   "nces": "040019703632",
    "state": "AZ",
-   "city": "Show Low",
+   "city": "Winslow",
    "district": "Northern Arizona Vocational Institute of Technolog (78786)",
    "leaid": "0400197",
-   "zip": "85901",
+   "zip": "86047",
    "phone": "(928)536-6100",
-   "enrollment": 16,
+   "enrollment": null,
    "level": "high"
   },
   {
@@ -7284,7 +7284,7 @@
    "level": "high"
   },
   {
-   "slug": "navit-round-valley-hs",
+   "slug": "navit-round-vall-az",
    "name": "NAVIT - Round Valley High School",
    "nces": "040019701946",
    "state": "AZ",
@@ -7388,7 +7388,7 @@
    "level": "high"
   },
   {
-   "slug": "newell-barney-college-prep",
+   "slug": "newell-barney-co-az",
    "name": "Newell Barney College Preparatory School",
    "nces": "040681002886",
    "state": "AZ",
@@ -7401,7 +7401,7 @@
    "level": "middle"
   },
   {
-   "slug": "nfl-yet-college-prep-acad",
+   "slug": "nfl-yet-college-az",
    "name": "NFL YET College Prep Academy",
    "nces": "040005200752",
    "state": "AZ",
@@ -7414,7 +7414,7 @@
    "level": "high"
   },
   {
-   "slug": "nizhoni-accelerated-acad",
+   "slug": "nizhoni-accelera-az",
    "name": "Nizhoni Accelerated Academy",
    "nces": "040868001822",
    "state": "AZ",
@@ -7479,7 +7479,7 @@
    "level": "high"
   },
   {
-   "slug": "northern-arizona-distance-learning",
+   "slug": "northern-arizona-az",
    "name": "Northern Arizona Distance Learning",
    "nces": "040286003506",
    "state": "AZ",
@@ -7492,7 +7492,7 @@
    "level": "high"
   },
   {
-   "slug": "northern-az-acad-career-dev-taylor",
+   "slug": "northern-az-acad-az",
    "name": "Northern AZ Academy for Career Dev. - Taylor",
    "nces": "040007700943",
    "state": "AZ",
@@ -7518,7 +7518,7 @@
    "level": "high"
   },
   {
-   "slug": "northpoint-expeditionary-learning-acad",
+   "slug": "northpoint-exped-az",
    "name": "Northpoint Expeditionary Learning Academy",
    "nces": "040082002672",
    "state": "AZ",
@@ -7544,7 +7544,7 @@
    "level": "high"
   },
   {
-   "slug": "odyssey-institute-advanced-intl-studies",
+   "slug": "odyssey-institut-az",
    "name": "Odyssey Institute for Advanced and International Studies",
    "nces": "040080003317",
    "state": "AZ",
@@ -7622,7 +7622,7 @@
    "level": "high"
   },
   {
-   "slug": "ombudsman-ch-valencia",
+   "slug": "ombudsman-ch-val-az",
    "name": "Ombudsman - Charter Valencia",
    "nces": "040010302950",
    "state": "AZ",
@@ -7661,7 +7661,7 @@
    "level": "high"
   },
   {
-   "slug": "ombudsman-online-acad",
+   "slug": "ombudsman-online-az",
    "name": "Ombudsman Online Academy",
    "nces": "040010303753",
    "state": "AZ",
@@ -7765,7 +7765,7 @@
    "level": "middle"
   },
   {
-   "slug": "paideia-liberal-arts-acad",
+   "slug": "paideia-liberal-az",
    "name": "Paideia Liberal Arts Academy",
    "nces": "040086303716",
    "state": "AZ",
@@ -7778,7 +7778,7 @@
    "level": "high"
   },
   {
-   "slug": "palo-verde-high-magnet",
+   "slug": "palo-verde-high-az",
    "name": "Palo Verde High Magnet School",
    "nces": "040880001263",
    "state": "AZ",
@@ -7921,7 +7921,7 @@
    "level": "middle"
   },
   {
-   "slug": "pathways-in-education",
+   "slug": "pathways-in-educ-az",
    "name": "Pathways in Education",
    "nces": "040095003508",
    "state": "AZ",
@@ -7960,20 +7960,7 @@
    "level": "high"
   },
   {
-   "slug": "paulo-freire-freedom-downtown",
-   "name": "Paulo Freire Freedom School - Downtown",
-   "nces": "040040703448",
-   "state": "AZ",
-   "city": "Tucson",
-   "district": "CITY Center for Collaborative Learning (85448)",
-   "leaid": "0400407",
-   "zip": "85701",
-   "phone": "(520)352-0057",
-   "enrollment": 54,
-   "level": "middle"
-  },
-  {
-   "slug": "paulo-freire-freedom-university",
+   "slug": "paulo-fre-tucson-az",
    "name": "Paulo Freire Freedom School - University",
    "nces": "040040702558",
    "state": "AZ",
@@ -7986,7 +7973,20 @@
    "level": "middle"
   },
   {
-   "slug": "payson-ctr-success-online",
+   "slug": "paulo-freire-fre-az",
+   "name": "Paulo Freire Freedom School - Downtown",
+   "nces": "040040703448",
+   "state": "AZ",
+   "city": "Tucson",
+   "district": "CITY Center for Collaborative Learning (85448)",
+   "leaid": "0400407",
+   "zip": "85701",
+   "phone": "(520)352-0057",
+   "enrollment": 54,
+   "level": "middle"
+  },
+  {
+   "slug": "payson-ctr-succe-az",
    "name": "Payson Center for Success - Online",
    "nces": "040607003305",
    "state": "AZ",
@@ -8025,7 +8025,7 @@
    "level": "high"
   },
   {
-   "slug": "pcjted-amphitheater-hs",
+   "slug": "pcjted-amphithea-az",
    "name": "PCJTED - Amphitheater High School",
    "nces": "040075202793",
    "state": "AZ",
@@ -8038,7 +8038,7 @@
    "level": "high"
   },
   {
-   "slug": "pcjted-andrada-polytechnic-hs",
+   "slug": "pcjted-andrada-p-az",
    "name": "PCJTED - Andrada Polytechnic High School",
    "nces": "040075203337",
    "state": "AZ",
@@ -8051,20 +8051,7 @@
    "level": "high"
   },
   {
-   "slug": "pcjted-aztec-middle-college",
-   "name": "PCJTED - Aztec Middle College",
-   "nces": "040075202776",
-   "state": "AZ",
-   "city": "Tucson",
-   "district": "Pima County JTED (89380)",
-   "leaid": "0400752",
-   "zip": "85709",
-   "phone": "(520)745-4588",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "pcjted-aztec-middle-college-desert-vista",
+   "slug": "pcjted-az-tucson-az",
    "name": "PCJTED - Aztec Middle College Desert Vista",
    "nces": "040075202868",
    "state": "AZ",
@@ -8077,7 +8064,7 @@
    "level": "high"
   },
   {
-   "slug": "pcjted-aztec-middle-college-e",
+   "slug": "pcjted-aztec-mi-of8",
    "name": "PCJTED - Aztec Middle College East",
    "nces": "040075202852",
    "state": "AZ",
@@ -8090,7 +8077,7 @@
    "level": "high"
   },
   {
-   "slug": "pcjted-aztec-middle-college-w",
+   "slug": "pcjted-aztec-mi-ofg",
    "name": "PCJTED - Aztec Middle College North West",
    "nces": "040075202860",
    "state": "AZ",
@@ -8103,7 +8090,20 @@
    "level": "high"
   },
   {
-   "slug": "pcjted-baboquivari-hs",
+   "slug": "pcjted-aztec-mid-az",
+   "name": "PCJTED - Aztec Middle College",
+   "nces": "040075202776",
+   "state": "AZ",
+   "city": "Tucson",
+   "district": "Pima County JTED (89380)",
+   "leaid": "0400752",
+   "zip": "85709",
+   "phone": "(520)745-4588",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "pcjted-baboquiva-az",
    "name": "PCJTED - Baboquivari High School",
    "nces": "040075202767",
    "state": "AZ",
@@ -8116,7 +8116,7 @@
    "level": "high"
   },
   {
-   "slug": "pcjted-canyon-del-oro-hs",
+   "slug": "pcjted-canyon-de-az",
    "name": "PCJTED - Canyon Del Oro High School",
    "nces": "040075202772",
    "state": "AZ",
@@ -8129,7 +8129,7 @@
    "level": "high"
   },
   {
-   "slug": "pcjted-catalina-foothills-hs",
+   "slug": "pcjted-catalina-az",
    "name": "PCJTED - Catalina Foothills High School",
    "nces": "040075202797",
    "state": "AZ",
@@ -8181,7 +8181,7 @@
    "level": "high"
   },
   {
-   "slug": "pcjted-desert-view-hs",
+   "slug": "pcjted-desert-vi-az",
    "name": "PCJTED - Desert View High School",
    "nces": "040075202773",
    "state": "AZ",
@@ -8207,7 +8207,7 @@
    "level": "high"
   },
   {
-   "slug": "pcjted-flowing-wells-hs",
+   "slug": "pcjted-flowing-w-az",
    "name": "PCJTED - Flowing Wells High School",
    "nces": "040075202817",
    "state": "AZ",
@@ -8220,7 +8220,7 @@
    "level": "high"
   },
   {
-   "slug": "pcjted-howenstine-hs",
+   "slug": "pcjted-howenstin-az",
    "name": "PCJTED - Howenstine High School",
    "nces": "040075202847",
    "state": "AZ",
@@ -8233,7 +8233,7 @@
    "level": "high"
   },
   {
-   "slug": "pcjted-ironwood-ridge-hs",
+   "slug": "pcjted-ironwood-az",
    "name": "PCJTED - Ironwood Ridge High School",
    "nces": "040075202841",
    "state": "AZ",
@@ -8272,7 +8272,7 @@
    "level": "high"
   },
   {
-   "slug": "pcjted-mica-mountain-hs",
+   "slug": "pcjted-mica-moun-az",
    "name": "PCJTED - Mica Mountain High School",
    "nces": "040075203713",
    "state": "AZ",
@@ -8285,7 +8285,7 @@
    "level": "high"
   },
   {
-   "slug": "pcjted-mountain-view-hs",
+   "slug": "pcjted-mountain-az",
    "name": "PCJTED - Mountain View High School",
    "nces": "040075202803",
    "state": "AZ",
@@ -8311,7 +8311,7 @@
    "level": "high"
   },
   {
-   "slug": "pcjted-palo-verde-hs",
+   "slug": "pcjted-palo-verd-az",
    "name": "PCJTED - Palo Verde High School",
    "nces": "040075202809",
    "state": "AZ",
@@ -8428,7 +8428,7 @@
    "level": "high"
   },
   {
-   "slug": "pcjted-san-manuel-hs",
+   "slug": "pcjted-san-manue-az",
    "name": "PCJTED - San Manuel High School",
    "nces": "040075203319",
    "state": "AZ",
@@ -8441,7 +8441,7 @@
    "level": "high"
   },
   {
-   "slug": "pcjted-santa-rita-hs",
+   "slug": "pcjted-santa-rit-az",
    "name": "PCJTED - Santa Rita High School",
    "nces": "040075202834",
    "state": "AZ",
@@ -8480,7 +8480,7 @@
    "level": "high"
   },
   {
-   "slug": "pcjted-tanque-verde-hs",
+   "slug": "pcjted-tanque-ve-az",
    "name": "PCJTED - Tanque Verde High School",
    "nces": "040075202814",
    "state": "AZ",
@@ -8519,7 +8519,7 @@
    "level": "high"
   },
   {
-   "slug": "pcjted-university-hs",
+   "slug": "pcjted-universit-az",
    "name": "PCJTED - University High School",
    "nces": "040075202796",
    "state": "AZ",
@@ -8545,7 +8545,7 @@
    "level": "high"
   },
   {
-   "slug": "pcjted-walden-grove-hs",
+   "slug": "pcjted-walden-gr-az",
    "name": "PCJTED - Walden Grove High School",
    "nces": "040075203258",
    "state": "AZ",
@@ -8571,7 +8571,7 @@
    "level": "middle"
   },
   {
-   "slug": "peoria-accelerated-hs",
+   "slug": "peoria-accelerat-az",
    "name": "Peoria Accelerated High School",
    "nces": "040035301896",
    "state": "AZ",
@@ -8636,7 +8636,7 @@
    "level": "high"
   },
   {
-   "slug": "phoenix-college-prep-acad",
+   "slug": "phoenix-college-az",
    "name": "Phoenix College Preparatory Academy",
    "nces": "040061403158",
    "state": "AZ",
@@ -8649,7 +8649,7 @@
    "level": "high"
   },
   {
-   "slug": "phoenix-digital-acad",
+   "slug": "phoenix-digital-az",
    "name": "Phoenix Digital Academy",
    "nces": "040633003578",
    "state": "AZ",
@@ -8662,7 +8662,7 @@
    "level": "high"
   },
   {
-   "slug": "phoenix-educator-prep",
+   "slug": "phoenix-educator-az",
    "name": "Phoenix Educator Preparatory",
    "nces": "040633003806",
    "state": "AZ",
@@ -8675,7 +8675,7 @@
    "level": "high"
   },
   {
-   "slug": "phoenix-union-bioscience-hs",
+   "slug": "phoenix-union-bi-az",
    "name": "Phoenix Union Bioscience High School",
    "nces": "040633002670",
    "state": "AZ",
@@ -8688,7 +8688,7 @@
    "level": "high"
   },
   {
-   "slug": "phoenix-union-wilson-college-prep",
+   "slug": "phoenix-union-wi-az",
    "name": "Phoenix Union-Wilson College Preparatory",
    "nces": "040633003555",
    "state": "AZ",
@@ -8714,7 +8714,7 @@
    "level": "high"
   },
   {
-   "slug": "pillar-acad-business-finance",
+   "slug": "pillar-acad-busi-az",
    "name": "Pillar Academy of Business & Finance",
    "nces": "040042002522",
    "state": "AZ",
@@ -8727,7 +8727,7 @@
    "level": "high"
   },
   {
-   "slug": "pima-co-at-walden-grove",
+   "slug": "pima-co-at-walde-az",
    "name": "Pima County at Walden Grove",
    "nces": "040075203539",
    "state": "AZ",
@@ -8740,46 +8740,7 @@
    "level": "high"
   },
   {
-   "slug": "pima-co-jted-arizona-online-instruction",
-   "name": "Pima County JTED - Arizona Online Instruction",
-   "nces": "040075203538",
-   "state": "AZ",
-   "city": "Tucson",
-   "district": "Pima County JTED (89380)",
-   "leaid": "0400752",
-   "zip": "85710",
-   "phone": "(520)352-5833",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "pima-co-jted-at-granite",
-   "name": "Pima County JTED at Granite",
-   "nces": "040075203861",
-   "state": "AZ",
-   "city": "Tucson",
-   "district": "Pima County JTED (89380)",
-   "leaid": "0400752",
-   "zip": "85756",
-   "phone": "(520)352-5833",
-   "enrollment": 1,
-   "level": "high"
-  },
-  {
-   "slug": "pima-co-jted-bridges-day-program",
-   "name": "Pima County JTED - Bridges Day Program",
-   "nces": "040075203712",
-   "state": "AZ",
-   "city": "Tucson",
-   "district": "Pima County JTED (89380)",
-   "leaid": "0400752",
-   "zip": "85713",
-   "phone": "(520)352-5833",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "pima-co-jted-bridges-evening-program",
+   "slug": "pima-co-j-tucson-az",
    "name": "Pima County JTED - Bridges Evening Program",
    "nces": "040075203831",
    "state": "AZ",
@@ -8792,7 +8753,46 @@
    "level": "high"
   },
   {
-   "slug": "pima-co-jted-camino-seco",
+   "slug": "pima-co-jted-ari-az",
+   "name": "Pima County JTED - Arizona Online Instruction",
+   "nces": "040075203538",
+   "state": "AZ",
+   "city": "Tucson",
+   "district": "Pima County JTED (89380)",
+   "leaid": "0400752",
+   "zip": "85710",
+   "phone": "(520)352-5833",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "pima-co-jted-at-az",
+   "name": "Pima County JTED at Granite",
+   "nces": "040075203861",
+   "state": "AZ",
+   "city": "Tucson",
+   "district": "Pima County JTED (89380)",
+   "leaid": "0400752",
+   "zip": "85756",
+   "phone": "(520)352-5833",
+   "enrollment": 1,
+   "level": "high"
+  },
+  {
+   "slug": "pima-co-jted-bri-az",
+   "name": "Pima County JTED - Bridges Day Program",
+   "nces": "040075203712",
+   "state": "AZ",
+   "city": "Tucson",
+   "district": "Pima County JTED (89380)",
+   "leaid": "0400752",
+   "zip": "85713",
+   "phone": "(520)352-5833",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "pima-co-jted-cam-az",
    "name": "Pima County JTED - Camino Seco",
    "nces": "040075203198",
    "state": "AZ",
@@ -8805,7 +8805,7 @@
    "level": "high"
   },
   {
-   "slug": "pima-co-jted-cosmetology",
+   "slug": "pima-co-jted-cos-az",
    "name": "Pima County JTED Cosmetology",
    "nces": "040075203054",
    "state": "AZ",
@@ -8818,7 +8818,7 @@
    "level": "high"
   },
   {
-   "slug": "pima-co-jted-flowing-wells",
+   "slug": "pima-co-jted-flo-az",
    "name": "Pima County JTED - Flowing Wells",
    "nces": "040075203227",
    "state": "AZ",
@@ -8831,7 +8831,7 @@
    "level": "high"
   },
   {
-   "slug": "pima-co-jted-master-pieces",
+   "slug": "pima-co-jted-mas-az",
    "name": "Pima County JTED - Master Pieces",
    "nces": "040075202823",
    "state": "AZ",
@@ -8844,7 +8844,7 @@
    "level": "high"
   },
   {
-   "slug": "pima-co-jted-mountain-view",
+   "slug": "pima-co-jted-mou-az",
    "name": "Pima County JTED - Mountain View",
    "nces": "040075203042",
    "state": "AZ",
@@ -8857,7 +8857,7 @@
    "level": "high"
   },
   {
-   "slug": "pima-co-jted-pima-comm-college",
+   "slug": "pima-co-jted-pim-az",
    "name": "Pima County JTED - Pima Community College",
    "nces": "040075203794",
    "state": "AZ",
@@ -8870,7 +8870,7 @@
    "level": "high"
   },
   {
-   "slug": "pima-co-superintendent-diploma-program",
+   "slug": "pima-co-superint-az",
    "name": "Pima County Schools Superintendent's Diploma Program",
    "nces": "040536003742",
    "state": "AZ",
@@ -8909,20 +8909,7 @@
    "level": "middle"
   },
   {
-   "slug": "pima-partnership-acad",
-   "name": "Pima Partnership Academy",
-   "nces": "040076802913",
-   "state": "AZ",
-   "city": "Tucson",
-   "district": "Pima Prevention Partnership dba Pima Partnership A (89864)",
-   "leaid": "0400768",
-   "zip": "85705",
-   "phone": "(520)326-2528",
-   "enrollment": 34,
-   "level": "middle"
-  },
-  {
-   "slug": "pima-partnership-the",
+   "slug": "pima-part-tucson-az",
    "name": "Pima Partnership School the",
    "nces": "040036702303",
    "state": "AZ",
@@ -8935,7 +8922,20 @@
    "level": "high"
   },
   {
-   "slug": "pima-prevention-partnership-tucson",
+   "slug": "pima-partnership-az",
+   "name": "Pima Partnership Academy",
+   "nces": "040076802913",
+   "state": "AZ",
+   "city": "Tucson",
+   "district": "Pima Prevention Partnership dba Pima Partnership A (89864)",
+   "leaid": "0400768",
+   "zip": "85705",
+   "phone": "(520)326-2528",
+   "enrollment": 34,
+   "level": "middle"
+  },
+  {
+   "slug": "pima-prevention-az",
    "name": "Pima Prevention Partnership-Tucson",
    "nces": "040036703531",
    "state": "AZ",
@@ -8961,7 +8961,7 @@
    "level": "high"
   },
   {
-   "slug": "pinnacle-ch-high-tempe-e",
+   "slug": "pinnacle-ch-high-az",
    "name": "Pinnacle Charter High School-Tempe East",
    "nces": "040032102155",
    "state": "AZ",
@@ -8987,7 +8987,7 @@
    "level": "high"
   },
   {
-   "slug": "pinnacle-high-casa-grande",
+   "slug": "pinnacle-high-ca-az",
    "name": "Pinnacle High School - Casa Grande",
    "nces": "040062601886",
    "state": "AZ",
@@ -9026,6 +9026,19 @@
    "level": "high"
   },
   {
+   "slug": "pinnacle-online-az",
+   "name": "Pinnacle Online - WMCB",
+   "nces": "040032103565",
+   "state": "AZ",
+   "city": "Tempe",
+   "district": "Pinnacle Education-WMCB Inc. (79439)",
+   "leaid": "0400321",
+   "zip": "85283",
+   "phone": "(480)785-7776",
+   "enrollment": 51,
+   "level": "high"
+  },
+  {
    "slug": "pinnacle-online-hs",
    "name": "Pinnacle Online High School",
    "nces": "040062103161",
@@ -9039,20 +9052,7 @@
    "level": "high"
   },
   {
-   "slug": "pinnacle-online-wmcb",
-   "name": "Pinnacle Online - WMCB",
-   "nces": "040032103565",
-   "state": "AZ",
-   "city": "Tempe",
-   "district": "Pinnacle Education-WMCB Inc. (79439)",
-   "leaid": "0400321",
-   "zip": "85283",
-   "phone": "(480)785-7776",
-   "enrollment": 51,
-   "level": "high"
-  },
-  {
-   "slug": "pinon-accelerated-ms",
+   "slug": "pinon-accelerate-az",
    "name": "Pinon Accelerated Middle School",
    "nces": "040002301355",
    "state": "AZ",
@@ -9091,7 +9091,7 @@
    "level": "middle"
   },
   {
-   "slug": "pjcted-star-academic-hs",
+   "slug": "pjcted-star-acad-az",
    "name": "PJCTED - Star Academic High School",
    "nces": "040075203879",
    "state": "AZ",
@@ -9143,7 +9143,7 @@
    "level": "middle"
   },
   {
-   "slug": "ppep-tec-alice-paul-learning-ctr",
+   "slug": "ppep-tec-alice-p-az",
    "name": "PPEP TEC - Alice S. Paul Learning Center",
    "nces": "040008301014",
    "state": "AZ",
@@ -9156,7 +9156,7 @@
    "level": "high"
   },
   {
-   "slug": "ppep-tec-celestino-fernandez-learning-ctr",
+   "slug": "ppep-tec-celesti-az",
    "name": "PPEP TEC - Celestino Fernandez Learning Center",
    "nces": "040008301011",
    "state": "AZ",
@@ -9169,7 +9169,7 @@
    "level": "high"
   },
   {
-   "slug": "ppep-tec-cesar-chavez-learning-ctr",
+   "slug": "ppep-tec-cesar-c-az",
    "name": "PPEP TEC - Cesar Chavez Learning Center",
    "nces": "040008301016",
    "state": "AZ",
@@ -9182,7 +9182,7 @@
    "level": "high"
   },
   {
-   "slug": "ppep-tec-colin-powell-learning-ctr",
+   "slug": "ppep-tec-colin-p-az",
    "name": "PPEP TEC - Colin L. Powell Learning Center",
    "nces": "040008301018",
    "state": "AZ",
@@ -9195,7 +9195,7 @@
    "level": "high"
   },
   {
-   "slug": "ppep-tec-jose-yepez-learning-ctr",
+   "slug": "ppep-tec-jose-ye-az",
    "name": "PPEP TEC - Jose Yepez Learning Center",
    "nces": "040008301017",
    "state": "AZ",
@@ -9208,7 +9208,7 @@
    "level": "high"
   },
   {
-   "slug": "ppep-tec-raul-castro-learning-ctr",
+   "slug": "ppep-tec-raul-ca-az",
    "name": "PPEP TEC - Raul H. Castro Learning Center",
    "nces": "040008301015",
    "state": "AZ",
@@ -9247,7 +9247,7 @@
    "level": "high"
   },
   {
-   "slug": "premier-prep-online-acad",
+   "slug": "premier-prep-onl-az",
    "name": "Premier Prep Online Academy",
    "nces": "040974403844",
    "state": "AZ",
@@ -9273,7 +9273,7 @@
    "level": "high"
   },
   {
-   "slug": "prescott-mile-high-ms",
+   "slug": "prescott-mile-hi-az",
    "name": "Prescott Mile High Middle School",
    "nces": "040673000569",
    "state": "AZ",
@@ -9364,7 +9364,7 @@
    "level": "middle"
   },
   {
-   "slug": "r-pete-woodard-jr-hs",
+   "slug": "r-pete-woodard-j-az",
    "name": "R Pete Woodard Jr High School",
    "nces": "040960000994",
    "state": "AZ",
@@ -9377,7 +9377,7 @@
    "level": "middle"
   },
   {
-   "slug": "raul-castro-middle-acad-fine-arts",
+   "slug": "raul-castro-midd-az",
    "name": "Raul H. Castro Middle School: Academy of Fine Arts",
    "nces": "040168002904",
    "state": "AZ",
@@ -9429,7 +9429,7 @@
    "level": "high"
   },
   {
-   "slug": "rcb-college-prep-acad",
+   "slug": "rcb-college-prep-az",
    "name": "RCB College Preparatory Academy",
    "nces": "040097003546",
    "state": "AZ",
@@ -9507,7 +9507,7 @@
    "level": "middle"
   },
   {
-   "slug": "ridgeview-college-prep-hs",
+   "slug": "ridgeview-colleg-az",
    "name": "Ridgeview College Preparatory High School",
    "nces": "040100503720",
    "state": "AZ",
@@ -9832,7 +9832,7 @@
    "level": "high"
   },
   {
-   "slug": "salt-river-accelerated-learning-acad",
+   "slug": "salt-river-accel-az",
    "name": "Salt River Accelerated Learning Academy",
    "nces": "040004703031",
    "state": "AZ",
@@ -9923,7 +9923,7 @@
    "level": "middle"
   },
   {
-   "slug": "san-tan-foothills-hs",
+   "slug": "san-tan-foothill-az",
    "name": "San Tan Foothills High School",
    "nces": "040292002896",
    "state": "AZ",
@@ -9949,7 +9949,7 @@
    "level": "middle"
   },
   {
-   "slug": "sandra-day-connor-hs",
+   "slug": "sandra-day-conno-az",
    "name": "Sandra Day O'Connor High School",
    "nces": "040775002357",
    "state": "AZ",
@@ -9962,7 +9962,7 @@
    "level": "high"
   },
   {
-   "slug": "santa-cruz-ctr-success",
+   "slug": "santa-cruz-ctr-s-az",
    "name": "Santa Cruz Center for Success",
    "nces": "040753002966",
    "state": "AZ",
@@ -9975,7 +9975,7 @@
    "level": "high"
   },
   {
-   "slug": "santa-cruz-valley-union-hs",
+   "slug": "santa-cruz-valle-az",
    "name": "Santa Cruz Valley Union High School",
    "nces": "040753000638",
    "state": "AZ",
@@ -10066,7 +10066,7 @@
    "level": "middle"
   },
   {
-   "slug": "sedona-red-rock-jr-shs",
+   "slug": "sedona-red-rock-az",
    "name": "Sedona Red Rock Junior/Senior High School",
    "nces": "040973301040",
    "state": "AZ",
@@ -10183,7 +10183,7 @@
    "level": "middle"
   },
   {
-   "slug": "shonto-prep-technology-hs",
+   "slug": "shonto-prep-tech-az",
    "name": "Shonto Preparatory Technology High School",
    "nces": "040015401770",
    "state": "AZ",
@@ -10456,7 +10456,7 @@
    "level": "high"
   },
   {
-   "slug": "southern-arizona-comm-acad",
+   "slug": "southern-arizona-az",
    "name": "Southern Arizona Community Academy",
    "nces": "040025402074",
    "state": "AZ",
@@ -10521,7 +10521,7 @@
    "level": "high"
   },
   {
-   "slug": "st-johns-learning-ctr",
+   "slug": "st-johns-learnin-az",
    "name": "St. Johns Learning Center",
    "nces": "040808002871",
    "state": "AZ",
@@ -10586,7 +10586,7 @@
    "level": "high"
   },
   {
-   "slug": "stedy-antelope-hs-satellite",
+   "slug": "stedy-antelope-h-az",
    "name": "STEDY- Antelope HS Satellite",
    "nces": "040092003470",
    "state": "AZ",
@@ -10599,7 +10599,7 @@
    "level": "high"
   },
   {
-   "slug": "stedy-arizona-western-college",
+   "slug": "stedy-arizona-we-az",
    "name": "STEDY- Arizona Western College",
    "nces": "040092003571",
    "state": "AZ",
@@ -10612,7 +10612,7 @@
    "level": "high"
   },
   {
-   "slug": "stedy-aztec-hs-satellite",
+   "slug": "stedy-aztec-hs-s-az",
    "name": "STEDY- Aztec HS Satellite",
    "nces": "040092003717",
    "state": "AZ",
@@ -10638,7 +10638,7 @@
    "level": "high"
   },
   {
-   "slug": "stedy-cibola-high-satellite",
+   "slug": "stedy-cibola-hig-az",
    "name": "STEDY- Cibola High School Satellite",
    "nces": "040092003469",
    "state": "AZ",
@@ -10651,7 +10651,7 @@
    "level": "high"
   },
   {
-   "slug": "stedy-desert-view-acad",
+   "slug": "stedy-desert-vie-az",
    "name": "STEDY- Desert View Academy",
    "nces": "040092003574",
    "state": "AZ",
@@ -10664,7 +10664,7 @@
    "level": "high"
   },
   {
-   "slug": "stedy-gila-ridge-hs-satellite",
+   "slug": "stedy-gila-ridge-az",
    "name": "STEDY- Gila Ridge HS Satellite",
    "nces": "040092003488",
    "state": "AZ",
@@ -10677,7 +10677,7 @@
    "level": "high"
   },
   {
-   "slug": "stedy-kofa-hs-satellite",
+   "slug": "stedy-kofa-hs-sa-az",
    "name": "STEDY- Kofa HS Satellite",
    "nces": "040092003481",
    "state": "AZ",
@@ -10690,7 +10690,7 @@
    "level": "high"
   },
   {
-   "slug": "stedy-san-luis-hs-satellite",
+   "slug": "stedy-san-luis-h-az",
    "name": "STEDY- San Luis HS Satellite",
    "nces": "040092003486",
    "state": "AZ",
@@ -10716,7 +10716,7 @@
    "level": "high"
   },
   {
-   "slug": "stedy-vista-hs-satellite",
+   "slug": "stedy-vista-hs-s-az",
    "name": "STEDY- Vista HS Satellite",
    "nces": "040092003465",
    "state": "AZ",
@@ -10729,7 +10729,7 @@
    "level": "high"
   },
   {
-   "slug": "stedy-yuma-hs-satellite",
+   "slug": "stedy-yuma-hs-sa-az",
    "name": "STEDY- Yuma HS Satellite",
    "nces": "040092003473",
    "state": "AZ",
@@ -10742,33 +10742,7 @@
    "level": "high"
   },
   {
-   "slug": "student-choice-high-maricopa",
-   "name": "Student Choice High School - Maricopa",
-   "nces": "040027303853",
-   "state": "AZ",
-   "city": "Maricopa",
-   "district": "GAR LLC dba Student Choice High School (78997)",
-   "leaid": "0400273",
-   "zip": "85139",
-   "phone": "(520)413-0261",
-   "enrollment": 162,
-   "level": "high"
-  },
-  {
-   "slug": "student-choice-high-yuma",
-   "name": "Student Choice High School - Yuma",
-   "nces": "040027303854",
-   "state": "AZ",
-   "city": "Yuma",
-   "district": "GAR LLC dba Student Choice High School (78997)",
-   "leaid": "0400273",
-   "zip": "85364",
-   "phone": "(928)358-1834",
-   "enrollment": 486,
-   "level": "high"
-  },
-  {
-   "slug": "student-choice-hs-peoria-az",
+   "slug": "student-c-peoria-az",
    "name": "Student Choice High School",
    "nces": "040027303184",
    "state": "AZ",
@@ -10781,7 +10755,7 @@
    "level": "high"
   },
   {
-   "slug": "student-choice-hs-tempe-az",
+   "slug": "student-ch-tempe-az",
    "name": "Student Choice High School",
    "nces": "040027302013",
    "state": "AZ",
@@ -10791,6 +10765,32 @@
    "zip": "85281",
    "phone": "(623)242-0689",
    "enrollment": 1540,
+   "level": "high"
+  },
+  {
+   "slug": "student-cho-yuma-az",
+   "name": "Student Choice High School - Yuma",
+   "nces": "040027303854",
+   "state": "AZ",
+   "city": "Yuma",
+   "district": "GAR LLC dba Student Choice High School (78997)",
+   "leaid": "0400273",
+   "zip": "85364",
+   "phone": "(928)358-1834",
+   "enrollment": 486,
+   "level": "high"
+  },
+  {
+   "slug": "student-choice-h-az",
+   "name": "Student Choice High School - Maricopa",
+   "nces": "040027303853",
+   "state": "AZ",
+   "city": "Maricopa",
+   "district": "GAR LLC dba Student Choice High School (78997)",
+   "leaid": "0400273",
+   "zip": "85139",
+   "phone": "(520)413-0261",
+   "enrollment": 162,
    "level": "high"
   },
   {
@@ -10846,7 +10846,7 @@
    "level": "high"
   },
   {
-   "slug": "sunrise-mountain-hs-az",
+   "slug": "sunrise-mountain-az",
    "name": "Sunrise Mountain High School",
    "nces": "040625000589",
    "state": "AZ",
@@ -10963,7 +10963,7 @@
    "level": "high"
   },
   {
-   "slug": "teenage-parent-program-tapp",
+   "slug": "teenage-parent-p-az",
    "name": "Teenage Parent Program - TAPP",
    "nces": "040880001509",
    "state": "AZ",
@@ -11054,20 +11054,7 @@
    "level": "high"
   },
   {
-   "slug": "thrivepoint-high-at-avondale",
-   "name": "ThrivePoint High School at Avondale",
-   "nces": "040031103292",
-   "state": "AZ",
-   "city": "Avondale",
-   "district": "ThrivePoint High School Inc. (79059)",
-   "leaid": "0400311",
-   "zip": "85323",
-   "phone": "(602)870-2000",
-   "enrollment": 134,
-   "level": "high"
-  },
-  {
-   "slug": "thrivepoint-high-at-buckeye",
+   "slug": "thrivepoi-buckey-az",
    "name": "ThrivePoint High School at Buckeye",
    "nces": "040031103186",
    "state": "AZ",
@@ -11080,7 +11067,7 @@
    "level": "high"
   },
   {
-   "slug": "thrivepoint-high-at-grovers",
+   "slug": "thrivepoi-glenda-az",
    "name": "ThrivePoint High School at Grovers",
    "nces": "040031103001",
    "state": "AZ",
@@ -11093,7 +11080,7 @@
    "level": "high"
   },
   {
-   "slug": "thrivepoint-high-at-metro",
+   "slug": "thrivepoi-phoeni-az",
    "name": "ThrivePoint High School at Metro",
    "nces": "040031102919",
    "state": "AZ",
@@ -11106,7 +11093,7 @@
    "level": "high"
   },
   {
-   "slug": "thrivepoint-high-at-surprise",
+   "slug": "thrivepoi-surpri-az",
    "name": "ThrivePoint High School at Surprise",
    "nces": "040031103144",
    "state": "AZ",
@@ -11119,7 +11106,7 @@
    "level": "high"
   },
   {
-   "slug": "thrivepoint-high-at-union-hills",
+   "slug": "thrivepoint-hig-g3r",
    "name": "Thrivepoint High School at Union Hills",
    "nces": "040031102151",
    "state": "AZ",
@@ -11132,7 +11119,20 @@
    "level": "high"
   },
   {
-   "slug": "thrivepoint-online-hs",
+   "slug": "thrivepoint-high-az",
+   "name": "ThrivePoint High School at Avondale",
+   "nces": "040031103292",
+   "state": "AZ",
+   "city": "Avondale",
+   "district": "ThrivePoint High School Inc. (79059)",
+   "leaid": "0400311",
+   "zip": "85323",
+   "phone": "(602)870-2000",
+   "enrollment": 134,
+   "level": "high"
+  },
+  {
+   "slug": "thrivepoint-onli-az",
    "name": "ThrivePoint Online High School",
    "nces": "040031103189",
    "state": "AZ",
@@ -11262,7 +11262,7 @@
    "level": "high"
   },
   {
-   "slug": "tri-city-college-prep",
+   "slug": "tri-city-college-az",
    "name": "Tri-City College Prep",
    "nces": "040021101975",
    "state": "AZ",
@@ -11288,7 +11288,7 @@
    "level": "high"
   },
   {
-   "slug": "tsehootsooi-intermediate-learning-ctr",
+   "slug": "tsehootsooi-inte-az",
    "name": "Tsehootsooi Intermediate Learning Center",
    "nces": "040943000967",
    "state": "AZ",
@@ -11366,7 +11366,7 @@
    "level": "high"
   },
   {
-   "slug": "university-hs-tolleson-az",
+   "slug": "universit-tolles-az",
    "name": "University High School",
    "nces": "040852003206",
    "state": "AZ",
@@ -11379,7 +11379,7 @@
    "level": "high"
   },
   {
-   "slug": "university-hs-tucson-az",
+   "slug": "universit-tucson-az",
    "name": "University High School",
    "nces": "040880001441",
    "state": "AZ",
@@ -11405,7 +11405,7 @@
    "level": "middle"
   },
   {
-   "slug": "vacte-camp-verde-unified",
+   "slug": "vacte-camp-verde-az",
    "name": "VACTE - Camp Verde Unified School District",
    "nces": "040034102248",
    "state": "AZ",
@@ -11418,7 +11418,7 @@
    "level": "high"
   },
   {
-   "slug": "vacte-clarkdale-jerome",
+   "slug": "vacte-clarkdale-az",
    "name": "VACTE - Clarkdale Jerome School District",
    "nces": "040034102858",
    "state": "AZ",
@@ -11431,7 +11431,7 @@
    "level": "high"
   },
   {
-   "slug": "vacte-cottonwood-oak-creek-unified",
+   "slug": "vacte-cottonwood-az",
    "name": "VACTE - Cottonwood-Oak Creek Unified School District",
    "nces": "040034102853",
    "state": "AZ",
@@ -11444,7 +11444,7 @@
    "level": "high"
   },
   {
-   "slug": "vacte-mingus-union-hs",
+   "slug": "vacte-mingus-uni-az",
    "name": "VACTE - Mingus Union High School",
    "nces": "040034102243",
    "state": "AZ",
@@ -11457,7 +11457,7 @@
    "level": "high"
   },
   {
-   "slug": "vacte-sedona-oak-creek-joint-unified",
+   "slug": "vacte-sedona-oak-az",
    "name": "VACTE - Sedona-Oak Creek Joint Unified School District",
    "nces": "040034102249",
    "state": "AZ",
@@ -11470,7 +11470,7 @@
    "level": "high"
   },
   {
-   "slug": "vacte-valley-acad-career-technology-education",
+   "slug": "vacte-valley-aca-az",
    "name": "VACTE - Valley Academy for Career and Technology Education",
    "nces": "040034102565",
    "state": "AZ",
@@ -11483,7 +11483,7 @@
    "level": "high"
   },
   {
-   "slug": "vacte-yavapai-college-sedona-ctr",
+   "slug": "vacte-yavapai-co-az",
    "name": "VACTE - Yavapai College Sedona Center",
    "nces": "040034103622",
    "state": "AZ",
@@ -11496,7 +11496,7 @@
    "level": "high"
   },
   {
-   "slug": "vail-blended-learning",
+   "slug": "vail-blended-lea-az",
    "name": "Vail Blended Learning",
    "nces": "040885003664",
    "state": "AZ",
@@ -11613,7 +11613,7 @@
    "level": "middle"
   },
   {
-   "slug": "villa-oasis-interscholastic-ctr-education-voice",
+   "slug": "villa-oasis-inte-az",
    "name": "Villa Oasis Interscholastic Center for Education (voice)",
    "nces": "040274001625",
    "state": "AZ",
@@ -11639,20 +11639,7 @@
    "level": "middle"
   },
   {
-   "slug": "vista-college-prep-metro-ms",
-   "name": "Vista College Preparatory - Metro North Middle",
-   "nces": "040088703679",
-   "state": "AZ",
-   "city": "Phoenix",
-   "district": "Vista College Preparatory Inc. (91948)",
-   "leaid": "0400887",
-   "zip": "85029",
-   "phone": "(602)612-3327",
-   "enrollment": 188,
-   "level": "middle"
-  },
-  {
-   "slug": "vista-college-prep-sueno-park",
+   "slug": "vista-col-phoeni-az",
    "name": "Vista College Prep Sueno Park",
    "nces": "040088703611",
    "state": "AZ",
@@ -11662,6 +11649,19 @@
    "zip": "85035",
    "phone": "(602)237-6273",
    "enrollment": 538,
+   "level": "middle"
+  },
+  {
+   "slug": "vista-college-pr-az",
+   "name": "Vista College Preparatory - Metro North Middle",
+   "nces": "040088703679",
+   "state": "AZ",
+   "city": "Phoenix",
+   "district": "Vista College Preparatory Inc. (91948)",
+   "leaid": "0400887",
+   "zip": "85029",
+   "phone": "(602)612-3327",
+   "enrollment": 188,
    "level": "middle"
   },
   {
@@ -11730,7 +11730,7 @@
    "level": "high"
   },
   {
-   "slug": "w-mec-barry-goldwater-hs",
+   "slug": "w-mec-barry-gold-az",
    "name": "West-MEC - Barry Goldwater High School",
    "nces": "040061502516",
    "state": "AZ",
@@ -11743,7 +11743,7 @@
    "level": "high"
   },
   {
-   "slug": "w-mec-boulder-creek-hs",
+   "slug": "w-mec-boulder-cr-az",
    "name": "West-MEC - Boulder Creek High School",
    "nces": "040061502515",
    "state": "AZ",
@@ -11756,7 +11756,7 @@
    "level": "high"
   },
   {
-   "slug": "w-mec-buckeye-union-hs",
+   "slug": "w-mec-buckeye-un-az",
    "name": "West-MEC - Buckeye Union High School",
    "nces": "040061503153",
    "state": "AZ",
@@ -11795,7 +11795,7 @@
    "level": "high"
   },
   {
-   "slug": "w-mec-canyon-view-hs",
+   "slug": "w-mec-canyon-vie-az",
    "name": "West-MEC Canyon View High School",
    "nces": "040061503587",
    "state": "AZ",
@@ -11821,7 +11821,7 @@
    "level": "high"
   },
   {
-   "slug": "w-mec-copper-canyon-hs",
+   "slug": "w-mec-copper-can-az",
    "name": "West-MEC - Copper Canyon High School",
    "nces": "040061503391",
    "state": "AZ",
@@ -11847,7 +11847,7 @@
    "level": "high"
   },
   {
-   "slug": "w-mec-deer-valley-hs",
+   "slug": "w-mec-deer-valle-az",
    "name": "West-MEC - Deer Valley High School",
    "nces": "040061502517",
    "state": "AZ",
@@ -11860,7 +11860,7 @@
    "level": "high"
   },
   {
-   "slug": "w-mec-desert-edge-hs",
+   "slug": "w-mec-desert-edg-az",
    "name": "West-MEC - Desert Edge High School",
    "nces": "040061502394",
    "state": "AZ",
@@ -11886,7 +11886,7 @@
    "level": "high"
   },
   {
-   "slug": "w-mec-estrella-foothills-hs",
+   "slug": "w-mec-estrella-f-az",
    "name": "West-MEC - Estrella Foothills High School",
    "nces": "040061502395",
    "state": "AZ",
@@ -11899,7 +11899,7 @@
    "level": "high"
   },
   {
-   "slug": "w-mec-estrella-mountain-comm-college",
+   "slug": "w-mec-estrella-m-az",
    "name": "West-MEC Estrella Mountain Community College",
    "nces": "040061503620",
    "state": "AZ",
@@ -11912,7 +11912,7 @@
    "level": "high"
   },
   {
-   "slug": "w-mec-gateway-comm-college",
+   "slug": "w-mec-gateway-co-az",
    "name": "West-MEC Gateway Community College",
    "nces": "040061503595",
    "state": "AZ",
@@ -11938,20 +11938,7 @@
    "level": "high"
   },
   {
-   "slug": "w-mec-glendale-comm-college",
-   "name": "West-MEC Glendale Community College",
-   "nces": "040061503603",
-   "state": "AZ",
-   "city": "Glendale",
-   "district": "West-MEC - Western Maricopa Education Center (80923)",
-   "leaid": "0400615",
-   "zip": "85302",
-   "phone": "(623)772-4234",
-   "enrollment": 2,
-   "level": "high"
-  },
-  {
-   "slug": "w-mec-glendale-comm-college-n",
+   "slug": "w-mec-gle-glenda-az",
    "name": "West-MEC Glendale Community College - North",
    "nces": "040061503608",
    "state": "AZ",
@@ -11961,6 +11948,19 @@
    "zip": "85310",
    "phone": "(623)738-0000",
    "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "w-mec-glendale-c-az",
+   "name": "West-MEC Glendale Community College",
+   "nces": "040061503603",
+   "state": "AZ",
+   "city": "Glendale",
+   "district": "West-MEC - Western Maricopa Education Center (80923)",
+   "leaid": "0400615",
+   "zip": "85302",
+   "phone": "(623)772-4234",
+   "enrollment": 2,
    "level": "high"
   },
   {
@@ -12003,7 +12003,7 @@
    "level": "high"
   },
   {
-   "slug": "w-mec-independence-hs",
+   "slug": "w-mec-independen-az",
    "name": "West-MEC - Independence High School",
    "nces": "040061502510",
    "state": "AZ",
@@ -12068,7 +12068,7 @@
    "level": "high"
   },
   {
-   "slug": "w-mec-moon-valley-hs",
+   "slug": "w-mec-moon-valle-az",
    "name": "West-MEC - Moon Valley High School",
    "nces": "040061502509",
    "state": "AZ",
@@ -12081,7 +12081,7 @@
    "level": "high"
   },
   {
-   "slug": "w-mec-mountain-ridge-hs",
+   "slug": "w-mec-mountain-r-az",
    "name": "West-MEC - Mountain Ridge High School",
    "nces": "040061502518",
    "state": "AZ",
@@ -12094,7 +12094,20 @@
    "level": "high"
   },
   {
-   "slug": "w-mec-paradise-honors",
+   "slug": "w-mec-par-phoeni-az",
+   "name": "West-MEC - Paradise Valley High School",
+   "nces": "040061502654",
+   "state": "AZ",
+   "city": "Phoenix",
+   "district": "West-MEC - Western Maricopa Education Center (80923)",
+   "leaid": "0400615",
+   "zip": "85032",
+   "phone": "(602)449-7000",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "w-mec-paradise-h-az",
    "name": "West-MEC Paradise Honors",
    "nces": "040061503827",
    "state": "AZ",
@@ -12107,7 +12120,7 @@
    "level": "high"
   },
   {
-   "slug": "w-mec-paradise-valley-comm-college",
+   "slug": "w-mec-paradise-v-az",
    "name": "West-MEC Paradise Valley Community College",
    "nces": "040061503870",
    "state": "AZ",
@@ -12117,19 +12130,6 @@
    "zip": "85032",
    "phone": "(602)787-7352",
    "enrollment": 1,
-   "level": "high"
-  },
-  {
-   "slug": "w-mec-paradise-valley-hs",
-   "name": "West-MEC - Paradise Valley High School",
-   "nces": "040061502654",
-   "state": "AZ",
-   "city": "Phoenix",
-   "district": "West-MEC - Western Maricopa Education Center (80923)",
-   "leaid": "0400615",
-   "zip": "85032",
-   "phone": "(602)449-7000",
-   "enrollment": null,
    "level": "high"
   },
   {
@@ -12159,7 +12159,7 @@
    "level": "high"
   },
   {
-   "slug": "w-mec-raymond-kellis",
+   "slug": "w-mec-raymond-ke-az",
    "name": "West-MEC - Raymond S. Kellis",
    "nces": "040061502441",
    "state": "AZ",
@@ -12172,7 +12172,7 @@
    "level": "high"
   },
   {
-   "slug": "w-mec-ridgeline-acad",
+   "slug": "w-mec-ridgeline-az",
    "name": "West-MEC Ridgeline Academy",
    "nces": "040061503845",
    "state": "AZ",
@@ -12185,7 +12185,7 @@
    "level": "high"
   },
   {
-   "slug": "w-mec-sandra-day-connor-hs",
+   "slug": "w-mec-sandra-day-az",
    "name": "West-MEC - Sandra Day O'Connor High School",
    "nces": "040061502519",
    "state": "AZ",
@@ -12198,7 +12198,7 @@
    "level": "high"
   },
   {
-   "slug": "w-mec-shadow-mountain-hs",
+   "slug": "w-mec-shadow-mou-az",
    "name": "West-MEC - Shadow Mountain High School",
    "nces": "040061502641",
    "state": "AZ",
@@ -12211,7 +12211,7 @@
    "level": "high"
   },
   {
-   "slug": "w-mec-shadow-ridge-hs",
+   "slug": "w-mec-shadow-rid-az",
    "name": "West-MEC - Shadow Ridge High School",
    "nces": "040061503061",
    "state": "AZ",
@@ -12224,7 +12224,7 @@
    "level": "high"
   },
   {
-   "slug": "w-mec-sierra-linda-hs",
+   "slug": "w-mec-sierra-lin-az",
    "name": "West-MEC - Sierra Linda High School",
    "nces": "040061503372",
    "state": "AZ",
@@ -12250,7 +12250,7 @@
    "level": "high"
   },
   {
-   "slug": "w-mec-sunrise-mountain-hs",
+   "slug": "w-mec-sunrise-mo-az",
    "name": "West-MEC - Sunrise Mountain High School",
    "nces": "040061502392",
    "state": "AZ",
@@ -12263,7 +12263,7 @@
    "level": "high"
   },
   {
-   "slug": "w-mec-thunderbird-hs",
+   "slug": "w-mec-thunderbir-az",
    "name": "West-MEC - Thunderbird High School",
    "nces": "040061502507",
    "state": "AZ",
@@ -12276,7 +12276,7 @@
    "level": "high"
   },
   {
-   "slug": "w-mec-tolleson-union-hs",
+   "slug": "w-mec-tolleson-u-az",
    "name": "West-MEC - Tolleson Union High School",
    "nces": "040061503373",
    "state": "AZ",
@@ -12289,7 +12289,7 @@
    "level": "high"
   },
   {
-   "slug": "w-mec-tonopah-valley-hs",
+   "slug": "w-mec-tonopah-va-az",
    "name": "West-MEC - Tonopah Valley High School",
    "nces": "040061502440",
    "state": "AZ",
@@ -12302,7 +12302,7 @@
    "level": "high"
   },
   {
-   "slug": "w-mec-valley-vista-hs",
+   "slug": "w-mec-valley-vis-az",
    "name": "West-MEC - Valley Vista High School",
    "nces": "040061502669",
    "state": "AZ",
@@ -12367,7 +12367,7 @@
    "level": "high"
   },
   {
-   "slug": "w-mec-western-sci-technology",
+   "slug": "w-mec-western-sc-az",
    "name": "West-MEC Western School Science Technology",
    "nces": "040061503616",
    "state": "AZ",
@@ -12393,7 +12393,7 @@
    "level": "high"
   },
   {
-   "slug": "w-mec-willow-canyon-hs",
+   "slug": "w-mec-willow-can-az",
    "name": "West-MEC - Willow Canyon High School",
    "nces": "040061502393",
    "state": "AZ",
@@ -12484,7 +12484,7 @@
    "level": "high"
   },
   {
-   "slug": "wave-arizona-western-college",
+   "slug": "wave-arizona-wes-az",
    "name": "WAVE-Arizona Western College",
    "nces": "040079403215",
    "state": "AZ",
@@ -12536,7 +12536,7 @@
    "level": "high"
   },
   {
-   "slug": "wave-lee-williams-hs",
+   "slug": "wave-lee-william-az",
    "name": "WAVE- Lee Williams High School",
    "nces": "040079403217",
    "state": "AZ",
@@ -12549,7 +12549,7 @@
    "level": "high"
   },
   {
-   "slug": "wave-mohave-accelerated-learning-ctr",
+   "slug": "wave-mohave-acce-az",
    "name": "WAVE - Mohave Accelerated Learning Center",
    "nces": "040079403714",
    "state": "AZ",
@@ -12562,7 +12562,7 @@
    "level": "high"
   },
   {
-   "slug": "wave-mohave-comm-college",
+   "slug": "wave-mohave-comm-az",
    "name": "WAVE - Mohave Community College",
    "nces": "040079403200",
    "state": "AZ",
@@ -12601,7 +12601,7 @@
    "level": "high"
   },
   {
-   "slug": "wave-river-valley-hs",
+   "slug": "wave-river-valle-az",
    "name": "WAVE - River Valley High School",
    "nces": "040079403055",
    "state": "AZ",
@@ -12653,7 +12653,7 @@
    "level": "high"
   },
   {
-   "slug": "western-sci-technology",
+   "slug": "western-sci-tech-az",
    "name": "Western School of Science and Technology",
    "nces": "040092403436",
    "state": "AZ",
@@ -12744,7 +12744,7 @@
    "level": "high"
   },
   {
-   "slug": "white-mountain-institute",
+   "slug": "white-mountain-i-az",
    "name": "White Mountain Institute",
    "nces": "040770001941",
    "state": "AZ",
@@ -12835,7 +12835,7 @@
    "level": "high"
   },
   {
-   "slug": "willie-coy-payne-jr-hs",
+   "slug": "willie-coy-payne-az",
    "name": "Willie & Coy Payne Jr. High",
    "nces": "040187002478",
    "state": "AZ",
@@ -12991,7 +12991,7 @@
    "level": "high"
   },
   {
-   "slug": "yuma-online-distance-acad",
+   "slug": "yuma-online-dist-az",
    "name": "Yuma Online Distance Academy",
    "nces": "040963003280",
    "state": "AZ",

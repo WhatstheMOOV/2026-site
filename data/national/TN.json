@@ -17,7 +17,7 @@
    "level": "middle"
   },
   {
-   "slug": "acad-at-hickory-hollow",
+   "slug": "acad-at-hickory-tn",
    "name": "The Academy at Hickory Hollow",
    "nces": "470318002303",
    "state": "TN",
@@ -30,7 +30,7 @@
    "level": "high"
   },
   {
-   "slug": "acad-at-old-cockrill",
+   "slug": "acad-at-old-cock-tn",
    "name": "The Academy at Old Cockrill",
    "nces": "470318002192",
    "state": "TN",
@@ -108,7 +108,7 @@
    "level": "middle"
   },
   {
-   "slug": "alvin-york-ag-institute",
+   "slug": "alvin-york-ag-in-tn",
    "name": "Alvin C. York Agricultural Institute",
    "nces": "470014402133",
    "state": "TN",
@@ -134,7 +134,7 @@
    "level": "middle"
   },
   {
-   "slug": "anderson-co-career-tech-ctr",
+   "slug": "anderson-co-care-tn",
    "name": "Anderson County Career Technical Center",
    "nces": "470009000003",
    "state": "TN",
@@ -160,7 +160,7 @@
    "level": "high"
   },
   {
-   "slug": "anderson-co-innovation-acad",
+   "slug": "anderson-co-inno-tn",
    "name": "Anderson County Innovation Academy",
    "nces": "470009002641",
    "state": "TN",
@@ -303,7 +303,7 @@
    "level": "high"
   },
   {
-   "slug": "barbara-ward-cooper-education-ctr",
+   "slug": "barbara-ward-coo-tn",
    "name": "Barbara Ward Cooper Education Center",
    "nces": "470015602640",
    "state": "TN",
@@ -394,7 +394,7 @@
    "level": "high"
   },
   {
-   "slug": "bellevue-middle-memphis-tn",
+   "slug": "bellevue-memphi-tn",
    "name": "Bellevue Middle",
    "nces": "470014801018",
    "state": "TN",
@@ -407,7 +407,7 @@
    "level": "middle"
   },
   {
-   "slug": "bellevue-middle-nashville-tn",
+   "slug": "bellevue-nashvi-tn",
    "name": "Bellevue Middle",
    "nces": "470318001261",
    "state": "TN",
@@ -667,7 +667,7 @@
    "level": "middle"
   },
   {
-   "slug": "bristol-tennessee-ms",
+   "slug": "bristol-tennesse-tn",
    "name": "Bristol Tennessee Middle School",
    "nces": "470036000114",
    "state": "TN",
@@ -745,7 +745,7 @@
    "level": "middle"
   },
   {
-   "slug": "campbell-co-adult-hs",
+   "slug": "campbell-co-adul-tn",
    "name": "Campbell Co Adult High School",
    "nces": "470042000886",
    "state": "TN",
@@ -758,7 +758,7 @@
    "level": "high"
   },
   {
-   "slug": "campbell-co-comprehensive-hs",
+   "slug": "campbell-co-comp-tn",
    "name": "Campbell County Comprehensive High School",
    "nces": "470042000117",
    "state": "TN",
@@ -849,7 +849,7 @@
    "level": "high"
   },
   {
-   "slug": "carter-co-alternative",
+   "slug": "carter-co-altern-tn",
    "name": "Carter County Alternative School",
    "nces": "470051000296",
    "state": "TN",
@@ -940,20 +940,7 @@
    "level": "high"
   },
   {
-   "slug": "central-high-tn",
-   "name": "Central High",
-   "nces": "470014801028",
-   "state": "TN",
-   "city": "Memphis",
-   "district": "Memphis-Shelby County Schools",
-   "leaid": "4700148",
-   "zip": "38104",
-   "phone": "(901)416-4500",
-   "enrollment": 1331,
-   "level": "high"
-  },
-  {
-   "slug": "central-hs-bolivar-tn",
+   "slug": "central-h-boliva-tn",
    "name": "Central High School",
    "nces": "470165000541",
    "state": "TN",
@@ -966,7 +953,7 @@
    "level": "high"
   },
   {
-   "slug": "central-hs-bruceton-tn",
+   "slug": "central-h-brucet-tn",
    "name": "Central High School",
    "nces": "470189000628",
    "state": "TN",
@@ -979,7 +966,7 @@
    "level": "high"
   },
   {
-   "slug": "central-hs-englewood-tn",
+   "slug": "central-h-englew-tn",
    "name": "Central High School",
    "nces": "470282000987",
    "state": "TN",
@@ -992,7 +979,7 @@
    "level": "high"
   },
   {
-   "slug": "central-hs-harrison-tn",
+   "slug": "central-h-harris-tn",
    "name": "Central High School",
    "nces": "470159000495",
    "state": "TN",
@@ -1005,7 +992,7 @@
    "level": "high"
   },
   {
-   "slug": "central-hs-knoxville-tn",
+   "slug": "central-h-knoxvi-tn",
    "name": "Central High School",
    "nces": "470222000775",
    "state": "TN",
@@ -1018,7 +1005,7 @@
    "level": "high"
   },
   {
-   "slug": "central-hs-wartburg-tn",
+   "slug": "central-h-wartbu-tn",
    "name": "Central High School",
    "nces": "470309001227",
    "state": "TN",
@@ -1028,6 +1015,19 @@
    "zip": "37887",
    "phone": "(423)346-6616",
    "enrollment": 367,
+   "level": "high"
+  },
+  {
+   "slug": "central-high-tn",
+   "name": "Central High",
+   "nces": "470014801028",
+   "state": "TN",
+   "city": "Memphis",
+   "district": "Memphis-Shelby County Schools",
+   "leaid": "4700148",
+   "zip": "38104",
+   "phone": "(901)416-4500",
+   "enrollment": 1331,
    "level": "high"
   },
   {
@@ -1096,33 +1096,7 @@
    "level": "middle"
   },
   {
-   "slug": "chattanooga-arts-sci-upper",
-   "name": "Chattanooga School for the Arts and Sciences Upper",
-   "nces": "470159000669",
-   "state": "TN",
-   "city": "Chattanooga",
-   "district": "Hamilton County",
-   "leaid": "4701590",
-   "zip": "37403",
-   "phone": "(423)498-6845",
-   "enrollment": 741,
-   "level": "high"
-  },
-  {
-   "slug": "chattanooga-ch-excellence-hs",
-   "name": "Chattanooga Charter School of Excellence High",
-   "nces": "470159010430",
-   "state": "TN",
-   "city": "Chattanooga",
-   "district": "Hamilton County",
-   "leaid": "4701590",
-   "zip": "37410",
-   "phone": "(423)498-7020",
-   "enrollment": 113,
-   "level": "high"
-  },
-  {
-   "slug": "chattanooga-ch-excellence-ms",
+   "slug": "chattanoo-chatta-tn",
    "name": "Chattanooga Charter School of Excellence Middle",
    "nces": "470159002434",
    "state": "TN",
@@ -1135,7 +1109,33 @@
    "level": "middle"
   },
   {
-   "slug": "chattanooga-girls-leadership-acad",
+   "slug": "chattanooga-arts-tn",
+   "name": "Chattanooga School for the Arts and Sciences Upper",
+   "nces": "470159000669",
+   "state": "TN",
+   "city": "Chattanooga",
+   "district": "Hamilton County",
+   "leaid": "4701590",
+   "zip": "37403",
+   "phone": "(423)498-6845",
+   "enrollment": 741,
+   "level": "high"
+  },
+  {
+   "slug": "chattanooga-ch-e-tn",
+   "name": "Chattanooga Charter School of Excellence High",
+   "nces": "470159010430",
+   "state": "TN",
+   "city": "Chattanooga",
+   "district": "Hamilton County",
+   "leaid": "4701590",
+   "zip": "37410",
+   "phone": "(423)498-7020",
+   "enrollment": 113,
+   "level": "high"
+  },
+  {
+   "slug": "chattanooga-girl-tn",
    "name": "Chattanooga Girls Leadership Academy",
    "nces": "470159002211",
    "state": "TN",
@@ -1148,7 +1148,7 @@
    "level": "high"
   },
   {
-   "slug": "chattanooga-high-ctr-creative-arts",
+   "slug": "chattanooga-high-tn",
    "name": "Chattanooga High School Center for Creative Arts",
    "nces": "470159000666",
    "state": "TN",
@@ -1343,20 +1343,7 @@
    "level": "middle"
   },
   {
-   "slug": "city-university-girls-prep",
-   "name": "City University School Girls Preparatory",
-   "nces": "470014802352",
-   "state": "TN",
-   "city": "Memphis",
-   "district": "Memphis-Shelby County Schools",
-   "leaid": "4700148",
-   "zip": "38116",
-   "phone": "(901)775-2219",
-   "enrollment": 94,
-   "level": "middle"
-  },
-  {
-   "slug": "city-university-independence",
+   "slug": "city-univ-memphi-tn",
    "name": "City University School of Independence",
    "nces": "470014802400",
    "state": "TN",
@@ -1369,7 +1356,7 @@
    "level": "high"
   },
   {
-   "slug": "city-university-liberal-arts",
+   "slug": "city-university-ecj",
    "name": "City University School of Liberal Arts",
    "nces": "470014802083",
    "state": "TN",
@@ -1380,6 +1367,19 @@
    "phone": "(901)775-2219",
    "enrollment": 179,
    "level": "high"
+  },
+  {
+   "slug": "city-university-tn",
+   "name": "City University School Girls Preparatory",
+   "nces": "470014802352",
+   "state": "TN",
+   "city": "Memphis",
+   "district": "Memphis-Shelby County Schools",
+   "leaid": "4700148",
+   "zip": "38116",
+   "phone": "(901)775-2219",
+   "enrollment": 94,
+   "level": "middle"
   },
   {
    "slug": "claiborne-adult-hs",
@@ -1564,7 +1564,7 @@
    "level": "high"
   },
   {
-   "slug": "coffee-co-central-hs",
+   "slug": "coffee-co-centra-tn",
    "name": "Coffee County Central High School",
    "nces": "470078000285",
    "state": "TN",
@@ -1590,7 +1590,7 @@
    "level": "high"
   },
   {
-   "slug": "coffee-co-virtual-acad",
+   "slug": "coffee-co-virtua-tn",
    "name": "Coffee County Virtual Academy",
    "nces": "470078002646",
    "state": "TN",
@@ -1681,7 +1681,7 @@
    "level": "middle"
   },
   {
-   "slug": "columbia-central-hs-tn",
+   "slug": "columbia-central-tn",
    "name": "Columbia Central High School",
    "nces": "470276000964",
    "state": "TN",
@@ -1720,7 +1720,7 @@
    "level": "middle"
   },
   {
-   "slug": "compass-comm-midtown",
+   "slug": "compass-comm-mid-tn",
    "name": "Compass Community School Midtown Campus",
    "nces": "470014802611",
    "state": "TN",
@@ -2006,7 +2006,7 @@
    "level": "high"
   },
   {
-   "slug": "daniel-mckee-alternative",
+   "slug": "daniel-mckee-alt-tn",
    "name": "Daniel McKee Alternative School",
    "nces": "470369001513",
    "state": "TN",
@@ -2071,7 +2071,7 @@
    "level": "middle"
   },
   {
-   "slug": "dekalb-co-adult-education-virtual",
+   "slug": "dekalb-co-adult-tn",
    "name": "DeKalb County Schools Adult Education Virtual School",
    "nces": "470099010500",
    "state": "TN",
@@ -2175,7 +2175,7 @@
    "level": "high"
   },
   {
-   "slug": "dr-paul-kelley-volunteer-acad",
+   "slug": "dr-paul-kelley-v-tn",
    "name": "Dr. Paul L. Kelley Volunteer Academy",
    "nces": "470222002249",
    "state": "TN",
@@ -2292,7 +2292,7 @@
    "level": "middle"
   },
   {
-   "slug": "e-lafollette-learning-acad",
+   "slug": "e-lafollette-lea-tn",
    "name": "East Lafollette Learning Academy",
    "nces": "470042002416",
    "state": "TN",
@@ -2305,7 +2305,7 @@
    "level": "high"
   },
   {
-   "slug": "e-lake-acad-fine-arts",
+   "slug": "e-lake-acad-fine-tn",
    "name": "East Lake Academy of Fine Arts",
    "nces": "470159001285",
    "state": "TN",
@@ -2318,7 +2318,7 @@
    "level": "middle"
   },
   {
-   "slug": "e-nashville-magnet-hs",
+   "slug": "e-nashville-magn-tn",
    "name": "East Nashville Magnet High School",
    "nces": "470318000592",
    "state": "TN",
@@ -2357,6 +2357,32 @@
    "level": "middle"
   },
   {
+   "slug": "e-ridge-m-chatta-tn",
+   "name": "East Ridge Middle School",
+   "nces": "470159000502",
+   "state": "TN",
+   "city": "Chattanooga",
+   "district": "Hamilton County",
+   "leaid": "4701590",
+   "zip": "37412",
+   "phone": "(423)867-6214",
+   "enrollment": 591,
+   "level": "middle"
+  },
+  {
+   "slug": "e-ridge-m-whites-tn",
+   "name": "East Ridge Middle School",
+   "nces": "470000100479",
+   "state": "TN",
+   "city": "Whitesburg",
+   "district": "Hamblen County",
+   "leaid": "4700001",
+   "zip": "37891",
+   "phone": "(423)581-3041",
+   "enrollment": 528,
+   "level": "middle"
+  },
+  {
    "slug": "e-robertson-hs",
    "name": "East Robertson High School",
    "nces": "470360000032",
@@ -2370,7 +2396,7 @@
    "level": "high"
   },
   {
-   "slug": "eagleton-college-career-acad",
+   "slug": "eagleton-college-tn",
    "name": "Eagleton College and Career Academy",
    "nces": "470030002643",
    "state": "TN",
@@ -2500,32 +2526,6 @@
    "level": "high"
   },
   {
-   "slug": "east-ridge-ms-chattanooga-tn",
-   "name": "East Ridge Middle School",
-   "nces": "470159000502",
-   "state": "TN",
-   "city": "Chattanooga",
-   "district": "Hamilton County",
-   "leaid": "4701590",
-   "zip": "37412",
-   "phone": "(423)867-6214",
-   "enrollment": 591,
-   "level": "middle"
-  },
-  {
-   "slug": "east-ridge-ms-whitesburg-tn",
-   "name": "East Ridge Middle School",
-   "nces": "470000100479",
-   "state": "TN",
-   "city": "Whitesburg",
-   "district": "Hamblen County",
-   "leaid": "4700001",
-   "zip": "37891",
-   "phone": "(423)581-3041",
-   "enrollment": 528,
-   "level": "middle"
-  },
-  {
    "slug": "elizabethton-hs",
    "name": "Elizabethton High School",
    "nces": "470111000351",
@@ -2617,7 +2617,7 @@
    "level": "middle"
   },
   {
-   "slug": "fayette-ware-comprehensive-hs",
+   "slug": "fayette-ware-com-tn",
    "name": "Fayette Ware Comprehensive High School",
    "nces": "470117001921",
    "state": "TN",
@@ -2656,7 +2656,7 @@
    "level": "middle"
   },
   {
-   "slug": "fentress-co-adult-hs",
+   "slug": "fentress-co-adul-tn",
    "name": "Fentress Co Adult High School",
    "nces": "470123000598",
    "state": "TN",
@@ -2734,7 +2734,7 @@
    "level": "middle"
   },
   {
-   "slug": "freedom-intermediate",
+   "slug": "freedom-intermed-tn",
    "name": "Freedom Intermediate",
    "nces": "470126000414",
    "state": "TN",
@@ -2760,7 +2760,7 @@
    "level": "middle"
   },
   {
-   "slug": "freedom-prep-acad-flagship",
+   "slug": "freedom-prep-aca-tn",
    "name": "Freedom Preparatory Academy Flagship",
    "nces": "470014802208",
    "state": "TN",
@@ -2773,7 +2773,7 @@
    "level": "high"
   },
   {
-   "slug": "freedom-prep-middle-brownlee",
+   "slug": "freedom-prep-mid-tn",
    "name": "Freedom Prep Middle - Brownlee",
    "nces": "470014802565",
    "state": "TN",
@@ -2838,20 +2838,7 @@
    "level": "high"
   },
   {
-   "slug": "gatlinburg-pittman-hs",
-   "name": "Gatlinburg Pittman High",
-   "nces": "470378001549",
-   "state": "TN",
-   "city": "Gatlinburg",
-   "district": "Sevier County",
-   "leaid": "4703780",
-   "zip": "37738",
-   "phone": "(865)436-5637",
-   "enrollment": 409,
-   "level": "high"
-  },
-  {
-   "slug": "gatlinburg-pittman-jhs",
+   "slug": "gatlinbur-gatlin-tn",
    "name": "Gatlinburg Pittman Junior High",
    "nces": "470378002628",
    "state": "TN",
@@ -2862,6 +2849,19 @@
    "phone": "(865)366-9110",
    "enrollment": 377,
    "level": "middle"
+  },
+  {
+   "slug": "gatlinburg-pittm-tn",
+   "name": "Gatlinburg Pittman High",
+   "nces": "470378001549",
+   "state": "TN",
+   "city": "Gatlinburg",
+   "district": "Sevier County",
+   "leaid": "4703780",
+   "zip": "37738",
+   "phone": "(865)436-5637",
+   "enrollment": 409,
+   "level": "high"
   },
   {
    "slug": "georgian-hills-ms",
@@ -3020,7 +3020,7 @@
    "level": "high"
   },
   {
-   "slug": "grainger-co-adult-hs",
+   "slug": "grainger-co-adul-tn",
    "name": "Grainger Co Adult High",
    "nces": "470144000607",
    "state": "TN",
@@ -3046,7 +3046,7 @@
    "level": "high"
   },
   {
-   "slug": "grandview-heights-ms",
+   "slug": "grandview-height-tn",
    "name": "Grandview Heights Middle School",
    "nces": "470014802287",
    "state": "TN",
@@ -3085,7 +3085,7 @@
    "level": "high"
   },
   {
-   "slug": "greenbrier-alternative-learning-ctr",
+   "slug": "greenbrier-alter-tn",
    "name": "Greenbrier Alternative Learning Center",
    "nces": "470378010389",
    "state": "TN",
@@ -3124,7 +3124,7 @@
    "level": "middle"
   },
   {
-   "slug": "greene-technology-ctr",
+   "slug": "greene-technolog-tn",
    "name": "Greene Technology Center",
    "nces": "470150001880",
    "state": "TN",
@@ -3241,7 +3241,7 @@
    "level": "high"
   },
   {
-   "slug": "halls-hs-knoxville-tn",
+   "slug": "halls-hs-knoxvi-tn",
    "name": "Halls High School",
    "nces": "470222000743",
    "state": "TN",
@@ -3280,7 +3280,7 @@
    "level": "middle"
   },
   {
-   "slug": "hamilton-co-collegiate-high-at-chattanooga-state",
+   "slug": "hamilton-co-coll-tn",
    "name": "Hamilton County Collegiate High at Chattanooga State",
    "nces": "470159001416",
    "state": "TN",
@@ -3553,7 +3553,7 @@
    "level": "middle"
   },
   {
-   "slug": "henderson-co-virtual",
+   "slug": "henderson-co-vir-tn",
    "name": "Henderson County Virtual School",
    "nces": "470180010502",
    "state": "TN",
@@ -3566,7 +3566,7 @@
    "level": "high"
   },
   {
-   "slug": "hendersonville-hs-tn",
+   "slug": "hendersonville-h-tn",
    "name": "Hendersonville High School",
    "nces": "470402001662",
    "state": "TN",
@@ -3605,7 +3605,7 @@
    "level": "high"
   },
   {
-   "slug": "heritage-ms-maryville-tn",
+   "slug": "heritage-maryvi-tn",
    "name": "Heritage Middle School",
    "nces": "470030001041",
    "state": "TN",
@@ -3618,7 +3618,7 @@
    "level": "middle"
   },
   {
-   "slug": "heritage-ms-thompson-station-tn",
+   "slug": "heritage-thomps-tn",
    "name": "Heritage Middle School",
    "nces": "470453001364",
    "state": "TN",
@@ -3735,7 +3735,7 @@
    "level": "middle"
   },
   {
-   "slug": "hollis-price-middle-college",
+   "slug": "hollis-price-mid-tn",
    "name": "Hollis F. Price Middle College",
    "nces": "470014802081",
    "state": "TN",
@@ -3813,7 +3813,7 @@
    "level": "middle"
   },
   {
-   "slug": "houston-co-virtual-acad",
+   "slug": "houston-co-virtu-tn",
    "name": "Houston County Virtual Academy",
    "nces": "470192010431",
    "state": "TN",
@@ -3995,7 +3995,7 @@
    "level": "middle"
   },
   {
-   "slug": "innovation-acad-robertson-co",
+   "slug": "innovatio-spring-tn",
    "name": "Innovation Academy of Robertson County",
    "nces": "470360001504",
    "state": "TN",
@@ -4021,7 +4021,7 @@
    "level": "middle"
   },
   {
-   "slug": "intrepid-college-prep-ch",
+   "slug": "intrepid-college-tn",
    "name": "Intrepid College Preparatory Charter School",
    "nces": "470318002343",
    "state": "TN",
@@ -4034,7 +4034,7 @@
    "level": "high"
   },
   {
-   "slug": "invictus-acad-at-airways",
+   "slug": "invictus-acad-at-tn",
    "name": "Invictus Academy at Airways",
    "nces": "470014802188",
    "state": "TN",
@@ -4060,7 +4060,7 @@
    "level": "middle"
   },
   {
-   "slug": "isaiah-creswell-middle-arts",
+   "slug": "isaiah-creswell-tn",
    "name": "Isaiah T. Creswell Middle School of the Arts",
    "nces": "470318001384",
    "state": "TN",
@@ -4099,33 +4099,7 @@
    "level": "middle"
   },
   {
-   "slug": "jackson-career-technology-magnet-elem",
-   "name": "Jackson Career Technology Magnet Elementary",
-   "nces": "470258002265",
-   "state": "TN",
-   "city": "Jackson",
-   "district": "Madison County",
-   "leaid": "4702580",
-   "zip": "38305",
-   "phone": "(731)427-4581",
-   "enrollment": 336,
-   "level": "middle"
-  },
-  {
-   "slug": "jackson-central-merry-early-college-hs",
-   "name": "Jackson Central-Merry Early College High",
-   "nces": "470258002463",
-   "state": "TN",
-   "city": "Jackson",
-   "district": "Madison County",
-   "leaid": "4702580",
-   "zip": "38301",
-   "phone": "(731)664-2575",
-   "enrollment": 268,
-   "level": "high"
-  },
-  {
-   "slug": "jackson-central-merry-hs",
+   "slug": "jackson-c-jackso-tn",
    "name": "Jackson Central Merry High School",
    "nces": "470258002663",
    "state": "TN",
@@ -4138,7 +4112,20 @@
    "level": "high"
   },
   {
-   "slug": "jackson-central-merry-ms",
+   "slug": "jackson-career-t-tn",
+   "name": "Jackson Career Technology Magnet Elementary",
+   "nces": "470258002265",
+   "state": "TN",
+   "city": "Jackson",
+   "district": "Madison County",
+   "leaid": "4702580",
+   "zip": "38305",
+   "phone": "(731)427-4581",
+   "enrollment": 336,
+   "level": "middle"
+  },
+  {
+   "slug": "jackson-central-148",
    "name": "Jackson Central Merry Middle School",
    "nces": "470258002664",
    "state": "TN",
@@ -4149,6 +4136,19 @@
    "phone": "(731)664-2588",
    "enrollment": 463,
    "level": "middle"
+  },
+  {
+   "slug": "jackson-central-tn",
+   "name": "Jackson Central-Merry Early College High",
+   "nces": "470258002463",
+   "state": "TN",
+   "city": "Jackson",
+   "district": "Madison County",
+   "leaid": "4702580",
+   "zip": "38301",
+   "phone": "(731)664-2575",
+   "enrollment": 268,
+   "level": "high"
   },
   {
    "slug": "jackson-co-hs-tn",
@@ -4203,7 +4203,7 @@
    "level": "middle"
   },
   {
-   "slug": "jefferson-co-adult-hs",
+   "slug": "jefferson-co-adu-tn",
    "name": "Jefferson County Adult High School",
    "nces": "470210002105",
    "state": "TN",
@@ -4229,7 +4229,7 @@
    "level": "high"
   },
   {
-   "slug": "jefferson-ms-jefferson-city-tn",
+   "slug": "jefferson-jeffer-tn",
    "name": "Jefferson Middle School",
    "nces": "470210000677",
    "state": "TN",
@@ -4242,7 +4242,7 @@
    "level": "middle"
   },
   {
-   "slug": "jefferson-ms-oak-ridge-tn",
+   "slug": "jefferson-oak-ri-tn",
    "name": "Jefferson Middle School",
    "nces": "470324001394",
    "state": "TN",
@@ -4255,7 +4255,7 @@
    "level": "middle"
   },
   {
-   "slug": "jefferson-virtual-acad",
+   "slug": "jefferson-virtua-tn",
    "name": "Jefferson Virtual Academy",
    "nces": "470210002656",
    "state": "TN",
@@ -4281,7 +4281,7 @@
    "level": "high"
   },
   {
-   "slug": "jellico-learning-acad",
+   "slug": "jellico-learning-tn",
    "name": "Jellico Learning Academy",
    "nces": "470042002399",
    "state": "TN",
@@ -4398,7 +4398,7 @@
    "level": "middle"
   },
   {
-   "slug": "john-trotwood-moore-ms",
+   "slug": "john-trotwood-mo-tn",
    "name": "John Trotwood Moore Middle",
    "nces": "470318001346",
    "state": "TN",
@@ -4411,7 +4411,7 @@
    "level": "middle"
   },
   {
-   "slug": "johnson-alternative-learning-ctr",
+   "slug": "johnson-alternat-tn",
    "name": "Johnson Alternative Learning Center",
    "nces": "470318002361",
    "state": "TN",
@@ -4528,7 +4528,7 @@
    "level": "middle"
   },
   {
-   "slug": "kingsbury-career-technology-ctr",
+   "slug": "kingsbury-career-tn",
    "name": "Kingsbury Career Technology Center",
    "nces": "470014801095",
    "state": "TN",
@@ -4580,33 +4580,7 @@
    "level": "middle"
   },
   {
-   "slug": "kipp-antioch-college-prep-ms",
-   "name": "KIPP Antioch College Prep Middle",
-   "nces": "470015702690",
-   "state": "TN",
-   "city": "Antioch",
-   "district": "Tennessee Public Charter School Commission",
-   "leaid": "4700157",
-   "zip": "37013",
-   "phone": "(629)208-7525",
-   "enrollment": 526,
-   "level": "middle"
-  },
-  {
-   "slug": "kipp-antioch-global-hs",
-   "name": "KIPP Antioch Global High School",
-   "nces": "470015710495",
-   "state": "TN",
-   "city": "Nashville",
-   "district": "Tennessee Public Charter School Commission",
-   "leaid": "4700157",
-   "zip": "37013",
-   "phone": "(615)621-4341",
-   "enrollment": 257,
-   "level": "high"
-  },
-  {
-   "slug": "kipp-antioch-global-ms",
+   "slug": "kipp-anti-antioc-tn",
    "name": "KIPP Antioch Global Middle School",
    "nces": "470015710517",
    "state": "TN",
@@ -4619,20 +4593,33 @@
    "level": "middle"
   },
   {
-   "slug": "kipp-memphis-collegiate-hs",
-   "name": "KIPP Memphis Collegiate High School",
-   "nces": "470014802273",
+   "slug": "kipp-antioch-col-tn",
+   "name": "KIPP Antioch College Prep Middle",
+   "nces": "470015702690",
    "state": "TN",
-   "city": "Memphis",
-   "district": "Memphis-Shelby County Schools",
-   "leaid": "4700148",
-   "zip": "38108",
-   "phone": "(901)791-9792",
-   "enrollment": 346,
+   "city": "Antioch",
+   "district": "Tennessee Public Charter School Commission",
+   "leaid": "4700157",
+   "zip": "37013",
+   "phone": "(629)208-7525",
+   "enrollment": 526,
+   "level": "middle"
+  },
+  {
+   "slug": "kipp-antioch-glo-tn",
+   "name": "KIPP Antioch Global High School",
+   "nces": "470015710495",
+   "state": "TN",
+   "city": "Nashville",
+   "district": "Tennessee Public Charter School Commission",
+   "leaid": "4700157",
+   "zip": "37013",
+   "phone": "(615)621-4341",
+   "enrollment": 257,
    "level": "high"
   },
   {
-   "slug": "kipp-memphis-collegiate-ms",
+   "slug": "kipp-memp-memphi-tn",
    "name": "KIPP Memphis Collegiate Middle",
    "nces": "470014801928",
    "state": "TN",
@@ -4645,20 +4632,20 @@
    "level": "middle"
   },
   {
-   "slug": "kipp-nashville-college-prep",
-   "name": "KIPP Nashville College Prep",
-   "nces": "470318002347",
+   "slug": "kipp-memphis-col-tn",
+   "name": "KIPP Memphis Collegiate High School",
+   "nces": "470014802273",
    "state": "TN",
-   "city": "Nashville",
-   "district": "Davidson County",
-   "leaid": "4703180",
-   "zip": "37207",
-   "phone": "(615)226-4484",
-   "enrollment": 363,
-   "level": "middle"
+   "city": "Memphis",
+   "district": "Memphis-Shelby County Schools",
+   "leaid": "4700148",
+   "zip": "38108",
+   "phone": "(901)791-9792",
+   "enrollment": 346,
+   "level": "high"
   },
   {
-   "slug": "kipp-nashville-collegiate-hs",
+   "slug": "kipp-nash-nashvi-tn",
    "name": "KIPP Nashville Collegiate High School",
    "nces": "470318002305",
    "state": "TN",
@@ -4669,6 +4656,19 @@
    "phone": "(615)226-4484",
    "enrollment": 438,
    "level": "high"
+  },
+  {
+   "slug": "kipp-nashville-c-tn",
+   "name": "KIPP Nashville College Prep",
+   "nces": "470318002347",
+   "state": "TN",
+   "city": "Nashville",
+   "district": "Davidson County",
+   "leaid": "4703180",
+   "zip": "37207",
+   "phone": "(615)226-4484",
+   "enrollment": 363,
+   "level": "middle"
   },
   {
    "slug": "kirby-high",
@@ -4723,7 +4723,7 @@
    "level": "middle"
   },
   {
-   "slug": "knox-doss-middle-at-drakes-creek",
+   "slug": "knox-doss-middle-tn",
    "name": "Knox Doss Middle School at Drakes Creek",
    "nces": "470402002203",
    "state": "TN",
@@ -4866,7 +4866,7 @@
    "level": "middle"
   },
   {
-   "slug": "lawrence-co-adult-hs",
+   "slug": "lawrence-co-adul-tn",
    "name": "Lawrence County Adult High School",
    "nces": "470234000942",
    "state": "TN",
@@ -4983,7 +4983,7 @@
    "level": "high"
   },
   {
-   "slug": "lenoir-city-intermediate-ms",
+   "slug": "lenoir-city-inte-tn",
    "name": "Lenoir City Intermediate/Middle School",
    "nces": "470240000869",
    "state": "TN",
@@ -5087,7 +5087,7 @@
    "level": "middle"
   },
   {
-   "slug": "liberty-collegiate-acad",
+   "slug": "liberty-collegia-tn",
    "name": "Liberty Collegiate Academy",
    "nces": "470318002263",
    "state": "TN",
@@ -5126,7 +5126,7 @@
    "level": "middle"
   },
   {
-   "slug": "liberty-technology-magnet-hs",
+   "slug": "liberty-technolo-tn",
    "name": "Liberty Technology Magnet High School",
    "nces": "470258002032",
    "state": "TN",
@@ -5165,7 +5165,7 @@
    "level": "middle"
   },
   {
-   "slug": "lincoln-park-technology-trade-ctr",
+   "slug": "lincoln-park-tec-tn",
    "name": "Lincoln Park Technology and Trade Center",
    "nces": "470222001464",
    "state": "TN",
@@ -5295,7 +5295,7 @@
    "level": "middle"
   },
   {
-   "slug": "madison-academic-magnet-hs",
+   "slug": "madison-academic-tn",
    "name": "Madison Academic Magnet High School",
    "nces": "470258002033",
    "state": "TN",
@@ -5412,7 +5412,7 @@
    "level": "high"
   },
   {
-   "slug": "martin-luther-king-jr",
+   "slug": "martin-luther-ki-tn",
    "name": "Martin Luther King Jr School",
    "nces": "470318001962",
    "state": "TN",
@@ -5464,7 +5464,7 @@
    "level": "middle"
   },
   {
-   "slug": "maxine-smith-steam-acad",
+   "slug": "maxine-smith-ste-tn",
    "name": "Maxine Smith STEAM Academy",
    "nces": "470014802379",
    "state": "TN",
@@ -5646,7 +5646,7 @@
    "level": "high"
   },
   {
-   "slug": "memphis-acad-sci-eng-middle-hs",
+   "slug": "memphis-acad-sci-tn",
    "name": "Memphis Academy of Science Engineering Middle/High",
    "nces": "470014802045",
    "state": "TN",
@@ -5659,20 +5659,7 @@
    "level": "high"
   },
   {
-   "slug": "memphis-business-acad-hickory-hill-ms",
-   "name": "Memphis Business Academy Hickory Hill Middle School",
-   "nces": "470014802539",
-   "state": "TN",
-   "city": "Memphis",
-   "district": "Memphis-Shelby County Schools",
-   "leaid": "4700148",
-   "zip": "38125",
-   "phone": "(901)505-0551",
-   "enrollment": 75,
-   "level": "middle"
-  },
-  {
-   "slug": "memphis-business-acad-hs",
+   "slug": "memphis-b-memphi-tn",
    "name": "Memphis Business Academy High School",
    "nces": "470014802178",
    "state": "TN",
@@ -5685,7 +5672,7 @@
    "level": "high"
   },
   {
-   "slug": "memphis-business-acad-ms",
+   "slug": "memphis-busines-eck",
    "name": "Memphis Business Academy Middle",
    "nces": "470014802084",
    "state": "TN",
@@ -5696,6 +5683,32 @@
    "phone": "(901)357-2708",
    "enrollment": 399,
    "level": "middle"
+  },
+  {
+   "slug": "memphis-business-tn",
+   "name": "Memphis Business Academy Hickory Hill Middle School",
+   "nces": "470014802539",
+   "state": "TN",
+   "city": "Memphis",
+   "district": "Memphis-Shelby County Schools",
+   "leaid": "4700148",
+   "zip": "38125",
+   "phone": "(901)505-0551",
+   "enrollment": 75,
+   "level": "middle"
+  },
+  {
+   "slug": "memphis-excellen-tn",
+   "name": "Memphis School of Excellence Cordova",
+   "nces": "470014802673",
+   "state": "TN",
+   "city": "Cordova",
+   "district": "Memphis-Shelby County Schools",
+   "leaid": "4700148",
+   "zip": "38018",
+   "phone": "(901)421-6825",
+   "enrollment": 448,
+   "level": "high"
   },
   {
    "slug": "memphis-excellence",
@@ -5711,20 +5724,7 @@
    "level": "high"
   },
   {
-   "slug": "memphis-excellence-cordova",
-   "name": "Memphis School of Excellence Cordova",
-   "nces": "470014802673",
-   "state": "TN",
-   "city": "Cordova",
-   "district": "Memphis-Shelby County Schools",
-   "leaid": "4700148",
-   "zip": "38018",
-   "phone": "(901)421-6825",
-   "enrollment": 448,
-   "level": "high"
-  },
-  {
-   "slug": "memphis-grizzlies-prep-ch",
+   "slug": "memphis-grizzlie-tn",
    "name": "Memphis Grizzlies Preparatory Charter School",
    "nces": "470014802300",
    "state": "TN",
@@ -5750,7 +5750,7 @@
    "level": "high"
   },
   {
-   "slug": "memphis-virtual-adult-hs",
+   "slug": "memphis-virtual-tn",
    "name": "Memphis Virtual Adult High School",
    "nces": "470014810437",
    "state": "TN",
@@ -5763,7 +5763,7 @@
    "level": "high"
   },
   {
-   "slug": "middle-college-austin-peay-state-university",
+   "slug": "middle-college-a-tn",
    "name": "Middle College @ Austin Peay State University",
    "nces": "470303002158",
    "state": "TN",
@@ -5776,7 +5776,7 @@
    "level": "high"
   },
   {
-   "slug": "middle-college-hs-tn",
+   "slug": "middle-college-h-tn",
    "name": "Middle College High",
    "nces": "470014801974",
    "state": "TN",
@@ -5802,7 +5802,7 @@
    "level": "high"
   },
   {
-   "slug": "midtown-educational-ctr",
+   "slug": "midtown-educatio-tn",
    "name": "Midtown Educational Center",
    "nces": "470359001488",
    "state": "TN",
@@ -5893,7 +5893,7 @@
    "level": "middle"
   },
   {
-   "slug": "millington-central-mhs",
+   "slug": "millington-centr-tn",
    "name": "Millington Central Middle High School",
    "nces": "470015001587",
    "state": "TN",
@@ -5945,20 +5945,7 @@
    "level": "high"
   },
   {
-   "slug": "montgomery-central-hs-tn",
-   "name": "Montgomery Central High",
-   "nces": "470303001209",
-   "state": "TN",
-   "city": "Cunningham",
-   "district": "Montgomery County",
-   "leaid": "4703030",
-   "zip": "37052",
-   "phone": "(931)387-3201",
-   "enrollment": 1048,
-   "level": "high"
-  },
-  {
-   "slug": "montgomery-central-ms",
+   "slug": "montgomer-cunnin-tn",
    "name": "Montgomery Central Middle",
    "nces": "470303001985",
    "state": "TN",
@@ -5969,6 +5956,19 @@
    "phone": "(931)387-2575",
    "enrollment": 805,
    "level": "middle"
+  },
+  {
+   "slug": "montgomery-centr-tn",
+   "name": "Montgomery Central High",
+   "nces": "470303001209",
+   "state": "TN",
+   "city": "Cunningham",
+   "district": "Montgomery County",
+   "leaid": "4703030",
+   "zip": "37052",
+   "phone": "(931)387-3201",
+   "enrollment": 1048,
+   "level": "high"
   },
   {
    "slug": "montgomery-ridge-is",
@@ -5997,7 +5997,7 @@
    "level": "high"
   },
   {
-   "slug": "morgan-co-career-tech-ctr",
+   "slug": "morgan-co-career-tn",
    "name": "Morgan County Career and Technical Center",
    "nces": "470309001233",
    "state": "TN",
@@ -6101,7 +6101,7 @@
    "level": "high"
   },
   {
-   "slug": "mt-pleasant-middle-visual-perform-arts",
+   "slug": "mt-pleasant-midd-tn",
    "name": "Mt. Pleasant Middle Visual Perform. Arts",
    "nces": "470276001473",
    "state": "TN",
@@ -6166,7 +6166,7 @@
    "level": "high"
   },
   {
-   "slug": "nashville-big-picture-hs",
+   "slug": "nashville-big-pi-tn",
    "name": "Nashville Big Picture High School",
    "nces": "470318002136",
    "state": "TN",
@@ -6192,7 +6192,7 @@
    "level": "middle"
   },
   {
-   "slug": "new-providence-ms-tn",
+   "slug": "new-providence-m-tn",
    "name": "New Providence Middle",
    "nces": "470303001218",
    "state": "TN",
@@ -6257,7 +6257,7 @@
    "level": "middle"
   },
   {
-   "slug": "north-ms-lenoir-city-tn",
+   "slug": "north-ms-lenoir-tn",
    "name": "North Middle School",
    "nces": "470252000903",
    "state": "TN",
@@ -6270,7 +6270,7 @@
    "level": "middle"
   },
   {
-   "slug": "north-ms-winchester-tn",
+   "slug": "north-ms-winche-tn",
    "name": "North Middle School",
    "nces": "470129000399",
    "state": "TN",
@@ -6647,7 +6647,7 @@
    "level": "high"
   },
   {
-   "slug": "pathways-alternative",
+   "slug": "pathways-alterna-tn",
    "name": "Pathways Alternative School",
    "nces": "470174002654",
    "state": "TN",
@@ -6660,7 +6660,7 @@
    "level": "high"
   },
   {
-   "slug": "patricia-brown-virtual-acad",
+   "slug": "patricia-brown-v-tn",
    "name": "Patricia Brown Virtual Academy",
    "nces": "470402000863",
    "state": "TN",
@@ -6777,7 +6777,7 @@
    "level": "high"
   },
   {
-   "slug": "pigeon-forge-intermediate",
+   "slug": "pigeon-forge-int-tn",
    "name": "Pigeon Forge Intermediate",
    "nces": "470378002629",
    "state": "TN",
@@ -6907,7 +6907,7 @@
    "level": "high"
   },
   {
-   "slug": "power-ctr-acad-middle-se",
+   "slug": "power-ctr-acad-m-tn",
    "name": "Power Center Academy Middle - Southeast",
    "nces": "470014802474",
    "state": "TN",
@@ -7128,7 +7128,7 @@
    "level": "middle"
   },
   {
-   "slug": "ridgedale-alternative",
+   "slug": "ridgedale-altern-tn",
    "name": "Ridgedale Alternative School",
    "nces": "470222000805",
    "state": "TN",
@@ -7245,7 +7245,7 @@
    "level": "middle"
   },
   {
-   "slug": "robertson-co-adult-hs",
+   "slug": "robertson-co-adu-tn",
    "name": "Robertson County Adult High School",
    "nces": "470360002496",
    "state": "TN",
@@ -7427,7 +7427,7 @@
    "level": "middle"
   },
   {
-   "slug": "rutherford-co-adult-hs",
+   "slug": "rutherford-co-ad-tn",
    "name": "Rutherford County Adult High School",
    "nces": "470369000370",
    "state": "TN",
@@ -7557,7 +7557,7 @@
    "level": "middle"
   },
   {
-   "slug": "senator-frank-lashlee-career-tech-ctr",
+   "slug": "senator-frank-la-tn",
    "name": "Senator Frank P. Lashlee Career and Technical Center",
    "nces": "470024001828",
    "state": "TN",
@@ -7596,20 +7596,7 @@
    "level": "middle"
   },
   {
-   "slug": "sequoyah-hs-madisonville-tn",
-   "name": "Sequoyah High School",
-   "nces": "470300000409",
-   "state": "TN",
-   "city": "Madisonville",
-   "district": "Monroe County",
-   "leaid": "4703000",
-   "zip": "37354",
-   "phone": "(423)442-9230",
-   "enrollment": 766,
-   "level": "high"
-  },
-  {
-   "slug": "sequoyah-hs-soddy-daisy-tn",
+   "slug": "sequoyah-h-soddy-tn",
    "name": "Sequoyah High School",
    "nces": "470159000521",
    "state": "TN",
@@ -7619,6 +7606,19 @@
    "zip": "37379",
    "phone": "(423)843-4707",
    "enrollment": 235,
+   "level": "high"
+  },
+  {
+   "slug": "sequoyah-madiso-tn",
+   "name": "Sequoyah High School",
+   "nces": "470300000409",
+   "state": "TN",
+   "city": "Madisonville",
+   "district": "Monroe County",
+   "leaid": "4703000",
+   "zip": "37354",
+   "phone": "(423)442-9230",
+   "enrollment": 766,
    "level": "high"
   },
   {
@@ -7648,7 +7648,7 @@
    "level": "high"
   },
   {
-   "slug": "sevierville-intermediate",
+   "slug": "sevierville-inte-tn",
    "name": "Sevierville Intermediate",
    "nces": "470378002016",
    "state": "TN",
@@ -7674,7 +7674,7 @@
    "level": "high"
   },
   {
-   "slug": "seymour-intermediate",
+   "slug": "seymour-intermed-tn",
    "name": "Seymour Intermediate",
    "nces": "470378000971",
    "state": "TN",
@@ -7700,7 +7700,7 @@
    "level": "middle"
   },
   {
-   "slug": "sheffield-career-technology-ctr",
+   "slug": "sheffield-career-tn",
    "name": "Sheffield Career Technology Center",
    "nces": "470014801154",
    "state": "TN",
@@ -7726,7 +7726,7 @@
    "level": "high"
   },
   {
-   "slug": "shelbyville-central-hs",
+   "slug": "shelbyville-cent-tn",
    "name": "Shelbyville Central High School",
    "nces": "470018000036",
    "state": "TN",
@@ -8220,7 +8220,7 @@
    "level": "high"
   },
   {
-   "slug": "stratford-stem-magnet",
+   "slug": "stratford-stem-m-tn",
    "name": "Stratford STEM Magnet School",
    "nces": "470318001370",
    "state": "TN",
@@ -8233,7 +8233,7 @@
    "level": "high"
   },
   {
-   "slug": "strive-collegiate-acad",
+   "slug": "strive-collegiat-tn",
    "name": "Strive Collegiate Academy",
    "nces": "470318002439",
    "state": "TN",
@@ -8337,7 +8337,7 @@
    "level": "high"
   },
   {
-   "slug": "sumner-co-middle-college-hs",
+   "slug": "sumner-co-middle-tn",
    "name": "Sumner County Middle College High School",
    "nces": "470402002408",
    "state": "TN",
@@ -8350,7 +8350,7 @@
    "level": "high"
   },
   {
-   "slug": "sumner-co-middle-tech-college-high-at-portla",
+   "slug": "sumner-co-portla-tn",
    "name": "Sumner County Middle Technical College High School at Portla",
    "nces": "470402002433",
    "state": "TN",
@@ -8402,7 +8402,7 @@
    "level": "middle"
   },
   {
-   "slug": "sw-career-technology-ctr",
+   "slug": "sw-career-techno-tn",
    "name": "Southwest Career Technology Center",
    "nces": "470014801853",
    "state": "TN",
@@ -8519,7 +8519,7 @@
    "level": "middle"
   },
   {
-   "slug": "tennessee-connections-acad-johnson-co-4-8",
+   "slug": "tennessee-connec-tn",
    "name": "Tennessee Connections Academy Johnson County 4-8",
    "nces": "470216002621",
    "state": "TN",
@@ -8530,19 +8530,6 @@
    "phone": "(615)235-3672",
    "enrollment": 1471,
    "level": "middle"
-  },
-  {
-   "slug": "tennessee-connections-acad-johnson-co-9-12",
-   "name": "Tennessee Connections Academy Johnson County 9-12",
-   "nces": "470216002622",
-   "state": "TN",
-   "city": "White House",
-   "district": "Johnson County",
-   "leaid": "4702160",
-   "zip": "37188",
-   "phone": "(615)581-7204",
-   "enrollment": 1543,
-   "level": "high"
   },
   {
    "slug": "tennessee-deaf-hs",
@@ -8584,7 +8571,7 @@
    "level": "high"
   },
   {
-   "slug": "tennessee-nature-acad",
+   "slug": "tennessee-nature-tn",
    "name": "Tennessee Nature Academy",
    "nces": "470015710496",
    "state": "TN",
@@ -8610,7 +8597,7 @@
    "level": "high"
   },
   {
-   "slug": "tennessee-virtual-jhs",
+   "slug": "tennessee-virtua-tn",
    "name": "Tennessee Virtual Junior High School",
    "nces": "470429010444",
    "state": "TN",
@@ -8621,6 +8608,19 @@
    "phone": "(865)992-9026",
    "enrollment": 856,
    "level": "middle"
+  },
+  {
+   "slug": "tennessee-white-tn",
+   "name": "Tennessee Connections Academy Johnson County 9-12",
+   "nces": "470216002622",
+   "state": "TN",
+   "city": "White House",
+   "district": "Johnson County",
+   "leaid": "4702160",
+   "zip": "37188",
+   "phone": "(615)581-7204",
+   "enrollment": 1543,
+   "level": "high"
   },
   {
    "slug": "the-excel-center-tn",
@@ -8662,7 +8662,7 @@
    "level": "middle"
   },
   {
-   "slug": "thurgood-marshall-ms-tn",
+   "slug": "thurgood-marshal-tn",
    "name": "Thurgood Marshall Middle",
    "nces": "470318002121",
    "state": "TN",
@@ -8714,7 +8714,7 @@
    "level": "middle"
   },
   {
-   "slug": "trezevant-career-technology-ctr",
+   "slug": "trezevant-career-tn",
    "name": "Trezevant Career and Technology Center",
    "nces": "470014801854",
    "state": "TN",
@@ -8766,7 +8766,7 @@
    "level": "high"
   },
   {
-   "slug": "tullahoma-virtual-acad",
+   "slug": "tullahoma-virtua-tn",
    "name": "Tullahoma Virtual Academy",
    "nces": "470420002647",
    "state": "TN",
@@ -8883,7 +8883,7 @@
    "level": "middle"
   },
   {
-   "slug": "union-co-alternative-ctr",
+   "slug": "union-co-alterna-tn",
    "name": "Union County Alternative Center",
    "nces": "470429001362",
    "state": "TN",
@@ -9039,7 +9039,7 @@
    "level": "high"
   },
   {
-   "slug": "veritas-college-prep",
+   "slug": "veritas-college-tn",
    "name": "Veritas College Preparatory",
    "nces": "470014802248",
    "state": "TN",
@@ -9065,7 +9065,7 @@
    "level": "middle"
   },
   {
-   "slug": "virtual-acad-maury-co",
+   "slug": "virtual-acad-mau-tn",
    "name": "Virtual Academy of Maury County",
    "nces": "470276002625",
    "state": "TN",
@@ -9076,6 +9076,19 @@
    "phone": "(931)381-1468",
    "enrollment": 57,
    "level": "high"
+  },
+  {
+   "slug": "volunteer-hohenw-tn",
+   "name": "Volunteer State Virtual Academy Middle School",
+   "nces": "470243010485",
+   "state": "TN",
+   "city": "Hohenwald",
+   "district": "Lewis County",
+   "leaid": "4702430",
+   "zip": "38462",
+   "phone": "(931)796-3264",
+   "enrollment": 421,
+   "level": "middle"
   },
   {
    "slug": "volunteer-hs",
@@ -9091,7 +9104,7 @@
    "level": "high"
   },
   {
-   "slug": "volunteer-state-virtual-acad-hs",
+   "slug": "volunteer-state-tn",
    "name": "Volunteer State Virtual Academy High School",
    "nces": "470243010484",
    "state": "TN",
@@ -9102,19 +9115,6 @@
    "phone": "(931)796-3264",
    "enrollment": 943,
    "level": "high"
-  },
-  {
-   "slug": "volunteer-state-virtual-acad-ms",
-   "name": "Volunteer State Virtual Academy Middle School",
-   "nces": "470243010485",
-   "state": "TN",
-   "city": "Hohenwald",
-   "district": "Lewis County",
-   "leaid": "4702430",
-   "zip": "38462",
-   "phone": "(931)796-3264",
-   "enrollment": 421,
-   "level": "middle"
   },
   {
    "slug": "vonore-ms",
@@ -9130,7 +9130,7 @@
    "level": "middle"
   },
   {
-   "slug": "w-bass-adult-program",
+   "slug": "w-bass-adult-pro-tn",
    "name": "W. A. Bass Adult Program",
    "nces": "470318002125",
    "state": "TN",
@@ -9143,7 +9143,7 @@
    "level": "high"
   },
   {
-   "slug": "w-bass-alternative-learning-ctr",
+   "slug": "w-bass-alternati-tn",
    "name": "W.A. Bass Alternative Learning Center",
    "nces": "470318000299",
    "state": "TN",
@@ -9273,7 +9273,7 @@
    "level": "middle"
   },
   {
-   "slug": "washington-co-adult-hs",
+   "slug": "washington-co-ad-tn",
    "name": "Washington County Adult High School",
    "nces": "470438002095",
    "state": "TN",
@@ -9338,7 +9338,7 @@
    "level": "middle"
   },
   {
-   "slug": "wayne-co-technology-ctr",
+   "slug": "wayne-co-technol-tn",
    "name": "Wayne County Technology Center",
    "nces": "470444001774",
    "state": "TN",
@@ -9390,7 +9390,7 @@
    "level": "middle"
   },
   {
-   "slug": "weakley-co-ctr-adult-continuing-education",
+   "slug": "weakley-co-ctr-a-tn",
    "name": "Weakley County Center for Adult Continuing Education",
    "nces": "470447001789",
    "state": "TN",
@@ -9559,7 +9559,7 @@
    "level": "middle"
   },
   {
-   "slug": "westbrooks-woods-acad",
+   "slug": "westbrooks-woods-tn",
    "name": "Westbrooks - Woods Academy",
    "nces": "470369010508",
    "state": "TN",
@@ -9689,7 +9689,7 @@
    "level": "high"
   },
   {
-   "slug": "white-house-heritage-hs",
+   "slug": "white-house-heri-tn",
    "name": "White House Heritage High School",
    "nces": "470360001507",
    "state": "TN",
@@ -9845,7 +9845,7 @@
    "level": "middle"
   },
   {
-   "slug": "whitworth-buchanan-ms",
+   "slug": "whitworth-buchan-tn",
    "name": "Whitworth-Buchanan Middle School",
    "nces": "470369002253",
    "state": "TN",
@@ -9871,7 +9871,7 @@
    "level": "high"
   },
   {
-   "slug": "william-henry-oliver-ms",
+   "slug": "william-henry-ol-tn",
    "name": "William Henry Oliver Middle",
    "nces": "470318002058",
    "state": "TN",

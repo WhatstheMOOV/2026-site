@@ -17,7 +17,7 @@
    "level": "middle"
   },
   {
-   "slug": "acad-entre-stdy-louverture",
+   "slug": "acad-entre-stdy-mo",
    "name": "Acad of Entre Stdy@Louverture",
    "nces": "292928003215",
    "state": "MO",
@@ -30,20 +30,7 @@
    "level": "middle"
   },
   {
-   "slug": "academie-lafayette-armour-ihs",
-   "name": "Academie Lafayette Armour Ihs",
-   "nces": "290001703394",
-   "state": "MO",
-   "city": "Kansas City",
-   "district": "Academie Lafayette",
-   "leaid": "2900017",
-   "zip": "64113",
-   "phone": "(816)800-8771",
-   "enrollment": 118,
-   "level": "high"
-  },
-  {
-   "slug": "academie-lafayette-armour-ims",
+   "slug": "academie-kansas-mo",
    "name": "Academie Lafayette Armour IMS",
    "nces": "290001703331",
    "state": "MO",
@@ -56,7 +43,20 @@
    "level": "middle"
   },
   {
-   "slug": "adair-co-high-brashear-mo",
+   "slug": "academie-lafayet-mo",
+   "name": "Academie Lafayette Armour Ihs",
+   "nces": "290001703394",
+   "state": "MO",
+   "city": "Kansas City",
+   "district": "Academie Lafayette",
+   "leaid": "2900017",
+   "zip": "64113",
+   "phone": "(816)800-8771",
+   "enrollment": 118,
+   "level": "high"
+  },
+  {
+   "slug": "adair-co-brashe-mo",
    "name": "Adair Co. High",
    "nces": "290579000125",
    "state": "MO",
@@ -69,7 +69,7 @@
    "level": "high"
   },
   {
-   "slug": "adair-co-high-novinger-mo",
+   "slug": "adair-co-noving-mo",
    "name": "Adair Co. High",
    "nces": "292298001315",
    "state": "MO",
@@ -147,7 +147,7 @@
    "level": "middle"
   },
   {
-   "slug": "algoa-correctional-ctr",
+   "slug": "algoa-correction-mo",
    "name": "Algoa Correctional Center",
    "nces": "290003002980",
    "state": "MO",
@@ -173,7 +173,7 @@
    "level": "high"
   },
   {
-   "slug": "allen-village-jr-acad",
+   "slug": "allen-village-jr-mo",
    "name": "Allen Village Junior Academy",
    "nces": "290002503325",
    "state": "MO",
@@ -186,7 +186,7 @@
    "level": "middle"
   },
   {
-   "slug": "alternative-resource-ctr",
+   "slug": "alternative-reso-mo",
    "name": "Alternative Resource Ctr.",
    "nces": "290000901287",
    "state": "MO",
@@ -225,7 +225,7 @@
    "level": "middle"
   },
   {
-   "slug": "ann-hawkins-gentry-mid",
+   "slug": "ann-hawkins-gent-mo",
    "name": "Ann Hawkins Gentry Mid. School",
    "nces": "290100000841",
    "state": "MO",
@@ -277,7 +277,7 @@
    "level": "high"
   },
   {
-   "slug": "arcadia-valley-career-tech-ctr",
+   "slug": "arcadia-valley-c-mo",
    "name": "Arcadia Valley Career Tech Ctr",
    "nces": "290315000020",
    "state": "MO",
@@ -745,7 +745,7 @@
    "level": "middle"
   },
   {
-   "slug": "blue-springs-hs-blue-springs-mo-0085",
+   "slug": "blue-springs-hs-mdx",
    "name": "Blue Springs High",
    "nces": "290531000085",
    "state": "MO",
@@ -758,7 +758,7 @@
    "level": "high"
   },
   {
-   "slug": "blue-springs-hs-blue-springs-mo-0170",
+   "slug": "blue-springs-hs-mga",
    "name": "Blue Springs South High",
    "nces": "290531000170",
    "state": "MO",
@@ -823,7 +823,7 @@
    "level": "middle"
   },
   {
-   "slug": "boonslick-tech-educ-ctr",
+   "slug": "boonslick-tech-e-mo",
    "name": "Boonslick Technical Educ. Ctr.",
    "nces": "290558000101",
    "state": "MO",
@@ -836,7 +836,7 @@
    "level": "high"
   },
   {
-   "slug": "boonville-correctional-ctr",
+   "slug": "boonville-correc-mo",
    "name": "Boonville Correctional Center",
    "nces": "290003002896",
    "state": "MO",
@@ -862,7 +862,7 @@
    "level": "high"
   },
   {
-   "slug": "boonville-treatment-ctr",
+   "slug": "boonville-treatm-mo",
    "name": "Boonville Treatment Center",
    "nces": "290003002883",
    "state": "MO",
@@ -1109,7 +1109,7 @@
    "level": "middle"
   },
   {
-   "slug": "brookside-ch-middle-schl",
+   "slug": "brookside-ch-mid-mo",
    "name": "Brookside Charter Middle Schl",
    "nces": "290002403184",
    "state": "MO",
@@ -1148,7 +1148,7 @@
    "level": "middle"
   },
   {
-   "slug": "buchanan-intermediate",
+   "slug": "buchanan-interme-mo",
    "name": "Buchanan Intermediate",
    "nces": "290576002851",
    "state": "MO",
@@ -1239,7 +1239,7 @@
    "level": "high"
   },
   {
-   "slug": "busch-ms-character-athletics",
+   "slug": "busch-ms-charact-mo",
    "name": "Busch Ms Character Athletics",
    "nces": "292928002569",
    "state": "MO",
@@ -1382,7 +1382,7 @@
    "level": "middle"
   },
   {
-   "slug": "camp-avery-park-camp",
+   "slug": "camp-avery-park-mo",
    "name": "Camp Avery Park Camp",
    "nces": "290000901273",
    "state": "MO",
@@ -1421,7 +1421,7 @@
    "level": "high"
   },
   {
-   "slug": "cape-girardeau-car-tech-ctr",
+   "slug": "cape-girardeau-c-mo",
    "name": "Cape Girardeau Car Tech Ctr.",
    "nces": "290712000192",
    "state": "MO",
@@ -1447,7 +1447,7 @@
    "level": "high"
   },
   {
-   "slug": "car-tech-ctr-at-ft-osage",
+   "slug": "car-tech-ctr-at-mo",
    "name": "Car. Tech. Ctr. at Ft. Osage",
    "nces": "291229000488",
    "state": "MO",
@@ -1473,7 +1473,7 @@
    "level": "high"
   },
   {
-   "slug": "carl-junction-intermediate",
+   "slug": "carl-junction-in-mo",
    "name": "Carl Junction Intermediate",
    "nces": "290735000196",
    "state": "MO",
@@ -1538,7 +1538,7 @@
    "level": "middle"
   },
   {
-   "slug": "carrollton-area-career-ctr",
+   "slug": "carrollton-area-mo",
    "name": "Carrollton Area Career Center",
    "nces": "290738002368",
    "state": "MO",
@@ -1564,7 +1564,7 @@
    "level": "high"
   },
   {
-   "slug": "carthage-6th-grade-ctr",
+   "slug": "carthage-6th-gra-mo",
    "name": "Carthage 6th Grade Center",
    "nces": "290746003380",
    "state": "MO",
@@ -1694,7 +1694,7 @@
    "level": "middle"
   },
   {
-   "slug": "cedar-ridge-intermediate",
+   "slug": "cedar-ridge-inte-mo",
    "name": "Cedar Ridge Intermediate",
    "nces": "290576003235",
    "state": "MO",
@@ -1733,7 +1733,7 @@
    "level": "high"
   },
   {
-   "slug": "central-high-cape-girardeau-mo",
+   "slug": "central-h-cape-g-mo",
    "name": "Central High",
    "nces": "290712000186",
    "state": "MO",
@@ -1746,7 +1746,7 @@
    "level": "high"
   },
   {
-   "slug": "central-high-chesterfield-mo",
+   "slug": "central-h-cheste-mo",
    "name": "Central High",
    "nces": "292358001379",
    "state": "MO",
@@ -1759,46 +1759,7 @@
    "level": "high"
   },
   {
-   "slug": "central-high-park-hills-mo",
-   "name": "Central High",
-   "nces": "292917001869",
-   "state": "MO",
-   "city": "Park Hills",
-   "district": "Central R-Iii",
-   "leaid": "2929170",
-   "zip": "63601",
-   "phone": "(573)431-2616",
-   "enrollment": 605,
-   "level": "high"
-  },
-  {
-   "slug": "central-high-springfield-mo",
-   "name": "Central High",
-   "nces": "292886001786",
-   "state": "MO",
-   "city": "Springfield",
-   "district": "Springfield R-Xii",
-   "leaid": "2928860",
-   "zip": "65802",
-   "phone": "(417)523-9600",
-   "enrollment": 1428,
-   "level": "high"
-  },
-  {
-   "slug": "central-high-st-joseph-mo",
-   "name": "Central High",
-   "nces": "292706001648",
-   "state": "MO",
-   "city": "St Joseph",
-   "district": "St. Joseph",
-   "leaid": "2927060",
-   "zip": "64501",
-   "phone": "(816)671-4080",
-   "enrollment": 1733,
-   "level": "high"
-  },
-  {
-   "slug": "central-hs-kansas-city-mo",
+   "slug": "central-h-kansas-mo",
    "name": "Central High School",
    "nces": "291640000840",
    "state": "MO",
@@ -1811,7 +1772,7 @@
    "level": "high"
   },
   {
-   "slug": "central-hs-new-madrid-mo",
+   "slug": "central-h-new-ma-mo",
    "name": "Central High School",
    "nces": "290000401488",
    "state": "MO",
@@ -1821,6 +1782,45 @@
    "zip": "63869",
    "phone": "(573)688-2165",
    "enrollment": 361,
+   "level": "high"
+  },
+  {
+   "slug": "central-h-park-h-mo",
+   "name": "Central High",
+   "nces": "292917001869",
+   "state": "MO",
+   "city": "Park Hills",
+   "district": "Central R-Iii",
+   "leaid": "2929170",
+   "zip": "63601",
+   "phone": "(573)431-2616",
+   "enrollment": 605,
+   "level": "high"
+  },
+  {
+   "slug": "central-h-spring-mo",
+   "name": "Central High",
+   "nces": "292886001786",
+   "state": "MO",
+   "city": "Springfield",
+   "district": "Springfield R-Xii",
+   "leaid": "2928860",
+   "zip": "65802",
+   "phone": "(417)523-9600",
+   "enrollment": 1428,
+   "level": "high"
+  },
+  {
+   "slug": "central-h-st-jos-mo",
+   "name": "Central High",
+   "nces": "292706001648",
+   "state": "MO",
+   "city": "St Joseph",
+   "district": "St. Joseph",
+   "leaid": "2927060",
+   "zip": "64501",
+   "phone": "(816)671-4080",
+   "enrollment": 1733,
    "level": "high"
   },
   {
@@ -1837,7 +1837,7 @@
    "level": "middle"
   },
   {
-   "slug": "central-middle-cape-girardeau-mo",
+   "slug": "central-m-cape-g-mo",
    "name": "Central Middle",
    "nces": "290712002798",
    "state": "MO",
@@ -1850,7 +1850,7 @@
    "level": "middle"
   },
   {
-   "slug": "central-middle-chesterfield-mo",
+   "slug": "central-m-cheste-mo",
    "name": "Central Middle",
    "nces": "292358001547",
    "state": "MO",
@@ -1863,7 +1863,7 @@
    "level": "middle"
   },
   {
-   "slug": "central-middle-florissant-mo",
+   "slug": "central-m-floris-mo",
    "name": "Central Middle",
    "nces": "291383003000",
    "state": "MO",
@@ -1876,20 +1876,7 @@
    "level": "middle"
   },
   {
-   "slug": "central-middle-park-hills-mo",
-   "name": "Central Middle",
-   "nces": "292917002449",
-   "state": "MO",
-   "city": "Park Hills",
-   "district": "Central R-Iii",
-   "leaid": "2929170",
-   "zip": "63601",
-   "phone": "(573)431-2616",
-   "enrollment": 442,
-   "level": "middle"
-  },
-  {
-   "slug": "central-ms-kansas-city-mo",
+   "slug": "central-m-kansas-mo",
    "name": "Central Middle School",
    "nces": "291640003251",
    "state": "MO",
@@ -1902,7 +1889,7 @@
    "level": "middle"
   },
   {
-   "slug": "central-ms-new-madrid-mo",
+   "slug": "central-m-new-ma-mo",
    "name": "Central Middle School",
    "nces": "290000401991",
    "state": "MO",
@@ -1915,7 +1902,20 @@
    "level": "middle"
   },
   {
-   "slug": "central-visual-perf-arts-hs",
+   "slug": "central-m-park-h-mo",
+   "name": "Central Middle",
+   "nces": "292917002449",
+   "state": "MO",
+   "city": "Park Hills",
+   "district": "Central R-Iii",
+   "leaid": "2929170",
+   "zip": "63601",
+   "phone": "(573)431-2616",
+   "enrollment": 442,
+   "level": "middle"
+  },
+  {
+   "slug": "central-visual-p-mo",
    "name": "Central Visual/Perf. Arts High",
    "nces": "292928002013",
    "state": "MO",
@@ -2292,7 +2292,7 @@
    "level": "high"
   },
   {
-   "slug": "columbia-area-career-ctr",
+   "slug": "columbia-area-ca-mo",
    "name": "Columbia Area Career Ctr.",
    "nces": "290100000297",
    "state": "MO",
@@ -2305,7 +2305,7 @@
    "level": "high"
   },
   {
-   "slug": "comm-access-job-training",
+   "slug": "comm-access-job-mo",
    "name": "Community Access Job Training",
    "nces": "292928001926",
    "state": "MO",
@@ -2370,7 +2370,7 @@
    "level": "high"
   },
   {
-   "slug": "confluence-prep-acad",
+   "slug": "confluence-prep-mo",
    "name": "Confluence Preparatory Academy",
    "nces": "290057903102",
    "state": "MO",
@@ -2461,7 +2461,7 @@
    "level": "high"
   },
   {
-   "slug": "cremer-therapeutic-comm-ctr",
+   "slug": "cremer-therapeut-mo",
    "name": "Cremer Therapeutic Comm Center",
    "nces": "290003002900",
    "state": "MO",
@@ -2526,7 +2526,7 @@
    "level": "middle"
   },
   {
-   "slug": "crossroads-prep-acad",
+   "slug": "crossroads-prep-mo",
    "name": "Crossroads Preparatory Academy",
    "nces": "290060303311",
    "state": "MO",
@@ -2604,7 +2604,7 @@
    "level": "middle"
   },
   {
-   "slug": "current-river-career-ctr",
+   "slug": "current-river-ca-mo",
    "name": "Current River Career Center",
    "nces": "291092000370",
    "state": "MO",
@@ -2682,7 +2682,7 @@
    "level": "high"
   },
   {
-   "slug": "davis-hart-career-ctr",
+   "slug": "davis-hart-caree-mo",
    "name": "Davis H. Hart Career Ctr.",
    "nces": "292081001135",
    "state": "MO",
@@ -2916,7 +2916,7 @@
    "level": "high"
   },
   {
-   "slug": "dr-bernard-dubray-ms",
+   "slug": "dr-bernard-dubra-mo",
    "name": "Dr. Bernard J. Dubray Middle",
    "nces": "290837001539",
    "state": "MO",
@@ -2968,9 +2968,9 @@
    "level": "middle"
   },
   {
-   "slug": "e-recep-diag-corr-cent-acad",
-   "name": "East Recep/Diag Corr Cent/Acad",
-   "nces": "290003002880",
+   "slug": "e-recep-di-bonne-mo",
+   "name": "East Recep/Diag Corr Cent/Diag",
+   "nces": "290003002886",
    "state": "MO",
    "city": "Bonne Terre",
    "district": "Department of Corrections",
@@ -2981,9 +2981,9 @@
    "level": "high"
   },
   {
-   "slug": "e-recep-diag-corr-cent-diag",
-   "name": "East Recep/Diag Corr Cent/Diag",
-   "nces": "290003002886",
+   "slug": "e-recep-diag-cor-mo",
+   "name": "East Recep/Diag Corr Cent/Acad",
+   "nces": "290003002880",
    "state": "MO",
    "city": "Bonne Terre",
    "district": "Department of Corrections",
@@ -3033,7 +3033,7 @@
    "level": "high"
   },
   {
-   "slug": "east-middle-joplin-mo",
+   "slug": "east-ms-joplin-mo",
    "name": "East Middle",
    "nces": "291635002431",
    "state": "MO",
@@ -3046,7 +3046,7 @@
    "level": "middle"
   },
   {
-   "slug": "east-middle-st-louis-mo",
+   "slug": "east-ms-st-lou-mo",
    "name": "East Middle",
    "nces": "291383000629",
    "state": "MO",
@@ -3111,7 +3111,7 @@
    "level": "middle"
   },
   {
-   "slug": "eastgate-6th-grade-ctr",
+   "slug": "eastgate-6th-gra-mo",
    "name": "Eastgate 6th Grade Center",
    "nces": "292280001268",
    "state": "MO",
@@ -3124,20 +3124,7 @@
    "level": "middle"
   },
   {
-   "slug": "el-dorado-springs-hs",
-   "name": "El Dorado Springs High",
-   "nces": "291131000398",
-   "state": "MO",
-   "city": "El Dorado Springs",
-   "district": "El Dorado Springs R-Ii",
-   "leaid": "2911310",
-   "zip": "64744",
-   "phone": "(417)876-3112",
-   "enrollment": 321,
-   "level": "high"
-  },
-  {
-   "slug": "el-dorado-springs-ms",
+   "slug": "el-dorado-el-dor-mo",
    "name": "El Dorado Springs Middle",
    "nces": "291131002660",
    "state": "MO",
@@ -3148,6 +3135,19 @@
    "phone": "(417)876-3112",
    "enrollment": 266,
    "level": "middle"
+  },
+  {
+   "slug": "el-dorado-spring-mo",
+   "name": "El Dorado Springs High",
+   "nces": "291131000398",
+   "state": "MO",
+   "city": "El Dorado Springs",
+   "district": "El Dorado Springs R-Ii",
+   "leaid": "2911310",
+   "zip": "64744",
+   "phone": "(417)876-3112",
+   "enrollment": 321,
+   "level": "high"
   },
   {
    "slug": "eldon-career-ctr",
@@ -3280,20 +3280,7 @@
    "level": "high"
   },
   {
-   "slug": "ewing-marion-kauffman-hs",
-   "name": "Ewing Marion Kauffman High",
-   "nces": "290059703277",
-   "state": "MO",
-   "city": "Kansas City",
-   "district": "Ewing Marion Kauffman School",
-   "leaid": "2900597",
-   "zip": "64131",
-   "phone": "(816)268-5660",
-   "enrollment": 402,
-   "level": "high"
-  },
-  {
-   "slug": "ewing-marion-kauffman-ms",
+   "slug": "ewing-mar-kansas-mo",
    "name": "Ewing Marion Kauffman Middle",
    "nces": "290059703195",
    "state": "MO",
@@ -3304,6 +3291,19 @@
    "phone": "(816)268-5660",
    "enrollment": 559,
    "level": "middle"
+  },
+  {
+   "slug": "ewing-marion-kau-mo",
+   "name": "Ewing Marion Kauffman High",
+   "nces": "290059703277",
+   "state": "MO",
+   "city": "Kansas City",
+   "district": "Ewing Marion Kauffman School",
+   "leaid": "2900597",
+   "zip": "64131",
+   "phone": "(816)268-5660",
+   "enrollment": 402,
+   "level": "high"
   },
   {
    "slug": "excel-school",
@@ -3319,20 +3319,7 @@
    "level": "high"
   },
   {
-   "slug": "excelsior-springs-career-ctr",
-   "name": "Excelsior Springs Career Ctr.",
-   "nces": "291165000414",
-   "state": "MO",
-   "city": "Excelsior Springs",
-   "district": "Excelsior Springs 40",
-   "leaid": "2911650",
-   "zip": "64024",
-   "phone": "(816)630-9240",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "excelsior-springs-hs",
+   "slug": "excelsior-excels-mo",
    "name": "Excelsior Springs High",
    "nces": "291165000420",
    "state": "MO",
@@ -3345,7 +3332,20 @@
    "level": "high"
   },
   {
-   "slug": "excelsior-springs-ms",
+   "slug": "excelsior-sprin-fwn",
+   "name": "Excelsior Springs Tech. High",
+   "nces": "291165000071",
+   "state": "MO",
+   "city": "Excelsior Springs",
+   "district": "Excelsior Springs 40",
+   "leaid": "2911650",
+   "zip": "64024",
+   "phone": "(816)630-5501",
+   "enrollment": 147,
+   "level": "high"
+  },
+  {
+   "slug": "excelsior-sprin-g6a",
    "name": "Excelsior Springs Middle",
    "nces": "291165000418",
    "state": "MO",
@@ -3358,16 +3358,16 @@
    "level": "middle"
   },
   {
-   "slug": "excelsior-springs-tech-hs",
-   "name": "Excelsior Springs Tech. High",
-   "nces": "291165000071",
+   "slug": "excelsior-spring-mo",
+   "name": "Excelsior Springs Career Ctr.",
+   "nces": "291165000414",
    "state": "MO",
    "city": "Excelsior Springs",
    "district": "Excelsior Springs 40",
    "leaid": "2911650",
    "zip": "64024",
-   "phone": "(816)630-5501",
-   "enrollment": 147,
+   "phone": "(816)630-9240",
+   "enrollment": null,
    "level": "high"
   },
   {
@@ -3436,7 +3436,7 @@
    "level": "high"
   },
   {
-   "slug": "fairview-intermediate",
+   "slug": "fairview-interme-mo",
    "name": "Fairview Intermediate",
    "nces": "291629003081",
    "state": "MO",
@@ -3449,7 +3449,7 @@
    "level": "middle"
   },
   {
-   "slug": "farmington-correctional-ctr",
+   "slug": "farmington-corre-mo",
    "name": "Farmington Correctional Center",
    "nces": "290003002907",
    "state": "MO",
@@ -3488,7 +3488,7 @@
    "level": "high"
   },
   {
-   "slug": "farmington-treatment-ctr",
+   "slug": "farmington-treat-mo",
    "name": "Farmington Treatment Center",
    "nces": "290003002909",
    "state": "MO",
@@ -3657,7 +3657,7 @@
    "level": "high"
   },
   {
-   "slug": "four-rivers-career-ctr",
+   "slug": "four-rivers-care-mo",
    "name": "Four Rivers Career Center",
    "nces": "293111002155",
    "state": "MO",
@@ -3696,7 +3696,7 @@
    "level": "high"
   },
   {
-   "slug": "francis-howell-central-hs",
+   "slug": "francis-howell-c-mo",
    "name": "Francis Howell Central High",
    "nces": "292895002072",
    "state": "MO",
@@ -3709,7 +3709,7 @@
    "level": "high"
   },
   {
-   "slug": "francis-howell-hs-st-charles-mo-1860",
+   "slug": "francis-howell-dtw",
    "name": "Francis Howell High",
    "nces": "292895001860",
    "state": "MO",
@@ -3722,7 +3722,7 @@
    "level": "high"
   },
   {
-   "slug": "francis-howell-hs-st-charles-mo-2481",
+   "slug": "francis-howell-eb5",
    "name": "Francis Howell North High",
    "nces": "292895002481",
    "state": "MO",
@@ -3748,7 +3748,7 @@
    "level": "middle"
   },
   {
-   "slug": "francis-howell-union-hs",
+   "slug": "francis-howell-u-mo",
    "name": "Francis Howell Union High",
    "nces": "292895002063",
    "state": "MO",
@@ -3761,7 +3761,7 @@
    "level": "high"
   },
   {
-   "slug": "franklin-technology-ctr",
+   "slug": "franklin-technol-mo",
    "name": "Franklin Technology Ctr.",
    "nces": "291635000777",
    "state": "MO",
@@ -3774,7 +3774,7 @@
    "level": "high"
   },
   {
-   "slug": "frederick-douglass-hs-mo",
+   "slug": "frederick-dougla-mo",
    "name": "Frederick Douglass High",
    "nces": "290100002281",
    "state": "MO",
@@ -3800,6 +3800,19 @@
    "level": "high"
   },
   {
+   "slug": "frontier-kansas-mo",
+   "name": "Frontier Schl of Excellence-U",
+   "nces": "290059003181",
+   "state": "MO",
+   "city": "Kansas City",
+   "district": "Frontier Schools",
+   "leaid": "2900590",
+   "zip": "64110",
+   "phone": "(816)822-1331",
+   "enrollment": 160,
+   "level": "high"
+  },
+  {
    "slug": "frontier-middle",
    "name": "Frontier Middle",
    "nces": "293165002869",
@@ -3813,7 +3826,7 @@
    "level": "middle"
   },
   {
-   "slug": "frontier-schl-excellence-m",
+   "slug": "frontier-schl-ex-mo",
    "name": "Frontier Schl of Excellence-M",
    "nces": "290059003180",
    "state": "MO",
@@ -3826,20 +3839,7 @@
    "level": "middle"
   },
   {
-   "slug": "frontier-schl-excellence-u",
-   "name": "Frontier Schl of Excellence-U",
-   "nces": "290059003181",
-   "state": "MO",
-   "city": "Kansas City",
-   "district": "Frontier Schools",
-   "leaid": "2900590",
-   "zip": "64110",
-   "phone": "(816)822-1331",
-   "enrollment": 160,
-   "level": "high"
-  },
-  {
-   "slug": "frontier-schl-innovation-m",
+   "slug": "frontier-schl-in-mo",
    "name": "Frontier Schl of Innovation-M",
    "nces": "290059003182",
    "state": "MO",
@@ -3995,7 +3995,7 @@
    "level": "middle"
   },
   {
-   "slug": "fulton-reception-diag-ctr",
+   "slug": "fulton-reception-mo",
    "name": "Fulton Reception and Diag Ctr",
    "nces": "290003002904",
    "state": "MO",
@@ -4021,7 +4021,7 @@
    "level": "high"
   },
   {
-   "slug": "fulton-treatment-ctr",
+   "slug": "fulton-treatment-mo",
    "name": "Fulton Treatment Ctr.",
    "nces": "290000902172",
    "state": "MO",
@@ -4086,7 +4086,7 @@
    "level": "middle"
   },
   {
-   "slug": "gateway-6th-grade-ctr",
+   "slug": "gateway-6th-grad-mo",
    "name": "Gateway 6th Grade Center",
    "nces": "292280003321",
    "state": "MO",
@@ -4099,7 +4099,7 @@
    "level": "middle"
   },
   {
-   "slug": "gateway-educational-ctr",
+   "slug": "gateway-educatio-mo",
    "name": "Gateway Educational Ctr.",
    "nces": "293102001511",
    "state": "MO",
@@ -4177,7 +4177,7 @@
    "level": "middle"
   },
   {
-   "slug": "gentry-residential-treat-fac",
+   "slug": "gentry-residenti-mo",
    "name": "Gentry Residential Treat. Fac.",
    "nces": "290000902715",
    "state": "MO",
@@ -4294,7 +4294,7 @@
    "level": "high"
   },
   {
-   "slug": "grain-valley-middle-schl-grain-valley-mo-2463",
+   "slug": "grain-valley-mi-h9b",
    "name": "Grain Valley South Middle Schl",
    "nces": "291308002463",
    "state": "MO",
@@ -4307,7 +4307,7 @@
    "level": "middle"
   },
   {
-   "slug": "grain-valley-middle-schl-grain-valley-mo-3161",
+   "slug": "grain-valley-mi-hsp",
    "name": "Grain Valley North Middle Schl",
    "nces": "291308003161",
    "state": "MO",
@@ -4320,7 +4320,7 @@
    "level": "middle"
   },
   {
-   "slug": "grand-ctr-arts-acad-hs",
+   "slug": "grand-ctr-arts-a-mo",
    "name": "Grand Center Arts Academy High",
    "nces": "290057903342",
    "state": "MO",
@@ -4333,7 +4333,7 @@
    "level": "high"
   },
   {
-   "slug": "grand-ctr-arts-acad-ms",
+   "slug": "grand-ctr-st-lou-mo",
    "name": "Grand Center Arts Acad Middle",
    "nces": "290057903345",
    "state": "MO",
@@ -4346,7 +4346,7 @@
    "level": "middle"
   },
   {
-   "slug": "grand-river-tech-sch",
+   "slug": "grand-river-tech-mo",
    "name": "Grand River Technical Sch.",
    "nces": "290876000258",
    "state": "MO",
@@ -4357,6 +4357,19 @@
    "phone": "(660)646-3414",
    "enrollment": null,
    "level": "high"
+  },
+  {
+   "slug": "grandview-grandv-mo",
+   "name": "Grandview Middle",
+   "nces": "291314000551",
+   "state": "MO",
+   "city": "Grandview",
+   "district": "Grandview C-4",
+   "leaid": "2913140",
+   "zip": "64030",
+   "phone": "(816)316-5600",
+   "enrollment": 471,
+   "level": "middle"
   },
   {
    "slug": "grandview-high-mo",
@@ -4372,20 +4385,7 @@
    "level": "high"
   },
   {
-   "slug": "grandview-middle-grandview-mo",
-   "name": "Grandview Middle",
-   "nces": "291314000551",
-   "state": "MO",
-   "city": "Grandview",
-   "district": "Grandview C-4",
-   "leaid": "2913140",
-   "zip": "64030",
-   "phone": "(816)316-5600",
-   "enrollment": 471,
-   "level": "middle"
-  },
-  {
-   "slug": "grandview-middle-hillsboro-mo",
+   "slug": "grandview-hillsb-mo",
    "name": "Grandview Middle",
    "nces": "291317001490",
    "state": "MO",
@@ -4476,7 +4476,7 @@
    "level": "middle"
   },
   {
-   "slug": "griscom-juvenile-detention-ctr",
+   "slug": "griscom-juvenile-mo",
    "name": "Griscom Juvenile Detention Ctr",
    "nces": "292928003252",
    "state": "MO",
@@ -4502,7 +4502,7 @@
    "level": "high"
   },
   {
-   "slug": "guadalupe-centers-hs",
+   "slug": "guadalupe-center-mo",
    "name": "Guadalupe Centers High School",
    "nces": "290002902741",
    "state": "MO",
@@ -4515,7 +4515,7 @@
    "level": "high"
   },
   {
-   "slug": "guadalupe-centers-ms",
+   "slug": "guadalupe-kansas-mo",
    "name": "Guadalupe Centers Middle",
    "nces": "290002903166",
    "state": "MO",
@@ -4619,7 +4619,7 @@
    "level": "high"
   },
   {
-   "slug": "hannibal-career-tech-ctr",
+   "slug": "hannibal-career-mo",
    "name": "Hannibal Career Tech. Ctr.",
    "nces": "291365000590",
    "state": "MO",
@@ -4775,7 +4775,7 @@
    "level": "high"
   },
   {
-   "slug": "hazelwood-central-hs",
+   "slug": "hazelwood-centra-mo",
    "name": "Hazelwood Central High",
    "nces": "291383000622",
    "state": "MO",
@@ -4957,7 +4957,7 @@
    "level": "high"
   },
   {
-   "slug": "hillcrest-education-ctr",
+   "slug": "hillcrest-educat-mo",
    "name": "Hillcrest Education Center",
    "nces": "291827002813",
    "state": "MO",
@@ -5009,7 +5009,7 @@
    "level": "middle"
   },
   {
-   "slug": "hillsboro-middle-elem",
+   "slug": "hillsboro-middle-mo",
    "name": "Hillsboro Middle Elem.",
    "nces": "291443000674",
    "state": "MO",
@@ -5022,7 +5022,7 @@
    "level": "middle"
   },
   {
-   "slug": "hillsboro-treatment-ctr",
+   "slug": "hillsboro-treatm-mo",
    "name": "Hillsboro Treatment Ctr.",
    "nces": "290000902713",
    "state": "MO",
@@ -5126,7 +5126,7 @@
    "level": "middle"
   },
   {
-   "slug": "hogan-st-reg-youth-ctr",
+   "slug": "hogan-st-reg-you-mo",
    "name": "Hogan St Regional Youth Ctr.",
    "nces": "290000901195",
    "state": "MO",
@@ -5373,7 +5373,7 @@
    "level": "middle"
   },
   {
-   "slug": "jackson-co-juvenile-ctr",
+   "slug": "jackson-co-juven-mo",
    "name": "Jackson County Juvenile Ctr.",
    "nces": "290059303436",
    "state": "MO",
@@ -5594,7 +5594,7 @@
    "level": "middle"
   },
   {
-   "slug": "johnson-wabash-6th-grade-ctr",
+   "slug": "johnson-wabash-6-mo",
    "name": "Johnson Wabash 6th Grade Ctr",
    "nces": "291201002784",
    "state": "MO",
@@ -5620,20 +5620,7 @@
    "level": "high"
   },
   {
-   "slug": "juvenile-detention-ctr-mo",
-   "name": "Juvenile Detention Ctr.",
-   "nces": "292676002630",
-   "state": "MO",
-   "city": "Clayton",
-   "district": "Specl. Sch. Dst. St. Louis Co.",
-   "leaid": "2926760",
-   "zip": "63105",
-   "phone": "(314)615-2974",
-   "enrollment": 44,
-   "level": "high"
-  },
-  {
-   "slug": "juvenile-justice-ctr-camdenton-mo",
+   "slug": "juvenile-camden-mo",
    "name": "Juvenile Justice Center",
    "nces": "290699001953",
    "state": "MO",
@@ -5646,7 +5633,20 @@
    "level": "high"
   },
   {
-   "slug": "juvenile-justice-ctr-liberty-mo",
+   "slug": "juvenile-detenti-mo",
+   "name": "Juvenile Detention Ctr.",
+   "nces": "292676002630",
+   "state": "MO",
+   "city": "Clayton",
+   "district": "Specl. Sch. Dst. St. Louis Co.",
+   "leaid": "2926760",
+   "zip": "63105",
+   "phone": "(314)615-2974",
+   "enrollment": 44,
+   "level": "high"
+  },
+  {
+   "slug": "juvenile-libert-mo",
    "name": "Juvenile Justice Ctr.",
    "nces": "291854002658",
    "state": "MO",
@@ -5659,7 +5659,7 @@
    "level": "high"
   },
   {
-   "slug": "juvenile-justice-ctr-springfield-mo",
+   "slug": "juvenile-spring-mo",
    "name": "Juvenile Justice Ctr.",
    "nces": "292886001480",
    "state": "MO",
@@ -5685,7 +5685,7 @@
    "level": "middle"
   },
   {
-   "slug": "kansas-city-girls-prep-ms",
+   "slug": "kansas-city-girl-mo",
    "name": "Kansas City Girls Prep Middle",
    "nces": "290061503364",
    "state": "MO",
@@ -5737,7 +5737,7 @@
    "level": "middle"
   },
   {
-   "slug": "kenneth-hanrahan-elem",
+   "slug": "kenneth-hanrahan-mo",
    "name": "Kenneth C. Hanrahan Elem.",
    "nces": "291629002786",
    "state": "MO",
@@ -5750,7 +5750,7 @@
    "level": "middle"
   },
   {
-   "slug": "kennett-career-tech-ctr",
+   "slug": "kennett-career-t-mo",
    "name": "Kennett Career Tech. Ctr.",
    "nces": "291650000898",
    "state": "MO",
@@ -5932,7 +5932,7 @@
    "level": "middle"
   },
   {
-   "slug": "kirksville-area-tech-ctr",
+   "slug": "kirksville-area-mo",
    "name": "Kirksville Area Tech. Ctr.",
    "nces": "291674000915",
    "state": "MO",
@@ -6049,7 +6049,7 @@
    "level": "high"
   },
   {
-   "slug": "ladue-fifth-grade-ctr",
+   "slug": "ladue-fifth-grad-mo",
    "name": "Ladue Fifth Grade Center",
    "nces": "291782003236",
    "state": "MO",
@@ -6062,7 +6062,7 @@
    "level": "middle"
   },
   {
-   "slug": "ladue-horton-watkins-hs",
+   "slug": "ladue-horton-wat-mo",
    "name": "Ladue Horton Watkins High",
    "nces": "291782000946",
    "state": "MO",
@@ -6140,7 +6140,7 @@
    "level": "high"
   },
   {
-   "slug": "lake-career-tech-ctr",
+   "slug": "lake-career-tech-mo",
    "name": "Lake Career Technical Center",
    "nces": "290699002273",
    "state": "MO",
@@ -6179,7 +6179,7 @@
    "level": "middle"
   },
   {
-   "slug": "lamar-careertechnical-ctr",
+   "slug": "lamar-careertech-mo",
    "name": "Lamar Careertechnical Center",
    "nces": "291785000955",
    "state": "MO",
@@ -6283,7 +6283,7 @@
    "level": "middle"
   },
   {
-   "slug": "laura-speed-elliott-ms",
+   "slug": "laura-speed-elli-mo",
    "name": "Laura Speed Elliott Middle",
    "nces": "290558000105",
    "state": "MO",
@@ -6322,7 +6322,7 @@
    "level": "middle"
   },
   {
-   "slug": "lead-innovation-studio",
+   "slug": "lead-innovation-mo",
    "name": "Lead Innovation Studio",
    "nces": "292355003313",
    "state": "MO",
@@ -6361,7 +6361,7 @@
    "level": "high"
   },
   {
-   "slug": "lebanon-tech-career-ctr",
+   "slug": "lebanon-tech-car-mo",
    "name": "Lebanon Tech. Career Ctr.",
    "nces": "291827000970",
    "state": "MO",
@@ -6374,7 +6374,7 @@
    "level": "high"
   },
   {
-   "slug": "lee-summit-hs-lee-s-summit-mo-1481",
+   "slug": "lee-summit-hs-qa1",
    "name": "Lee'S Summit North High",
    "nces": "291830001481",
    "state": "MO",
@@ -6387,7 +6387,7 @@
    "level": "high"
   },
   {
-   "slug": "lee-summit-hs-lee-s-summit-mo-2795",
+   "slug": "lee-summit-hs-raj",
    "name": "Lee'S Summit West High",
    "nces": "291830002795",
    "state": "MO",
@@ -6465,7 +6465,7 @@
    "level": "high"
   },
   {
-   "slug": "lewis-clark-career-ctr",
+   "slug": "lewis-clark-care-mo",
    "name": "Lewis Clark Career Ctr.",
    "nces": "292892001842",
    "state": "MO",
@@ -6686,7 +6686,7 @@
    "level": "middle"
   },
   {
-   "slug": "lift-life-acad-high-sch",
+   "slug": "lift-life-acad-h-mo",
    "name": "Lift for Life Academy High Sch",
    "nces": "290057403183",
    "state": "MO",
@@ -6699,20 +6699,7 @@
    "level": "high"
   },
   {
-   "slug": "lincoln-college-acad-ms",
-   "name": "Lincoln College Academy Middle",
-   "nces": "291640003322",
-   "state": "MO",
-   "city": "Kansas City",
-   "district": "Kansas City 33",
-   "leaid": "2916400",
-   "zip": "64109",
-   "phone": "(816)418-1500",
-   "enrollment": 583,
-   "level": "middle"
-  },
-  {
-   "slug": "lincoln-college-prep",
+   "slug": "lincoln-c-kansas-mo",
    "name": "Lincoln College Prep.",
    "nces": "291640000844",
    "state": "MO",
@@ -6723,6 +6710,19 @@
    "phone": "(816)418-3000",
    "enrollment": 997,
    "level": "high"
+  },
+  {
+   "slug": "lincoln-college-mo",
+   "name": "Lincoln College Academy Middle",
+   "nces": "291640003322",
+   "state": "MO",
+   "city": "Kansas City",
+   "district": "Kansas City 33",
+   "leaid": "2916400",
+   "zip": "64109",
+   "phone": "(816)418-1500",
+   "enrollment": 583,
+   "level": "middle"
   },
   {
    "slug": "lincoln-high-mo",
@@ -6738,7 +6738,7 @@
    "level": "high"
   },
   {
-   "slug": "lincoln-intermediate-mo",
+   "slug": "lincoln-intermed-mo",
    "name": "Lincoln Intermediate",
    "nces": "291191001065",
    "state": "MO",
@@ -6764,7 +6764,7 @@
    "level": "high"
   },
   {
-   "slug": "linn-co-area-career-tech-ctr",
+   "slug": "linn-co-area-car-mo",
    "name": "Linn Co Area Career Tech Ctr",
    "nces": "290594000136",
    "state": "MO",
@@ -6829,20 +6829,7 @@
    "level": "middle"
   },
   {
-   "slug": "logan-rogersville-hs",
-   "name": "Logan-Rogersville High",
-   "nces": "291917001037",
-   "state": "MO",
-   "city": "Rogersville",
-   "district": "Logan-Rogersville R-Viii",
-   "leaid": "2919170",
-   "zip": "65742",
-   "phone": "(417)753-2813",
-   "enrollment": 733,
-   "level": "high"
-  },
-  {
-   "slug": "logan-rogersville-ms",
+   "slug": "logan-rog-rogers-mo",
    "name": "Logan-Rogersville Middle",
    "nces": "291917002433",
    "state": "MO",
@@ -6855,7 +6842,7 @@
    "level": "middle"
   },
   {
-   "slug": "logan-rogersville-upper-elem",
+   "slug": "logan-rogersvil-gtx",
    "name": "Logan-Rogersville Upper Elem.",
    "nces": "291917002677",
    "state": "MO",
@@ -6866,6 +6853,19 @@
    "phone": "(417)753-2996",
    "enrollment": 538,
    "level": "middle"
+  },
+  {
+   "slug": "logan-rogersvill-mo",
+   "name": "Logan-Rogersville High",
+   "nces": "291917001037",
+   "state": "MO",
+   "city": "Rogersville",
+   "district": "Logan-Rogersville R-Viii",
+   "leaid": "2919170",
+   "zip": "65742",
+   "phone": "(417)753-2813",
+   "enrollment": 733,
+   "level": "high"
   },
   {
    "slug": "lone-jack-high",
@@ -6881,7 +6881,7 @@
    "level": "high"
   },
   {
-   "slug": "long-middle-comm-ed-ctr",
+   "slug": "long-middle-comm-mo",
    "name": "Long Middle Community Ed. Ctr.",
    "nces": "292928001960",
    "state": "MO",
@@ -7063,7 +7063,7 @@
    "level": "middle"
   },
   {
-   "slug": "manual-career-tech-ctr",
+   "slug": "manual-career-te-mo",
    "name": "Manual Career Tech. Ctr.",
    "nces": "291640002608",
    "state": "MO",
@@ -7089,7 +7089,7 @@
    "level": "middle"
   },
   {
-   "slug": "maplewood-richmond-hgts-hs",
+   "slug": "maplewood-richmo-mo",
    "name": "Maplewood-Richmond Hgts. High",
    "nces": "292001001067",
    "state": "MO",
@@ -7323,7 +7323,7 @@
    "level": "middle"
   },
   {
-   "slug": "maryville-treatment-ctr",
+   "slug": "maryville-treatm-mo",
    "name": "Maryville Treatment Center",
    "nces": "290003002910",
    "state": "MO",
@@ -7388,7 +7388,7 @@
    "level": "high"
   },
   {
-   "slug": "mckinley-class-leadership-ac",
+   "slug": "mckinley-class-l-mo",
    "name": "Mckinley Class. Leadership Ac.",
    "nces": "292928002990",
    "state": "MO",
@@ -7466,7 +7466,7 @@
    "level": "high"
   },
   {
-   "slug": "met-day-treatment-ctr",
+   "slug": "met-day-treatmen-mo",
    "name": "Met Day Treatment Center",
    "nces": "290000903153",
    "state": "MO",
@@ -7544,20 +7544,7 @@
    "level": "high"
   },
   {
-   "slug": "middle-sch",
-   "name": "Middle Sch.",
-   "nces": "292181001207",
-   "state": "MO",
-   "city": "Neosho",
-   "district": "Neosho School District",
-   "leaid": "2921810",
-   "zip": "64850",
-   "phone": "(417)451-8650",
-   "enrollment": 702,
-   "level": "middle"
-  },
-  {
-   "slug": "middle-school-carrollton-mo",
+   "slug": "middle-carrol-mo",
    "name": "Middle School",
    "nces": "290738000311",
    "state": "MO",
@@ -7570,7 +7557,7 @@
    "level": "middle"
   },
   {
-   "slug": "middle-school-kansas-city-mo",
+   "slug": "middle-kansas-mo",
    "name": "Middle School",
    "nces": "290061203365",
    "state": "MO",
@@ -7580,6 +7567,19 @@
    "zip": "64111",
    "phone": "(816)499-8000",
    "enrollment": 144,
+   "level": "middle"
+  },
+  {
+   "slug": "middle-sch",
+   "name": "Middle Sch.",
+   "nces": "292181001207",
+   "state": "MO",
+   "city": "Neosho",
+   "district": "Neosho School District",
+   "leaid": "2921810",
+   "zip": "64850",
+   "phone": "(417)451-8650",
+   "enrollment": 702,
    "level": "middle"
   },
   {
@@ -7609,7 +7609,7 @@
    "level": "high"
   },
   {
-   "slug": "mill-creek-upper-elem",
+   "slug": "mill-creek-upper-mo",
    "name": "Mill Creek Upper Elem.",
    "nces": "290462002724",
    "state": "MO",
@@ -7648,7 +7648,7 @@
    "level": "high"
   },
   {
-   "slug": "mingo-puxico-tech-hs",
+   "slug": "mingo-puxico-tec-mo",
    "name": "Mingo Puxico Technical High",
    "nces": "292565002704",
    "state": "MO",
@@ -7661,7 +7661,7 @@
    "level": "high"
   },
   {
-   "slug": "missouri-eastern-corr-ctr",
+   "slug": "missouri-eastern-mo",
    "name": "Missouri Eastern Corr Center",
    "nces": "290003002893",
    "state": "MO",
@@ -7687,7 +7687,7 @@
    "level": "high"
   },
   {
-   "slug": "moberly-area-tech-ctr",
+   "slug": "moberly-area-tec-mo",
    "name": "Moberly Area Technical Ctr.",
    "nces": "292110001156",
    "state": "MO",
@@ -7973,7 +7973,7 @@
    "level": "middle"
   },
   {
-   "slug": "mt-vernon-treatment-ctr",
+   "slug": "mt-vernon-treatm-mo",
    "name": "Mt. Vernon Treatment Ctr.",
    "nces": "290000902716",
    "state": "MO",
@@ -8025,7 +8025,7 @@
    "level": "middle"
   },
   {
-   "slug": "n-central-career-ctr-mo",
+   "slug": "n-central-career-mo",
    "name": "North Central Career Ctr.",
    "nces": "290000202400",
    "state": "MO",
@@ -8116,7 +8116,7 @@
    "level": "middle"
   },
   {
-   "slug": "n-side-comm-grand-ctr",
+   "slug": "n-side-comm-gran-mo",
    "name": "North Side Community-Grand Ctr",
    "nces": "290058903344",
    "state": "MO",
@@ -8139,6 +8139,32 @@
    "zip": "63953",
    "phone": "(573)399-2505",
    "enrollment": 155,
+   "level": "high"
+  },
+  {
+   "slug": "ne-hs-cairo-mo",
+   "name": "Northeast High",
+   "nces": "292286001299",
+   "state": "MO",
+   "city": "Cairo",
+   "district": "Northeast Randolph Co. R-Iv",
+   "leaid": "2922860",
+   "zip": "65239",
+   "phone": "(660)263-2788",
+   "enrollment": 164,
+   "level": "high"
+  },
+  {
+   "slug": "ne-hs-kansas-mo",
+   "name": "Northeast High",
+   "nces": "291640000860",
+   "state": "MO",
+   "city": "Kansas City",
+   "district": "Kansas City 33",
+   "leaid": "2916400",
+   "zip": "64124",
+   "phone": "(816)418-3300",
+   "enrollment": 732,
    "level": "high"
   },
   {
@@ -8259,7 +8285,7 @@
    "level": "high"
   },
   {
-   "slug": "new-day-day-treatment",
+   "slug": "new-day-day-trea-mo",
    "name": "New Day - Day Treatment",
    "nces": "290000901265",
    "state": "MO",
@@ -8272,7 +8298,7 @@
    "level": "high"
   },
   {
-   "slug": "new-franklin-middle-hs",
+   "slug": "new-franklin-mid-mo",
    "name": "New Franklin Middle-High",
    "nces": "292194001223",
    "state": "MO",
@@ -8311,7 +8337,7 @@
    "level": "middle"
   },
   {
-   "slug": "new-horizons-alternative",
+   "slug": "new-horizons-alt-mo",
    "name": "New Horizons Alternative",
    "nces": "292616002823",
    "state": "MO",
@@ -8324,7 +8350,7 @@
    "level": "high"
   },
   {
-   "slug": "new-madrid-tech-skills-ctr",
+   "slug": "new-madrid-tech-mo",
    "name": "New Madrid R-I Tech Skills Ctr",
    "nces": "290000401492",
    "state": "MO",
@@ -8389,7 +8415,7 @@
    "level": "high"
   },
   {
-   "slug": "nicholas-inman-intermediate",
+   "slug": "nicholas-inman-i-mo",
    "name": "Nicholas A. Inman Intermediate",
    "nces": "292253000463",
    "state": "MO",
@@ -8597,7 +8623,7 @@
    "level": "high"
   },
   {
-   "slug": "north-middle-florissant-mo",
+   "slug": "north-ms-floris-mo",
    "name": "North Middle",
    "nces": "291383003004",
    "state": "MO",
@@ -8610,7 +8636,7 @@
    "level": "middle"
   },
   {
-   "slug": "north-middle-joplin-mo",
+   "slug": "north-ms-joplin-mo",
    "name": "North Middle",
    "nces": "291635002430",
    "state": "MO",
@@ -8688,32 +8714,6 @@
    "level": "high"
   },
   {
-   "slug": "northeast-high-cairo-mo",
-   "name": "Northeast High",
-   "nces": "292286001299",
-   "state": "MO",
-   "city": "Cairo",
-   "district": "Northeast Randolph Co. R-Iv",
-   "leaid": "2922860",
-   "zip": "65239",
-   "phone": "(660)263-2788",
-   "enrollment": 164,
-   "level": "high"
-  },
-  {
-   "slug": "northeast-high-kansas-city-mo",
-   "name": "Northeast High",
-   "nces": "291640000860",
-   "state": "MO",
-   "city": "Kansas City",
-   "district": "Kansas City 33",
-   "leaid": "2916400",
-   "zip": "64124",
-   "phone": "(816)418-3300",
-   "enrollment": 732,
-   "level": "high"
-  },
-  {
    "slug": "northeast-middle-mo",
    "name": "Northeast Middle",
    "nces": "292358001549",
@@ -8753,7 +8753,7 @@
    "level": "middle"
   },
   {
-   "slug": "northland-career-ctr",
+   "slug": "northland-career-mo",
    "name": "Northland Career Ctr.",
    "nces": "292523002298",
    "state": "MO",
@@ -8776,32 +8776,6 @@
    "zip": "63033",
    "phone": "(314)989-7300",
    "enrollment": 132,
-   "level": "high"
-  },
-  {
-   "slug": "northwest-high-cedar-hill-mo",
-   "name": "Northwest High",
-   "nces": "292289001309",
-   "state": "MO",
-   "city": "Cedar Hill",
-   "district": "Northwest R-I",
-   "leaid": "2922890",
-   "zip": "63016",
-   "phone": "(636)274-0555",
-   "enrollment": 1788,
-   "level": "high"
-  },
-  {
-   "slug": "northwest-high-hughesville-mo",
-   "name": "Northwest High",
-   "nces": "291527000695",
-   "state": "MO",
-   "city": "Hughesville",
-   "district": "Pettis Co. R-V",
-   "leaid": "2915270",
-   "zip": "65334",
-   "phone": "(660)827-0774",
-   "enrollment": 167,
    "level": "high"
   },
   {
@@ -8855,6 +8829,32 @@
    "phone": "(660)886-3017",
    "enrollment": 178,
    "level": "middle"
+  },
+  {
+   "slug": "nw-hs-cedar-mo",
+   "name": "Northwest High",
+   "nces": "292289001309",
+   "state": "MO",
+   "city": "Cedar Hill",
+   "district": "Northwest R-I",
+   "leaid": "2922890",
+   "zip": "63016",
+   "phone": "(636)274-0555",
+   "enrollment": 1788,
+   "level": "high"
+  },
+  {
+   "slug": "nw-hs-hughes-mo",
+   "name": "Northwest High",
+   "nces": "291527000695",
+   "state": "MO",
+   "city": "Hughesville",
+   "district": "Pettis Co. R-V",
+   "leaid": "2915270",
+   "zip": "65334",
+   "phone": "(660)827-0774",
+   "enrollment": 167,
+   "level": "high"
   },
   {
    "slug": "nw-reg-youth-ctr",
@@ -8948,7 +8948,7 @@
    "level": "high"
   },
   {
-   "slug": "oak-ridge-intermediate",
+   "slug": "oak-ridge-interm-mo",
    "name": "Oak Ridge Intermediate",
    "nces": "290699002580",
    "state": "MO",
@@ -9182,7 +9182,7 @@
    "level": "middle"
   },
   {
-   "slug": "ozark-correctional-ctr",
+   "slug": "ozark-correction-mo",
    "name": "Ozark Correctional Center",
    "nces": "290003002911",
    "state": "MO",
@@ -9221,7 +9221,7 @@
    "level": "middle"
   },
   {
-   "slug": "ozark-mountain-tech-ctr",
+   "slug": "ozark-mountain-t-mo",
    "name": "Ozark Mountain Technical Ctr.",
    "nces": "292151001183",
    "state": "MO",
@@ -9260,7 +9260,7 @@
    "level": "high"
   },
   {
-   "slug": "pacific-intermediate",
+   "slug": "pacific-intermed-mo",
    "name": "Pacific Intermediate",
    "nces": "292346001355",
    "state": "MO",
@@ -9364,7 +9364,7 @@
    "level": "high"
   },
   {
-   "slug": "paseo-acad-performing-arts",
+   "slug": "paseo-acad-perfo-mo",
    "name": "Paseo Acad. of Performing Arts",
    "nces": "291640000862",
    "state": "MO",
@@ -9390,7 +9390,7 @@
    "level": "high"
   },
   {
-   "slug": "pattonville-heights-ms",
+   "slug": "pattonville-heig-mo",
    "name": "Pattonville Heights Middle",
    "nces": "292370001417",
    "state": "MO",
@@ -9429,7 +9429,7 @@
    "level": "middle"
   },
   {
-   "slug": "pemiscot-co-career-tech-ctr",
+   "slug": "pemiscot-co-care-mo",
    "name": "Pemiscot Co Career Tech Ctr",
    "nces": "292378002381",
    "state": "MO",
@@ -9468,7 +9468,7 @@
    "level": "middle"
   },
   {
-   "slug": "perryville-area-car-tech-ctr",
+   "slug": "perryville-area-mo",
    "name": "Perryville Area Car Tech Ctr",
    "nces": "292453002385",
    "state": "MO",
@@ -9533,7 +9533,7 @@
    "level": "middle"
   },
   {
-   "slug": "pike-lincoln-tech-ctr",
+   "slug": "pike-lincoln-tec-mo",
    "name": "Pike/Lincoln Technical Ctr.",
    "nces": "292514001442",
    "state": "MO",
@@ -9689,7 +9689,7 @@
    "level": "high"
   },
   {
-   "slug": "pleasant-hill-intermediate",
+   "slug": "pleasant-hill-in-mo",
    "name": "Pleasant Hill Intermediate",
    "nces": "292533002897",
    "state": "MO",
@@ -9832,7 +9832,7 @@
    "level": "middle"
   },
   {
-   "slug": "poplar-bluff-tech-career-ctr",
+   "slug": "poplar-bluff-tec-mo",
    "name": "Poplar Bluff Tech. Career Ctr.",
    "nces": "292545001466",
    "state": "MO",
@@ -10001,7 +10001,7 @@
    "level": "middle"
   },
   {
-   "slug": "raymore-peculiar-ms-peculiar-mo",
+   "slug": "raymore-p-peculi-mo",
    "name": "Raymore-Peculiar South Middle",
    "nces": "292373003312",
    "state": "MO",
@@ -10014,7 +10014,7 @@
    "level": "middle"
   },
   {
-   "slug": "raymore-peculiar-ms-raymore-mo",
+   "slug": "raymore-p-raymor-mo",
    "name": "Raymore-Peculiar East Middle",
    "nces": "292373000088",
    "state": "MO",
@@ -10027,7 +10027,7 @@
    "level": "middle"
   },
   {
-   "slug": "raymore-peculiar-sr-hs",
+   "slug": "raymore-peculiar-mo",
    "name": "Raymore-Peculiar Sr. High",
    "nces": "292373001424",
    "state": "MO",
@@ -10118,7 +10118,7 @@
    "level": "high"
   },
   {
-   "slug": "reeds-spring-intermediate",
+   "slug": "reeds-spring-int-mo",
    "name": "Reeds Spring Intermediate",
    "nces": "292616002150",
    "state": "MO",
@@ -10183,7 +10183,7 @@
    "level": "high"
   },
   {
-   "slug": "richland-high-essex-mo",
+   "slug": "richland-h-essex-mo",
    "name": "Richland High",
    "nces": "292640001548",
    "state": "MO",
@@ -10196,7 +10196,7 @@
    "level": "high"
   },
   {
-   "slug": "richland-high-richland-mo",
+   "slug": "richland-richla-mo",
    "name": "Richland High",
    "nces": "292643001551",
    "state": "MO",
@@ -10313,7 +10313,7 @@
    "level": "middle"
   },
   {
-   "slug": "riverbend-treatment-ctr",
+   "slug": "riverbend-treatm-mo",
    "name": "Riverbend Treatment Ctr.",
    "nces": "290000902712",
    "state": "MO",
@@ -10326,7 +10326,7 @@
    "level": "high"
   },
   {
-   "slug": "riverview-gardens-sr-hs",
+   "slug": "riverview-garden-mo",
    "name": "Riverview Gardens Sr. High",
    "nces": "292667001586",
    "state": "MO",
@@ -10404,7 +10404,7 @@
    "level": "middle"
   },
   {
-   "slug": "rockwood-summit-sr-hs",
+   "slug": "rockwood-summit-mo",
    "name": "Rockwood Summit Sr. High",
    "nces": "292685000665",
    "state": "MO",
@@ -10521,7 +10521,7 @@
    "level": "high"
   },
   {
-   "slug": "rose-johnson-jennings-jr-hs",
+   "slug": "rose-johnson-jen-mo",
    "name": "Rose Johnson Jennings Jr. High",
    "nces": "291629000767",
    "state": "MO",
@@ -10547,7 +10547,7 @@
    "level": "high"
   },
   {
-   "slug": "russell-hawkins-jr-hs",
+   "slug": "russell-hawkins-mo",
    "name": "Russell Hawkins Jr. High",
    "nces": "291560000737",
    "state": "MO",
@@ -10599,7 +10599,7 @@
    "level": "middle"
   },
   {
-   "slug": "s-central-correctional-ctr",
+   "slug": "s-central-correc-mo",
    "name": "South Central Correctional Ctr",
    "nces": "290003002901",
    "state": "MO",
@@ -10690,7 +10690,7 @@
    "level": "high"
   },
   {
-   "slug": "saline-co-career-ctr",
+   "slug": "saline-co-career-mo",
    "name": "Saline Co. Career Ctr.",
    "nces": "292041001081",
    "state": "MO",
@@ -10924,20 +10924,7 @@
    "level": "middle"
   },
   {
-   "slug": "senath-hornersville-high-schoo",
-   "name": "Senath-Hornersville High Schoo",
-   "nces": "292787001716",
-   "state": "MO",
-   "city": "Senath",
-   "district": "Senath-Hornersville C-8",
-   "leaid": "2927870",
-   "zip": "63876",
-   "phone": "(573)738-2661",
-   "enrollment": 205,
-   "level": "high"
-  },
-  {
-   "slug": "senath-hornersville-middle-sch",
+   "slug": "senath-ho-horner-mo",
    "name": "Senath-Hornersville Middle Sch",
    "nces": "292787001714",
    "state": "MO",
@@ -10948,6 +10935,19 @@
    "phone": "(573)737-2455",
    "enrollment": 211,
    "level": "middle"
+  },
+  {
+   "slug": "senath-hornersvi-mo",
+   "name": "Senath-Hornersville High Schoo",
+   "nces": "292787001716",
+   "state": "MO",
+   "city": "Senath",
+   "district": "Senath-Hornersville C-8",
+   "leaid": "2927870",
+   "zip": "63876",
+   "phone": "(573)738-2661",
+   "enrollment": 205,
+   "level": "high"
   },
   {
    "slug": "seneca-high-mo",
@@ -11067,7 +11067,7 @@
    "level": "middle"
   },
   {
-   "slug": "sierra-osage-treatment-ctr",
+   "slug": "sierra-osage-tre-mo",
    "name": "Sierra-Osage Treatment Ctr.",
    "nces": "290000901185",
    "state": "MO",
@@ -11080,7 +11080,7 @@
    "level": "high"
   },
   {
-   "slug": "sikeston-career-tech-ctr",
+   "slug": "sikeston-career-mo",
    "name": "Sikeston Career Tech. Ctr.",
    "nces": "292826001736",
    "state": "MO",
@@ -11210,7 +11210,7 @@
    "level": "high"
   },
   {
-   "slug": "smith-cotton-jr-high-schl",
+   "slug": "smith-cotton-jr-mo",
    "name": "Smith Cotton Junior High Schl",
    "nces": "292783003143",
    "state": "MO",
@@ -11327,7 +11327,7 @@
    "level": "high"
   },
   {
-   "slug": "south-middle-joplin-mo",
+   "slug": "south-ms-joplin-mo",
    "name": "South Middle",
    "nces": "291635002429",
    "state": "MO",
@@ -11340,7 +11340,7 @@
    "level": "middle"
   },
   {
-   "slug": "south-middle-manchester-mo",
+   "slug": "south-ms-manche-mo",
    "name": "South Middle",
    "nces": "292358001553",
    "state": "MO",
@@ -11353,7 +11353,7 @@
    "level": "middle"
   },
   {
-   "slug": "south-middle-raytown-mo",
+   "slug": "south-ms-raytow-mo",
    "name": "South Middle",
    "nces": "292607001524",
    "state": "MO",
@@ -11483,7 +11483,7 @@
    "level": "middle"
   },
   {
-   "slug": "southern-mo-tech-institute",
+   "slug": "southern-mo-tech-mo",
    "name": "Southern Mo Tech Institute",
    "nces": "293168002216",
    "state": "MO",
@@ -11533,32 +11533,6 @@
    "phone": "(417)826-5413",
    "enrollment": 236,
    "level": "high"
-  },
-  {
-   "slug": "southwest-middle-ballwin-mo",
-   "name": "Southwest Middle",
-   "nces": "292358001540",
-   "state": "MO",
-   "city": "Ballwin",
-   "district": "Parkway C-2",
-   "leaid": "2923580",
-   "zip": "63021",
-   "phone": "(314)415-7300",
-   "enrollment": 803,
-   "level": "middle"
-  },
-  {
-   "slug": "southwest-middle-washburn-mo",
-   "name": "Southwest Middle",
-   "nces": "292871002801",
-   "state": "MO",
-   "city": "Washburn",
-   "district": "Southwest R-V",
-   "leaid": "2928710",
-   "zip": "65772",
-   "phone": "(417)826-5050",
-   "enrollment": 186,
-   "level": "middle"
   },
   {
    "slug": "spanish-lake",
@@ -11808,7 +11782,7 @@
    "level": "high"
   },
   {
-   "slug": "steam-acad-at-msb-high-scho",
+   "slug": "steam-acad-at-ms-mo",
    "name": "Steam Academy at Msb High Scho",
    "nces": "291201002691",
    "state": "MO",
@@ -11938,7 +11912,7 @@
    "level": "middle"
   },
   {
-   "slug": "study-alternative-hs",
+   "slug": "study-alternativ-mo",
    "name": "Study Alternative High",
    "nces": "292886002541",
    "state": "MO",
@@ -12055,7 +12029,7 @@
    "level": "high"
   },
   {
-   "slug": "sw-livingston-co-1-hs",
+   "slug": "sw-livingston-co-mo",
    "name": "Southwest Livingston Co R-1 Hs",
    "nces": "292868001772",
    "state": "MO",
@@ -12066,6 +12040,32 @@
    "phone": "(660)738-4433",
    "enrollment": 89,
    "level": "high"
+  },
+  {
+   "slug": "sw-ms-ballwi-mo",
+   "name": "Southwest Middle",
+   "nces": "292358001540",
+   "state": "MO",
+   "city": "Ballwin",
+   "district": "Parkway C-2",
+   "leaid": "2923580",
+   "zip": "63021",
+   "phone": "(314)415-7300",
+   "enrollment": 803,
+   "level": "middle"
+  },
+  {
+   "slug": "sw-ms-washbu-mo",
+   "name": "Southwest Middle",
+   "nces": "292871002801",
+   "state": "MO",
+   "city": "Washburn",
+   "district": "Southwest R-V",
+   "leaid": "2928710",
+   "zip": "65772",
+   "phone": "(417)826-5050",
+   "enrollment": 186,
+   "level": "middle"
   },
   {
    "slug": "sweet-springs-hs",
@@ -12094,7 +12094,7 @@
    "level": "middle"
   },
   {
-   "slug": "table-rock-career-ctr",
+   "slug": "table-rock-caree-mo",
    "name": "Table Rock Career Center",
    "nces": "292616001533",
    "state": "MO",
@@ -12133,7 +12133,7 @@
    "level": "high"
   },
   {
-   "slug": "thomas-jefferson-ms-mo",
+   "slug": "thomas-jefferson-mo",
    "name": "Thomas Jefferson Middle",
    "nces": "291619000495",
    "state": "MO",
@@ -12432,6 +12432,19 @@
    "level": "high"
   },
   {
+   "slug": "university-acad-mo",
+   "name": "University Academy-Upper",
+   "nces": "290002702808",
+   "state": "MO",
+   "city": "Kansas City",
+   "district": "University Academy",
+   "leaid": "2900027",
+   "zip": "64131",
+   "phone": "(816)412-5930",
+   "enrollment": 237,
+   "level": "high"
+  },
+  {
    "slug": "university-acad-ms",
    "name": "University Academy-Middle",
    "nces": "290002702914",
@@ -12445,20 +12458,7 @@
    "level": "middle"
   },
   {
-   "slug": "university-acad-upper",
-   "name": "University Academy-Upper",
-   "nces": "290002702808",
-   "state": "MO",
-   "city": "Kansas City",
-   "district": "University Academy",
-   "leaid": "2900027",
-   "zip": "64131",
-   "phone": "(816)412-5930",
-   "enrollment": 237,
-   "level": "high"
-  },
-  {
-   "slug": "university-city-sr-hs",
+   "slug": "university-city-mo",
    "name": "University City Sr. High",
    "nces": "293066002113",
    "state": "MO",
@@ -12692,7 +12692,7 @@
    "level": "high"
   },
   {
-   "slug": "warrensburg-area-career-ctr",
+   "slug": "warrensburg-area-mo",
    "name": "Warrensburg Area Career Ctr.",
    "nces": "293102002147",
    "state": "MO",
@@ -12757,6 +12757,32 @@
    "level": "high"
   },
   {
+   "slug": "washingto-st-lou-mo",
+   "name": "Washington Middle",
+   "nces": "292067001123",
+   "state": "MO",
+   "city": "St Louis",
+   "district": "Mehlville R-Ix",
+   "leaid": "2920670",
+   "zip": "63128",
+   "phone": "(314)467-7600",
+   "enrollment": 429,
+   "level": "middle"
+  },
+  {
+   "slug": "washingto-washin-mo",
+   "name": "Washington Middle",
+   "nces": "293111002160",
+   "state": "MO",
+   "city": "Washington",
+   "district": "Washington",
+   "leaid": "2931110",
+   "zip": "63090",
+   "phone": "(636)231-2300",
+   "enrollment": 505,
+   "level": "middle"
+  },
+  {
    "slug": "washington-hs-mo",
    "name": "Washington High School",
    "nces": "293111002163",
@@ -12770,33 +12796,7 @@
    "level": "high"
   },
   {
-   "slug": "washington-ms-st-louis-mo",
-   "name": "Washington Middle",
-   "nces": "292067001123",
-   "state": "MO",
-   "city": "St Louis",
-   "district": "Mehlville R-Ix",
-   "leaid": "2920670",
-   "zip": "63128",
-   "phone": "(314)467-7600",
-   "enrollment": 429,
-   "level": "middle"
-  },
-  {
-   "slug": "washington-ms-washington-mo",
-   "name": "Washington Middle",
-   "nces": "293111002160",
-   "state": "MO",
-   "city": "Washington",
-   "district": "Washington",
-   "leaid": "2931110",
-   "zip": "63090",
-   "phone": "(636)231-2300",
-   "enrollment": 505,
-   "level": "middle"
-  },
-  {
-   "slug": "watkins-mill-park-camp",
+   "slug": "watkins-mill-par-mo",
    "name": "Watkins Mill Park Camp",
    "nces": "290000901289",
    "state": "MO",
@@ -12809,7 +12809,7 @@
    "level": "high"
   },
   {
-   "slug": "waverly-reg-youth-ctr",
+   "slug": "waverly-reg-yout-mo",
    "name": "Waverly Regional Youth Ctr.",
    "nces": "290000901283",
    "state": "MO",
@@ -12822,7 +12822,7 @@
    "level": "high"
   },
   {
-   "slug": "waynesville-career-ctr",
+   "slug": "waynesville-care-mo",
    "name": "Waynesville Career Center",
    "nces": "293144002177",
    "state": "MO",
@@ -12926,7 +12926,7 @@
    "level": "high"
   },
   {
-   "slug": "wedgwood-6th-grade-ctr",
+   "slug": "wedgwood-6th-gra-mo",
    "name": "Wedgwood 6th Grade Center",
    "nces": "291201000478",
    "state": "MO",
@@ -12939,7 +12939,7 @@
    "level": "middle"
   },
   {
-   "slug": "wellington-napoleon-hs",
+   "slug": "wellington-napol-mo",
    "name": "Wellington-Napoleon High",
    "nces": "293156002199",
    "state": "MO",
@@ -12952,7 +12952,7 @@
    "level": "high"
   },
   {
-   "slug": "wellsville-middletown-hs",
+   "slug": "wellsville-middl-mo",
    "name": "Wellsville-Middletown Hs",
    "nces": "293162002204",
    "state": "MO",
@@ -13030,7 +13030,7 @@
    "level": "high"
   },
   {
-   "slug": "west-middle-chesterfield-mo",
+   "slug": "west-ms-cheste-mo",
    "name": "West Middle",
    "nces": "292358001555",
    "state": "MO",
@@ -13043,7 +13043,7 @@
    "level": "middle"
   },
   {
-   "slug": "west-middle-hazelwood-mo",
+   "slug": "west-ms-hazelw-mo",
    "name": "West Middle",
    "nces": "291383002857",
    "state": "MO",
@@ -13121,7 +13121,7 @@
    "level": "middle"
   },
   {
-   "slug": "western-mo-correctional-ctr",
+   "slug": "western-mo-corre-mo",
    "name": "Western Mo Correctional Center",
    "nces": "290003003133",
    "state": "MO",
@@ -13134,7 +13134,7 @@
    "level": "high"
   },
   {
-   "slug": "western-recept-diag-corr-centr",
+   "slug": "western-recept-d-mo",
    "name": "Western Recept/Diag Corr Centr",
    "nces": "290003002877",
    "state": "MO",
@@ -13147,7 +13147,7 @@
    "level": "high"
   },
   {
-   "slug": "western-region-treatment-centr",
+   "slug": "western-region-t-mo",
    "name": "Western Region Treatment Centr",
    "nces": "290003002894",
    "state": "MO",
@@ -13290,20 +13290,7 @@
    "level": "high"
   },
   {
-   "slug": "willard-intermediate-n",
-   "name": "Willard Intermediate North",
-   "nces": "293201002879",
-   "state": "MO",
-   "city": "Willard",
-   "district": "Willard R-Ii",
-   "leaid": "2932010",
-   "zip": "65781",
-   "phone": "(417)742-4242",
-   "enrollment": 356,
-   "level": "middle"
-  },
-  {
-   "slug": "willard-intermediate-s",
+   "slug": "willard-i-spring-mo",
    "name": "Willard Intermediate-South",
    "nces": "293201003354",
    "state": "MO",
@@ -13313,6 +13300,19 @@
    "zip": "65802",
    "phone": "(417)742-5440",
    "enrollment": 284,
+   "level": "middle"
+  },
+  {
+   "slug": "willard-intermed-mo",
+   "name": "Willard Intermediate North",
+   "nces": "293201002879",
+   "state": "MO",
+   "city": "Willard",
+   "district": "Willard R-Ii",
+   "leaid": "2932010",
+   "zip": "65781",
+   "phone": "(417)742-4242",
+   "enrollment": 356,
    "level": "middle"
   },
   {
@@ -13368,7 +13368,7 @@
    "level": "high"
   },
   {
-   "slug": "willow-springs-ms-mo",
+   "slug": "willow-springs-m-mo",
    "name": "Willow Springs Middle",
    "nces": "293207002246",
    "state": "MO",
@@ -13381,7 +13381,7 @@
    "level": "middle"
   },
   {
-   "slug": "wilson-creek-5-6-inter-ctr",
+   "slug": "wilson-creek-5-6-mo",
    "name": "Wilson'S Creek 5-6 Inter. Ctr.",
    "nces": "292886002865",
    "state": "MO",
@@ -13394,7 +13394,7 @@
    "level": "middle"
   },
   {
-   "slug": "wilson-creek-group-home",
+   "slug": "wilson-creek-gro-mo",
    "name": "Wilson Creek Group Home",
    "nces": "290000901358",
    "state": "MO",
@@ -13407,7 +13407,7 @@
    "level": "high"
   },
   {
-   "slug": "windsor-high-imperial-mo",
+   "slug": "windsor-h-imperi-mo",
    "name": "Windsor High",
    "nces": "293210002253",
    "state": "MO",
@@ -13420,7 +13420,7 @@
    "level": "high"
   },
   {
-   "slug": "windsor-high-windsor-mo",
+   "slug": "windsor-h-windso-mo",
    "name": "Windsor High",
    "nces": "293211002255",
    "state": "MO",
@@ -13524,20 +13524,7 @@
    "level": "middle"
   },
   {
-   "slug": "women-recep-diag-cor-acad",
-   "name": "Women E. Recep/Diag Cor C/Acad",
-   "nces": "290003002887",
-   "state": "MO",
-   "city": "Vandalia",
-   "district": "Department of Corrections",
-   "leaid": "2900030",
-   "zip": "63382",
-   "phone": "(573)594-6686",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "women-recep-diag-cor-diag",
+   "slug": "women-rec-vandal-mo",
    "name": "Women E. Recep/Diag Cor C/Diag",
    "nces": "290003002890",
    "state": "MO",
@@ -13550,7 +13537,20 @@
    "level": "high"
   },
   {
-   "slug": "women-region-trtmt-ctr",
+   "slug": "women-recep-diag-mo",
+   "name": "Women E. Recep/Diag Cor C/Acad",
+   "nces": "290003002887",
+   "state": "MO",
+   "city": "Vandalia",
+   "district": "Department of Corrections",
+   "leaid": "2900030",
+   "zip": "63382",
+   "phone": "(573)594-6686",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "women-region-trt-mo",
    "name": "Women'S East Region Trtmt Ctr",
    "nces": "290003002876",
    "state": "MO",

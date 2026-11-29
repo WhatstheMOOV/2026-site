@@ -4,7 +4,7 @@
  "count": 481,
  "schools": [
   {
-   "slug": "a-mario-loiederman-ms",
+   "slug": "a-mario-loiederm-md",
    "name": "A. Mario Loiederman Middle",
    "nces": "240048001446",
    "state": "MD",
@@ -43,7 +43,7 @@
    "level": "middle"
   },
   {
-   "slug": "acad-college-career-exploration",
+   "slug": "acad-college-car-md",
    "name": "Academy for College and Career Exploration",
    "nces": "240009001381",
    "state": "MD",
@@ -56,7 +56,7 @@
    "level": "high"
   },
   {
-   "slug": "acad-health-sci-at-pgcc",
+   "slug": "acad-health-sci-md",
    "name": "Academy of Health Sciences at PGCC",
    "nces": "240051001704",
    "state": "MD",
@@ -69,7 +69,7 @@
    "level": "high"
   },
   {
-   "slug": "achievement-acad-at-harbor-city-hs",
+   "slug": "achievement-acad-md",
    "name": "Achievement Academy at Harbor City High",
    "nces": "240009000236",
    "state": "MD",
@@ -108,7 +108,7 @@
    "level": "high"
   },
   {
-   "slug": "alternative-programs",
+   "slug": "alternative-prog-md",
    "name": "Alternative Programs",
    "nces": "240048001451",
    "state": "MD",
@@ -147,7 +147,7 @@
    "level": "middle"
   },
   {
-   "slug": "anne-arundel-evening-hs",
+   "slug": "anne-arundel-eve-md",
    "name": "Anne Arundel Evening High",
    "nces": "240006000899",
    "state": "MD",
@@ -160,7 +160,7 @@
    "level": "high"
   },
   {
-   "slug": "applications-research-laboratory",
+   "slug": "applications-res-md",
    "name": "Applications and Research Laboratory",
    "nces": "240042002949",
    "state": "MD",
@@ -238,7 +238,7 @@
    "level": "high"
   },
   {
-   "slug": "augusta-fells-savage-institute-visual-arts",
+   "slug": "augusta-fells-sa-md",
    "name": "Augusta Fells Savage Institute of Visual Arts",
    "nces": "240009001387",
    "state": "MD",
@@ -277,7 +277,7 @@
    "level": "high"
   },
   {
-   "slug": "baltimore-city-college",
+   "slug": "baltimore-city-c-md",
    "name": "Baltimore City College",
    "nces": "240009000150",
    "state": "MD",
@@ -290,7 +290,7 @@
    "level": "high"
   },
   {
-   "slug": "baltimore-collegiate-boys",
+   "slug": "baltimore-colleg-md",
    "name": "Baltimore Collegiate School for Boys",
    "nces": "240009001736",
    "state": "MD",
@@ -316,7 +316,7 @@
    "level": "high"
   },
   {
-   "slug": "baltimore-leadership-young-women",
+   "slug": "baltimore-leader-md",
    "name": "Baltimore Leadership School for Young Women",
    "nces": "240009001682",
    "state": "MD",
@@ -329,7 +329,7 @@
    "level": "high"
   },
   {
-   "slug": "baltimore-polytechnic-institute",
+   "slug": "baltimore-polyte-md",
    "name": "Baltimore Polytechnic Institute",
    "nces": "240009000151",
    "state": "MD",
@@ -342,7 +342,7 @@
    "level": "high"
   },
   {
-   "slug": "baltimore-revolutionary-acad-virtual-ed",
+   "slug": "baltimore-revolu-md",
    "name": "Baltimore Revolutionary Academy for Virtual Ed.",
    "nces": "240009090503",
    "state": "MD",
@@ -368,7 +368,7 @@
    "level": "high"
   },
   {
-   "slug": "bard-high-early-college-md",
+   "slug": "bard-high-early-md",
    "name": "Bard High School Early College",
    "nces": "240009001735",
    "state": "MD",
@@ -381,7 +381,7 @@
    "level": "high"
   },
   {
-   "slug": "bcdc-educational-ctr",
+   "slug": "bcdc-educational-md",
    "name": "BCDC Educational Center",
    "nces": "240012001711",
    "state": "MD",
@@ -420,7 +420,7 @@
    "level": "middle"
   },
   {
-   "slug": "benjamin-banneker-ms",
+   "slug": "benjamin-banneke-md",
    "name": "Benjamin Banneker Middle",
    "nces": "240048000783",
    "state": "MD",
@@ -433,7 +433,7 @@
    "level": "middle"
   },
   {
-   "slug": "benjamin-franklin-high-at-masonville-cove",
+   "slug": "benjamin-frankli-md",
    "name": "Benjamin Franklin High School at Masonville Cove",
    "nces": "240009000157",
    "state": "MD",
@@ -446,7 +446,20 @@
    "level": "high"
   },
   {
-   "slug": "benjamin-stoddert-ms-temple-hills-md",
+   "slug": "benjamin-tasker-ms",
+   "name": "Benjamin Tasker Middle",
+   "nces": "240051000982",
+   "state": "MD",
+   "city": "Bowie",
+   "district": "Prince George's County Public Schools",
+   "leaid": "2400510",
+   "zip": "20715",
+   "phone": "(301)805-2660",
+   "enrollment": 1058,
+   "level": "middle"
+  },
+  {
+   "slug": "benjamin-temple-md",
    "name": "Benjamin Stoddert Middle",
    "nces": "240051001464",
    "state": "MD",
@@ -459,7 +472,7 @@
    "level": "middle"
   },
   {
-   "slug": "benjamin-stoddert-ms-waldorf-md",
+   "slug": "benjamin-waldor-md",
    "name": "Benjamin Stoddert Middle School",
    "nces": "240027000583",
    "state": "MD",
@@ -469,19 +482,6 @@
    "zip": "20602",
    "phone": "(301)645-1334",
    "enrollment": 920,
-   "level": "middle"
-  },
-  {
-   "slug": "benjamin-tasker-ms",
-   "name": "Benjamin Tasker Middle",
-   "nces": "240051000982",
-   "state": "MD",
-   "city": "Bowie",
-   "district": "Prince George's County Public Schools",
-   "leaid": "2400510",
-   "zip": "20715",
-   "phone": "(301)805-2660",
-   "enrollment": 1058,
    "level": "middle"
   },
   {
@@ -511,7 +511,7 @@
    "level": "middle"
   },
   {
-   "slug": "bethesda-chevy-chase-hs",
+   "slug": "bethesda-chevy-c-md",
    "name": "Bethesda-Chevy Chase High",
    "nces": "240048000784",
    "state": "MD",
@@ -576,7 +576,7 @@
    "level": "middle"
   },
   {
-   "slug": "booker-washington-ms-md",
+   "slug": "booker-washingto-md",
    "name": "Booker T. Washington Middle",
    "nces": "240009000160",
    "state": "MD",
@@ -758,7 +758,7 @@
    "level": "middle"
   },
   {
-   "slug": "calvert-co-alternative",
+   "slug": "calvert-co-alter-md",
    "name": "Calvert County Alternative School",
    "nces": "240015001344",
    "state": "MD",
@@ -797,7 +797,7 @@
    "level": "middle"
   },
   {
-   "slug": "cambridge-dorchester-hs",
+   "slug": "cambridge-dorche-md",
    "name": "Cambridge-South Dorchester High School",
    "nces": "240030000612",
    "state": "MD",
@@ -810,7 +810,7 @@
    "level": "high"
   },
   {
-   "slug": "career-technology-acad",
+   "slug": "career-technolog-md",
    "name": "Career and Technology Academy",
    "nces": "240015000962",
    "state": "MD",
@@ -823,7 +823,7 @@
    "level": "high"
   },
   {
-   "slug": "caroline-career-technology-ctr",
+   "slug": "caroline-career-md",
    "name": "Caroline Career & Technology Center",
    "nces": "240018000968",
    "state": "MD",
@@ -836,7 +836,7 @@
    "level": "high"
   },
   {
-   "slug": "carroll-co-career-technology-ctr",
+   "slug": "carroll-co-caree-md",
    "name": "Carroll County Career & Technology Center",
    "nces": "240021000979",
    "state": "MD",
@@ -875,7 +875,7 @@
    "level": "high"
   },
   {
-   "slug": "catonsville-ctr-alternative-studies",
+   "slug": "catonsville-ctr-md",
    "name": "Catonsville Center for Alternative Studies",
    "nces": "240012000436",
    "state": "MD",
@@ -940,7 +940,7 @@
    "level": "high"
   },
   {
-   "slug": "central-edlp-at-loch-raven-hs",
+   "slug": "central-edlp-at-md",
    "name": "Central EDLP at Loch Raven High School",
    "nces": "240012001760",
    "state": "MD",
@@ -1018,7 +1018,7 @@
    "level": "middle"
   },
   {
-   "slug": "charles-herbert-flowers-hs",
+   "slug": "charles-herbert-md",
    "name": "Charles Herbert Flowers High",
    "nces": "240051002951",
    "state": "MD",
@@ -1044,20 +1044,7 @@
    "level": "middle"
   },
   {
-   "slug": "chesapeake-bay-ms",
-   "name": "Chesapeake Bay Middle",
-   "nces": "240006000042",
-   "state": "MD",
-   "city": "Pasadena",
-   "district": "Anne Arundel County Public Schools",
-   "leaid": "2400060",
-   "zip": "21122",
-   "phone": "(410)437-2400",
-   "enrollment": 1087,
-   "level": "middle"
-  },
-  {
-   "slug": "chesapeake-high-baltimore-md",
+   "slug": "chesapeak-baltim-md",
    "name": "Chesapeake High",
    "nces": "240012000362",
    "state": "MD",
@@ -1070,7 +1057,7 @@
    "level": "high"
   },
   {
-   "slug": "chesapeake-high-pasadena-md",
+   "slug": "chesapeak-pasade-md",
    "name": "Chesapeake High",
    "nces": "240006000058",
    "state": "MD",
@@ -1081,6 +1068,19 @@
    "phone": "(410)255-9600",
    "enrollment": 1540,
    "level": "high"
+  },
+  {
+   "slug": "chesapeake-bay-ms",
+   "name": "Chesapeake Bay Middle",
+   "nces": "240006000042",
+   "state": "MD",
+   "city": "Pasadena",
+   "district": "Anne Arundel County Public Schools",
+   "leaid": "2400060",
+   "zip": "21122",
+   "phone": "(410)437-2400",
+   "enrollment": 1087,
+   "level": "middle"
   },
   {
    "slug": "chopticon-high",
@@ -1187,7 +1187,7 @@
    "level": "middle"
   },
   {
-   "slug": "col-zadok-magruder-hs",
+   "slug": "col-zadok-magrud-md",
    "name": "Col. Zadok Magruder High",
    "nces": "240048000808",
    "state": "MD",
@@ -1213,20 +1213,7 @@
    "level": "high"
   },
   {
-   "slug": "colonel-richardson-hs",
-   "name": "Colonel Richardson High School",
-   "nces": "240018000518",
-   "state": "MD",
-   "city": "Federalsburg",
-   "district": "Caroline County Public Schools",
-   "leaid": "2400180",
-   "zip": "21632",
-   "phone": "(410)479-3678",
-   "enrollment": 528,
-   "level": "high"
-  },
-  {
-   "slug": "colonel-richardson-ms",
+   "slug": "colonel-r-federa-md",
    "name": "Colonel Richardson Middle School",
    "nces": "240018000519",
    "state": "MD",
@@ -1239,7 +1226,20 @@
    "level": "middle"
   },
   {
-   "slug": "connexions-comm-based-arts",
+   "slug": "colonel-richards-md",
+   "name": "Colonel Richardson High School",
+   "nces": "240018000518",
+   "state": "MD",
+   "city": "Federalsburg",
+   "district": "Caroline County Public Schools",
+   "leaid": "2400180",
+   "zip": "21632",
+   "phone": "(410)479-3678",
+   "enrollment": 528,
+   "level": "high"
+  },
+  {
+   "slug": "connexions-comm-md",
    "name": "ConneXions: A Community Based Arts School",
    "nces": "240009001302",
    "state": "MD",
@@ -1382,20 +1382,7 @@
    "level": "middle"
   },
   {
-   "slug": "ctr-applied-technology-n",
-   "name": "Center of Applied Technology-North",
-   "nces": "240006000905",
-   "state": "MD",
-   "city": "Severn",
-   "district": "Anne Arundel County Public Schools",
-   "leaid": "2400060",
-   "zip": "21144",
-   "phone": "(410)969-3100",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "ctr-applied-technology-s",
+   "slug": "ctr-appli-edgewa-md",
    "name": "Center of Applied Technology-South",
    "nces": "240006000906",
    "state": "MD",
@@ -1408,7 +1395,20 @@
    "level": "high"
   },
   {
-   "slug": "ctr-career-tech-education",
+   "slug": "ctr-applied-tech-md",
+   "name": "Center of Applied Technology-North",
+   "nces": "240006000905",
+   "state": "MD",
+   "city": "Severn",
+   "district": "Anne Arundel County Public Schools",
+   "leaid": "2400060",
+   "zip": "21144",
+   "phone": "(410)969-3100",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "ctr-career-tech-md",
    "name": "Center for Career & Technical Education",
    "nces": "240003000030",
    "state": "MD",
@@ -1421,7 +1421,7 @@
    "level": "high"
   },
   {
-   "slug": "ctr-educational-opportunity",
+   "slug": "ctr-educational-md",
    "name": "Center for Educational Opportunity",
    "nces": "240039000480",
    "state": "MD",
@@ -1460,7 +1460,7 @@
    "level": "middle"
   },
   {
-   "slug": "deer-park-middle-magnet",
+   "slug": "deer-park-middle-md",
    "name": "Deer Park Middle Magnet School",
    "nces": "240012000372",
    "state": "MD",
@@ -1486,7 +1486,7 @@
    "level": "high"
   },
   {
-   "slug": "dorchester-co-career-technology-ctr",
+   "slug": "dorchester-co-ca-md",
    "name": "Dorchester County Career and Technology Center",
    "nces": "240030000994",
    "state": "MD",
@@ -1512,7 +1512,7 @@
    "level": "high"
   },
   {
-   "slug": "dr-james-forrest-career-technology-ctr",
+   "slug": "dr-james-forrest-md",
    "name": "Dr. James A. Forrest Career and Technology Center",
    "nces": "240060001079",
    "state": "MD",
@@ -1616,7 +1616,7 @@
    "level": "high"
   },
   {
-   "slug": "dwight-eisenhower-ms-md",
+   "slug": "dwight-eisenhowe-md",
    "name": "Dwight D. Eisenhower Middle",
    "nces": "240051001024",
    "state": "MD",
@@ -1746,7 +1746,7 @@
    "level": "middle"
   },
   {
-   "slug": "edmondson-westside-hs",
+   "slug": "edmondson-westsi-md",
    "name": "Edmondson-Westside High",
    "nces": "240009000194",
    "state": "MD",
@@ -1759,7 +1759,7 @@
    "level": "high"
   },
   {
-   "slug": "eleanor-roosevelt-hs-md",
+   "slug": "eleanor-roosevel-md",
    "name": "Eleanor Roosevelt High",
    "nces": "240051001027",
    "state": "MD",
@@ -1837,7 +1837,7 @@
    "level": "middle"
   },
   {
-   "slug": "ernest-everett-just-ms",
+   "slug": "ernest-everett-j-md",
    "name": "Ernest Everett Just Middle",
    "nces": "240051001223",
    "state": "MD",
@@ -1876,7 +1876,7 @@
    "level": "high"
   },
   {
-   "slug": "excel-acad-at-francis-wood-hs",
+   "slug": "excel-acad-at-fr-md",
    "name": "Excel Academy at Francis M. Wood High",
    "nces": "240009001343",
    "state": "MD",
@@ -1928,7 +1928,7 @@
    "level": "middle"
   },
   {
-   "slug": "flexible-student-support",
+   "slug": "flexible-student-md",
    "name": "Flexible Student Support",
    "nces": "240021001350",
    "state": "MD",
@@ -1993,20 +1993,7 @@
    "level": "high"
   },
   {
-   "slug": "francis-scott-key-hs",
-   "name": "Francis Scott Key High",
-   "nces": "240021000533",
-   "state": "MD",
-   "city": "Union Bridge",
-   "district": "Carroll County Public Schools",
-   "leaid": "2400210",
-   "zip": "21791",
-   "phone": "(410)751-3320",
-   "enrollment": 906,
-   "level": "high"
-  },
-  {
-   "slug": "francis-scott-key-ms",
+   "slug": "francis-s-silver-md",
    "name": "Francis Scott Key Middle",
    "nces": "240048090453",
    "state": "MD",
@@ -2017,6 +2004,19 @@
    "phone": "(301)422-5700",
    "enrollment": 950,
    "level": "middle"
+  },
+  {
+   "slug": "francis-scott-ke-md",
+   "name": "Francis Scott Key High",
+   "nces": "240021000533",
+   "state": "MD",
+   "city": "Union Bridge",
+   "district": "Carroll County Public Schools",
+   "leaid": "2400210",
+   "zip": "21791",
+   "phone": "(410)751-3320",
+   "enrollment": 906,
+   "level": "high"
   },
   {
    "slug": "franklin-high-md",
@@ -2045,33 +2045,7 @@
    "level": "middle"
   },
   {
-   "slug": "frederick-co-career-technology-ctr",
-   "name": "Frederick County Career & Technology Center",
-   "nces": "240033001011",
-   "state": "MD",
-   "city": "Frederick",
-   "district": "Frederick County Public Schools",
-   "leaid": "2400330",
-   "zip": "21702",
-   "phone": "(227)203-3650",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "frederick-co-virtual",
-   "name": "Frederick County Virtual",
-   "nces": "240033001007",
-   "state": "MD",
-   "city": "Frederick",
-   "district": "Frederick County Public Schools",
-   "leaid": "2400330",
-   "zip": "21701",
-   "phone": "(227)203-3780",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "frederick-douglass-hs-baltimore-md",
+   "slug": "frederick-baltim-md",
    "name": "Frederick Douglass High",
    "nces": "240009000209",
    "state": "MD",
@@ -2084,16 +2058,29 @@
    "level": "high"
   },
   {
-   "slug": "frederick-douglass-hs-upper-marlboro-md",
-   "name": "Frederick Douglass High",
-   "nces": "240051001036",
+   "slug": "frederick-co-car-md",
+   "name": "Frederick County Career & Technology Center",
+   "nces": "240033001011",
    "state": "MD",
-   "city": "Upper Marlboro",
-   "district": "Prince George's County Public Schools",
-   "leaid": "2400510",
-   "zip": "20772",
-   "phone": "(301)952-2400",
-   "enrollment": 1183,
+   "city": "Frederick",
+   "district": "Frederick County Public Schools",
+   "leaid": "2400330",
+   "zip": "21702",
+   "phone": "(227)203-3650",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "frederick-co-vir-md",
+   "name": "Frederick County Virtual",
+   "nces": "240033001007",
+   "state": "MD",
+   "city": "Frederick",
+   "district": "Frederick County Public Schools",
+   "leaid": "2400330",
+   "zip": "21701",
+   "phone": "(227)203-3780",
+   "enrollment": null,
    "level": "high"
   },
   {
@@ -2107,6 +2094,19 @@
    "zip": "21701",
    "phone": "(227)203-3300",
    "enrollment": 1821,
+   "level": "high"
+  },
+  {
+   "slug": "frederick-upper-md",
+   "name": "Frederick Douglass High",
+   "nces": "240051001036",
+   "state": "MD",
+   "city": "Upper Marlboro",
+   "district": "Prince George's County Public Schools",
+   "leaid": "2400510",
+   "zip": "20772",
+   "phone": "(301)952-2400",
+   "enrollment": 1183,
    "level": "high"
   },
   {
@@ -2175,7 +2175,7 @@
    "level": "high"
   },
   {
-   "slug": "general-john-stricker-ms",
+   "slug": "general-john-str-md",
    "name": "General John Stricker Middle",
    "nces": "240012001438",
    "state": "MD",
@@ -2188,7 +2188,7 @@
    "level": "middle"
   },
   {
-   "slug": "general-smallwood-ms",
+   "slug": "general-smallwoo-md",
    "name": "General Smallwood Middle School",
    "nces": "240027000589",
    "state": "MD",
@@ -2201,7 +2201,7 @@
    "level": "middle"
   },
   {
-   "slug": "george-carver-ctr-arts-technology",
+   "slug": "george-carver-ct-md",
    "name": "George W. Carver Center for Arts & Technology",
    "nces": "240012000230",
    "state": "MD",
@@ -2253,20 +2253,7 @@
    "level": "middle"
   },
   {
-   "slug": "gov-thomas-johnson-hs",
-   "name": "Gov. Thomas Johnson High",
-   "nces": "240033000634",
-   "state": "MD",
-   "city": "Frederick",
-   "district": "Frederick County Public Schools",
-   "leaid": "2400330",
-   "zip": "21701",
-   "phone": "(227)203-3450",
-   "enrollment": 2066,
-   "level": "high"
-  },
-  {
-   "slug": "gov-thomas-johnson-ms",
+   "slug": "gov-thoma-freder-md",
    "name": "Gov. Thomas Johnson Middle",
    "nces": "240033001549",
    "state": "MD",
@@ -2277,6 +2264,19 @@
    "phone": "(227)203-2550",
    "enrollment": 573,
    "level": "middle"
+  },
+  {
+   "slug": "gov-thomas-johns-md",
+   "name": "Gov. Thomas Johnson High",
+   "nces": "240033000634",
+   "state": "MD",
+   "city": "Frederick",
+   "district": "Frederick County Public Schools",
+   "leaid": "2400330",
+   "zip": "21701",
+   "phone": "(227)203-3450",
+   "enrollment": 2066,
+   "level": "high"
   },
   {
    "slug": "great-mills-high",
@@ -2487,7 +2487,7 @@
    "level": "high"
   },
   {
-   "slug": "herbert-hoover-ms-md",
+   "slug": "herbert-hoover-m-md",
    "name": "Herbert Hoover Middle",
    "nces": "240048000849",
    "state": "MD",
@@ -2539,7 +2539,7 @@
    "level": "high"
   },
   {
-   "slug": "historic-cherry-hill-elem-ms",
+   "slug": "historic-cherry-md",
    "name": "The Historic Cherry Hill Elementary/Middle",
    "nces": "240009000171",
    "state": "MD",
@@ -2617,7 +2617,7 @@
    "level": "middle"
   },
   {
-   "slug": "intl-high-langley-park",
+   "slug": "intl-high-langle-md",
    "name": "International High School @ Langley Park",
    "nces": "240051001738",
    "state": "MD",
@@ -2656,7 +2656,7 @@
    "level": "high"
   },
   {
-   "slug": "james-hubert-blake-hs",
+   "slug": "james-hubert-bla-md",
    "name": "James Hubert Blake High",
    "nces": "240048001044",
    "state": "MD",
@@ -2773,7 +2773,7 @@
    "level": "middle"
   },
   {
-   "slug": "katherine-johnson-global-acad",
+   "slug": "katherine-johnso-md",
    "name": "Katherine Johnson Global Academy",
    "nces": "240009000164",
    "state": "MD",
@@ -3007,7 +3007,7 @@
    "level": "high"
   },
   {
-   "slug": "lillie-may-carroll-jackson",
+   "slug": "lillie-may-carro-md",
    "name": "Lillie May Carroll Jackson School",
    "nces": "240009001734",
    "state": "MD",
@@ -3072,7 +3072,7 @@
    "level": "high"
   },
   {
-   "slug": "loch-raven-tech-acad",
+   "slug": "loch-raven-tech-md",
    "name": "Loch Raven Technical Academy",
    "nces": "240012000419",
    "state": "MD",
@@ -3163,7 +3163,7 @@
    "level": "middle"
   },
   {
-   "slug": "manchester-valley-hs",
+   "slug": "manchester-valle-md",
    "name": "Manchester Valley High",
    "nces": "240021001672",
    "state": "MD",
@@ -3228,7 +3228,7 @@
    "level": "high"
   },
   {
-   "slug": "martin-luther-king-jr-ms-beltsville-md",
+   "slug": "martin-lu-beltsv-md",
    "name": "Martin Luther King Jr. Middle",
    "nces": "240051001101",
    "state": "MD",
@@ -3241,7 +3241,7 @@
    "level": "middle"
   },
   {
-   "slug": "martin-luther-king-jr-ms-germantown-md",
+   "slug": "martin-lu-german-md",
    "name": "Martin Luther King Jr. Middle",
    "nces": "240048001417",
    "state": "MD",
@@ -3293,7 +3293,7 @@
    "level": "middle"
   },
   {
-   "slug": "maurice-mcdonough-hs",
+   "slug": "maurice-mcdonoug-md",
    "name": "Maurice J. McDonough High School",
    "nces": "240027000600",
    "state": "MD",
@@ -3358,7 +3358,7 @@
    "level": "middle"
   },
   {
-   "slug": "meadowood-education-ctr",
+   "slug": "meadowood-educat-md",
    "name": "Meadowood Education Center",
    "nces": "240012000777",
    "state": "MD",
@@ -3371,7 +3371,7 @@
    "level": "middle"
   },
   {
-   "slug": "mergenthaler-voc-tech-hs",
+   "slug": "mergenthaler-voc-md",
    "name": "Mergenthaler Vocational-Technical High",
    "nces": "240009000280",
    "state": "MD",
@@ -3488,7 +3488,7 @@
    "level": "high"
   },
   {
-   "slug": "montgomery-village-ms",
+   "slug": "montgomery-villa-md",
    "name": "Montgomery Village Middle",
    "nces": "240048000879",
    "state": "MD",
@@ -3553,7 +3553,7 @@
    "level": "middle"
   },
   {
-   "slug": "mountain-ridge-hs-md",
+   "slug": "mountain-ridge-h-md",
    "name": "Mountain Ridge High School",
    "nces": "240003001636",
    "state": "MD",
@@ -3644,7 +3644,7 @@
    "level": "high"
   },
   {
-   "slug": "national-acad-foundation",
+   "slug": "national-acad-fo-md",
    "name": "National Academy Foundation",
    "nces": "240009001339",
    "state": "MD",
@@ -3657,7 +3657,7 @@
    "level": "high"
   },
   {
-   "slug": "ne-edlp-at-parkville-hs",
+   "slug": "ne-edlp-at-parkv-md",
    "name": "Northeast EDLP at Parkville High School",
    "nces": "240012001754",
    "state": "MD",
@@ -3865,6 +3865,19 @@
    "level": "high"
   },
   {
+   "slug": "northern-hagers-md",
+   "name": "Northern Middle",
+   "nces": "240066001276",
+   "state": "MD",
+   "city": "Hagerstown",
+   "district": "Washington County Public Schools",
+   "leaid": "2400660",
+   "zip": "21742",
+   "phone": "(301)766-8258",
+   "enrollment": 841,
+   "level": "middle"
+  },
+  {
    "slug": "northern-high-md",
    "name": "Northern High",
    "nces": "240015000516",
@@ -3878,32 +3891,6 @@
    "level": "high"
   },
   {
-   "slug": "northern-middle-hagerstown-md",
-   "name": "Northern Middle",
-   "nces": "240066001276",
-   "state": "MD",
-   "city": "Hagerstown",
-   "district": "Washington County Public Schools",
-   "leaid": "2400660",
-   "zip": "21742",
-   "phone": "(301)766-8258",
-   "enrollment": 841,
-   "level": "middle"
-  },
-  {
-   "slug": "northern-middle-owings-md",
-   "name": "Northern Middle",
-   "nces": "240015000515",
-   "state": "MD",
-   "city": "Owings",
-   "district": "Calvert County Public Schools",
-   "leaid": "2400150",
-   "zip": "20736",
-   "phone": "(443)550-9230",
-   "enrollment": 745,
-   "level": "middle"
-  },
-  {
    "slug": "northern-ms-md",
    "name": "Northern Middle School",
    "nces": "240036001351",
@@ -3914,6 +3901,19 @@
    "zip": "21520",
    "phone": "(301)746-8165",
    "enrollment": 305,
+   "level": "middle"
+  },
+  {
+   "slug": "northern-owings-md",
+   "name": "Northern Middle",
+   "nces": "240015000515",
+   "state": "MD",
+   "city": "Owings",
+   "district": "Calvert County Public Schools",
+   "leaid": "2400150",
+   "zip": "20736",
+   "phone": "(443)550-9230",
+   "enrollment": 745,
    "level": "middle"
   },
   {
@@ -3995,7 +3995,7 @@
    "level": "middle"
   },
   {
-   "slug": "nw-edlp-at-milford-mill-acad",
+   "slug": "nw-edlp-at-milfo-md",
    "name": "Northwest EDLP at Milford Mill Academy",
    "nces": "240012001756",
    "state": "MD",
@@ -4255,7 +4255,7 @@
    "level": "middle"
   },
   {
-   "slug": "patapsco-high-ctr-arts",
+   "slug": "patapsco-high-ct-md",
    "name": "Patapsco High and Center for Arts",
    "nces": "240012000444",
    "state": "MD",
@@ -4346,7 +4346,7 @@
    "level": "middle"
   },
   {
-   "slug": "paul-laurence-dunbar-hs-md",
+   "slug": "paul-laurence-du-md",
    "name": "Paul Laurence Dunbar High",
    "nces": "240009000298",
    "state": "MD",
@@ -4554,7 +4554,7 @@
    "level": "high"
   },
   {
-   "slug": "post-secondary-program",
+   "slug": "post-secondary-p-md",
    "name": "Post Secondary Program",
    "nces": "240021001348",
    "state": "MD",
@@ -4684,7 +4684,7 @@
    "level": "high"
   },
   {
-   "slug": "richard-montgomery-hs",
+   "slug": "richard-montgome-md",
    "name": "Richard Montgomery High",
    "nces": "240048000902",
    "state": "MD",
@@ -4775,7 +4775,7 @@
    "level": "middle"
   },
   {
-   "slug": "robert-stethem-educational-ctr",
+   "slug": "robert-stethem-e-md",
    "name": "Robert D. Stethem Educational Center",
    "nces": "240027001395",
    "state": "MD",
@@ -4788,7 +4788,7 @@
    "level": "high"
   },
   {
-   "slug": "roberto-clemente-ms-md",
+   "slug": "roberto-clemente-md",
    "name": "Roberto W. Clemente Middle",
    "nces": "240048000493",
    "state": "MD",
@@ -4905,7 +4905,7 @@
    "level": "middle"
   },
   {
-   "slug": "se-edlp-at-dundalk-hs",
+   "slug": "se-edlp-at-dunda-md",
    "name": "Southeast EDLP at Dundalk High School",
    "nces": "240012001759",
    "state": "MD",
@@ -5048,7 +5048,7 @@
    "level": "middle"
   },
   {
-   "slug": "silver-spring-intl-ms",
+   "slug": "silver-spring-in-md",
    "name": "Silver Spring International Middle",
    "nces": "240048001128",
    "state": "MD",
@@ -5126,7 +5126,7 @@
    "level": "middle"
   },
   {
-   "slug": "sollers-point-tech-hs",
+   "slug": "sollers-point-te-md",
    "name": "Sollers Point Technical High School",
    "nces": "240012000938",
    "state": "MD",
@@ -5165,7 +5165,7 @@
    "level": "high"
   },
   {
-   "slug": "sonia-sotomayor-middle-at-adelphi",
+   "slug": "sonia-sotomayor-md",
    "name": "Sonia Sotomayor Middle at Adelphi",
    "nces": "240051090493",
    "state": "MD",
@@ -5243,7 +5243,7 @@
    "level": "high"
   },
   {
-   "slug": "southern-middle-lothian-md",
+   "slug": "southern-lothia-md",
    "name": "Southern Middle",
    "nces": "240006000131",
    "state": "MD",
@@ -5256,7 +5256,7 @@
    "level": "middle"
   },
   {
-   "slug": "southern-middle-lusby-md",
+   "slug": "southern-m-lusby-md",
    "name": "Southern Middle",
    "nces": "240015001392",
    "state": "MD",
@@ -5399,20 +5399,7 @@
    "level": "middle"
   },
   {
-   "slug": "stephen-decatur-hs",
-   "name": "Stephen Decatur High",
-   "nces": "240072001335",
-   "state": "MD",
-   "city": "Berlin",
-   "district": "Worcester County Public Schools",
-   "leaid": "2400720",
-   "zip": "21811",
-   "phone": "(410)641-2171",
-   "enrollment": 1462,
-   "level": "high"
-  },
-  {
-   "slug": "stephen-decatur-ms-berlin-md",
+   "slug": "stephen-d-berlin-md",
    "name": "Stephen Decatur Middle",
    "nces": "240072000880",
    "state": "MD",
@@ -5425,7 +5412,7 @@
    "level": "middle"
   },
   {
-   "slug": "stephen-decatur-ms-clinton-md",
+   "slug": "stephen-d-clinto-md",
    "name": "Stephen Decatur Middle",
    "nces": "240051001469",
    "state": "MD",
@@ -5436,6 +5423,19 @@
    "phone": "(301)449-4950",
    "enrollment": 751,
    "level": "middle"
+  },
+  {
+   "slug": "stephen-decatur-hs",
+   "name": "Stephen Decatur High",
+   "nces": "240072001335",
+   "state": "MD",
+   "city": "Berlin",
+   "district": "Worcester County Public Schools",
+   "leaid": "2400720",
+   "zip": "21811",
+   "phone": "(410)641-2171",
+   "enrollment": 1462,
+   "level": "high"
   },
   {
    "slug": "stevensville-ms",
@@ -5516,7 +5516,7 @@
    "level": "high"
   },
   {
-   "slug": "sw-edlp-at-woodlawn-hs",
+   "slug": "sw-edlp-at-woodl-md",
    "name": "Southwest EDLP at Woodlawn High School",
    "nces": "240012001751",
    "state": "MD",
@@ -5568,7 +5568,7 @@
    "level": "middle"
   },
   {
-   "slug": "thomas-edison-high-technology",
+   "slug": "thomas-edison-hi-md",
    "name": "Thomas Edison High School of Technology",
    "nces": "240048001045",
    "state": "MD",
@@ -5646,7 +5646,7 @@
    "level": "high"
   },
   {
-   "slug": "thurgood-marshall-ms-md",
+   "slug": "thurgood-marshal-md",
    "name": "Thurgood Marshall Middle",
    "nces": "240051001465",
    "state": "MD",
@@ -5737,7 +5737,7 @@
    "level": "middle"
   },
   {
-   "slug": "vanguard-collegiate-ms",
+   "slug": "vanguard-collegi-md",
    "name": "Vanguard Collegiate Middle",
    "nces": "240009001693",
    "state": "MD",
@@ -5750,7 +5750,7 @@
    "level": "middle"
   },
   {
-   "slug": "vivien-thomas-medical-arts-acad",
+   "slug": "vivien-thomas-me-md",
    "name": "Vivien T. Thomas Medical Arts Academy",
    "nces": "240009001385",
    "state": "MD",
@@ -5854,7 +5854,7 @@
    "level": "high"
   },
   {
-   "slug": "washington-co-job-development-ctr",
+   "slug": "washington-co-jo-md",
    "name": "Washington County Job Development Center",
    "nces": "240066001484",
    "state": "MD",
@@ -5893,7 +5893,7 @@
    "level": "high"
   },
   {
-   "slug": "western-heights-ms-md",
+   "slug": "western-heights-md",
    "name": "Western Heights Middle",
    "nces": "240066001293",
    "state": "MD",
@@ -6036,7 +6036,7 @@
    "level": "middle"
   },
   {
-   "slug": "wicomico-co-evening-hs",
+   "slug": "wicomico-co-even-md",
    "name": "Wicomico County Evening High",
    "nces": "240069001088",
    "state": "MD",
@@ -6192,7 +6192,7 @@
    "level": "middle"
   },
   {
-   "slug": "winston-churchill-hs",
+   "slug": "winston-churchil-md",
    "name": "Winston Churchill High",
    "nces": "240048000956",
    "state": "MD",
@@ -6244,7 +6244,7 @@
    "level": "middle"
   },
   {
-   "slug": "worcester-tech-hs-md",
+   "slug": "worcester-tech-h-md",
    "name": "Worcester Technical High School",
    "nces": "240072001091",
    "state": "MD",

@@ -4,7 +4,7 @@
  "count": 335,
  "schools": [
   {
-   "slug": "a-neil-deatley-career-tech-education-ctr",
+   "slug": "a-neil-deatley-c-id",
    "name": "A Neil DeAtley Career Technical Education Center",
    "nces": "160186001119",
    "state": "ID",
@@ -56,7 +56,7 @@
    "level": "high"
   },
   {
-   "slug": "ada-professional-tech-ctr",
+   "slug": "ada-professional-id",
    "name": "Ada Professional-Technical Center",
    "nces": "160210000789",
    "state": "ID",
@@ -134,7 +134,7 @@
    "level": "high"
   },
   {
-   "slug": "basin-alternative-hs",
+   "slug": "basin-alternativ-id",
    "name": "Basin Alternative High School",
    "nces": "160318000884",
    "state": "ID",
@@ -212,7 +212,7 @@
    "level": "high"
   },
   {
-   "slug": "black-canyon-jr-sr-hs",
+   "slug": "black-canyon-jr-id",
    "name": "Black Canyon Jr/Sr High School",
    "nces": "160102000095",
    "state": "ID",
@@ -238,7 +238,7 @@
    "level": "middle"
   },
   {
-   "slug": "blackfoot-heritage-sixth-grade",
+   "slug": "blackfoot-herita-id",
    "name": "Blackfoot Heritage Sixth Grade",
    "nces": "160027000030",
    "state": "ID",
@@ -264,7 +264,7 @@
    "level": "high"
   },
   {
-   "slug": "blackfoot-online-jr-sr",
+   "slug": "blackfoot-online-id",
    "name": "Blackfoot School District Online Jr/Sr School",
    "nces": "160027001184",
    "state": "ID",
@@ -277,7 +277,7 @@
    "level": "high"
   },
   {
-   "slug": "boise-online-secondary",
+   "slug": "boise-online-sec-id",
    "name": "Boise Online School - Secondary",
    "nces": "160036001135",
    "state": "ID",
@@ -511,7 +511,7 @@
    "level": "high"
   },
   {
-   "slug": "canyon-springs-hs-id",
+   "slug": "canyon-springs-h-id",
    "name": "Canyon Springs High School",
    "nces": "160051000041",
    "state": "ID",
@@ -550,7 +550,7 @@
    "level": "high"
   },
   {
-   "slug": "career-tech-education-ctr-id",
+   "slug": "career-tech-educ-id",
    "name": "Career & Technical Education Center",
    "nces": "160153000784",
    "state": "ID",
@@ -693,7 +693,7 @@
    "level": "high"
   },
   {
-   "slug": "clearwater-valley-jr-sr",
+   "slug": "clearwater-valle-id",
    "name": "Clearwater Valley Jr/Sr",
    "nces": "160013900936",
    "state": "ID",
@@ -862,7 +862,7 @@
    "level": "high"
   },
   {
-   "slug": "dehryl-dennis-prof-tech-ctr",
+   "slug": "dehryl-dennis-pr-id",
    "name": "Dehryl A Dennis Prof-Tech Center",
    "nces": "160036000817",
    "state": "ID",
@@ -1070,7 +1070,7 @@
    "level": "middle"
   },
   {
-   "slug": "empower-connections-acad",
+   "slug": "empower-connecti-id",
    "name": "Empower Connections Academy",
    "nces": "160001101120",
    "state": "ID",
@@ -1187,7 +1187,7 @@
    "level": "middle"
   },
   {
-   "slug": "five-co-detention-ctr",
+   "slug": "five-co-detentio-id",
    "name": "Five-County Detention Center",
    "nces": "160111000912",
    "state": "ID",
@@ -1330,7 +1330,7 @@
    "level": "middle"
   },
   {
-   "slug": "gooding-alternative-learning-ctr",
+   "slug": "gooding-alternat-id",
    "name": "Gooding Alternative Learning Center",
    "nces": "160126001161",
    "state": "ID",
@@ -1551,7 +1551,7 @@
    "level": "middle"
   },
   {
-   "slug": "horseshoe-bend-alternative",
+   "slug": "horseshoe-bend-a-id",
    "name": "Horseshoe Bend Alternative School",
    "nces": "160150001190",
    "state": "ID",
@@ -1564,7 +1564,7 @@
    "level": "high"
   },
   {
-   "slug": "horseshoe-bend-middle-sr-hs",
+   "slug": "horseshoe-bend-m-id",
    "name": "Horseshoe Bend Middle/Sr High",
    "nces": "160150000831",
    "state": "ID",
@@ -1590,20 +1590,7 @@
    "level": "high"
   },
   {
-   "slug": "idaho-connects-online",
-   "name": "Idaho Connects Online School",
-   "nces": "160014800993",
-   "state": "ID",
-   "city": "Nampa",
-   "district": "Idaho Virtual Education Partners Inc.",
-   "leaid": "1600148",
-   "zip": "83687",
-   "phone": "(208)287-3668",
-   "enrollment": 165,
-   "level": "high"
-  },
-  {
-   "slug": "idaho-connects-online-alternative",
+   "slug": "idaho-conn-boise-id",
    "name": "Idaho Connects Online Alternative School",
    "nces": "160014801023",
    "state": "ID",
@@ -1616,7 +1603,20 @@
    "level": "high"
   },
   {
-   "slug": "idaho-ctr-advanced-technology",
+   "slug": "idaho-connects-o-id",
+   "name": "Idaho Connects Online School",
+   "nces": "160014800993",
+   "state": "ID",
+   "city": "Nampa",
+   "district": "Idaho Virtual Education Partners Inc.",
+   "leaid": "1600148",
+   "zip": "83687",
+   "phone": "(208)287-3668",
+   "enrollment": 165,
+   "level": "high"
+  },
+  {
+   "slug": "idaho-ctr-advanc-id",
    "name": "Idaho Center of Advanced Technology",
    "nces": "160234000790",
    "state": "ID",
@@ -1642,7 +1642,7 @@
    "level": "high"
   },
   {
-   "slug": "idaho-fine-arts-acad",
+   "slug": "idaho-fine-arts-id",
    "name": "Idaho Fine Arts Academy",
    "nces": "160210001071",
    "state": "ID",
@@ -1655,7 +1655,7 @@
    "level": "high"
   },
   {
-   "slug": "idaho-tech-career-acad",
+   "slug": "idaho-tech-caree-id",
    "name": "Idaho Technical Career Academy",
    "nces": "160017101069",
    "state": "ID",
@@ -1668,20 +1668,7 @@
    "level": "high"
   },
   {
-   "slug": "idaho-youth-challenge-acad-fall",
-   "name": "Idaho Youth Challenge Academy Fall",
-   "nces": "160252001057",
-   "state": "ID",
-   "city": "Pierce",
-   "district": "Orofino Joint District",
-   "leaid": "1602520",
-   "zip": "83546",
-   "phone": "(208)476-5593",
-   "enrollment": 129,
-   "level": "high"
-  },
-  {
-   "slug": "idaho-youth-challenge-acad-spring",
+   "slug": "idaho-you-pierce-id",
    "name": "Idaho Youth Challenge Academy Spring",
    "nces": "160252001059",
    "state": "ID",
@@ -1694,7 +1681,20 @@
    "level": "high"
   },
   {
-   "slug": "independence-alternative-hs",
+   "slug": "idaho-youth-chal-id",
+   "name": "Idaho Youth Challenge Academy Fall",
+   "nces": "160252001057",
+   "state": "ID",
+   "city": "Pierce",
+   "district": "Orofino Joint District",
+   "leaid": "1602520",
+   "zip": "83546",
+   "phone": "(208)476-5593",
+   "enrollment": 129,
+   "level": "high"
+  },
+  {
+   "slug": "independence-alt-id",
    "name": "Independence Alternative High School",
    "nces": "160027000689",
    "state": "ID",
@@ -1980,7 +1980,7 @@
    "level": "middle"
   },
   {
-   "slug": "kootenai-bridge-acad",
+   "slug": "kootenai-bridge-id",
    "name": "Kootenai Bridge Academy",
    "nces": "160014900992",
    "state": "ID",
@@ -2084,7 +2084,7 @@
    "level": "middle"
   },
   {
-   "slug": "lake-pend-oreille-hs",
+   "slug": "lake-pend-oreill-id",
    "name": "Lake Pend Oreille High School",
    "nces": "160000200691",
    "state": "ID",
@@ -2474,7 +2474,7 @@
    "level": "high"
   },
   {
-   "slug": "meridian-medical-arts-ch",
+   "slug": "meridian-medical-id",
    "name": "Meridian Medical Arts Charter",
    "nces": "160210000804",
    "state": "ID",
@@ -2578,7 +2578,7 @@
    "level": "high"
   },
   {
-   "slug": "minidoka-jr-high-alternative",
+   "slug": "minidoka-jr-high-id",
    "name": "Minidoka Junior High Alternative",
    "nces": "160219001178",
    "state": "ID",
@@ -2669,7 +2669,7 @@
    "level": "middle"
   },
   {
-   "slug": "mountainview-alternative-hs",
+   "slug": "mountainview-alt-id",
    "name": "Mountainview Alternative High School",
    "nces": "160180000437",
    "state": "ID",
@@ -2877,7 +2877,7 @@
    "level": "high"
   },
   {
-   "slug": "paradise-creek-reg-hs",
+   "slug": "paradise-creek-r-id",
    "name": "Paradise Creek Regional High School",
    "nces": "160222000154",
    "state": "ID",
@@ -2916,20 +2916,7 @@
    "level": "middle"
   },
   {
-   "slug": "pathways-in-education-ada",
-   "name": "Pathways in Education - West Ada",
-   "nces": "160351801193",
-   "state": "ID",
-   "city": "Meridian",
-   "district": "Pathways in Education - West Ada",
-   "leaid": "1603518",
-   "zip": "83646",
-   "phone": "(208)332-6800",
-   "enrollment": 79,
-   "level": "high"
-  },
-  {
-   "slug": "pathways-in-education-nampa",
+   "slug": "pathways-i-nampa-id",
    "name": "Pathways in Education: Nampa",
    "nces": "160018301098",
    "state": "ID",
@@ -2939,6 +2926,19 @@
    "zip": "83686",
    "phone": "(208)505-4800",
    "enrollment": 312,
+   "level": "high"
+  },
+  {
+   "slug": "pathways-in-educ-id",
+   "name": "Pathways in Education - West Ada",
+   "nces": "160351801193",
+   "state": "ID",
+   "city": "Meridian",
+   "district": "Pathways in Education - West Ada",
+   "leaid": "1603518",
+   "zip": "83646",
+   "phone": "(208)332-6800",
+   "enrollment": 79,
    "level": "high"
   },
   {
@@ -2994,7 +2994,7 @@
    "level": "middle"
   },
   {
-   "slug": "payette-river-tech-acad",
+   "slug": "payette-river-te-id",
    "name": "Payette River Technical Academy",
    "nces": "160102001009",
    "state": "ID",
@@ -3020,7 +3020,7 @@
    "level": "high"
   },
   {
-   "slug": "portneuf-valley-tech-career-ctr",
+   "slug": "portneuf-valley-id",
    "name": "Portneuf Valley Technical and Career Center",
    "nces": "160264000788",
    "state": "ID",
@@ -3085,7 +3085,7 @@
    "level": "high"
   },
   {
-   "slug": "praxium-mastery-acad",
+   "slug": "praxium-mastery-id",
    "name": "Praxium Mastery Academy",
    "nces": "160093001171",
    "state": "ID",
@@ -3124,7 +3124,7 @@
    "level": "middle"
   },
   {
-   "slug": "priest-river-lamanna-hs",
+   "slug": "priest-river-lam-id",
    "name": "Priest River Lamanna High",
    "nces": "160000100084",
    "state": "ID",
@@ -3189,20 +3189,7 @@
    "level": "high"
   },
   {
-   "slug": "richard-mckenna-ch-online",
-   "name": "Richard Mckenna Charter School - Online",
-   "nces": "160000500862",
-   "state": "ID",
-   "city": "Mountain Home",
-   "district": "Idaho Virtual High School Inc.",
-   "leaid": "1600005",
-   "zip": "83647",
-   "phone": "(208)580-2449",
-   "enrollment": 216,
-   "level": "high"
-  },
-  {
-   "slug": "richard-mckenna-ch-online-alternative",
+   "slug": "richard-m-mounta-id",
    "name": "Richard Mckenna Charter School - Online Alternative",
    "nces": "160000501056",
    "state": "ID",
@@ -3215,7 +3202,7 @@
    "level": "high"
   },
   {
-   "slug": "richard-mckenna-ch-onsite",
+   "slug": "richard-mckenna-0s4",
    "name": "Richard Mckenna Charter School - Onsite",
    "nces": "160000501108",
    "state": "ID",
@@ -3225,6 +3212,19 @@
    "zip": "83647",
    "phone": "(208)580-2449",
    "enrollment": 113,
+   "level": "high"
+  },
+  {
+   "slug": "richard-mckenna-id",
+   "name": "Richard Mckenna Charter School - Online",
+   "nces": "160000500862",
+   "state": "ID",
+   "city": "Mountain Home",
+   "district": "Idaho Virtual High School Inc.",
+   "leaid": "1600005",
+   "zip": "83647",
+   "phone": "(208)580-2449",
+   "enrollment": 216,
    "level": "high"
   },
   {
@@ -3345,7 +3345,7 @@
    "level": "middle"
   },
   {
-   "slug": "rocky-mountain-hs-id",
+   "slug": "rocky-mountain-h-id",
    "name": "Rocky Mountain High School",
    "nces": "160210000985",
    "state": "ID",
@@ -3358,7 +3358,7 @@
    "level": "high"
   },
   {
-   "slug": "rocky-mountain-ms-id",
+   "slug": "rocky-mountain-m-id",
    "name": "Rocky Mountain Middle School",
    "nces": "160093000168",
    "state": "ID",
@@ -3410,7 +3410,7 @@
    "level": "middle"
   },
   {
-   "slug": "salmon-alternative-hs",
+   "slug": "salmon-alternati-id",
    "name": "Salmon Alternative High School",
    "nces": "160285000700",
    "state": "ID",
@@ -3436,7 +3436,7 @@
    "level": "high"
   },
   {
-   "slug": "salmon-river-jr-sr-hs",
+   "slug": "salmon-river-jr-id",
    "name": "Salmon River Jr/Sr High School",
    "nces": "160013800944",
    "state": "ID",
@@ -3475,7 +3475,7 @@
    "level": "high"
   },
   {
-   "slug": "sandpoint-juvenile-detention",
+   "slug": "sandpoint-juveni-id",
    "name": "Sandpoint Juvenile Detention",
    "nces": "160000200604",
    "state": "ID",
@@ -3527,7 +3527,7 @@
    "level": "high"
   },
   {
-   "slug": "shelley-work-based-acad",
+   "slug": "shelley-work-bas-id",
    "name": "Shelley Work Based Academy",
    "nces": "160291001159",
    "state": "ID",
@@ -3605,6 +3605,19 @@
    "level": "high"
   },
   {
+   "slug": "snake-riv-blackf-id",
+   "name": "Snake River Opportunities High School",
+   "nces": "160297001168",
+   "state": "ID",
+   "city": "Blackfoot",
+   "district": "Snake River District",
+   "leaid": "1602970",
+   "zip": "83221",
+   "phone": "(208)684-3096",
+   "enrollment": 150,
+   "level": "high"
+  },
+  {
    "slug": "snake-river-hs",
    "name": "Snake River High School",
    "nces": "160297000521",
@@ -3644,7 +3657,7 @@
    "level": "middle"
   },
   {
-   "slug": "snake-river-opportunities-alternative-hs",
+   "slug": "snake-river-oppo-id",
    "name": "Snake River Opportunities Alternative High School",
    "nces": "160297001169",
    "state": "ID",
@@ -3654,19 +3667,6 @@
    "zip": "83221",
    "phone": "(208)332-6800",
    "enrollment": 63,
-   "level": "high"
-  },
-  {
-   "slug": "snake-river-opportunities-hs",
-   "name": "Snake River Opportunities High School",
-   "nces": "160297001168",
-   "state": "ID",
-   "city": "Blackfoot",
-   "district": "Snake River District",
-   "leaid": "1602970",
-   "zip": "83221",
-   "phone": "(208)684-3096",
-   "enrollment": 150,
    "level": "high"
   },
   {
@@ -3735,7 +3735,7 @@
    "level": "middle"
   },
   {
-   "slug": "st-maries-comm-education-alternative",
+   "slug": "st-maries-comm-e-id",
    "name": "St Maries Community Education Alternative",
    "nces": "160306000491",
    "state": "ID",
@@ -3982,20 +3982,7 @@
    "level": "high"
   },
   {
-   "slug": "timberline-hs-boise-id",
-   "name": "Timberline High School",
-   "nces": "160036000643",
-   "state": "ID",
-   "city": "Boise",
-   "district": "Boise Independent District",
-   "leaid": "1600360",
-   "zip": "83706",
-   "phone": "(208)854-6230",
-   "enrollment": 1307,
-   "level": "high"
-  },
-  {
-   "slug": "timberline-hs-weippe-id",
+   "slug": "timberlin-weippe-id",
    "name": "Timberline High School",
    "nces": "160252000445",
    "state": "ID",
@@ -4005,6 +3992,19 @@
    "zip": "83544",
    "phone": "(208)435-4411",
    "enrollment": 104,
+   "level": "high"
+  },
+  {
+   "slug": "timberline-boise-id",
+   "name": "Timberline High School",
+   "nces": "160036000643",
+   "state": "ID",
+   "city": "Boise",
+   "district": "Boise Independent District",
+   "leaid": "1600360",
+   "zip": "83706",
+   "phone": "(208)854-6230",
+   "enrollment": 1307,
    "level": "high"
   },
   {
@@ -4047,7 +4047,7 @@
    "level": "high"
   },
   {
-   "slug": "valley-view-alternative-hs",
+   "slug": "valley-view-alte-id",
    "name": "Valley View Alternative High School",
    "nces": "160309000853",
    "state": "ID",

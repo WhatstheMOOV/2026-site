@@ -17,7 +17,7 @@
    "level": "middle"
   },
   {
-   "slug": "a-crawford-mosley-hs",
+   "slug": "a-crawford-mosle-fl",
    "name": "A. Crawford Mosley High School",
    "nces": "120009000067",
    "state": "FL",
@@ -43,7 +43,7 @@
    "level": "middle"
   },
   {
-   "slug": "a-philip-randolph-academies",
+   "slug": "a-philip-randolp-fl",
    "name": "A. Philip Randolph Academies",
    "nces": "120048000773",
    "state": "FL",
@@ -69,7 +69,7 @@
    "level": "high"
   },
   {
-   "slug": "abraham-lincoln-ms-fl",
+   "slug": "abraham-lincoln-fl",
    "name": "Abraham Lincoln Middle School",
    "nces": "120003000010",
    "state": "FL",
@@ -82,7 +82,7 @@
    "level": "middle"
   },
   {
-   "slug": "acad-advanced-academics",
+   "slug": "acad-advanced-ac-fl",
    "name": "Academy for Advanced Academics",
    "nces": "120039010743",
    "state": "FL",
@@ -95,7 +95,7 @@
    "level": "high"
   },
   {
-   "slug": "acad-at-lake-hills-s",
+   "slug": "acad-at-lake-hil-fl",
    "name": "The Academy at Lake Hills School- South",
    "nces": "120105010673",
    "state": "FL",
@@ -108,7 +108,7 @@
    "level": "high"
   },
   {
-   "slug": "acad-at-youth-care-lane",
+   "slug": "acad-at-youth-ca-fl",
    "name": "The Academy at Youth Care Lane",
    "nces": "120084003853",
    "state": "FL",
@@ -121,7 +121,7 @@
    "level": "high"
   },
   {
-   "slug": "acad-environmental-sci-fl",
+   "slug": "acad-environment-fl",
    "name": "Academy of Environmental Science",
    "nces": "120027004326",
    "state": "FL",
@@ -134,20 +134,7 @@
    "level": "high"
   },
   {
-   "slug": "academic-solutions-acad-a",
-   "name": "Academic Solutions Academy A",
-   "nces": "120018008534",
-   "state": "FL",
-   "city": "Coral Springs",
-   "district": "Broward",
-   "leaid": "1200180",
-   "zip": "33065",
-   "phone": "(954)572-6600",
-   "enrollment": 204,
-   "level": "high"
-  },
-  {
-   "slug": "academic-solutions-hs",
+   "slug": "academic-s-coral-fl",
    "name": "Academic Solutions High School",
    "nces": "120018008260",
    "state": "FL",
@@ -157,6 +144,19 @@
    "zip": "33065",
    "phone": "(954)572-6600",
    "enrollment": 224,
+   "level": "high"
+  },
+  {
+   "slug": "academic-solutio-fl",
+   "name": "Academic Solutions Academy A",
+   "nces": "120018008534",
+   "state": "FL",
+   "city": "Coral Springs",
+   "district": "Broward",
+   "leaid": "1200180",
+   "zip": "33065",
+   "phone": "(954)572-6600",
+   "enrollment": 204,
    "level": "high"
   },
   {
@@ -186,7 +186,7 @@
    "level": "middle"
   },
   {
-   "slug": "academir-middle-math-sci",
+   "slug": "academir-middle-fl",
    "name": "Academir Middle School of Math and Science",
    "nces": "120039010717",
    "state": "FL",
@@ -212,33 +212,20 @@
    "level": "high"
   },
   {
-   "slug": "acceleration-acad-fl",
-   "name": "Acceleration Academy",
-   "nces": "120177008545",
+   "slug": "accelerat-chicag-fl",
+   "name": "Acceleration Academies Llc Homestead",
+   "nces": "120039008738",
    "state": "FL",
-   "city": "Port St Lucie",
-   "district": "St. Lucie",
-   "leaid": "1201770",
-   "zip": "34984",
-   "phone": "(772)618-1777",
-   "enrollment": 418,
-   "level": "high"
-  },
-  {
-   "slug": "acceleration-academies-central-miami",
-   "name": "Acceleration Academies-Central Miami",
-   "nces": "120039008814",
-   "state": "FL",
-   "city": "Miami",
+   "city": "Chicago",
    "district": "Miami-Dade",
    "leaid": "1200390",
-   "zip": "33055",
-   "phone": "(786)629-1447",
-   "enrollment": 375,
+   "zip": "60607",
+   "phone": "(872)240-2025",
+   "enrollment": 170,
    "level": "high"
   },
   {
-   "slug": "acceleration-academies-llc",
+   "slug": "accelerat-homest-fl",
    "name": "Acceleration Academies Llc",
    "nces": "120039008647",
    "state": "FL",
@@ -251,16 +238,29 @@
    "level": "high"
   },
   {
-   "slug": "acceleration-academies-llc-homestead",
-   "name": "Acceleration Academies Llc Homestead",
-   "nces": "120039008738",
+   "slug": "accelerati-miami-fl",
+   "name": "Acceleration Academies-Central Miami",
+   "nces": "120039008814",
    "state": "FL",
-   "city": "Chicago",
+   "city": "Miami",
    "district": "Miami-Dade",
    "leaid": "1200390",
-   "zip": "60607",
-   "phone": "(872)240-2025",
-   "enrollment": 170,
+   "zip": "33055",
+   "phone": "(786)629-1447",
+   "enrollment": 375,
+   "level": "high"
+  },
+  {
+   "slug": "acceleration-aca-fl",
+   "name": "Acceleration Academy",
+   "nces": "120177008545",
+   "state": "FL",
+   "city": "Port St Lucie",
+   "district": "St. Lucie",
+   "leaid": "1201770",
+   "zip": "34984",
+   "phone": "(772)618-1777",
+   "enrollment": 418,
    "level": "high"
   },
   {
@@ -303,7 +303,7 @@
    "level": "high"
   },
   {
-   "slug": "adjudicated-youth-facility",
+   "slug": "adjudicated-yout-fl",
    "name": "Adjudicated Youth Facility",
    "nces": "120138003881",
    "state": "FL",
@@ -329,7 +329,7 @@
    "level": "high"
   },
   {
-   "slug": "alachua-eschool-virtual-franchise",
+   "slug": "alachua-eschool-fl",
    "name": "Alachua Eschool (Virtual Franchise)",
    "nces": "120003007945",
    "state": "FL",
@@ -342,7 +342,7 @@
    "level": "high"
   },
   {
-   "slug": "alachua-learning-acad-ms",
+   "slug": "alachua-learning-fl",
    "name": "Alachua Learning Academy Middle",
    "nces": "120003007954",
    "state": "FL",
@@ -355,7 +355,7 @@
    "level": "middle"
   },
   {
-   "slug": "alachua-reg-juvenile-detention-ctr",
+   "slug": "alachua-reg-juve-fl",
    "name": "Alachua Regional Juvenile Detention Center",
    "nces": "120003010620",
    "state": "FL",
@@ -368,7 +368,7 @@
    "level": "high"
   },
   {
-   "slug": "alden-road-excep-student-ctr",
+   "slug": "alden-road-excep-fl",
    "name": "Alden Road Excep. Student Center",
    "nces": "120048000769",
    "state": "FL",
@@ -394,7 +394,7 @@
    "level": "high"
   },
   {
-   "slug": "alexander-dreyfoos-jr-arts",
+   "slug": "alexander-dreyfo-fl",
    "name": "Alexander W Dreyfoos Junior School of the Arts",
    "nces": "120150002783",
    "state": "FL",
@@ -472,7 +472,7 @@
    "level": "high"
   },
   {
-   "slug": "alonzo-tracy-mourning-shs",
+   "slug": "alonzo-tracy-mou-fl",
    "name": "Alonzo & Tracy Mourning Senior High School",
    "nces": "120039007635",
    "state": "FL",
@@ -485,7 +485,7 @@
    "level": "high"
   },
   {
-   "slug": "alternative-high-program",
+   "slug": "alternative-high-fl",
    "name": "Alternative High School Program",
    "nces": "120195003810",
    "state": "FL",
@@ -550,7 +550,7 @@
    "level": "high"
   },
   {
-   "slug": "amikids-maritime-acad",
+   "slug": "amikids-maritime-fl",
    "name": "Amikids Maritime Academy",
    "nces": "120009008901",
    "state": "FL",
@@ -602,7 +602,7 @@
    "level": "middle"
   },
   {
-   "slug": "andrew-jackson-hs-fl",
+   "slug": "andrew-jackson-h-fl",
    "name": "Andrew Jackson High School",
    "nces": "120048000649",
    "state": "FL",
@@ -615,7 +615,7 @@
    "level": "high"
   },
   {
-   "slug": "andrew-jackson-ms-fl",
+   "slug": "andrew-jackson-m-fl",
    "name": "Andrew Jackson Middle School",
    "nces": "120015000086",
    "state": "FL",
@@ -641,7 +641,7 @@
    "level": "high"
   },
   {
-   "slug": "angeline-acad-innovation",
+   "slug": "angeline-acad-in-fl",
    "name": "Angeline Academy of Innovation",
    "nces": "120153010697",
    "state": "FL",
@@ -706,7 +706,7 @@
    "level": "high"
   },
   {
-   "slug": "archimedean-middle-conservatory",
+   "slug": "archimedean-midd-fl",
    "name": "Archimedean Middle Conservatory",
    "nces": "120039005485",
    "state": "FL",
@@ -719,7 +719,7 @@
    "level": "middle"
   },
   {
-   "slug": "archimedean-upper-conservatory",
+   "slug": "archimedean-uppe-fl",
    "name": "Archimedean Upper Conservatory",
    "nces": "120039007456",
    "state": "FL",
@@ -758,7 +758,7 @@
    "level": "high"
   },
   {
-   "slug": "arthur-polly-mays-conservatory-arts",
+   "slug": "arthur-polly-may-fl",
    "name": "Arthur and Polly Mays Conservatory of the Arts",
    "nces": "120039007972",
    "state": "FL",
@@ -823,7 +823,7 @@
    "level": "high"
   },
   {
-   "slug": "atlantic-hs-delray-beach-fl",
+   "slug": "atlantic-delray-fl",
    "name": "Atlantic High School",
    "nces": "120150001527",
    "state": "FL",
@@ -836,7 +836,7 @@
    "level": "high"
   },
   {
-   "slug": "atlantic-hs-port-orange-fl",
+   "slug": "atlantic-port-o-fl",
    "name": "Atlantic High School",
    "nces": "120192002968",
    "state": "FL",
@@ -849,7 +849,7 @@
    "level": "high"
   },
   {
-   "slug": "atlantic-tech-college",
+   "slug": "atlantic-tech-co-fl",
    "name": "Atlantic Technical College",
    "nces": "120018000270",
    "state": "FL",
@@ -927,7 +927,7 @@
    "level": "middle"
   },
   {
-   "slug": "avant-garde-acad-broward",
+   "slug": "avant-garde-acad-fl",
    "name": "Avant Garde Academy of Broward",
    "nces": "120018008361",
    "state": "FL",
@@ -1018,7 +1018,7 @@
    "level": "middle"
   },
   {
-   "slug": "baker-co-virtual-franchise",
+   "slug": "baker-co-virtual-fl",
    "name": "Baker County Virtual Franchise",
    "nces": "120006007873",
    "state": "FL",
@@ -1187,7 +1187,7 @@
    "level": "middle"
   },
   {
-   "slug": "bay-virtual-instruction-program-provided",
+   "slug": "bay-virtual-inst-fl",
    "name": "Bay Virtual Instruction Program (District Provided)",
    "nces": "120009008742",
    "state": "FL",
@@ -1226,7 +1226,7 @@
    "level": "high"
   },
   {
-   "slug": "bayside-hs-clearwater-fl",
+   "slug": "bayside-h-clearw-fl",
    "name": "Bayside High School",
    "nces": "120156004035",
    "state": "FL",
@@ -1239,7 +1239,7 @@
    "level": "high"
   },
   {
-   "slug": "bayside-hs-palm-bay-fl",
+   "slug": "bayside-h-palm-b-fl",
    "name": "Bayside High School",
    "nces": "120015003293",
    "state": "FL",
@@ -1434,7 +1434,7 @@
    "level": "middle"
   },
   {
-   "slug": "bill-duncan-opportunity-ctr",
+   "slug": "bill-duncan-oppo-fl",
    "name": "Bill Duncan Opportunity Center",
    "nces": "120159001989",
    "state": "FL",
@@ -1447,7 +1447,7 @@
    "level": "high"
   },
   {
-   "slug": "biotech-richmond-heights-9-12-hs",
+   "slug": "biotech-richmond-fl",
    "name": "Biotech@Richmond Heights 9-12 High School",
    "nces": "120039008336",
    "state": "FL",
@@ -1603,7 +1603,7 @@
    "level": "high"
   },
   {
-   "slug": "bonita-springs-middle-ctr-arts",
+   "slug": "bonita-springs-m-fl",
    "name": "Bonita Springs Middle Center for the Arts",
    "nces": "120108001160",
    "state": "FL",
@@ -1642,7 +1642,7 @@
    "level": "middle"
   },
   {
-   "slug": "booker-washington-shs",
+   "slug": "booker-washingto-fl",
    "name": "Booker T. Washington Senior High",
    "nces": "120039003562",
    "state": "FL",
@@ -1668,7 +1668,7 @@
    "level": "high"
   },
   {
-   "slug": "boynton-beach-comm-hs",
+   "slug": "boynton-beach-co-fl",
    "name": "Boynton Beach Community High",
    "nces": "120150003755",
    "state": "FL",
@@ -1785,7 +1785,7 @@
    "level": "high"
   },
   {
-   "slug": "brevard-co-jail-complex",
+   "slug": "brevard-co-jail-fl",
    "name": "Brevard County Jail Complex",
    "nces": "120015003023",
    "state": "FL",
@@ -1798,7 +1798,7 @@
    "level": "high"
   },
   {
-   "slug": "brevard-co-juvenile-detention-ctr",
+   "slug": "brevard-co-juven-fl",
    "name": "Brevard County Juvenile Detention Center",
    "nces": "120015000062",
    "state": "FL",
@@ -1811,20 +1811,7 @@
    "level": "high"
   },
   {
-   "slug": "bridge-to-success-acad-at-jacksonville",
-   "name": "The Bridge to Success Academy at W Jacksonville",
-   "nces": "120048008523",
-   "state": "FL",
-   "city": "Jacksonville",
-   "district": "Duval",
-   "leaid": "1200480",
-   "zip": "32209",
-   "phone": "(904)630-6952",
-   "enrollment": 220,
-   "level": "high"
-  },
-  {
-   "slug": "bridge-to-success-acad-ms",
+   "slug": "bridge-to-jackso-fl",
    "name": "The Bridge to Success Academy Middle School",
    "nces": "120048010750",
    "state": "FL",
@@ -1837,7 +1824,20 @@
    "level": "middle"
   },
   {
-   "slug": "bridgeprep-acad-advanced-studies-hillsborough",
+   "slug": "bridge-to-succes-fl",
+   "name": "The Bridge to Success Academy at W Jacksonville",
+   "nces": "120048008523",
+   "state": "FL",
+   "city": "Jacksonville",
+   "district": "Duval",
+   "leaid": "1200480",
+   "zip": "32209",
+   "phone": "(904)630-6952",
+   "enrollment": 220,
+   "level": "high"
+  },
+  {
+   "slug": "bridgeprep-acad-fl",
    "name": "Bridgeprep Academy of Advanced Studies of Hillsborough",
    "nces": "120087008676",
    "state": "FL",
@@ -1850,7 +1850,7 @@
    "level": "high"
   },
   {
-   "slug": "bridgeprep-acad-village-green-mhs",
+   "slug": "bridgeprep-miami-fl",
    "name": "Bridgeprep Academy of Village Green Middle High School",
    "nces": "120039010630",
    "state": "FL",
@@ -1889,7 +1889,7 @@
    "level": "high"
   },
   {
-   "slug": "brooks-debartolo-collegiate-hs",
+   "slug": "brooks-debartolo-fl",
    "name": "Brooks Debartolo Collegiate High School",
    "nces": "120087006987",
    "state": "FL",
@@ -1915,7 +1915,7 @@
    "level": "middle"
   },
   {
-   "slug": "brooksville-eng-sci-technology-t",
+   "slug": "brooksville-eng-fl",
    "name": "Brooksville Engineering Science and Technology (B.E.S.T.)",
    "nces": "120081008214",
    "state": "FL",
@@ -1928,7 +1928,7 @@
    "level": "middle"
   },
   {
-   "slug": "broward-co-acceleration-academies",
+   "slug": "broward-co-accel-fl",
    "name": "Broward County Acceleration Academies",
    "nces": "120018010845",
    "state": "FL",
@@ -1941,7 +1941,7 @@
    "level": "high"
   },
   {
-   "slug": "broward-detention-ctr",
+   "slug": "broward-detentio-fl",
    "name": "Broward Detention Center",
    "nces": "120018003320",
    "state": "FL",
@@ -1954,7 +1954,7 @@
    "level": "high"
   },
   {
-   "slug": "broward-virtual-franchise",
+   "slug": "broward-virtual-fl",
    "name": "Broward Virtual Franchise",
    "nces": "120018004058",
    "state": "FL",
@@ -2032,7 +2032,7 @@
    "level": "middle"
   },
   {
-   "slug": "building-construction-acad-at-bowers-whitley",
+   "slug": "building-constru-fl",
    "name": "Building Construction Academy at Bowers Whitley",
    "nces": "120087004155",
    "state": "FL",
@@ -2162,7 +2162,7 @@
    "level": "high"
   },
   {
-   "slug": "cape-coral-tech-college",
+   "slug": "cape-coral-tech-fl",
    "name": "Cape Coral Technical College",
    "nces": "120108001751",
    "state": "FL",
@@ -2175,7 +2175,7 @@
    "level": "high"
   },
   {
-   "slug": "career-acad-palm-beaches",
+   "slug": "career-acad-palm-fl",
    "name": "Career Academy of the Palm Beaches",
    "nces": "120150005683",
    "state": "FL",
@@ -2214,7 +2214,7 @@
    "level": "middle"
   },
   {
-   "slug": "carver-exceptional-ctr",
+   "slug": "carver-exception-fl",
    "name": "Carver Exceptional Center",
    "nces": "120087003177",
    "state": "FL",
@@ -2240,7 +2240,7 @@
    "level": "middle"
   },
   {
-   "slug": "carver-ms-delray-beach-fl",
+   "slug": "carver-ms-delray-fl",
    "name": "Carver Middle School",
    "nces": "120150002932",
    "state": "FL",
@@ -2253,7 +2253,7 @@
    "level": "middle"
   },
   {
-   "slug": "carver-ms-leesburg-fl",
+   "slug": "carver-ms-leesbu-fl",
    "name": "Carver Middle School",
    "nces": "120105001109",
    "state": "FL",
@@ -2292,7 +2292,7 @@
    "level": "middle"
   },
   {
-   "slug": "central-florida-leadership-acad-ch",
+   "slug": "central-florida-fl",
    "name": "Central Florida Leadership Academy Charter",
    "nces": "120144007869",
    "state": "FL",
@@ -2305,7 +2305,7 @@
    "level": "high"
   },
   {
-   "slug": "central-hs-brooksville-fl",
+   "slug": "central-h-brooks-fl",
    "name": "Central High School",
    "nces": "120081002604",
    "state": "FL",
@@ -2318,7 +2318,7 @@
    "level": "high"
   },
   {
-   "slug": "central-hs-panama-city-fl",
+   "slug": "central-h-panama-fl",
    "name": "Central High School",
    "nces": "120009008471",
    "state": "FL",
@@ -2357,7 +2357,7 @@
    "level": "high"
   },
   {
-   "slug": "ch-high-americas-florida-city",
+   "slug": "ch-high-americas-fl",
    "name": "Charter High School of the Americas (Florida City Campus)",
    "nces": "120039008703",
    "state": "FL",
@@ -2383,7 +2383,7 @@
    "level": "middle"
   },
   {
-   "slug": "chain-lakes-collegiate-hs",
+   "slug": "chain-lakes-coll-fl",
    "name": "Chain of Lakes Collegiate High",
    "nces": "120159005349",
    "state": "FL",
@@ -2448,7 +2448,7 @@
    "level": "high"
   },
   {
-   "slug": "championship-acad-distinction-ms",
+   "slug": "championship-aca-fl",
    "name": "Championship Academy of Distinction Middle School",
    "nces": "120018008513",
    "state": "FL",
@@ -2513,7 +2513,7 @@
    "level": "high"
   },
   {
-   "slug": "charlotte-tech-college",
+   "slug": "charlotte-tech-c-fl",
    "name": "Charlotte Technical College",
    "nces": "120024002051",
    "state": "FL",
@@ -2552,7 +2552,7 @@
    "level": "high"
   },
   {
-   "slug": "chi-chi-rodriquez-acad",
+   "slug": "chi-chi-rodrique-fl",
    "name": "Chi Chi Rodriquez Academy",
    "nces": "120156003780",
    "state": "FL",
@@ -2630,7 +2630,7 @@
    "level": "high"
   },
   {
-   "slug": "christa-mcauliffe-ms-fl",
+   "slug": "christa-mcauliff-fl",
    "name": "Christa Mcauliffe Middle School",
    "nces": "120150002523",
    "state": "FL",
@@ -2669,7 +2669,7 @@
    "level": "middle"
   },
   {
-   "slug": "city-hialeah-educational-acad",
+   "slug": "city-hialeah-edu-fl",
    "name": "City of Hialeah Educational Academy",
    "nces": "120039007454",
    "state": "FL",
@@ -2695,20 +2695,7 @@
    "level": "high"
   },
   {
-   "slug": "city-pembroke-pines-ch-hs",
-   "name": "City/Pembroke Pines Charter High School",
-   "nces": "120018004318",
-   "state": "FL",
-   "city": "Pembroke Pines",
-   "district": "Broward",
-   "leaid": "1200180",
-   "zip": "33331",
-   "phone": "(954)538-3700",
-   "enrollment": 2168,
-   "level": "high"
-  },
-  {
-   "slug": "city-pembroke-pines-ch-ms",
+   "slug": "city-pemb-pembro-fl",
    "name": "City/Pembroke Pines Charter Middle School",
    "nces": "120018003544",
    "state": "FL",
@@ -2721,7 +2708,20 @@
    "level": "middle"
   },
   {
-   "slug": "clark-advanced-learning-ctr",
+   "slug": "city-pembroke-pi-fl",
+   "name": "City/Pembroke Pines Charter High School",
+   "nces": "120018004318",
+   "state": "FL",
+   "city": "Pembroke Pines",
+   "district": "Broward",
+   "leaid": "1200180",
+   "zip": "33331",
+   "phone": "(954)538-3700",
+   "enrollment": 2168,
+   "level": "high"
+  },
+  {
+   "slug": "clark-advanced-l-fl",
    "name": "Clark Advanced Learning Center",
    "nces": "120129004044",
    "state": "FL",
@@ -2747,7 +2747,7 @@
    "level": "high"
   },
   {
-   "slug": "clearwater-fundamental-ms",
+   "slug": "clearwater-funda-fl",
    "name": "Clearwater Fundamental Middle School",
    "nces": "120156003108",
    "state": "FL",
@@ -2812,7 +2812,7 @@
    "level": "middle"
   },
   {
-   "slug": "co-administrative-annex",
+   "slug": "co-administrativ-fl",
    "name": "County Administrative Annex",
    "nces": "120051002602",
    "state": "FL",
@@ -2890,7 +2890,7 @@
    "level": "middle"
   },
   {
-   "slug": "college-acad-at-broward-college",
+   "slug": "college-acad-at-fl",
    "name": "College Academy at Broward College",
    "nces": "120018003684",
    "state": "FL",
@@ -2903,7 +2903,7 @@
    "level": "high"
   },
   {
-   "slug": "college-florida-keys-acad",
+   "slug": "college-florida-fl",
    "name": "The College of the Florida Keys Academy",
    "nces": "120132010788",
    "state": "FL",
@@ -2929,7 +2929,7 @@
    "level": "middle"
   },
   {
-   "slug": "collegiate-at-fsu-pc",
+   "slug": "collegiate-at-fs-fl",
    "name": "The Collegiate School at Fsu Pc",
    "nces": "120202010841",
    "state": "FL",
@@ -2942,7 +2942,7 @@
    "level": "high"
   },
   {
-   "slug": "collegiate-high-at-nw-florida-state-college",
+   "slug": "collegiate-high-fl",
    "name": "Collegiate High School at Northwest Florida State College",
    "nces": "120138004392",
    "state": "FL",
@@ -2955,7 +2955,7 @@
    "level": "high"
   },
   {
-   "slug": "collier-juvenile-detention-ctr",
+   "slug": "collier-juvenile-fl",
    "name": "Collier Juvenile Detention Center",
    "nces": "120033003692",
    "state": "FL",
@@ -2994,20 +2994,7 @@
    "level": "high"
   },
   {
-   "slug": "columbia-virtual-franchise",
-   "name": "Columbia Virtual Franchise",
-   "nces": "120036007788",
-   "state": "FL",
-   "city": "Lake City",
-   "district": "Columbia",
-   "leaid": "1200360",
-   "zip": "32055",
-   "phone": "(352)758-4935",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "columbia-virtual-instruction-program-provided",
+   "slug": "columbia-lake-c-fl",
    "name": "Columbia Virtual Instruction Program (District Provided)",
    "nces": "120036008022",
    "state": "FL",
@@ -3016,6 +3003,19 @@
    "leaid": "1200360",
    "zip": "32055",
    "phone": "(386)755-8053",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "columbia-virtual-fl",
+   "name": "Columbia Virtual Franchise",
+   "nces": "120036007788",
+   "state": "FL",
+   "city": "Lake City",
+   "district": "Columbia",
+   "leaid": "1200360",
+   "zip": "32055",
+   "phone": "(352)758-4935",
    "enrollment": null,
    "level": "high"
   },
@@ -3059,7 +3059,7 @@
    "level": "middle"
   },
   {
-   "slug": "contracted-residential-services",
+   "slug": "contracted-resid-fl",
    "name": "Contracted Residential Services",
    "nces": "120138008737",
    "state": "FL",
@@ -3228,7 +3228,7 @@
    "level": "middle"
   },
   {
-   "slug": "cornerstone-ch-acad-hs",
+   "slug": "cornerstone-ch-a-fl",
    "name": "Cornerstone Charter Academy High",
    "nces": "120144007822",
    "state": "FL",
@@ -3319,7 +3319,7 @@
    "level": "middle"
   },
   {
-   "slug": "crescent-city-jr-sr-hs",
+   "slug": "crescent-city-jr-fl",
    "name": "Crescent City Jr-Sr High School",
    "nces": "120162001810",
    "state": "FL",
@@ -3371,7 +3371,7 @@
    "level": "middle"
   },
   {
-   "slug": "crooms-acad-information-technology",
+   "slug": "crooms-acad-info-fl",
    "name": "Crooms Academy of Information Technology",
    "nces": "120171002533",
    "state": "FL",
@@ -3397,7 +3397,7 @@
    "level": "high"
   },
   {
-   "slug": "crystal-lake-ms-lakeland-fl",
+   "slug": "crystal-l-lakela-fl",
    "name": "Crystal Lake Middle School",
    "nces": "120159001782",
    "state": "FL",
@@ -3410,7 +3410,7 @@
    "level": "middle"
   },
   {
-   "slug": "crystal-lake-ms-pompano-beach-fl",
+   "slug": "crystal-l-pompan-fl",
    "name": "Crystal Lake Middle School",
    "nces": "120018000261",
    "state": "FL",
@@ -3449,7 +3449,7 @@
    "level": "middle"
   },
   {
-   "slug": "ctr-intl-education-cambridge-associate-sc",
+   "slug": "ctr-intl-educati-fl",
    "name": "Center for International Education A Cambridge Associate Sc",
    "nces": "120039008388",
    "state": "FL",
@@ -3501,7 +3501,7 @@
    "level": "high"
   },
   {
-   "slug": "cypress-creek-hs-orlando-fl",
+   "slug": "cypress-c-orland-fl",
    "name": "Cypress Creek High",
    "nces": "120144000865",
    "state": "FL",
@@ -3514,7 +3514,7 @@
    "level": "high"
   },
   {
-   "slug": "cypress-creek-hs-wesley-chapel-fl",
+   "slug": "cypress-c-wesley-fl",
    "name": "Cypress Creek High School",
    "nces": "120153008517",
    "state": "FL",
@@ -3579,7 +3579,7 @@
    "level": "middle"
   },
   {
-   "slug": "d-dorsey-tech-college",
+   "slug": "d-dorsey-tech-co-fl",
    "name": "D.A. Dorsey Technical College",
    "nces": "120039002141",
    "state": "FL",
@@ -3618,7 +3618,7 @@
    "level": "middle"
   },
   {
-   "slug": "daniel-jenkins-acad-technology-ms",
+   "slug": "daniel-jenkins-a-fl",
    "name": "Daniel Jenkins Academy of Technology Middle School",
    "nces": "120159004435",
    "state": "FL",
@@ -3657,7 +3657,7 @@
    "level": "high"
   },
   {
-   "slug": "dave-thomas-education-ctr-w",
+   "slug": "dave-thomas-educ-fl",
    "name": "Dave Thomas Education Center West",
    "nces": "120018003543",
    "state": "FL",
@@ -3878,7 +3878,7 @@
    "level": "middle"
   },
   {
-   "slug": "dept-corrections-educational-program",
+   "slug": "dept-corrections-fl",
    "name": "Dept. of Corrections Educational Program",
    "nces": "120192003940",
    "state": "FL",
@@ -3891,7 +3891,7 @@
    "level": "high"
   },
   {
-   "slug": "design-architecture-shs",
+   "slug": "design-architect-fl",
    "name": "Design & Architecture Senior High",
    "nces": "120039002736",
    "state": "FL",
@@ -3982,7 +3982,7 @@
    "level": "middle"
   },
   {
-   "slug": "discovery-acad-lake-alfred",
+   "slug": "discovery-acad-l-fl",
    "name": "Discovery Academy of Lake Alfred",
    "nces": "120159003112",
    "state": "FL",
@@ -4073,7 +4073,7 @@
    "level": "high"
   },
   {
-   "slug": "doctors-ch-miami-shores",
+   "slug": "doctors-ch-miami-fl",
    "name": "Doctors Charter School of Miami Shores",
    "nces": "120039003164",
    "state": "FL",
@@ -4086,7 +4086,7 @@
    "level": "high"
   },
   {
-   "slug": "don-estridge-high-tech-ms",
+   "slug": "don-estridge-hig-fl",
    "name": "Don Estridge High Tech Middle School",
    "nces": "120150004015",
    "state": "FL",
@@ -4099,7 +4099,7 @@
    "level": "middle"
   },
   {
-   "slug": "don-soffer-aventura-ch-hs",
+   "slug": "don-soffer-avent-fl",
    "name": "Don Soffer Aventura Charter High School",
    "nces": "120039008751",
    "state": "FL",
@@ -4112,7 +4112,7 @@
    "level": "high"
   },
   {
-   "slug": "don-woods-opportunity-ctr",
+   "slug": "don-woods-opport-fl",
    "name": "Don E Woods Opportunity Center",
    "nces": "120159003256",
    "state": "FL",
@@ -4125,7 +4125,7 @@
    "level": "high"
   },
   {
-   "slug": "donna-beasley-tech-acad",
+   "slug": "donna-beasley-te-fl",
    "name": "Donna J. Beasley Technical Academy",
    "nces": "120108008229",
    "state": "FL",
@@ -4164,7 +4164,7 @@
    "level": "middle"
   },
   {
-   "slug": "doral-acad-technology",
+   "slug": "doral-acad-techn-fl",
    "name": "Doral Academy of Technology",
    "nces": "120039007892",
    "state": "FL",
@@ -4190,7 +4190,7 @@
    "level": "high"
   },
   {
-   "slug": "doral-performing-arts-entertainment-acad",
+   "slug": "doral-performing-fl",
    "name": "Doral Performing Arts & Entertainment Academy",
    "nces": "120039005493",
    "state": "FL",
@@ -4203,7 +4203,7 @@
    "level": "high"
   },
   {
-   "slug": "dorothy-wallace-cope-ctr",
+   "slug": "dorothy-wallace-fl",
    "name": "Dorothy M. Wallace Cope Center",
    "nces": "120039010618",
    "state": "FL",
@@ -4216,7 +4216,7 @@
    "level": "high"
   },
   {
-   "slug": "douglas-anderson-arts",
+   "slug": "douglas-anderson-fl",
    "name": "Douglas Anderson School of the Arts",
    "nces": "120048002469",
    "state": "FL",
@@ -4229,7 +4229,7 @@
    "level": "high"
   },
   {
-   "slug": "dowdell-middle-magnet",
+   "slug": "dowdell-middle-m-fl",
    "name": "Dowdell Middle Magnet School",
    "nces": "120087000934",
    "state": "FL",
@@ -4242,7 +4242,7 @@
    "level": "middle"
   },
   {
-   "slug": "downtown-doral-ch-upper",
+   "slug": "downtown-doral-c-fl",
    "name": "Downtown Doral Charter Upper School",
    "nces": "120039008658",
    "state": "FL",
@@ -4255,7 +4255,7 @@
    "level": "high"
   },
   {
-   "slug": "dr-david-anderson-ms",
+   "slug": "dr-david-anderso-fl",
    "name": "Dr. David L. Anderson Middle School",
    "nces": "120129004989",
    "state": "FL",
@@ -4268,7 +4268,7 @@
    "level": "middle"
   },
   {
-   "slug": "dr-joaquin-garcia-hs",
+   "slug": "dr-joaquin-garci-fl",
    "name": "Dr. Joaquin Garcia High School",
    "nces": "120150010693",
    "state": "FL",
@@ -4307,7 +4307,7 @@
    "level": "high"
   },
   {
-   "slug": "dr-marvin-dunn-acad-comm-education",
+   "slug": "dr-marvin-dunn-a-fl",
    "name": "Dr. Marvin Dunn Academy for Community Education.",
    "nces": "120039002812",
    "state": "FL",
@@ -4411,7 +4411,7 @@
    "level": "middle"
   },
   {
-   "slug": "dundee-ridge-middle-acad",
+   "slug": "dundee-ridge-mid-fl",
    "name": "Dundee Ridge Middle Academy",
    "nces": "120159003656",
    "state": "FL",
@@ -4489,7 +4489,7 @@
    "level": "high"
   },
   {
-   "slug": "duval-ch-high-at-baymeadows",
+   "slug": "duval-ch-high-at-fl",
    "name": "Duval Charter High School at Baymeadows",
    "nces": "120048008016",
    "state": "FL",
@@ -4502,7 +4502,7 @@
    "level": "high"
   },
   {
-   "slug": "duval-mycroschool-integrated-academics-technologies",
+   "slug": "duval-mycroschoo-fl",
    "name": "Duval Mycroschool of Integrated Academics and Technologies",
    "nces": "120048008096",
    "state": "FL",
@@ -4515,7 +4515,7 @@
    "level": "high"
   },
   {
-   "slug": "duval-reg-juvenile-detention-ctr",
+   "slug": "duval-reg-juveni-fl",
    "name": "Duval Regional Juvenile Detention Center",
    "nces": "120048003356",
    "state": "FL",
@@ -4528,7 +4528,7 @@
    "level": "high"
   },
   {
-   "slug": "duval-virtual-acad-franchise",
+   "slug": "duval-virtual-ac-fl",
    "name": "Duval Virtual Academy Franchise",
    "nces": "120048007860",
    "state": "FL",
@@ -4541,7 +4541,7 @@
    "level": "high"
   },
   {
-   "slug": "e-lake-middle-acad-eng",
+   "slug": "e-lake-middle-ac-fl",
    "name": "East Lake Middle School Academy of Engineering",
    "nces": "120156008380",
    "state": "FL",
@@ -4554,7 +4554,7 @@
    "level": "middle"
   },
   {
-   "slug": "e-pasco-education-acad",
+   "slug": "e-pasco-educatio-fl",
    "name": "East Pasco Education Academy",
    "nces": "120153003107",
    "state": "FL",
@@ -4580,7 +4580,7 @@
    "level": "middle"
   },
   {
-   "slug": "eagles-nest-middle-ch",
+   "slug": "eagles-nest-midd-fl",
    "name": "Eagles Nest Middle Charter School",
    "nces": "120018005454",
    "state": "FL",
@@ -4762,20 +4762,7 @@
    "level": "high"
   },
   {
-   "slug": "educational-services-program-e",
-   "name": "Educational Services Program-East",
-   "nces": "120150008018",
-   "state": "FL",
-   "city": "West Palm Beach",
-   "district": "Palm Beach",
-   "leaid": "1201500",
-   "zip": "33406",
-   "phone": "(561)868-5391",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "educational-services-program-w",
+   "slug": "educationa-belle-fl",
    "name": "Educational Services Program-West",
    "nces": "120150008020",
    "state": "FL",
@@ -4785,6 +4772,19 @@
    "zip": "33430",
    "phone": "(561)868-5391",
    "enrollment": 5,
+   "level": "high"
+  },
+  {
+   "slug": "educational-serv-fl",
+   "name": "Educational Services Program-East",
+   "nces": "120150008018",
+   "state": "FL",
+   "city": "West Palm Beach",
+   "district": "Palm Beach",
+   "leaid": "1201500",
+   "zip": "33406",
+   "phone": "(561)868-5391",
+   "enrollment": null,
    "level": "high"
   },
   {
@@ -4840,7 +4840,7 @@
    "level": "middle"
   },
   {
-   "slug": "electa-lee-magnet-ms",
+   "slug": "electa-lee-magne-fl",
    "name": "Electa Lee Magnet Middle School",
    "nces": "120123004376",
    "state": "FL",
@@ -4892,7 +4892,7 @@
    "level": "middle"
   },
   {
-   "slug": "emerald-coast-tech-college",
+   "slug": "emerald-coast-te-fl",
    "name": "Emerald Coast Technical College",
    "nces": "120198002644",
    "state": "FL",
@@ -4957,7 +4957,7 @@
    "level": "middle"
   },
   {
-   "slug": "escambia-co-acceleration-acad",
+   "slug": "escambia-co-acce-fl",
    "name": "Escambia County Acceleration Academy",
    "nces": "120051009008",
    "state": "FL",
@@ -4983,7 +4983,7 @@
    "level": "high"
   },
   {
-   "slug": "escambia-sch-dist-jail-prog",
+   "slug": "escambia-sch-dis-fl",
    "name": "Escambia Sch. Dist. Jail Prog.",
    "nces": "120051003704",
    "state": "FL",
@@ -5009,7 +5009,7 @@
    "level": "high"
   },
   {
-   "slug": "ese-other-teaching-services",
+   "slug": "ese-other-teachi-fl",
    "name": "Ese Other Teaching Services",
    "nces": "120150002878",
    "state": "FL",
@@ -5087,6 +5087,32 @@
    "level": "middle"
   },
   {
+   "slug": "everglade-homest-fl",
+   "name": "Everglades Preparatory Academy",
+   "nces": "120039008161",
+   "state": "FL",
+   "city": "Homestead",
+   "district": "Miami-Dade",
+   "leaid": "1200390",
+   "zip": "33033",
+   "phone": "(786)601-1969",
+   "enrollment": 374,
+   "level": "middle"
+  },
+  {
+   "slug": "everglade-pahoke-fl",
+   "name": "Everglades Preparatory Academy",
+   "nces": "120150003909",
+   "state": "FL",
+   "city": "Pahokee",
+   "district": "Palm Beach",
+   "leaid": "1201500",
+   "zip": "33476",
+   "phone": "(561)924-3002",
+   "enrollment": 116,
+   "level": "high"
+  },
+  {
    "slug": "everglades-hs",
    "name": "Everglades High School",
    "nces": "120018004052",
@@ -5100,20 +5126,7 @@
    "level": "high"
   },
   {
-   "slug": "everglades-prep-acad-homestead-fl",
-   "name": "Everglades Preparatory Academy",
-   "nces": "120039008161",
-   "state": "FL",
-   "city": "Homestead",
-   "district": "Miami-Dade",
-   "leaid": "1200390",
-   "zip": "33033",
-   "phone": "(786)601-1969",
-   "enrollment": 374,
-   "level": "middle"
-  },
-  {
-   "slug": "everglades-prep-acad-hs",
+   "slug": "everglades-prep-fl",
    "name": "Everglades Preparatory Academy High School",
    "nces": "120039008138",
    "state": "FL",
@@ -5126,20 +5139,7 @@
    "level": "high"
   },
   {
-   "slug": "everglades-prep-acad-pahokee-fl",
-   "name": "Everglades Preparatory Academy",
-   "nces": "120150003909",
-   "state": "FL",
-   "city": "Pahokee",
-   "district": "Palm Beach",
-   "leaid": "1201500",
-   "zip": "33476",
-   "phone": "(561)924-3002",
-   "enrollment": 116,
-   "level": "high"
-  },
-  {
-   "slug": "excelsior-prep-ch-ms",
+   "slug": "excelsior-prep-c-fl",
    "name": "Excelsior Prep Charter Middle School",
    "nces": "120087010769",
    "state": "FL",
@@ -5191,7 +5191,7 @@
    "level": "middle"
   },
   {
-   "slug": "falkenburg-road-jail",
+   "slug": "falkenburg-road-fl",
    "name": "Falkenburg Road Jail",
    "nces": "120087003716",
    "state": "FL",
@@ -5256,7 +5256,7 @@
    "level": "middle"
   },
   {
-   "slug": "ferrell-middle-magnet",
+   "slug": "ferrell-middle-m-fl",
    "name": "Ferrell Middle Magnet School",
    "nces": "120087007782",
    "state": "FL",
@@ -5295,7 +5295,7 @@
    "level": "high"
   },
   {
-   "slug": "first-coast-tech-college",
+   "slug": "first-coast-tech-fl",
    "name": "First Coast Technical College",
    "nces": "120174001919",
    "state": "FL",
@@ -5334,7 +5334,7 @@
    "level": "high"
   },
   {
-   "slug": "flagler-palm-coast-hs",
+   "slug": "flagler-palm-coa-fl",
    "name": "Flagler-Palm Coast High School",
    "nces": "120054000842",
    "state": "FL",
@@ -5347,7 +5347,7 @@
    "level": "high"
   },
   {
-   "slug": "flagler-virtual-instruction-program",
+   "slug": "flagler-virtual-fl",
    "name": "Flagler Virtual Instruction Program",
    "nces": "120054007682",
    "state": "FL",
@@ -5373,7 +5373,7 @@
    "level": "high"
   },
   {
-   "slug": "florida-futures-acad",
+   "slug": "florida-futures-fl",
    "name": "Florida Futures Academy",
    "nces": "120150008496",
    "state": "FL",
@@ -5386,7 +5386,7 @@
    "level": "high"
   },
   {
-   "slug": "florida-southwestern-collegiate-hs-ft-myers-fl",
+   "slug": "florida-s-ft-mye-fl",
    "name": "Florida Southwestern Collegiate High School",
    "nces": "120108007882",
    "state": "FL",
@@ -5399,7 +5399,7 @@
    "level": "high"
   },
   {
-   "slug": "florida-southwestern-collegiate-hs-punta-gorda-fl",
+   "slug": "florida-so-punta-fl",
    "name": "Florida Southwestern Collegiate High School",
    "nces": "120024007659",
    "state": "FL",
@@ -5412,7 +5412,7 @@
    "level": "high"
   },
   {
-   "slug": "florida-virtual-course-offerings",
+   "slug": "florida-virtual-fl",
    "name": "Florida Virtual Course Offerings",
    "nces": "120033008842",
    "state": "FL",
@@ -5451,7 +5451,7 @@
    "level": "middle"
   },
   {
-   "slug": "florida-youth-challenge-acad",
+   "slug": "florida-youth-ch-fl",
    "name": "Florida Youth Challenge Academy",
    "nces": "120030003690",
    "state": "FL",
@@ -5633,7 +5633,7 @@
    "level": "middle"
   },
   {
-   "slug": "frank-peterson-academies",
+   "slug": "frank-peterson-a-fl",
    "name": "Frank H. Peterson Academies",
    "nces": "120048000772",
    "state": "FL",
@@ -5646,7 +5646,7 @@
    "level": "high"
   },
   {
-   "slug": "frank-springstead-hs",
+   "slug": "frank-springstea-fl",
    "name": "Frank W. Springstead High School",
    "nces": "120081000896",
    "state": "FL",
@@ -5659,7 +5659,7 @@
    "level": "high"
   },
   {
-   "slug": "franklin-acad-pembroke-pines-hs",
+   "slug": "franklin-acad-pe-fl",
    "name": "Franklin Academy Pembroke Pines High School",
    "nces": "120018008456",
    "state": "FL",
@@ -5672,7 +5672,7 @@
    "level": "high"
   },
   {
-   "slug": "franklin-co-learning-ctr",
+   "slug": "franklin-co-lear-fl",
    "name": "Franklin County Learning Center",
    "nces": "120057000846",
    "state": "FL",
@@ -5685,7 +5685,7 @@
    "level": "high"
   },
   {
-   "slug": "franklin-middle-magnet",
+   "slug": "franklin-middle-fl",
    "name": "Franklin Middle Magnet School",
    "nces": "120087007794",
    "state": "FL",
@@ -5776,7 +5776,7 @@
    "level": "high"
   },
   {
-   "slug": "frostproof-middle-shs",
+   "slug": "frostproof-middl-fl",
    "name": "Frostproof Middle/Senior High",
    "nces": "120159001796",
    "state": "FL",
@@ -5828,7 +5828,7 @@
    "level": "high"
   },
   {
-   "slug": "ft-myers-tech-college",
+   "slug": "ft-myers-tech-co-fl",
    "name": "Fort Myers Technical College",
    "nces": "120108002201",
    "state": "FL",
@@ -5841,7 +5841,7 @@
    "level": "high"
   },
   {
-   "slug": "ft-pierce-central-hs",
+   "slug": "ft-pierce-centra-fl",
    "name": "Fort Pierce Central High School",
    "nces": "120177001933",
    "state": "FL",
@@ -5854,7 +5854,7 @@
    "level": "high"
   },
   {
-   "slug": "ft-pierce-westwood-acad-prep-magnet",
+   "slug": "ft-pierce-westwo-fl",
    "name": "Fort Pierce Westwood Academy the W.E.S.T. Prep Magnet",
    "nces": "120177002104",
    "state": "FL",
@@ -5880,7 +5880,7 @@
    "level": "high"
   },
   {
-   "slug": "g-holmes-braddock-shs",
+   "slug": "g-holmes-braddoc-fl",
    "name": "G. Holmes Braddock Senior High",
    "nces": "120039002735",
    "state": "FL",
@@ -5919,7 +5919,7 @@
    "level": "high"
   },
   {
-   "slug": "gadsden-tech-college",
+   "slug": "gadsden-tech-col-fl",
    "name": "Gadsden Technical College",
    "nces": "120060002166",
    "state": "FL",
@@ -5932,7 +5932,7 @@
    "level": "high"
   },
   {
-   "slug": "gaines-alternative-at-hamblen",
+   "slug": "gaines-alternati-fl",
    "name": "Gaines Alternative at Hamblen",
    "nces": "120174003017",
    "state": "FL",
@@ -5997,7 +5997,7 @@
    "level": "middle"
   },
   {
-   "slug": "gateway-comm-services",
+   "slug": "gateway-comm-ser-fl",
    "name": "Gateway Community Services",
    "nces": "120048003167",
    "state": "FL",
@@ -6010,7 +6010,7 @@
    "level": "high"
   },
   {
-   "slug": "gateway-hs-fort-myers-fl",
+   "slug": "gateway-h-fort-m-fl",
    "name": "Gateway High School",
    "nces": "120108008840",
    "state": "FL",
@@ -6023,7 +6023,7 @@
    "level": "high"
   },
   {
-   "slug": "gateway-hs-kissimmee-fl",
+   "slug": "gateway-h-kissim-fl",
    "name": "Gateway High School",
    "nces": "120147002476",
    "state": "FL",
@@ -6036,7 +6036,7 @@
    "level": "high"
   },
   {
-   "slug": "gause-acad-leadership",
+   "slug": "gause-acad-leade-fl",
    "name": "Gause Academy of Leadership",
    "nces": "120159001781",
    "state": "FL",
@@ -6049,7 +6049,7 @@
    "level": "high"
   },
   {
-   "slug": "george-baker-aviation-tech-college",
+   "slug": "george-baker-avi-fl",
    "name": "George T. Baker Aviation Technical College",
    "nces": "120039007221",
    "state": "FL",
@@ -6075,7 +6075,7 @@
    "level": "high"
   },
   {
-   "slug": "george-stone-tech-college",
+   "slug": "george-stone-tec-fl",
    "name": "George Stone Technical College",
    "nces": "120051000836",
    "state": "FL",
@@ -6088,7 +6088,7 @@
    "level": "high"
   },
   {
-   "slug": "george-washington-carver-ms-fl",
+   "slug": "george-washingto-fl",
    "name": "George Washington Carver Middle School",
    "nces": "120039000546",
    "state": "FL",
@@ -6101,7 +6101,7 @@
    "level": "middle"
   },
   {
-   "slug": "georgia-jones-ayers-ms",
+   "slug": "georgia-jones-ay-fl",
    "name": "Georgia Jones Ayers Middle School",
    "nces": "120039000541",
    "state": "FL",
@@ -6140,7 +6140,7 @@
    "level": "middle"
   },
   {
-   "slug": "gilchrist-virtual-franchise",
+   "slug": "gilchrist-virtua-fl",
    "name": "Gilchrist Virtual Franchise",
    "nces": "120063007927",
    "state": "FL",
@@ -6179,7 +6179,7 @@
    "level": "high"
   },
   {
-   "slug": "glades-construction-acad-at-tech",
+   "slug": "glades-construct-fl",
    "name": "Glades Construction Academy at West Tech",
    "nces": "120150008378",
    "state": "FL",
@@ -6205,7 +6205,7 @@
    "level": "middle"
   },
   {
-   "slug": "glades-ms-miramar-fl",
+   "slug": "glades-ms-mirama-fl",
    "name": "Glades Middle School",
    "nces": "120018004038",
    "state": "FL",
@@ -6218,7 +6218,7 @@
    "level": "middle"
   },
   {
-   "slug": "glades-virtual-franchise",
+   "slug": "glades-virtual-f-fl",
    "name": "Glades Virtual Franchise",
    "nces": "120066007834",
    "state": "FL",
@@ -6244,7 +6244,7 @@
    "level": "middle"
   },
   {
-   "slug": "global-leadership-acad-hs",
+   "slug": "global-leadershi-fl",
    "name": "Global Leadership Academy High School",
    "nces": "120048008773",
    "state": "FL",
@@ -6296,7 +6296,7 @@
    "level": "middle"
   },
   {
-   "slug": "graduation-alliance13",
+   "slug": "graduation-allia-fl",
    "name": "Graduation Alliance13",
    "nces": "120039007986",
    "state": "FL",
@@ -6309,7 +6309,7 @@
    "level": "high"
   },
   {
-   "slug": "graduation-assistance-program",
+   "slug": "graduation-assis-fl",
    "name": "Graduation Assistance Program",
    "nces": "120090007853",
    "state": "FL",
@@ -6322,7 +6322,7 @@
    "level": "high"
   },
   {
-   "slug": "grand-park-career-ctr",
+   "slug": "grand-park-caree-fl",
    "name": "Grand Park Career Center",
    "nces": "120048000635",
    "state": "FL",
@@ -6374,7 +6374,7 @@
    "level": "middle"
   },
   {
-   "slug": "green-cove-springs-jhs",
+   "slug": "green-cove-sprin-fl",
    "name": "Green Cove Springs Junior High School",
    "nces": "120030000317",
    "state": "FL",
@@ -6465,7 +6465,7 @@
    "level": "middle"
   },
   {
-   "slug": "gulf-coast-acad-sci-technology",
+   "slug": "gulf-coast-acad-fl",
    "name": "Gulf Coast Academy of Science and Technology",
    "nces": "120081004084",
    "state": "FL",
@@ -6504,7 +6504,7 @@
    "level": "high"
   },
   {
-   "slug": "gulf-ms-cape-coral-fl",
+   "slug": "gulf-ms-cape-c-fl",
    "name": "Gulf Middle School",
    "nces": "120108002333",
    "state": "FL",
@@ -6517,7 +6517,7 @@
    "level": "middle"
   },
   {
-   "slug": "gulf-ms-new-port-richey-fl",
+   "slug": "gulf-ms-new-po-fl",
    "name": "Gulf Middle School",
    "nces": "120153001574",
    "state": "FL",
@@ -6530,7 +6530,7 @@
    "level": "middle"
   },
   {
-   "slug": "gulf-virtual-franchise",
+   "slug": "gulf-virtual-fra-fl",
    "name": "Gulf Virtual Franchise",
    "nces": "120069007970",
    "state": "FL",
@@ -6608,7 +6608,7 @@
    "level": "high"
   },
   {
-   "slug": "hamilton-virtual-franchise",
+   "slug": "hamilton-virtual-fl",
    "name": "Hamilton Virtual Franchise",
    "nces": "120072007905",
    "state": "FL",
@@ -6764,7 +6764,7 @@
    "level": "middle"
   },
   {
-   "slug": "herbert-hoover-ms-fl",
+   "slug": "herbert-hoover-m-fl",
    "name": "Herbert C. Hoover Middle School",
    "nces": "120015000138",
    "state": "FL",
@@ -6881,7 +6881,7 @@
    "level": "high"
   },
   {
-   "slug": "hialeah-miami-lakes-shs",
+   "slug": "hialeah-miami-la-fl",
    "name": "Hialeah-Miami Lakes Senior High",
    "nces": "120039000592",
    "state": "FL",
@@ -6946,7 +6946,7 @@
    "level": "middle"
   },
   {
-   "slug": "highlands-co-jail-program",
+   "slug": "highlands-co-jai-fl",
    "name": "Highlands County Schools Jail Program",
    "nces": "120084007885",
    "state": "FL",
@@ -6972,7 +6972,7 @@
    "level": "middle"
   },
   {
-   "slug": "highlands-virtual-franchise-sebring-fl-7753",
+   "slug": "highlands-virtu-1e1",
    "name": "Highlands Virtual Franchise",
    "nces": "120084007753",
    "state": "FL",
@@ -6985,7 +6985,7 @@
    "level": "high"
   },
   {
-   "slug": "highlands-virtual-franchise-sebring-fl-7859",
+   "slug": "highlands-virtu-1gz",
    "name": "Highlands Virtual Franchise",
    "nces": "120084007859",
    "state": "FL",
@@ -7050,7 +7050,7 @@
    "level": "high"
   },
   {
-   "slug": "hillsborough-ese-contracted-residential-placement",
+   "slug": "hillsborough-ese-fl",
    "name": "Hillsborough Ese Contracted Residential Placement",
    "nces": "120087007836",
    "state": "FL",
@@ -7115,7 +7115,7 @@
    "level": "middle"
   },
   {
-   "slug": "hollywood-acad-arts-sci-ms",
+   "slug": "hollywood-acad-a-fl",
    "name": "Hollywood Academy of Arts and Science Middle School",
    "nces": "120018005456",
    "state": "FL",
@@ -7193,7 +7193,7 @@
    "level": "middle"
   },
   {
-   "slug": "horizon-acad-at-marion-oaks",
+   "slug": "horizon-acad-at-fl",
    "name": "Horizon Academy at Marion Oaks",
    "nces": "120126007398",
    "state": "FL",
@@ -7414,7 +7414,7 @@
    "level": "middle"
   },
   {
-   "slug": "immokalee-tech-college",
+   "slug": "immokalee-tech-c-fl",
    "name": "Immokalee Technical College",
    "nces": "120033007304",
    "state": "FL",
@@ -7427,7 +7427,7 @@
    "level": "high"
   },
   {
-   "slug": "immokalee-teen-parenting-prog",
+   "slug": "immokalee-teen-p-fl",
    "name": "Immokalee Teen Parenting Prog",
    "nces": "120033002804",
    "state": "FL",
@@ -7479,7 +7479,7 @@
    "level": "high"
   },
   {
-   "slug": "indian-trails-ms-palm-coast-fl",
+   "slug": "indian-tr-palm-c-fl",
    "name": "Indian Trails Middle School",
    "nces": "120054003064",
    "state": "FL",
@@ -7492,7 +7492,7 @@
    "level": "middle"
   },
   {
-   "slug": "indian-trails-ms-winter-springs-fl",
+   "slug": "indian-tr-winter-fl",
    "name": "Indian Trails Middle School",
    "nces": "120171001179",
    "state": "FL",
@@ -7570,7 +7570,7 @@
    "level": "middle"
   },
   {
-   "slug": "innovations-middle-ch",
+   "slug": "innovations-midd-fl",
    "name": "Innovations Middle Charter",
    "nces": "120144007785",
    "state": "FL",
@@ -7583,7 +7583,7 @@
    "level": "middle"
   },
   {
-   "slug": "interlachen-jr-sr-hs",
+   "slug": "interlachen-jr-s-fl",
    "name": "Interlachen Jr-Sr High School",
    "nces": "120162001802",
    "state": "FL",
@@ -7609,20 +7609,7 @@
    "level": "high"
   },
   {
-   "slug": "intl-studies-acad-hs",
-   "name": "International Studies Academy High School",
-   "nces": "120018008962",
-   "state": "FL",
-   "city": "Miami",
-   "district": "Broward",
-   "leaid": "1200180",
-   "zip": "33143",
-   "phone": "(754)321-0000",
-   "enrollment": 234,
-   "level": "high"
-  },
-  {
-   "slug": "intl-studies-acad-ms",
+   "slug": "intl-studi-miami-fl",
    "name": "International Studies Academy Middle School",
    "nces": "120018008963",
    "state": "FL",
@@ -7633,6 +7620,19 @@
    "phone": "(754)321-0000",
    "enrollment": 288,
    "level": "middle"
+  },
+  {
+   "slug": "intl-studies-aca-fl",
+   "name": "International Studies Academy High School",
+   "nces": "120018008962",
+   "state": "FL",
+   "city": "Miami",
+   "district": "Broward",
+   "leaid": "1200180",
+   "zip": "33143",
+   "phone": "(754)321-0000",
+   "enrollment": 234,
+   "level": "high"
   },
   {
    "slug": "intl-studies-ch-hs",
@@ -7661,7 +7661,7 @@
    "level": "middle"
   },
   {
-   "slug": "intl-studies-prep-acad",
+   "slug": "intl-studies-pre-fl",
    "name": "International Studies Preparatory Academy",
    "nces": "120039007811",
    "state": "FL",
@@ -7674,7 +7674,7 @@
    "level": "high"
   },
   {
-   "slug": "intl-studies-virtual-acad",
+   "slug": "intl-studies-vir-fl",
    "name": "International Studies Virtual Academy",
    "nces": "120039008379",
    "state": "FL",
@@ -7752,7 +7752,7 @@
    "level": "high"
   },
   {
-   "slug": "itech-thomas-edison-educational-ctr",
+   "slug": "itech-thomas-edi-fl",
    "name": "Itech@Thomas A Edison Educational Center",
    "nces": "120039008412",
    "state": "FL",
@@ -7765,7 +7765,7 @@
    "level": "high"
   },
   {
-   "slug": "j-bermudez-doral-shs",
+   "slug": "j-bermudez-doral-fl",
    "name": "J.C. Bermudez Doral Senior High",
    "nces": "120039008921",
    "state": "FL",
@@ -7830,7 +7830,7 @@
    "level": "high"
   },
   {
-   "slug": "jackson-co-jail-instruction",
+   "slug": "jackson-co-jail-fl",
    "name": "Jackson County Jail Instruction",
    "nces": "120096010862",
    "state": "FL",
@@ -7843,7 +7843,7 @@
    "level": "high"
   },
   {
-   "slug": "jackson-co-teen-parenting-program",
+   "slug": "jackson-co-teen-fl",
    "name": "Jackson County Teen Parenting Program",
    "nces": "120096010865",
    "state": "FL",
@@ -7882,7 +7882,7 @@
    "level": "middle"
   },
   {
-   "slug": "james-madison-prep-hs",
+   "slug": "james-madison-pr-fl",
    "name": "James Madison Preparatory High School",
    "nces": "120120008247",
    "state": "FL",
@@ -7947,7 +7947,7 @@
    "level": "middle"
   },
   {
-   "slug": "james-weldon-johnson-college-prep-ms",
+   "slug": "james-weldon-joh-fl",
    "name": "James Weldon Johnson College Preparatory Middle School",
    "nces": "120048000705",
    "state": "FL",
@@ -8025,7 +8025,7 @@
    "level": "high"
   },
   {
-   "slug": "jefferson-virtual-instruction-program",
+   "slug": "jefferson-virtua-fl",
    "name": "Jefferson Virtual Instruction Program",
    "nces": "120099010672",
    "state": "FL",
@@ -8077,7 +8077,7 @@
    "level": "middle"
   },
   {
-   "slug": "jewett-middle-acad-magnet",
+   "slug": "jewett-middle-ac-fl",
    "name": "Jewett Middle Academy Magnet",
    "nces": "120159001739",
    "state": "FL",
@@ -8142,20 +8142,7 @@
    "level": "middle"
   },
   {
-   "slug": "john-kennedy-ms-north-miami-beach-fl",
-   "name": "John F. Kennedy Middle School",
-   "nces": "120039000558",
-   "state": "FL",
-   "city": "North Miami Beach",
-   "district": "Miami-Dade",
-   "leaid": "1200390",
-   "zip": "33162",
-   "phone": "(305)947-1451",
-   "enrollment": 1052,
-   "level": "middle"
-  },
-  {
-   "slug": "john-kennedy-ms-riviera-beach-fl",
+   "slug": "john-kenn-rivier-fl",
    "name": "John F. Kennedy Middle School",
    "nces": "120150001486",
    "state": "FL",
@@ -8168,7 +8155,7 @@
    "level": "middle"
   },
   {
-   "slug": "john-kennedy-ms-rockledge-fl",
+   "slug": "john-kenn-rockle-fl",
    "name": "John F. Kennedy Middle School",
    "nces": "120015000098",
    "state": "FL",
@@ -8178,6 +8165,19 @@
    "zip": "32955",
    "phone": "(321)633-3500",
    "enrollment": 447,
+   "level": "middle"
+  },
+  {
+   "slug": "john-kenne-north-fl",
+   "name": "John F. Kennedy Middle School",
+   "nces": "120039000558",
+   "state": "FL",
+   "city": "North Miami Beach",
+   "district": "Miami-Dade",
+   "leaid": "1200390",
+   "zip": "33162",
+   "phone": "(305)947-1451",
+   "enrollment": 1052,
    "level": "middle"
   },
   {
@@ -8194,7 +8194,7 @@
    "level": "high"
   },
   {
-   "slug": "john-polk-alternative",
+   "slug": "john-polk-altern-fl",
    "name": "John Polk Alternative School",
    "nces": "120171003668",
    "state": "FL",
@@ -8246,7 +8246,7 @@
    "level": "middle"
   },
   {
-   "slug": "jose-marti-mast-6-12-acad",
+   "slug": "jose-marti-mast-fl",
    "name": "Jose Marti Mast 6-12 Academy",
    "nces": "120039007981",
    "state": "FL",
@@ -8311,7 +8311,7 @@
    "level": "high"
   },
   {
-   "slug": "julia-landon-college-prep-leadership-development-s",
+   "slug": "julia-landon-col-fl",
    "name": "Julia Landon College Preparatory & Leadership Development S",
    "nces": "120048000647",
    "state": "FL",
@@ -8350,7 +8350,7 @@
    "level": "middle"
   },
   {
-   "slug": "just-arts-management-ch-ms",
+   "slug": "just-arts-manage-fl",
    "name": "Just Arts and Management Charter Middle School",
    "nces": "120039008165",
    "state": "FL",
@@ -8376,7 +8376,7 @@
    "level": "middle"
   },
   {
-   "slug": "juvenile-detention-ctr-fl",
+   "slug": "juvenile-detenti-fl",
    "name": "Juvenile Detention Center",
    "nces": "120153003779",
    "state": "FL",
@@ -8389,7 +8389,7 @@
    "level": "high"
   },
   {
-   "slug": "juvenile-justice-ctr-alt-ed",
+   "slug": "juvenile-justice-fl",
    "name": "Juvenile Justice Center Alt Ed",
    "nces": "120039002555",
    "state": "FL",
@@ -8402,7 +8402,7 @@
    "level": "high"
   },
   {
-   "slug": "juvenile-offenders-program",
+   "slug": "juvenile-offende-fl",
    "name": "Juvenile Offenders Program",
    "nces": "120144004006",
    "state": "FL",
@@ -8519,7 +8519,7 @@
    "level": "high"
   },
   {
-   "slug": "keystone-heights-jr-shs",
+   "slug": "keystone-heights-fl",
    "name": "Keystone Heights Junior/Senior High",
    "nces": "120030000328",
    "state": "FL",
@@ -8558,7 +8558,7 @@
    "level": "middle"
   },
   {
-   "slug": "kirkland-ranch-acad-innovation",
+   "slug": "kirkland-ranch-a-fl",
    "name": "Kirkland Ranch Academy of Innovation",
    "nces": "120153009035",
    "state": "FL",
@@ -8649,7 +8649,7 @@
    "level": "high"
   },
   {
-   "slug": "lafayette-virtual-franchise",
+   "slug": "lafayette-virtua-fl",
    "name": "Lafayette Virtual Franchise",
    "nces": "120102007808",
    "state": "FL",
@@ -8662,7 +8662,7 @@
    "level": "high"
   },
   {
-   "slug": "lake-alfred-polytech-acad",
+   "slug": "lake-alfred-poly-fl",
    "name": "Lake Alfred Polytech Academy",
    "nces": "120159007029",
    "state": "FL",
@@ -8740,7 +8740,7 @@
    "level": "middle"
   },
   {
-   "slug": "lake-co-acer-program",
+   "slug": "lake-co-acer-pro-fl",
    "name": "Lake County Acer Program",
    "nces": "120105003414",
    "state": "FL",
@@ -8792,7 +8792,7 @@
    "level": "high"
   },
   {
-   "slug": "lake-marion-creek-ms",
+   "slug": "lake-marion-cree-fl",
    "name": "Lake Marion Creek Middle School",
    "nces": "120159005346",
    "state": "FL",
@@ -8896,20 +8896,7 @@
    "level": "high"
   },
   {
-   "slug": "lake-shore-ms-belle-glade-fl",
-   "name": "Lake Shore Middle School",
-   "nces": "120150001543",
-   "state": "FL",
-   "city": "Belle Glade",
-   "district": "Palm Beach",
-   "leaid": "1201500",
-   "zip": "33430",
-   "phone": "(561)829-1100",
-   "enrollment": 651,
-   "level": "middle"
-  },
-  {
-   "slug": "lake-shore-ms-jacksonville-fl",
+   "slug": "lake-shor-jackso-fl",
    "name": "Lake Shore Middle School",
    "nces": "120048000665",
    "state": "FL",
@@ -8919,6 +8906,19 @@
    "zip": "32210",
    "phone": "(904)381-7440",
    "enrollment": 748,
+   "level": "middle"
+  },
+  {
+   "slug": "lake-shore-belle-fl",
+   "name": "Lake Shore Middle School",
+   "nces": "120150001543",
+   "state": "FL",
+   "city": "Belle Glade",
+   "district": "Palm Beach",
+   "leaid": "1201500",
+   "zip": "33430",
+   "phone": "(561)829-1100",
+   "enrollment": 651,
    "level": "middle"
   },
   {
@@ -9013,7 +9013,7 @@
    "level": "high"
   },
   {
-   "slug": "lakeland-highlands-ms",
+   "slug": "lakeland-highlan-fl",
    "name": "Lakeland Highlands Middle School",
    "nces": "120159001793",
    "state": "FL",
@@ -9091,7 +9091,7 @@
    "level": "high"
   },
   {
-   "slug": "lamar-louise-curry-ms",
+   "slug": "lamar-louise-cur-fl",
    "name": "Lamar Louise Curry Middle School",
    "nces": "120039004076",
    "state": "FL",
@@ -9208,7 +9208,7 @@
    "level": "middle"
   },
   {
-   "slug": "law-enforcement-officers-mem-hs",
+   "slug": "law-enforcement-fl",
    "name": "Law Enforcement Officers Memorial High School",
    "nces": "120039007496",
    "state": "FL",
@@ -9234,7 +9234,7 @@
    "level": "high"
   },
   {
-   "slug": "lawton-chiles-middle-acad",
+   "slug": "lawton-chiles-mi-fl",
    "name": "Lawton Chiles Middle Academy",
    "nces": "120159003015",
    "state": "FL",
@@ -9260,7 +9260,7 @@
    "level": "middle"
   },
   {
-   "slug": "lealman-innovation-acad",
+   "slug": "lealman-innovati-fl",
    "name": "Lealman Innovation Academy",
    "nces": "120156001637",
    "state": "FL",
@@ -9273,7 +9273,7 @@
    "level": "high"
   },
   {
-   "slug": "learning-acad-santa-rosa",
+   "slug": "learning-acad-sa-fl",
    "name": "Learning Academy of Santa Rosa",
    "nces": "120165003505",
    "state": "FL",
@@ -9325,7 +9325,7 @@
    "level": "middle"
   },
   {
-   "slug": "lee-co-acceleration-academies",
+   "slug": "lee-co-accelerat-fl",
    "name": "Lee County Acceleration Academies",
    "nces": "120108009019",
    "state": "FL",
@@ -9481,7 +9481,7 @@
    "level": "high"
   },
   {
-   "slug": "leon-co-virtual-franchise",
+   "slug": "leon-co-virtual-fl",
    "name": "Leon County Virtual School Franchise",
    "nces": "120111007793",
    "state": "FL",
@@ -9546,7 +9546,7 @@
    "level": "high"
   },
   {
-   "slug": "levy-virtual-franchise",
+   "slug": "levy-virtual-fra-fl",
    "name": "Levy Virtual Franchise",
    "nces": "120114007817",
    "state": "FL",
@@ -9637,7 +9637,7 @@
    "level": "middle"
   },
   {
-   "slug": "life-work-project-search",
+   "slug": "life-work-projec-fl",
    "name": "Life Work/Project Search",
    "nces": "120174008953",
    "state": "FL",
@@ -9689,7 +9689,7 @@
    "level": "high"
   },
   {
-   "slug": "lincoln-park-education-ctr",
+   "slug": "lincoln-park-edu-fl",
    "name": "Lincoln Park Education Center",
    "nces": "120105010776",
    "state": "FL",
@@ -9702,7 +9702,7 @@
    "level": "high"
   },
   {
-   "slug": "lindsey-hopkins-tech-college",
+   "slug": "lindsey-hopkins-fl",
    "name": "Lindsey Hopkins Technical College",
    "nces": "120039002138",
    "state": "FL",
@@ -9767,20 +9767,7 @@
    "level": "high"
   },
   {
-   "slug": "lorenzo-walker-tech-college",
-   "name": "Lorenzo Walker Technical College",
-   "nces": "120033007143",
-   "state": "FL",
-   "city": "Naples",
-   "district": "Collier",
-   "leaid": "1200330",
-   "zip": "34104",
-   "phone": "(239)377-0900",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "lorenzo-walker-tech-hs",
+   "slug": "lorenzo-w-naples-fl",
    "name": "Lorenzo Walker Technical High School",
    "nces": "120033004488",
    "state": "FL",
@@ -9793,7 +9780,20 @@
    "level": "high"
   },
   {
-   "slug": "lower-keys-academic-connections-excellence",
+   "slug": "lorenzo-walker-t-fl",
+   "name": "Lorenzo Walker Technical College",
+   "nces": "120033007143",
+   "state": "FL",
+   "city": "Naples",
+   "district": "Collier",
+   "leaid": "1200330",
+   "zip": "34104",
+   "phone": "(239)377-0900",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "lower-keys-acade-fl",
    "name": "Lower Keys Academic Connections for Excellence",
    "nces": "120132008681",
    "state": "FL",
@@ -9832,7 +9832,7 @@
    "level": "high"
   },
   {
-   "slug": "lyndon-johnson-ms-fl",
+   "slug": "lyndon-johnson-m-fl",
    "name": "Lyndon B. Johnson Middle School",
    "nces": "120015000111",
    "state": "FL",
@@ -9897,7 +9897,7 @@
    "level": "middle"
   },
   {
-   "slug": "magnet-innovation-ctr",
+   "slug": "magnet-innovatio-fl",
    "name": "Magnet Innovation Center",
    "nces": "120198010829",
    "state": "FL",
@@ -9988,7 +9988,7 @@
    "level": "middle"
   },
   {
-   "slug": "manatee-tech-college",
+   "slug": "manatee-tech-col-fl",
    "name": "Manatee Technical College",
    "nces": "120123001224",
    "state": "FL",
@@ -10066,20 +10066,7 @@
    "level": "high"
   },
   {
-   "slug": "marchman-tech-college",
-   "name": "Marchman Technical College",
-   "nces": "120153007057",
-   "state": "FL",
-   "city": "New Port Richey",
-   "district": "Pasco",
-   "leaid": "1201530",
-   "zip": "34653",
-   "phone": "(727)774-1700",
-   "enrollment": 2,
-   "level": "high"
-  },
-  {
-   "slug": "marchman-tech-college-hs",
+   "slug": "marchman-new-po-fl",
    "name": "Marchman Technical College Hs",
    "nces": "120153002452",
    "state": "FL",
@@ -10089,6 +10076,19 @@
    "zip": "34653",
    "phone": "(727)774-1700",
    "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "marchman-tech-co-fl",
+   "name": "Marchman Technical College",
+   "nces": "120153007057",
+   "state": "FL",
+   "city": "New Port Richey",
+   "district": "Pasco",
+   "leaid": "1201530",
+   "zip": "34653",
+   "phone": "(727)774-1700",
+   "enrollment": 2,
    "level": "high"
   },
   {
@@ -10144,7 +10144,7 @@
    "level": "high"
   },
   {
-   "slug": "marine-sci-education-ctr",
+   "slug": "marine-sci-educa-fl",
    "name": "Marine Science Education Center",
    "nces": "120048002162",
    "state": "FL",
@@ -10183,7 +10183,7 @@
    "level": "middle"
   },
   {
-   "slug": "marion-co-acceleration-acad",
+   "slug": "marion-co-accele-fl",
    "name": "Marion County Acceleration Academy",
    "nces": "120126010684",
    "state": "FL",
@@ -10196,7 +10196,7 @@
    "level": "high"
   },
   {
-   "slug": "marjory-stoneman-douglas-hs",
+   "slug": "marjory-stoneman-fl",
    "name": "Marjory Stoneman Douglas High School",
    "nces": "120018002721",
    "state": "FL",
@@ -10222,7 +10222,7 @@
    "level": "middle"
   },
   {
-   "slug": "marshall-middle-magnet",
+   "slug": "marshall-middle-fl",
    "name": "Marshall Middle Magnet School",
    "nces": "120087000983",
    "state": "FL",
@@ -10274,7 +10274,7 @@
    "level": "high"
   },
   {
-   "slug": "martin-luther-king-ms-fl",
+   "slug": "martin-luther-ki-fl",
    "name": "Martin Luther King Middle School",
    "nces": "120165001833",
    "state": "FL",
@@ -10404,7 +10404,7 @@
    "level": "middle"
   },
   {
-   "slug": "mater-acad-davenport-ms",
+   "slug": "mater-acad-daven-fl",
    "name": "Mater Academy Davenport Middle School",
    "nces": "120159010809",
    "state": "FL",
@@ -10443,7 +10443,7 @@
    "level": "middle"
   },
   {
-   "slug": "mater-acad-narcoossee-hs",
+   "slug": "mater-acad-narco-fl",
    "name": "Mater Academy Narcoossee High School",
    "nces": "120144009026",
    "state": "FL",
@@ -10456,20 +10456,7 @@
    "level": "high"
   },
   {
-   "slug": "mater-biscayne-acad-miami-hs",
-   "name": "Mater Biscayne Academy North Miami High School",
-   "nces": "120039010632",
-   "state": "FL",
-   "city": "Miami",
-   "district": "Miami-Dade",
-   "leaid": "1200390",
-   "zip": "33181",
-   "phone": "(305)305-8580",
-   "enrollment": 308,
-   "level": "high"
-  },
-  {
-   "slug": "mater-biscayne-acad-miami-ms",
+   "slug": "mater-bisc-north-fl",
    "name": "Mater Biscayne Academy North Miami Middle School",
    "nces": "120039010631",
    "state": "FL",
@@ -10482,20 +10469,20 @@
    "level": "middle"
   },
   {
-   "slug": "mater-brickell-acad-hs",
-   "name": "Mater Brickell Academy High",
-   "nces": "120039010718",
+   "slug": "mater-biscayne-a-fl",
+   "name": "Mater Biscayne Academy North Miami High School",
+   "nces": "120039010632",
    "state": "FL",
    "city": "Miami",
    "district": "Miami-Dade",
    "leaid": "1200390",
-   "zip": "33129",
-   "phone": "(305)828-1886",
-   "enrollment": 487,
+   "zip": "33181",
+   "phone": "(305)305-8580",
+   "enrollment": 308,
    "level": "high"
   },
   {
-   "slug": "mater-brickell-acad-ms",
+   "slug": "mater-bric-miami-fl",
    "name": "Mater Brickell Academy Middle",
    "nces": "120039008984",
    "state": "FL",
@@ -10508,7 +10495,20 @@
    "level": "middle"
   },
   {
-   "slug": "mater-brighton-lakes-acad-prep-hs",
+   "slug": "mater-brickell-a-fl",
+   "name": "Mater Brickell Academy High",
+   "nces": "120039010718",
+   "state": "FL",
+   "city": "Miami",
+   "district": "Miami-Dade",
+   "leaid": "1200390",
+   "zip": "33129",
+   "phone": "(305)828-1886",
+   "enrollment": 487,
+   "level": "high"
+  },
+  {
+   "slug": "mater-brighton-l-fl",
    "name": "Mater Brighton Lakes Academy Preparatory High",
    "nces": "120147008767",
    "state": "FL",
@@ -10534,20 +10534,7 @@
    "level": "middle"
   },
   {
-   "slug": "mater-lakes-collegiate-acad-hs",
-   "name": "Mater Lakes Collegiate Academy High School",
-   "nces": "120039008979",
-   "state": "FL",
-   "city": "Miami",
-   "district": "Miami-Dade",
-   "leaid": "1200390",
-   "zip": "33143",
-   "phone": "(305)512-3991",
-   "enrollment": 288,
-   "level": "high"
-  },
-  {
-   "slug": "mater-lakes-collegiate-acad-ms",
+   "slug": "mater-lake-miami-fl",
    "name": "Mater Lakes Collegiate Academy Middle School",
    "nces": "120039008983",
    "state": "FL",
@@ -10560,7 +10547,20 @@
    "level": "middle"
   },
   {
-   "slug": "mater-performing-arts-entertainment-acad",
+   "slug": "mater-lakes-coll-fl",
+   "name": "Mater Lakes Collegiate Academy High School",
+   "nces": "120039008979",
+   "state": "FL",
+   "city": "Miami",
+   "district": "Miami-Dade",
+   "leaid": "1200390",
+   "zip": "33143",
+   "phone": "(305)512-3991",
+   "enrollment": 288,
+   "level": "high"
+  },
+  {
+   "slug": "mater-performing-fl",
    "name": "Mater Performing Arts & Entertainment Academy",
    "nces": "120039005494",
    "state": "FL",
@@ -10586,7 +10586,7 @@
    "level": "middle"
   },
   {
-   "slug": "mattie-rutherford-alt-ed-ctr",
+   "slug": "mattie-rutherfor-fl",
    "name": "Mattie V Rutherford Alt Ed Center",
    "nces": "120048000629",
    "state": "FL",
@@ -10625,7 +10625,7 @@
    "level": "high"
   },
   {
-   "slug": "maynard-traviss-tech-acad",
+   "slug": "maynard-traviss-fl",
    "name": "Maynard A Traviss Technical Academy",
    "nces": "120159008733",
    "state": "FL",
@@ -10638,7 +10638,7 @@
    "level": "high"
   },
   {
-   "slug": "mayport-coastal-sci-ms",
+   "slug": "mayport-coastal-fl",
    "name": "Mayport Coastal Science Middle School",
    "nces": "120048000770",
    "state": "FL",
@@ -10664,7 +10664,7 @@
    "level": "high"
   },
   {
-   "slug": "mcfatter-tech-college",
+   "slug": "mcfatter-tech-co-fl",
    "name": "Mcfatter Technical College",
    "nces": "120018002488",
    "state": "FL",
@@ -10690,7 +10690,7 @@
    "level": "middle"
   },
   {
-   "slug": "mckeel-acad-technology",
+   "slug": "mckeel-acad-tech-fl",
    "name": "Mckeel Academy of Technology",
    "nces": "120159001785",
    "state": "FL",
@@ -10768,7 +10768,7 @@
    "level": "middle"
   },
   {
-   "slug": "medical-acad-sci-technology-hom",
+   "slug": "medical-acad-sci-fl",
    "name": "Medical Academy for Science and Technology (M.A.S.T.) @ Hom",
    "nces": "120039007923",
    "state": "FL",
@@ -10846,7 +10846,7 @@
    "level": "high"
   },
   {
-   "slug": "metro-detention-facility",
+   "slug": "metro-detention-fl",
    "name": "Metro West Detention Facility",
    "nces": "120039008362",
    "state": "FL",
@@ -10872,7 +10872,7 @@
    "level": "high"
   },
   {
-   "slug": "miami-arts-studio-6-12-at-zelda-glazer",
+   "slug": "miami-arts-studi-fl",
    "name": "Miami Arts Studio 6-12 at Zelda Glazer",
    "nces": "120039007631",
    "state": "FL",
@@ -10885,7 +10885,7 @@
    "level": "high"
   },
   {
-   "slug": "miami-beach-nautilus-ms",
+   "slug": "miami-beach-naut-fl",
    "name": "Miami Beach Nautilus Middle School",
    "nces": "120039000570",
    "state": "FL",
@@ -10911,7 +10911,7 @@
    "level": "high"
   },
   {
-   "slug": "miami-carol-city-shs",
+   "slug": "miami-carol-city-fl",
    "name": "Miami Carol City Senior High",
    "nces": "120039000595",
    "state": "FL",
@@ -10963,7 +10963,7 @@
    "level": "middle"
   },
   {
-   "slug": "miami-coral-park-shs",
+   "slug": "miami-coral-park-fl",
    "name": "Miami Coral Park Senior High",
    "nces": "120039000599",
    "state": "FL",
@@ -11015,20 +11015,7 @@
    "level": "high"
   },
   {
-   "slug": "miami-lakes-educational-ctr",
-   "name": "Miami Lakes Educational Center",
-   "nces": "120039004339",
-   "state": "FL",
-   "city": "Miami Lakes",
-   "district": "Miami-Dade",
-   "leaid": "1200390",
-   "zip": "33014",
-   "phone": "(305)557-1100",
-   "enrollment": 1109,
-   "level": "high"
-  },
-  {
-   "slug": "miami-lakes-educational-ctr-tech-college",
+   "slug": "miami-lake-miami-fl",
    "name": "Miami Lakes Educational Center and Technical College",
    "nces": "120039007197",
    "state": "FL",
@@ -11038,6 +11025,19 @@
    "zip": "33014",
    "phone": "(305)557-1100",
    "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "miami-lakes-educ-fl",
+   "name": "Miami Lakes Educational Center",
+   "nces": "120039004339",
+   "state": "FL",
+   "city": "Miami Lakes",
+   "district": "Miami-Dade",
+   "leaid": "1200390",
+   "zip": "33014",
+   "phone": "(305)557-1100",
+   "enrollment": 1109,
    "level": "high"
   },
   {
@@ -11067,7 +11067,7 @@
    "level": "high"
   },
   {
-   "slug": "miami-northwestern-shs",
+   "slug": "miami-northweste-fl",
    "name": "Miami Northwestern Senior High",
    "nces": "120039000604",
    "state": "FL",
@@ -11106,7 +11106,7 @@
    "level": "high"
   },
   {
-   "slug": "miami-southridge-shs",
+   "slug": "miami-southridge-fl",
    "name": "Miami Southridge Senior High",
    "nces": "120039000614",
    "state": "FL",
@@ -11158,7 +11158,7 @@
    "level": "high"
   },
   {
-   "slug": "miami-tech-at-mater-innovation-acad",
+   "slug": "miami-tech-at-ma-fl",
    "name": "Miami Tech at Mater Innovation Academy",
    "nces": "120039008989",
    "state": "FL",
@@ -11210,7 +11210,7 @@
    "level": "high"
   },
   {
-   "slug": "millennium-6-12-collegiate-acad",
+   "slug": "millennium-6-12-fl",
    "name": "Millennium 6-12 Collegiate Academy",
    "nces": "120018003822",
    "state": "FL",
@@ -11288,7 +11288,7 @@
    "level": "high"
   },
   {
-   "slug": "monroe-co-detention-ctr",
+   "slug": "monroe-co-detent-fl",
    "name": "Monroe County Detention Center",
    "nces": "120132008937",
    "state": "FL",
@@ -11301,7 +11301,7 @@
    "level": "high"
   },
   {
-   "slug": "monroe-juvenile-detention-ctr",
+   "slug": "monroe-juvenile-fl",
    "name": "Monroe Juvenile Detention Center",
    "nces": "120132005622",
    "state": "FL",
@@ -11314,7 +11314,7 @@
    "level": "high"
   },
   {
-   "slug": "monroe-virtual-franchise",
+   "slug": "monroe-virtual-f-fl",
    "name": "Monroe Virtual Franchise",
    "nces": "120132007839",
    "state": "FL",
@@ -11340,7 +11340,7 @@
    "level": "high"
   },
   {
-   "slug": "mosaic-digital-acad-st-lucie-virtual-franchise-pt",
+   "slug": "mosaic-digital-a-fl",
    "name": "Mosaic Digital Academy (St. Lucie Virtual Franchise) Pt",
    "nces": "120177008340",
    "state": "FL",
@@ -11457,7 +11457,7 @@
    "level": "middle"
   },
   {
-   "slug": "n-bay-haven-career-acad",
+   "slug": "n-bay-haven-care-fl",
    "name": "North Bay Haven Career Academy",
    "nces": "120009007903",
    "state": "FL",
@@ -11470,7 +11470,7 @@
    "level": "high"
   },
   {
-   "slug": "n-bay-haven-ch-acad-ms",
+   "slug": "n-bay-haven-ch-a-fl",
    "name": "North Bay Haven Charter Academy Middle School",
    "nces": "120009007791",
    "state": "FL",
@@ -11483,7 +11483,7 @@
    "level": "middle"
   },
   {
-   "slug": "n-broward-acad-excellence-ms",
+   "slug": "n-broward-acad-e-fl",
    "name": "North Broward Academy of Excellence Middle",
    "nces": "120018005458",
    "state": "FL",
@@ -11496,7 +11496,7 @@
    "level": "middle"
   },
   {
-   "slug": "n-central-florida-public-ch",
+   "slug": "n-central-florid-fl",
    "name": "North Central Florida Public Charter School",
    "nces": "120003007948",
    "state": "FL",
@@ -11509,7 +11509,7 @@
    "level": "high"
   },
   {
-   "slug": "n-florida-tech-college",
+   "slug": "n-florida-tech-c-fl",
    "name": "North Florida Technical College",
    "nces": "120012000075",
    "state": "FL",
@@ -11574,7 +11574,7 @@
    "level": "high"
   },
   {
-   "slug": "naples-area-teenage-parenting",
+   "slug": "naples-area-teen-fl",
    "name": "Naples Area Teenage Parenting",
    "nces": "120033003039",
    "state": "FL",
@@ -11613,7 +11613,7 @@
    "level": "middle"
   },
   {
-   "slug": "nassau-adult-career-ctr",
+   "slug": "nassau-adult-car-fl",
    "name": "Nassau Adult and Career Center",
    "nces": "120135007019",
    "state": "FL",
@@ -11652,7 +11652,7 @@
    "level": "middle"
   },
   {
-   "slug": "nature-coast-tech-hs",
+   "slug": "nature-coast-tec-fl",
    "name": "Nature Coast Technical High",
    "nces": "120081004083",
    "state": "FL",
@@ -11675,6 +11675,32 @@
    "zip": "32566",
    "phone": "(850)936-6080",
    "enrollment": 2410,
+   "level": "high"
+  },
+  {
+   "slug": "ne-hs-oaklan-fl",
+   "name": "Northeast High School",
+   "nces": "120018000231",
+   "state": "FL",
+   "city": "Oakland Park",
+   "district": "Broward",
+   "leaid": "1200180",
+   "zip": "33334",
+   "phone": "(754)322-1550",
+   "enrollment": 1717,
+   "level": "high"
+  },
+  {
+   "slug": "ne-hs-st-pet-fl",
+   "name": "Northeast High School",
+   "nces": "120156001647",
+   "state": "FL",
+   "city": "St Petersburg",
+   "district": "Pinellas",
+   "leaid": "1201560",
+   "zip": "33703",
+   "phone": "(727)570-3138",
+   "enrollment": 1684,
    "level": "high"
   },
   {
@@ -11717,7 +11743,7 @@
    "level": "high"
   },
   {
-   "slug": "new-beginnings-immokalee",
+   "slug": "new-beginnings-i-fl",
    "name": "New Beginnings Immokalee",
    "nces": "120033002099",
    "state": "FL",
@@ -11730,7 +11756,7 @@
    "level": "middle"
   },
   {
-   "slug": "new-beginnings-naples",
+   "slug": "new-beginnings-n-fl",
    "name": "New Beginnings - Naples",
    "nces": "120033002101",
    "state": "FL",
@@ -11756,7 +11782,7 @@
    "level": "high"
   },
   {
-   "slug": "new-horizons-learning-ctr-fl",
+   "slug": "new-horizons-lea-fl",
    "name": "New Horizons Learning Center",
    "nces": "120009003147",
    "state": "FL",
@@ -12003,33 +12029,7 @@
    "level": "high"
   },
   {
-   "slug": "northeast-hs-oakland-park-fl",
-   "name": "Northeast High School",
-   "nces": "120018000231",
-   "state": "FL",
-   "city": "Oakland Park",
-   "district": "Broward",
-   "leaid": "1200180",
-   "zip": "33334",
-   "phone": "(754)322-1550",
-   "enrollment": 1717,
-   "level": "high"
-  },
-  {
-   "slug": "northeast-hs-st-petersburg-fl",
-   "name": "Northeast High School",
-   "nces": "120156001647",
-   "state": "FL",
-   "city": "St Petersburg",
-   "district": "Pinellas",
-   "leaid": "1201560",
-   "zip": "33703",
-   "phone": "(727)570-3138",
-   "enrollment": 1684,
-   "level": "high"
-  },
-  {
-   "slug": "northern-palms-ch-hs",
+   "slug": "northern-palms-c-fl",
    "name": "Northern Palms Charter High School",
    "nces": "120108008490",
    "state": "FL",
@@ -12081,7 +12081,7 @@
    "level": "middle"
   },
   {
-   "slug": "nw-florida-ballet-academie",
+   "slug": "nw-florida-balle-fl",
    "name": "Northwest Florida Ballet Academie",
    "nces": "120138003880",
    "state": "FL",
@@ -12315,7 +12315,7 @@
    "level": "middle"
   },
   {
-   "slug": "okaloosa-reg-detention",
+   "slug": "okaloosa-reg-det-fl",
    "name": "Okaloosa Regional Detention",
    "nces": "120138003621",
    "state": "FL",
@@ -12341,7 +12341,7 @@
    "level": "middle"
   },
   {
-   "slug": "okaloosa-tech-college",
+   "slug": "okaloosa-tech-co-fl",
    "name": "Okaloosa Technical College",
    "nces": "120138002443",
    "state": "FL",
@@ -12354,7 +12354,7 @@
    "level": "high"
   },
   {
-   "slug": "okaloosa-virtual-franchise",
+   "slug": "okaloosa-virtual-fl",
    "name": "Okaloosa Virtual Franchise",
    "nces": "120138007168",
    "state": "FL",
@@ -12419,7 +12419,7 @@
    "level": "high"
   },
   {
-   "slug": "olympic-heights-comm-hs",
+   "slug": "olympic-heights-fl",
    "name": "Olympic Heights Community High",
    "nces": "120150002876",
    "state": "FL",
@@ -12445,7 +12445,7 @@
    "level": "middle"
   },
   {
-   "slug": "orange-grove-middle-magnet",
+   "slug": "orange-grove-mid-fl",
    "name": "Orange Grove Middle Magnet School",
    "nces": "120087003377",
    "state": "FL",
@@ -12484,20 +12484,20 @@
    "level": "middle"
   },
   {
-   "slug": "orange-tech-college",
-   "name": "Orange Technical College",
-   "nces": "120144002227",
+   "slug": "orange-tec-ocoee-fl",
+   "name": "Orange Technical College West Campus",
+   "nces": "120144002355",
    "state": "FL",
-   "city": "Orlando",
+   "city": "Ocoee",
    "district": "Orange",
    "leaid": "1201440",
-   "zip": "32801",
-   "phone": "(407)246-7060",
+   "zip": "34761",
+   "phone": "(407)905-2000",
    "enrollment": null,
    "level": "high"
   },
   {
-   "slug": "orange-tech-college-s",
+   "slug": "orange-tech-coll-fl",
    "name": "Orange Technical College South Campus",
    "nces": "120144002224",
    "state": "FL",
@@ -12510,15 +12510,15 @@
    "level": "high"
   },
   {
-   "slug": "orange-tech-college-w",
-   "name": "Orange Technical College West Campus",
-   "nces": "120144002355",
+   "slug": "orange-tech-college",
+   "name": "Orange Technical College",
+   "nces": "120144002227",
    "state": "FL",
-   "city": "Ocoee",
+   "city": "Orlando",
    "district": "Orange",
    "leaid": "1201440",
-   "zip": "34761",
-   "phone": "(407)905-2000",
+   "zip": "32801",
+   "phone": "(407)246-7060",
    "enrollment": null,
    "level": "high"
   },
@@ -12536,7 +12536,7 @@
    "level": "middle"
   },
   {
-   "slug": "orlando-sci-middle-high-ch",
+   "slug": "orlando-sci-midd-fl",
    "name": "Orlando Science Middle High Charter",
    "nces": "120144007458",
    "state": "FL",
@@ -12588,7 +12588,7 @@
    "level": "middle"
   },
   {
-   "slug": "osceola-fundamental-hs",
+   "slug": "osceola-fundamen-fl",
    "name": "Osceola Fundamental High",
    "nces": "120156002397",
    "state": "FL",
@@ -12614,6 +12614,32 @@
    "level": "high"
   },
   {
+   "slug": "osceola-m-okeech-fl",
+   "name": "Osceola Middle School",
+   "nces": "120141003089",
+   "state": "FL",
+   "city": "Okeechobee",
+   "district": "Okeechobee",
+   "leaid": "1201410",
+   "zip": "34974",
+   "phone": "(863)462-5070",
+   "enrollment": 689,
+   "level": "middle"
+  },
+  {
+   "slug": "osceola-m-semino-fl",
+   "name": "Osceola Middle School",
+   "nces": "120156002478",
+   "state": "FL",
+   "city": "Seminole",
+   "district": "Pinellas",
+   "leaid": "1201560",
+   "zip": "33777",
+   "phone": "(727)547-7689",
+   "enrollment": 933,
+   "level": "middle"
+  },
+  {
    "slug": "osceola-ms-ocala-fl",
    "name": "Osceola Middle School",
    "nces": "120126001272",
@@ -12627,46 +12653,7 @@
    "level": "middle"
   },
   {
-   "slug": "osceola-ms-okeechobee-fl",
-   "name": "Osceola Middle School",
-   "nces": "120141003089",
-   "state": "FL",
-   "city": "Okeechobee",
-   "district": "Okeechobee",
-   "leaid": "1201410",
-   "zip": "34974",
-   "phone": "(863)462-5070",
-   "enrollment": 689,
-   "level": "middle"
-  },
-  {
-   "slug": "osceola-ms-seminole-fl",
-   "name": "Osceola Middle School",
-   "nces": "120156002478",
-   "state": "FL",
-   "city": "Seminole",
-   "district": "Pinellas",
-   "leaid": "1201560",
-   "zip": "33777",
-   "phone": "(727)547-7689",
-   "enrollment": 933,
-   "level": "middle"
-  },
-  {
-   "slug": "osceola-tech-college-kissimmee",
-   "name": "Osceola Technical College Kissimmee Campus",
-   "nces": "120147007148",
-   "state": "FL",
-   "city": "Kissimmee",
-   "district": "Osceola",
-   "leaid": "1201470",
-   "zip": "34744",
-   "phone": "(407)344-5080",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "osceola-tech-college-poinciana",
+   "slug": "osceola-t-kissim-fl",
    "name": "Osceola Technical College Poinciana Campus",
    "nces": "120147008430",
    "state": "FL",
@@ -12679,7 +12666,7 @@
    "level": "high"
   },
   {
-   "slug": "osceola-tech-college-st-cloud",
+   "slug": "osceola-t-st-clo-fl",
    "name": "Osceola Technical College St Cloud Campus",
    "nces": "120147008401",
    "state": "FL",
@@ -12688,6 +12675,19 @@
    "leaid": "1201470",
    "zip": "34769",
    "phone": "(407)343-7342",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "osceola-tech-col-fl",
+   "name": "Osceola Technical College Kissimmee Campus",
+   "nces": "120147007148",
+   "state": "FL",
+   "city": "Kissimmee",
+   "district": "Osceola",
+   "leaid": "1201470",
+   "zip": "34744",
+   "phone": "(407)344-5080",
    "enrollment": null,
    "level": "high"
   },
@@ -12718,7 +12718,7 @@
    "level": "high"
   },
   {
-   "slug": "p-yonge-virtual-franchise",
+   "slug": "p-yonge-virtual-fl",
    "name": "P. K. Yonge Virtual Franchise",
    "nces": "120201507968",
    "state": "FL",
@@ -12731,7 +12731,7 @@
    "level": "high"
   },
   {
-   "slug": "pace-ctr-girls-bradenton-fl",
+   "slug": "pace-ctr-braden-fl",
    "name": "Pace Center for Girls",
    "nces": "120123002844",
    "state": "FL",
@@ -12741,6 +12741,45 @@
    "zip": "34205",
    "phone": "(941)751-4566",
    "enrollment": 56,
+   "level": "high"
+  },
+  {
+   "slug": "pace-ctr-g-miami-fl",
+   "name": "Pace Center for Girls",
+   "nces": "120039008332",
+   "state": "FL",
+   "city": "Miami",
+   "district": "Miami-Dade",
+   "leaid": "1200390",
+   "zip": "33142",
+   "phone": "(305)694-4444",
+   "enrollment": 36,
+   "level": "high"
+  },
+  {
+   "slug": "pace-ctr-g-ocala-fl",
+   "name": "Pace Center for Girls Inc.",
+   "nces": "120126003733",
+   "state": "FL",
+   "city": "Ocala",
+   "district": "Marion",
+   "leaid": "1201260",
+   "zip": "34470",
+   "phone": "(352)369-0571",
+   "enrollment": 40,
+   "level": "high"
+  },
+  {
+   "slug": "pace-ctr-g-tampa-fl",
+   "name": "Pace Center for Girls",
+   "nces": "120087003399",
+   "state": "FL",
+   "city": "Tampa",
+   "district": "Hillsborough",
+   "leaid": "1200870",
+   "zip": "33610",
+   "phone": "(813)739-0410",
+   "enrollment": 46,
    "level": "high"
   },
   {
@@ -12757,32 +12796,6 @@
    "level": "high"
   },
   {
-   "slug": "pace-ctr-girls-inc-ocala-fl",
-   "name": "Pace Center for Girls Inc.",
-   "nces": "120126003733",
-   "state": "FL",
-   "city": "Ocala",
-   "district": "Marion",
-   "leaid": "1201260",
-   "zip": "34470",
-   "phone": "(352)369-0571",
-   "enrollment": 40,
-   "level": "high"
-  },
-  {
-   "slug": "pace-ctr-girls-inc-wilton-manors-fl",
-   "name": "Pace Center for Girls Inc.",
-   "nces": "120018003547",
-   "state": "FL",
-   "city": "Wilton Manors",
-   "district": "Broward",
-   "leaid": "1200180",
-   "zip": "33311",
-   "phone": "(754)321-7550",
-   "enrollment": 76,
-   "level": "high"
-  },
-  {
    "slug": "pace-ctr-girls-jax",
    "name": "Pace Center for Girls-Jax",
    "nces": "120048003169",
@@ -12796,7 +12809,20 @@
    "level": "high"
   },
   {
-   "slug": "pace-ctr-girls-lakeland-fl",
+   "slug": "pace-ctr-girls-t-fl",
+   "name": "Pace Center for Girls Treasure Coast",
+   "nces": "120177003661",
+   "state": "FL",
+   "city": "Fort Pierce",
+   "district": "St. Lucie",
+   "leaid": "1201770",
+   "zip": "34981",
+   "phone": "(772)595-8880",
+   "enrollment": 46,
+   "level": "high"
+  },
+  {
+   "slug": "pace-ctr-lakela-fl",
    "name": "Pace Center for Girls",
    "nces": "120159003789",
    "state": "FL",
@@ -12809,7 +12835,7 @@
    "level": "high"
   },
   {
-   "slug": "pace-ctr-girls-lecanto-fl",
+   "slug": "pace-ctr-lecant-fl",
    "name": "Pace Center for Girls",
    "nces": "120027008728",
    "state": "FL",
@@ -12822,20 +12848,7 @@
    "level": "high"
   },
   {
-   "slug": "pace-ctr-girls-miami-fl",
-   "name": "Pace Center for Girls",
-   "nces": "120039008332",
-   "state": "FL",
-   "city": "Miami",
-   "district": "Miami-Dade",
-   "leaid": "1200390",
-   "zip": "33142",
-   "phone": "(305)694-4444",
-   "enrollment": 36,
-   "level": "high"
-  },
-  {
-   "slug": "pace-ctr-girls-new-port-richey-fl",
+   "slug": "pace-ctr-new-po-fl",
    "name": "Pace Center for Girls",
    "nces": "120153004427",
    "state": "FL",
@@ -12848,7 +12861,7 @@
    "level": "high"
   },
   {
-   "slug": "pace-ctr-girls-orlando-fl",
+   "slug": "pace-ctr-orland-fl",
    "name": "Pace Center for Girls",
    "nces": "120144002928",
    "state": "FL",
@@ -12861,7 +12874,7 @@
    "level": "high"
   },
   {
-   "slug": "pace-ctr-girls-ormond-beach-fl",
+   "slug": "pace-ctr-ormond-fl",
    "name": "Pace Center for Girls",
    "nces": "120192003134",
    "state": "FL",
@@ -12874,7 +12887,7 @@
    "level": "high"
   },
   {
-   "slug": "pace-ctr-girls-palm-beach-springs-fl",
+   "slug": "pace-ctr-palm-b-fl",
    "name": "Pace Center for Girls",
    "nces": "120150003236",
    "state": "FL",
@@ -12887,7 +12900,7 @@
    "level": "high"
   },
   {
-   "slug": "pace-ctr-girls-pinellas-park-fl",
+   "slug": "pace-ctr-pinell-fl",
    "name": "Pace Center for Girls",
    "nces": "120156003486",
    "state": "FL",
@@ -12900,7 +12913,7 @@
    "level": "high"
   },
   {
-   "slug": "pace-ctr-girls-spring-hill-fl",
+   "slug": "pace-ctr-spring-fl",
    "name": "Pace Center for Girls",
    "nces": "120081008654",
    "state": "FL",
@@ -12913,7 +12926,7 @@
    "level": "high"
   },
   {
-   "slug": "pace-ctr-girls-tallahassee-fl",
+   "slug": "pace-ctr-tallah-fl",
    "name": "Pace Center for Girls",
    "nces": "120111003602",
    "state": "FL",
@@ -12926,29 +12939,16 @@
    "level": "high"
   },
   {
-   "slug": "pace-ctr-girls-tampa-fl",
-   "name": "Pace Center for Girls",
-   "nces": "120087003399",
+   "slug": "pace-ctr-wilton-fl",
+   "name": "Pace Center for Girls Inc.",
+   "nces": "120018003547",
    "state": "FL",
-   "city": "Tampa",
-   "district": "Hillsborough",
-   "leaid": "1200870",
-   "zip": "33610",
-   "phone": "(813)739-0410",
-   "enrollment": 46,
-   "level": "high"
-  },
-  {
-   "slug": "pace-ctr-girls-treasure-coast",
-   "name": "Pace Center for Girls Treasure Coast",
-   "nces": "120177003661",
-   "state": "FL",
-   "city": "Fort Pierce",
-   "district": "St. Lucie",
-   "leaid": "1201770",
-   "zip": "34981",
-   "phone": "(772)595-8880",
-   "enrollment": 46,
+   "city": "Wilton Manors",
+   "district": "Broward",
+   "leaid": "1200180",
+   "zip": "33311",
+   "phone": "(754)321-7550",
+   "enrollment": 76,
    "level": "high"
   },
   {
@@ -13056,7 +13056,7 @@
    "level": "high"
   },
   {
-   "slug": "palm-avenue-excep-student-ctr",
+   "slug": "palm-avenue-exce-fl",
    "name": "Palm Avenue Excep. Student Center",
    "nces": "120048000718",
    "state": "FL",
@@ -13082,7 +13082,7 @@
    "level": "high"
   },
   {
-   "slug": "palm-bay-prep-acad-6-12",
+   "slug": "palm-bay-prep-ac-fl",
    "name": "Palm Bay Preparatory Academy 6-12",
    "nces": "120009007472",
    "state": "FL",
@@ -13095,7 +13095,20 @@
    "level": "high"
   },
   {
-   "slug": "palm-beach-central-hs",
+   "slug": "palm-beac-palm-b-fl",
+   "name": "Palm Beach Preparatory Charter Academy Middle School",
+   "nces": "120150010881",
+   "state": "FL",
+   "city": "Palm Beach",
+   "district": "Palm Beach",
+   "leaid": "1201500",
+   "zip": "33461",
+   "phone": "(561)623-6935",
+   "enrollment": 37,
+   "level": "middle"
+  },
+  {
+   "slug": "palm-beach-centr-fl",
    "name": "Palm Beach Central High School",
    "nces": "120150004121",
    "state": "FL",
@@ -13121,7 +13134,7 @@
    "level": "high"
   },
   {
-   "slug": "palm-beach-gardens-hs",
+   "slug": "palm-beach-garde-fl",
    "name": "Palm Beach Gardens High School",
    "nces": "120150001549",
    "state": "FL",
@@ -13147,7 +13160,7 @@
    "level": "high"
   },
   {
-   "slug": "palm-beach-maritime-acad-secondary",
+   "slug": "palm-beach-marit-fl",
    "name": "Palm Beach Maritime Academy Secondary",
    "nces": "120150008354",
    "state": "FL",
@@ -13160,7 +13173,7 @@
    "level": "high"
   },
   {
-   "slug": "palm-beach-prep-ch-acad",
+   "slug": "palm-beach-prep-fl",
    "name": "Palm Beach Preparatory Charter Academy",
    "nces": "120150008009",
    "state": "FL",
@@ -13173,20 +13186,7 @@
    "level": "high"
   },
   {
-   "slug": "palm-beach-prep-ch-acad-ms",
-   "name": "Palm Beach Preparatory Charter Academy Middle School",
-   "nces": "120150010881",
-   "state": "FL",
-   "city": "Palm Beach",
-   "district": "Palm Beach",
-   "leaid": "1201500",
-   "zip": "33461",
-   "phone": "(561)623-6935",
-   "enrollment": 37,
-   "level": "middle"
-  },
-  {
-   "slug": "palm-glades-prep-acad",
+   "slug": "palm-glades-prep-fl",
    "name": "Palm Glades Preparatory Academy",
    "nces": "120039007797",
    "state": "FL",
@@ -13225,7 +13225,7 @@
    "level": "middle"
   },
   {
-   "slug": "palm-harbor-university-hs",
+   "slug": "palm-harbor-univ-fl",
    "name": "Palm Harbor University High",
    "nces": "120156003014",
    "state": "FL",
@@ -13238,7 +13238,7 @@
    "level": "high"
   },
   {
-   "slug": "palm-springs-ms-hialeah-fl",
+   "slug": "palm-spri-hialea-fl",
    "name": "Palm Springs Middle School",
    "nces": "120039000574",
    "state": "FL",
@@ -13251,7 +13251,7 @@
    "level": "middle"
   },
   {
-   "slug": "palm-springs-ms-west-palm-beach-fl",
+   "slug": "palm-spri-west-p-fl",
    "name": "Palm Springs Middle School",
    "nces": "120150001510",
    "state": "FL",
@@ -13303,7 +13303,7 @@
    "level": "high"
   },
   {
-   "slug": "paragon-acad-technology",
+   "slug": "paragon-acad-tec-fl",
    "name": "Paragon Academy of Technology",
    "nces": "120018005460",
    "state": "FL",
@@ -13329,7 +13329,7 @@
    "level": "high"
   },
   {
-   "slug": "parkway-ms-kissimmee-fl",
+   "slug": "parkway-m-kissim-fl",
    "name": "Parkway Middle School",
    "nces": "120147002623",
    "state": "FL",
@@ -13342,7 +13342,7 @@
    "level": "middle"
   },
   {
-   "slug": "parkway-ms-lauderhill-fl",
+   "slug": "parkway-m-lauder-fl",
    "name": "Parkway Middle School",
    "nces": "120018000197",
    "state": "FL",
@@ -13368,7 +13368,7 @@
    "level": "high"
   },
   {
-   "slug": "pasco-co-correction-department",
+   "slug": "pasco-co-correct-fl",
    "name": "Pasco County Correction Department",
    "nces": "120153003778",
    "state": "FL",
@@ -13381,7 +13381,7 @@
    "level": "high"
   },
   {
-   "slug": "pasco-eschool-virtual-franchise",
+   "slug": "pasco-eschool-vi-fl",
    "name": "Pasco Eschool-Virtual Franchise",
    "nces": "120153007660",
    "state": "FL",
@@ -13433,7 +13433,7 @@
    "level": "high"
   },
   {
-   "slug": "paul-laurence-dunbar-ms",
+   "slug": "paul-laurence-du-fl",
    "name": "Paul Laurence Dunbar Middle School",
    "nces": "120108001128",
    "state": "FL",
@@ -13472,7 +13472,7 @@
    "level": "middle"
   },
   {
-   "slug": "paxon-advanced-studies",
+   "slug": "paxon-advanced-s-fl",
    "name": "Paxon School/Advanced Studies",
    "nces": "120048000671",
    "state": "FL",
@@ -13511,7 +13511,7 @@
    "level": "high"
   },
   {
-   "slug": "pensacola-state-ch-acad",
+   "slug": "pensacola-state-fl",
    "name": "Pensacola State Charter Academy",
    "nces": "120051010638",
    "state": "FL",
@@ -13524,7 +13524,7 @@
    "level": "high"
   },
   {
-   "slug": "performance-based-prep-acad",
+   "slug": "performance-base-fl",
    "name": "Performance Based Preparatory Academy",
    "nces": "120177001079",
    "state": "FL",
@@ -13537,20 +13537,7 @@
    "level": "high"
   },
   {
-   "slug": "phoenix-acad-excellence",
-   "name": "Phoenix Academy of Excellence",
-   "nces": "120039008725",
-   "state": "FL",
-   "city": "Miami",
-   "district": "Miami-Dade",
-   "leaid": "1200390",
-   "zip": "33147",
-   "phone": "(786)865-1346",
-   "enrollment": 27,
-   "level": "middle"
-  },
-  {
-   "slug": "phoenix-acad-excellence-n",
+   "slug": "phoenix-ac-miami-fl",
    "name": "Phoenix Academy of Excellence North",
    "nces": "120039008700",
    "state": "FL",
@@ -13560,6 +13547,19 @@
    "zip": "33167",
    "phone": "(786)865-1346",
    "enrollment": 45,
+   "level": "middle"
+  },
+  {
+   "slug": "phoenix-acad-exc-fl",
+   "name": "Phoenix Academy of Excellence",
+   "nces": "120039008725",
+   "state": "FL",
+   "city": "Miami",
+   "district": "Miami-Dade",
+   "leaid": "1200390",
+   "zip": "33147",
+   "phone": "(786)865-1346",
+   "enrollment": 27,
    "level": "middle"
   },
   {
@@ -13641,7 +13641,7 @@
    "level": "middle"
   },
   {
-   "slug": "pinecrest-acad-ch-ms",
+   "slug": "pinecrest-acad-c-fl",
    "name": "Pinecrest Academy Charter Middle School",
    "nces": "120039004075",
    "state": "FL",
@@ -13654,7 +13654,7 @@
    "level": "middle"
   },
   {
-   "slug": "pinecrest-acad-wesley-chapel-hs",
+   "slug": "pinecrest-acad-w-fl",
    "name": "Pinecrest Academy Wesley Chapel High School",
    "nces": "120153010804",
    "state": "FL",
@@ -13667,7 +13667,7 @@
    "level": "high"
   },
   {
-   "slug": "pinecrest-collegiate-acad",
+   "slug": "pinecrest-colleg-fl",
    "name": "Pinecrest Collegiate Academy",
    "nces": "120144008761",
    "state": "FL",
@@ -13680,7 +13680,7 @@
    "level": "high"
   },
   {
-   "slug": "pinecrest-glades-prep-acad-mhs",
+   "slug": "pinecrest-glades-fl",
    "name": "Pinecrest Glades Preparatory Academy Middle High School",
    "nces": "120039008576",
    "state": "FL",
@@ -13693,7 +13693,7 @@
    "level": "high"
   },
   {
-   "slug": "pinecrest-lakes-middle-high-acad",
+   "slug": "pinecrest-lakes-fl",
    "name": "Pinecrest Lakes Middle/High Academy",
    "nces": "120105008895",
    "state": "FL",
@@ -13706,7 +13706,7 @@
    "level": "high"
   },
   {
-   "slug": "pinecrest-prep-acad-ch-hs",
+   "slug": "pinecrest-prep-a-fl",
    "name": "Pinecrest Preparatory Academy Charter High School",
    "nces": "120039007453",
    "state": "FL",
@@ -13745,7 +13745,7 @@
    "level": "high"
   },
   {
-   "slug": "pinellas-gulf-coast-acad",
+   "slug": "pinellas-gulf-co-fl",
    "name": "Pinellas Gulf Coast Academy",
    "nces": "120156008410",
    "state": "FL",
@@ -13758,7 +13758,7 @@
    "level": "high"
   },
   {
-   "slug": "pinellas-mycroschool-integrated-academics-technologi",
+   "slug": "pinellas-mycrosc-fl",
    "name": "Pinellas Mycroschool of Integrated Academics and Technologi",
    "nces": "120156008144",
    "state": "FL",
@@ -13940,7 +13940,7 @@
    "level": "high"
   },
   {
-   "slug": "polk-co-sheriff-central-ctr",
+   "slug": "polk-co-sheriff-fl",
    "name": "Polk County Sheriff'S Central Center",
    "nces": "120159003929",
    "state": "FL",
@@ -13966,7 +13966,7 @@
    "level": "high"
   },
   {
-   "slug": "polk-state-college-collegiate-hs",
+   "slug": "polk-state-colle-fl",
    "name": "Polk State College Collegiate High School",
    "nces": "120159004186",
    "state": "FL",
@@ -13979,7 +13979,7 @@
    "level": "high"
   },
   {
-   "slug": "polk-state-lakeland-gateway-to-college-collegiate-high-scho",
+   "slug": "polk-state-lakel-fl",
    "name": "Polk State Lakeland Gateway to College Collegiate High Scho",
    "nces": "120159008246",
    "state": "FL",
@@ -13992,7 +13992,7 @@
    "level": "high"
   },
   {
-   "slug": "polk-virtual-franchise",
+   "slug": "polk-virtual-fra-fl",
    "name": "Polk Virtual Franchise",
    "nces": "120159004180",
    "state": "FL",
@@ -14148,7 +14148,7 @@
    "level": "middle"
   },
   {
-   "slug": "pretrial-detention-facility",
+   "slug": "pretrial-detenti-fl",
    "name": "Pretrial Detention Facility",
    "nces": "120048001571",
    "state": "FL",
@@ -14161,7 +14161,7 @@
    "level": "high"
   },
   {
-   "slug": "professional-acad-magnet-at-loften-hs",
+   "slug": "professional-aca-fl",
    "name": "Professional Academy Magnet at Loften High School",
    "nces": "120003000027",
    "state": "FL",
@@ -14174,7 +14174,7 @@
    "level": "high"
   },
   {
-   "slug": "professional-tech-hs",
+   "slug": "professional-tec-fl",
    "name": "Professional & Technical High School",
    "nces": "120147003634",
    "state": "FL",
@@ -14187,7 +14187,7 @@
    "level": "high"
   },
   {
-   "slug": "progress-village-middle-magnet",
+   "slug": "progress-village-fl",
    "name": "Progress Village Middle Magnet",
    "nces": "120087001003",
    "state": "FL",
@@ -14239,7 +14239,7 @@
    "level": "middle"
   },
   {
-   "slug": "putnam-acad-arts-sci",
+   "slug": "putnam-acad-arts-fl",
    "name": "Putnam Academy of Arts and Sciences",
    "nces": "120162008064",
    "state": "FL",
@@ -14278,7 +14278,7 @@
    "level": "high"
   },
   {
-   "slug": "r-bannerman-learning-ctr",
+   "slug": "r-bannerman-lear-fl",
    "name": "R. C. Bannerman Learning Center",
    "nces": "120030002728",
    "state": "FL",
@@ -14343,7 +14343,7 @@
    "level": "middle"
   },
   {
-   "slug": "radford-locklin-tech-college",
+   "slug": "radford-locklin-fl",
    "name": "Radford M Locklin Technical College",
    "nces": "120165002257",
    "state": "FL",
@@ -14434,7 +14434,7 @@
    "level": "middle"
   },
   {
-   "slug": "renaissance-middle-ch",
+   "slug": "renaissance-midd-fl",
    "name": "Renaissance Middle Charter School",
    "nces": "120039005489",
    "state": "FL",
@@ -14460,7 +14460,7 @@
    "level": "middle"
   },
   {
-   "slug": "richard-jacobson-tech-high-at-seminole",
+   "slug": "richard-jacobson-fl",
    "name": "Richard O Jacobson Technical High School at Seminole",
    "nces": "120156001664",
    "state": "FL",
@@ -14473,7 +14473,7 @@
    "level": "high"
   },
   {
-   "slug": "richard-milburn-acad",
+   "slug": "richard-milburn-fl",
    "name": "Richard Milburn Academy",
    "nces": "120192005749",
    "state": "FL",
@@ -14486,7 +14486,7 @@
    "level": "high"
   },
   {
-   "slug": "richardson-sixth-grade-acad",
+   "slug": "richardson-sixth-fl",
    "name": "Richardson Sixth Grade Academy",
    "nces": "120036000359",
    "state": "FL",
@@ -14499,7 +14499,7 @@
    "level": "middle"
   },
   {
-   "slug": "richmond-heights-ms-fl",
+   "slug": "richmond-heights-fl",
    "name": "Richmond Heights Middle School",
    "nces": "120039000579",
    "state": "FL",
@@ -14538,7 +14538,7 @@
    "level": "high"
   },
   {
-   "slug": "ridge-teen-parent-program",
+   "slug": "ridge-teen-paren-fl",
    "name": "Ridge Teen Parent Program",
    "nces": "120159002947",
    "state": "FL",
@@ -14629,7 +14629,7 @@
    "level": "high"
   },
   {
-   "slug": "riveroak-tech-college",
+   "slug": "riveroak-tech-co-fl",
    "name": "Riveroak Technical College",
    "nces": "120183001944",
    "state": "FL",
@@ -14694,7 +14694,7 @@
    "level": "high"
   },
   {
-   "slug": "riverview-hs-riverview-fl",
+   "slug": "riverview-riverv-fl",
    "name": "Riverview High School",
    "nces": "120087003379",
    "state": "FL",
@@ -14707,7 +14707,7 @@
    "level": "high"
   },
   {
-   "slug": "riverview-hs-sarasota-fl",
+   "slug": "riverview-saraso-fl",
    "name": "Riverview High School",
    "nces": "120168001847",
    "state": "FL",
@@ -14720,7 +14720,7 @@
    "level": "high"
   },
   {
-   "slug": "riviera-beach-prep-achievement-acad",
+   "slug": "riviera-beach-pr-fl",
    "name": "Riviera Beach Preparatory & Achievement Academy",
    "nces": "120150006502",
    "state": "FL",
@@ -14746,7 +14746,7 @@
    "level": "middle"
   },
   {
-   "slug": "robert-morgan-educational-ctr-tech-college",
+   "slug": "robert-morgan-ed-fl",
    "name": "Robert Morgan Educational Center and Technical College",
    "nces": "120039002148",
    "state": "FL",
@@ -14772,7 +14772,7 @@
    "level": "high"
   },
   {
-   "slug": "roberto-clemente-ms-fl",
+   "slug": "roberto-clemente-fl",
    "name": "Roberto Clemente Middle",
    "nces": "120144001428",
    "state": "FL",
@@ -14850,7 +14850,7 @@
    "level": "middle"
   },
   {
-   "slug": "rodgers-middle-magnet",
+   "slug": "rodgers-middle-m-fl",
    "name": "Rodgers Middle Magnet School",
    "nces": "120087003381",
    "state": "FL",
@@ -14863,7 +14863,7 @@
    "level": "middle"
   },
   {
-   "slug": "ronald-mcnair-magnet-ms",
+   "slug": "ronald-mcnair-ma-fl",
    "name": "Ronald Mcnair Magnet Middle School",
    "nces": "120015000096",
    "state": "FL",
@@ -14876,7 +14876,7 @@
    "level": "middle"
   },
   {
-   "slug": "ronald-reagan-doral-shs",
+   "slug": "ronald-reagan-do-fl",
    "name": "Ronald W. Reagan/Doral Senior High School",
    "nces": "120039004726",
    "state": "FL",
@@ -14993,7 +14993,7 @@
    "level": "high"
   },
   {
-   "slug": "s-area-secondary-intensive-transition-program",
+   "slug": "s-area-secondary-fl",
    "name": "South Area Secondary Intensive Transition Program",
    "nces": "120150003763",
    "state": "FL",
@@ -15097,7 +15097,7 @@
    "level": "high"
   },
   {
-   "slug": "san-jose-early-college-at-cecil",
+   "slug": "san-jose-early-c-fl",
    "name": "San Jose Early College at Cecil",
    "nces": "120048009003",
    "state": "FL",
@@ -15136,7 +15136,7 @@
    "level": "high"
   },
   {
-   "slug": "sandra-marie-curtis-hs",
+   "slug": "sandra-marie-cur-fl",
    "name": "Sandra Marie Curtis High School",
    "nces": "120018007917",
    "state": "FL",
@@ -15162,7 +15162,7 @@
    "level": "middle"
   },
   {
-   "slug": "santa-fe-college-acad-sci-technology",
+   "slug": "santa-fe-college-fl",
    "name": "Santa Fe College Academy of Science and Technology",
    "nces": "120003010722",
    "state": "FL",
@@ -15175,7 +15175,7 @@
    "level": "high"
   },
   {
-   "slug": "santa-fe-college-high-dual-enrollment",
+   "slug": "santa-fe-gaines-fl",
    "name": "Santa Fe College High School Dual Enrollment",
    "nces": "120003008900",
    "state": "FL",
@@ -15240,7 +15240,7 @@
    "level": "middle"
   },
   {
-   "slug": "sarasota-co-acceleration-academies",
+   "slug": "sarasota-co-acce-fl",
    "name": "Sarasota County Acceleration Academies",
    "nces": "120168008743",
    "state": "FL",
@@ -15266,7 +15266,7 @@
    "level": "high"
   },
   {
-   "slug": "sarasota-military-acad",
+   "slug": "sarasota-militar-fl",
    "name": "Sarasota Military Academy",
    "nces": "120168003933",
    "state": "FL",
@@ -15318,20 +15318,7 @@
    "level": "middle"
   },
   {
-   "slug": "school-advanced-studies",
-   "name": "School for Advanced Studies",
-   "nces": "120039008558",
-   "state": "FL",
-   "city": "Doral",
-   "district": "Miami-Dade",
-   "leaid": "1200390",
-   "zip": "33178",
-   "phone": "(305)237-8540",
-   "enrollment": 119,
-   "level": "high"
-  },
-  {
-   "slug": "school-advanced-studies-homestead",
+   "slug": "school-ad-homest-fl",
    "name": "School for Advanced Studies Homestead",
    "nces": "120039007358",
    "state": "FL",
@@ -15344,7 +15331,7 @@
    "level": "high"
   },
   {
-   "slug": "school-advanced-studies-n",
+   "slug": "school-adv-miami-fl",
    "name": "School for Advanced Studies North",
    "nces": "120039002715",
    "state": "FL",
@@ -15357,7 +15344,7 @@
    "level": "high"
   },
   {
-   "slug": "school-advanced-studies-s",
+   "slug": "school-advanced-ear",
    "name": "School for Advanced Studies - South",
    "nces": "120039001443",
    "state": "FL",
@@ -15370,7 +15357,20 @@
    "level": "high"
   },
   {
-   "slug": "school-advanced-studies-wolfson",
+   "slug": "school-advanced-fl",
+   "name": "School for Advanced Studies",
+   "nces": "120039008558",
+   "state": "FL",
+   "city": "Doral",
+   "district": "Miami-Dade",
+   "leaid": "1200390",
+   "zip": "33178",
+   "phone": "(305)237-8540",
+   "enrollment": 119,
+   "level": "high"
+  },
+  {
+   "slug": "school-advanced-fxl",
    "name": "School for Advanced Studies-Wolfson",
    "nces": "120039003561",
    "state": "FL",
@@ -15383,7 +15383,7 @@
    "level": "high"
   },
   {
-   "slug": "school-success-acad-sos",
+   "slug": "school-success-a-fl",
    "name": "School of Success Academy-Sos",
    "nces": "120048003172",
    "state": "FL",
@@ -15396,7 +15396,7 @@
    "level": "middle"
   },
   {
-   "slug": "scps-consequence-unit",
+   "slug": "scps-consequence-fl",
    "name": "Scps Consequence Unit",
    "nces": "120171003510",
    "state": "FL",
@@ -15422,7 +15422,7 @@
    "level": "high"
   },
   {
-   "slug": "seaside-neighborhood",
+   "slug": "seaside-neighbor-fl",
    "name": "Seaside Neighborhood School",
    "nces": "120198003138",
    "state": "FL",
@@ -15513,20 +15513,7 @@
    "level": "middle"
   },
   {
-   "slug": "secondary-student-success-ctr-802",
-   "name": "Secondary Student Success Center 802",
-   "nces": "120039007828",
-   "state": "FL",
-   "city": "Miami",
-   "district": "Miami-Dade",
-   "leaid": "1200390",
-   "zip": "33147",
-   "phone": "(305)694-4444",
-   "enrollment": 16,
-   "level": "high"
-  },
-  {
-   "slug": "secondary-student-success-ctr-803",
+   "slug": "secondary-miami-fl",
    "name": "Secondary Student Success Center 803",
    "nces": "120039007783",
    "state": "FL",
@@ -15539,7 +15526,7 @@
    "level": "high"
   },
   {
-   "slug": "secondary-student-success-ctr-804",
+   "slug": "secondary-stude-jcb",
    "name": "Secondary Student Success Center-804",
    "nces": "120039007979",
    "state": "FL",
@@ -15549,6 +15536,19 @@
    "zip": "33147",
    "phone": "(305)694-4444",
    "enrollment": 24,
+   "level": "high"
+  },
+  {
+   "slug": "secondary-studen-fl",
+   "name": "Secondary Student Success Center 802",
+   "nces": "120039007828",
+   "state": "FL",
+   "city": "Miami",
+   "district": "Miami-Dade",
+   "leaid": "1200390",
+   "zip": "33147",
+   "phone": "(305)694-4444",
+   "enrollment": 16,
    "level": "high"
   },
   {
@@ -15565,7 +15565,7 @@
    "level": "high"
   },
   {
-   "slug": "seminole-heights-ch-hs",
+   "slug": "seminole-heights-fl",
    "name": "Seminole Heights Charter High School",
    "nces": "120087007650",
    "state": "FL",
@@ -15578,46 +15578,7 @@
    "level": "high"
   },
   {
-   "slug": "seminole-hs-sanford-fl",
-   "name": "Seminole High School",
-   "nces": "120171001872",
-   "state": "FL",
-   "city": "Sanford",
-   "district": "Seminole",
-   "leaid": "1201710",
-   "zip": "32773",
-   "phone": "(407)320-5050",
-   "enrollment": 3807,
-   "level": "high"
-  },
-  {
-   "slug": "seminole-hs-seminole-fl",
-   "name": "Seminole High School",
-   "nces": "120156001680",
-   "state": "FL",
-   "city": "Seminole",
-   "district": "Pinellas",
-   "leaid": "1201560",
-   "zip": "33776",
-   "phone": "(727)547-7536",
-   "enrollment": 1394,
-   "level": "high"
-  },
-  {
-   "slug": "seminole-ms-plantation-fl",
-   "name": "Seminole Middle School",
-   "nces": "120018000263",
-   "state": "FL",
-   "city": "Plantation",
-   "district": "Broward",
-   "leaid": "1200180",
-   "zip": "33317",
-   "phone": "(754)323-4200",
-   "enrollment": 1014,
-   "level": "middle"
-  },
-  {
-   "slug": "seminole-ms-seminole-fl",
+   "slug": "seminole-ms-49d",
    "name": "Seminole Middle School",
    "nces": "120156001681",
    "state": "FL",
@@ -15630,7 +15591,20 @@
    "level": "middle"
   },
   {
-   "slug": "seminole-ridge-comm-hs",
+   "slug": "seminole-planta-fl",
+   "name": "Seminole Middle School",
+   "nces": "120018000263",
+   "state": "FL",
+   "city": "Plantation",
+   "district": "Broward",
+   "leaid": "1200180",
+   "zip": "33317",
+   "phone": "(754)323-4200",
+   "enrollment": 1014,
+   "level": "middle"
+  },
+  {
+   "slug": "seminole-ridge-c-fl",
    "name": "Seminole Ridge Community High School",
    "nces": "120150003944",
    "state": "FL",
@@ -15643,7 +15617,33 @@
    "level": "high"
   },
   {
-   "slug": "sergeant-paul-smith-ms",
+   "slug": "seminole-sanfor-fl",
+   "name": "Seminole High School",
+   "nces": "120171001872",
+   "state": "FL",
+   "city": "Sanford",
+   "district": "Seminole",
+   "leaid": "1201710",
+   "zip": "32773",
+   "phone": "(407)320-5050",
+   "enrollment": 3807,
+   "level": "high"
+  },
+  {
+   "slug": "seminole-semino-fl",
+   "name": "Seminole High School",
+   "nces": "120156001680",
+   "state": "FL",
+   "city": "Seminole",
+   "district": "Pinellas",
+   "leaid": "1201560",
+   "zip": "33776",
+   "phone": "(727)547-7536",
+   "enrollment": 1394,
+   "level": "high"
+  },
+  {
+   "slug": "sergeant-paul-sm-fl",
    "name": "Sergeant Paul R Smith Middle School",
    "nces": "120087007336",
    "state": "FL",
@@ -15708,7 +15708,7 @@
    "level": "middle"
   },
   {
-   "slug": "sheridan-tech-college",
+   "slug": "sheridan-tech-co-fl",
    "name": "Sheridan Technical College",
    "nces": "120018002048",
    "state": "FL",
@@ -15747,7 +15747,7 @@
    "level": "middle"
   },
   {
-   "slug": "siatech-mycroschool-inc",
+   "slug": "siatech-mycrosch-fl",
    "name": "Siatech Mycroschool Inc.",
    "nces": "120003004047",
    "state": "FL",
@@ -15812,7 +15812,7 @@
    "level": "middle"
   },
   {
-   "slug": "simon-youth-found-acad-at-outlet-mktplce",
+   "slug": "simon-youth-foun-fl",
    "name": "Simon Youth Found Acad at Outlet Mktplce",
    "nces": "120144002650",
    "state": "FL",
@@ -15851,7 +15851,7 @@
    "level": "middle"
   },
   {
-   "slug": "slam-acad-high-palm-beach",
+   "slug": "slam-acad-high-p-fl",
    "name": "Slam Academy High School Palm Beach",
    "nces": "120150008752",
    "state": "FL",
@@ -15916,7 +15916,33 @@
    "level": "high"
   },
   {
-   "slug": "somerset-acad-bay-ms",
+   "slug": "somerset-a-miami-fl",
+   "name": "Somerset Academy Key Middle School",
+   "nces": "120018008232",
+   "state": "FL",
+   "city": "Miami",
+   "district": "Broward",
+   "leaid": "1200180",
+   "zip": "33143",
+   "phone": "(954)481-0602",
+   "enrollment": 370,
+   "level": "middle"
+  },
+  {
+   "slug": "somerset-a-south-fl",
+   "name": "Somerset Academy Charter Middle School (South Miami Campus)",
+   "nces": "120039007554",
+   "state": "FL",
+   "city": "South Miami",
+   "district": "Miami-Dade",
+   "leaid": "1200390",
+   "zip": "33143",
+   "phone": "(305)740-0509",
+   "enrollment": 166,
+   "level": "middle"
+  },
+  {
+   "slug": "somerset-acad-ba-fl",
    "name": "Somerset Academy Bay Middle School",
    "nces": "120039008153",
    "state": "FL",
@@ -15929,7 +15955,7 @@
    "level": "middle"
   },
   {
-   "slug": "somerset-acad-boca-ms",
+   "slug": "somerset-acad-bo-fl",
    "name": "Somerset Academy Boca Middle School",
    "nces": "120150008275",
    "state": "FL",
@@ -15942,85 +15968,7 @@
    "level": "middle"
   },
   {
-   "slug": "somerset-acad-canyons-hs",
-   "name": "Somerset Academy Canyons High School",
-   "nces": "120150008231",
-   "state": "FL",
-   "city": "Boynton Beach",
-   "district": "Palm Beach",
-   "leaid": "1201500",
-   "zip": "33472",
-   "phone": "(561)732-8252",
-   "enrollment": 1024,
-   "level": "high"
-  },
-  {
-   "slug": "somerset-acad-canyons-ms",
-   "name": "Somerset Academy Canyons Middle School",
-   "nces": "120150008251",
-   "state": "FL",
-   "city": "Boynton Beach",
-   "district": "Palm Beach",
-   "leaid": "1201500",
-   "zip": "33472",
-   "phone": "(561)732-8252",
-   "enrollment": 597,
-   "level": "middle"
-  },
-  {
-   "slug": "somerset-acad-ch-high-homestead",
-   "name": "Somerset Academy Charter High School (South Homestead)",
-   "nces": "120039007971",
-   "state": "FL",
-   "city": "Homestead",
-   "district": "Miami-Dade",
-   "leaid": "1200390",
-   "zip": "33030",
-   "phone": "(305)258-7497",
-   "enrollment": 497,
-   "level": "high"
-  },
-  {
-   "slug": "somerset-acad-ch-high-miramar",
-   "name": "Somerset Academy Charter High School Miramar Campus",
-   "nces": "120018007921",
-   "state": "FL",
-   "city": "Miramar",
-   "district": "Broward",
-   "leaid": "1200180",
-   "zip": "33025",
-   "phone": "(954)435-1570",
-   "enrollment": 325,
-   "level": "high"
-  },
-  {
-   "slug": "somerset-acad-ch-hs-homestead-fl",
-   "name": "Somerset Academy Charter High School",
-   "nces": "120039003975",
-   "state": "FL",
-   "city": "Homestead",
-   "district": "Miami-Dade",
-   "leaid": "1200390",
-   "zip": "33032",
-   "phone": "(305)257-3737",
-   "enrollment": 971,
-   "level": "high"
-  },
-  {
-   "slug": "somerset-acad-ch-hs-pembroke-pines-fl",
-   "name": "Somerset Academy Charter High",
-   "nces": "120018003823",
-   "state": "FL",
-   "city": "Pembroke Pines",
-   "district": "Broward",
-   "leaid": "1200180",
-   "zip": "33029",
-   "phone": "(954)442-0233",
-   "enrollment": 1450,
-   "level": "high"
-  },
-  {
-   "slug": "somerset-acad-ch-middle-homestead",
+   "slug": "somerset-acad-c-ivv",
    "name": "Somerset Academy Charter Middle School (South Homestead)",
    "nces": "120039007387",
    "state": "FL",
@@ -16033,17 +15981,30 @@
    "level": "middle"
   },
   {
-   "slug": "somerset-acad-ch-middle-miami",
-   "name": "Somerset Academy Charter Middle School (South Miami Campus)",
-   "nces": "120039007554",
+   "slug": "somerset-acad-ca-fl",
+   "name": "Somerset Academy Canyons High School",
+   "nces": "120150008231",
    "state": "FL",
-   "city": "South Miami",
+   "city": "Boynton Beach",
+   "district": "Palm Beach",
+   "leaid": "1201500",
+   "zip": "33472",
+   "phone": "(561)732-8252",
+   "enrollment": 1024,
+   "level": "high"
+  },
+  {
+   "slug": "somerset-acad-ch-fl",
+   "name": "Somerset Academy Charter High School (South Homestead)",
+   "nces": "120039007971",
+   "state": "FL",
+   "city": "Homestead",
    "district": "Miami-Dade",
    "leaid": "1200390",
-   "zip": "33143",
-   "phone": "(305)740-0509",
-   "enrollment": 166,
-   "level": "middle"
+   "zip": "33030",
+   "phone": "(305)258-7497",
+   "enrollment": 497,
+   "level": "high"
   },
   {
    "slug": "somerset-acad-ch-ms",
@@ -16059,7 +16020,7 @@
    "level": "middle"
   },
   {
-   "slug": "somerset-acad-key-ch-hs",
+   "slug": "somerset-acad-ke-fl",
    "name": "Somerset Academy Key Charter High School",
    "nces": "120018008546",
    "state": "FL",
@@ -16072,33 +16033,7 @@
    "level": "high"
   },
   {
-   "slug": "somerset-acad-key-ms",
-   "name": "Somerset Academy Key Middle School",
-   "nces": "120018008232",
-   "state": "FL",
-   "city": "Miami",
-   "district": "Broward",
-   "leaid": "1200180",
-   "zip": "33143",
-   "phone": "(954)481-0602",
-   "enrollment": 370,
-   "level": "middle"
-  },
-  {
-   "slug": "somerset-acad-middle-eagle",
-   "name": "Somerset Academy-Middle Eagle Campus",
-   "nces": "120048007902",
-   "state": "FL",
-   "city": "Jacksonville",
-   "district": "Duval",
-   "leaid": "1200480",
-   "zip": "32218",
-   "phone": "(904)503-0661",
-   "enrollment": 177,
-   "level": "middle"
-  },
-  {
-   "slug": "somerset-acad-middle-miramar",
+   "slug": "somerset-acad-m-cxk",
    "name": "Somerset Academy Middle (Miramar Campus)",
    "nces": "120018004472",
    "state": "FL",
@@ -16108,6 +16043,19 @@
    "zip": "33027",
    "phone": "(305)829-2406",
    "enrollment": 409,
+   "level": "middle"
+  },
+  {
+   "slug": "somerset-acad-mi-fl",
+   "name": "Somerset Academy-Middle Eagle Campus",
+   "nces": "120048007902",
+   "state": "FL",
+   "city": "Jacksonville",
+   "district": "Duval",
+   "leaid": "1200480",
+   "zip": "32218",
+   "phone": "(904)503-0661",
+   "enrollment": 177,
    "level": "middle"
   },
   {
@@ -16124,7 +16072,7 @@
    "level": "middle"
   },
   {
-   "slug": "somerset-acad-riverside-ch-ms",
+   "slug": "somerset-acad-ri-fl",
    "name": "Somerset Academy Riverside Charter Middle School",
    "nces": "120018008195",
    "state": "FL",
@@ -16137,7 +16085,7 @@
    "level": "middle"
   },
   {
-   "slug": "somerset-acad-village-ch-ms",
+   "slug": "somerset-acad-vi-fl",
    "name": "Somerset Academy Village Charter Middle School",
    "nces": "120018007806",
    "state": "FL",
@@ -16150,7 +16098,7 @@
    "level": "middle"
   },
   {
-   "slug": "somerset-acad-wellington-hs",
+   "slug": "somerset-acad-we-fl",
    "name": "Somerset Academy Wellington High School",
    "nces": "120150010696",
    "state": "FL",
@@ -16163,7 +16111,7 @@
    "level": "high"
   },
   {
-   "slug": "somerset-arts-conservatory",
+   "slug": "somerset-arts-co-fl",
    "name": "Somerset Arts Conservatory",
    "nces": "120018004463",
    "state": "FL",
@@ -16176,33 +16124,20 @@
    "level": "high"
   },
   {
-   "slug": "somerset-career-acad",
-   "name": "Somerset Career Academy",
-   "nces": "120177010891",
+   "slug": "somerset-boynto-fl",
+   "name": "Somerset Academy Canyons Middle School",
+   "nces": "120150008251",
    "state": "FL",
-   "city": "Port Saint Lucie",
-   "district": "St. Lucie",
-   "leaid": "1201770",
-   "zip": "34986",
-   "phone": "(772)301-1711",
-   "enrollment": 40,
-   "level": "high"
+   "city": "Boynton Beach",
+   "district": "Palm Beach",
+   "leaid": "1201500",
+   "zip": "33472",
+   "phone": "(561)732-8252",
+   "enrollment": 597,
+   "level": "middle"
   },
   {
-   "slug": "somerset-college-prep-acad",
-   "name": "Somerset College Preparatory Academy",
-   "nces": "120177008089",
-   "state": "FL",
-   "city": "Port Saint Lucie",
-   "district": "St. Lucie",
-   "leaid": "1201770",
-   "zip": "34986",
-   "phone": "(772)343-7028",
-   "enrollment": 1463,
-   "level": "high"
-  },
-  {
-   "slug": "somerset-college-prep-acad-hs",
+   "slug": "somerset-c-miami-fl",
    "name": "Somerset College Preparatory Academy South High School",
    "nces": "120039008993",
    "state": "FL",
@@ -16215,7 +16150,46 @@
    "level": "high"
   },
   {
-   "slug": "somerset-island-prep",
+   "slug": "somerset-career-fl",
+   "name": "Somerset Career Academy",
+   "nces": "120177010891",
+   "state": "FL",
+   "city": "Port Saint Lucie",
+   "district": "St. Lucie",
+   "leaid": "1201770",
+   "zip": "34986",
+   "phone": "(772)301-1711",
+   "enrollment": 40,
+   "level": "high"
+  },
+  {
+   "slug": "somerset-college-fl",
+   "name": "Somerset College Preparatory Academy",
+   "nces": "120177008089",
+   "state": "FL",
+   "city": "Port Saint Lucie",
+   "district": "St. Lucie",
+   "leaid": "1201770",
+   "zip": "34986",
+   "phone": "(772)343-7028",
+   "enrollment": 1463,
+   "level": "high"
+  },
+  {
+   "slug": "somerset-homest-fl",
+   "name": "Somerset Academy Charter High School",
+   "nces": "120039003975",
+   "state": "FL",
+   "city": "Homestead",
+   "district": "Miami-Dade",
+   "leaid": "1200390",
+   "zip": "33032",
+   "phone": "(305)257-3737",
+   "enrollment": 971,
+   "level": "high"
+  },
+  {
+   "slug": "somerset-island-fl",
    "name": "Somerset Island Prep",
    "nces": "120132007960",
    "state": "FL",
@@ -16228,20 +16202,46 @@
    "level": "high"
   },
   {
-   "slug": "somerset-prep-acad-ch-high-at-lauderda",
-   "name": "Somerset Preparatory Academy Charter High at North Lauderda",
-   "nces": "120018007912",
+   "slug": "somerset-mirama-fl",
+   "name": "Somerset Academy Charter High School Miramar Campus",
+   "nces": "120018007921",
    "state": "FL",
-   "city": "North Lauderdale",
+   "city": "Miramar",
    "district": "Broward",
    "leaid": "1200180",
-   "zip": "33068",
-   "phone": "(954)718-5065",
-   "enrollment": 349,
+   "zip": "33025",
+   "phone": "(954)435-1570",
+   "enrollment": 325,
    "level": "high"
   },
   {
-   "slug": "somerset-prep-acad-high-homestead",
+   "slug": "somerset-pembro-fl",
+   "name": "Somerset Academy Charter High",
+   "nces": "120018003823",
+   "state": "FL",
+   "city": "Pembroke Pines",
+   "district": "Broward",
+   "leaid": "1200180",
+   "zip": "33029",
+   "phone": "(954)442-0233",
+   "enrollment": 1450,
+   "level": "high"
+  },
+  {
+   "slug": "somerset-prep-a-jw0",
+   "name": "Somerset Preparatory Academy Middle School (Homestead)",
+   "nces": "120039008688",
+   "state": "FL",
+   "city": "Homestead",
+   "district": "Miami-Dade",
+   "leaid": "1200390",
+   "zip": "33035",
+   "phone": "(786)574-5287",
+   "enrollment": 385,
+   "level": "middle"
+  },
+  {
+   "slug": "somerset-prep-a-jxp",
    "name": "Somerset Preparatory Academy High School Homestead",
    "nces": "120039008749",
    "state": "FL",
@@ -16254,17 +16254,17 @@
    "level": "high"
   },
   {
-   "slug": "somerset-prep-acad-middle-homestead",
-   "name": "Somerset Preparatory Academy Middle School (Homestead)",
-   "nces": "120039008688",
+   "slug": "somerset-prep-ac-fl",
+   "name": "Somerset Preparatory Academy Charter High at North Lauderda",
+   "nces": "120018007912",
    "state": "FL",
-   "city": "Homestead",
-   "district": "Miami-Dade",
-   "leaid": "1200390",
-   "zip": "33035",
-   "phone": "(786)574-5287",
-   "enrollment": 385,
-   "level": "middle"
+   "city": "North Lauderdale",
+   "district": "Broward",
+   "leaid": "1200180",
+   "zip": "33068",
+   "phone": "(954)718-5065",
+   "enrollment": 349,
+   "level": "high"
   },
   {
    "slug": "somerset-prep-ch-ms",
@@ -16501,32 +16501,6 @@
    "level": "middle"
   },
   {
-   "slug": "southwest-ms-lakeland-fl",
-   "name": "Southwest Middle School",
-   "nces": "120159001705",
-   "state": "FL",
-   "city": "Lakeland",
-   "district": "Polk",
-   "leaid": "1201590",
-   "zip": "33803",
-   "phone": "(863)499-2840",
-   "enrollment": 746,
-   "level": "middle"
-  },
-  {
-   "slug": "southwest-ms-palm-bay-fl",
-   "name": "Southwest Middle School",
-   "nces": "120015002590",
-   "state": "FL",
-   "city": "Palm Bay",
-   "district": "Brevard",
-   "leaid": "1200150",
-   "zip": "32909",
-   "phone": "(321)952-5800",
-   "enrollment": 997,
-   "level": "middle"
-  },
-  {
    "slug": "southwestern-ms-fl",
    "name": "Southwestern Middle School",
    "nces": "120192002009",
@@ -16566,7 +16540,7 @@
    "level": "high"
   },
   {
-   "slug": "spanish-river-comm-hs",
+   "slug": "spanish-river-co-fl",
    "name": "Spanish River Community High School",
    "nces": "120150002383",
    "state": "FL",
@@ -16592,33 +16566,7 @@
    "level": "high"
   },
   {
-   "slug": "sports-leadership-arts-management-ch-high-nort",
-   "name": "Sports Leadership Arts Management Charter High School (Nort",
-   "nces": "120039008726",
-   "state": "FL",
-   "city": "North Miami Beach",
-   "district": "Miami-Dade",
-   "leaid": "1200390",
-   "zip": "33162",
-   "phone": "(305)333-5702",
-   "enrollment": 278,
-   "level": "high"
-  },
-  {
-   "slug": "sports-leadership-arts-management-ch-hs",
-   "name": "Sports Leadership Arts Management Charter High School",
-   "nces": "120039007845",
-   "state": "FL",
-   "city": "Miami",
-   "district": "Miami-Dade",
-   "leaid": "1200390",
-   "zip": "33136",
-   "phone": "(305)326-0003",
-   "enrollment": 986,
-   "level": "high"
-  },
-  {
-   "slug": "sports-leadership-arts-management-slam",
+   "slug": "sports-le-kissim-fl",
    "name": "Sports Leadership Arts Management (Slam)",
    "nces": "120147008627",
    "state": "FL",
@@ -16631,33 +16579,33 @@
    "level": "middle"
   },
   {
-   "slug": "sports-leadership-management-acad-tampa",
-   "name": "Sports Leadership and Management Academy (Tampa)",
-   "nces": "120087008549",
+   "slug": "sports-le-west-p-fl",
+   "name": "Sports Leadership and Management (Slam) Middle School Palm",
+   "nces": "120150008562",
    "state": "FL",
-   "city": "Tampa",
-   "district": "Hillsborough",
-   "leaid": "1200870",
-   "zip": "33625",
-   "phone": "(813)920-8802",
-   "enrollment": 580,
-   "level": "high"
+   "city": "West Palm Beach",
+   "district": "Palm Beach",
+   "leaid": "1201500",
+   "zip": "33406",
+   "phone": "(561)641-4449",
+   "enrollment": 324,
+   "level": "middle"
   },
   {
-   "slug": "sports-leadership-management-ch-middle-scho",
-   "name": "Sports Leadership and Management Charter School Middle Scho",
-   "nces": "120039008248",
+   "slug": "sports-lea-miami-fl",
+   "name": "Sports Leadership Arts Management Charter High School",
+   "nces": "120039007845",
    "state": "FL",
    "city": "Miami",
    "district": "Miami-Dade",
    "leaid": "1200390",
    "zip": "33136",
    "phone": "(305)326-0003",
-   "enrollment": 893,
-   "level": "middle"
+   "enrollment": 986,
+   "level": "high"
   },
   {
-   "slug": "sports-leadership-management-slam-middle-nor",
+   "slug": "sports-lea-north-fl",
    "name": "Sports Leadership and Management (Slam) Middle School - Nor",
    "nces": "120039008621",
    "state": "FL",
@@ -16670,17 +16618,43 @@
    "level": "middle"
   },
   {
-   "slug": "sports-leadership-management-slam-middle-palm",
-   "name": "Sports Leadership and Management (Slam) Middle School Palm",
-   "nces": "120150008562",
+   "slug": "sports-lea-tampa-fl",
+   "name": "Sports Leadership and Management Academy (Tampa)",
+   "nces": "120087008549",
    "state": "FL",
-   "city": "West Palm Beach",
-   "district": "Palm Beach",
-   "leaid": "1201500",
-   "zip": "33406",
-   "phone": "(561)641-4449",
-   "enrollment": 324,
+   "city": "Tampa",
+   "district": "Hillsborough",
+   "leaid": "1200870",
+   "zip": "33625",
+   "phone": "(813)920-8802",
+   "enrollment": 580,
+   "level": "high"
+  },
+  {
+   "slug": "sports-leadersh-jjs",
+   "name": "Sports Leadership and Management Charter School Middle Scho",
+   "nces": "120039008248",
+   "state": "FL",
+   "city": "Miami",
+   "district": "Miami-Dade",
+   "leaid": "1200390",
+   "zip": "33136",
+   "phone": "(305)326-0003",
+   "enrollment": 893,
    "level": "middle"
+  },
+  {
+   "slug": "sports-leadershi-fl",
+   "name": "Sports Leadership Arts Management Charter High School (Nort",
+   "nces": "120039008726",
+   "state": "FL",
+   "city": "North Miami Beach",
+   "district": "Miami-Dade",
+   "leaid": "1200390",
+   "zip": "33162",
+   "phone": "(305)333-5702",
+   "enrollment": 278,
+   "level": "high"
   },
   {
    "slug": "spoto-hs",
@@ -16761,7 +16735,7 @@
    "level": "middle"
   },
   {
-   "slug": "st-johns-co-jail-djj",
+   "slug": "st-johns-co-jail-fl",
    "name": "St. Johns County Jail (Djj)",
    "nces": "120174003931",
    "state": "FL",
@@ -16800,7 +16774,7 @@
    "level": "high"
   },
   {
-   "slug": "st-lucie-centennial-hs",
+   "slug": "st-lucie-centenn-fl",
    "name": "St. Lucie West Centennial High",
    "nces": "120177003503",
    "state": "FL",
@@ -16813,7 +16787,7 @@
    "level": "high"
   },
   {
-   "slug": "st-lucie-co-jail-rock-road-acad",
+   "slug": "st-lucie-co-jail-fl",
    "name": "St Lucie County Jail - Rock Road Academy",
    "nces": "120177003932",
    "state": "FL",
@@ -16826,20 +16800,7 @@
    "level": "high"
   },
   {
-   "slug": "st-petersburg-collegiate-high-pinellas",
-   "name": "St. Petersburg Collegiate High School North Pinellas",
-   "nces": "120156008862",
-   "state": "FL",
-   "city": "Tarpon Springs",
-   "district": "Pinellas",
-   "leaid": "1201560",
-   "zip": "34689",
-   "phone": "(727)341-3521",
-   "enrollment": 223,
-   "level": "high"
-  },
-  {
-   "slug": "st-petersburg-collegiate-hs",
+   "slug": "st-peters-st-pet-fl",
    "name": "St. Petersburg Collegiate High School",
    "nces": "120156004033",
    "state": "FL",
@@ -16852,7 +16813,7 @@
    "level": "high"
   },
   {
-   "slug": "st-petersburg-collegiate-stem-hs",
+   "slug": "st-petersburg-c-b7u",
    "name": "St. Petersburg Collegiate Stem High School",
    "nces": "120156010698",
    "state": "FL",
@@ -16862,6 +16823,19 @@
    "zip": "33701",
    "phone": "(727)302-6883",
    "enrollment": 220,
+   "level": "high"
+  },
+  {
+   "slug": "st-petersburg-co-fl",
+   "name": "St. Petersburg Collegiate High School North Pinellas",
+   "nces": "120156008862",
+   "state": "FL",
+   "city": "Tarpon Springs",
+   "district": "Pinellas",
+   "leaid": "1201560",
+   "zip": "34689",
+   "phone": "(727)341-3521",
+   "enrollment": 223,
    "level": "high"
   },
   {
@@ -16878,7 +16852,7 @@
    "level": "high"
   },
   {
-   "slug": "stanton-college-prep",
+   "slug": "stanton-college-fl",
    "name": "Stanton College Preparatory",
    "nces": "120048000706",
    "state": "FL",
@@ -16891,20 +16865,7 @@
    "level": "high"
   },
   {
-   "slug": "state-college-fla-collegiate-venice",
-   "name": "State College of Fla Collegiate School-Venice",
-   "nces": "120168008787",
-   "state": "FL",
-   "city": "Venice",
-   "district": "Sarasota",
-   "leaid": "1201680",
-   "zip": "34293",
-   "phone": "(941)408-1430",
-   "enrollment": 290,
-   "level": "high"
-  },
-  {
-   "slug": "state-college-florida-collegiate",
+   "slug": "state-col-braden-fl",
    "name": "State College of Florida Collegiate School",
    "nces": "120123007901",
    "state": "FL",
@@ -16914,6 +16875,19 @@
    "zip": "34207",
    "phone": "(941)752-5491",
    "enrollment": 485,
+   "level": "high"
+  },
+  {
+   "slug": "state-college-fl-fl",
+   "name": "State College of Fla Collegiate School-Venice",
+   "nces": "120168008787",
+   "state": "FL",
+   "city": "Venice",
+   "district": "Sarasota",
+   "leaid": "1201680",
+   "zip": "34293",
+   "phone": "(941)408-1430",
+   "enrollment": 290,
    "level": "high"
   },
   {
@@ -16930,7 +16904,7 @@
    "level": "high"
   },
   {
-   "slug": "stellar-leadership-acad",
+   "slug": "stellar-leadersh-fl",
    "name": "Stellar Leadership Academy",
    "nces": "120039005495",
    "state": "FL",
@@ -16943,7 +16917,7 @@
    "level": "high"
   },
   {
-   "slug": "stewart-middle-magnet",
+   "slug": "stewart-middle-m-fl",
    "name": "Stewart Middle Magnet School",
    "nces": "120087000917",
    "state": "FL",
@@ -17034,7 +17008,7 @@
    "level": "middle"
   },
   {
-   "slug": "student-leadership-acad",
+   "slug": "student-leadersh-fl",
    "name": "Student Leadership Academy",
    "nces": "120168004203",
    "state": "FL",
@@ -17047,20 +17021,7 @@
    "level": "middle"
   },
   {
-   "slug": "success-acad-at-ghazvini-learning-ctr",
-   "name": "Success Academy at Ghazvini Learning Center",
-   "nces": "120111007831",
-   "state": "FL",
-   "city": "Tallahassee",
-   "district": "Leon",
-   "leaid": "1201110",
-   "zip": "32304",
-   "phone": "(850)488-2087",
-   "enrollment": 130,
-   "level": "high"
-  },
-  {
-   "slug": "success-academy-fort-myers-fl",
+   "slug": "success-a-fort-m-fl",
    "name": "Success Academy",
    "nces": "120108003077",
    "state": "FL",
@@ -17073,7 +17034,7 @@
    "level": "high"
   },
   {
-   "slug": "success-academy-pensacola-fl",
+   "slug": "success-a-pensac-fl",
    "name": "Success Academy",
    "nces": "120051002557",
    "state": "FL",
@@ -17083,6 +17044,19 @@
    "zip": "32526",
    "phone": "(850)941-6100",
    "enrollment": 236,
+   "level": "high"
+  },
+  {
+   "slug": "success-acad-at-fl",
+   "name": "Success Academy at Ghazvini Learning Center",
+   "nces": "120111007831",
+   "state": "FL",
+   "city": "Tallahassee",
+   "district": "Leon",
+   "leaid": "1201110",
+   "zip": "32304",
+   "phone": "(850)488-2087",
+   "enrollment": 130,
    "level": "high"
   },
   {
@@ -17099,7 +17073,7 @@
    "level": "high"
   },
   {
-   "slug": "suncoast-polytechnical-hs",
+   "slug": "suncoast-polytec-fl",
    "name": "Suncoast Polytechnical High School",
    "nces": "120168007003",
    "state": "FL",
@@ -17112,7 +17086,7 @@
    "level": "high"
   },
   {
-   "slug": "suncoast-tech-college",
+   "slug": "suncoast-tech-co-fl",
    "name": "Suncoast Technical College",
    "nces": "120168001861",
    "state": "FL",
@@ -17125,7 +17099,7 @@
    "level": "high"
   },
   {
-   "slug": "suned-high-broward-ft-lauderdale-fl",
+   "slug": "suned-hig-ft-lau-fl",
    "name": "Suned High of South Broward",
    "nces": "120018008861",
    "state": "FL",
@@ -17138,7 +17112,7 @@
    "level": "high"
   },
   {
-   "slug": "suned-high-broward-margate-fl",
+   "slug": "suned-hig-margat-fl",
    "name": "Suned High School of North Broward",
    "nces": "120018008386",
    "state": "FL",
@@ -17203,7 +17177,7 @@
    "level": "middle"
   },
   {
-   "slug": "sunshine-high-greater-orlando",
+   "slug": "sunshine-high-gr-fl",
    "name": "Sunshine High School-Greater Orlando Campus",
    "nces": "120144008152",
    "state": "FL",
@@ -17242,7 +17216,7 @@
    "level": "middle"
   },
   {
-   "slug": "sw-fl-addiction-services-vince-smith-ctr",
+   "slug": "sw-fl-addiction-fl",
    "name": "Sw Fl Addiction Services-the Vince Smith Center",
    "nces": "120108006891",
    "state": "FL",
@@ -17255,7 +17229,7 @@
    "level": "high"
   },
   {
-   "slug": "sw-florida-juvenile-detention-ctr",
+   "slug": "sw-florida-juven-fl",
    "name": "Southwest Florida Juvenile Detention Center",
    "nces": "120108002334",
    "state": "FL",
@@ -17281,6 +17255,32 @@
    "level": "high"
   },
   {
+   "slug": "sw-ms-lakela-fl",
+   "name": "Southwest Middle School",
+   "nces": "120159001705",
+   "state": "FL",
+   "city": "Lakeland",
+   "district": "Polk",
+   "leaid": "1201590",
+   "zip": "33803",
+   "phone": "(863)499-2840",
+   "enrollment": 746,
+   "level": "middle"
+  },
+  {
+   "slug": "sw-ms-palm-b-fl",
+   "name": "Southwest Middle School",
+   "nces": "120015002590",
+   "state": "FL",
+   "city": "Palm Bay",
+   "district": "Brevard",
+   "leaid": "1200150",
+   "zip": "32909",
+   "phone": "(321)952-5800",
+   "enrollment": 997,
+   "level": "middle"
+  },
+  {
    "slug": "swift-creek-ms-fl",
    "name": "Swift Creek Middle School",
    "nces": "120111003000",
@@ -17294,7 +17294,7 @@
    "level": "middle"
   },
   {
-   "slug": "switzerland-point-ms",
+   "slug": "switzerland-poin-fl",
    "name": "Switzerland Point Middle School",
    "nces": "120174002898",
    "state": "FL",
@@ -17320,7 +17320,7 @@
    "level": "high"
   },
   {
-   "slug": "tallahassee-collegiate-acad",
+   "slug": "tallahassee-coll-fl",
    "name": "Tallahassee Collegiate Academy",
    "nces": "120201910838",
    "state": "FL",
@@ -17398,7 +17398,7 @@
    "level": "middle"
   },
   {
-   "slug": "taylor-co-jail-services",
+   "slug": "taylor-co-jail-s-fl",
    "name": "Taylor County Jail Services",
    "nces": "120186007844",
    "state": "FL",
@@ -17502,7 +17502,7 @@
    "level": "middle"
   },
   {
-   "slug": "terra-environmental-research-institute",
+   "slug": "terra-environmen-fl",
    "name": "Terra Environmental Research Institute",
    "nces": "120039007634",
    "state": "FL",
@@ -17580,7 +17580,7 @@
    "level": "high"
   },
   {
-   "slug": "thomas-jefferson-ms-fl",
+   "slug": "thomas-jefferson-fl",
    "name": "Thomas Jefferson Middle School",
    "nces": "120015000125",
    "state": "FL",
@@ -17632,7 +17632,7 @@
    "level": "middle"
   },
   {
-   "slug": "thurgood-marshall-fundamental",
+   "slug": "thurgood-marshal-fl",
    "name": "Thurgood Marshall Fundamental",
    "nces": "120156004135",
    "state": "FL",
@@ -17827,7 +17827,7 @@
    "level": "middle"
   },
   {
-   "slug": "turner-guilford-knight",
+   "slug": "turner-guilford-fl",
    "name": "Turner/Guilford/Knight",
    "nces": "120039007278",
    "state": "FL",
@@ -17905,7 +17905,7 @@
    "level": "middle"
   },
   {
-   "slug": "ucp-transitional-learning-acad-ch",
+   "slug": "ucp-transitional-fl",
    "name": "Ucp Transitional Learning Academy Charter",
    "nces": "120144007944",
    "state": "FL",
@@ -17983,7 +17983,7 @@
    "level": "middle"
   },
   {
-   "slug": "union-virtual-franchise",
+   "slug": "union-virtual-fr-fl",
    "name": "Union Virtual Franchise",
    "nces": "120189007804",
    "state": "FL",
@@ -17996,7 +17996,7 @@
    "level": "high"
   },
   {
-   "slug": "universal-education-ctr",
+   "slug": "universal-educat-fl",
    "name": "Universal Education Center",
    "nces": "120144007612",
    "state": "FL",
@@ -18035,7 +18035,7 @@
    "level": "high"
   },
   {
-   "slug": "upper-keys-academic-connections-excellence",
+   "slug": "upper-keys-acade-fl",
    "name": "Upper Keys Academic Connections for Excellence",
    "nces": "120132008731",
    "state": "FL",
@@ -18139,7 +18139,7 @@
    "level": "high"
   },
   {
-   "slug": "victory-ch-tampa-6-12",
+   "slug": "victory-ch-tampa-fl",
    "name": "Victory Charter School Tampa 6-12",
    "nces": "120087010671",
    "state": "FL",
@@ -18256,7 +18256,7 @@
    "level": "high"
   },
   {
-   "slug": "w-pasco-education-acad",
+   "slug": "w-pasco-educatio-fl",
    "name": "West Pasco Education Academy",
    "nces": "120153002237",
    "state": "FL",
@@ -18334,7 +18334,7 @@
    "level": "middle"
   },
   {
-   "slug": "walker-middle-magnet",
+   "slug": "walker-middle-ma-fl",
    "name": "Walker Middle Magnet School",
    "nces": "120087008049",
    "state": "FL",
@@ -18373,7 +18373,7 @@
    "level": "high"
   },
   {
-   "slug": "walton-co-jail-program",
+   "slug": "walton-co-jail-p-fl",
    "name": "Walton County Jail Program",
    "nces": "120198007918",
    "state": "FL",
@@ -18412,7 +18412,7 @@
    "level": "middle"
   },
   {
-   "slug": "warrington-prep-acad",
+   "slug": "warrington-prep-fl",
    "name": "Warrington Preparatory Academy",
    "nces": "120051000815",
    "state": "FL",
@@ -18425,7 +18425,7 @@
    "level": "middle"
   },
   {
-   "slug": "washington-institute-specialized-education",
+   "slug": "washington-insti-fl",
    "name": "Washington Institute for Specialized Education",
    "nces": "120201007647",
    "state": "FL",
@@ -18529,7 +18529,7 @@
    "level": "high"
   },
   {
-   "slug": "wellington-landings-ms",
+   "slug": "wellington-landi-fl",
    "name": "Wellington Landings Middle",
    "nces": "120150002578",
    "state": "FL",
@@ -18542,7 +18542,7 @@
    "level": "middle"
   },
   {
-   "slug": "wendell-krinn-tech-hs",
+   "slug": "wendell-krinn-te-fl",
    "name": "Wendell Krinn Technical High School",
    "nces": "120153008638",
    "state": "FL",
@@ -18672,7 +18672,7 @@
    "level": "high"
   },
   {
-   "slug": "western-pines-comm-ms",
+   "slug": "western-pines-co-fl",
    "name": "Western Pines Community Middle",
    "nces": "120150003225",
    "state": "FL",
@@ -18698,7 +18698,7 @@
    "level": "middle"
   },
   {
-   "slug": "westland-hialeah-shs",
+   "slug": "westland-hialeah-fl",
    "name": "Westland Hialeah Senior High School",
    "nces": "120039005861",
    "state": "FL",
@@ -18763,7 +18763,7 @@
    "level": "middle"
   },
   {
-   "slug": "westwood-ms-gainesville-fl",
+   "slug": "westwood-gaines-fl",
    "name": "Westwood Middle School",
    "nces": "120003000012",
    "state": "FL",
@@ -18776,7 +18776,7 @@
    "level": "middle"
   },
   {
-   "slug": "westwood-ms-winter-haven-fl",
+   "slug": "westwood-winter-fl",
    "name": "Westwood Middle School",
    "nces": "120159001729",
    "state": "FL",
@@ -18815,7 +18815,7 @@
    "level": "high"
   },
   {
-   "slug": "whiddon-rodgers-education-ctr",
+   "slug": "whiddon-rodgers-fl",
    "name": "Whiddon Rodgers Education Center",
    "nces": "120018003027",
    "state": "FL",
@@ -18893,7 +18893,7 @@
    "level": "high"
   },
   {
-   "slug": "william-montford-iii-ms",
+   "slug": "william-montford-fl",
    "name": "William J Montford Iii Middle School",
    "nces": "120111006856",
    "state": "FL",
@@ -18919,7 +18919,7 @@
    "level": "high"
   },
   {
-   "slug": "william-turner-tech-arts-hs",
+   "slug": "william-turner-t-fl",
    "name": "William H. Turner Technical Arts High School",
    "nces": "120039001478",
    "state": "FL",
@@ -18932,7 +18932,7 @@
    "level": "high"
   },
   {
-   "slug": "williams-middle-magnet",
+   "slug": "williams-middle-fl",
    "name": "Williams Middle Magnet School",
    "nces": "120087001035",
    "state": "FL",
@@ -19036,7 +19036,7 @@
    "level": "high"
   },
   {
-   "slug": "winthrop-college-prep-acad",
+   "slug": "winthrop-college-fl",
    "name": "Winthrop College Prep Academy",
    "nces": "120087008893",
    "state": "FL",
@@ -19062,7 +19062,7 @@
    "level": "high"
   },
   {
-   "slug": "withlacoochee-tech-college",
+   "slug": "withlacoochee-te-fl",
    "name": "Withlacoochee Technical College",
    "nces": "120027000315",
    "state": "FL",
@@ -19127,7 +19127,7 @@
    "level": "middle"
   },
   {
-   "slug": "workforce-advantage-acad-ch",
+   "slug": "workforce-advant-fl",
    "name": "Workforce Advantage Academy Charter",
    "nces": "120144004011",
    "state": "FL",
@@ -19179,7 +19179,7 @@
    "level": "high"
   },
   {
-   "slug": "young-mens-womens-leadership-acad-at-eugene-butler",
+   "slug": "young-mens-women-fl",
    "name": "Young Mens/Womens Leadership Academy at Eugene J Butler",
    "nces": "120048008436",
    "state": "FL",
@@ -19205,7 +19205,7 @@
    "level": "middle"
   },
   {
-   "slug": "young-parent-education-program",
+   "slug": "young-parent-edu-fl",
    "name": "Young Parent Education Program",
    "nces": "120108002200",
    "state": "FL",
@@ -19218,7 +19218,7 @@
    "level": "high"
   },
   {
-   "slug": "young-womens-prep-acad",
+   "slug": "young-womens-pre-fl",
    "name": "Young Womens Preparatory Academy",
    "nces": "120039007016",
    "state": "FL",
@@ -19270,7 +19270,7 @@
    "level": "middle"
   },
   {
-   "slug": "zenith-accelerated-acad",
+   "slug": "zenith-accelerat-fl",
    "name": "Zenith Accelerated Academy",
    "nces": "120147000920",
    "state": "FL",

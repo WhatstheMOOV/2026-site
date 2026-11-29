@@ -4,7 +4,7 @@
  "count": 126,
  "schools": [
   {
-   "slug": "achievement-first-providence-h",
+   "slug": "achievement-firs-ri",
    "name": "Achievement First Providence H",
    "nces": "440002100538",
    "state": "RI",
@@ -17,7 +17,7 @@
    "level": "high"
   },
   {
-   "slug": "af-iluminar-mayoral-middle-sch",
+   "slug": "af-iluminar-mayo-ri",
    "name": "AF Iluminar Mayoral Middle Sch",
    "nces": "440002100527",
    "state": "RI",
@@ -30,7 +30,7 @@
    "level": "middle"
   },
   {
-   "slug": "af-providence-mayoral-ms",
+   "slug": "af-providence-ma-ri",
    "name": "AF Providence Mayoral Middle",
    "nces": "440002100515",
    "state": "RI",
@@ -43,7 +43,7 @@
    "level": "middle"
   },
   {
-   "slug": "alan-shawn-feinstein-ms-cov",
+   "slug": "alan-shawn-feins-ri",
    "name": "Alan Shawn Feinstein MS of Cov",
    "nces": "440021000465",
    "state": "RI",
@@ -56,7 +56,7 @@
    "level": "middle"
   },
   {
-   "slug": "apprenticeship-exploration-sch",
+   "slug": "apprenticeship-e-ri",
    "name": "Apprenticeship Exploration Sch",
    "nces": "440024000229",
    "state": "RI",
@@ -147,6 +147,32 @@
    "level": "middle"
   },
   {
+   "slug": "blackston-centra-ri",
+   "name": "Blackstone Valley Prep Jr High",
+   "nces": "440001500475",
+   "state": "RI",
+   "city": "Central Falls",
+   "district": "Blackstone Valley Prep A RI Mayoral Academy",
+   "leaid": "4400015",
+   "zip": "02863",
+   "phone": "(401)331-3533",
+   "enrollment": 323,
+   "level": "middle"
+  },
+  {
+   "slug": "blackston-lincol-ri",
+   "name": "Blackstone Valley Prep Upper E",
+   "nces": "440001500513",
+   "state": "RI",
+   "city": "Lincoln",
+   "district": "Blackstone Valley Prep A RI Mayoral Academy",
+   "leaid": "4400015",
+   "zip": "02865",
+   "phone": "(401)649-0481",
+   "enrollment": 380,
+   "level": "middle"
+  },
+  {
    "slug": "blackstone-acad-ch",
    "name": "Blackstone Academy Charter",
    "nces": "440003600246",
@@ -160,7 +186,7 @@
    "level": "high"
   },
   {
-   "slug": "blackstone-valley-prep-hs",
+   "slug": "blackstone-valle-ri",
    "name": "Blackstone Valley Prep High",
    "nces": "440001500488",
    "state": "RI",
@@ -171,32 +197,6 @@
    "phone": "(401)405-0320",
    "enrollment": 405,
    "level": "high"
-  },
-  {
-   "slug": "blackstone-valley-prep-jr-hs",
-   "name": "Blackstone Valley Prep Jr High",
-   "nces": "440001500475",
-   "state": "RI",
-   "city": "Central Falls",
-   "district": "Blackstone Valley Prep A RI Mayoral Academy",
-   "leaid": "4400015",
-   "zip": "02863",
-   "phone": "(401)331-3533",
-   "enrollment": 323,
-   "level": "middle"
-  },
-  {
-   "slug": "blackstone-valley-prep-upper-e",
-   "name": "Blackstone Valley Prep Upper E",
-   "nces": "440001500513",
-   "state": "RI",
-   "city": "Lincoln",
-   "district": "Blackstone Valley Prep A RI Mayoral Academy",
-   "leaid": "4400015",
-   "zip": "02865",
-   "phone": "(401)649-0481",
-   "enrollment": 380,
-   "level": "middle"
   },
   {
    "slug": "bridge-academy-ri",
@@ -303,7 +303,7 @@
    "level": "high"
   },
   {
-   "slug": "chariho-career-tech-ctr",
+   "slug": "chariho-career-t-ri",
    "name": "Chariho Career and Tech Center",
    "nces": "440015000457",
    "state": "RI",
@@ -381,7 +381,7 @@
    "level": "high"
   },
   {
-   "slug": "cranston-career-tech-ctr",
+   "slug": "cranston-career-ri",
    "name": "Cranston Career & Tech Center",
    "nces": "440024000458",
    "state": "RI",
@@ -433,7 +433,7 @@
    "level": "high"
   },
   {
-   "slug": "davies-career-tech-hs",
+   "slug": "davies-career-te-ri",
    "name": "Davies Career-Tech High School",
    "nces": "440000400379",
    "state": "RI",
@@ -511,7 +511,7 @@
    "level": "high"
   },
   {
-   "slug": "e-providence-career-tech",
+   "slug": "e-providence-car-ri",
    "name": "East Providence Career Tech",
    "nces": "440033000459",
    "state": "RI",
@@ -563,7 +563,7 @@
    "level": "middle"
   },
   {
-   "slug": "excel-acad-rhode-island",
+   "slug": "excel-acad-rhode-ri",
    "name": "Excel Academy Rhode Island",
    "nces": "440120100543",
    "state": "RI",
@@ -576,20 +576,7 @@
    "level": "middle"
   },
   {
-   "slug": "exeter-greenwich-reg",
-   "name": "Exeter-West Greenwich Regional",
-   "nces": "440036000391",
-   "state": "RI",
-   "city": "West Greenwich",
-   "district": "Exeter-West Greenwich",
-   "leaid": "4400360",
-   "zip": "02817",
-   "phone": "(401)397-6893",
-   "enrollment": 452,
-   "level": "high"
-  },
-  {
-   "slug": "exeter-greenwich-reg-jr",
+   "slug": "exeter-gr-west-g-ri",
    "name": "Exeter-West Greenwich Reg. Jr.",
    "nces": "440036000390",
    "state": "RI",
@@ -600,6 +587,19 @@
    "phone": "(401)397-6897",
    "enrollment": 256,
    "level": "middle"
+  },
+  {
+   "slug": "exeter-greenwich-ri",
+   "name": "Exeter-West Greenwich Regional",
+   "nces": "440036000391",
+   "state": "RI",
+   "city": "West Greenwich",
+   "district": "Exeter-West Greenwich",
+   "leaid": "4400360",
+   "zip": "02817",
+   "phone": "(401)397-6893",
+   "enrollment": 452,
+   "level": "high"
   },
   {
    "slug": "founders-academy",
@@ -641,7 +641,7 @@
    "level": "middle"
   },
   {
-   "slug": "governor-christopher-delsesto",
+   "slug": "governor-christo-ri",
    "name": "Governor Christopher DelSesto",
    "nces": "440090000175",
    "state": "RI",
@@ -667,7 +667,7 @@
    "level": "high"
   },
   {
-   "slug": "highlander-secondary-ch-s",
+   "slug": "highlander-secon-ri",
    "name": "Highlander Secondary Charter S",
    "nces": "440003100521",
    "state": "RI",
@@ -849,7 +849,7 @@
    "level": "middle"
   },
   {
-   "slug": "metropolitan-career-tech-ctr-ri",
+   "slug": "metropolitan-car-ri",
    "name": "Metropolitan Career Tech Ctr",
    "nces": "440000300121",
    "state": "RI",
@@ -1018,7 +1018,7 @@
    "level": "middle"
   },
   {
-   "slug": "newport-area-career-tech-ctr",
+   "slug": "newport-area-car-ri",
    "name": "Newport Area Career Tech Ctr",
    "nces": "440072000460",
    "state": "RI",
@@ -1148,7 +1148,7 @@
    "level": "middle"
   },
   {
-   "slug": "providence-career-tech",
+   "slug": "providence-caree-ri",
    "name": "Providence Career Technical",
    "nces": "440090000467",
    "state": "RI",
@@ -1174,7 +1174,7 @@
    "level": "middle"
   },
   {
-   "slug": "raices-upper-dual-language-acd",
+   "slug": "raices-upper-dua-ri",
    "name": "Raices Upper Dual Language Acd",
    "nces": "440012000542",
    "state": "RI",
@@ -1382,7 +1382,7 @@
    "level": "high"
   },
   {
-   "slug": "trinity-acad-performing-art",
+   "slug": "trinity-acad-per-ri",
    "name": "Trinity Academy Performing Art",
    "nces": "440001800478",
    "state": "RI",
@@ -1395,7 +1395,7 @@
    "level": "high"
   },
   {
-   "slug": "urban-collaborative-program",
+   "slug": "urban-collaborat-ri",
    "name": "Urban Collaborative Program",
    "nces": "440000500271",
    "state": "RI",
@@ -1408,7 +1408,7 @@
    "level": "middle"
   },
   {
-   "slug": "village-green-virtual",
+   "slug": "village-green-vi-ri",
    "name": "Village Green Virtual",
    "nces": "440002500487",
    "state": "RI",
@@ -1421,7 +1421,7 @@
    "level": "high"
   },
   {
-   "slug": "vincent-gallagher-ms",
+   "slug": "vincent-gallaghe-ri",
    "name": "Vincent J. Gallagher Middle",
    "nces": "440099000260",
    "state": "RI",
@@ -1434,7 +1434,7 @@
    "level": "middle"
   },
   {
-   "slug": "w-cooley-acad-internationa",
+   "slug": "w-cooley-acad-in-ri",
    "name": "W B Cooley & Acad Internationa",
    "nces": "440090000209",
    "state": "RI",
@@ -1447,7 +1447,7 @@
    "level": "high"
   },
   {
-   "slug": "warwick-career-tech-ctr",
+   "slug": "warwick-career-t-ri",
    "name": "Warwick Career and Tech Center",
    "nces": "440111000462",
    "state": "RI",
@@ -1577,7 +1577,20 @@
    "level": "middle"
   },
   {
-   "slug": "woonsocket-career-an-tech-ctr",
+   "slug": "woonsocke-woonso-ri",
+   "name": "Woonsocket Middle @ Villa Nova",
+   "nces": "440120000517",
+   "state": "RI",
+   "city": "Woonsocket",
+   "district": "Woonsocket",
+   "leaid": "4401200",
+   "zip": "02895",
+   "phone": "(401)235-6125",
+   "enrollment": 542,
+   "level": "middle"
+  },
+  {
+   "slug": "woonsocket-caree-ri",
    "name": "Woonsocket Career an Tech Ctr.",
    "nces": "440120000464",
    "state": "RI",
@@ -1603,7 +1616,7 @@
    "level": "high"
   },
   {
-   "slug": "woonsocket-middle-at-hamlet",
+   "slug": "woonsocket-middl-ri",
    "name": "Woonsocket Middle at Hamlet",
    "nces": "440120000516",
    "state": "RI",
@@ -1616,20 +1629,7 @@
    "level": "middle"
   },
   {
-   "slug": "woonsocket-middle-villa-nova",
-   "name": "Woonsocket Middle @ Villa Nova",
-   "nces": "440120000517",
-   "state": "RI",
-   "city": "Woonsocket",
-   "district": "Woonsocket",
-   "leaid": "4401200",
-   "zip": "02895",
-   "phone": "(401)235-6125",
-   "enrollment": 542,
-   "level": "middle"
-  },
-  {
-   "slug": "youthbuild-prep-acad",
+   "slug": "youthbuild-prep-ri",
    "name": "YouthBuild Preparatory Academy",
    "nces": "440120200544",
    "state": "RI",

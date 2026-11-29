@@ -186,7 +186,7 @@
    "level": "middle"
   },
   {
-   "slug": "arts-communication-magnet-acad",
+   "slug": "arts-communicati-or",
    "name": "Arts and Communication Magnet Academy",
    "nces": "410192000213",
    "state": "OR",
@@ -199,7 +199,7 @@
    "level": "high"
   },
   {
-   "slug": "arts-technology-acad-at-jefferson",
+   "slug": "arts-technology-or",
    "name": "Arts and Technology Academy at Jefferson",
    "nces": "410474001737",
    "state": "OR",
@@ -394,7 +394,7 @@
    "level": "middle"
   },
   {
-   "slug": "beaverton-acad-sci-eng",
+   "slug": "beaverton-acad-s-or",
    "name": "Beaverton Academy of Science and Engineering",
    "nces": "410192001745",
    "state": "OR",
@@ -446,7 +446,7 @@
    "level": "high"
   },
   {
-   "slug": "benson-polytechnic-hs",
+   "slug": "benson-polytechn-or",
    "name": "Benson Polytechnic High School",
    "nces": "411004000956",
    "state": "OR",
@@ -615,6 +615,19 @@
    "level": "middle"
   },
   {
+   "slug": "cascade-m-eugene-or",
+   "name": "Cascade Middle School",
+   "nces": "410204000621",
+   "state": "OR",
+   "city": "Eugene",
+   "district": "Bethel SD 52",
+   "leaid": "4102040",
+   "zip": "97402",
+   "phone": "(541)689-0641",
+   "enrollment": 375,
+   "level": "middle"
+  },
+  {
    "slug": "cascade-ms-bend-or",
    "name": "Cascade Middle School",
    "nces": "410198000259",
@@ -628,20 +641,7 @@
    "level": "middle"
   },
   {
-   "slug": "cascade-ms-eugene-or",
-   "name": "Cascade Middle School",
-   "nces": "410204000621",
-   "state": "OR",
-   "city": "Eugene",
-   "district": "Bethel SD 52",
-   "leaid": "4102040",
-   "zip": "97402",
-   "phone": "(541)689-0641",
-   "enrollment": 375,
-   "level": "middle"
-  },
-  {
-   "slug": "cascade-opportunity-ctr",
+   "slug": "cascade-opportun-or",
    "name": "Cascade Opportunity Center",
    "nces": "410278001854",
    "state": "OR",
@@ -836,7 +836,7 @@
    "level": "high"
   },
   {
-   "slug": "clackamas-acad-industrial-sci",
+   "slug": "clackamas-acad-i-or",
    "name": "Clackamas Academy of Industrial Sciences",
    "nces": "410933001793",
    "state": "OR",
@@ -862,7 +862,7 @@
    "level": "high"
   },
   {
-   "slug": "clackamas-middle-college",
+   "slug": "clackamas-middle-or",
    "name": "Clackamas Middle College",
    "nces": "410883001544",
    "state": "OR",
@@ -979,7 +979,7 @@
    "level": "middle"
   },
   {
-   "slug": "comm-alternative-learning-ctr",
+   "slug": "comm-alternative-or",
    "name": "Community Alternative Learning Center",
    "nces": "410516011373",
    "state": "OR",
@@ -1213,7 +1213,7 @@
    "level": "high"
   },
   {
-   "slug": "ctr-advanced-learning",
+   "slug": "ctr-advanced-lea-or",
    "name": "Center for Advanced Learning",
    "nces": "410600001571",
    "state": "OR",
@@ -1343,7 +1343,7 @@
    "level": "high"
   },
   {
-   "slug": "destinations-career-acad-oregon",
+   "slug": "destinations-car-or",
    "name": "Destinations Career Academy of Oregon",
    "nces": "410828001864",
    "state": "OR",
@@ -1369,7 +1369,7 @@
    "level": "middle"
   },
   {
-   "slug": "dillard-alternative-hs",
+   "slug": "dillard-alternat-or",
    "name": "Dillard Alternative High School",
    "nces": "411349001828",
    "state": "OR",
@@ -1408,7 +1408,7 @@
    "level": "middle"
   },
   {
-   "slug": "eagle-cap-innovative-jr-sr-hs",
+   "slug": "eagle-cap-innova-or",
    "name": "Eagle Cap Innovative Jr/Sr High School",
    "nces": "410171001516",
    "state": "OR",
@@ -1447,7 +1447,7 @@
    "level": "middle"
   },
   {
-   "slug": "eagle-ridge-new-tech-hs",
+   "slug": "eagle-ridge-new-or",
    "name": "Eagle Ridge New Tech High School",
    "nces": "410708001687",
    "state": "OR",
@@ -2071,7 +2071,7 @@
    "level": "middle"
   },
   {
-   "slug": "hawthorne-alternative-hs",
+   "slug": "hawthorne-altern-or",
    "name": "Hawthorne Alternative High School",
    "nces": "410951001689",
    "state": "OR",
@@ -2253,7 +2253,7 @@
    "level": "middle"
   },
   {
-   "slug": "hood-river-valley-hs",
+   "slug": "hood-river-valle-or",
    "name": "Hood River Valley High School",
    "nces": "410651000390",
    "state": "OR",
@@ -2266,7 +2266,7 @@
    "level": "high"
   },
   {
-   "slug": "horizons-foster-ed-program",
+   "slug": "horizons-foster-or",
    "name": "Horizons - Foster Ed Program",
    "nces": "410002501903",
    "state": "OR",
@@ -2318,7 +2318,7 @@
    "level": "middle"
   },
   {
-   "slug": "ida-wells-barnett-hs",
+   "slug": "ida-wells-barnet-or",
    "name": "Ida B. Wells-Barnett High School",
    "nces": "411004000975",
    "state": "OR",
@@ -2357,7 +2357,7 @@
    "level": "high"
   },
   {
-   "slug": "insight-oregon-painted-hills",
+   "slug": "insight-oregon-p-or",
    "name": "Insight School of Oregon Painted Hills",
    "nces": "410828001813",
    "state": "OR",
@@ -2448,7 +2448,7 @@
    "level": "middle"
   },
   {
-   "slug": "jane-goodall-environmental-middle-ch",
+   "slug": "jane-goodall-env-or",
    "name": "Jane Goodall Environmental Middle Charter School",
    "nces": "411082001536",
    "state": "OR",
@@ -2474,7 +2474,7 @@
    "level": "middle"
   },
   {
-   "slug": "jefferson-hs-jefferson-or",
+   "slug": "jefferson-jeffer-or",
    "name": "Jefferson High School",
    "nces": "410671000770",
    "state": "OR",
@@ -2484,19 +2484,6 @@
    "zip": "97352",
    "phone": "(541)327-3337",
    "enrollment": 245,
-   "level": "high"
-  },
-  {
-   "slug": "jefferson-hs-portland-or",
-   "name": "Jefferson High School",
-   "nces": "411004000964",
-   "state": "OR",
-   "city": "Portland",
-   "district": "Portland SD 1J",
-   "leaid": "4110040",
-   "zip": "97217",
-   "phone": "(503)916-5180",
-   "enrollment": 456,
    "level": "high"
   },
   {
@@ -2511,6 +2498,19 @@
    "phone": "(541)327-3337",
    "enrollment": 178,
    "level": "middle"
+  },
+  {
+   "slug": "jefferson-portla-or",
+   "name": "Jefferson High School",
+   "nces": "411004000964",
+   "state": "OR",
+   "city": "Portland",
+   "district": "Portland SD 1J",
+   "leaid": "4110040",
+   "zip": "97217",
+   "phone": "(503)916-5180",
+   "enrollment": 456,
+   "level": "high"
   },
   {
    "slug": "john-fremont-ms",
@@ -2604,7 +2604,7 @@
    "level": "high"
   },
   {
-   "slug": "kalmiopsis-comm-arts-hs",
+   "slug": "kalmiopsis-comm-or",
    "name": "Kalmiopsis Community Arts High School",
    "nces": "410690011366",
    "state": "OR",
@@ -2656,7 +2656,7 @@
    "level": "middle"
   },
   {
-   "slug": "klamath-learning-ctr",
+   "slug": "klamath-learning-or",
    "name": "Klamath Learning Center",
    "nces": "410708001847",
    "state": "OR",
@@ -2903,7 +2903,7 @@
    "level": "high"
   },
   {
-   "slug": "lincoln-ms-cottage-grove-or",
+   "slug": "lincoln-m-cottag-or",
    "name": "Lincoln Middle School",
    "nces": "411158000614",
    "state": "OR",
@@ -2916,7 +2916,7 @@
    "level": "middle"
   },
   {
-   "slug": "lincoln-ms-oakland-or",
+   "slug": "lincoln-m-oaklan-or",
    "name": "Lincoln Middle School",
    "nces": "410912000285",
    "state": "OR",
@@ -3072,7 +3072,7 @@
    "level": "high"
   },
   {
-   "slug": "martin-luther-king-jr-education-ctr",
+   "slug": "martin-luther-ki-or",
    "name": "Martin Luther King Jr. Education Center",
    "nces": "410003201889",
    "state": "OR",
@@ -3306,7 +3306,7 @@
    "level": "high"
   },
   {
-   "slug": "mountain-view-ms-beaverton-or",
+   "slug": "mountain-beaver-or",
    "name": "Mountain View Middle School",
    "nces": "410192001236",
    "state": "OR",
@@ -3319,7 +3319,7 @@
    "level": "middle"
   },
   {
-   "slug": "mountain-view-ms-newberg-or",
+   "slug": "mountain-newber-or",
    "name": "Mountain View Middle School",
    "nces": "410872001273",
    "state": "OR",
@@ -3436,7 +3436,7 @@
    "level": "middle"
   },
   {
-   "slug": "neil-armstrong-ms-or",
+   "slug": "neil-armstrong-m-or",
    "name": "Neil Armstrong Middle School",
    "nces": "410516001188",
    "state": "OR",
@@ -3865,7 +3865,7 @@
    "level": "middle"
   },
   {
-   "slug": "oregon-city-service-learning-acad",
+   "slug": "oregon-city-serv-or",
    "name": "Oregon City Service Learning Academy",
    "nces": "410933001666",
    "state": "OR",
@@ -3982,7 +3982,7 @@
    "level": "middle"
   },
   {
-   "slug": "parrot-creek-program",
+   "slug": "parrot-creek-pro-or",
    "name": "Parrot Creek Program",
    "nces": "418050511362",
    "state": "OR",
@@ -4099,7 +4099,7 @@
    "level": "high"
   },
   {
-   "slug": "pioneer-secondary-alternative-hs",
+   "slug": "pioneer-secondar-or",
    "name": "Pioneer Secondary Alternative High School",
    "nces": "410372001682",
    "state": "OR",
@@ -4242,7 +4242,7 @@
    "level": "high"
   },
   {
-   "slug": "redmond-proficiency-acad",
+   "slug": "redmond-proficie-or",
    "name": "Redmond Proficiency Academy",
    "nces": "411035001785",
    "state": "OR",
@@ -4268,7 +4268,7 @@
    "level": "high"
   },
   {
-   "slug": "reynolds-learning-acad",
+   "slug": "reynolds-learnin-or",
    "name": "Reynolds Learning Academy",
    "nces": "411052001471",
    "state": "OR",
@@ -4359,7 +4359,7 @@
    "level": "high"
   },
   {
-   "slug": "riverside-hs-albany-or",
+   "slug": "riverside-albany-or",
    "name": "Riverside High School",
    "nces": "410004301413",
    "state": "OR",
@@ -4369,19 +4369,6 @@
    "zip": "97322",
    "phone": "(541)791-5904",
    "enrollment": 10,
-   "level": "high"
-  },
-  {
-   "slug": "riverside-hs-tualatin-or",
-   "name": "Riverside High School",
-   "nces": "411317011363",
-   "state": "OR",
-   "city": "Tualatin",
-   "district": "West Linn-Wilsonville SD 3J",
-   "leaid": "4113170",
-   "zip": "97062",
-   "phone": "(503)673-7376",
-   "enrollment": 160,
    "level": "high"
   },
   {
@@ -4395,6 +4382,19 @@
    "zip": "97818",
    "phone": "(541)481-2525",
    "enrollment": 520,
+   "level": "high"
+  },
+  {
+   "slug": "riverside-tualat-or",
+   "name": "Riverside High School",
+   "nces": "411317011363",
+   "state": "OR",
+   "city": "Tualatin",
+   "district": "West Linn-Wilsonville SD 3J",
+   "leaid": "4113170",
+   "zip": "97062",
+   "phone": "(503)673-7376",
+   "enrollment": 160,
    "level": "high"
   },
   {
@@ -4970,7 +4970,7 @@
    "level": "high"
   },
   {
-   "slug": "southern-oregon-success-acad",
+   "slug": "southern-oregon-or",
    "name": "Southern Oregon Success Academy",
    "nces": "410690001888",
    "state": "OR",
@@ -5035,7 +5035,7 @@
    "level": "high"
   },
   {
-   "slug": "springwater-trail-hs",
+   "slug": "springwater-trai-or",
    "name": "Springwater Trail High School",
    "nces": "410600004183",
    "state": "OR",
@@ -5230,7 +5230,7 @@
    "level": "middle"
   },
   {
-   "slug": "sutherlin-valley-online-acad",
+   "slug": "sutherlin-valley-or",
    "name": "Sutherlin Valley Online Academy",
    "nces": "411194001849",
    "state": "OR",
@@ -5490,7 +5490,7 @@
    "level": "high"
   },
   {
-   "slug": "tom-mccall-upper-elem",
+   "slug": "tom-mccall-upper-or",
    "name": "Tom McCall Upper Elementary",
    "nces": "410516001339",
    "state": "OR",
@@ -5620,7 +5620,7 @@
    "level": "high"
   },
   {
-   "slug": "urceo-upper-rogue-ctr-educational-opportunities",
+   "slug": "urceo-upper-rogu-or",
    "name": "URCEO-Upper Rogue Center for Educational Opportunities",
    "nces": "410450001681",
    "state": "OR",
@@ -5659,7 +5659,7 @@
    "level": "middle"
   },
   {
-   "slug": "valley-southern-oregon",
+   "slug": "valley-southern-or",
    "name": "The Valley School of Southern Oregon",
    "nces": "410804001843",
    "state": "OR",
@@ -5815,7 +5815,7 @@
    "level": "middle"
   },
   {
-   "slug": "walter-kraxberger-ms",
+   "slug": "walter-kraxberge-or",
    "name": "Walter L Kraxberger Middle School",
    "nces": "410561000145",
    "state": "OR",
@@ -6036,7 +6036,7 @@
    "level": "middle"
   },
   {
-   "slug": "willamette-career-acad",
+   "slug": "willamette-caree-or",
    "name": "Willamette Career Academy",
    "nces": "410003501914",
    "state": "OR",
@@ -6062,7 +6062,7 @@
    "level": "high"
   },
   {
-   "slug": "willamette-leadership-acad",
+   "slug": "willamette-leade-or",
    "name": "Willamette Leadership Academy",
    "nces": "411167001525",
    "state": "OR",

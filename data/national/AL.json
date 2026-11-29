@@ -17,7 +17,7 @@
    "level": "high"
   },
   {
-   "slug": "acad-academics-arts-ms",
+   "slug": "acad-academics-a-al",
    "name": "Academy for Academics and Arts Middle School",
    "nces": "010180002478",
    "state": "AL",
@@ -30,7 +30,7 @@
    "level": "middle"
   },
   {
-   "slug": "acad-sci-foreign-language-ms",
+   "slug": "acad-sci-foreign-al",
    "name": "Academy for Science Foreign Language Middle School",
    "nces": "010180002486",
    "state": "AL",
@@ -43,7 +43,7 @@
    "level": "middle"
   },
   {
-   "slug": "acceleration-day-evening-acad",
+   "slug": "acceleration-day-al",
    "name": "Acceleration Day and Evening Academy",
    "nces": "010019702432",
    "state": "AL",
@@ -56,7 +56,7 @@
    "level": "high"
   },
   {
-   "slug": "acceleration-prep-acad",
+   "slug": "acceleration-pre-al",
    "name": "Acceleration Preparatory Academy",
    "nces": "010019702527",
    "state": "AL",
@@ -82,7 +82,7 @@
    "level": "high"
   },
   {
-   "slug": "alabama-aerospace-aviation-hs",
+   "slug": "alabama-aerospac-al",
    "name": "Alabama Aerospace and Aviation High School",
    "nces": "010021302528",
    "state": "AL",
@@ -121,7 +121,7 @@
    "level": "high"
   },
   {
-   "slug": "albertville-innovation-acad",
+   "slug": "albertville-inno-al",
    "name": "Albertville Innovation Academy",
    "nces": "010000502699",
    "state": "AL",
@@ -212,7 +212,7 @@
    "level": "high"
   },
   {
-   "slug": "allen-thornton-career-tech-ctr",
+   "slug": "allen-thornton-c-al",
    "name": "Allen Thornton Career Technical Center",
    "nces": "010201000762",
    "state": "AL",
@@ -238,6 +238,19 @@
    "level": "high"
   },
   {
+   "slug": "alternativ-seale-al",
+   "name": "Alternative Learning Center",
+   "nces": "010288001155",
+   "state": "AL",
+   "city": "Seale",
+   "district": "Russell County",
+   "leaid": "0102880",
+   "zip": "36875",
+   "phone": "(334)408-4986",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
    "slug": "alternative-al",
    "name": "Alternative School",
    "nces": "010114000819",
@@ -251,20 +264,7 @@
    "level": "high"
   },
   {
-   "slug": "alternative-learning-ctr-seale-al",
-   "name": "Alternative Learning Center",
-   "nces": "010288001155",
-   "state": "AL",
-   "city": "Seale",
-   "district": "Russell County",
-   "leaid": "0102880",
-   "zip": "36875",
-   "phone": "(334)408-4986",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "alternative-learning-ctr-troy-al",
+   "slug": "alternative-troy-al",
    "name": "Alternative Learning Center",
    "nces": "010333001395",
    "state": "AL",
@@ -303,7 +303,7 @@
    "level": "middle"
   },
   {
-   "slug": "anniston-city-boot-camp",
+   "slug": "anniston-city-bo-al",
    "name": "Anniston City Boot Camp School",
    "nces": "010009001246",
    "state": "AL",
@@ -511,7 +511,7 @@
    "level": "middle"
   },
   {
-   "slug": "autauga-co-technology-ctr",
+   "slug": "autauga-co-techn-al",
    "name": "Autauga County Technology Center",
    "nces": "010024000590",
    "state": "AL",
@@ -537,7 +537,7 @@
    "level": "high"
   },
   {
-   "slug": "baldwin-art-academics-magnet",
+   "slug": "baldwin-art-acad-al",
    "name": "Baldwin Art and Academics Magnet",
    "nces": "010243001776",
    "state": "AL",
@@ -602,7 +602,7 @@
    "level": "high"
   },
   {
-   "slug": "barton-acad-advanced-world-studies",
+   "slug": "barton-acad-adva-al",
    "name": "Barton Academy for Advanced World Studies",
    "nces": "010237002509",
    "state": "AL",
@@ -654,7 +654,7 @@
    "level": "high"
   },
   {
-   "slug": "bellbrown-career-tech-ctr",
+   "slug": "bellbrown-career-al",
    "name": "BellBrown Career Technical Center",
    "nces": "010309001194",
    "state": "AL",
@@ -771,7 +771,7 @@
    "level": "middle"
   },
   {
-   "slug": "bessemer-ctr-technology",
+   "slug": "bessemer-ctr-tec-al",
    "name": "Bessemer Center for Technology",
    "nces": "010033001267",
    "state": "AL",
@@ -823,7 +823,7 @@
    "level": "high"
   },
   {
-   "slug": "blount-co-career-tech-ctr",
+   "slug": "blount-co-career-al",
    "name": "Blount County Career Technical Center",
    "nces": "010042000682",
    "state": "AL",
@@ -875,20 +875,20 @@
    "level": "high"
   },
   {
-   "slug": "booker-washington-hs-al",
-   "name": "Booker T Washington High",
-   "nces": "010219001811",
+   "slug": "booker-wa-mobile-al",
+   "name": "Booker T Washington Middle School",
+   "nces": "010237000901",
    "state": "AL",
-   "city": "Tuskegee",
-   "district": "Macon County",
-   "leaid": "0102190",
-   "zip": "36083",
-   "phone": "(334)727-0073",
-   "enrollment": 656,
-   "level": "high"
+   "city": "Mobile",
+   "district": "Mobile County",
+   "leaid": "0102370",
+   "zip": "36617",
+   "phone": "(251)221-2361",
+   "enrollment": 270,
+   "level": "middle"
   },
   {
-   "slug": "booker-washington-magnet-hs",
+   "slug": "booker-wa-montgo-al",
    "name": "Booker T Washington Magnet High School",
    "nces": "010243000504",
    "state": "AL",
@@ -901,17 +901,17 @@
    "level": "high"
   },
   {
-   "slug": "booker-washington-ms-al",
-   "name": "Booker T Washington Middle School",
-   "nces": "010237000901",
+   "slug": "booker-washingto-al",
+   "name": "Booker T Washington High",
+   "nces": "010219001811",
    "state": "AL",
-   "city": "Mobile",
-   "district": "Mobile County",
-   "leaid": "0102370",
-   "zip": "36617",
-   "phone": "(251)221-2361",
-   "enrollment": 270,
-   "level": "middle"
+   "city": "Tuskegee",
+   "district": "Macon County",
+   "leaid": "0102190",
+   "zip": "36083",
+   "phone": "(334)727-0073",
+   "enrollment": 656,
+   "level": "high"
   },
   {
    "slug": "bragg-ms",
@@ -940,7 +940,7 @@
    "level": "middle"
   },
   {
-   "slug": "brewbaker-technology-magnet-hs",
+   "slug": "brewbaker-techno-al",
    "name": "Brewbaker Technology Magnet High School",
    "nces": "010243001457",
    "state": "AL",
@@ -992,7 +992,7 @@
    "level": "middle"
   },
   {
-   "slug": "brindlee-mountain-hs",
+   "slug": "brindlee-mountai-al",
    "name": "Brindlee Mountain High School",
    "nces": "010000601585",
    "state": "AL",
@@ -1070,7 +1070,7 @@
    "level": "middle"
   },
   {
-   "slug": "bullock-co-career-tech-ctr",
+   "slug": "bullock-co-caree-al",
    "name": "Bullock County Career Technical Center",
    "nces": "010048000688",
    "state": "AL",
@@ -1109,7 +1109,7 @@
    "level": "middle"
   },
   {
-   "slug": "bush-hills-steam-acad",
+   "slug": "bush-hills-steam-al",
    "name": "Bush Hills STEAM Academy",
    "nces": "010039002204",
    "state": "AL",
@@ -1187,7 +1187,7 @@
    "level": "middle"
   },
   {
-   "slug": "calhoun-co-career-tech-ctr-al",
+   "slug": "calhoun-co-caree-al",
    "name": "Calhoun County Career Technical Center",
    "nces": "010054000708",
    "state": "AL",
@@ -1226,7 +1226,7 @@
    "level": "middle"
   },
   {
-   "slug": "camden-arts-technology",
+   "slug": "camden-arts-tech-al",
    "name": "Camden School of Arts Technology",
    "nces": "010351001809",
    "state": "AL",
@@ -1265,7 +1265,7 @@
    "level": "high"
   },
   {
-   "slug": "career-academies-decatur",
+   "slug": "career-academies-al",
    "name": "Career Academies of Decatur",
    "nces": "010117002710",
    "state": "AL",
@@ -1278,7 +1278,7 @@
    "level": "high"
   },
   {
-   "slug": "career-tech-ctr-attalla-al",
+   "slug": "career-te-attall-al",
    "name": "Career Technical Center",
    "nces": "010138000853",
    "state": "AL",
@@ -1291,7 +1291,7 @@
    "level": "high"
   },
   {
-   "slug": "career-tech-ctr-decatur-al",
+   "slug": "career-te-decatu-al",
    "name": "Career Technical Center",
    "nces": "010117002457",
    "state": "AL",
@@ -1304,7 +1304,7 @@
    "level": "high"
   },
   {
-   "slug": "career-tech-education-ctr-al",
+   "slug": "career-tech-educ-al",
    "name": "Career Technical Education Center",
    "nces": "010303001190",
    "state": "AL",
@@ -1330,7 +1330,7 @@
    "level": "middle"
   },
   {
-   "slug": "carroll-high-career-ctr",
+   "slug": "carroll-high-car-al",
    "name": "Carroll High School Career Center",
    "nces": "010264001386",
    "state": "AL",
@@ -1408,20 +1408,7 @@
    "level": "middle"
   },
   {
-   "slug": "central-high-clay-co",
-   "name": "Central High School of Clay County",
-   "nces": "010075002210",
-   "state": "AL",
-   "city": "Lineville",
-   "district": "Clay County",
-   "leaid": "0100750",
-   "zip": "36266",
-   "phone": "(256)396-1400",
-   "enrollment": 533,
-   "level": "high"
-  },
-  {
-   "slug": "central-hs-florence-al",
+   "slug": "central-h-floren-al",
    "name": "Central High School",
    "nces": "010201000765",
    "state": "AL",
@@ -1434,7 +1421,7 @@
    "level": "high"
   },
   {
-   "slug": "central-hs-hayneville-al",
+   "slug": "central-h-haynev-al",
    "name": "Central High School",
    "nces": "010216000817",
    "state": "AL",
@@ -1447,7 +1434,7 @@
    "level": "high"
   },
   {
-   "slug": "central-hs-phenix-city-al",
+   "slug": "central-h-phenix-al",
    "name": "Central High School",
    "nces": "010270001088",
    "state": "AL",
@@ -1460,7 +1447,7 @@
    "level": "high"
   },
   {
-   "slug": "central-hs-rockford-al",
+   "slug": "central-h-rockfo-al",
    "name": "Central High School",
    "nces": "010090001749",
    "state": "AL",
@@ -1473,7 +1460,7 @@
    "level": "high"
   },
   {
-   "slug": "central-hs-tuscaloosa-al",
+   "slug": "central-h-tuscal-al",
    "name": "Central High School",
    "nces": "010336001608",
    "state": "AL",
@@ -1486,7 +1473,20 @@
    "level": "high"
   },
   {
-   "slug": "central-jr-high-clay-co",
+   "slug": "central-high-cla-al",
+   "name": "Central High School of Clay County",
+   "nces": "010075002210",
+   "state": "AL",
+   "city": "Lineville",
+   "district": "Clay County",
+   "leaid": "0100750",
+   "zip": "36266",
+   "phone": "(256)396-1400",
+   "enrollment": 533,
+   "level": "high"
+  },
+  {
+   "slug": "central-jr-high-al",
    "name": "Central Jr High School of Clay County",
    "nces": "010075002205",
    "state": "AL",
@@ -1577,20 +1577,7 @@
    "level": "middle"
   },
   {
-   "slug": "charles-henderson-hs",
-   "name": "Charles Henderson High School",
-   "nces": "010333001602",
-   "state": "AL",
-   "city": "Troy",
-   "district": "Troy City",
-   "leaid": "0103330",
-   "zip": "36081",
-   "phone": "(334)566-3510",
-   "enrollment": 546,
-   "level": "high"
-  },
-  {
-   "slug": "charles-henderson-ms",
+   "slug": "charles-hen-troy-al",
    "name": "Charles Henderson Middle",
    "nces": "010333001603",
    "state": "AL",
@@ -1601,6 +1588,19 @@
    "phone": "(334)566-5770",
    "enrollment": 263,
    "level": "middle"
+  },
+  {
+   "slug": "charles-henderso-al",
+   "name": "Charles Henderson High School",
+   "nces": "010333001602",
+   "state": "AL",
+   "city": "Troy",
+   "district": "Troy City",
+   "leaid": "0103330",
+   "zip": "36081",
+   "phone": "(334)566-3510",
+   "enrollment": 546,
+   "level": "high"
   },
   {
    "slug": "chelsea-hs-al",
@@ -1629,7 +1629,7 @@
    "level": "middle"
   },
   {
-   "slug": "cherokee-co-career-technology-ctr",
+   "slug": "cherokee-co-care-al",
    "name": "Cherokee County Career Technology Center",
    "nces": "010063000741",
    "state": "AL",
@@ -1720,7 +1720,7 @@
    "level": "middle"
   },
   {
-   "slug": "chilton-co-alternative",
+   "slug": "chilton-co-alter-al",
    "name": "Chilton County Alternative School",
    "nces": "010066002190",
    "state": "AL",
@@ -1759,7 +1759,7 @@
    "level": "high"
   },
   {
-   "slug": "citronelle-ctr-advanced-technology",
+   "slug": "citronelle-ctr-a-al",
    "name": "Citronelle Center for Advanced Technology",
    "nces": "010237002477",
    "state": "AL",
@@ -1798,7 +1798,7 @@
    "level": "middle"
   },
   {
-   "slug": "cl-scarborough-model-ms",
+   "slug": "cl-scarborough-m-al",
    "name": "CL Scarborough Model Middle School",
    "nces": "010237000954",
    "state": "AL",
@@ -1863,7 +1863,7 @@
    "level": "middle"
   },
   {
-   "slug": "clay-co-career-development-ctr",
+   "slug": "clay-co-career-d-al",
    "name": "Clay County Career Development Center",
    "nces": "010075002666",
    "state": "AL",
@@ -1902,7 +1902,7 @@
    "level": "middle"
   },
   {
-   "slug": "cleburne-co-alternative",
+   "slug": "cleburne-co-alte-al",
    "name": "Cleburne County Alternative School",
    "nces": "010078002361",
    "state": "AL",
@@ -1915,7 +1915,7 @@
    "level": "high"
   },
   {
-   "slug": "cleburne-co-career-tech",
+   "slug": "cleburne-co-care-al",
    "name": "Cleburne County Career Technical School",
    "nces": "010078000768",
    "state": "AL",
@@ -2084,7 +2084,7 @@
    "level": "middle"
   },
   {
-   "slug": "conecuh-co-area-voc-ctr",
+   "slug": "conecuh-co-area-al",
    "name": "Conecuh County Area Vocational Center",
    "nces": "010087002519",
    "state": "AL",
@@ -2097,7 +2097,7 @@
    "level": "high"
   },
   {
-   "slug": "continuous-learning-ctr",
+   "slug": "continuous-learn-al",
    "name": "Continuous Learning Center",
    "nces": "010237001686",
    "state": "AL",
@@ -2175,7 +2175,7 @@
    "level": "high"
   },
   {
-   "slug": "crenshaw-co-career-acad",
+   "slug": "crenshaw-co-care-al",
    "name": "Crenshaw County Career Academy",
    "nces": "010096000801",
    "state": "AL",
@@ -2227,7 +2227,7 @@
    "level": "middle"
   },
   {
-   "slug": "cullman-area-resource-education",
+   "slug": "cullman-area-res-al",
    "name": "Cullman Area Resource Education",
    "nces": "010102001567",
    "state": "AL",
@@ -2240,7 +2240,7 @@
    "level": "high"
   },
   {
-   "slug": "cullman-area-technology-acad",
+   "slug": "cullman-area-tec-al",
    "name": "Cullman Area Technology Academy",
    "nces": "010102000803",
    "state": "AL",
@@ -2253,7 +2253,7 @@
    "level": "high"
   },
   {
-   "slug": "cullman-city-career-tech",
+   "slug": "cullman-city-car-al",
    "name": "Cullman City Career Tech",
    "nces": "010099001323",
    "state": "AL",
@@ -2383,7 +2383,7 @@
    "level": "middle"
   },
   {
-   "slug": "dallas-co-career-tech-ctr",
+   "slug": "dallas-co-career-al",
    "name": "Dallas County Career Technical Center",
    "nces": "010111000818",
    "state": "AL",
@@ -2487,7 +2487,7 @@
    "level": "middle"
   },
   {
-   "slug": "decatur-high-developmental",
+   "slug": "decatur-high-dev-al",
    "name": "Decatur High Developmental",
    "nces": "010117002175",
    "state": "AL",
@@ -2565,7 +2565,7 @@
    "level": "middle"
   },
   {
-   "slug": "denton-magnet-technology",
+   "slug": "denton-magnet-te-al",
    "name": "Denton Magnet School of Technology",
    "nces": "010237000897",
    "state": "AL",
@@ -2578,7 +2578,7 @@
    "level": "middle"
   },
   {
-   "slug": "deshler-career-tech-ctr",
+   "slug": "deshler-career-t-al",
    "name": "Deshler Career Technical Center",
    "nces": "010342001400",
    "state": "AL",
@@ -2643,7 +2643,7 @@
    "level": "high"
   },
   {
-   "slug": "dothan-6th-grade-ctr",
+   "slug": "dothan-6th-grade-al",
    "name": "Dothan 6th Grade Center",
    "nces": "010123000447",
    "state": "AL",
@@ -2695,7 +2695,7 @@
    "level": "middle"
   },
   {
-   "slug": "dothan-technology-ctr",
+   "slug": "dothan-technolog-al",
    "name": "Dothan Technology Center",
    "nces": "010123001349",
    "state": "AL",
@@ -2747,7 +2747,7 @@
    "level": "middle"
   },
   {
-   "slug": "downtown-educational-ctr",
+   "slug": "downtown-educati-al",
    "name": "Downtown Educational Center",
    "nces": "010162001646",
    "state": "AL",
@@ -2773,7 +2773,7 @@
    "level": "middle"
   },
   {
-   "slug": "dunbar-creative-performing-arts",
+   "slug": "dunbar-creative-al",
    "name": "Dunbar Creative Performing Arts",
    "nces": "010237000916",
    "state": "AL",
@@ -2825,7 +2825,7 @@
    "level": "middle"
   },
   {
-   "slug": "e-gentry-tech-facility",
+   "slug": "e-gentry-tech-fa-al",
    "name": "E H Gentry Technical Facility",
    "nces": "010000901406",
    "state": "AL",
@@ -2942,7 +2942,7 @@
    "level": "high"
   },
   {
-   "slug": "edward-bell-career-tech-ctr",
+   "slug": "edward-bell-care-al",
    "name": "Edward Bell Career Technical Center",
    "nces": "010321002364",
    "state": "AL",
@@ -3059,7 +3059,7 @@
    "level": "middle"
   },
   {
-   "slug": "enterprise-career-technology-ctr",
+   "slug": "enterprise-caree-al",
    "name": "Enterprise Career and Technology Center",
    "nces": "010132002455",
    "state": "AL",
@@ -3124,7 +3124,7 @@
    "level": "middle"
   },
   {
-   "slug": "escambiabrewton-career-tech-ctr",
+   "slug": "escambiabrewton-al",
    "name": "EscambiaBrewton Career Technical Center",
    "nces": "010135000841",
    "state": "AL",
@@ -3189,7 +3189,7 @@
    "level": "middle"
   },
   {
-   "slug": "evening-educational-options",
+   "slug": "evening-educatio-al",
    "name": "Evening Educational Options",
    "nces": "010237002177",
    "state": "AL",
@@ -3371,7 +3371,7 @@
    "level": "high"
   },
   {
-   "slug": "florence-learning-ctr",
+   "slug": "florence-learnin-al",
    "name": "Florence Learning Center",
    "nces": "010153001644",
    "state": "AL",
@@ -3475,7 +3475,7 @@
    "level": "middle"
   },
   {
-   "slug": "franklin-co-career-tech-ctr-al",
+   "slug": "franklin-co-care-al",
    "name": "Franklin County Career Technical Center",
    "nces": "010159000860",
    "state": "AL",
@@ -3618,7 +3618,7 @@
    "level": "middle"
   },
   {
-   "slug": "geneva-reg-career-tech-ctr",
+   "slug": "geneva-reg-caree-al",
    "name": "Geneva Regional Career Technical Center",
    "nces": "010166002418",
    "state": "AL",
@@ -3644,7 +3644,7 @@
    "level": "middle"
   },
   {
-   "slug": "george-bryant-vocationalagricultural-ctr",
+   "slug": "george-bryant-vo-al",
    "name": "George H Bryant VocationalAgricultural Center",
    "nces": "010237001086",
    "state": "AL",
@@ -3670,7 +3670,7 @@
    "level": "high"
   },
   {
-   "slug": "george-washington-carver-hs",
+   "slug": "george-washingto-al",
    "name": "George Washington Carver High School",
    "nces": "010039001468",
    "state": "AL",
@@ -3800,7 +3800,7 @@
    "level": "middle"
   },
   {
-   "slug": "greene-co-career-ctr-al",
+   "slug": "greene-co-career-al",
    "name": "Greene County Career Center",
    "nces": "010168002181",
    "state": "AL",
@@ -3969,7 +3969,7 @@
    "level": "middle"
   },
   {
-   "slug": "haleyville-ctr-technology",
+   "slug": "haleyville-ctr-t-al",
    "name": "Haleyville Center of Technology",
    "nces": "010172001370",
    "state": "AL",
@@ -4281,7 +4281,7 @@
    "level": "middle"
   },
   {
-   "slug": "hillcrest-hs-evergreen-al",
+   "slug": "hillcrest-evergr-al",
    "name": "Hillcrest High School",
    "nces": "010087001766",
    "state": "AL",
@@ -4291,19 +4291,6 @@
    "zip": "36401",
    "phone": "(251)578-1126",
    "enrollment": 290,
-   "level": "high"
-  },
-  {
-   "slug": "hillcrest-hs-tuscaloosa-al",
-   "name": "Hillcrest High School",
-   "nces": "010339000052",
-   "state": "AL",
-   "city": "Tuscaloosa",
-   "district": "Tuscaloosa County",
-   "leaid": "0103390",
-   "zip": "35405",
-   "phone": "(205)342-2800",
-   "enrollment": 1434,
    "level": "high"
   },
   {
@@ -4318,6 +4305,19 @@
    "phone": "(205)342-2820",
    "enrollment": 542,
    "level": "middle"
+  },
+  {
+   "slug": "hillcrest-tuscal-al",
+   "name": "Hillcrest High School",
+   "nces": "010339000052",
+   "state": "AL",
+   "city": "Tuscaloosa",
+   "district": "Tuscaloosa County",
+   "leaid": "0103390",
+   "zip": "35405",
+   "phone": "(205)342-2800",
+   "enrollment": 1434,
+   "level": "high"
   },
   {
    "slug": "hokes-bluff-hs",
@@ -4463,7 +4463,7 @@
    "level": "high"
   },
   {
-   "slug": "houston-co-area-voc-ctr",
+   "slug": "houston-co-area-al",
    "name": "Houston County Area Vocational Center",
    "nces": "010177000885",
    "state": "AL",
@@ -4515,7 +4515,7 @@
    "level": "middle"
   },
   {
-   "slug": "huffman-high-schoolmagnet",
+   "slug": "huffman-high-sch-al",
    "name": "Huffman High SchoolMagnet",
    "nces": "010039000141",
    "state": "AL",
@@ -4541,7 +4541,7 @@
    "level": "middle"
   },
   {
-   "slug": "huntsville-ctr-technology",
+   "slug": "huntsville-ctr-t-al",
    "name": "Huntsville Center for Technology",
    "nces": "010180001379",
    "state": "AL",
@@ -4606,7 +4606,7 @@
    "level": "high"
   },
   {
-   "slug": "inspire-virtual-acad",
+   "slug": "inspire-virtual-al",
    "name": "Inspire Virtual Academy",
    "nces": "010060002515",
    "state": "AL",
@@ -4749,7 +4749,7 @@
    "level": "high"
   },
   {
-   "slug": "jefferson-co-intl-baccalaureate",
+   "slug": "jefferson-co-int-al",
    "name": "Jefferson County International Baccalaureate School",
    "nces": "010192002421",
    "state": "AL",
@@ -4762,7 +4762,7 @@
    "level": "middle"
   },
   {
-   "slug": "jemison-hs-huntsville-al",
+   "slug": "jemison-h-huntsv-al",
    "name": "Jemison High School",
    "nces": "010180002419",
    "state": "AL",
@@ -4775,7 +4775,7 @@
    "level": "high"
   },
   {
-   "slug": "jemison-hs-jemison-al",
+   "slug": "jemison-h-jemiso-al",
    "name": "Jemison High School",
    "nces": "010066000262",
    "state": "AL",
@@ -4840,7 +4840,7 @@
    "level": "middle"
   },
   {
-   "slug": "johnson-abernathy-graetz-hs",
+   "slug": "johnson-abernath-al",
    "name": "Johnson Abernathy Graetz High School",
    "nces": "010243001024",
    "state": "AL",
@@ -4879,7 +4879,7 @@
    "level": "middle"
   },
   {
-   "slug": "judy-jester-learning-ctr",
+   "slug": "judy-jester-lear-al",
    "name": "The Judy Jester Learning Center",
    "nces": "010204000777",
    "state": "AL",
@@ -4892,7 +4892,7 @@
    "level": "high"
   },
   {
-   "slug": "kate-duncan-smith-dar-ms",
+   "slug": "kate-duncan-smit-al",
    "name": "Kate Duncan Smith DAR Middle",
    "nces": "010000600193",
    "state": "AL",
@@ -4918,7 +4918,7 @@
    "level": "high"
   },
   {
-   "slug": "katherine-hankins-ms",
+   "slug": "katherine-hankin-al",
    "name": "Katherine H Hankins Middle School",
    "nces": "010237000961",
    "state": "AL",
@@ -4944,7 +4944,7 @@
    "level": "high"
   },
   {
-   "slug": "kevin-dukes-career-innovation-acad",
+   "slug": "kevin-dukes-care-al",
    "name": "Kevin Dukes Career Innovation Academy",
    "nces": "010183000908",
    "state": "AL",
@@ -5022,7 +5022,7 @@
    "level": "high"
   },
   {
-   "slug": "lawrence-co-career-tech-ctr-al",
+   "slug": "lawrence-co-care-al",
    "name": "Lawrence County Career Technical Center",
    "nces": "010204000958",
    "state": "AL",
@@ -5035,7 +5035,7 @@
    "level": "high"
   },
   {
-   "slug": "lawrence-co-developmental",
+   "slug": "lawrence-co-deve-al",
    "name": "Lawrence County Developmental",
    "nces": "010204002211",
    "state": "AL",
@@ -5113,7 +5113,7 @@
    "level": "middle"
   },
   {
-   "slug": "legacy-prep-intermediate",
+   "slug": "legacy-prep-inte-al",
    "name": "Legacy Prep Intermediate",
    "nces": "010020102712",
    "state": "AL",
@@ -5165,7 +5165,7 @@
    "level": "middle"
   },
   {
-   "slug": "lillie-williamson-hs",
+   "slug": "lillie-williamso-al",
    "name": "Lillie B Williamson High School",
    "nces": "010237000969",
    "state": "AL",
@@ -5178,7 +5178,7 @@
    "level": "high"
   },
   {
-   "slug": "limestone-co-area-voc-technology",
+   "slug": "limestone-co-are-al",
    "name": "Limestone County Area Vocational Technology",
    "nces": "010210000959",
    "state": "AL",
@@ -5269,7 +5269,7 @@
    "level": "middle"
   },
   {
-   "slug": "louise-smith-development-ctr",
+   "slug": "louise-smith-dev-al",
    "name": "Louise M Smith Development Center",
    "nces": "010024001550",
    "state": "AL",
@@ -5282,7 +5282,7 @@
    "level": "high"
   },
   {
-   "slug": "loveless-academic-magnet-program-hs",
+   "slug": "loveless-academi-al",
    "name": "Loveless Academic Magnet Program High School",
    "nces": "010243001417",
    "state": "AL",
@@ -5295,7 +5295,7 @@
    "level": "high"
   },
   {
-   "slug": "lowndes-co-career-tech-ctr",
+   "slug": "lowndes-co-caree-al",
    "name": "Lowndes County Career Technical Center",
    "nces": "010216000974",
    "state": "AL",
@@ -5360,7 +5360,7 @@
    "level": "middle"
   },
   {
-   "slug": "madison-co-career-tech-ctr",
+   "slug": "madison-co-caree-al",
    "name": "Madison County Career Technical Center",
    "nces": "010222000984",
    "state": "AL",
@@ -5386,7 +5386,7 @@
    "level": "high"
   },
   {
-   "slug": "madison-co-virtual-acad",
+   "slug": "madison-co-virtu-al",
    "name": "Madison County Virtual Academy",
    "nces": "010222002479",
    "state": "AL",
@@ -5399,7 +5399,7 @@
    "level": "high"
   },
   {
-   "slug": "magic-city-acceptance-acad",
+   "slug": "magic-city-accep-al",
    "name": "Magic City Acceptance Academy",
    "nces": "010021102505",
    "state": "AL",
@@ -5542,7 +5542,7 @@
    "level": "high"
   },
   {
-   "slug": "mcintyre-comprehensive-acad",
+   "slug": "mcintyre-compreh-al",
    "name": "McIntyre Comprehensive Academy",
    "nces": "010243001011",
    "state": "AL",
@@ -5594,7 +5594,7 @@
    "level": "middle"
   },
   {
-   "slug": "midfield-area-voc-department",
+   "slug": "midfield-area-vo-al",
    "name": "Midfield Area Vocational Department",
    "nces": "010235001381",
    "state": "AL",
@@ -5659,7 +5659,7 @@
    "level": "middle"
   },
   {
-   "slug": "mobile-co-training-ms",
+   "slug": "mobile-co-traini-al",
    "name": "Mobile County Training Middle School",
    "nces": "010237000939",
    "state": "AL",
@@ -5672,7 +5672,7 @@
    "level": "middle"
   },
   {
-   "slug": "monroe-co-careertechnical-ctr",
+   "slug": "monroe-co-career-al",
    "name": "Monroe County Careertechnical Center",
    "nces": "010240001094",
    "state": "AL",
@@ -5750,7 +5750,7 @@
    "level": "middle"
   },
   {
-   "slug": "montgomery-prep-acad-career-technologies",
+   "slug": "montgomery-prep-al",
    "name": "Montgomery Preparatory Academy for Career Technologies",
    "nces": "010243002413",
    "state": "AL",
@@ -5815,7 +5815,7 @@
    "level": "middle"
   },
   {
-   "slug": "morgan-co-learning-ctr",
+   "slug": "morgan-co-learni-al",
    "name": "Morgan County Learning Center",
    "nces": "010248001526",
    "state": "AL",
@@ -5828,7 +5828,7 @@
    "level": "high"
   },
   {
-   "slug": "morgan-co-technology-park",
+   "slug": "morgan-co-techno-al",
    "name": "Morgan County Schools Technology Park",
    "nces": "010248001121",
    "state": "AL",
@@ -5958,7 +5958,7 @@
    "level": "high"
   },
   {
-   "slug": "muscle-shoals-career-acad",
+   "slug": "muscle-shoals-ca-al",
    "name": "Muscle Shoals Career Academy",
    "nces": "010252001382",
    "state": "AL",
@@ -5997,7 +5997,7 @@
    "level": "middle"
   },
   {
-   "slug": "n-baldwin-ctr-technology",
+   "slug": "n-baldwin-ctr-te-al",
    "name": "North Baldwin Center for Technology",
    "nces": "010027000664",
    "state": "AL",
@@ -6049,7 +6049,7 @@
    "level": "middle"
   },
   {
-   "slug": "new-century-technology-hs",
+   "slug": "new-century-tech-al",
    "name": "New Century Technology High School",
    "nces": "010180001374",
    "state": "AL",
@@ -6088,7 +6088,7 @@
    "level": "high"
   },
   {
-   "slug": "new-horizon-alternative",
+   "slug": "new-horizon-alte-al",
    "name": "New Horizon Alternative School",
    "nces": "010033001264",
    "state": "AL",
@@ -6374,7 +6374,7 @@
    "level": "high"
   },
   {
-   "slug": "orange-beach-middlehigh",
+   "slug": "orange-beach-mid-al",
    "name": "Orange Beach MiddleHigh School",
    "nces": "010358102555",
    "state": "AL",
@@ -6387,7 +6387,7 @@
    "level": "high"
   },
   {
-   "slug": "ossie-ware-mitchell-ms",
+   "slug": "ossie-ware-mitch-al",
    "name": "Ossie Ware Mitchell Middle School",
    "nces": "010039001823",
    "state": "AL",
@@ -6556,7 +6556,7 @@
    "level": "middle"
   },
   {
-   "slug": "peter-kirksey-career-ctr",
+   "slug": "peter-kirksey-ca-al",
    "name": "Peter J Kirksey Career Center",
    "nces": "010168000864",
    "state": "AL",
@@ -6621,7 +6621,7 @@
    "level": "middle"
   },
   {
-   "slug": "pickens-co-college-career-ctr",
+   "slug": "pickens-co-colle-al",
    "name": "Pickens County College and Career Center",
    "nces": "010273001131",
    "state": "AL",
@@ -6673,7 +6673,7 @@
    "level": "middle"
   },
   {
-   "slug": "pike-co-alternative-learning-ctr",
+   "slug": "pike-co-alternat-al",
    "name": "Pike County Alternative Learning Center",
    "nces": "010279002155",
    "state": "AL",
@@ -6777,7 +6777,7 @@
    "level": "middle"
   },
   {
-   "slug": "pleasant-grove-hs-al",
+   "slug": "pleasant-grove-h-al",
    "name": "Pleasant Grove High School",
    "nces": "010192000737",
    "state": "AL",
@@ -6790,7 +6790,7 @@
    "level": "high"
   },
   {
-   "slug": "pleasant-valley-hs-al",
+   "slug": "pleasant-valley-al",
    "name": "Pleasant Valley High School",
    "nces": "010054001488",
    "state": "AL",
@@ -6868,7 +6868,7 @@
    "level": "middle"
   },
   {
-   "slug": "project-success-learning-ctr",
+   "slug": "project-success-al",
    "name": "Project Success Learning Center",
    "nces": "010216001578",
    "state": "AL",
@@ -6933,26 +6933,26 @@
    "level": "high"
   },
   {
-   "slug": "randolphroanoke-career-technology-ctr-wedowee-al-1139",
-   "name": "RandolphRoanoke Career Technology Center",
-   "nces": "010282001139",
-   "state": "AL",
-   "city": "Wedowee",
-   "district": "Randolph County",
-   "leaid": "0102820",
-   "zip": "36278",
-   "phone": "(256)357-2839",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "randolphroanoke-career-technology-ctr-wedowee-al-1387",
+   "slug": "randolphroanoke-9uz",
    "name": "RandolphRoanoke Career Technology Center",
    "nces": "010285001387",
    "state": "AL",
    "city": "Wedowee",
    "district": "Roanoke City",
    "leaid": "0102850",
+   "zip": "36278",
+   "phone": "(256)357-2839",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "randolphroanoke-yur",
+   "name": "RandolphRoanoke Career Technology Center",
+   "nces": "010282001139",
+   "state": "AL",
+   "city": "Wedowee",
+   "district": "Randolph County",
+   "leaid": "0102820",
    "zip": "36278",
    "phone": "(256)357-2839",
    "enrollment": null,
@@ -7050,7 +7050,7 @@
    "level": "middle"
   },
   {
-   "slug": "riverchase-career-connection-ctr",
+   "slug": "riverchase-caree-al",
    "name": "Riverchase Career Connection Center",
    "nces": "010000702487",
    "state": "AL",
@@ -7180,7 +7180,7 @@
    "level": "middle"
   },
   {
-   "slug": "russellville-city-career-tech-ctr",
+   "slug": "russellville-cit-al",
    "name": "Russellville City Career Tech Center",
    "nces": "010291002435",
    "state": "AL",
@@ -7232,7 +7232,7 @@
    "level": "middle"
   },
   {
-   "slug": "s-baldwin-ctr-technology",
+   "slug": "s-baldwin-ctr-te-al",
    "name": "South Baldwin Center for Technology",
    "nces": "010027000665",
    "state": "AL",
@@ -7349,7 +7349,7 @@
    "level": "high"
   },
   {
-   "slug": "saraland-middle-schooladams",
+   "slug": "saraland-middle-al",
    "name": "Saraland Middle SchoolAdams Campus",
    "nces": "010018500893",
    "state": "AL",
@@ -7401,7 +7401,7 @@
    "level": "high"
   },
   {
-   "slug": "school-discovery-genesis-ctr",
+   "slug": "school-discovery-al",
    "name": "School of Discovery Genesis Center",
    "nces": "010297001153",
    "state": "AL",
@@ -7661,7 +7661,20 @@
    "level": "middle"
   },
   {
-   "slug": "southside-hs-selma-al",
+   "slug": "southside-ms-al",
+   "name": "Southside Middle School",
+   "nces": "010324001236",
+   "state": "AL",
+   "city": "Tallassee",
+   "district": "Tallassee City",
+   "leaid": "0103240",
+   "zip": "36078",
+   "phone": "(334)283-2151",
+   "enrollment": 424,
+   "level": "middle"
+  },
+  {
+   "slug": "southside-selma-al",
    "name": "Southside High School",
    "nces": "010111000406",
    "state": "AL",
@@ -7674,7 +7687,7 @@
    "level": "high"
   },
   {
-   "slug": "southside-hs-southside-al",
+   "slug": "southside-souths-al",
    "name": "Southside High School",
    "nces": "010138000506",
    "state": "AL",
@@ -7685,19 +7698,6 @@
    "phone": "(256)442-2172",
    "enrollment": 825,
    "level": "high"
-  },
-  {
-   "slug": "southside-ms-al",
-   "name": "Southside Middle School",
-   "nces": "010324001236",
-   "state": "AL",
-   "city": "Tallassee",
-   "district": "Tallassee City",
-   "leaid": "0103240",
-   "zip": "36078",
-   "phone": "(334)283-2151",
-   "enrollment": 424,
-   "level": "middle"
   },
   {
    "slug": "spain-park-hs",
@@ -7921,7 +7921,7 @@
    "level": "high"
   },
   {
-   "slug": "talladega-career-tech-ctr",
+   "slug": "talladega-career-al",
    "name": "Talladega Career Technical Center",
    "nces": "010315001390",
    "state": "AL",
@@ -8064,7 +8064,7 @@
    "level": "middle"
   },
   {
-   "slug": "thurgood-marshall-ms-al",
+   "slug": "thurgood-marshal-al",
    "name": "Thurgood Marshall Middle School",
    "nces": "010087000348",
    "state": "AL",
@@ -8116,7 +8116,7 @@
    "level": "high"
   },
   {
-   "slug": "troypike-ctr-technology",
+   "slug": "troypike-ctr-tec-al",
    "name": "TroyPike Center for Technology",
    "nces": "010279001137",
    "state": "AL",
@@ -8129,7 +8129,7 @@
    "level": "high"
   },
   {
-   "slug": "troypike-reg-ctr-technology",
+   "slug": "troypike-reg-ctr-al",
    "name": "TroyPike Regional Center for Technology",
    "nces": "010333002524",
    "state": "AL",
@@ -8142,7 +8142,7 @@
    "level": "high"
   },
   {
-   "slug": "tuscaloosa-career-technology-acad",
+   "slug": "tuscaloosa-caree-al",
    "name": "Tuscaloosa Career and Technology Academy",
    "nces": "010336001399",
    "state": "AL",
@@ -8168,7 +8168,7 @@
    "level": "high"
   },
   {
-   "slug": "tuscaloosa-co-juvenile-detention-ctr",
+   "slug": "tuscaloosa-co-ju-al",
    "name": "Tuscaloosa County Juvenile Detention Center",
    "nces": "010339000233",
    "state": "AL",
@@ -8181,7 +8181,7 @@
    "level": "high"
   },
   {
-   "slug": "tuscaloosa-magnet-ms",
+   "slug": "tuscaloosa-magne-al",
    "name": "Tuscaloosa Magnet School Middle",
    "nces": "010336002143",
    "state": "AL",
@@ -8194,7 +8194,7 @@
    "level": "middle"
   },
   {
-   "slug": "tuskegee-public-elem",
+   "slug": "tuskegee-public-al",
    "name": "Tuskegee Public Elementary",
    "nces": "010219000827",
    "state": "AL",
@@ -8207,7 +8207,7 @@
    "level": "middle"
   },
   {
-   "slug": "university-ch-secondary",
+   "slug": "university-ch-se-al",
    "name": "University Charter School Secondary",
    "nces": "010019902557",
    "state": "AL",
@@ -8324,7 +8324,7 @@
    "level": "middle"
   },
   {
-   "slug": "w-lecroy-career-tech-ctr",
+   "slug": "w-lecroy-career-al",
    "name": "W A Lecroy Career Technical Center",
    "nces": "010066000748",
    "state": "AL",
@@ -8376,7 +8376,7 @@
    "level": "middle"
   },
   {
-   "slug": "walker-co-ctr-technology",
+   "slug": "walker-co-ctr-te-al",
    "name": "Walker County Center of Technology",
    "nces": "010345001237",
    "state": "AL",
@@ -8389,7 +8389,7 @@
    "level": "high"
   },
   {
-   "slug": "washington-co-career-tech-ctr",
+   "slug": "washington-co-ca-al",
    "name": "Washington County Career Technical Center",
    "nces": "010348001242",
    "state": "AL",
@@ -8415,7 +8415,7 @@
    "level": "high"
   },
   {
-   "slug": "we-putnam-middle-schoolmagnet",
+   "slug": "we-putnam-middle-al",
    "name": "WE Putnam Middle SchoolMagnet",
    "nces": "010039000175",
    "state": "AL",
@@ -8831,7 +8831,7 @@
    "level": "high"
   },
   {
-   "slug": "woodlawn-high-schoolmagnet",
+   "slug": "woodlawn-high-sc-al",
    "name": "Woodlawn High SchoolMagnet",
    "nces": "010039000198",
    "state": "AL",

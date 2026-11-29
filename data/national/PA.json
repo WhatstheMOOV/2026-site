@@ -4,7 +4,7 @@
  "count": 1237,
  "schools": [
   {
-   "slug": "21st-century-cyber-cs",
+   "slug": "21st-century-cyb-pa",
    "name": "21st Century Cyber CS",
    "nces": "420009100597",
    "state": "PA",
@@ -30,7 +30,7 @@
    "level": "middle"
   },
   {
-   "slug": "a-beattie-career-ctr",
+   "slug": "a-beattie-career-pa",
    "name": "A W Beattie Career Center",
    "nces": "428001007041",
    "state": "PA",
@@ -134,7 +134,7 @@
    "level": "high"
   },
   {
-   "slug": "achievement-house-cs",
+   "slug": "achievement-hous-pa",
    "name": "Achievement House CS",
    "nces": "420012800843",
    "state": "PA",
@@ -147,7 +147,7 @@
    "level": "high"
   },
   {
-   "slug": "adams-co-tech-institute",
+   "slug": "adams-co-tech-in-pa",
    "name": "Adams County Technical Institute",
    "nces": "420090507684",
    "state": "PA",
@@ -160,7 +160,7 @@
    "level": "high"
   },
   {
-   "slug": "admiral-peary-area-voc-tech",
+   "slug": "admiral-peary-ar-pa",
    "name": "Admiral Peary Area Vocational-Technical School",
    "nces": "428012007053",
    "state": "PA",
@@ -173,20 +173,7 @@
    "level": "high"
   },
   {
-   "slug": "albert-gallatin-area-shs",
-   "name": "Albert Gallatin Area SHS",
-   "nces": "420210006001",
-   "state": "PA",
-   "city": "Uniontown",
-   "district": "Albert Gallatin Area SD",
-   "leaid": "4202100",
-   "zip": "15401",
-   "phone": "(724)564-2024",
-   "enrollment": 920,
-   "level": "high"
-  },
-  {
-   "slug": "albert-gallatin-ms-mcclellandtown-pa",
+   "slug": "albert-ga-mcclel-pa",
    "name": "Albert Gallatin North MS",
    "nces": "420210000407",
    "state": "PA",
@@ -199,7 +186,7 @@
    "level": "middle"
   },
   {
-   "slug": "albert-gallatin-ms-point-marion-pa",
+   "slug": "albert-gal-point-pa",
    "name": "Albert Gallatin South MS",
    "nces": "420210000408",
    "state": "PA",
@@ -210,6 +197,19 @@
    "phone": "(724)725-5241",
    "enrollment": 318,
    "level": "middle"
+  },
+  {
+   "slug": "albert-gallatin-pa",
+   "name": "Albert Gallatin Area SHS",
+   "nces": "420210006001",
+   "state": "PA",
+   "city": "Uniontown",
+   "district": "Albert Gallatin Area SD",
+   "leaid": "4202100",
+   "zip": "15401",
+   "phone": "(724)564-2024",
+   "enrollment": 920,
+   "level": "high"
   },
   {
    "slug": "aliquippa-jshs",
@@ -225,7 +225,7 @@
    "level": "high"
   },
   {
-   "slug": "allegheny-clarion-valley-hs",
+   "slug": "allegheny-clario-pa",
    "name": "Allegheny-Clarion Valley HS",
    "nces": "420231004664",
    "state": "PA",
@@ -420,7 +420,7 @@
    "level": "high"
   },
   {
-   "slug": "arts-acad-at-benjamin-rush",
+   "slug": "arts-acad-at-ben-pa",
    "name": "Arts Academy at Benjamin Rush",
    "nces": "421899006904",
    "state": "PA",
@@ -550,7 +550,7 @@
    "level": "middle"
   },
   {
-   "slug": "bald-eagle-area-ms-shs",
+   "slug": "bald-eagle-area-pa",
    "name": "Bald Eagle Area MS/SHS",
    "nces": "420291001335",
    "state": "PA",
@@ -667,7 +667,7 @@
    "level": "high"
   },
   {
-   "slug": "beaver-co-career-technology-ctr",
+   "slug": "beaver-co-career-pa",
    "name": "Beaver County Career & Technology Center",
    "nces": "428050007095",
    "state": "PA",
@@ -680,7 +680,7 @@
    "level": "high"
   },
   {
-   "slug": "beaver-falls-area-shs",
+   "slug": "beaver-falls-are-pa",
    "name": "Beaver Falls Area SHS",
    "nces": "420363000649",
    "state": "PA",
@@ -745,20 +745,7 @@
    "level": "high"
   },
   {
-   "slug": "belle-vernon-area-hs",
-   "name": "Belle Vernon Area HS",
-   "nces": "420321004930",
-   "state": "PA",
-   "city": "Belle Vernon",
-   "district": "Belle Vernon Area SD",
-   "leaid": "4203210",
-   "zip": "15012",
-   "phone": "(724)808-2500",
-   "enrollment": 735,
-   "level": "high"
-  },
-  {
-   "slug": "belle-vernon-area-ms",
+   "slug": "belle-vern-belle-pa",
    "name": "Belle Vernon Area MS",
    "nces": "420321007513",
    "state": "PA",
@@ -769,6 +756,19 @@
    "phone": "(724)808-2500",
    "enrollment": 386,
    "level": "middle"
+  },
+  {
+   "slug": "belle-vernon-are-pa",
+   "name": "Belle Vernon Area HS",
+   "nces": "420321004930",
+   "state": "PA",
+   "city": "Belle Vernon",
+   "district": "Belle Vernon Area SD",
+   "leaid": "4203210",
+   "zip": "15012",
+   "phone": "(724)808-2500",
+   "enrollment": 735,
+   "level": "high"
   },
   {
    "slug": "bellefonte-area-hs",
@@ -823,7 +823,7 @@
    "level": "middle"
   },
   {
-   "slug": "benjamin-franklin-ms-pa",
+   "slug": "benjamin-frankli-pa",
    "name": "Benjamin Franklin MS",
    "nces": "420423001027",
    "state": "PA",
@@ -901,20 +901,7 @@
    "level": "high"
   },
   {
-   "slug": "berks-career-technology-ctr-e",
-   "name": "Berks Career and Technology Center-East Campus",
-   "nces": "428006007046",
-   "state": "PA",
-   "city": "Oley",
-   "district": "Berks Career and Technology Center",
-   "leaid": "4280060",
-   "zip": "19547",
-   "phone": "(610)374-4073",
-   "enrollment": 23,
-   "level": "high"
-  },
-  {
-   "slug": "berks-career-technology-ctr-w",
+   "slug": "berks-car-leespo-pa",
    "name": "Berks Career and Technology Center-West Campus",
    "nces": "428006007047",
    "state": "PA",
@@ -927,20 +914,20 @@
    "level": "high"
   },
   {
-   "slug": "berlin-brothersvalley-ms",
-   "name": "Berlin Brothersvalley MS",
-   "nces": "420342000527",
+   "slug": "berks-career-tec-pa",
+   "name": "Berks Career and Technology Center-East Campus",
+   "nces": "428006007046",
    "state": "PA",
-   "city": "Berlin",
-   "district": "Berlin Brothersvalley SD",
-   "leaid": "4203420",
-   "zip": "15530",
-   "phone": "(814)267-6931",
-   "enrollment": 231,
-   "level": "middle"
+   "city": "Oley",
+   "district": "Berks Career and Technology Center",
+   "leaid": "4280060",
+   "zip": "19547",
+   "phone": "(610)374-4073",
+   "enrollment": 23,
+   "level": "high"
   },
   {
-   "slug": "berlin-brothersvalley-shs",
+   "slug": "berlin-br-berlin-pa",
    "name": "Berlin Brothersvalley SHS",
    "nces": "420342006207",
    "state": "PA",
@@ -953,7 +940,20 @@
    "level": "high"
   },
   {
-   "slug": "bermudian-springs-hs",
+   "slug": "berlin-brothersv-pa",
+   "name": "Berlin Brothersvalley MS",
+   "nces": "420342000527",
+   "state": "PA",
+   "city": "Berlin",
+   "district": "Berlin Brothersvalley SD",
+   "leaid": "4203420",
+   "zip": "15530",
+   "phone": "(814)267-6931",
+   "enrollment": 231,
+   "level": "middle"
+  },
+  {
+   "slug": "bermudian-spring-pa",
    "name": "Bermudian Springs HS",
    "nces": "420345000003",
    "state": "PA",
@@ -966,7 +966,7 @@
    "level": "high"
   },
   {
-   "slug": "bermudian-springs-ms",
+   "slug": "bermudian-york-s-pa",
    "name": "Bermudian Springs MS",
    "nces": "420345006921",
    "state": "PA",
@@ -1018,7 +1018,7 @@
    "level": "high"
   },
   {
-   "slug": "bethlehem-area-voc-tech",
+   "slug": "bethlehem-area-v-pa",
    "name": "Bethlehem Area Vocational-Technical School",
    "nces": "428037007083",
    "state": "PA",
@@ -1122,7 +1122,7 @@
    "level": "high"
   },
   {
-   "slug": "blacklick-valley-jshs",
+   "slug": "blacklick-valley-pa",
    "name": "Blacklick Valley JSHS",
    "nces": "420369005135",
    "state": "PA",
@@ -1239,7 +1239,7 @@
    "level": "high"
   },
   {
-   "slug": "boiling-springs-hs-pa",
+   "slug": "boiling-springs-pa",
    "name": "Boiling Springs HS",
    "nces": "422205006328",
    "state": "PA",
@@ -1304,7 +1304,7 @@
    "level": "high"
   },
   {
-   "slug": "boys-latin-philadelphia-cs",
+   "slug": "boys-latin-phila-pa",
    "name": "Boys' Latin of Philadelphia CS",
    "nces": "420076006107",
    "state": "PA",
@@ -1330,20 +1330,7 @@
    "level": "high"
   },
   {
-   "slug": "brandywine-heights-hs",
-   "name": "Brandywine Heights HS",
-   "nces": "420405006308",
-   "state": "PA",
-   "city": "Mertztown",
-   "district": "Brandywine Heights Area SD",
-   "leaid": "4204050",
-   "zip": "19539",
-   "phone": "(610)682-5102",
-   "enrollment": 413,
-   "level": "high"
-  },
-  {
-   "slug": "brandywine-heights-intrmd-ms",
+   "slug": "brandywin-topton-pa",
    "name": "Brandywine Heights Intrmd/MS",
    "nces": "420405007585",
    "state": "PA",
@@ -1354,6 +1341,19 @@
    "phone": "(610)682-5131",
    "enrollment": 460,
    "level": "middle"
+  },
+  {
+   "slug": "brandywine-heigh-pa",
+   "name": "Brandywine Heights HS",
+   "nces": "420405006308",
+   "state": "PA",
+   "city": "Mertztown",
+   "district": "Brandywine Heights Area SD",
+   "leaid": "4204050",
+   "zip": "19539",
+   "phone": "(610)682-5102",
+   "enrollment": 413,
+   "level": "high"
   },
   {
    "slug": "brentwood-ms-pa",
@@ -1525,7 +1525,7 @@
    "level": "high"
   },
   {
-   "slug": "building-21-allentown",
+   "slug": "building-21-alle-pa",
    "name": "Building 21 Allentown",
    "nces": "420228007623",
    "state": "PA",
@@ -1590,7 +1590,7 @@
    "level": "high"
   },
   {
-   "slug": "butler-co-area-voc-tech",
+   "slug": "butler-co-area-v-pa",
    "name": "Butler County Area Vocational Technical School",
    "nces": "428052007097",
    "state": "PA",
@@ -1603,7 +1603,7 @@
    "level": "high"
   },
   {
-   "slug": "c-cole-intermediate-sch",
+   "slug": "c-cole-intermedi-pa",
    "name": "C E Cole Intermediate Sch",
    "nces": "421620006905",
    "state": "PA",
@@ -1681,7 +1681,7 @@
    "level": "high"
   },
   {
-   "slug": "cambridge-springs-jshs",
+   "slug": "cambridge-spring-pa",
    "name": "Cambridge Springs JSHS",
    "nces": "421874001629",
    "state": "PA",
@@ -1785,7 +1785,7 @@
    "level": "high"
   },
   {
-   "slug": "capital-area-arts-cs",
+   "slug": "capital-area-art-pa",
    "name": "Capital Area School for the Arts CS",
    "nces": "420087607493",
    "state": "PA",
@@ -1798,7 +1798,7 @@
    "level": "high"
   },
   {
-   "slug": "carbon-career-tech-institute",
+   "slug": "carbon-career-te-pa",
    "name": "Carbon Career & Technical Institute",
    "nces": "428013007054",
    "state": "PA",
@@ -1811,7 +1811,7 @@
    "level": "high"
   },
   {
-   "slug": "carbondale-area-jshs",
+   "slug": "carbondale-area-pa",
    "name": "Carbondale Area JSHS",
    "nces": "420498002420",
    "state": "PA",
@@ -1824,7 +1824,7 @@
    "level": "high"
   },
   {
-   "slug": "career-institute-technology",
+   "slug": "career-institute-pa",
    "name": "Career Institute of Technology",
    "nces": "428038007084",
    "state": "PA",
@@ -1837,7 +1837,7 @@
    "level": "high"
   },
   {
-   "slug": "career-technology-ctr-lackawanna-co",
+   "slug": "career-technolog-pa",
    "name": "Career Technology Center of Lackawanna County",
    "nces": "428026009930",
    "state": "PA",
@@ -2123,7 +2123,7 @@
    "level": "middle"
   },
   {
-   "slug": "central-columbia-shs",
+   "slug": "central-columbia-pa",
    "name": "Central Columbia SHS",
    "nces": "420537001619",
    "state": "PA",
@@ -2136,7 +2136,7 @@
    "level": "high"
   },
   {
-   "slug": "central-dauphin-ms-harrisburg-pa-0838",
+   "slug": "central-dauphin-pdy",
    "name": "Central Dauphin MS",
    "nces": "420540000838",
    "state": "PA",
@@ -2149,7 +2149,7 @@
    "level": "middle"
   },
   {
-   "slug": "central-dauphin-ms-harrisburg-pa-1744",
+   "slug": "central-dauphin-q34",
    "name": "Central Dauphin East MS",
    "nces": "420540001744",
    "state": "PA",
@@ -2162,7 +2162,7 @@
    "level": "middle"
   },
   {
-   "slug": "central-dauphin-shs-harrisburg-pa-1745",
+   "slug": "central-dauphin-q35",
    "name": "Central Dauphin SHS",
    "nces": "420540001745",
    "state": "PA",
@@ -2175,7 +2175,7 @@
    "level": "high"
   },
   {
-   "slug": "central-dauphin-shs-harrisburg-pa-1746",
+   "slug": "central-dauphin-q36",
    "name": "Central Dauphin East SHS",
    "nces": "420540001746",
    "state": "PA",
@@ -2188,7 +2188,7 @@
    "level": "high"
   },
   {
-   "slug": "central-hs-martinsburg-pa",
+   "slug": "central-h-martin-pa",
    "name": "Central HS",
    "nces": "422253000941",
    "state": "PA",
@@ -2201,7 +2201,7 @@
    "level": "high"
   },
   {
-   "slug": "central-hs-philadelphia-pa",
+   "slug": "central-h-philad-pa",
    "name": "Central HS",
    "nces": "421899003848",
    "state": "PA",
@@ -2214,7 +2214,7 @@
    "level": "high"
   },
   {
-   "slug": "central-montco-tech-hs",
+   "slug": "central-montco-t-pa",
    "name": "Central Montco Technical High School",
    "nces": "428033007080",
    "state": "PA",
@@ -2266,7 +2266,7 @@
    "level": "middle"
   },
   {
-   "slug": "central-pa-institute-sci-technology",
+   "slug": "central-pa-insti-pa",
    "name": "Central PA Institute of Science and Technology",
    "nces": "428053007098",
    "state": "PA",
@@ -2279,7 +2279,7 @@
    "level": "high"
   },
   {
-   "slug": "central-valley-hs-pa",
+   "slug": "central-valley-h-pa",
    "name": "Central Valley HS",
    "nces": "420082407319",
    "state": "PA",
@@ -2305,7 +2305,7 @@
    "level": "middle"
   },
   {
-   "slug": "central-westmoreland-career-technology-ctr",
+   "slug": "central-westmore-pa",
    "name": "Central Westmoreland Career and Technology Center",
    "nces": "428047007091",
    "state": "PA",
@@ -2344,20 +2344,7 @@
    "level": "middle"
   },
   {
-   "slug": "chambersburg-area-career-magnet-sch",
-   "name": "Chambersburg Area Career Magnet Sch",
-   "nces": "420555007449",
-   "state": "PA",
-   "city": "Chambersburg",
-   "district": "Chambersburg Area SD",
-   "leaid": "4205550",
-   "zip": "17202",
-   "phone": "(717)261-5656",
-   "enrollment": 706,
-   "level": "high"
-  },
-  {
-   "slug": "chambersburg-area-ms-n",
+   "slug": "chambersb-chambe-pa",
    "name": "Chambersburg Area MS - North",
    "nces": "420555002190",
    "state": "PA",
@@ -2370,7 +2357,20 @@
    "level": "middle"
   },
   {
-   "slug": "chambersburg-area-ms-s",
+   "slug": "chambersburg-ar-8i7",
+   "name": "Chambersburg Area SHS",
+   "nces": "420555002191",
+   "state": "PA",
+   "city": "Chambersburg",
+   "district": "Chambersburg Area SD",
+   "leaid": "4205550",
+   "zip": "17201",
+   "phone": "(717)261-3328",
+   "enrollment": 2319,
+   "level": "high"
+  },
+  {
+   "slug": "chambersburg-ar-bx3",
    "name": "Chambersburg Area MS - South",
    "nces": "420555006615",
    "state": "PA",
@@ -2383,16 +2383,16 @@
    "level": "middle"
   },
   {
-   "slug": "chambersburg-area-shs",
-   "name": "Chambersburg Area SHS",
-   "nces": "420555002191",
+   "slug": "chambersburg-are-pa",
+   "name": "Chambersburg Area Career Magnet Sch",
+   "nces": "420555007449",
    "state": "PA",
    "city": "Chambersburg",
    "district": "Chambersburg Area SD",
    "leaid": "4205550",
-   "zip": "17201",
-   "phone": "(717)261-3328",
-   "enrollment": 2319,
+   "zip": "17202",
+   "phone": "(717)261-5656",
+   "enrollment": 706,
    "level": "high"
   },
   {
@@ -2461,7 +2461,7 @@
    "level": "middle"
   },
   {
-   "slug": "chartiers-houston-jshs",
+   "slug": "chartiers-housto-pa",
    "name": "Chartiers-Houston JSHS",
    "nces": "420573009975",
    "state": "PA",
@@ -2513,20 +2513,20 @@
    "level": "high"
   },
   {
-   "slug": "chester-co-tech-college-high-brandywine",
-   "name": "Chester County Technical College High School - Brandywine",
-   "nces": "420290000011",
+   "slug": "chester-c-phoeni-pa",
+   "name": "Chester County Technical College High School - Pickering",
+   "nces": "420290000015",
    "state": "PA",
-   "city": "Downingtown",
+   "city": "Phoenixville",
    "district": "Chester County Technical College High School",
    "leaid": "4202900",
-   "zip": "19335",
-   "phone": "(484)593-5100",
-   "enrollment": 75,
+   "zip": "19460",
+   "phone": "(610)933-8877",
+   "enrollment": 79,
    "level": "high"
   },
   {
-   "slug": "chester-co-tech-college-high-pennocks",
+   "slug": "chester-c-west-g-pa",
    "name": "Chester County Technical College High School - Pennocks",
    "nces": "420290006770",
    "state": "PA",
@@ -2539,16 +2539,16 @@
    "level": "high"
   },
   {
-   "slug": "chester-co-tech-college-high-pickering",
-   "name": "Chester County Technical College High School - Pickering",
-   "nces": "420290000015",
+   "slug": "chester-co-tech-pa",
+   "name": "Chester County Technical College High School - Brandywine",
+   "nces": "420290000011",
    "state": "PA",
-   "city": "Phoenixville",
+   "city": "Downingtown",
    "district": "Chester County Technical College High School",
    "leaid": "4202900",
-   "zip": "19460",
-   "phone": "(610)933-8877",
-   "enrollment": 79,
+   "zip": "19335",
+   "phone": "(484)593-5100",
+   "enrollment": 75,
    "level": "high"
   },
   {
@@ -2565,7 +2565,7 @@
    "level": "high"
   },
   {
-   "slug": "chestnut-ridge-ms-pa",
+   "slug": "chestnut-ridge-m-pa",
    "name": "Chestnut Ridge MS",
    "nces": "420588000729",
    "state": "PA",
@@ -2656,7 +2656,7 @@
    "level": "high"
   },
   {
-   "slug": "clarion-co-career-ctr",
+   "slug": "clarion-co-caree-pa",
    "name": "Clarion County Career Center",
    "nces": "428015007056",
    "state": "PA",
@@ -2669,7 +2669,7 @@
    "level": "high"
   },
   {
-   "slug": "clarion-limestone-area-jshs",
+   "slug": "clarion-limeston-pa",
    "name": "Clarion-Limestone Area JSHS",
    "nces": "420609001480",
    "state": "PA",
@@ -2682,20 +2682,7 @@
    "level": "high"
   },
   {
-   "slug": "claysburg-kimmel-jr-hs",
-   "name": "Claysburg-Kimmel Jr HS",
-   "nces": "420612010021",
-   "state": "PA",
-   "city": "Claysburg",
-   "district": "Claysburg-Kimmel SD",
-   "leaid": "4206120",
-   "zip": "16625",
-   "phone": "(814)239-5141",
-   "enrollment": 102,
-   "level": "middle"
-  },
-  {
-   "slug": "claysburg-kimmel-sr-hs",
+   "slug": "claysburg-claysb-pa",
    "name": "Claysburg-Kimmel Sr HS",
    "nces": "420612000921",
    "state": "PA",
@@ -2708,7 +2695,20 @@
    "level": "high"
   },
   {
-   "slug": "clearfield-area-jshs",
+   "slug": "claysburg-kimmel-pa",
+   "name": "Claysburg-Kimmel Jr HS",
+   "nces": "420612010021",
+   "state": "PA",
+   "city": "Claysburg",
+   "district": "Claysburg-Kimmel SD",
+   "leaid": "4206120",
+   "zip": "16625",
+   "phone": "(814)239-5141",
+   "enrollment": 102,
+   "level": "middle"
+  },
+  {
+   "slug": "clearfield-area-pa",
    "name": "Clearfield Area JSHS",
    "nces": "420615006236",
    "state": "PA",
@@ -2721,7 +2721,7 @@
    "level": "high"
   },
   {
-   "slug": "clearfield-co-career-technology-ctr",
+   "slug": "clearfield-co-ca-pa",
    "name": "Clearfield County Career & Technology Center",
    "nces": "428016007057",
    "state": "PA",
@@ -2747,7 +2747,7 @@
    "level": "middle"
   },
   {
-   "slug": "coatesville-area-shs",
+   "slug": "coatesville-area-pa",
    "name": "Coatesville Area SHS",
    "nces": "420624005012",
    "state": "PA",
@@ -2825,7 +2825,7 @@
    "level": "high"
   },
   {
-   "slug": "columbia-montour-area-voc-tech",
+   "slug": "columbia-montour-pa",
    "name": "Columbia-Montour Area Vocational-Technical School",
    "nces": "420636505178",
    "state": "PA",
@@ -2864,7 +2864,7 @@
    "level": "middle"
   },
   {
-   "slug": "commodore-perry-jshs",
+   "slug": "commodore-perry-pa",
    "name": "Commodore Perry JSHS",
    "nces": "420639006122",
    "state": "PA",
@@ -2877,7 +2877,7 @@
    "level": "high"
   },
   {
-   "slug": "conemaugh-twp-area-ms-shs",
+   "slug": "conemaugh-twp-ar-pa",
    "name": "Conemaugh Twp Area MS/SHS",
    "nces": "420642003978",
    "state": "PA",
@@ -2890,7 +2890,7 @@
    "level": "high"
   },
   {
-   "slug": "conemaugh-valley-jshs",
+   "slug": "conemaugh-valley-pa",
    "name": "Conemaugh Valley JSHS",
    "nces": "420643005136",
    "state": "PA",
@@ -2916,7 +2916,7 @@
    "level": "high"
   },
   {
-   "slug": "conestoga-valley-shs",
+   "slug": "conestoga-valley-pa",
    "name": "Conestoga Valley SHS",
    "nces": "420648002532",
    "state": "PA",
@@ -2929,7 +2929,7 @@
    "level": "high"
   },
   {
-   "slug": "conewago-valley-intrmd-sch",
+   "slug": "conewago-valley-pa",
    "name": "Conewago Valley Intrmd Sch",
    "nces": "420655000841",
    "state": "PA",
@@ -2968,20 +2968,7 @@
    "level": "high"
   },
   {
-   "slug": "connellsville-area-career-tech-ctr",
-   "name": "Connellsville Area Career & Technical Center",
-   "nces": "428022007066",
-   "state": "PA",
-   "city": "Connellsville",
-   "district": "Connellsville Area Career & Technical Center",
-   "leaid": "4280220",
-   "zip": "15425",
-   "phone": "(724)626-0236",
-   "enrollment": 592,
-   "level": "high"
-  },
-  {
-   "slug": "connellsville-area-ms",
+   "slug": "connellsv-connel-pa",
    "name": "Connellsville Area MS",
    "nces": "420666002105",
    "state": "PA",
@@ -2994,7 +2981,7 @@
    "level": "middle"
   },
   {
-   "slug": "connellsville-area-shs",
+   "slug": "connellsville-a-ezw",
    "name": "Connellsville Area SHS",
    "nces": "420666005228",
    "state": "PA",
@@ -3004,6 +2991,19 @@
    "zip": "15425",
    "phone": "(724)628-1350",
    "enrollment": 667,
+   "level": "high"
+  },
+  {
+   "slug": "connellsville-ar-pa",
+   "name": "Connellsville Area Career & Technical Center",
+   "nces": "428022007066",
+   "state": "PA",
+   "city": "Connellsville",
+   "district": "Connellsville Area Career & Technical Center",
+   "leaid": "4280220",
+   "zip": "15425",
+   "phone": "(724)626-0236",
+   "enrollment": 592,
    "level": "high"
   },
   {
@@ -3085,7 +3085,7 @@
    "level": "middle"
   },
   {
-   "slug": "coudersport-area-jshs",
+   "slug": "coudersport-area-pa",
    "name": "Coudersport Area JSHS",
    "nces": "420693003869",
    "state": "PA",
@@ -3124,7 +3124,7 @@
    "level": "high"
   },
   {
-   "slug": "cowanesque-valley-jshs",
+   "slug": "cowanesque-valle-pa",
    "name": "Cowanesque Valley JSHS",
    "nces": "421773004058",
    "state": "PA",
@@ -3150,7 +3150,7 @@
    "level": "high"
   },
   {
-   "slug": "crawford-co-career-tech-ctr",
+   "slug": "crawford-co-care-pa",
    "name": "Crawford County Career and Technical Center",
    "nces": "428017007058",
    "state": "PA",
@@ -3163,7 +3163,7 @@
    "level": "high"
   },
   {
-   "slug": "creative-performing-arts-pa",
+   "slug": "creative-perform-pa",
    "name": "Creative and Performing Arts",
    "nces": "421899006996",
    "state": "PA",
@@ -3215,7 +3215,7 @@
    "level": "middle"
   },
   {
-   "slug": "ctr-learning-comm-cs",
+   "slug": "ctr-learning-com-pa",
    "name": "Centre Learning Community CS",
    "nces": "420002300350",
    "state": "PA",
@@ -3228,7 +3228,7 @@
    "level": "middle"
   },
   {
-   "slug": "ctr-student-learning-cs-at-pennsbury",
+   "slug": "ctr-student-lear-pa",
    "name": "Center for Student Learning CS at Pennsbury",
    "nces": "420010000662",
    "state": "PA",
@@ -3241,7 +3241,7 @@
    "level": "high"
   },
   {
-   "slug": "cumberland-perry-area-career-tech-ctr",
+   "slug": "cumberland-perry-pa",
    "name": "Cumberland Perry Area Career & Technical Center",
    "nces": "428018007059",
    "state": "PA",
@@ -3254,7 +3254,7 @@
    "level": "high"
   },
   {
-   "slug": "cumberland-valley-hs",
+   "slug": "cumberland-valle-pa",
    "name": "Cumberland Valley HS",
    "nces": "420711001701",
    "state": "PA",
@@ -3280,7 +3280,7 @@
    "level": "middle"
   },
   {
-   "slug": "curwensville-area-jshs",
+   "slug": "curwensville-are-pa",
    "name": "Curwensville Area JSHS",
    "nces": "420714001529",
    "state": "PA",
@@ -3319,19 +3319,6 @@
    "level": "high"
   },
   {
-   "slug": "dallastown-area-intermediate-sch",
-   "name": "Dallastown Area Intermediate Sch",
-   "nces": "420723007355",
-   "state": "PA",
-   "city": "York",
-   "district": "Dallastown Area SD",
-   "leaid": "4207230",
-   "zip": "17403",
-   "phone": "(717)244-4021",
-   "enrollment": 1519,
-   "level": "middle"
-  },
-  {
    "slug": "dallastown-area-ms",
    "name": "Dallastown Area MS",
    "nces": "420723006598",
@@ -3342,6 +3329,19 @@
    "zip": "17313",
    "phone": "(717)244-4021",
    "enrollment": 1014,
+   "level": "middle"
+  },
+  {
+   "slug": "dallastown-area-pa",
+   "name": "Dallastown Area Intermediate Sch",
+   "nces": "420723007355",
+   "state": "PA",
+   "city": "York",
+   "district": "Dallastown Area SD",
+   "leaid": "4207230",
+   "zip": "17403",
+   "phone": "(717)244-4021",
+   "enrollment": 1519,
    "level": "middle"
   },
   {
@@ -3358,20 +3358,7 @@
    "level": "high"
   },
   {
-   "slug": "daniel-boone-area-hs",
-   "name": "Daniel Boone Area HS",
-   "nces": "420729004810",
-   "state": "PA",
-   "city": "Birdsboro",
-   "district": "Daniel Boone Area SD",
-   "leaid": "4207290",
-   "zip": "19508",
-   "phone": "(610)582-6100",
-   "enrollment": 940,
-   "level": "high"
-  },
-  {
-   "slug": "daniel-boone-area-ms",
+   "slug": "daniel-bo-dougla-pa",
    "name": "Daniel Boone Area MS",
    "nces": "420729000364",
    "state": "PA",
@@ -3382,6 +3369,19 @@
    "phone": "(610)689-6300",
    "enrollment": 884,
    "level": "middle"
+  },
+  {
+   "slug": "daniel-boone-are-pa",
+   "name": "Daniel Boone Area HS",
+   "nces": "420729004810",
+   "state": "PA",
+   "city": "Birdsboro",
+   "district": "Daniel Boone Area SD",
+   "leaid": "4207290",
+   "zip": "19508",
+   "phone": "(610)582-6100",
+   "enrollment": 940,
+   "level": "high"
   },
   {
    "slug": "danville-area-ms",
@@ -3410,7 +3410,7 @@
    "level": "high"
   },
   {
-   "slug": "danville-ctr-adolescent-female",
+   "slug": "danville-ctr-ado-pa",
    "name": "Danville Ctr Adolescent Female",
    "nces": "420004900462",
    "state": "PA",
@@ -3501,7 +3501,20 @@
    "level": "middle"
   },
   {
-   "slug": "delaware-co-tech-high-aston",
+   "slug": "delaware-bromal-pa",
+   "name": "Delaware County Technical High School - Marple",
+   "nces": "428020007063",
+   "state": "PA",
+   "city": "Bromall",
+   "district": "Delaware County Technical High School",
+   "leaid": "4280200",
+   "zip": "19008",
+   "phone": "(484)423-7003",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "delaware-co-tech-pa",
    "name": "Delaware County Technical High School - Aston",
    "nces": "428020007061",
    "state": "PA",
@@ -3514,7 +3527,7 @@
    "level": "high"
   },
   {
-   "slug": "delaware-co-tech-high-folcroft",
+   "slug": "delaware-folcro-pa",
    "name": "Delaware County Technical High School - Folcroft",
    "nces": "428020007062",
    "state": "PA",
@@ -3524,19 +3537,6 @@
    "zip": "19032",
    "phone": "(610)583-7620",
    "enrollment": 66,
-   "level": "high"
-  },
-  {
-   "slug": "delaware-co-tech-high-marple",
-   "name": "Delaware County Technical High School - Marple",
-   "nces": "428020007063",
-   "state": "PA",
-   "city": "Bromall",
-   "district": "Delaware County Technical High School",
-   "leaid": "4280200",
-   "zip": "19008",
-   "phone": "(484)423-7003",
-   "enrollment": null,
    "level": "high"
   },
   {
@@ -3592,7 +3592,7 @@
    "level": "high"
   },
   {
-   "slug": "dickson-prep-steam-acad",
+   "slug": "dickson-prep-ste-pa",
    "name": "Dickson Prep STEAM Academy",
    "nces": "421650007670",
    "state": "PA",
@@ -3618,7 +3618,7 @@
    "level": "middle"
   },
   {
-   "slug": "dobbins-area-voc-tech-hs",
+   "slug": "dobbins-area-voc-pa",
    "name": "Dobbins Area Vocational-Technical High School",
    "nces": "421899003841",
    "state": "PA",
@@ -3748,7 +3748,7 @@
    "level": "middle"
   },
   {
-   "slug": "downingtown-stem-acad",
+   "slug": "downingtown-stem-pa",
    "name": "Downingtown STEM Academy",
    "nces": "420771007401",
    "state": "PA",
@@ -3761,7 +3761,7 @@
    "level": "high"
   },
   {
-   "slug": "dr-robert-ketterer-cs-inc",
+   "slug": "dr-robert-ketter-pa",
    "name": "Dr Robert Ketterer CS Inc",
    "nces": "420002100344",
    "state": "PA",
@@ -3878,7 +3878,7 @@
    "level": "middle"
   },
   {
-   "slug": "e-pennsboro-area-shs",
+   "slug": "e-pennsboro-area-pa",
    "name": "East Pennsboro Area SHS",
    "nces": "420858001707",
    "state": "PA",
@@ -3982,7 +3982,7 @@
    "level": "middle"
   },
   {
-   "slug": "eastern-ctr-arts-technology",
+   "slug": "eastern-ctr-arts-pa",
    "name": "Eastern Center for Arts and Technology",
    "nces": "428034007081",
    "state": "PA",
@@ -3995,20 +3995,7 @@
    "level": "high"
   },
   {
-   "slug": "eastern-lebanon-co-ms",
-   "name": "Eastern Lebanon Co MS",
-   "nces": "420846006612",
-   "state": "PA",
-   "city": "Myerstown",
-   "district": "Eastern Lebanon County SD",
-   "leaid": "4208460",
-   "zip": "17067",
-   "phone": "(717)866-6591",
-   "enrollment": 556,
-   "level": "middle"
-  },
-  {
-   "slug": "eastern-lebanon-co-shs",
+   "slug": "eastern-l-myerst-pa",
    "name": "Eastern Lebanon Co SHS",
    "nces": "420846002740",
    "state": "PA",
@@ -4021,7 +4008,20 @@
    "level": "high"
   },
   {
-   "slug": "eastern-westmoreland-career-technology-ctr",
+   "slug": "eastern-lebanon-pa",
+   "name": "Eastern Lebanon Co MS",
+   "nces": "420846006612",
+   "state": "PA",
+   "city": "Myerstown",
+   "district": "Eastern Lebanon County SD",
+   "leaid": "4208460",
+   "zip": "17067",
+   "phone": "(717)866-6591",
+   "enrollment": 556,
+   "level": "middle"
+  },
+  {
+   "slug": "eastern-westmore-pa",
    "name": "Eastern Westmoreland Career and Technology Center",
    "nces": "428048007092",
    "state": "PA",
@@ -4086,7 +4086,7 @@
    "level": "middle"
   },
   {
-   "slug": "eden-hall-upper-el-sch",
+   "slug": "eden-hall-upper-pa",
    "name": "Eden Hall Upper El Sch",
    "nces": "420285006816",
    "state": "PA",
@@ -4099,7 +4099,7 @@
    "level": "middle"
   },
   {
-   "slug": "edison-hs-fareira-skills",
+   "slug": "edison-hs-fareir-pa",
    "name": "Edison HS/Fareira Skills",
    "nces": "421899003849",
    "state": "PA",
@@ -4151,20 +4151,7 @@
    "level": "middle"
   },
   {
-   "slug": "elizabeth-forward-ms",
-   "name": "Elizabeth Forward MS",
-   "nces": "420909004804",
-   "state": "PA",
-   "city": "Elizabeth",
-   "district": "Elizabeth Forward SD",
-   "leaid": "4209090",
-   "zip": "15037",
-   "phone": "(412)896-2335",
-   "enrollment": 538,
-   "level": "middle"
-  },
-  {
-   "slug": "elizabeth-forward-shs",
+   "slug": "elizabeth-elizab-pa",
    "name": "Elizabeth Forward SHS",
    "nces": "420909000144",
    "state": "PA",
@@ -4177,20 +4164,20 @@
    "level": "high"
   },
   {
-   "slug": "elizabethtown-area-ms",
-   "name": "Elizabethtown Area MS",
-   "nces": "420912006862",
+   "slug": "elizabeth-forwar-pa",
+   "name": "Elizabeth Forward MS",
+   "nces": "420909004804",
    "state": "PA",
-   "city": "Elizabethtown",
-   "district": "Elizabethtown Area SD",
-   "leaid": "4209120",
-   "zip": "17022",
-   "phone": "(717)361-7525",
-   "enrollment": 827,
+   "city": "Elizabeth",
+   "district": "Elizabeth Forward SD",
+   "leaid": "4209090",
+   "zip": "15037",
+   "phone": "(412)896-2335",
+   "enrollment": 538,
    "level": "middle"
   },
   {
-   "slug": "elizabethtown-area-shs",
+   "slug": "elizabethtown-a-zr6",
    "name": "Elizabethtown Area SHS",
    "nces": "420912002562",
    "state": "PA",
@@ -4201,6 +4188,19 @@
    "phone": "(717)367-1533",
    "enrollment": 1263,
    "level": "high"
+  },
+  {
+   "slug": "elizabethtown-ar-pa",
+   "name": "Elizabethtown Area MS",
+   "nces": "420912006862",
+   "state": "PA",
+   "city": "Elizabethtown",
+   "district": "Elizabethtown Area SD",
+   "leaid": "4209120",
+   "zip": "17022",
+   "phone": "(717)361-7525",
+   "enrollment": 827,
+   "level": "middle"
   },
   {
    "slug": "elk-lake-jshs",
@@ -4255,7 +4255,7 @@
    "level": "middle"
   },
   {
-   "slug": "ephrata-intermediate-sch",
+   "slug": "ephrata-intermed-pa",
    "name": "Ephrata Intermediate Sch",
    "nces": "420927007680",
    "state": "PA",
@@ -4437,7 +4437,7 @@
    "level": "high"
   },
   {
-   "slug": "fairview-intermediate-sch",
+   "slug": "fairview-interme-pa",
    "name": "Fairview Intermediate Sch",
    "nces": "422583010051",
    "state": "PA",
@@ -4502,7 +4502,7 @@
    "level": "high"
   },
   {
-   "slug": "fayette-co-career-tech-institute",
+   "slug": "fayette-co-caree-pa",
    "name": "Fayette County Career & Technical Institute",
    "nces": "428056007099",
    "state": "PA",
@@ -4528,7 +4528,7 @@
    "level": "high"
   },
   {
-   "slug": "feltonville-sch-arts-sci",
+   "slug": "feltonville-sch-pa",
    "name": "Feltonville Sch of Arts & Sciences",
    "nces": "421899000054",
    "state": "PA",
@@ -4593,7 +4593,7 @@
    "level": "middle"
   },
   {
-   "slug": "forbes-road-career-technology-ctr",
+   "slug": "forbes-road-care-pa",
    "name": "Forbes Road Career and Technology Center",
    "nces": "428002007042",
    "state": "PA",
@@ -4697,7 +4697,7 @@
    "level": "high"
   },
   {
-   "slug": "founders-hall-middle-sch",
+   "slug": "founders-hall-mi-pa",
    "name": "Founders Hall Middle Sch",
    "nces": "421494000565",
    "state": "PA",
@@ -4762,7 +4762,7 @@
    "level": "high"
   },
   {
-   "slug": "franklin-benjamin-hs",
+   "slug": "franklin-benjami-pa",
    "name": "Franklin Benjamin HS",
    "nces": "421899003851",
    "state": "PA",
@@ -4775,7 +4775,7 @@
    "level": "high"
   },
   {
-   "slug": "franklin-co-career-technology-ctr",
+   "slug": "franklin-co-care-pa",
    "name": "Franklin County Career and Technology Center",
    "nces": "428023007067",
    "state": "PA",
@@ -4944,7 +4944,7 @@
    "level": "high"
   },
   {
-   "slug": "fulton-co-ctr-career-technology",
+   "slug": "fulton-co-ctr-ca-pa",
    "name": "Fulton County Center for Career and Technology",
    "nces": "420000707253",
    "state": "PA",
@@ -5191,7 +5191,7 @@
    "level": "middle"
   },
   {
-   "slug": "governor-mifflin-shs",
+   "slug": "governor-mifflin-pa",
    "name": "Governor Mifflin SHS",
    "nces": "421086000802",
    "state": "PA",
@@ -5204,7 +5204,7 @@
    "level": "high"
   },
   {
-   "slug": "great-valley-5-6-ctr",
+   "slug": "great-valley-5-6-pa",
    "name": "Great Valley 5/6 Center",
    "nces": "421087010059",
    "state": "PA",
@@ -5243,7 +5243,7 @@
    "level": "middle"
   },
   {
-   "slug": "greater-altoona-career-technology-ctr",
+   "slug": "greater-altoona-pa",
    "name": "Greater Altoona Career and Technology Center",
    "nces": "428008007049",
    "state": "PA",
@@ -5256,20 +5256,7 @@
    "level": "high"
   },
   {
-   "slug": "greater-johnstown-career-technology-ctr",
-   "name": "Greater Johnstown Career and Technology Center",
-   "nces": "421097005288",
-   "state": "PA",
-   "city": "Johnstown",
-   "district": "Greater Johnstown Career and Technology Center",
-   "leaid": "4210970",
-   "zip": "15904",
-   "phone": "(814)266-6073",
-   "enrollment": 14,
-   "level": "high"
-  },
-  {
-   "slug": "greater-johnstown-ms",
+   "slug": "greater-j-johnst-pa",
    "name": "Greater Johnstown MS",
    "nces": "421095001252",
    "state": "PA",
@@ -5282,7 +5269,7 @@
    "level": "middle"
   },
   {
-   "slug": "greater-johnstown-shs",
+   "slug": "greater-johnsto-ag3",
    "name": "Greater Johnstown SHS",
    "nces": "421095001251",
    "state": "PA",
@@ -5292,6 +5279,19 @@
    "zip": "15902",
    "phone": "(814)533-5670",
    "enrollment": 917,
+   "level": "high"
+  },
+  {
+   "slug": "greater-johnstow-pa",
+   "name": "Greater Johnstown Career and Technology Center",
+   "nces": "421097005288",
+   "state": "PA",
+   "city": "Johnstown",
+   "district": "Greater Johnstown Career and Technology Center",
+   "leaid": "4210970",
+   "zip": "15904",
+   "phone": "(814)266-6073",
+   "enrollment": 14,
    "level": "high"
   },
   {
@@ -5321,20 +5321,7 @@
    "level": "high"
   },
   {
-   "slug": "greater-nanticoke-area-ed-ctr",
-   "name": "Greater Nanticoke Area Ed Ctr",
-   "nces": "421629007649",
-   "state": "PA",
-   "city": "Nanticoke",
-   "district": "Greater Nanticoke Area SD",
-   "leaid": "4216290",
-   "zip": "18634",
-   "phone": "(570)735-2770",
-   "enrollment": 533,
-   "level": "middle"
-  },
-  {
-   "slug": "greater-nanticoke-area-shs",
+   "slug": "greater-n-nantic-pa",
    "name": "Greater Nanticoke Area SHS",
    "nces": "421629005242",
    "state": "PA",
@@ -5347,20 +5334,20 @@
    "level": "high"
   },
   {
-   "slug": "greencastle-antrim-ms",
-   "name": "Greencastle-Antrim MS",
-   "nces": "421101005117",
+   "slug": "greater-nanticok-pa",
+   "name": "Greater Nanticoke Area Ed Ctr",
+   "nces": "421629007649",
    "state": "PA",
-   "city": "Greencastle",
-   "district": "Greencastle-Antrim SD",
-   "leaid": "4211010",
-   "zip": "17225",
-   "phone": "(717)597-3226",
-   "enrollment": 729,
+   "city": "Nanticoke",
+   "district": "Greater Nanticoke Area SD",
+   "leaid": "4216290",
+   "zip": "18634",
+   "phone": "(570)735-2770",
+   "enrollment": 533,
    "level": "middle"
   },
   {
-   "slug": "greencastle-antrim-shs",
+   "slug": "greencast-greenc-pa",
    "name": "Greencastle-Antrim SHS",
    "nces": "421101002206",
    "state": "PA",
@@ -5373,7 +5360,20 @@
    "level": "high"
   },
   {
-   "slug": "greene-co-career-technology-ctr",
+   "slug": "greencastle-antr-pa",
+   "name": "Greencastle-Antrim MS",
+   "nces": "421101005117",
+   "state": "PA",
+   "city": "Greencastle",
+   "district": "Greencastle-Antrim SD",
+   "leaid": "4211010",
+   "zip": "17225",
+   "phone": "(717)597-3226",
+   "enrollment": 729,
+   "level": "middle"
+  },
+  {
+   "slug": "greene-co-career-pa",
    "name": "Greene County Career and Technology Center",
    "nces": "428024007068",
    "state": "PA",
@@ -5581,7 +5581,7 @@
    "level": "high"
   },
   {
-   "slug": "hanover-area-mem-el-sch",
+   "slug": "hanover-area-mem-pa",
    "name": "Hanover Area Memorial El Sch",
    "nces": "421142007205",
    "state": "PA",
@@ -5698,7 +5698,7 @@
    "level": "high"
   },
   {
-   "slug": "harrisburg-hs-scitech-cmp",
+   "slug": "harrisburg-hs-sc-pa",
    "name": "Harrisburg HS - SciTech Cmp",
    "nces": "421158000967",
    "state": "PA",
@@ -5789,7 +5789,7 @@
    "level": "high"
   },
   {
-   "slug": "hazleton-area-career-ctr",
+   "slug": "hazleton-area-ca-pa",
    "name": "Hazleton Area Career Center",
    "nces": "428057007100",
    "state": "PA",
@@ -5932,7 +5932,7 @@
    "level": "high"
   },
   {
-   "slug": "hill-freedman-world-acad",
+   "slug": "hill-freedman-wo-pa",
    "name": "Hill Freedman World Academy",
    "nces": "421899003711",
    "state": "PA",
@@ -5945,7 +5945,7 @@
    "level": "high"
   },
   {
-   "slug": "hillcrest-intermediate-sch",
+   "slug": "hillcrest-interm-pa",
    "name": "Hillcrest Intermediate Sch",
    "nces": "421794000705",
    "state": "PA",
@@ -5971,7 +5971,7 @@
    "level": "middle"
   },
   {
-   "slug": "holiday-park-intermediate-sch",
+   "slug": "holiday-park-int-pa",
    "name": "Holiday Park Intermediate Sch",
    "nces": "421935007557",
    "state": "PA",
@@ -5997,20 +5997,7 @@
    "level": "middle"
   },
   {
-   "slug": "hollidaysburg-area-jhs",
-   "name": "Hollidaysburg Area JHS",
-   "nces": "421194000927",
-   "state": "PA",
-   "city": "Hollidaysburg",
-   "district": "Hollidaysburg Area SD",
-   "leaid": "4211940",
-   "zip": "16648",
-   "phone": "(814)695-4426",
-   "enrollment": 756,
-   "level": "middle"
-  },
-  {
-   "slug": "hollidaysburg-area-shs",
+   "slug": "hollidays-hollid-pa",
    "name": "Hollidaysburg Area SHS",
    "nces": "421194005207",
    "state": "PA",
@@ -6021,6 +6008,19 @@
    "phone": "(814)695-4416",
    "enrollment": 793,
    "level": "high"
+  },
+  {
+   "slug": "hollidaysburg-ar-pa",
+   "name": "Hollidaysburg Area JHS",
+   "nces": "421194000927",
+   "state": "PA",
+   "city": "Hollidaysburg",
+   "district": "Hollidaysburg Area SD",
+   "leaid": "4211940",
+   "zip": "16648",
+   "phone": "(814)695-4426",
+   "enrollment": 756,
+   "level": "middle"
   },
   {
    "slug": "homer-ctr-jshs",
@@ -6140,7 +6140,7 @@
    "level": "high"
   },
   {
-   "slug": "huntingdon-co-career-technology-ctr",
+   "slug": "huntingdon-co-ca-pa",
    "name": "Huntingdon County Career and Technology Center",
    "nces": "428025007069",
    "state": "PA",
@@ -6153,7 +6153,7 @@
    "level": "high"
   },
   {
-   "slug": "imhotep-institute-chs",
+   "slug": "imhotep-institut-pa",
    "name": "Imhotep Institute CHS",
    "nces": "420003800393",
    "state": "PA",
@@ -6231,7 +6231,7 @@
    "level": "high"
   },
   {
-   "slug": "indiana-co-technology-ctr",
+   "slug": "indiana-co-techn-pa",
    "name": "Indiana County Technology Center",
    "nces": "428066007107",
    "state": "PA",
@@ -6257,7 +6257,7 @@
    "level": "middle"
   },
   {
-   "slug": "innovative-arts-acad-cs",
+   "slug": "innovative-arts-pa",
    "name": "Innovative Arts Academy CS",
    "nces": "420089407594",
    "state": "PA",
@@ -6322,7 +6322,7 @@
    "level": "middle"
   },
   {
-   "slug": "j-lambert-intermediate-sch",
+   "slug": "j-lambert-interm-pa",
    "name": "J T Lambert Intermediate Sch",
    "nces": "420867000051",
    "state": "PA",
@@ -6439,7 +6439,7 @@
    "level": "high"
   },
   {
-   "slug": "jefferson-co-dubois-area-voc-tech",
+   "slug": "jefferson-co-dub-pa",
    "name": "Jefferson County-DuBois Area Vocational-Technical School",
    "nces": "421233505180",
    "state": "PA",
@@ -6452,7 +6452,7 @@
    "level": "high"
   },
   {
-   "slug": "jefferson-morgan-ms-hs",
+   "slug": "jefferson-morgan-pa",
    "name": "Jefferson-Morgan MS/HS",
    "nces": "421239002280",
    "state": "PA",
@@ -6491,20 +6491,7 @@
    "level": "high"
   },
   {
-   "slug": "jersey-shore-area-ms",
-   "name": "Jersey Shore Area MS",
-   "nces": "421248003033",
-   "state": "PA",
-   "city": "Jersey Shore",
-   "district": "Jersey Shore Area SD",
-   "leaid": "4212480",
-   "zip": "17740",
-   "phone": "(570)398-7400",
-   "enrollment": 466,
-   "level": "middle"
-  },
-  {
-   "slug": "jersey-shore-area-shs",
+   "slug": "jersey-sh-jersey-pa",
    "name": "Jersey Shore Area SHS",
    "nces": "421248003034",
    "state": "PA",
@@ -6515,6 +6502,19 @@
    "phone": "(570)398-7170",
    "enrollment": 672,
    "level": "high"
+  },
+  {
+   "slug": "jersey-shore-are-pa",
+   "name": "Jersey Shore Area MS",
+   "nces": "421248003033",
+   "state": "PA",
+   "city": "Jersey Shore",
+   "district": "Jersey Shore Area SD",
+   "leaid": "4212480",
+   "zip": "17740",
+   "phone": "(570)398-7400",
+   "enrollment": 466,
+   "level": "middle"
   },
   {
    "slug": "jim-thorpe-area-hs",
@@ -6673,7 +6673,7 @@
    "level": "middle"
   },
   {
-   "slug": "kensington-creative-performing-arts-hs",
+   "slug": "kensington-creat-pa",
    "name": "Kensington Creative & Performing Arts HS",
    "nces": "421899000901",
    "state": "PA",
@@ -6686,7 +6686,7 @@
    "level": "high"
   },
   {
-   "slug": "kensington-health-sci",
+   "slug": "kensington-healt-pa",
    "name": "Kensington Health Sciences",
    "nces": "421899000907",
    "state": "PA",
@@ -6712,7 +6712,7 @@
    "level": "high"
   },
   {
-   "slug": "kerry-hoffman-intermediate-sch",
+   "slug": "kerry-hoffman-in-pa",
    "name": "Kerry C. Hoffman Intermediate Sch",
    "nces": "420248005205",
    "state": "PA",
@@ -6725,7 +6725,7 @@
    "level": "middle"
   },
   {
-   "slug": "keystone-central-career-technology-ctr",
+   "slug": "keystone-central-pa",
    "name": "Keystone Central Career and Technology Center",
    "nces": "428067007108",
    "state": "PA",
@@ -6790,7 +6790,7 @@
    "level": "high"
   },
   {
-   "slug": "king-martin-luther-hs",
+   "slug": "king-martin-luth-pa",
    "name": "King Martin Luther HS",
    "nces": "421899006675",
    "state": "PA",
@@ -6842,7 +6842,7 @@
    "level": "middle"
   },
   {
-   "slug": "kiski-area-upper-el-sch",
+   "slug": "kiski-area-upper-pa",
    "name": "Kiski Area Upper El Sch",
    "nces": "421284007487",
    "state": "PA",
@@ -6920,7 +6920,7 @@
    "level": "high"
   },
   {
-   "slug": "la-academia-partnership-cs",
+   "slug": "la-academia-part-pa",
    "name": "La Academia Partnership CS",
    "nces": "420002600359",
    "state": "PA",
@@ -6933,7 +6933,7 @@
    "level": "high"
   },
   {
-   "slug": "lackawanna-trail-jshs",
+   "slug": "lackawanna-trail-pa",
    "name": "Lackawanna Trail JSHS",
    "nces": "421299004528",
    "state": "PA",
@@ -7011,7 +7011,7 @@
    "level": "middle"
   },
   {
-   "slug": "lampeter-strasburg-shs",
+   "slug": "lampeter-strasbu-pa",
    "name": "Lampeter-Strasburg SHS",
    "nces": "421311002607",
    "state": "PA",
@@ -7024,7 +7024,7 @@
    "level": "high"
   },
   {
-   "slug": "lancaster-co-career-technology-ctr-brownstown",
+   "slug": "lancaster-co-car-pa",
    "name": "Lancaster County Career and Technology Center - Brownstown",
    "nces": "428027007072",
    "state": "PA",
@@ -7037,7 +7037,7 @@
    "level": "high"
   },
   {
-   "slug": "lancaster-co-career-technology-ctr-mt-joy",
+   "slug": "lancaster-mount-pa",
    "name": "Lancaster County Career and Technology Center - Mt Joy",
    "nces": "428027007073",
    "state": "PA",
@@ -7050,7 +7050,7 @@
    "level": "high"
   },
   {
-   "slug": "lancaster-co-career-technology-ctr-willow-st",
+   "slug": "lancaster-willow-pa",
    "name": "Lancaster County Career and Technology Center - Willow St",
    "nces": "428027007074",
    "state": "PA",
@@ -7076,7 +7076,7 @@
    "level": "middle"
   },
   {
-   "slug": "landisville-intrmd-ctr",
+   "slug": "landisville-intr-pa",
    "name": "Landisville Intrmd Ctr",
    "nces": "421179006294",
    "state": "PA",
@@ -7128,7 +7128,7 @@
    "level": "middle"
   },
   {
-   "slug": "laurel-highlands-shs",
+   "slug": "laurel-highlands-pa",
    "name": "Laurel Highlands SHS",
    "nces": "421332006600",
    "state": "PA",
@@ -7167,7 +7167,7 @@
    "level": "middle"
   },
   {
-   "slug": "lawrence-co-career-tech-ctr-pa",
+   "slug": "lawrence-co-care-pa",
    "name": "Lawrence County Career and Technical Center",
    "nces": "421339004940",
    "state": "PA",
@@ -7180,7 +7180,7 @@
    "level": "high"
   },
   {
-   "slug": "lebanon-co-career-technology-ctr",
+   "slug": "lebanon-co-caree-pa",
    "name": "Lebanon County Career and Technology Center",
    "nces": "428028007075",
    "state": "PA",
@@ -7193,7 +7193,7 @@
    "level": "high"
   },
   {
-   "slug": "lebanon-intermediate-sch",
+   "slug": "lebanon-intermed-pa",
    "name": "Lebanon Intermediate Sch",
    "nces": "421344002754",
    "state": "PA",
@@ -7258,7 +7258,7 @@
    "level": "middle"
   },
   {
-   "slug": "lehigh-career-tech-institute",
+   "slug": "lehigh-career-te-pa",
    "name": "Lehigh Career and Technical Institute",
    "nces": "428029007076",
    "state": "PA",
@@ -7271,7 +7271,7 @@
    "level": "high"
   },
   {
-   "slug": "lehigh-valley-ch-high-arts",
+   "slug": "lehigh-valley-ch-pa",
    "name": "Lehigh Valley Charter High School for the Arts",
    "nces": "420009900634",
    "state": "PA",
@@ -7310,7 +7310,7 @@
    "level": "middle"
   },
   {
-   "slug": "lehman-intermediate-sch",
+   "slug": "lehman-intermedi-pa",
    "name": "Lehman Intermediate Sch",
    "nces": "420867000522",
    "state": "PA",
@@ -7388,7 +7388,7 @@
    "level": "high"
   },
   {
-   "slug": "life-male-steam-acad-cs",
+   "slug": "life-male-steam-pa",
    "name": "Life Male STEAM Academy CS",
    "nces": "420090607697",
    "state": "PA",
@@ -7466,7 +7466,7 @@
    "level": "middle"
   },
   {
-   "slug": "lincoln-park-performing-arts-cs",
+   "slug": "lincoln-park-per-pa",
    "name": "Lincoln Park Performing Arts CS",
    "nces": "420014300906",
    "state": "PA",
@@ -7687,7 +7687,7 @@
    "level": "high"
   },
   {
-   "slug": "loysville-youth-dev-ctr",
+   "slug": "loysville-youth-pa",
    "name": "Loysville Youth Dev Ctr",
    "nces": "420993207193",
    "state": "PA",
@@ -7700,7 +7700,7 @@
    "level": "high"
   },
   {
-   "slug": "lycoming-career-technology-ctr",
+   "slug": "lycoming-career-pa",
    "name": "Lycoming Career and Technology Center",
    "nces": "428939309994",
    "state": "PA",
@@ -7713,7 +7713,7 @@
    "level": "high"
   },
   {
-   "slug": "lycoming-valley-intrmd-sch",
+   "slug": "lycoming-valley-pa",
    "name": "Lycoming Valley Intrmd Sch",
    "nces": "422646006861",
    "state": "PA",
@@ -7869,7 +7869,7 @@
    "level": "high"
   },
   {
-   "slug": "marion-ctr-area-jr-sr-hs",
+   "slug": "marion-ctr-area-pa",
    "name": "Marion Center Area JR/SR HS",
    "nces": "421473002339",
    "state": "PA",
@@ -7895,7 +7895,7 @@
    "level": "high"
   },
   {
-   "slug": "mars-area-centennial-sch",
+   "slug": "mars-area-centen-pa",
    "name": "Mars Area Centennial Sch",
    "nces": "421479006074",
    "state": "PA",
@@ -7934,7 +7934,7 @@
    "level": "high"
   },
   {
-   "slug": "marsh-creek-sixth-grade-ctr",
+   "slug": "marsh-creek-sixt-pa",
    "name": "Marsh Creek Sixth Grade Center",
    "nces": "420771007539",
    "state": "PA",
@@ -7947,7 +7947,7 @@
    "level": "middle"
   },
   {
-   "slug": "marshall-math-sci-acad",
+   "slug": "marshall-math-sc-pa",
    "name": "Marshall Math Science Academy",
    "nces": "421158000981",
    "state": "PA",
@@ -7999,7 +7999,7 @@
    "level": "middle"
   },
   {
-   "slug": "mastbaum-jules-area-voc-tech",
+   "slug": "mastbaum-jules-a-pa",
    "name": "Mastbaum Jules E Area Vocational-Technical School",
    "nces": "421899003842",
    "state": "PA",
@@ -8012,7 +8012,7 @@
    "level": "high"
   },
   {
-   "slug": "masterman-julia-sec-sch",
+   "slug": "masterman-julia-pa",
    "name": "Masterman Julia R Sec Sch",
    "nces": "421899003808",
    "state": "PA",
@@ -8064,7 +8064,7 @@
    "level": "high"
   },
   {
-   "slug": "mastery-cs-shoemaker",
+   "slug": "mastery-cs-shoem-pa",
    "name": "Mastery CS - Shoemaker Campus",
    "nces": "420014500944",
    "state": "PA",
@@ -8155,6 +8155,19 @@
    "level": "middle"
   },
   {
+   "slug": "mckeesport-area-pa",
+   "name": "McKeesport Area Technology Center",
+   "nces": "428003007043",
+   "state": "PA",
+   "city": "McKeesport",
+   "district": "McKeesport Area Technology Center",
+   "leaid": "4280030",
+   "zip": "15132",
+   "phone": "(412)664-3726",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
    "slug": "mckeesport-area-shs",
    "name": "McKeesport Area SHS",
    "nces": "421494006105",
@@ -8165,19 +8178,6 @@
    "zip": "15132",
    "phone": "(412)664-3650",
    "enrollment": 966,
-   "level": "high"
-  },
-  {
-   "slug": "mckeesport-area-technology-ctr",
-   "name": "McKeesport Area Technology Center",
-   "nces": "428003007043",
-   "state": "PA",
-   "city": "McKeesport",
-   "district": "McKeesport Area Technology Center",
-   "leaid": "4280030",
-   "zip": "15132",
-   "phone": "(412)664-3726",
-   "enrollment": null,
    "level": "high"
   },
   {
@@ -8207,7 +8207,7 @@
    "level": "middle"
   },
   {
-   "slug": "mechanicsburg-area-shs",
+   "slug": "mechanicsburg-ar-pa",
    "name": "Mechanicsburg Area SHS",
    "nces": "421503005098",
    "state": "PA",
@@ -8246,7 +8246,7 @@
    "level": "middle"
   },
   {
-   "slug": "memphis-street-acad-cs-jp-jones",
+   "slug": "memphis-street-a-pa",
    "name": "Memphis Street Academy CS @ JP Jones",
    "nces": "420087007454",
    "state": "PA",
@@ -8285,7 +8285,7 @@
    "level": "high"
   },
   {
-   "slug": "mercer-co-career-ctr",
+   "slug": "mercer-co-career-pa",
    "name": "Mercer County Career Center",
    "nces": "428031007078",
    "state": "PA",
@@ -8337,7 +8337,7 @@
    "level": "middle"
   },
   {
-   "slug": "mid-valley-secondary-ctr",
+   "slug": "mid-valley-secon-pa",
    "name": "Mid Valley Secondary Center",
    "nces": "421517007518",
    "state": "PA",
@@ -8376,7 +8376,7 @@
    "level": "middle"
   },
   {
-   "slug": "middle-bucks-institute-technology",
+   "slug": "middle-bucks-ins-pa",
    "name": "Middle Bucks Institute of Technology",
    "nces": "428010007051",
    "state": "PA",
@@ -8389,7 +8389,7 @@
    "level": "high"
   },
   {
-   "slug": "middle-years-alternative",
+   "slug": "middle-years-alt-pa",
    "name": "Middle Years Alternative",
    "nces": "421899007223",
    "state": "PA",
@@ -8428,7 +8428,7 @@
    "level": "middle"
   },
   {
-   "slug": "midland-innovation-technology-cs",
+   "slug": "midland-innovati-pa",
    "name": "Midland Innovation & Technology CS",
    "nces": "428939610031",
    "state": "PA",
@@ -8441,7 +8441,7 @@
    "level": "high"
   },
   {
-   "slug": "mifflin-co-acad-sci-technology",
+   "slug": "mifflin-co-acad-pa",
    "name": "Mifflin County Academy of Science and Technology",
    "nces": "420087807536",
    "state": "PA",
@@ -8493,7 +8493,7 @@
    "level": "middle"
   },
   {
-   "slug": "mifflinburg-area-shs",
+   "slug": "mifflinburg-area-pa",
    "name": "Mifflinburg Area SHS",
    "nces": "422601004091",
    "state": "PA",
@@ -8571,7 +8571,7 @@
    "level": "high"
   },
   {
-   "slug": "minersville-area-jshs",
+   "slug": "minersville-area-pa",
    "name": "Minersville Area JSHS",
    "nces": "421551006583",
    "state": "PA",
@@ -8610,7 +8610,7 @@
    "level": "high"
   },
   {
-   "slug": "mon-valley-career-technology-ctr",
+   "slug": "mon-valley-caree-pa",
    "name": "Mon Valley Career and Technology Center",
    "nces": "428045007089",
    "state": "PA",
@@ -8662,7 +8662,7 @@
    "level": "high"
   },
   {
-   "slug": "monroe-career-tech-institute",
+   "slug": "monroe-career-te-pa",
    "name": "Monroe Career and Technical Institute",
    "nces": "428032007079",
    "state": "PA",
@@ -8701,7 +8701,7 @@
    "level": "high"
   },
   {
-   "slug": "montoursville-area-shs",
+   "slug": "montoursville-ar-pa",
    "name": "Montoursville Area SHS",
    "nces": "421575003045",
    "state": "PA",
@@ -8779,7 +8779,7 @@
    "level": "high"
   },
   {
-   "slug": "moshannon-valley-jshs",
+   "slug": "moshannon-valley-pa",
    "name": "Moshannon Valley JSHS",
    "nces": "421596001550",
    "state": "PA",
@@ -8896,7 +8896,7 @@
    "level": "high"
   },
   {
-   "slug": "mt-pleasant-area-jhs",
+   "slug": "mt-pleasant-area-pa",
    "name": "Mount Pleasant Area JHS",
    "nces": "421617000790",
    "state": "PA",
@@ -8961,7 +8961,7 @@
    "level": "middle"
   },
   {
-   "slug": "multicultural-acad-cs",
+   "slug": "multicultural-ac-pa",
    "name": "Multicultural Academy CS",
    "nces": "420004000399",
    "state": "PA",
@@ -9026,7 +9026,7 @@
    "level": "middle"
   },
   {
-   "slug": "n-central-secure-trmnt-unt",
+   "slug": "n-central-secure-pa",
    "name": "North Central Secure Trmnt Unt",
    "nces": "420993307194",
    "state": "PA",
@@ -9065,7 +9065,7 @@
    "level": "middle"
   },
   {
-   "slug": "n-montco-tech-career-ctr",
+   "slug": "n-montco-tech-ca-pa",
    "name": "North Montco Technical Career Center",
    "nces": "428059007102",
    "state": "PA",
@@ -9091,7 +9091,7 @@
    "level": "high"
   },
   {
-   "slug": "n-penn-mansfield-jshs",
+   "slug": "n-penn-mansfield-pa",
    "name": "North Penn-Mansfield JSHS",
    "nces": "422237004068",
    "state": "PA",
@@ -9130,7 +9130,7 @@
    "level": "middle"
   },
   {
-   "slug": "n-strabane-intrmd-sch",
+   "slug": "n-strabane-intrm-pa",
    "name": "North Strabane Intrmd Sch",
    "nces": "420489000717",
    "state": "PA",
@@ -9143,7 +9143,7 @@
    "level": "middle"
   },
   {
-   "slug": "national-constitution-ctr-hs",
+   "slug": "national-constit-pa",
    "name": "National Constitution Center HS",
    "nces": "421899001010",
    "state": "PA",
@@ -9169,7 +9169,7 @@
    "level": "high"
   },
   {
-   "slug": "nazareth-area-intermediate-sch",
+   "slug": "nazareth-area-in-pa",
    "name": "Nazareth Area Intermediate Sch",
    "nces": "421638007111",
    "state": "PA",
@@ -9221,7 +9221,33 @@
    "level": "middle"
   },
   {
-   "slug": "ne-secure-treatment-unit",
+   "slug": "ne-ms-bethle-pa",
+   "name": "Northeast MS",
+   "nces": "420357003462",
+   "state": "PA",
+   "city": "Bethlehem",
+   "district": "Bethlehem Area SD",
+   "leaid": "4203570",
+   "zip": "18018",
+   "phone": "(610)868-8581",
+   "enrollment": 715,
+   "level": "middle"
+  },
+  {
+   "slug": "ne-ms-readin-pa",
+   "name": "Northeast MS",
+   "nces": "422004000858",
+   "state": "PA",
+   "city": "Reading",
+   "district": "Reading SD",
+   "leaid": "4220040",
+   "zip": "19604",
+   "phone": "(610)371-5774",
+   "enrollment": 868,
+   "level": "middle"
+  },
+  {
+   "slug": "ne-secure-treatm-pa",
    "name": "Northeast Secure Treatment Unit",
    "nces": "428939810041",
    "state": "PA",
@@ -9234,7 +9260,7 @@
    "level": "high"
   },
   {
-   "slug": "neil-armstrong-5-6-ms",
+   "slug": "neil-armstrong-5-pa",
    "name": "Neil Armstrong 5-6 MS",
    "nces": "420351009978",
    "state": "PA",
@@ -9247,7 +9273,7 @@
    "level": "middle"
   },
   {
-   "slug": "neil-armstrong-ms-pa",
+   "slug": "neil-armstrong-m-pa",
    "name": "Neil A Armstrong MS",
    "nces": "420423007633",
    "state": "PA",
@@ -9299,20 +9325,7 @@
    "level": "high"
   },
   {
-   "slug": "new-brighton-area-hs",
-   "name": "New Brighton Area HS",
-   "nces": "421653000695",
-   "state": "PA",
-   "city": "New Brighton",
-   "district": "New Brighton Area SD",
-   "leaid": "4216530",
-   "zip": "15066",
-   "phone": "(724)846-1050",
-   "enrollment": 382,
-   "level": "high"
-  },
-  {
-   "slug": "new-brighton-area-ms",
+   "slug": "new-brigh-new-br-pa",
    "name": "New Brighton Area MS",
    "nces": "421653000694",
    "state": "PA",
@@ -9323,6 +9336,19 @@
    "phone": "(724)846-8100",
    "enrollment": 290,
    "level": "middle"
+  },
+  {
+   "slug": "new-brighton-are-pa",
+   "name": "New Brighton Area HS",
+   "nces": "421653000695",
+   "state": "PA",
+   "city": "New Brighton",
+   "district": "New Brighton Area SD",
+   "leaid": "4216530",
+   "zip": "15066",
+   "phone": "(724)846-1050",
+   "enrollment": 382,
+   "level": "high"
   },
   {
    "slug": "new-castle-jhs",
@@ -9377,20 +9403,7 @@
    "level": "high"
   },
   {
-   "slug": "new-hope-solebury-hs",
-   "name": "New Hope-Solebury HS",
-   "nces": "421686001084",
-   "state": "PA",
-   "city": "New Hope",
-   "district": "New Hope-Solebury SD",
-   "leaid": "4216860",
-   "zip": "18938",
-   "phone": "(215)862-2028",
-   "enrollment": 450,
-   "level": "high"
-  },
-  {
-   "slug": "new-hope-solebury-ms",
+   "slug": "new-hope-new-ho-pa",
    "name": "New Hope-Solebury MS",
    "nces": "421686000381",
    "state": "PA",
@@ -9401,6 +9414,19 @@
    "phone": "(215)862-0608",
    "enrollment": 280,
    "level": "middle"
+  },
+  {
+   "slug": "new-hope-solebur-pa",
+   "name": "New Hope-Solebury HS",
+   "nces": "421686001084",
+   "state": "PA",
+   "city": "New Hope",
+   "district": "New Hope-Solebury SD",
+   "leaid": "4216860",
+   "zip": "18938",
+   "phone": "(215)862-2028",
+   "enrollment": 450,
+   "level": "high"
   },
   {
    "slug": "new-oxford-ms",
@@ -9637,32 +9663,6 @@
    "level": "high"
   },
   {
-   "slug": "northeast-ms-bethlehem-pa",
-   "name": "Northeast MS",
-   "nces": "420357003462",
-   "state": "PA",
-   "city": "Bethlehem",
-   "district": "Bethlehem Area SD",
-   "leaid": "4203570",
-   "zip": "18018",
-   "phone": "(610)868-8581",
-   "enrollment": 715,
-   "level": "middle"
-  },
-  {
-   "slug": "northeast-ms-reading-pa",
-   "name": "Northeast MS",
-   "nces": "422004000858",
-   "state": "PA",
-   "city": "Reading",
-   "district": "Reading SD",
-   "leaid": "4220040",
-   "zip": "19604",
-   "phone": "(610)371-5774",
-   "enrollment": 868,
-   "level": "middle"
-  },
-  {
    "slug": "northeastern-ms-pa",
    "name": "Northeastern MS",
    "nces": "421752004578",
@@ -9689,7 +9689,7 @@
    "level": "high"
   },
   {
-   "slug": "northern-bedford-co-hs",
+   "slug": "northern-bedford-pa",
    "name": "Northern Bedford County HS",
    "nces": "421758007643",
    "state": "PA",
@@ -9700,19 +9700,6 @@
    "phone": "(814)766-2221",
    "enrollment": 235,
    "level": "high"
-  },
-  {
-   "slug": "northern-bedford-co-ms",
-   "name": "Northern Bedford County MS",
-   "nces": "421758007642",
-   "state": "PA",
-   "city": "Loysburg",
-   "district": "Northern Bedford County SD",
-   "leaid": "4217580",
-   "zip": "16659",
-   "phone": "(814)766-2221",
-   "enrollment": 205,
-   "level": "middle"
   },
   {
    "slug": "northern-cambria-hs",
@@ -9754,7 +9741,7 @@
    "level": "high"
   },
   {
-   "slug": "northern-lebanon-shs",
+   "slug": "northern-lebanon-pa",
    "name": "Northern Lebanon SHS",
    "nces": "421764002760",
    "state": "PA",
@@ -9793,6 +9780,19 @@
    "level": "high"
   },
   {
+   "slug": "northern-loysbu-pa",
+   "name": "Northern Bedford County MS",
+   "nces": "421758007642",
+   "state": "PA",
+   "city": "Loysburg",
+   "district": "Northern Bedford County SD",
+   "leaid": "4217580",
+   "zip": "16659",
+   "phone": "(814)766-2221",
+   "enrollment": 205,
+   "level": "middle"
+  },
+  {
    "slug": "northern-ms-pa",
    "name": "Northern MS",
    "nces": "421776006346",
@@ -9806,7 +9806,7 @@
    "level": "middle"
   },
   {
-   "slug": "northern-potter-jshs",
+   "slug": "northern-potter-pa",
    "name": "Northern Potter JSHS",
    "nces": "421770003875",
    "state": "PA",
@@ -9819,7 +9819,7 @@
    "level": "high"
   },
   {
-   "slug": "northern-tier-career-ctr",
+   "slug": "northern-tier-ca-pa",
    "name": "Northern Tier Career Center",
    "nces": "428051007096",
    "state": "PA",
@@ -9832,7 +9832,7 @@
    "level": "high"
   },
   {
-   "slug": "northern-westmoreland-career-technology-ctr",
+   "slug": "northern-westmor-pa",
    "name": "Northern Westmoreland Career & Technology Center",
    "nces": "428049007093",
    "state": "PA",
@@ -9871,7 +9871,7 @@
    "level": "middle"
   },
   {
-   "slug": "northumberland-co-career-technology-ctr",
+   "slug": "northumberland-c-pa",
    "name": "Northumberland County Career and Technology Center",
    "nces": "428049107094",
    "state": "PA",
@@ -9897,20 +9897,7 @@
    "level": "middle"
   },
   {
-   "slug": "northwestern-lehigh-hs",
-   "name": "Northwestern Lehigh HS",
-   "nces": "421785002821",
-   "state": "PA",
-   "city": "New Tripoli",
-   "district": "Northwestern Lehigh SD",
-   "leaid": "4217850",
-   "zip": "18066",
-   "phone": "(610)298-8661",
-   "enrollment": 658,
-   "level": "high"
-  },
-  {
-   "slug": "northwestern-lehigh-ms",
+   "slug": "northwest-new-tr-pa",
    "name": "Northwestern Lehigh MS",
    "nces": "421785000035",
    "state": "PA",
@@ -9921,6 +9908,19 @@
    "phone": "(610)298-8661",
    "enrollment": 440,
    "level": "middle"
+  },
+  {
+   "slug": "northwestern-leh-pa",
+   "name": "Northwestern Lehigh HS",
+   "nces": "421785002821",
+   "state": "PA",
+   "city": "New Tripoli",
+   "district": "Northwestern Lehigh SD",
+   "leaid": "4217850",
+   "zip": "18066",
+   "phone": "(610)298-8661",
+   "enrollment": 658,
+   "level": "high"
   },
   {
    "slug": "northwestern-ms-pa",
@@ -9988,7 +9988,7 @@
    "level": "high"
   },
   {
-   "slug": "nw-pa-collegiate-acad",
+   "slug": "nw-pa-collegiate-pa",
    "name": "Northwest PA Collegiate Academy",
    "nces": "420930000273",
    "state": "PA",
@@ -10040,7 +10040,7 @@
    "level": "middle"
   },
   {
-   "slug": "octorara-intermediate-sch",
+   "slug": "octorara-interme-pa",
    "name": "Octorara Intermediate Sch",
    "nces": "421803006848",
    "state": "PA",
@@ -10092,7 +10092,7 @@
    "level": "high"
   },
   {
-   "slug": "old-trail-intermediate-sch",
+   "slug": "old-trail-interm-pa",
    "name": "Old Trail Intermediate Sch",
    "nces": "422583010052",
    "state": "PA",
@@ -10313,7 +10313,7 @@
    "level": "high"
   },
   {
-   "slug": "panther-valley-intermediate-sch",
+   "slug": "panther-valley-i-pa",
    "name": "Panther Valley Intermediate Sch",
    "nces": "421845007567",
    "state": "PA",
@@ -10365,7 +10365,7 @@
    "level": "high"
   },
   {
-   "slug": "parkway-career-technology-ctr",
+   "slug": "parkway-career-t-pa",
    "name": "Parkway West Career and Technology Center",
    "nces": "428004007252",
    "state": "PA",
@@ -10378,7 +10378,7 @@
    "level": "high"
   },
   {
-   "slug": "parkway-ctr-city-middle-college",
+   "slug": "parkway-ctr-city-pa",
    "name": "Parkway Center City Middle College",
    "nces": "421899000771",
    "state": "PA",
@@ -10638,7 +10638,7 @@
    "level": "middle"
   },
   {
-   "slug": "pennridge-central-ms",
+   "slug": "pennridge-centra-pa",
    "name": "Pennridge Central MS",
    "nces": "421875004681",
    "state": "PA",
@@ -10690,7 +10690,7 @@
    "level": "middle"
   },
   {
-   "slug": "penns-manor-area-jshs",
+   "slug": "penns-manor-area-pa",
    "name": "Penns Manor Area JSHS",
    "nces": "421878002345",
    "state": "PA",
@@ -10703,7 +10703,7 @@
    "level": "high"
   },
   {
-   "slug": "penns-valley-area-jshs",
+   "slug": "penns-valley-are-pa",
    "name": "Penns Valley Area JSHS",
    "nces": "421881006231",
    "state": "PA",
@@ -10755,7 +10755,7 @@
    "level": "high"
   },
   {
-   "slug": "pequea-valley-intrmd-sch",
+   "slug": "pequea-valley-in-pa",
    "name": "Pequea Valley Intrmd Sch",
    "nces": "421890006300",
    "state": "PA",
@@ -10781,7 +10781,7 @@
    "level": "high"
   },
   {
-   "slug": "perkiomen-valley-ms-e",
+   "slug": "perkiomen-valley-pa",
    "name": "Perkiomen Valley MS-East",
    "nces": "421893003326",
    "state": "PA",
@@ -10794,7 +10794,7 @@
    "level": "middle"
   },
   {
-   "slug": "perkiomen-valley-ms-w",
+   "slug": "perkiomen-ziegle-pa",
    "name": "Perkiomen Valley MS-West",
    "nces": "421893000796",
    "state": "PA",
@@ -10807,7 +10807,7 @@
    "level": "middle"
   },
   {
-   "slug": "perseus-house-cs-excellence",
+   "slug": "perseus-house-cs-pa",
    "name": "Perseus House CS of Excellence",
    "nces": "420011500738",
    "state": "PA",
@@ -10846,33 +10846,7 @@
    "level": "middle"
   },
   {
-   "slug": "philadelphia-electrical-technology-chs",
-   "name": "Philadelphia Electrical & Technology CHS",
-   "nces": "420010700678",
-   "state": "PA",
-   "city": "Philadelphia",
-   "district": "Philadelphia Electrical & Technology CHS",
-   "leaid": "4200107",
-   "zip": "19103",
-   "phone": "(267)514-1824",
-   "enrollment": 629,
-   "level": "high"
-  },
-  {
-   "slug": "philadelphia-learning-acad-n",
-   "name": "Philadelphia Learning Academy - North",
-   "nces": "421899007603",
-   "state": "PA",
-   "city": "Philadelphia",
-   "district": "Philadelphia City SD",
-   "leaid": "4218990",
-   "zip": "19140",
-   "phone": "(267)754-1400",
-   "enrollment": 73,
-   "level": "high"
-  },
-  {
-   "slug": "philadelphia-learning-acad-w",
+   "slug": "philadelp-philad-pa",
    "name": "Philadelphia Learning Academy - West",
    "nces": "421899007588",
    "state": "PA",
@@ -10885,7 +10859,33 @@
    "level": "high"
   },
   {
-   "slug": "philadelphia-military-acad-at-elverson",
+   "slug": "philadelphia-ele-pa",
+   "name": "Philadelphia Electrical & Technology CHS",
+   "nces": "420010700678",
+   "state": "PA",
+   "city": "Philadelphia",
+   "district": "Philadelphia Electrical & Technology CHS",
+   "leaid": "4200107",
+   "zip": "19103",
+   "phone": "(267)514-1824",
+   "enrollment": 629,
+   "level": "high"
+  },
+  {
+   "slug": "philadelphia-lea-pa",
+   "name": "Philadelphia Learning Academy - North",
+   "nces": "421899007603",
+   "state": "PA",
+   "city": "Philadelphia",
+   "district": "Philadelphia City SD",
+   "leaid": "4218990",
+   "zip": "19140",
+   "phone": "(267)754-1400",
+   "enrollment": 73,
+   "level": "high"
+  },
+  {
+   "slug": "philadelphia-mil-pa",
    "name": "Philadelphia Military Academy at Elverson",
    "nces": "421899000899",
    "state": "PA",
@@ -10898,20 +10898,7 @@
    "level": "high"
   },
   {
-   "slug": "philipsburg-osceola-area-hs",
-   "name": "Philipsburg-Osceola Area HS",
-   "nces": "421902001560",
-   "state": "PA",
-   "city": "Philipsburg",
-   "district": "Philipsburg-Osceola Area SD",
-   "leaid": "4219020",
-   "zip": "16866",
-   "phone": "(814)342-1521",
-   "enrollment": 525,
-   "level": "high"
-  },
-  {
-   "slug": "philipsburg-osceola-area-ms",
+   "slug": "philipsbu-philip-pa",
    "name": "Philipsburg-Osceola Area MS",
    "nces": "421902007475",
    "state": "PA",
@@ -10922,6 +10909,19 @@
    "phone": "(814)342-4906",
    "enrollment": 372,
    "level": "middle"
+  },
+  {
+   "slug": "philipsburg-osce-pa",
+   "name": "Philipsburg-Osceola Area HS",
+   "nces": "421902001560",
+   "state": "PA",
+   "city": "Philipsburg",
+   "district": "Philipsburg-Osceola Area SD",
+   "leaid": "4219020",
+   "zip": "16866",
+   "phone": "(814)342-1521",
+   "enrollment": 525,
+   "level": "high"
   },
   {
    "slug": "phoenix-academy-pa",
@@ -10937,20 +10937,7 @@
    "level": "high"
   },
   {
-   "slug": "phoenixville-area-hs",
-   "name": "Phoenixville Area HS",
-   "nces": "421905001426",
-   "state": "PA",
-   "city": "Phoenixville",
-   "district": "Phoenixville Area SD",
-   "leaid": "4219050",
-   "zip": "19460",
-   "phone": "(484)927-5100",
-   "enrollment": 1194,
-   "level": "high"
-  },
-  {
-   "slug": "phoenixville-area-ms",
+   "slug": "phoenixvi-phoeni-pa",
    "name": "Phoenixville Area MS",
    "nces": "421905001425",
    "state": "PA",
@@ -10961,6 +10948,19 @@
    "phone": "(484)927-5200",
    "enrollment": 963,
    "level": "middle"
+  },
+  {
+   "slug": "phoenixville-are-pa",
+   "name": "Phoenixville Area HS",
+   "nces": "421905001426",
+   "state": "PA",
+   "city": "Phoenixville",
+   "district": "Phoenixville Area SD",
+   "leaid": "4219050",
+   "zip": "19460",
+   "phone": "(484)927-5100",
+   "enrollment": 1194,
+   "level": "high"
   },
   {
    "slug": "pine-grove-area-hs",
@@ -11015,7 +11015,7 @@
    "level": "middle"
   },
   {
-   "slug": "pittsburgh-allderdice-hs",
+   "slug": "pittsburgh-allde-pa",
    "name": "Pittsburgh Allderdice HS",
    "nces": "421917000409",
    "state": "PA",
@@ -11028,7 +11028,7 @@
    "level": "high"
   },
   {
-   "slug": "pittsburgh-allegheny-6-8",
+   "slug": "pittsburgh-alleg-pa",
    "name": "Pittsburgh Allegheny 6-8",
    "nces": "421917000414",
    "state": "PA",
@@ -11041,7 +11041,7 @@
    "level": "middle"
   },
   {
-   "slug": "pittsburgh-arsenal-6-8",
+   "slug": "pittsburgh-arsen-pa",
    "name": "Pittsburgh Arsenal 6-8",
    "nces": "421917006751",
    "state": "PA",
@@ -11054,7 +11054,7 @@
    "level": "middle"
   },
   {
-   "slug": "pittsburgh-brashear-hs",
+   "slug": "pittsburgh-brash-pa",
    "name": "Pittsburgh Brashear HS",
    "nces": "421917006915",
    "state": "PA",
@@ -11067,7 +11067,7 @@
    "level": "high"
   },
   {
-   "slug": "pittsburgh-brook-6-8",
+   "slug": "pittsburgh-brook-pa",
    "name": "Pittsburgh South Brook 6-8",
    "nces": "421917000599",
    "state": "PA",
@@ -11080,7 +11080,7 @@
    "level": "middle"
   },
   {
-   "slug": "pittsburgh-capa-6-12",
+   "slug": "pittsburgh-capa-pa",
    "name": "Pittsburgh CAPA 6-12",
    "nces": "421917007014",
    "state": "PA",
@@ -11093,7 +11093,7 @@
    "level": "high"
   },
   {
-   "slug": "pittsburgh-carrick-hs",
+   "slug": "pittsburgh-carri-pa",
    "name": "Pittsburgh Carrick HS",
    "nces": "421917000412",
    "state": "PA",
@@ -11106,7 +11106,7 @@
    "level": "high"
   },
   {
-   "slug": "pittsburgh-classical-6-8",
+   "slug": "pittsburgh-class-pa",
    "name": "Pittsburgh Classical 6-8",
    "nces": "421917000598",
    "state": "PA",
@@ -11119,7 +11119,7 @@
    "level": "middle"
   },
   {
-   "slug": "pittsburgh-hills-6-8",
+   "slug": "pittsburgh-hills-pa",
    "name": "Pittsburgh South Hills 6-8",
    "nces": "421917006749",
    "state": "PA",
@@ -11132,7 +11132,7 @@
    "level": "middle"
   },
   {
-   "slug": "pittsburgh-milliones-6-12",
+   "slug": "pittsburgh-milli-pa",
    "name": "Pittsburgh Milliones 6-12",
    "nces": "421917007345",
    "state": "PA",
@@ -11145,7 +11145,7 @@
    "level": "high"
   },
   {
-   "slug": "pittsburgh-obama-6-12",
+   "slug": "pittsburgh-obama-pa",
    "name": "Pittsburgh Obama 6-12",
    "nces": "421917006995",
    "state": "PA",
@@ -11171,7 +11171,7 @@
    "level": "high"
   },
   {
-   "slug": "pittsburgh-schiller-6-8",
+   "slug": "pittsburgh-schil-pa",
    "name": "Pittsburgh Schiller 6-8",
    "nces": "421917007132",
    "state": "PA",
@@ -11184,7 +11184,7 @@
    "level": "middle"
   },
   {
-   "slug": "pittsburgh-sci-technology-acad-6-12",
+   "slug": "pittsburgh-sci-t-pa",
    "name": "Pittsburgh Science and Technology Academy 6-12",
    "nces": "421917006989",
    "state": "PA",
@@ -11197,7 +11197,7 @@
    "level": "high"
   },
   {
-   "slug": "pittsburgh-sterrett-6-8",
+   "slug": "pittsburgh-sterr-pa",
    "name": "Pittsburgh Sterrett 6-8",
    "nces": "421917007039",
    "state": "PA",
@@ -11210,7 +11210,7 @@
    "level": "middle"
   },
   {
-   "slug": "pittsburgh-westinghouse",
+   "slug": "pittsburgh-westi-pa",
    "name": "Pittsburgh Westinghouse",
    "nces": "421917007412",
    "state": "PA",
@@ -11249,6 +11249,19 @@
    "level": "high"
   },
   {
+   "slug": "pleasant-brodhe-pa",
+   "name": "Pleasant Valley MS",
+   "nces": "421929007297",
+   "state": "PA",
+   "city": "Brodheadsville",
+   "district": "Pleasant Valley SD",
+   "leaid": "4219290",
+   "zip": "18322",
+   "phone": "(570)402-1000",
+   "enrollment": 908,
+   "level": "middle"
+  },
+  {
    "slug": "pleasant-hills-ms",
    "name": "Pleasant Hills MS",
    "nces": "422559004867",
@@ -11262,7 +11275,7 @@
    "level": "middle"
   },
   {
-   "slug": "pleasant-valley-hs-pa",
+   "slug": "pleasant-valley-pa",
    "name": "Pleasant Valley HS",
    "nces": "421929003210",
    "state": "PA",
@@ -11273,19 +11286,6 @@
    "phone": "(570)402-1000",
    "enrollment": 1276,
    "level": "high"
-  },
-  {
-   "slug": "pleasant-valley-ms-pa",
-   "name": "Pleasant Valley MS",
-   "nces": "421929007297",
-   "state": "PA",
-   "city": "Brodheadsville",
-   "district": "Pleasant Valley SD",
-   "leaid": "4219290",
-   "zip": "18322",
-   "phone": "(570)402-1000",
-   "enrollment": 908,
-   "level": "middle"
   },
   {
    "slug": "plum-ms",
@@ -11314,7 +11314,7 @@
    "level": "high"
   },
   {
-   "slug": "plymouth-whitemarsh-shs",
+   "slug": "plymouth-whitema-pa",
    "name": "Plymouth-Whitemarsh SHS",
    "nces": "421947003333",
    "state": "PA",
@@ -11327,7 +11327,7 @@
    "level": "high"
   },
   {
-   "slug": "pocono-mountain-hs-pocono-summit-pa",
+   "slug": "pocono-mo-pocono-pa",
    "name": "Pocono Mountain West HS",
    "nces": "421950000679",
    "state": "PA",
@@ -11340,7 +11340,7 @@
    "level": "high"
   },
   {
-   "slug": "pocono-mountain-hs-swiftwater-pa",
+   "slug": "pocono-mo-swiftw-pa",
    "name": "Pocono Mountain East HS",
    "nces": "421950003216",
    "state": "PA",
@@ -11353,20 +11353,7 @@
    "level": "high"
   },
   {
-   "slug": "pocono-mountain-jhs-pocono-summit-pa",
-   "name": "Pocono Mountain West JHS",
-   "nces": "421950000961",
-   "state": "PA",
-   "city": "Pocono Summit",
-   "district": "Pocono Mountain SD",
-   "leaid": "4219500",
-   "zip": "18346",
-   "phone": "(570)839-7121",
-   "enrollment": 697,
-   "level": "middle"
-  },
-  {
-   "slug": "pocono-mountain-jhs-swiftwater-pa",
+   "slug": "pocono-mountain-0ys",
    "name": "Pocono Mountain East JHS",
    "nces": "421950006820",
    "state": "PA",
@@ -11376,6 +11363,19 @@
    "zip": "18370",
    "phone": "(570)839-7121",
    "enrollment": 505,
+   "level": "middle"
+  },
+  {
+   "slug": "pocono-mountain-wg1",
+   "name": "Pocono Mountain West JHS",
+   "nces": "421950000961",
+   "state": "PA",
+   "city": "Pocono Summit",
+   "district": "Pocono Mountain SD",
+   "leaid": "4219500",
+   "zip": "18346",
+   "phone": "(570)839-7121",
+   "enrollment": 697,
    "level": "middle"
   },
   {
@@ -11483,7 +11483,7 @@
    "level": "high"
   },
   {
-   "slug": "prep-cs-mathematics-sci-tech-careers",
+   "slug": "prep-cs-mathemat-pa",
    "name": "Preparatory CS of Mathematics Science Tech and Careers",
    "nces": "420003600391",
    "state": "PA",
@@ -11522,7 +11522,7 @@
    "level": "middle"
   },
   {
-   "slug": "punxsutawney-area-hs",
+   "slug": "punxsutawney-are-pa",
    "name": "Punxsutawney Area HS",
    "nces": "421980006165",
    "state": "PA",
@@ -11626,7 +11626,7 @@
    "level": "middle"
   },
   {
-   "slug": "randolph-philip-area-voc-tech-hs",
+   "slug": "randolph-philip-pa",
    "name": "Randolph A. Philip Area Vocational-Technical High School",
    "nces": "421899000826",
    "state": "PA",
@@ -11639,7 +11639,7 @@
    "level": "high"
   },
   {
-   "slug": "reading-muhlenberg-career-technology-ctr",
+   "slug": "reading-muhlenbe-pa",
    "name": "Reading Muhlenberg Career and Technology Center",
    "nces": "428007007048",
    "state": "PA",
@@ -11769,7 +11769,7 @@
    "level": "middle"
   },
   {
-   "slug": "richard-allen-prep-cs",
+   "slug": "richard-allen-pr-pa",
    "name": "Richard Allen Preparatory CS",
    "nces": "420008600585",
    "state": "PA",
@@ -11977,7 +11977,7 @@
    "level": "middle"
   },
   {
-   "slug": "robeson-hs-human-services",
+   "slug": "robeson-hs-human-pa",
    "name": "Robeson HS for Human Services",
    "nces": "421899000765",
    "state": "PA",
@@ -12068,7 +12068,7 @@
    "level": "middle"
   },
   {
-   "slug": "roosevelt-norristown-area-hs",
+   "slug": "roosevelt-norris-pa",
    "name": "Roosevelt Campus of the Norristown Area HS",
    "nces": "421698007146",
    "state": "PA",
@@ -12146,7 +12146,7 @@
    "level": "middle"
   },
   {
-   "slug": "s-eastern-intrmd-sch",
+   "slug": "s-eastern-intrmd-pa",
    "name": "South Eastern Intrmd Sch",
    "nces": "422217000627",
    "state": "PA",
@@ -12172,7 +12172,7 @@
    "level": "middle"
   },
   {
-   "slug": "s-mountain-secure-trmnt-un",
+   "slug": "s-mountain-secur-pa",
    "name": "South Mountain Secure Trmnt Un",
    "nces": "420002500355",
    "state": "PA",
@@ -12198,7 +12198,7 @@
    "level": "high"
   },
   {
-   "slug": "s-scranton-intrmd-sch",
+   "slug": "s-scranton-intrm-pa",
    "name": "South Scranton Intrmd Sch",
    "nces": "422109002487",
    "state": "PA",
@@ -12224,7 +12224,7 @@
    "level": "high"
   },
   {
-   "slug": "s-williamsport-area-jshs",
+   "slug": "s-williamsport-a-pa",
    "name": "South Williamsport Area JSHS",
    "nces": "422214003056",
    "state": "PA",
@@ -12263,7 +12263,7 @@
    "level": "high"
   },
   {
-   "slug": "salisbury-elk-lick-jshs",
+   "slug": "salisbury-elk-li-pa",
    "name": "Salisbury-Elk Lick JSHS",
    "nces": "422076004002",
    "state": "PA",
@@ -12406,6 +12406,32 @@
    "level": "high"
   },
   {
+   "slug": "schuylkil-leespo-pa",
+   "name": "Schuylkill Valley MS",
+   "nces": "422097006888",
+   "state": "PA",
+   "city": "Leesport",
+   "district": "Schuylkill Valley SD",
+   "leaid": "4220970",
+   "zip": "19533",
+   "phone": "(610)926-7111",
+   "enrollment": 691,
+   "level": "middle"
+  },
+  {
+   "slug": "schuylkil-mar-li-pa",
+   "name": "Schuylkill Technology Centers-South Campus",
+   "nces": "428062007104",
+   "state": "PA",
+   "city": "Mar Lin",
+   "district": "Schuylkill Technology Centers",
+   "leaid": "4280620",
+   "zip": "17951",
+   "phone": "(570)544-4748",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
    "slug": "schuylkill-haven-ms",
    "name": "Schuylkill Haven MS",
    "nces": "422091003935",
@@ -12419,7 +12445,7 @@
    "level": "middle"
   },
   {
-   "slug": "schuylkill-haven-shs",
+   "slug": "schuylkill-haven-pa",
    "name": "Schuylkill Haven SHS",
    "nces": "422091005264",
    "state": "PA",
@@ -12432,7 +12458,7 @@
    "level": "high"
   },
   {
-   "slug": "schuylkill-technology-centers-n",
+   "slug": "schuylkill-techn-pa",
    "name": "Schuylkill Technology Centers-North Campus",
    "nces": "428062007103",
    "state": "PA",
@@ -12445,20 +12471,7 @@
    "level": "high"
   },
   {
-   "slug": "schuylkill-technology-centers-s",
-   "name": "Schuylkill Technology Centers-South Campus",
-   "nces": "428062007104",
-   "state": "PA",
-   "city": "Mar Lin",
-   "district": "Schuylkill Technology Centers",
-   "leaid": "4280620",
-   "zip": "17951",
-   "phone": "(570)544-4748",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "schuylkill-valley-hs",
+   "slug": "schuylkill-valle-pa",
    "name": "Schuylkill Valley HS",
    "nces": "422097000864",
    "state": "PA",
@@ -12471,17 +12484,30 @@
    "level": "high"
   },
   {
-   "slug": "schuylkill-valley-ms",
-   "name": "Schuylkill Valley MS",
-   "nces": "422097006888",
+   "slug": "sci-leade-philad-pa",
+   "name": "Science Leadership Academy MS",
+   "nces": "421899007592",
    "state": "PA",
-   "city": "Leesport",
-   "district": "Schuylkill Valley SD",
-   "leaid": "4220970",
-   "zip": "19533",
-   "phone": "(610)926-7111",
-   "enrollment": 691,
+   "city": "Philadelphia",
+   "district": "Philadelphia City SD",
+   "leaid": "4218990",
+   "zip": "19104",
+   "phone": "(215)400-8320",
+   "enrollment": 353,
    "level": "middle"
+  },
+  {
+   "slug": "sci-leadership-a-pa",
+   "name": "The Science Leadership Academy at Beeber",
+   "nces": "421899007524",
+   "state": "PA",
+   "city": "Philadelphia",
+   "district": "Philadelphia City SD",
+   "leaid": "4218990",
+   "zip": "19131",
+   "phone": "(215)400-7270",
+   "enrollment": 532,
+   "level": "high"
   },
   {
    "slug": "sci-leadership-acad",
@@ -12495,32 +12521,6 @@
    "phone": "(215)979-5620",
    "enrollment": 502,
    "level": "high"
-  },
-  {
-   "slug": "sci-leadership-acad-at-beeber",
-   "name": "The Science Leadership Academy at Beeber",
-   "nces": "421899007524",
-   "state": "PA",
-   "city": "Philadelphia",
-   "district": "Philadelphia City SD",
-   "leaid": "4218990",
-   "zip": "19131",
-   "phone": "(215)400-7270",
-   "enrollment": 532,
-   "level": "high"
-  },
-  {
-   "slug": "sci-leadership-acad-ms",
-   "name": "Science Leadership Academy MS",
-   "nces": "421899007592",
-   "state": "PA",
-   "city": "Philadelphia",
-   "district": "Philadelphia City SD",
-   "leaid": "4218990",
-   "zip": "19104",
-   "phone": "(215)400-8320",
-   "enrollment": 353,
-   "level": "middle"
   },
   {
    "slug": "scott-ms-pa",
@@ -12575,7 +12575,7 @@
    "level": "middle"
   },
   {
-   "slug": "seneca-highlands-career-tech-ctr",
+   "slug": "seneca-highlands-pa",
    "name": "Seneca Highlands Career and Technical Center",
    "nces": "428063007105",
    "state": "PA",
@@ -12666,7 +12666,7 @@
    "level": "middle"
   },
   {
-   "slug": "shallow-brook-inter-sch",
+   "slug": "shallow-brook-in-pa",
    "name": "Shallow Brook Inter Sch",
    "nces": "421752006121",
    "state": "PA",
@@ -12692,7 +12692,7 @@
    "level": "high"
   },
   {
-   "slug": "shamokin-area-intermediate-sch",
+   "slug": "shamokin-area-in-pa",
    "name": "Shamokin Area Intermediate Sch",
    "nces": "422124007514",
    "state": "PA",
@@ -12718,20 +12718,7 @@
    "level": "middle"
   },
   {
-   "slug": "shanksville-stonycreek-hs",
-   "name": "Shanksville-Stonycreek HS",
-   "nces": "422127006800",
-   "state": "PA",
-   "city": "Shanksville",
-   "district": "Shanksville-Stonycreek SD",
-   "leaid": "4221270",
-   "zip": "15560",
-   "phone": "(814)267-4649",
-   "enrollment": 90,
-   "level": "high"
-  },
-  {
-   "slug": "shanksville-stonycreek-ms",
+   "slug": "shanksvil-shanks-pa",
    "name": "Shanksville-Stonycreek MS",
    "nces": "422127000092",
    "state": "PA",
@@ -12742,6 +12729,19 @@
    "phone": "(814)267-4649",
    "enrollment": 61,
    "level": "middle"
+  },
+  {
+   "slug": "shanksville-ston-pa",
+   "name": "Shanksville-Stonycreek HS",
+   "nces": "422127006800",
+   "state": "PA",
+   "city": "Shanksville",
+   "district": "Shanksville-Stonycreek SD",
+   "leaid": "4221270",
+   "zip": "15560",
+   "phone": "(814)267-4649",
+   "enrollment": 90,
+   "level": "high"
   },
   {
    "slug": "sharon-hs",
@@ -12783,7 +12783,7 @@
    "level": "middle"
   },
   {
-   "slug": "sharpsville-area-shs",
+   "slug": "sharpsville-area-pa",
    "name": "Sharpsville Area SHS",
    "nces": "422142003124",
    "state": "PA",
@@ -12796,7 +12796,7 @@
    "level": "high"
   },
   {
-   "slug": "sheffield-area-ms-hs",
+   "slug": "sheffield-area-m-pa",
    "name": "Sheffield Area MS/HS",
    "nces": "422482004146",
    "state": "PA",
@@ -12809,7 +12809,7 @@
    "level": "high"
   },
   {
-   "slug": "shenandoah-valley-jshs",
+   "slug": "shenandoah-valle-pa",
    "name": "Shenandoah Valley JSHS",
    "nces": "422149003940",
    "state": "PA",
@@ -12861,20 +12861,7 @@
    "level": "middle"
   },
   {
-   "slug": "shippensburg-area-ms",
-   "name": "Shippensburg Area MS",
-   "nces": "422157001729",
-   "state": "PA",
-   "city": "Shippensburg",
-   "district": "Shippensburg Area SD",
-   "leaid": "4221570",
-   "zip": "17257",
-   "phone": "(717)530-2750",
-   "enrollment": 851,
-   "level": "middle"
-  },
-  {
-   "slug": "shippensburg-area-shs",
+   "slug": "shippensb-shippe-pa",
    "name": "Shippensburg Area SHS",
    "nces": "422157005221",
    "state": "PA",
@@ -12887,7 +12874,20 @@
    "level": "high"
   },
   {
-   "slug": "sinking-springs-el-sch",
+   "slug": "shippensburg-are-pa",
+   "name": "Shippensburg Area MS",
+   "nces": "422157001729",
+   "state": "PA",
+   "city": "Shippensburg",
+   "district": "Shippensburg Area SD",
+   "leaid": "4221570",
+   "zip": "17257",
+   "phone": "(717)530-2750",
+   "enrollment": 851,
+   "level": "middle"
+  },
+  {
+   "slug": "sinking-springs-pa",
    "name": "Sinking Springs El Sch",
    "nces": "420549000607",
    "state": "PA",
@@ -12900,7 +12900,7 @@
    "level": "middle"
   },
   {
-   "slug": "skyview-upper-el-sch",
+   "slug": "skyview-upper-el-pa",
    "name": "Skyview Upper El Sch",
    "nces": "421425007347",
    "state": "PA",
@@ -12913,7 +12913,7 @@
    "level": "middle"
   },
   {
-   "slug": "slippery-rock-area-hs",
+   "slug": "slippery-rock-ar-pa",
    "name": "Slippery Rock Area HS",
    "nces": "422166001172",
    "state": "PA",
@@ -12926,7 +12926,7 @@
    "level": "high"
   },
   {
-   "slug": "slippery-rock-area-ms",
+   "slug": "slippery-slippe-pa",
    "name": "Slippery Rock Area MS",
    "nces": "422166006647",
    "state": "PA",
@@ -12991,7 +12991,7 @@
    "level": "middle"
   },
   {
-   "slug": "somerset-area-jr-sr-hs",
+   "slug": "somerset-area-jr-pa",
    "name": "Somerset Area Jr-Sr HS",
    "nces": "422184007509",
    "state": "PA",
@@ -13004,7 +13004,7 @@
    "level": "high"
   },
   {
-   "slug": "somerset-co-technology-ctr",
+   "slug": "somerset-co-tech-pa",
    "name": "Somerset County Technology Center",
    "nces": "428040007085",
    "state": "PA",
@@ -13121,20 +13121,7 @@
    "level": "middle"
   },
   {
-   "slug": "southern-columbia-hs",
-   "name": "Southern Columbia HS",
-   "nces": "422226001627",
-   "state": "PA",
-   "city": "Catawissa",
-   "district": "Southern Columbia Area SD",
-   "leaid": "4222260",
-   "zip": "17820",
-   "phone": "(570)356-3450",
-   "enrollment": 348,
-   "level": "high"
-  },
-  {
-   "slug": "southern-columbia-ms",
+   "slug": "southern-catawi-pa",
    "name": "Southern Columbia MS",
    "nces": "422226000558",
    "state": "PA",
@@ -13147,7 +13134,20 @@
    "level": "middle"
   },
   {
-   "slug": "southern-fulton-jshs",
+   "slug": "southern-columbi-pa",
+   "name": "Southern Columbia HS",
+   "nces": "422226001627",
+   "state": "PA",
+   "city": "Catawissa",
+   "district": "Southern Columbia Area SD",
+   "leaid": "4222260",
+   "zip": "17820",
+   "phone": "(570)356-3450",
+   "enrollment": 348,
+   "level": "high"
+  },
+  {
+   "slug": "southern-fulton-pa",
    "name": "Southern Fulton JSHS",
    "nces": "422229002253",
    "state": "PA",
@@ -13160,7 +13160,20 @@
    "level": "high"
   },
   {
-   "slug": "southern-huntingdon-co-hs-ms",
+   "slug": "southern-glen-r-pa",
+   "name": "Southern MS",
+   "nces": "422238006286",
+   "state": "PA",
+   "city": "Glen Rock",
+   "district": "Southern York County SD",
+   "leaid": "4222380",
+   "zip": "17327",
+   "phone": "(717)235-4811",
+   "enrollment": 466,
+   "level": "middle"
+  },
+  {
+   "slug": "southern-hunting-pa",
    "name": "Southern Huntingdon Co HS/MS",
    "nces": "422232002313",
    "state": "PA",
@@ -13173,19 +13186,6 @@
    "level": "high"
   },
   {
-   "slug": "southern-lehigh-intermediate-sch",
-   "name": "Southern Lehigh Intermediate Sch",
-   "nces": "422235006967",
-   "state": "PA",
-   "city": "Bethlehem",
-   "district": "Southern Lehigh SD",
-   "leaid": "4222350",
-   "zip": "18015",
-   "phone": "(610)861-4040",
-   "enrollment": 702,
-   "level": "middle"
-  },
-  {
    "slug": "southern-lehigh-ms",
    "name": "Southern Lehigh MS",
    "nces": "422235004808",
@@ -13196,6 +13196,19 @@
    "zip": "18034",
    "phone": "(610)282-3700",
    "enrollment": 471,
+   "level": "middle"
+  },
+  {
+   "slug": "southern-lehigh-pa",
+   "name": "Southern Lehigh Intermediate Sch",
+   "nces": "422235006967",
+   "state": "PA",
+   "city": "Bethlehem",
+   "district": "Southern Lehigh SD",
+   "leaid": "4222350",
+   "zip": "18015",
+   "phone": "(610)861-4040",
+   "enrollment": 702,
    "level": "middle"
   },
   {
@@ -13212,20 +13225,7 @@
    "level": "high"
   },
   {
-   "slug": "southern-ms-glen-rock-pa",
-   "name": "Southern MS",
-   "nces": "422238006286",
-   "state": "PA",
-   "city": "Glen Rock",
-   "district": "Southern York County SD",
-   "leaid": "4222380",
-   "zip": "17327",
-   "phone": "(717)235-4811",
-   "enrollment": 466,
-   "level": "middle"
-  },
-  {
-   "slug": "southern-ms-reading-pa",
+   "slug": "southern-readin-pa",
    "name": "Southern MS",
    "nces": "422004000855",
    "state": "PA",
@@ -13303,7 +13303,7 @@
    "level": "middle"
   },
   {
-   "slug": "spring-ford-intrmd-sch-5th-6th",
+   "slug": "spring-ford-intr-pa",
    "name": "Spring-Ford Intrmd Sch 5th/6th",
    "nces": "422256003365",
    "state": "PA",
@@ -13316,7 +13316,7 @@
    "level": "middle"
   },
   {
-   "slug": "spring-ford-ms-7th-grade-ctr",
+   "slug": "spring-ford-ms-7-pa",
    "name": "Spring-Ford MS 7th Grade Ctr",
    "nces": "422256000835",
    "state": "PA",
@@ -13329,7 +13329,7 @@
    "level": "middle"
   },
   {
-   "slug": "spring-ford-ms-8th-grade-ctr",
+   "slug": "spring-ford-ms-8-pa",
    "name": "Spring-Ford MS 8th Grade Ctr",
    "nces": "422256000836",
    "state": "PA",
@@ -13342,7 +13342,7 @@
    "level": "middle"
   },
   {
-   "slug": "spring-ford-shs-9-12-ctr",
+   "slug": "spring-ford-shs-pa",
    "name": "Spring-Ford SHS 9-12 Ctr",
    "nces": "422256003367",
    "state": "PA",
@@ -13355,7 +13355,7 @@
    "level": "high"
   },
   {
-   "slug": "spring-forge-intrd-sch",
+   "slug": "spring-forge-int-pa",
    "name": "Spring Forge Intrd Sch",
    "nces": "421752000525",
    "state": "PA",
@@ -13368,20 +13368,7 @@
    "level": "middle"
   },
   {
-   "slug": "spring-grove-area-hs",
-   "name": "Spring Grove Area HS",
-   "nces": "422259004623",
-   "state": "PA",
-   "city": "Spring Grove",
-   "district": "Spring Grove Area SD",
-   "leaid": "4222590",
-   "zip": "17362",
-   "phone": "(717)225-4731",
-   "enrollment": 1163,
-   "level": "high"
-  },
-  {
-   "slug": "spring-grove-area-intrmd-sch",
+   "slug": "spring-gr-spring-pa",
    "name": "Spring Grove Area Intrmd Sch",
    "nces": "422259004622",
    "state": "PA",
@@ -13394,7 +13381,7 @@
    "level": "middle"
   },
   {
-   "slug": "spring-grove-area-ms",
+   "slug": "spring-grove-ar-yth",
    "name": "Spring Grove Area MS",
    "nces": "422259006725",
    "state": "PA",
@@ -13405,6 +13392,19 @@
    "phone": "(717)225-4731",
    "enrollment": 650,
    "level": "middle"
+  },
+  {
+   "slug": "spring-grove-are-pa",
+   "name": "Spring Grove Area HS",
+   "nces": "422259004623",
+   "state": "PA",
+   "city": "Spring Grove",
+   "district": "Spring Grove Area SD",
+   "leaid": "4222590",
+   "zip": "17362",
+   "phone": "(717)225-4731",
+   "enrollment": 1163,
+   "level": "high"
   },
   {
    "slug": "springdale-jshs",
@@ -13511,7 +13511,7 @@
    "level": "high"
   },
   {
-   "slug": "state-college-area-hs",
+   "slug": "state-college-ar-pa",
    "name": "State College Area HS",
    "nces": "422277001364",
    "state": "PA",
@@ -13524,7 +13524,7 @@
    "level": "high"
   },
   {
-   "slug": "steel-ctr-career-tech-education",
+   "slug": "steel-ctr-career-pa",
    "name": "Steel Center for Career and Technical Education",
    "nces": "428005007045",
    "state": "PA",
@@ -13563,7 +13563,7 @@
    "level": "high"
   },
   {
-   "slug": "steelton-highspire-hs",
+   "slug": "steelton-highspi-pa",
    "name": "Steelton-Highspire HS",
    "nces": "422280001801",
    "state": "PA",
@@ -13615,7 +13615,7 @@
    "level": "high"
   },
   {
-   "slug": "sto-rox-upper-el-sch",
+   "slug": "sto-rox-upper-el-pa",
    "name": "Sto-Rox Upper El Sch",
    "nces": "422283007576",
    "state": "PA",
@@ -13654,7 +13654,7 @@
    "level": "middle"
   },
   {
-   "slug": "strawberry-mansion-hs",
+   "slug": "strawberry-mansi-pa",
    "name": "Strawberry Mansion HS",
    "nces": "421899003839",
    "state": "PA",
@@ -13732,7 +13732,7 @@
    "level": "high"
   },
   {
-   "slug": "sun-area-tech-institute",
+   "slug": "sun-area-tech-in-pa",
    "name": "SUN Area Technical Institute",
    "nces": "428042007086",
    "state": "PA",
@@ -13758,7 +13758,7 @@
    "level": "high"
   },
   {
-   "slug": "susquehanna-co-career-technology-ctr",
+   "slug": "susquehanna-co-c-pa",
    "name": "Susquehanna County Career and Technology Center",
    "nces": "420000307138",
    "state": "PA",
@@ -13771,7 +13771,7 @@
    "level": "high"
   },
   {
-   "slug": "susquehanna-comm-jshs",
+   "slug": "susquehanna-comm-pa",
    "name": "Susquehanna Community JSHS",
    "nces": "422298004054",
    "state": "PA",
@@ -13862,7 +13862,7 @@
    "level": "middle"
   },
   {
-   "slug": "swenson-arts-technology-hs",
+   "slug": "swenson-arts-tec-pa",
    "name": "Swenson Arts and Technology High School",
    "nces": "421899000572",
    "state": "PA",
@@ -13888,7 +13888,7 @@
    "level": "middle"
   },
   {
-   "slug": "swiftwater-interm-sch",
+   "slug": "swiftwater-inter-pa",
    "name": "Swiftwater Interm Sch",
    "nces": "421950007503",
    "state": "PA",
@@ -13966,7 +13966,7 @@
    "level": "high"
   },
   {
-   "slug": "thomas-jefferson-hs-pa",
+   "slug": "thomas-jefferson-pa",
    "name": "Thomas Jefferson HS",
    "nces": "422559000523",
    "state": "PA",
@@ -14070,7 +14070,7 @@
    "level": "middle"
   },
   {
-   "slug": "tredyffrin-easttown-ms",
+   "slug": "tredyffrin-eastt-pa",
    "name": "Tredyffrin-Easttown MS",
    "nces": "422364001421",
    "state": "PA",
@@ -14200,7 +14200,7 @@
    "level": "high"
   },
   {
-   "slug": "tunkhannock-stem-acad",
+   "slug": "tunkhannock-stem-pa",
    "name": "Tunkhannock STEM Academy",
    "nces": "422385007647",
    "state": "PA",
@@ -14213,7 +14213,7 @@
    "level": "middle"
   },
   {
-   "slug": "turkeyfoot-valley-area-jshs",
+   "slug": "turkeyfoot-valle-pa",
    "name": "Turkeyfoot Valley Area JSHS",
    "nces": "422388006216",
    "state": "PA",
@@ -14447,7 +14447,7 @@
    "level": "high"
   },
   {
-   "slug": "universal-audenried-cs",
+   "slug": "universal-audenr-pa",
    "name": "Universal Audenried CS",
    "nces": "420085607402",
    "state": "PA",
@@ -14473,7 +14473,7 @@
    "level": "middle"
   },
   {
-   "slug": "upper-adams-intrmdt-sch",
+   "slug": "upper-adams-intr-pa",
    "name": "Upper Adams Intrmdt Sch",
    "nces": "422430007685",
    "state": "PA",
@@ -14525,20 +14525,7 @@
    "level": "high"
   },
   {
-   "slug": "upper-dauphin-area-hs",
-   "name": "Upper Dauphin Area HS",
-   "nces": "422436006340",
-   "state": "PA",
-   "city": "Elizabethville",
-   "district": "Upper Dauphin Area SD",
-   "leaid": "4224360",
-   "zip": "17023",
-   "phone": "(717)362-8181",
-   "enrollment": 331,
-   "level": "high"
-  },
-  {
-   "slug": "upper-dauphin-area-ms",
+   "slug": "upper-dau-lykens-pa",
    "name": "Upper Dauphin Area MS",
    "nces": "422436006339",
    "state": "PA",
@@ -14549,6 +14536,19 @@
    "phone": "(717)362-8177",
    "enrollment": 302,
    "level": "middle"
+  },
+  {
+   "slug": "upper-dauphin-ar-pa",
+   "name": "Upper Dauphin Area HS",
+   "nces": "422436006340",
+   "state": "PA",
+   "city": "Elizabethville",
+   "district": "Upper Dauphin Area SD",
+   "leaid": "4224360",
+   "zip": "17023",
+   "phone": "(717)362-8181",
+   "enrollment": 331,
+   "level": "high"
   },
   {
    "slug": "upper-dublin-hs",
@@ -14564,20 +14564,7 @@
    "level": "high"
   },
   {
-   "slug": "upper-merion-area-hs",
-   "name": "Upper Merion Area HS",
-   "nces": "422448003395",
-   "state": "PA",
-   "city": "King of Prussia",
-   "district": "Upper Merion Area SD",
-   "leaid": "4224480",
-   "zip": "19406",
-   "phone": "(610)205-3802",
-   "enrollment": 1326,
-   "level": "high"
-  },
-  {
-   "slug": "upper-merion-area-ms",
+   "slug": "upper-mer-king-o-pa",
    "name": "Upper Merion Area MS",
    "nces": "422448003394",
    "state": "PA",
@@ -14588,6 +14575,19 @@
    "phone": "(610)205-8802",
    "enrollment": 1348,
    "level": "middle"
+  },
+  {
+   "slug": "upper-merion-are-pa",
+   "name": "Upper Merion Area HS",
+   "nces": "422448003395",
+   "state": "PA",
+   "city": "King of Prussia",
+   "district": "Upper Merion Area SD",
+   "leaid": "4224480",
+   "zip": "19406",
+   "phone": "(610)205-3802",
+   "enrollment": 1326,
+   "level": "high"
   },
   {
    "slug": "upper-moreland-hs",
@@ -14655,7 +14655,7 @@
    "level": "high"
   },
   {
-   "slug": "urban-pathways-6-12-cs",
+   "slug": "urban-pathways-6-pa",
    "name": "Urban Pathways 6-12 CS",
    "nces": "420001800337",
    "state": "PA",
@@ -14733,7 +14733,7 @@
    "level": "high"
   },
   {
-   "slug": "venango-technology-ctr",
+   "slug": "venango-technolo-pa",
    "name": "Venango Technology Center",
    "nces": "428043007087",
    "state": "PA",
@@ -14785,7 +14785,7 @@
    "level": "high"
   },
   {
-   "slug": "w-chester-bayard-rustin-hs",
+   "slug": "w-chester-bayard-pa",
    "name": "West Chester Bayard Rustin HS",
    "nces": "422529000969",
    "state": "PA",
@@ -14811,7 +14811,7 @@
    "level": "high"
   },
   {
-   "slug": "w-chester-henderson-hs",
+   "slug": "w-chester-hender-pa",
    "name": "West Chester Henderson HS",
    "nces": "422529001453",
    "state": "PA",
@@ -14837,7 +14837,7 @@
    "level": "middle"
   },
   {
-   "slug": "w-hills-intermediate-sch",
+   "slug": "w-hills-intermed-pa",
    "name": "West Hills Intermediate Sch",
    "nces": "420259000959",
    "state": "PA",
@@ -14850,7 +14850,7 @@
    "level": "middle"
   },
   {
-   "slug": "w-middlesex-area-jshs",
+   "slug": "w-middlesex-area-pa",
    "name": "West Middlesex Area JSHS",
    "nces": "422565006129",
    "state": "PA",
@@ -14915,7 +14915,7 @@
    "level": "middle"
   },
   {
-   "slug": "w-scranton-intrmd-sch",
+   "slug": "w-scranton-intrm-pa",
    "name": "West Scranton Intrmd Sch",
    "nces": "422109006791",
    "state": "PA",
@@ -14941,7 +14941,7 @@
    "level": "high"
   },
   {
-   "slug": "w-side-career-technology-ctr",
+   "slug": "w-side-career-te-pa",
    "name": "West Side Career & Technology Center",
    "nces": "422587005059",
    "state": "PA",
@@ -14993,20 +14993,7 @@
    "level": "middle"
   },
   {
-   "slug": "wallenpaupack-area-hs",
-   "name": "Wallenpaupack Area HS",
-   "nces": "422475004310",
-   "state": "PA",
-   "city": "Hawley",
-   "district": "Wallenpaupack Area SD",
-   "leaid": "4224750",
-   "zip": "18428",
-   "phone": "(570)226-4557",
-   "enrollment": 986,
-   "level": "high"
-  },
-  {
-   "slug": "wallenpaupack-area-ms",
+   "slug": "wallenpau-hawley-pa",
    "name": "Wallenpaupack Area MS",
    "nces": "422475006956",
    "state": "PA",
@@ -15017,6 +15004,19 @@
    "phone": "(570)226-4557",
    "enrollment": 627,
    "level": "middle"
+  },
+  {
+   "slug": "wallenpaupack-ar-pa",
+   "name": "Wallenpaupack Area HS",
+   "nces": "422475004310",
+   "state": "PA",
+   "city": "Hawley",
+   "district": "Wallenpaupack Area SD",
+   "leaid": "4224750",
+   "zip": "18428",
+   "phone": "(570)226-4557",
+   "enrollment": 986,
+   "level": "high"
   },
   {
    "slug": "walnut-creek-ms-pa",
@@ -15045,7 +15045,7 @@
    "level": "high"
   },
   {
-   "slug": "warren-co-area-voc-tech",
+   "slug": "warren-co-area-v-pa",
    "name": "Warren County Area Vocational-Technical School",
    "nces": "428044007088",
    "state": "PA",
@@ -15097,7 +15097,7 @@
    "level": "high"
   },
   {
-   "slug": "washington-george-hs-pa",
+   "slug": "washington-georg-pa",
    "name": "Washington George HS",
    "nces": "421899006527",
    "state": "PA",
@@ -15110,7 +15110,7 @@
    "level": "high"
   },
   {
-   "slug": "washington-grover-jr-sch",
+   "slug": "washington-grove-pa",
    "name": "Washington Grover Jr Sch",
    "nces": "421899000549",
    "state": "PA",
@@ -15201,7 +15201,7 @@
    "level": "high"
   },
   {
-   "slug": "waynesburg-central-jshs",
+   "slug": "waynesburg-centr-pa",
    "name": "Waynesburg Central JSHS",
    "nces": "420543005118",
    "state": "PA",
@@ -15357,7 +15357,7 @@
    "level": "high"
   },
   {
-   "slug": "western-area-career-technology-ctr-washington-cnty",
+   "slug": "western-area-car-pa",
    "name": "Western Area Career and Technology Center - Washington Cnty",
    "nces": "428046007090",
    "state": "PA",
@@ -15370,7 +15370,7 @@
    "level": "high"
   },
   {
-   "slug": "western-beaver-co-jshs",
+   "slug": "western-beaver-c-pa",
    "name": "Western Beaver Co JSHS",
    "nces": "422604000719",
    "state": "PA",
@@ -15383,7 +15383,7 @@
    "level": "high"
   },
   {
-   "slug": "western-montgomery-career-technology-ctr",
+   "slug": "western-montgome-pa",
    "name": "Western Montgomery Career and Technology Center",
    "nces": "428036007082",
    "state": "PA",
@@ -15396,7 +15396,7 @@
    "level": "high"
   },
   {
-   "slug": "western-secure-treatment-unit",
+   "slug": "western-secure-t-pa",
    "name": "Western Secure Treatment Unit",
    "nces": "428939710033",
    "state": "PA",
@@ -15435,7 +15435,7 @@
    "level": "middle"
   },
   {
-   "slug": "westinghouse-arts-acad-cs",
+   "slug": "westinghouse-art-pa",
    "name": "Westinghouse Arts Academy CS",
    "nces": "420089607608",
    "state": "PA",
@@ -15461,7 +15461,7 @@
    "level": "middle"
   },
   {
-   "slug": "westmont-hilltop-jshs",
+   "slug": "westmont-hilltop-pa",
    "name": "Westmont Hilltop JSHS",
    "nces": "422613007578",
    "state": "PA",
@@ -15513,20 +15513,7 @@
    "level": "high"
   },
   {
-   "slug": "wilkes-barre-area-career-tech-ctr",
-   "name": "Wilkes-Barre Area Career & Technical Center",
-   "nces": "428030007077",
-   "state": "PA",
-   "city": "Wilkes-Barre",
-   "district": "Wilkes-Barre Area Career & Technical Center",
-   "leaid": "4280300",
-   "zip": "18705",
-   "phone": "(570)822-4131",
-   "enrollment": 30,
-   "level": "high"
-  },
-  {
-   "slug": "wilkes-barre-area-hs",
+   "slug": "wilkes-ba-plains-pa",
    "name": "Wilkes-Barre Area HS",
    "nces": "422630007700",
    "state": "PA",
@@ -15539,7 +15526,7 @@
    "level": "high"
   },
   {
-   "slug": "wilkes-barre-area-sd-stem-acad",
+   "slug": "wilkes-barre-ar-syq",
    "name": "Wilkes-Barre Area SD STEM Academy",
    "nces": "422630007650",
    "state": "PA",
@@ -15549,6 +15536,19 @@
    "zip": "18705",
    "phone": "(570)826-7111",
    "enrollment": 93,
+   "level": "high"
+  },
+  {
+   "slug": "wilkes-barre-are-pa",
+   "name": "Wilkes-Barre Area Career & Technical Center",
+   "nces": "428030007077",
+   "state": "PA",
+   "city": "Wilkes-Barre",
+   "district": "Wilkes-Barre Area Career & Technical Center",
+   "leaid": "4280300",
+   "zip": "18705",
+   "phone": "(570)822-4131",
+   "enrollment": 30,
    "level": "high"
   },
   {
@@ -15604,7 +15604,7 @@
    "level": "high"
   },
   {
-   "slug": "williams-valley-jshs",
+   "slug": "williams-valley-pa",
    "name": "Williams Valley JSHS",
    "nces": "422640003914",
    "state": "PA",
@@ -15617,7 +15617,7 @@
    "level": "high"
   },
   {
-   "slug": "williamsburg-comm-jshs",
+   "slug": "williamsburg-com-pa",
    "name": "Williamsburg Community JSHS",
    "nces": "422643000951",
    "state": "PA",
@@ -15643,20 +15643,7 @@
    "level": "high"
   },
   {
-   "slug": "williamsport-area-ms",
-   "name": "Williamsport Area MS",
-   "nces": "422646007508",
-   "state": "PA",
-   "city": "Williamsport",
-   "district": "Williamsport Area SD",
-   "leaid": "4226460",
-   "zip": "17701",
-   "phone": "(570)323-6177",
-   "enrollment": 706,
-   "level": "middle"
-  },
-  {
-   "slug": "williamsport-area-shs",
+   "slug": "williamsp-willia-pa",
    "name": "Williamsport Area SHS",
    "nces": "422646006368",
    "state": "PA",
@@ -15669,20 +15656,20 @@
    "level": "high"
   },
   {
-   "slug": "wilmington-area-jshs",
-   "name": "Wilmington Area JSHS",
-   "nces": "422652002721",
+   "slug": "williamsport-are-pa",
+   "name": "Williamsport Area MS",
+   "nces": "422646007508",
    "state": "PA",
-   "city": "New Wilmington",
-   "district": "Wilmington Area SD",
-   "leaid": "4226520",
-   "zip": "16142",
-   "phone": "(724)656-8866",
-   "enrollment": 444,
-   "level": "high"
+   "city": "Williamsport",
+   "district": "Williamsport Area SD",
+   "leaid": "4226460",
+   "zip": "17701",
+   "phone": "(570)323-6177",
+   "enrollment": 706,
+   "level": "middle"
   },
   {
-   "slug": "wilmington-area-upper-el-sch",
+   "slug": "wilmingto-new-wi-pa",
    "name": "Wilmington Area Upper El Sch",
    "nces": "422652000033",
    "state": "PA",
@@ -15693,6 +15680,19 @@
    "phone": "(724)656-8866",
    "enrollment": 142,
    "level": "middle"
+  },
+  {
+   "slug": "wilmington-area-pa",
+   "name": "Wilmington Area JSHS",
+   "nces": "422652002721",
+   "state": "PA",
+   "city": "New Wilmington",
+   "district": "Wilmington Area SD",
+   "leaid": "4226520",
+   "zip": "16142",
+   "phone": "(724)656-8866",
+   "enrollment": 444,
+   "level": "high"
   },
   {
    "slug": "wilson-area-hs",
@@ -15708,7 +15708,7 @@
    "level": "high"
   },
   {
-   "slug": "wilson-area-intermediate-sch",
+   "slug": "wilson-area-inte-pa",
    "name": "Wilson Area Intermediate Sch",
    "nces": "422655006785",
    "state": "PA",
@@ -15851,7 +15851,7 @@
    "level": "high"
   },
   {
-   "slug": "woodrow-wilson-ms-pa",
+   "slug": "woodrow-wilson-m-pa",
    "name": "Woodrow Wilson MS",
    "nces": "420930002025",
    "state": "PA",
@@ -15877,7 +15877,7 @@
    "level": "high"
   },
   {
-   "slug": "wyalusing-valley-jshs",
+   "slug": "wyalusing-valley-pa",
    "name": "Wyalusing Valley JSHS",
    "nces": "422670001005",
    "state": "PA",
@@ -15890,7 +15890,7 @@
    "level": "high"
   },
   {
-   "slug": "wyoming-area-intermediate-ctr",
+   "slug": "wyoming-area-int-pa",
    "name": "Wyoming Area Intermediate Ctr",
    "nces": "422673009972",
    "state": "PA",
@@ -15903,7 +15903,7 @@
    "level": "middle"
   },
   {
-   "slug": "wyoming-area-sec-ctr",
+   "slug": "wyoming-area-sec-pa",
    "name": "Wyoming Area Sec Ctr",
    "nces": "422673006390",
    "state": "PA",
@@ -15942,7 +15942,7 @@
    "level": "high"
   },
   {
-   "slug": "wyomissing-area-jshs",
+   "slug": "wyomissing-area-pa",
    "name": "Wyomissing Area JSHS",
    "nces": "422676000887",
    "state": "PA",
@@ -16059,7 +16059,7 @@
    "level": "high"
   },
   {
-   "slug": "youth-forestry-camp-3",
+   "slug": "youth-forestry-c-pa",
    "name": "Youth Forestry Camp #3",
    "nces": "420993107192",
    "state": "PA",

@@ -43,7 +43,7 @@
    "level": "high"
   },
   {
-   "slug": "bard-hs-early-college-dc-bard-dc",
+   "slug": "bard-hs-early-co-dc",
    "name": "Bard HS Early College DC (Bard DC)",
    "nces": "110003000529",
    "state": "DC",
@@ -69,7 +69,7 @@
    "level": "high"
   },
   {
-   "slug": "benjamin-banneker-hs",
+   "slug": "benjamin-banneke-dc",
    "name": "Benjamin Banneker HS",
    "nces": "110003000153",
    "state": "DC",
@@ -147,7 +147,7 @@
    "level": "high"
   },
   {
-   "slug": "cesar-chavez-public-ch-public-policy",
+   "slug": "cesar-chavez-pub-dc",
    "name": "Cesar Chavez Public Charter Schools for Public Policy",
    "nces": "110000500456",
    "state": "DC",
@@ -160,7 +160,7 @@
    "level": "high"
   },
   {
-   "slug": "columbia-heights-education",
+   "slug": "columbia-heights-dc",
    "name": "Columbia Heights Education Campus",
    "nces": "110003000396",
    "state": "DC",
@@ -186,7 +186,7 @@
    "level": "high"
   },
   {
-   "slug": "dc-department-corrections",
+   "slug": "dc-department-co-dc",
    "name": "DC Department of Corrections",
    "nces": "110011900781",
    "state": "DC",
@@ -199,7 +199,7 @@
    "level": "high"
   },
   {
-   "slug": "dc-prep-pcs-anacostia-ms",
+   "slug": "dc-prep-pcs-anac-dc",
    "name": "DC Prep PCS - Anacostia MS",
    "nces": "110004800532",
    "state": "DC",
@@ -212,7 +212,7 @@
    "level": "middle"
   },
   {
-   "slug": "dc-prep-pcs-benning-ms",
+   "slug": "dc-prep-pcs-benn-dc",
    "name": "DC Prep PCS - Benning MS",
    "nces": "110004800474",
    "state": "DC",
@@ -225,7 +225,7 @@
    "level": "middle"
   },
   {
-   "slug": "dc-prep-pcs-edgewood-ms",
+   "slug": "dc-prep-pcs-edge-dc",
    "name": "DC Prep PCS - Edgewood MS",
    "nces": "110004800277",
    "state": "DC",
@@ -251,20 +251,7 @@
    "level": "middle"
   },
   {
-   "slug": "digital-pioneers-acad-pcs-capitol-hill",
-   "name": "Digital Pioneers Academy PCS - Capitol Hill",
-   "nces": "110010900544",
-   "state": "DC",
-   "city": "Washington",
-   "district": "Digital Pioneers Academy PCS",
-   "leaid": "1100109",
-   "zip": "20003",
-   "phone": "(202)677-3522",
-   "enrollment": 387,
-   "level": "high"
-  },
-  {
-   "slug": "digital-pioneers-acad-pcs-johenning",
+   "slug": "digital-p-washin-dc",
    "name": "Digital Pioneers Academy PCS - Johenning",
    "nces": "110010900521",
    "state": "DC",
@@ -277,7 +264,20 @@
    "level": "middle"
   },
   {
-   "slug": "district-columbia-intl",
+   "slug": "digital-pioneers-dc",
+   "name": "Digital Pioneers Academy PCS - Capitol Hill",
+   "nces": "110010900544",
+   "state": "DC",
+   "city": "Washington",
+   "district": "Digital Pioneers Academy PCS",
+   "leaid": "1100109",
+   "zip": "20003",
+   "phone": "(202)677-3522",
+   "enrollment": 387,
+   "level": "high"
+  },
+  {
+   "slug": "district-columbi-dc",
    "name": "District of Columbia International School",
    "nces": "110009700492",
    "state": "DC",
@@ -368,46 +368,7 @@
    "level": "middle"
   },
   {
-   "slug": "friendship-pcs-armstrong-ms",
-   "name": "Friendship PCS - Armstrong Middle",
-   "nces": "110000800526",
-   "state": "DC",
-   "city": "Washington",
-   "district": "Friendship PCS",
-   "leaid": "1100008",
-   "zip": "20001",
-   "phone": "(202)518-3928",
-   "enrollment": 199,
-   "level": "middle"
-  },
-  {
-   "slug": "friendship-pcs-blow-pierce-ms",
-   "name": "Friendship PCS - Blow Pierce Middle",
-   "nces": "110000800478",
-   "state": "DC",
-   "city": "Washington",
-   "district": "Friendship PCS",
-   "leaid": "1100008",
-   "zip": "20002",
-   "phone": "(202)572-1070",
-   "enrollment": 238,
-   "level": "middle"
-  },
-  {
-   "slug": "friendship-pcs-chamberlain-ms",
-   "name": "Friendship PCS - Chamberlain Middle",
-   "nces": "110000800483",
-   "state": "DC",
-   "city": "Washington",
-   "district": "Friendship PCS",
-   "leaid": "1100008",
-   "zip": "20003",
-   "phone": "(202)547-5800",
-   "enrollment": 282,
-   "level": "middle"
-  },
-  {
-   "slug": "friendship-pcs-collegiate-acad",
+   "slug": "friendshi-washin-dc",
    "name": "Friendship PCS - Collegiate Academy",
    "nces": "110000800338",
    "state": "DC",
@@ -420,7 +381,46 @@
    "level": "high"
   },
   {
-   "slug": "friendship-pcs-ideal-ms",
+   "slug": "friendship-pcs-a-dc",
+   "name": "Friendship PCS - Armstrong Middle",
+   "nces": "110000800526",
+   "state": "DC",
+   "city": "Washington",
+   "district": "Friendship PCS",
+   "leaid": "1100008",
+   "zip": "20001",
+   "phone": "(202)518-3928",
+   "enrollment": 199,
+   "level": "middle"
+  },
+  {
+   "slug": "friendship-pcs-b-dc",
+   "name": "Friendship PCS - Blow Pierce Middle",
+   "nces": "110000800478",
+   "state": "DC",
+   "city": "Washington",
+   "district": "Friendship PCS",
+   "leaid": "1100008",
+   "zip": "20002",
+   "phone": "(202)572-1070",
+   "enrollment": 238,
+   "level": "middle"
+  },
+  {
+   "slug": "friendship-pcs-c-dc",
+   "name": "Friendship PCS - Chamberlain Middle",
+   "nces": "110000800483",
+   "state": "DC",
+   "city": "Washington",
+   "district": "Friendship PCS",
+   "leaid": "1100008",
+   "zip": "20003",
+   "phone": "(202)547-5800",
+   "enrollment": 282,
+   "level": "middle"
+  },
+  {
+   "slug": "friendship-pcs-i-dc",
    "name": "Friendship PCS - Ideal Middle",
    "nces": "110000800528",
    "state": "DC",
@@ -433,7 +433,7 @@
    "level": "middle"
   },
   {
-   "slug": "friendship-pcs-se-ms",
+   "slug": "friendship-pcs-s-dc",
    "name": "Friendship PCS - Southeast Middle",
    "nces": "110000800515",
    "state": "DC",
@@ -446,7 +446,7 @@
    "level": "middle"
   },
   {
-   "slug": "friendship-pcs-technology-prep-hs",
+   "slug": "friendship-pcs-t-dc",
    "name": "Friendship PCS - Technology Preparatory HS",
    "nces": "110000800496",
    "state": "DC",
@@ -459,7 +459,7 @@
    "level": "high"
   },
   {
-   "slug": "friendship-pcs-woodridge-intl-ms",
+   "slug": "friendship-pcs-w-dc",
    "name": "Friendship PCS - Woodridge International Middle",
    "nces": "110000800481",
    "state": "DC",
@@ -472,7 +472,7 @@
    "level": "middle"
   },
   {
-   "slug": "garnet-patterson-stay-hs",
+   "slug": "garnet-patterson-dc",
    "name": "Garnet-Patterson STAY HS",
    "nces": "110003000264",
    "state": "DC",
@@ -485,7 +485,7 @@
    "level": "high"
   },
   {
-   "slug": "girls-global-acad-pcs",
+   "slug": "girls-global-aca-dc",
    "name": "Girls Global Academy PCS",
    "nces": "110011300537",
    "state": "DC",
@@ -498,7 +498,7 @@
    "level": "high"
   },
   {
-   "slug": "goodwill-excel-ctr-pcs",
+   "slug": "goodwill-excel-c-dc",
    "name": "Goodwill Excel Center PCS",
    "nces": "110010500508",
    "state": "DC",
@@ -550,7 +550,7 @@
    "level": "middle"
   },
   {
-   "slug": "howard-university-ms-mathematics-sci-pcs",
+   "slug": "howard-universit-dc",
    "name": "Howard University MS of Mathematics and Science PCS",
    "nces": "110005800308",
    "state": "DC",
@@ -654,7 +654,7 @@
    "level": "high"
   },
   {
-   "slug": "kipp-dc-aim-acad-pcs",
+   "slug": "kipp-dc-aim-acad-dc",
    "name": "KIPP DC - AIM Academy PCS",
    "nces": "110003100381",
    "state": "DC",
@@ -667,7 +667,7 @@
    "level": "middle"
   },
   {
-   "slug": "kipp-dc-college-prep-pcs",
+   "slug": "kipp-dc-college-dc",
    "name": "KIPP DC - College Preparatory PCS",
    "nces": "110003100421",
    "state": "DC",
@@ -680,7 +680,7 @@
    "level": "high"
   },
   {
-   "slug": "kipp-dc-honor-acad-pcs",
+   "slug": "kipp-dc-honor-ac-dc",
    "name": "KIPP DC - Honor Academy PCS",
    "nces": "110003100522",
    "state": "DC",
@@ -693,7 +693,7 @@
    "level": "middle"
   },
   {
-   "slug": "kipp-dc-key-acad-pcs",
+   "slug": "kipp-dc-key-acad-dc",
    "name": "KIPP DC - KEY Academy PCS",
    "nces": "110003100246",
    "state": "DC",
@@ -719,7 +719,7 @@
    "level": "middle"
   },
   {
-   "slug": "kipp-dc-pcs-legacy-college-prep-pcs",
+   "slug": "kipp-dc-pcs-lega-dc",
    "name": "KIPP DC PCS - Legacy College Preparatory PCS",
    "nces": "110003100523",
    "state": "DC",
@@ -732,7 +732,7 @@
    "level": "high"
   },
   {
-   "slug": "kipp-dc-valor-acad-pcs",
+   "slug": "kipp-dc-valor-ac-dc",
    "name": "KIPP DC - Valor Academy PCS",
    "nces": "110003100486",
    "state": "DC",
@@ -745,7 +745,7 @@
    "level": "middle"
   },
   {
-   "slug": "kipp-dc-will-acad-pcs",
+   "slug": "kipp-dc-will-aca-dc",
    "name": "KIPP DC - WILL Academy PCS",
    "nces": "110003100376",
    "state": "DC",
@@ -797,20 +797,7 @@
    "level": "middle"
   },
   {
-   "slug": "maya-angelou-acad-at-new-beginnings-formerly-oak-hill",
-   "name": "Maya Angelou Academy at New Beginnings formerly Oak Hill",
-   "nces": "110008700213",
-   "state": "DC",
-   "city": "Laurel",
-   "district": "Dyrs",
-   "leaid": "1100087",
-   "zip": "20724",
-   "phone": "(202)299-3227",
-   "enrollment": 45,
-   "level": "high"
-  },
-  {
-   "slug": "maya-angelou-acad-at-youth-services-ctr",
+   "slug": "maya-ange-washin-dc",
    "name": "Maya Angelou Academy at Youth Services Center",
    "nces": "110008700547",
    "state": "DC",
@@ -820,6 +807,19 @@
    "zip": "20002",
    "phone": "(202)202-7007",
    "enrollment": 85,
+   "level": "high"
+  },
+  {
+   "slug": "maya-angelou-aca-dc",
+   "name": "Maya Angelou Academy at New Beginnings formerly Oak Hill",
+   "nces": "110008700213",
+   "state": "DC",
+   "city": "Laurel",
+   "district": "Dyrs",
+   "leaid": "1100087",
+   "zip": "20724",
+   "phone": "(202)299-3227",
+   "enrollment": 45,
    "level": "high"
   },
   {
@@ -849,7 +849,7 @@
    "level": "middle"
   },
   {
-   "slug": "mckinley-technology-hs",
+   "slug": "mckinley-technol-dc",
    "name": "McKinley Technology HS",
    "nces": "110003000267",
    "state": "DC",
@@ -901,7 +901,7 @@
    "level": "middle"
   },
   {
-   "slug": "phelps-architecture-construction-eng-hs",
+   "slug": "phelps-architect-dc",
    "name": "Phelps Architecture Construction and Engineering HS",
    "nces": "110003000407",
    "state": "DC",
@@ -914,7 +914,7 @@
    "level": "high"
   },
   {
-   "slug": "richard-wright-pcs-journalism-media-arts",
+   "slug": "richard-wright-p-dc",
    "name": "Richard Wright PCS for Journalism and Media Arts",
    "nces": "110008200441",
    "state": "DC",
@@ -927,7 +927,7 @@
    "level": "high"
   },
   {
-   "slug": "ron-brown-college-prep-hs",
+   "slug": "ron-brown-colleg-dc",
    "name": "Ron Brown College Preparatory HS",
    "nces": "110003000512",
    "state": "DC",
@@ -953,7 +953,7 @@
    "level": "high"
   },
   {
-   "slug": "school-without-walls-hs",
+   "slug": "school-without-w-dc",
    "name": "School Without Walls HS",
    "nces": "110003000131",
    "state": "DC",
@@ -966,7 +966,7 @@
    "level": "high"
   },
   {
-   "slug": "seed-pcs-washington-dc",
+   "slug": "seed-pcs-washing-dc",
    "name": "The SEED PCS of Washington DC",
    "nces": "110002200236",
    "state": "DC",
@@ -1018,7 +1018,7 @@
    "level": "middle"
   },
   {
-   "slug": "statesmen-college-prep-acad-boys-pcs",
+   "slug": "statesmen-colleg-dc",
    "name": "Statesmen College Preparatory Academy for Boys PCS",
    "nces": "110011000518",
    "state": "DC",
@@ -1031,7 +1031,7 @@
    "level": "middle"
   },
   {
-   "slug": "stuart-hobson-ms-capitol-hill-cluster",
+   "slug": "stuart-hobson-ms-dc",
    "name": "Stuart-Hobson MS (Capitol Hill Cluster)",
    "nces": "110003000191",
    "state": "DC",
@@ -1044,7 +1044,7 @@
    "level": "middle"
   },
   {
-   "slug": "thurgood-marshall-acad-pcs",
+   "slug": "thurgood-marshal-dc",
    "name": "Thurgood Marshall Academy PCS",
    "nces": "110003400249",
    "state": "DC",
@@ -1057,7 +1057,7 @@
    "level": "high"
   },
   {
-   "slug": "two-rivers-pcs-young-ms",
+   "slug": "two-rivers-pcs-y-dc",
    "name": "Two Rivers PCS - Young MS",
    "nces": "110004500533",
    "state": "DC",
@@ -1070,33 +1070,7 @@
    "level": "middle"
   },
   {
-   "slug": "washington-global-pcs",
-   "name": "Washington Global PCS",
-   "nces": "110010200503",
-   "state": "DC",
-   "city": "Washington",
-   "district": "Washington Global PCS",
-   "leaid": "1100102",
-   "zip": "20024",
-   "phone": "(202)796-2415",
-   "enrollment": 227,
-   "level": "middle"
-  },
-  {
-   "slug": "washington-latin-pcs-anna-julia-cooper-ms",
-   "name": "Washington Latin PCS - Anna Julia Cooper MS",
-   "nces": "110001900779",
-   "state": "DC",
-   "city": "Washington",
-   "district": "Washington Latin PCS",
-   "leaid": "1100019",
-   "zip": "20011",
-   "phone": "(202)223-1111",
-   "enrollment": 384,
-   "level": "middle"
-  },
-  {
-   "slug": "washington-latin-pcs-ms",
+   "slug": "washingto-washin-dc",
    "name": "Washington Latin PCS - MS",
    "nces": "110001900324",
    "state": "DC",
@@ -1109,7 +1083,20 @@
    "level": "middle"
   },
   {
-   "slug": "washington-latin-pcs-upper",
+   "slug": "washington-globa-dc",
+   "name": "Washington Global PCS",
+   "nces": "110010200503",
+   "state": "DC",
+   "city": "Washington",
+   "district": "Washington Global PCS",
+   "leaid": "1100102",
+   "zip": "20024",
+   "phone": "(202)796-2415",
+   "enrollment": 227,
+   "level": "middle"
+  },
+  {
+   "slug": "washington-lati-hl3",
    "name": "Washington Latin PCS - Upper School",
    "nces": "110001900423",
    "state": "DC",
@@ -1122,7 +1109,20 @@
    "level": "high"
   },
   {
-   "slug": "washington-leadership-acad-pcs",
+   "slug": "washington-latin-dc",
+   "name": "Washington Latin PCS - Anna Julia Cooper MS",
+   "nces": "110001900779",
+   "state": "DC",
+   "city": "Washington",
+   "district": "Washington Latin PCS",
+   "leaid": "1100019",
+   "zip": "20011",
+   "phone": "(202)223-1111",
+   "enrollment": 384,
+   "level": "middle"
+  },
+  {
+   "slug": "washington-leade-dc",
    "name": "Washington Leadership Academy PCS",
    "nces": "110010300510",
    "state": "DC",

@@ -4,7 +4,7 @@
  "count": 249,
  "schools": [
   {
-   "slug": "6-12-summers-co-comprehensive-hs",
+   "slug": "6-12-summers-co-wv",
    "name": "6-12 Summers County Comprehensive HS",
    "nces": "540135001603",
    "state": "WV",
@@ -17,7 +17,7 @@
    "level": "high"
   },
   {
-   "slug": "acad-careers-technology-wv",
+   "slug": "acad-careers-tec-wv",
    "name": "Academy of Careers and Technology",
    "nces": "540123000977",
    "state": "WV",
@@ -30,7 +30,7 @@
    "level": "high"
   },
   {
-   "slug": "andrew-jackson-ms-wv",
+   "slug": "andrew-jackson-m-wv",
    "name": "Andrew Jackson Middle School",
    "nces": "540060000355",
    "state": "WV",
@@ -95,7 +95,7 @@
    "level": "middle"
   },
   {
-   "slug": "ben-franklin-career-ctr",
+   "slug": "ben-franklin-car-wv",
    "name": "Ben Franklin Career Center",
    "nces": "540060000361",
    "state": "WV",
@@ -160,7 +160,7 @@
    "level": "middle"
   },
   {
-   "slug": "boone-career-tech-ctr",
+   "slug": "boone-career-tec-wv",
    "name": "Boone Career and Technical Center",
    "nces": "540009000036",
    "state": "WV",
@@ -264,7 +264,7 @@
    "level": "middle"
   },
   {
-   "slug": "buckhannon-upshur-hs",
+   "slug": "buckhannon-upshu-wv",
    "name": "Buckhannon Upshur High School",
    "nces": "540147001078",
    "state": "WV",
@@ -303,7 +303,7 @@
    "level": "middle"
   },
   {
-   "slug": "cabell-co-career-technology-ctr",
+   "slug": "cabell-co-career-wv",
    "name": "Cabell County Career Technology Center",
    "nces": "540018001307",
    "state": "WV",
@@ -329,7 +329,7 @@
    "level": "high"
   },
   {
-   "slug": "calhoun-gilmer-career-ctr",
+   "slug": "calhoun-gilmer-c-wv",
    "name": "Calhoun-Gilmer Career Center",
    "nces": "540021001379",
    "state": "WV",
@@ -368,7 +368,7 @@
    "level": "high"
   },
   {
-   "slug": "caperton-ctr-applied-technology",
+   "slug": "caperton-ctr-app-wv",
    "name": "Caperton Center for Applied Technology",
    "nces": "540162001530",
    "state": "WV",
@@ -628,7 +628,7 @@
    "level": "high"
   },
   {
-   "slug": "eastern-greenbrier-ms",
+   "slug": "eastern-greenbri-wv",
    "name": "Eastern Greenbrier Middle School",
    "nces": "540039000050",
    "state": "WV",
@@ -719,7 +719,7 @@
    "level": "middle"
   },
   {
-   "slug": "fayette-institute-technology",
+   "slug": "fayette-institut-wv",
    "name": "Fayette Institute of Technology",
    "nces": "540030001380",
    "state": "WV",
@@ -758,7 +758,7 @@
    "level": "middle"
   },
   {
-   "slug": "fred-eberle-tech-ctr",
+   "slug": "fred-eberle-tech-wv",
    "name": "Fred W Eberle Tech Center",
    "nces": "540147001423",
    "state": "WV",
@@ -771,20 +771,7 @@
    "level": "high"
   },
   {
-   "slug": "george-washington-hs-wv",
-   "name": "George Washington High School",
-   "nces": "540060000397",
-   "state": "WV",
-   "city": "Charleston",
-   "district": "Kanawha County Schools",
-   "leaid": "5400600",
-   "zip": "25314",
-   "phone": "(304)348-7729",
-   "enrollment": 1145,
-   "level": "high"
-  },
-  {
-   "slug": "george-washington-ms-wv",
+   "slug": "george-wa-eleano-wv",
    "name": "George Washington Middle School",
    "nces": "540120000923",
    "state": "WV",
@@ -795,6 +782,19 @@
    "phone": "(304)586-2875",
    "enrollment": 291,
    "level": "middle"
+  },
+  {
+   "slug": "george-washingto-wv",
+   "name": "George Washington High School",
+   "nces": "540060000397",
+   "state": "WV",
+   "city": "Charleston",
+   "district": "Kanawha County Schools",
+   "leaid": "5400600",
+   "zip": "25314",
+   "phone": "(304)348-7729",
+   "enrollment": 1145,
+   "level": "high"
   },
   {
    "slug": "gilmer-county-hs",
@@ -953,7 +953,7 @@
    "level": "middle"
   },
   {
-   "slug": "herbert-hoover-hs-wv",
+   "slug": "herbert-hoover-h-wv",
    "name": "Herbert Hoover High School",
    "nces": "540060000403",
    "state": "WV",
@@ -1109,7 +1109,7 @@
    "level": "high"
   },
   {
-   "slug": "james-rumsey-tech-institute",
+   "slug": "james-rumsey-tec-wv",
    "name": "James Rumsey Technical Institute",
    "nces": "540006001376",
    "state": "WV",
@@ -1161,7 +1161,7 @@
    "level": "high"
   },
   {
-   "slug": "john-rockefeller-career-ctr",
+   "slug": "john-rockefeller-wv",
    "name": "John D. Rockefeller Career Center",
    "nces": "540045001386",
    "state": "WV",
@@ -1213,7 +1213,7 @@
    "level": "high"
   },
   {
-   "slug": "liberty-hs-clarksburg-wv",
+   "slug": "liberty-h-clarks-wv",
    "name": "Liberty High School",
    "nces": "540051000298",
    "state": "WV",
@@ -1226,7 +1226,7 @@
    "level": "high"
   },
   {
-   "slug": "liberty-hs-glen-daniel-wv",
+   "slug": "liberty-h-glen-d-wv",
    "name": "Liberty High School",
    "nces": "540123000961",
    "state": "WV",
@@ -1447,7 +1447,7 @@
    "level": "high"
   },
   {
-   "slug": "mcdowell-career-technology-ctr",
+   "slug": "mcdowell-career-wv",
    "name": "McDowell Career & Technology Center",
    "nces": "540081000657",
    "state": "WV",
@@ -1473,7 +1473,7 @@
    "level": "middle"
   },
   {
-   "slug": "mercer-co-tech-education-ctr",
+   "slug": "mercer-co-tech-e-wv",
    "name": "Mercer County Technical Education Center",
    "nces": "540084001400",
    "state": "WV",
@@ -1486,7 +1486,7 @@
    "level": "high"
   },
   {
-   "slug": "mid-ohio-valley-tech-institute",
+   "slug": "mid-ohio-valley-wv",
    "name": "Mid Ohio Valley Technical Institute",
    "nces": "540111001411",
    "state": "WV",
@@ -1538,7 +1538,7 @@
    "level": "high"
   },
   {
-   "slug": "mingo-central-comprehensive-hs",
+   "slug": "mingo-central-co-wv",
    "name": "Mingo Central Comprehensive High School",
    "nces": "540090001485",
    "state": "WV",
@@ -1564,7 +1564,7 @@
    "level": "middle"
   },
   {
-   "slug": "monongalia-tech-education-ctr",
+   "slug": "monongalia-tech-wv",
    "name": "Monongalia Technical Education Center",
    "nces": "540093000804",
    "state": "WV",
@@ -1655,7 +1655,7 @@
    "level": "high"
   },
   {
-   "slug": "mountain-ridge-ms-wv",
+   "slug": "mountain-ridge-m-wv",
    "name": "Mountain Ridge Middle School",
    "nces": "540006001497",
    "state": "WV",
@@ -1668,7 +1668,7 @@
    "level": "middle"
   },
   {
-   "slug": "mountaineer-ms-clarksburg-wv",
+   "slug": "mountaine-clarks-wv",
    "name": "Mountaineer Middle School",
    "nces": "540051001231",
    "state": "WV",
@@ -1681,7 +1681,7 @@
    "level": "middle"
   },
   {
-   "slug": "mountaineer-ms-morgantown-wv",
+   "slug": "mountaine-morgan-wv",
    "name": "Mountaineer Middle School",
    "nces": "540093000655",
    "state": "WV",
@@ -1733,7 +1733,7 @@
    "level": "middle"
   },
   {
-   "slug": "nicholas-co-career-tech-ctr",
+   "slug": "nicholas-co-care-wv",
    "name": "Nicholas County Career and Technical Center",
    "nces": "540102001410",
    "state": "WV",
@@ -1954,7 +1954,7 @@
    "level": "middle"
   },
   {
-   "slug": "philip-barbour-high-complex",
+   "slug": "philip-barbour-h-wv",
    "name": "Philip Barbour High School Complex",
    "nces": "540003000008",
    "state": "WV",
@@ -2071,7 +2071,7 @@
    "level": "high"
   },
   {
-   "slug": "point-pleasant-jr-shs",
+   "slug": "point-pleasant-j-wv",
    "name": "Point Pleasant Junior/Senior High School",
    "nces": "540078000625",
    "state": "WV",
@@ -2123,7 +2123,7 @@
    "level": "high"
   },
   {
-   "slug": "putnam-career-tech-ctr",
+   "slug": "putnam-career-te-wv",
    "name": "Putnam Career & Technical Center",
    "nces": "540120000933",
    "state": "WV",
@@ -2136,7 +2136,7 @@
    "level": "high"
   },
   {
-   "slug": "ralph-willis-career-tech-ctr",
+   "slug": "ralph-willis-car-wv",
    "name": "Ralph R Willis Career/Technical Center",
    "nces": "540069001395",
    "state": "WV",
@@ -2305,7 +2305,7 @@
    "level": "high"
   },
   {
-   "slug": "roane-jackson-tech-ctr",
+   "slug": "roane-jackson-te-wv",
    "name": "Roane-Jackson Technical Center",
    "nces": "540054001391",
    "state": "WV",
@@ -2916,7 +2916,7 @@
    "level": "high"
   },
   {
-   "slug": "washington-irving-ms",
+   "slug": "washington-irvin-wv",
    "name": "Washington Irving Middle School",
    "nces": "540051000605",
    "state": "WV",
@@ -3020,7 +3020,7 @@
    "level": "middle"
   },
   {
-   "slug": "western-greenbrier-ms",
+   "slug": "western-greenbri-wv",
    "name": "Western Greenbrier Middle School",
    "nces": "540039001038",
    "state": "WV",
@@ -3059,7 +3059,7 @@
    "level": "middle"
   },
   {
-   "slug": "wetzel-co-tech-education-ctr",
+   "slug": "wetzel-co-tech-e-wv",
    "name": "Wetzel County Technical Education Center",
    "nces": "540156001592",
    "state": "WV",
@@ -3189,7 +3189,7 @@
    "level": "middle"
   },
   {
-   "slug": "wood-co-voc-tech-ctr",
+   "slug": "wood-co-voc-tech-wv",
    "name": "Wood Co Voc Tech Ctr",
    "nces": "540162001427",
    "state": "WV",
@@ -3215,7 +3215,7 @@
    "level": "high"
   },
   {
-   "slug": "wyoming-co-career-tech-ctr",
+   "slug": "wyoming-co-caree-wv",
    "name": "Wyoming County Career & Technical Center",
    "nces": "540165001429",
    "state": "WV",

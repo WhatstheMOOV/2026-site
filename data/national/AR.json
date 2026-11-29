@@ -4,7 +4,7 @@
  "count": 539,
  "schools": [
   {
-   "slug": "academies-at-jonesboro-hs",
+   "slug": "academies-at-jon-ar",
    "name": "The Academies at Jonesboro High School",
    "nces": "050828000551",
    "state": "AR",
@@ -17,7 +17,7 @@
    "level": "high"
   },
   {
-   "slug": "academies-at-newport-hs",
+   "slug": "academies-at-new-ar",
    "name": "The Academies at Newport High School",
    "nces": "050002300772",
    "state": "AR",
@@ -30,7 +30,7 @@
    "level": "high"
   },
   {
-   "slug": "academies-at-rivercrest-hs",
+   "slug": "academies-at-riv-ar",
    "name": "Academies at Rivercrest High School",
    "nces": "050004501204",
    "state": "AR",
@@ -43,7 +43,7 @@
    "level": "high"
   },
   {
-   "slug": "academies-memphis-ch",
+   "slug": "academies-memphi-ar",
    "name": "The Academies of West Memphis Charter School",
    "nces": "050804001594",
    "state": "AR",
@@ -69,7 +69,7 @@
    "level": "high"
   },
   {
-   "slug": "agee-lierly-life-preparation-services",
+   "slug": "agee-lierly-life-ar",
    "name": "Agee Lierly Life Preparation Services School",
    "nces": "050612001644",
    "state": "AR",
@@ -173,7 +173,7 @@
    "level": "middle"
   },
   {
-   "slug": "ark-tech-univeristy-career-ctr",
+   "slug": "ark-tech-univeri-ar",
    "name": "Ark Tech Univeristy Career Center",
    "nces": "050043601721",
    "state": "AR",
@@ -199,7 +199,7 @@
    "level": "high"
   },
   {
-   "slug": "arkansas-arts-acad-hs",
+   "slug": "arkansas-arts-ac-ar",
    "name": "Arkansas Arts Academy High School",
    "nces": "050005501508",
    "state": "AR",
@@ -225,7 +225,7 @@
    "level": "high"
   },
   {
-   "slug": "arkansas-cons-high-alexander",
+   "slug": "arkansas-cons-hi-ar",
    "name": "Arkansas Consolidated High School-Alexander",
    "nces": "050039001561",
    "state": "AR",
@@ -238,33 +238,7 @@
    "level": "high"
   },
   {
-   "slug": "arkansas-cons-high-dermott",
-   "name": "Arkansas Consolidated High School-Dermott",
-   "nces": "050039001589",
-   "state": "AR",
-   "city": "Dermott",
-   "district": "Division of Youth Services School System",
-   "leaid": "0500390",
-   "zip": "71638",
-   "phone": "(501)682-1144",
-   "enrollment": 16,
-   "level": "high"
-  },
-  {
-   "slug": "arkansas-cons-high-lewisville",
-   "name": "Arkansas Consolidated High School - Lewisville",
-   "nces": "050039005203",
-   "state": "AR",
-   "city": "Lewisville",
-   "district": "Division of Youth Services School System",
-   "leaid": "0500390",
-   "zip": "71845",
-   "phone": "(501)682-1144",
-   "enrollment": 23,
-   "level": "middle"
-  },
-  {
-   "slug": "arkansas-consolidate-high-vera-lloyd",
+   "slug": "arkansas-consoli-ar",
    "name": "Arkansas Consolidate High School - Vera Lloyd",
    "nces": "050039005204",
    "state": "AR",
@@ -274,6 +248,19 @@
    "zip": "71655",
    "phone": "(501)682-1144",
    "enrollment": 10,
+   "level": "high"
+  },
+  {
+   "slug": "arkansas-dermot-ar",
+   "name": "Arkansas Consolidated High School-Dermott",
+   "nces": "050039001589",
+   "state": "AR",
+   "city": "Dermott",
+   "district": "Division of Youth Services School System",
+   "leaid": "0500390",
+   "zip": "71638",
+   "phone": "(501)682-1144",
+   "enrollment": 16,
    "level": "high"
   },
   {
@@ -290,6 +277,45 @@
    "level": "high"
   },
   {
+   "slug": "arkansas-lewisv-ar",
+   "name": "Arkansas Consolidated High School - Lewisville",
+   "nces": "050039005203",
+   "state": "AR",
+   "city": "Lewisville",
+   "district": "Division of Youth Services School System",
+   "leaid": "0500390",
+   "zip": "71845",
+   "phone": "(501)682-1144",
+   "enrollment": 23,
+   "level": "middle"
+  },
+  {
+   "slug": "arkansas-little-ar",
+   "name": "Arkansas Virtual Academy Middle School",
+   "nces": "050039401447",
+   "state": "AR",
+   "city": "Little Rock",
+   "district": "Arkansas Virtual Academy",
+   "leaid": "0500394",
+   "zip": "72201",
+   "phone": "(501)664-4225",
+   "enrollment": 1315,
+   "level": "middle"
+  },
+  {
+   "slug": "arkansas-mounta-ar",
+   "name": "Arkansas State University-Mountain Home Career Center",
+   "nces": "050042801690",
+   "state": "AR",
+   "city": "Mountain Home",
+   "district": "Asu - Mountain Home Career Center",
+   "leaid": "0500428",
+   "zip": "72653",
+   "phone": "(870)508-6100",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
    "slug": "arkansas-ms",
    "name": "Arkansas Middle School",
    "nces": "051311001734",
@@ -303,7 +329,7 @@
    "level": "middle"
   },
   {
-   "slug": "arkansas-northeastern-college-tech-ctr",
+   "slug": "arkansas-northea-ar",
    "name": "Arkansas Northeastern College Technical Center",
    "nces": "050008001098",
    "state": "AR",
@@ -316,7 +342,7 @@
    "level": "high"
   },
   {
-   "slug": "arkansas-state-university-midsouth-tech-ctr",
+   "slug": "arkansas-state-u-ar",
    "name": "Arkansas State University?Midsouth Technical Center",
    "nces": "050043901723",
    "state": "AR",
@@ -329,20 +355,7 @@
    "level": "high"
   },
   {
-   "slug": "arkansas-state-university-mountain-home-career-ctr",
-   "name": "Arkansas State University-Mountain Home Career Center",
-   "nces": "050042801690",
-   "state": "AR",
-   "city": "Mountain Home",
-   "district": "Asu - Mountain Home Career Center",
-   "leaid": "0500428",
-   "zip": "72653",
-   "phone": "(870)508-6100",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "arkansas-virtual-acad-hs",
+   "slug": "arkansas-virtual-ar",
    "name": "Arkansas Virtual Academy High School",
    "nces": "050039401604",
    "state": "AR",
@@ -353,19 +366,6 @@
    "phone": "(501)664-4225",
    "enrollment": 2567,
    "level": "high"
-  },
-  {
-   "slug": "arkansas-virtual-acad-ms",
-   "name": "Arkansas Virtual Academy Middle School",
-   "nces": "050039401447",
-   "state": "AR",
-   "city": "Little Rock",
-   "district": "Arkansas Virtual Academy",
-   "leaid": "0500394",
-   "zip": "72201",
-   "phone": "(501)664-4225",
-   "enrollment": 1315,
-   "level": "middle"
   },
   {
    "slug": "armorel-hs",
@@ -407,7 +407,7 @@
    "level": "middle"
   },
   {
-   "slug": "asu-beebe-reg-career-ctr-searcy",
+   "slug": "asu-beebe-reg-ca-ar",
    "name": "Asu Beebe Regional Career Center - Searcy",
    "nces": "050005600657",
    "state": "AR",
@@ -420,7 +420,7 @@
    "level": "high"
   },
   {
-   "slug": "asu-newport-sec-career-ctr-ignite",
+   "slug": "asu-newport-sec-ar",
    "name": "Asu Newport Sec Career Center (Ignite)",
    "nces": "050043301705",
    "state": "AR",
@@ -433,7 +433,7 @@
    "level": "high"
   },
   {
-   "slug": "asu-three-rivers-career-ctr",
+   "slug": "asu-three-rivers-ar",
    "name": "Asu Three Rivers Career Center",
    "nces": "050005400583",
    "state": "AR",
@@ -550,7 +550,7 @@
    "level": "high"
   },
   {
-   "slug": "batesville-jr-high-ch",
+   "slug": "batesville-jr-hi-ar",
    "name": "Batesville Junior High School Charter",
    "nces": "050001900042",
    "state": "AR",
@@ -654,7 +654,7 @@
    "level": "middle"
   },
   {
-   "slug": "belle-point-alternative-ctr",
+   "slug": "belle-point-alte-ar",
    "name": "Belle Point Alternative Center",
    "nces": "050633000354",
    "state": "AR",
@@ -771,7 +771,7 @@
    "level": "middle"
   },
   {
-   "slug": "beryl-henry-upper-es",
+   "slug": "beryl-henry-uppe-ar",
    "name": "Beryl Henry Upper Elementary School",
    "nces": "050784000495",
    "state": "AR",
@@ -836,7 +836,7 @@
    "level": "middle"
   },
   {
-   "slug": "black-river-tech-college-career-ctr-topps",
+   "slug": "black-river-tech-ar",
    "name": "Black River Technical College Career Center (Topps)",
    "nces": "050043701713",
    "state": "AR",
@@ -862,7 +862,7 @@
    "level": "high"
   },
   {
-   "slug": "blytheville-chickasaw-prep-acad-bcpa",
+   "slug": "blytheville-chic-ar",
    "name": "Blytheville Chickasaw Preparatory Academy (Bcpa)",
    "nces": "050332005155",
    "state": "AR",
@@ -1057,7 +1057,7 @@
    "level": "middle"
   },
   {
-   "slug": "buffalo-island-central-hs",
+   "slug": "buffalo-island-c-ar",
    "name": "Buffalo Island Central High School",
    "nces": "050371001271",
    "state": "AR",
@@ -1070,7 +1070,7 @@
    "level": "high"
   },
   {
-   "slug": "butterfield-trail-ms",
+   "slug": "butterfield-trai-ar",
    "name": "Butterfield Trail Middle School",
    "nces": "051341001102",
    "state": "AR",
@@ -1239,7 +1239,7 @@
    "level": "high"
   },
   {
-   "slug": "cave-city-high-career-collegiate-prep",
+   "slug": "cave-city-high-c-ar",
    "name": "Cave City High Career & Collegiate Preparatory School",
    "nces": "050405000148",
    "state": "AR",
@@ -1252,7 +1252,7 @@
    "level": "high"
   },
   {
-   "slug": "cave-city-middle-career-collegiate-prep",
+   "slug": "cave-city-middle-ar",
    "name": "Cave City Middle School Career and Collegiate Preparatory",
    "nces": "050405001457",
    "state": "AR",
@@ -1304,7 +1304,7 @@
    "level": "middle"
   },
   {
-   "slug": "centerpoint-acad-agriculture-skilled-trade",
+   "slug": "centerpoint-acad-ar",
    "name": "Centerpoint Academy of Agriculture & Skilled Trade",
    "nces": "050669001720",
    "state": "AR",
@@ -1343,7 +1343,7 @@
    "level": "middle"
   },
   {
-   "slug": "central-hs-little-rock-ar",
+   "slug": "central-h-little-ar",
    "name": "Central High School",
    "nces": "050900000607",
    "state": "AR",
@@ -1356,7 +1356,7 @@
    "level": "high"
   },
   {
-   "slug": "central-hs-west-helena-ar",
+   "slug": "central-h-west-h-ar",
    "name": "Central High School",
    "nces": "050768000476",
    "state": "AR",
@@ -1473,7 +1473,7 @@
    "level": "middle"
   },
   {
-   "slug": "conway-area-career-ctr",
+   "slug": "conway-area-care-ar",
    "name": "Conway Area Career Center",
    "nces": "050459001480",
    "state": "AR",
@@ -1525,7 +1525,7 @@
    "level": "middle"
   },
   {
-   "slug": "cossatot-comm-college-ua",
+   "slug": "cossatot-comm-co-ar",
    "name": "Cossatot Community College of the Ua",
    "nces": "050043801715",
    "state": "AR",
@@ -1590,7 +1590,7 @@
    "level": "middle"
   },
   {
-   "slug": "cross-co-high-new-tech",
+   "slug": "cross-co-high-ne-ar",
    "name": "Cross County High School A New Tech School",
    "nces": "050774001537",
    "state": "AR",
@@ -1629,7 +1629,7 @@
    "level": "middle"
   },
   {
-   "slug": "cstp-civilian-student-training-program",
+   "slug": "cstp-civilian-st-ar",
    "name": "Cstp Civilian Student Training Program",
    "nces": "050039001674",
    "state": "AR",
@@ -1642,7 +1642,7 @@
    "level": "high"
   },
   {
-   "slug": "cutter-morning-star-hs",
+   "slug": "cutter-morning-s-ar",
    "name": "Cutter-Morning Star High School",
    "nces": "050486000210",
    "state": "AR",
@@ -1850,7 +1850,7 @@
    "level": "middle"
   },
   {
-   "slug": "douglas-macarthur-jhs",
+   "slug": "douglas-macarthu-ar",
    "name": "Douglas Macarthur Junior High School",
    "nces": "050828000548",
    "state": "AR",
@@ -1954,7 +1954,7 @@
    "level": "middle"
   },
   {
-   "slug": "e-arkansas-secondary-career-ctr",
+   "slug": "e-arkansas-secon-ar",
    "name": "East Arkansas Secondary Career Center",
    "nces": "050007501031",
    "state": "AR",
@@ -2110,7 +2110,7 @@
    "level": "high"
   },
   {
-   "slug": "estem-jr-high-public-ch",
+   "slug": "estem-jr-high-pu-ar",
    "name": "Estem Junior High Public Charter School",
    "nces": "050039801467",
    "state": "AR",
@@ -2279,7 +2279,7 @@
    "level": "high"
   },
   {
-   "slug": "founders-classical-academies-arkansas-high-rogers",
+   "slug": "founders-classic-ar",
    "name": "Founders Classical Academies of Arkansas High School Rogers",
    "nces": "050040901606",
    "state": "AR",
@@ -2292,7 +2292,7 @@
    "level": "high"
   },
   {
-   "slug": "founders-classical-academies-arkansas-little-rock",
+   "slug": "founders-rogers-ar",
    "name": "Founders Classical Academies of Arkansas West Little Rock",
    "nces": "050040901685",
    "state": "AR",
@@ -2344,20 +2344,7 @@
    "level": "middle"
   },
   {
-   "slug": "friendship-aspire-acad-little-rock-ms",
-   "name": "Friendship Aspire Academy Little Rock Middle School",
-   "nces": "050042301683",
-   "state": "AR",
-   "city": "Pine Bluff",
-   "district": "Friendship Aspire Academies Arkansas",
-   "leaid": "0500423",
-   "zip": "71603",
-   "phone": "(501)621-1500",
-   "enrollment": 62,
-   "level": "middle"
-  },
-  {
-   "slug": "friendship-aspire-acad-se-middle-pine-bluff",
+   "slug": "friendshi-pine-b-ar",
    "name": "Friendship Aspire Academy Southeast Middle School Pine Bluff",
    "nces": "050042305152",
    "state": "AR",
@@ -2370,7 +2357,20 @@
    "level": "middle"
   },
   {
-   "slug": "ft-smith-virtual-acad",
+   "slug": "friendship-aspir-ar",
+   "name": "Friendship Aspire Academy Little Rock Middle School",
+   "nces": "050042301683",
+   "state": "AR",
+   "city": "Pine Bluff",
+   "district": "Friendship Aspire Academies Arkansas",
+   "leaid": "0500423",
+   "zip": "71603",
+   "phone": "(501)621-1500",
+   "enrollment": 62,
+   "level": "middle"
+  },
+  {
+   "slug": "ft-smith-virtual-ar",
    "name": "Fort Smith Virtual Academy",
    "nces": "050633005147",
    "state": "AR",
@@ -2487,7 +2487,7 @@
    "level": "middle"
   },
   {
-   "slug": "graduate-arkansas-ch-hs",
+   "slug": "graduate-arkansa-ar",
    "name": "Graduate Arkansas Charter High",
    "nces": "050040701539",
    "state": "AR",
@@ -2539,7 +2539,7 @@
    "level": "high"
   },
   {
-   "slug": "green-forest-intermed",
+   "slug": "green-forest-int-ar",
    "name": "Green Forest Intermed School",
    "nces": "050687000546",
    "state": "AR",
@@ -2695,7 +2695,7 @@
    "level": "high"
   },
   {
-   "slug": "guy-berry-college-career-acad",
+   "slug": "guy-berry-colleg-ar",
    "name": "Guy Berry College and Career Academy",
    "nces": "050004305129",
    "state": "AR",
@@ -2734,7 +2734,7 @@
    "level": "high"
   },
   {
-   "slug": "haas-hall-acad-ft-smith",
+   "slug": "haas-hall-acad-f-ar",
    "name": "Haas Hall Academy Fort Smith",
    "nces": "050007805166",
    "state": "AR",
@@ -2747,7 +2747,7 @@
    "level": "high"
   },
   {
-   "slug": "haas-hall-acad-jones-ctr",
+   "slug": "haas-hall-acad-j-ar",
    "name": "Haas Hall Academy Jones Center",
    "nces": "050007801640",
    "state": "AR",
@@ -2760,7 +2760,7 @@
    "level": "high"
   },
   {
-   "slug": "haas-hall-acad-rogers",
+   "slug": "haas-hall-acad-r-ar",
    "name": "Haas Hall Academy Rogers",
    "nces": "050007801639",
    "state": "AR",
@@ -2773,7 +2773,7 @@
    "level": "high"
   },
   {
-   "slug": "haas-hall-bentonville",
+   "slug": "haas-hall-benton-ar",
    "name": "Haas Hall Bentonville",
    "nces": "050007801718",
    "state": "AR",
@@ -2864,7 +2864,7 @@
    "level": "high"
   },
   {
-   "slug": "harmony-grove-hs-benton-ar",
+   "slug": "harmony-g-benton-ar",
    "name": "Harmony Grove High School",
    "nces": "050732000444",
    "state": "AR",
@@ -2877,7 +2877,7 @@
    "level": "high"
   },
   {
-   "slug": "harmony-grove-hs-camden-ar",
+   "slug": "harmony-g-camden-ar",
    "name": "Harmony Grove High School",
    "nces": "050729000443",
    "state": "AR",
@@ -3111,7 +3111,7 @@
    "level": "middle"
   },
   {
-   "slug": "hope-acad-public-service",
+   "slug": "hope-acad-public-ar",
    "name": "Hope Academy of Public Service",
    "nces": "050784000805",
    "state": "AR",
@@ -3163,7 +3163,7 @@
    "level": "middle"
   },
   {
-   "slug": "hot-springs-world-class-hs",
+   "slug": "hot-springs-worl-ar",
    "name": "Hot Springs World Class High School",
    "nces": "050789000509",
    "state": "AR",
@@ -3215,7 +3215,7 @@
    "level": "middle"
   },
   {
-   "slug": "institute-creative-arts",
+   "slug": "institute-creati-ar",
    "name": "Institute for the Creative Arts School",
    "nces": "051450005193",
    "state": "AR",
@@ -3267,7 +3267,7 @@
    "level": "middle"
   },
   {
-   "slug": "j-william-fulbright-jhs",
+   "slug": "j-william-fulbri-ar",
    "name": "J. William Fulbright Junior High School",
    "nces": "050306001571",
    "state": "AR",
@@ -3278,6 +3278,19 @@
    "phone": "(479)802-7000",
    "enrollment": 718,
    "level": "middle"
+  },
+  {
+   "slug": "jacksonvi-jackso-ar",
+   "name": "Jacksonville Lighthouse High School",
+   "nces": "050040201560",
+   "state": "AR",
+   "city": "Jacksonville",
+   "district": "Arkansas Lighthouse Charter Schools",
+   "leaid": "0500402",
+   "zip": "72076",
+   "phone": "(501)985-1228",
+   "enrollment": 60,
+   "level": "high"
   },
   {
    "slug": "jacksonville-hs-ar",
@@ -3293,7 +3306,7 @@
    "level": "high"
   },
   {
-   "slug": "jacksonville-lighthouse-flightline-acad",
+   "slug": "jacksonville-lig-ar",
    "name": "Jacksonville Lighthouse Flightline Academy",
    "nces": "050040201531",
    "state": "AR",
@@ -3304,19 +3317,6 @@
    "phone": "(501)988-1085",
    "enrollment": 156,
    "level": "middle"
-  },
-  {
-   "slug": "jacksonville-lighthouse-hs",
-   "name": "Jacksonville Lighthouse High School",
-   "nces": "050040201560",
-   "state": "AR",
-   "city": "Jacksonville",
-   "district": "Arkansas Lighthouse Charter Schools",
-   "leaid": "0500402",
-   "zip": "72076",
-   "phone": "(501)985-1228",
-   "enrollment": 60,
-   "level": "high"
   },
   {
    "slug": "jacksonville-ms-ar",
@@ -3436,7 +3436,7 @@
    "level": "high"
   },
   {
-   "slug": "kipp-blytheville-collegiate-hs",
+   "slug": "kipp-blytheville-ar",
    "name": "Kipp Blytheville Collegiate High School",
    "nces": "050006201595",
    "state": "AR",
@@ -3449,20 +3449,7 @@
    "level": "high"
   },
   {
-   "slug": "kipp-delta-college-prep",
-   "name": "Kipp:Delta College Prep School",
-   "nces": "050006200659",
-   "state": "AR",
-   "city": "Helena",
-   "district": "Kipp Delta Public Schools",
-   "leaid": "0500062",
-   "zip": "72342",
-   "phone": "(870)753-9444",
-   "enrollment": 163,
-   "level": "middle"
-  },
-  {
-   "slug": "kipp-delta-collegiate-hs",
+   "slug": "kipp-delt-helena-ar",
    "name": "Kipp:Delta Collegiate High School",
    "nces": "050006201451",
    "state": "AR",
@@ -3473,6 +3460,19 @@
    "phone": "(870)338-8138",
    "enrollment": 181,
    "level": "high"
+  },
+  {
+   "slug": "kipp-delta-colle-ar",
+   "name": "Kipp:Delta College Prep School",
+   "nces": "050006200659",
+   "state": "AR",
+   "city": "Helena",
+   "district": "Kipp Delta Public Schools",
+   "leaid": "0500062",
+   "zip": "72342",
+   "phone": "(870)753-9444",
+   "enrollment": 163,
+   "level": "middle"
   },
   {
    "slug": "kirby-hs",
@@ -3553,7 +3553,7 @@
    "level": "middle"
   },
   {
-   "slug": "lakeside-hs-hot-springs-ar",
+   "slug": "lakeside-hot-sp-ar",
    "name": "Lakeside High School",
    "nces": "050867001525",
    "state": "AR",
@@ -3563,19 +3563,6 @@
    "zip": "71901",
    "phone": "(501)262-1530",
    "enrollment": 1107,
-   "level": "high"
-  },
-  {
-   "slug": "lakeside-hs-lake-village-ar",
-   "name": "Lakeside High School",
-   "nces": "050864000578",
-   "state": "AR",
-   "city": "Lake Village",
-   "district": "LAKESIDE SCHOOL DISTRICT (Chicot)",
-   "leaid": "0508640",
-   "zip": "71653",
-   "phone": "(870)265-2232",
-   "enrollment": 277,
    "level": "high"
   },
   {
@@ -3592,20 +3579,20 @@
    "level": "middle"
   },
   {
-   "slug": "lakeside-ms-hot-springs-ar",
-   "name": "Lakeside Middle School",
-   "nces": "050867000394",
+   "slug": "lakeside-lake-v-ar",
+   "name": "Lakeside High School",
+   "nces": "050864000578",
    "state": "AR",
-   "city": "Hot Springs",
-   "district": "LAKESIDE SCHOOL DISTRICT (Garland)",
-   "leaid": "0508670",
-   "zip": "71901",
-   "phone": "(501)262-6244",
-   "enrollment": 546,
-   "level": "middle"
+   "city": "Lake Village",
+   "district": "LAKESIDE SCHOOL DISTRICT (Chicot)",
+   "leaid": "0508640",
+   "zip": "71653",
+   "phone": "(870)265-2232",
+   "enrollment": 277,
+   "level": "high"
   },
   {
-   "slug": "lakeside-ms-lake-village-ar",
+   "slug": "lakeside-ms-20x",
    "name": "Lakeside Middle School",
    "nces": "050864000577",
    "state": "AR",
@@ -3615,6 +3602,19 @@
    "zip": "71653",
    "phone": "(870)265-2970",
    "enrollment": 190,
+   "level": "middle"
+  },
+  {
+   "slug": "lakeside-ms-cp6",
+   "name": "Lakeside Middle School",
+   "nces": "050867000394",
+   "state": "AR",
+   "city": "Hot Springs",
+   "district": "LAKESIDE SCHOOL DISTRICT (Garland)",
+   "leaid": "0508670",
+   "zip": "71901",
+   "phone": "(501)262-6244",
+   "enrollment": 546,
    "level": "middle"
   },
   {
@@ -3774,7 +3774,7 @@
    "level": "middle"
   },
   {
-   "slug": "lisa-acad-fayetteville-ms",
+   "slug": "lisa-acad-fayett-ar",
    "name": "Lisa Academy Fayetteville Middle School",
    "nces": "050007405200",
    "state": "AR",
@@ -3813,20 +3813,7 @@
    "level": "middle"
   },
   {
-   "slug": "lisa-acad-rogers-bentonville-hs",
-   "name": "Lisa Academy Rogers-Bentonville High School",
-   "nces": "050007405199",
-   "state": "AR",
-   "city": "Rogers",
-   "district": "Lisa Academy",
-   "leaid": "0500074",
-   "zip": "72758",
-   "phone": "(479)717-6464",
-   "enrollment": 12,
-   "level": "high"
-  },
-  {
-   "slug": "lisa-acad-rogers-bentonville-ms",
+   "slug": "lisa-acad-roger-8rb",
    "name": "Lisa Academy Rogers-Bentonville Middle School",
    "nces": "050007405143",
    "state": "AR",
@@ -3837,6 +3824,19 @@
    "phone": "(479)717-6464",
    "enrollment": 95,
    "level": "middle"
+  },
+  {
+   "slug": "lisa-acad-rogers-ar",
+   "name": "Lisa Academy Rogers-Bentonville High School",
+   "nces": "050007405199",
+   "state": "AR",
+   "city": "Rogers",
+   "district": "Lisa Academy",
+   "leaid": "0500074",
+   "zip": "72758",
+   "phone": "(479)717-6464",
+   "enrollment": 12,
+   "level": "high"
   },
   {
    "slug": "lisa-acad-w-hs",
@@ -4073,7 +4073,7 @@
    "level": "high"
   },
   {
-   "slug": "marion-seventh-grade-acad",
+   "slug": "marion-seventh-g-ar",
    "name": "Marion Seventh Grade Academy",
    "nces": "050939005150",
    "state": "AR",
@@ -4320,7 +4320,7 @@
    "level": "middle"
   },
   {
-   "slug": "metropolitan-career-tech-ctr-ar",
+   "slug": "metropolitan-car-ar",
    "name": "Metropolitan Career & Technical Center",
    "nces": "050900000453",
    "state": "AR",
@@ -4359,7 +4359,7 @@
    "level": "middle"
   },
   {
-   "slug": "mills-university-studies-hs",
+   "slug": "mills-university-ar",
    "name": "Mills University Studies High School",
    "nces": "051185000945",
    "state": "AR",
@@ -4424,7 +4424,7 @@
    "level": "middle"
   },
   {
-   "slug": "monticello-occupational-education-ctr",
+   "slug": "monticello-occup-ar",
    "name": "Monticello Occupational Education Center",
    "nces": "051449500570",
    "state": "AR",
@@ -4489,7 +4489,7 @@
    "level": "high"
   },
   {
-   "slug": "mountain-home-career-academies",
+   "slug": "mountain-home-ca-ar",
    "name": "Mountain Home Career Academies",
    "nces": "050004300676",
    "state": "AR",
@@ -4554,7 +4554,7 @@
    "level": "high"
   },
   {
-   "slug": "mountainburg-middle-brain-acad",
+   "slug": "mountainburg-mid-ar",
    "name": "Mountainburg Middle School Brain Academy",
    "nces": "051026001698",
    "state": "AR",
@@ -4619,7 +4619,7 @@
    "level": "high"
   },
   {
-   "slug": "n-central-career-ctr-ar",
+   "slug": "n-central-career-ar",
    "name": "North Central Career Center",
    "nces": "051449600620",
    "state": "AR",
@@ -4632,7 +4632,7 @@
    "level": "high"
   },
   {
-   "slug": "n-little-rock-ctr-excellence",
+   "slug": "n-little-rock-ct-ar",
    "name": "North Little Rock Center of Excellence",
    "nces": "051068001641",
    "state": "AR",
@@ -4658,7 +4658,7 @@
    "level": "high"
   },
   {
-   "slug": "n-little-rock-middle-6th-grade",
+   "slug": "n-little-rock-mi-ar",
    "name": "North Little Rock Middle School 6th Grade Campus",
    "nces": "051068001678",
    "state": "AR",
@@ -4723,7 +4723,7 @@
    "level": "middle"
   },
   {
-   "slug": "national-park-technology-ctr",
+   "slug": "national-park-te-ar",
    "name": "National Park Technology Center",
    "nces": "050005700579",
    "state": "AR",
@@ -4736,7 +4736,7 @@
    "level": "high"
   },
   {
-   "slug": "ne-arkansas-career-tech-ctr",
+   "slug": "ne-arkansas-care-ar",
    "name": "Northeast Arkansas Career and Technical Center",
    "nces": "050828001697",
    "state": "AR",
@@ -4879,7 +4879,7 @@
    "level": "high"
   },
   {
-   "slug": "nw-ark-comm-college-tech-ctr",
+   "slug": "nw-ark-comm-coll-ar",
    "name": "Northwest Ark Community College Technical Center",
    "nces": "051449205154",
    "state": "AR",
@@ -4892,7 +4892,7 @@
    "level": "high"
   },
   {
-   "slug": "nw-techical-institute-secondary-career-ctr",
+   "slug": "nw-techical-inst-ar",
    "name": "Northwest Techical Institute Secondary Career Center",
    "nces": "050008100320",
    "state": "AR",
@@ -5048,7 +5048,7 @@
    "level": "middle"
   },
   {
-   "slug": "ozarka-college-tech-ctr",
+   "slug": "ozarka-college-t-ar",
    "name": "Ozarka College Technical Center",
    "nces": "050043201704",
    "state": "AR",
@@ -5061,7 +5061,7 @@
    "level": "high"
   },
   {
-   "slug": "palestine-wheatley-shs",
+   "slug": "palestine-wheatl-ar",
    "name": "Palestine-Wheatley Senior High",
    "nces": "050005100833",
    "state": "AR",
@@ -5230,7 +5230,7 @@
    "level": "high"
   },
   {
-   "slug": "phillips-comm-career-tech-ctr",
+   "slug": "phillips-comm-ca-ar",
    "name": "Phillips Community Career and Technical Center",
    "nces": "050006600781",
    "state": "AR",
@@ -5386,7 +5386,7 @@
    "level": "middle"
   },
   {
-   "slug": "pottsville-middle-grade",
+   "slug": "pottsville-middl-ar",
    "name": "Pottsville Middle Grade",
    "nces": "051170000401",
    "state": "AR",
@@ -5425,7 +5425,7 @@
    "level": "high"
   },
   {
-   "slug": "prairie-grove-jhs-ar",
+   "slug": "prairie-grove-jh-ar",
    "name": "Prairie Grove Junior High School",
    "nces": "051176001717",
    "state": "AR",
@@ -5451,7 +5451,7 @@
    "level": "middle"
   },
   {
-   "slug": "premier-high-fayetteville",
+   "slug": "premier-high-fay-ar",
    "name": "Premier High School of Fayetteville",
    "nces": "050040805201",
    "state": "AR",
@@ -5464,7 +5464,7 @@
    "level": "high"
   },
   {
-   "slug": "premier-high-ft-smith",
+   "slug": "premier-high-ft-ar",
    "name": "Premier High School of Fort Smith",
    "nces": "050040805144",
    "state": "AR",
@@ -5477,7 +5477,7 @@
    "level": "high"
   },
   {
-   "slug": "premier-high-little-rock-little-rock-ar-1579",
+   "slug": "premier-high-li-1m3",
    "name": "Premier High School of Little Rock",
    "nces": "050040801579",
    "state": "AR",
@@ -5490,7 +5490,7 @@
    "level": "high"
   },
   {
-   "slug": "premier-high-little-rock-little-rock-ar-1686",
+   "slug": "premier-high-li-1p2",
    "name": "Premier High School of North Little Rock",
    "nces": "050040801686",
    "state": "AR",
@@ -5516,7 +5516,7 @@
    "level": "high"
   },
   {
-   "slug": "premier-high-russellville",
+   "slug": "premier-high-rus-ar",
    "name": "Premier High School of Russellville",
    "nces": "050040805202",
    "state": "AR",
@@ -5529,7 +5529,7 @@
    "level": "high"
   },
   {
-   "slug": "premier-high-texarkana",
+   "slug": "premier-high-tex-ar",
    "name": "Premier High School of Texarkana",
    "nces": "050040805145",
    "state": "AR",
@@ -5646,7 +5646,7 @@
    "level": "middle"
   },
   {
-   "slug": "ray-phyllis-simon-ms",
+   "slug": "ray-phyllis-simo-ar",
    "name": "Ray Phyllis Simon Middle School",
    "nces": "050459001198",
    "state": "AR",
@@ -5672,7 +5672,7 @@
    "level": "high"
   },
   {
-   "slug": "responsive-ed-solutions-premier-high-springdale",
+   "slug": "responsive-ed-so-ar",
    "name": "Responsive Ed Solutions Premier High School of Springdale",
    "nces": "050044101742",
    "state": "AR",
@@ -5698,7 +5698,7 @@
    "level": "high"
   },
   {
-   "slug": "rivercrest-jr-high-prep-acad",
+   "slug": "rivercrest-jr-hi-ar",
    "name": "Rivercrest Junior High Preparatory Academy",
    "nces": "050004501735",
    "state": "AR",
@@ -5776,7 +5776,7 @@
    "level": "high"
   },
   {
-   "slug": "rogers-new-technology-hs",
+   "slug": "rogers-new-techn-ar",
    "name": "Rogers New Technology High School",
    "nces": "051197001586",
    "state": "AR",
@@ -5880,7 +5880,7 @@
    "level": "middle"
   },
   {
-   "slug": "s-arkansas-comm-college-tech-ctr",
+   "slug": "s-arkansas-comm-ar",
    "name": "South Arkansas Community College Technical Center",
    "nces": "050005200646",
    "state": "AR",
@@ -5919,7 +5919,7 @@
    "level": "high"
   },
   {
-   "slug": "school-advanced-studies-nw-ark",
+   "slug": "school-advanced-ar",
    "name": "School for Advanced Studies-Nw Ark",
    "nces": "051449705190",
    "state": "AR",
@@ -5945,7 +5945,7 @@
    "level": "high"
   },
   {
-   "slug": "se-ark-college-careet-ctr",
+   "slug": "se-ark-college-c-ar",
    "name": "Southeast Ark College Careet Center",
    "nces": "050043401706",
    "state": "AR",
@@ -6023,7 +6023,7 @@
    "level": "high"
   },
   {
-   "slug": "siloam-springs-high-conversion-ch",
+   "slug": "siloam-springs-h-ar",
    "name": "Siloam Springs High School Conversion Charter",
    "nces": "051245001003",
    "state": "AR",
@@ -6400,7 +6400,7 @@
    "level": "high"
   },
   {
-   "slug": "ua-hope-texarkana-tech-ctr",
+   "slug": "ua-hope-texarkan-ar",
    "name": "Ua Hope Texarkana Technical Center",
    "nces": "050043001701",
    "state": "AR",
@@ -6426,7 +6426,7 @@
    "level": "high"
   },
   {
-   "slug": "ua-rich-mountain-tech-ctr",
+   "slug": "ua-rich-mountain-ar",
    "name": "Ua Rich Mountain Technical Center",
    "nces": "050043501710",
    "state": "AR",
@@ -6478,7 +6478,7 @@
    "level": "high"
   },
   {
-   "slug": "valley-springs-ms-ar",
+   "slug": "valley-springs-m-ar",
    "name": "Valley Springs Middle School",
    "nces": "051335000678",
    "state": "AR",
@@ -6556,7 +6556,7 @@
    "level": "middle"
   },
   {
-   "slug": "vilonia-pathways-acad",
+   "slug": "vilonia-pathways-ar",
    "name": "Vilonia Pathways Academy",
    "nces": "051353001729",
    "state": "AR",
@@ -6751,7 +6751,7 @@
    "level": "high"
   },
   {
-   "slug": "western-arkansas-tech-ctr",
+   "slug": "western-arkansas-ar",
    "name": "Western Arkansas Technical Center",
    "nces": "050005300626",
    "state": "AR",
@@ -6777,7 +6777,7 @@
    "level": "high"
   },
   {
-   "slug": "westside-hs-hartman-ar",
+   "slug": "westside-hartma-ar",
    "name": "Westside High School",
    "nces": "051402001267",
    "state": "AR",
@@ -6790,7 +6790,7 @@
    "level": "high"
   },
   {
-   "slug": "westside-hs-jonesboro-ar",
+   "slug": "westside-jonesb-ar",
    "name": "Westside High School",
    "nces": "050402000146",
    "state": "AR",
@@ -6816,7 +6816,7 @@
    "level": "middle"
   },
   {
-   "slug": "westwind-performing-arts",
+   "slug": "westwind-perform-ar",
    "name": "Westwind School for Performing Arts School",
    "nces": "050044001740",
    "state": "AR",

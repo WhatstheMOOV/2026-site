@@ -17,7 +17,7 @@
    "level": "high"
   },
   {
-   "slug": "abbott-house-high-07",
+   "slug": "abbott-house-hig-sd",
    "name": "Abbott House High School - 07",
    "nces": "464839001337",
    "state": "SD",
@@ -30,20 +30,7 @@
    "level": "high"
   },
   {
-   "slug": "alcester-hudson-high-01",
-   "name": "Alcester-Hudson High School - 01",
-   "nces": "460002800014",
-   "state": "SD",
-   "city": "Alcester",
-   "district": "Alcester-Hudson School District 61-1",
-   "leaid": "4600028",
-   "zip": "57001",
-   "phone": "(605)934-1890",
-   "enrollment": 99,
-   "level": "high"
-  },
-  {
-   "slug": "alcester-hudson-jr-high-03",
+   "slug": "alcester-alcest-sd",
    "name": "Alcester-Hudson Jr. High - 03",
    "nces": "460002800874",
    "state": "SD",
@@ -56,7 +43,20 @@
    "level": "middle"
   },
   {
-   "slug": "andes-central-high-01",
+   "slug": "alcester-hudson-sd",
+   "name": "Alcester-Hudson High School - 01",
+   "nces": "460002800014",
+   "state": "SD",
+   "city": "Alcester",
+   "district": "Alcester-Hudson School District 61-1",
+   "leaid": "4600028",
+   "zip": "57001",
+   "phone": "(605)934-1890",
+   "enrollment": 99,
+   "level": "high"
+  },
+  {
+   "slug": "andes-central-hi-sd",
    "name": "Andes Central High School - 01",
    "nces": "463954000360",
    "state": "SD",
@@ -69,7 +69,7 @@
    "level": "high"
   },
   {
-   "slug": "andes-central-middle-04",
+   "slug": "andes-central-mi-sd",
    "name": "Andes Central Middle School - 04",
    "nces": "463954000850",
    "state": "SD",
@@ -95,7 +95,7 @@
    "level": "high"
   },
   {
-   "slug": "arlington-jr-high-03",
+   "slug": "arlington-jr-hig-sd",
    "name": "Arlington Jr. High - 03",
    "nces": "460372000877",
    "state": "SD",
@@ -134,20 +134,7 @@
    "level": "middle"
   },
   {
-   "slug": "aurora-plains-acad-high-05",
-   "name": "Aurora Plains Academy High School - 05",
-   "nces": "465571001274",
-   "state": "SD",
-   "city": "Plankinton",
-   "district": "Plankinton School District 01-1",
-   "leaid": "4655710",
-   "zip": "57368",
-   "phone": "(605)942-5437",
-   "enrollment": 10,
-   "level": "high"
-  },
-  {
-   "slug": "aurora-plains-acad-middle-04",
+   "slug": "aurora-pl-planki-sd",
    "name": "Aurora Plains Academy Middle School - 04",
    "nces": "465571001276",
    "state": "SD",
@@ -160,7 +147,20 @@
    "level": "middle"
   },
   {
-   "slug": "avera-adolescent-addiction-care-program-81",
+   "slug": "aurora-plains-ac-sd",
+   "name": "Aurora Plains Academy High School - 05",
+   "nces": "465571001274",
+   "state": "SD",
+   "city": "Plankinton",
+   "district": "Plankinton School District 01-1",
+   "leaid": "4655710",
+   "zip": "57368",
+   "phone": "(605)942-5437",
+   "enrollment": 10,
+   "level": "high"
+  },
+  {
+   "slug": "avera-adolescent-sd",
    "name": "Avera Adolescent Addiction Care Program - 81",
    "nces": "466627001434",
    "state": "SD",
@@ -199,7 +199,7 @@
    "level": "middle"
   },
   {
-   "slug": "axtell-park-middle-47",
+   "slug": "axtell-park-midd-sd",
    "name": "Axtell Park Middle School - 47",
    "nces": "466627001396",
    "state": "SD",
@@ -238,7 +238,7 @@
    "level": "middle"
   },
   {
-   "slug": "belle-fourche-high-01",
+   "slug": "belle-fourche-hi-sd",
    "name": "Belle Fourche High School - 01",
    "nces": "460561000038",
    "state": "SD",
@@ -251,7 +251,7 @@
    "level": "high"
   },
   {
-   "slug": "belle-fourche-middle-07",
+   "slug": "belle-fourche-mi-sd",
    "name": "Belle Fourche Middle School - 07",
    "nces": "460561001117",
    "state": "SD",
@@ -264,7 +264,7 @@
    "level": "middle"
   },
   {
-   "slug": "ben-reifel-middle-68",
+   "slug": "ben-reifel-middl-sd",
    "name": "Ben Reifel Middle School - 68",
    "nces": "466627001425",
    "state": "SD",
@@ -290,7 +290,7 @@
    "level": "high"
   },
   {
-   "slug": "bennett-co-middle-06",
+   "slug": "bennett-co-middl-sd",
    "name": "Bennett County Middle School - 06",
    "nces": "460624001015",
    "state": "SD",
@@ -329,7 +329,7 @@
    "level": "middle"
   },
   {
-   "slug": "big-stone-city-middle-03",
+   "slug": "big-stone-city-m-sd",
    "name": "Big Stone City Middle School - 03",
    "nces": "460696000352",
    "state": "SD",
@@ -368,20 +368,7 @@
    "level": "middle"
   },
   {
-   "slug": "black-hills-acad-at-canyon-hills-08",
-   "name": "Black Hills Academy at Canyon Hills - 08",
-   "nces": "468012001366",
-   "state": "SD",
-   "city": "Spearfish",
-   "district": "Black Hills Special Services Cooperative",
-   "leaid": "4680120",
-   "zip": "57783",
-   "phone": "(605)347-4467",
-   "enrollment": null,
-   "level": "middle"
-  },
-  {
-   "slug": "black-hills-acad-at-canyon-hills-high-07",
+   "slug": "black-hil-spearf-sd",
    "name": "Black Hills Academy at Canyon Hills High School - 07",
    "nces": "468012001308",
    "state": "SD",
@@ -394,20 +381,20 @@
    "level": "high"
   },
   {
-   "slug": "bobcat-plains-acad-high-92",
-   "name": "Bobcat Plains Academy High School - 92",
-   "nces": "460852010816",
+   "slug": "black-hills-acad-sd",
+   "name": "Black Hills Academy at Canyon Hills - 08",
+   "nces": "468012001366",
    "state": "SD",
-   "city": "Brookings",
-   "district": "Brookings School District 05-1",
-   "leaid": "4608520",
-   "zip": "57006",
-   "phone": "(605)696-4714",
-   "enrollment": 77,
-   "level": "high"
+   "city": "Spearfish",
+   "district": "Black Hills Special Services Cooperative",
+   "leaid": "4680120",
+   "zip": "57783",
+   "phone": "(605)347-4467",
+   "enrollment": null,
+   "level": "middle"
   },
   {
-   "slug": "bobcat-plains-acad-middle-93",
+   "slug": "bobcat-pl-brooki-sd",
    "name": "Bobcat Plains Academy Middle School - 93",
    "nces": "460852010817",
    "state": "SD",
@@ -418,6 +405,19 @@
    "phone": "(605)696-4714",
    "enrollment": 4,
    "level": "middle"
+  },
+  {
+   "slug": "bobcat-plains-ac-sd",
+   "name": "Bobcat Plains Academy High School - 92",
+   "nces": "460852010816",
+   "state": "SD",
+   "city": "Brookings",
+   "district": "Brookings School District 05-1",
+   "leaid": "4608520",
+   "zip": "57006",
+   "phone": "(605)696-4714",
+   "enrollment": 77,
+   "level": "high"
   },
   {
    "slug": "bon-homme-high-01",
@@ -472,7 +472,7 @@
    "level": "middle"
   },
   {
-   "slug": "brandon-valley-high-01",
+   "slug": "brandon-valley-h-sd",
    "name": "Brandon Valley High School - 01",
    "nces": "460795000071",
    "state": "SD",
@@ -485,7 +485,7 @@
    "level": "high"
   },
   {
-   "slug": "brandon-valley-intermediate-07",
+   "slug": "brandon-valley-i-sd",
    "name": "Brandon Valley Intermediate - 07",
    "nces": "460795001355",
    "state": "SD",
@@ -498,7 +498,7 @@
    "level": "middle"
   },
   {
-   "slug": "brandon-valley-middle-02",
+   "slug": "brandon-valley-m-sd",
    "name": "Brandon Valley Middle School - 02",
    "nces": "460795000072",
    "state": "SD",
@@ -511,7 +511,7 @@
    "level": "middle"
   },
   {
-   "slug": "brentwood-colony-virtual-high-92",
+   "slug": "brentwood-colony-sd",
    "name": "Brentwood Colony Virtual High School - 92",
    "nces": "462403001405",
    "state": "SD",
@@ -524,20 +524,7 @@
    "level": "high"
   },
   {
-   "slug": "bridgewater-emery-high-01",
-   "name": "Bridgewater-Emery High School - 01",
-   "nces": "462142000074",
-   "state": "SD",
-   "city": "Emery",
-   "district": "Bridgewater-Emery 30-3",
-   "leaid": "4621420",
-   "zip": "57332",
-   "phone": "(605)449-4271",
-   "enrollment": 100,
-   "level": "high"
-  },
-  {
-   "slug": "bridgewater-emery-middle-04",
+   "slug": "bridgewate-emery-sd",
    "name": "Bridgewater-Emery Middle School - 04",
    "nces": "462142000902",
    "state": "SD",
@@ -550,7 +537,20 @@
    "level": "middle"
   },
   {
-   "slug": "brighten-transition-youth-treatment-ctr-07",
+   "slug": "bridgewater-emer-sd",
+   "name": "Bridgewater-Emery High School - 01",
+   "nces": "462142000074",
+   "state": "SD",
+   "city": "Emery",
+   "district": "Bridgewater-Emery 30-3",
+   "leaid": "4621420",
+   "zip": "57332",
+   "phone": "(605)449-4271",
+   "enrollment": 100,
+   "level": "high"
+  },
+  {
+   "slug": "brighten-transit-sd",
    "name": "Brighten Transition Youth Treatment Center - 07",
    "nces": "463171001343",
    "state": "SD",
@@ -563,7 +563,7 @@
    "level": "high"
   },
   {
-   "slug": "britton-hecla-high-01",
+   "slug": "britton-hecla-hi-sd",
    "name": "Britton-Hecla High School - 01",
    "nces": "460004101141",
    "state": "SD",
@@ -576,7 +576,7 @@
    "level": "high"
   },
   {
-   "slug": "britton-hecla-middle-03",
+   "slug": "britton-hecla-mi-sd",
    "name": "Britton-Hecla Middle School - 03",
    "nces": "460004101142",
    "state": "SD",
@@ -693,7 +693,7 @@
    "level": "high"
   },
   {
-   "slug": "castlewood-middle-03",
+   "slug": "castlewood-middl-sd",
    "name": "Castlewood Middle School - 03",
    "nces": "461128000954",
    "state": "SD",
@@ -719,7 +719,7 @@
    "level": "high"
   },
   {
-   "slug": "centerville-middle-03",
+   "slug": "centerville-midd-sd",
    "name": "Centerville Middle School - 03",
    "nces": "461176001023",
    "state": "SD",
@@ -771,7 +771,7 @@
    "level": "high"
   },
   {
-   "slug": "chamberlain-jr-high-02",
+   "slug": "chamberlain-jr-h-sd",
    "name": "Chamberlain Jr. High - 02",
    "nces": "461200000889",
    "state": "SD",
@@ -784,7 +784,7 @@
    "level": "middle"
   },
   {
-   "slug": "chester-area-cyber-92",
+   "slug": "chester-area-cyb-sd",
    "name": "Chester Area Cyber School - 92",
    "nces": "461230001269",
    "state": "SD",
@@ -849,7 +849,7 @@
    "level": "middle"
   },
   {
-   "slug": "clear-lake-middle-04",
+   "slug": "clear-lake-middl-sd",
    "name": "Clear Lake Middle School - 04",
    "nces": "460003601013",
    "state": "SD",
@@ -875,7 +875,7 @@
    "level": "high"
   },
   {
-   "slug": "colman-egan-jr-high-02",
+   "slug": "colman-egan-jr-h-sd",
    "name": "Colman-Egan Jr. High - 02",
    "nces": "461410000092",
    "state": "SD",
@@ -927,20 +927,7 @@
    "level": "high"
   },
   {
-   "slug": "corsica-stickney-high-01",
-   "name": "Corsica-Stickney High School - 01",
-   "nces": "468044501357",
-   "state": "SD",
-   "city": "Corsica",
-   "district": "Corsica-Stickney 21-3",
-   "leaid": "4680445",
-   "zip": "57328",
-   "phone": "(605)946-5475",
-   "enrollment": 72,
-   "level": "high"
-  },
-  {
-   "slug": "corsica-stickney-jr-high-03",
+   "slug": "corsica-s-corsic-sd",
    "name": "Corsica-Stickney Jr. High - 03",
    "nces": "468044501352",
    "state": "SD",
@@ -951,6 +938,19 @@
    "phone": "(605)946-5475",
    "enrollment": 52,
    "level": "middle"
+  },
+  {
+   "slug": "corsica-stickney-sd",
+   "name": "Corsica-Stickney High School - 01",
+   "nces": "468044501357",
+   "state": "SD",
+   "city": "Corsica",
+   "district": "Corsica-Stickney 21-3",
+   "leaid": "4680445",
+   "zip": "57328",
+   "phone": "(605)946-5475",
+   "enrollment": 72,
+   "level": "high"
   },
   {
    "slug": "cte-37",
@@ -1005,7 +1005,7 @@
    "level": "high"
   },
   {
-   "slug": "dakota-reach-middle-07",
+   "slug": "dakota-reach-mid-sd",
    "name": "Dakota Reach Middle School - 07",
    "nces": "465571001415",
    "state": "SD",
@@ -1018,7 +1018,7 @@
    "level": "middle"
   },
   {
-   "slug": "dakota-trail-virtual-92",
+   "slug": "dakota-trail-vir-sd",
    "name": "Dakota Trail Virtual School - 92",
    "nces": "463606010815",
    "state": "SD",
@@ -1031,7 +1031,7 @@
    "level": "high"
   },
   {
-   "slug": "dakota-valley-high-01",
+   "slug": "dakota-valley-hi-sd",
    "name": "Dakota Valley High School - 01",
    "nces": "463699000345",
    "state": "SD",
@@ -1044,7 +1044,7 @@
    "level": "high"
   },
   {
-   "slug": "dakota-valley-middle-03",
+   "slug": "dakota-valley-mi-sd",
    "name": "Dakota Valley Middle School - 03",
    "nces": "463699000809",
    "state": "SD",
@@ -1096,7 +1096,7 @@
    "level": "high"
   },
   {
-   "slug": "dell-rapids-middle-03",
+   "slug": "dell-rapids-midd-sd",
    "name": "Dell Rapids Middle School - 03",
    "nces": "461812000837",
    "state": "SD",
@@ -1265,7 +1265,7 @@
    "level": "high"
   },
   {
-   "slug": "eagle-butte-jr-high-06",
+   "slug": "eagle-butte-jr-h-sd",
    "name": "Eagle Butte Jr. High - 06",
    "nces": "462010000898",
    "state": "SD",
@@ -1317,20 +1317,7 @@
    "level": "middle"
   },
   {
-   "slug": "edmunds-central-high-01",
-   "name": "Edmunds Central High School - 01",
-   "nces": "463444000031",
-   "state": "SD",
-   "city": "Roscoe",
-   "district": "Edmunds Central School District 22-5",
-   "leaid": "4634440",
-   "zip": "57471",
-   "phone": "(605)287-4251",
-   "enrollment": 43,
-   "level": "high"
-  },
-  {
-   "slug": "edmunds-central-middle-02",
+   "slug": "edmunds-c-roscoe-sd",
    "name": "Edmunds Central Middle School - 02",
    "nces": "463444000032",
    "state": "SD",
@@ -1343,7 +1330,20 @@
    "level": "middle"
   },
   {
-   "slug": "elk-mountain-high-04",
+   "slug": "edmunds-central-sd",
+   "name": "Edmunds Central High School - 01",
+   "nces": "463444000031",
+   "state": "SD",
+   "city": "Roscoe",
+   "district": "Edmunds Central School District 22-5",
+   "leaid": "4634440",
+   "zip": "57471",
+   "phone": "(605)287-4251",
+   "enrollment": 43,
+   "level": "high"
+  },
+  {
+   "slug": "elk-mountain-hig-sd",
    "name": "Elk Mountain High School - 04",
    "nces": "462130001371",
    "state": "SD",
@@ -1356,20 +1356,7 @@
    "level": "high"
   },
   {
-   "slug": "elk-point-jefferson-high-01",
-   "name": "Elk Point-Jefferson High School - 01",
-   "nces": "462134000186",
-   "state": "SD",
-   "city": "Elk Point",
-   "district": "Elk Point-Jefferson School District 61-7",
-   "leaid": "4621340",
-   "zip": "57025",
-   "phone": "(605)356-5901",
-   "enrollment": 212,
-   "level": "high"
-  },
-  {
-   "slug": "elk-point-jefferson-middle-03",
+   "slug": "elk-point-elk-po-sd",
    "name": "Elk Point-Jefferson Middle School - 03",
    "nces": "462134000900",
    "state": "SD",
@@ -1380,6 +1367,19 @@
    "phone": "(605)356-5901",
    "enrollment": 151,
    "level": "middle"
+  },
+  {
+   "slug": "elk-point-jeffer-sd",
+   "name": "Elk Point-Jefferson High School - 01",
+   "nces": "462134000186",
+   "state": "SD",
+   "city": "Elk Point",
+   "district": "Elk Point-Jefferson School District 61-7",
+   "leaid": "4621340",
+   "zip": "57025",
+   "phone": "(605)356-5901",
+   "enrollment": 212,
+   "level": "high"
   },
   {
    "slug": "elkton-high-01",
@@ -1603,7 +1603,7 @@
    "level": "middle"
   },
   {
-   "slug": "frederick-area-middle-03",
+   "slug": "frederick-area-m-sd",
    "name": "Frederick Area Middle School - 03",
    "nces": "462140000957",
    "state": "SD",
@@ -1681,7 +1681,7 @@
    "level": "middle"
   },
   {
-   "slug": "gayville-volin-high-01",
+   "slug": "gayville-volin-h-sd",
    "name": "Gayville-Volin High School - 01",
    "nces": "462649000227",
    "state": "SD",
@@ -1694,7 +1694,7 @@
    "level": "high"
   },
   {
-   "slug": "gayville-volin-middle-03",
+   "slug": "gayville-volin-m-sd",
    "name": "Gayville-Volin Middle School - 03",
    "nces": "462649000844",
    "state": "SD",
@@ -1707,7 +1707,7 @@
    "level": "middle"
   },
   {
-   "slug": "george-mcgovern-middle-09",
+   "slug": "george-mcgovern-sd",
    "name": "George McGovern Middle School -09",
    "nces": "466627001333",
    "state": "SD",
@@ -1720,7 +1720,7 @@
    "level": "middle"
   },
   {
-   "slug": "george-mickelson-middle-02",
+   "slug": "george-mickelson-sd",
    "name": "George S. Mickelson Middle School - 02",
    "nces": "460852000083",
    "state": "SD",
@@ -1733,7 +1733,7 @@
    "level": "middle"
   },
   {
-   "slug": "georgia-morse-middle-02",
+   "slug": "georgia-morse-mi-sd",
    "name": "Georgia Morse Middle School - 02",
    "nces": "465526000501",
    "state": "SD",
@@ -1759,7 +1759,7 @@
    "level": "high"
   },
   {
-   "slug": "gettysburg-middle-03",
+   "slug": "gettysburg-middl-sd",
    "name": "Gettysburg Middle School - 03",
    "nces": "462697000959",
    "state": "SD",
@@ -1772,7 +1772,7 @@
    "level": "middle"
   },
   {
-   "slug": "grass-ranch-colony-high-15",
+   "slug": "grass-ranch-colo-sd",
    "name": "Grass Ranch Colony High School - 15",
    "nces": "463822001185",
    "state": "SD",
@@ -1824,7 +1824,7 @@
    "level": "high"
   },
   {
-   "slug": "groton-area-middle-04",
+   "slug": "groton-area-midd-sd",
    "name": "Groton Area Middle School - 04",
    "nces": "460004501157",
    "state": "SD",
@@ -1863,7 +1863,7 @@
    "level": "middle"
   },
   {
-   "slug": "hanson-colony-alternative-high-07",
+   "slug": "hanson-colony-al-sd",
    "name": "Hanson Colony Alternative High School - 07",
    "nces": "460264001272",
    "state": "SD",
@@ -1915,7 +1915,7 @@
    "level": "high"
   },
   {
-   "slug": "harding-co-middle-03",
+   "slug": "harding-co-middl-sd",
    "name": "Harding County Middle School - 03",
    "nces": "460930000887",
    "state": "SD",
@@ -1941,7 +1941,20 @@
    "level": "high"
   },
   {
-   "slug": "harrisburg-middle-03",
+   "slug": "harrisburg-midd-lfd",
+   "name": "Harrisburg East Middle School - 11",
+   "nces": "463135010809",
+   "state": "SD",
+   "city": "Sioux Falls",
+   "district": "Harrisburg School District 41-2",
+   "leaid": "4631350",
+   "zip": "57108",
+   "phone": "(605)743-2567",
+   "enrollment": 428,
+   "level": "middle"
+  },
+  {
+   "slug": "harrisburg-middl-sd",
    "name": "Harrisburg South Middle School - 03",
    "nces": "463135000847",
    "state": "SD",
@@ -1954,7 +1967,7 @@
    "level": "middle"
   },
   {
-   "slug": "harrisburg-middle-08",
+   "slug": "harrisburg-sioux-sd",
    "name": "Harrisburg North Middle School - 08",
    "nces": "463135001334",
    "state": "SD",
@@ -1964,19 +1977,6 @@
    "zip": "57108",
    "phone": "(605)743-2567",
    "enrollment": 534,
-   "level": "middle"
-  },
-  {
-   "slug": "harrisburg-middle-11",
-   "name": "Harrisburg East Middle School - 11",
-   "nces": "463135010809",
-   "state": "SD",
-   "city": "Sioux Falls",
-   "district": "Harrisburg School District 41-2",
-   "leaid": "4631350",
-   "zip": "57108",
-   "phone": "(605)743-2567",
-   "enrollment": 428,
    "level": "middle"
   },
   {
@@ -2110,7 +2110,7 @@
    "level": "middle"
   },
   {
-   "slug": "hillside-colony-high-07",
+   "slug": "hillside-colony-sd",
    "name": "Hillside Colony High School - 07",
    "nces": "461917001359",
    "state": "SD",
@@ -2123,20 +2123,7 @@
    "level": "high"
   },
   {
-   "slug": "hitchcock-tulare-high-01",
-   "name": "Hitchcock-Tulare High School - 01",
-   "nces": "460004601163",
-   "state": "SD",
-   "city": "Tulare",
-   "district": "Hitchcock Tulare School District 56-6",
-   "leaid": "4600046",
-   "zip": "57476",
-   "phone": "(605)596-4171",
-   "enrollment": 58,
-   "level": "high"
-  },
-  {
-   "slug": "hitchcock-tulare-jr-high-02",
+   "slug": "hitchcock-tular-1vw",
    "name": "Hitchcock-Tulare Jr. High School - 02",
    "nces": "460004601164",
    "state": "SD",
@@ -2147,6 +2134,19 @@
    "phone": "(605)596-4171",
    "enrollment": 19,
    "level": "middle"
+  },
+  {
+   "slug": "hitchcock-tulare-sd",
+   "name": "Hitchcock-Tulare High School - 01",
+   "nces": "460004601163",
+   "state": "SD",
+   "city": "Tulare",
+   "district": "Hitchcock Tulare School District 56-6",
+   "leaid": "4600046",
+   "zip": "57476",
+   "phone": "(605)596-4171",
+   "enrollment": 58,
+   "level": "high"
   },
   {
    "slug": "holgate-middle-02",
@@ -2175,7 +2175,7 @@
    "level": "high"
   },
   {
-   "slug": "hot-springs-middle-06",
+   "slug": "hot-springs-midd-sd",
    "name": "Hot Springs Middle School - 06",
    "nces": "463448000911",
    "state": "SD",
@@ -2266,7 +2266,7 @@
    "level": "middle"
   },
   {
-   "slug": "huron-virtual-high-92",
+   "slug": "huron-virtual-hi-sd",
    "name": "Huron Virtual High School - 92",
    "nces": "463548010819",
    "state": "SD",
@@ -2305,7 +2305,7 @@
    "level": "middle"
   },
   {
-   "slug": "irene-wakonda-high-01",
+   "slug": "irene-wakonda-hi-sd",
    "name": "Irene - Wakonda High School - 01",
    "nces": "468043901254",
    "state": "SD",
@@ -2318,7 +2318,7 @@
    "level": "high"
   },
   {
-   "slug": "irene-wakonda-jr-high-04",
+   "slug": "irene-wakonda-jr-sd",
    "name": "Irene - Wakonda Jr. High - 04",
    "nces": "468043901253",
    "state": "SD",
@@ -2474,7 +2474,7 @@
    "level": "middle"
   },
   {
-   "slug": "lake-preston-high-01",
+   "slug": "lake-preston-hig-sd",
    "name": "Lake Preston High School - 01",
    "nces": "463999000368",
    "state": "SD",
@@ -2487,7 +2487,7 @@
    "level": "high"
   },
   {
-   "slug": "lake-preston-middle-03",
+   "slug": "lake-preston-mid-sd",
    "name": "Lake Preston Middle School - 03",
    "nces": "463999000918",
    "state": "SD",
@@ -2513,7 +2513,7 @@
    "level": "high"
   },
   {
-   "slug": "langford-area-high-01",
+   "slug": "langford-area-hi-sd",
    "name": "Langford Area High School - 01",
    "nces": "464086000370",
    "state": "SD",
@@ -2526,7 +2526,7 @@
    "level": "high"
   },
   {
-   "slug": "langford-area-middle-03",
+   "slug": "langford-area-mi-sd",
    "name": "Langford Area Middle School - 03",
    "nces": "464086000851",
    "state": "SD",
@@ -2539,7 +2539,7 @@
    "level": "middle"
   },
   {
-   "slug": "lead-deadwood-career-tech-education-10",
+   "slug": "lead-deadwood-ca-sd",
    "name": "Lead-Deadwood Career & Technical Education - 10",
    "nces": "464130001145",
    "state": "SD",
@@ -2552,7 +2552,7 @@
    "level": "high"
   },
   {
-   "slug": "lead-deadwood-high-01",
+   "slug": "lead-deadwood-hi-sd",
    "name": "Lead-Deadwood High School - 01",
    "nces": "464130000374",
    "state": "SD",
@@ -2565,7 +2565,7 @@
    "level": "high"
   },
   {
-   "slug": "lead-deadwood-middle-02",
+   "slug": "lead-deadwood-mi-sd",
    "name": "Lead-Deadwood Middle School - 02",
    "nces": "464130000373",
    "state": "SD",
@@ -2617,7 +2617,7 @@
    "level": "high"
   },
   {
-   "slug": "lennox-intermediate-09",
+   "slug": "lennox-intermedi-sd",
    "name": "Lennox Intermediate - 09",
    "nces": "464155001363",
    "state": "SD",
@@ -2643,7 +2643,7 @@
    "level": "middle"
   },
   {
-   "slug": "leola-alternative-07",
+   "slug": "leola-alternativ-sd",
    "name": "Leola Alternative School - 07",
    "nces": "464164001397",
    "state": "SD",
@@ -2786,7 +2786,7 @@
    "level": "middle"
   },
   {
-   "slug": "mccook-central-high-01",
+   "slug": "mccook-central-h-sd",
    "name": "McCook Central High School - 01",
    "nces": "460102601026",
    "state": "SD",
@@ -2799,7 +2799,7 @@
    "level": "high"
   },
   {
-   "slug": "mccook-central-middle-03",
+   "slug": "mccook-central-m-sd",
    "name": "McCook Central Middle School - 03",
    "nces": "460102601034",
    "state": "SD",
@@ -2851,7 +2851,7 @@
    "level": "high"
   },
   {
-   "slug": "mclaughlin-middle-03",
+   "slug": "mclaughlin-middl-sd",
    "name": "McLaughlin Middle School - 03",
    "nces": "464638000922",
    "state": "SD",
@@ -3059,7 +3059,7 @@
    "level": "middle"
   },
   {
-   "slug": "new-underwood-high-01",
+   "slug": "new-underwood-hi-sd",
    "name": "New Underwood High School - 01",
    "nces": "465067000464",
    "state": "SD",
@@ -3072,7 +3072,7 @@
    "level": "high"
   },
   {
-   "slug": "new-underwood-middle-04",
+   "slug": "new-underwood-mi-sd",
    "name": "New Underwood Middle School - 04",
    "nces": "465067000456",
    "state": "SD",
@@ -3124,7 +3124,7 @@
    "level": "middle"
   },
   {
-   "slug": "northwestern-high-01",
+   "slug": "northwestern-hig-sd",
    "name": "Northwestern High School - 01",
    "nces": "465175000475",
    "state": "SD",
@@ -3137,7 +3137,7 @@
    "level": "high"
   },
   {
-   "slug": "northwestern-middle-02",
+   "slug": "northwestern-mid-sd",
    "name": "Northwestern Middle School - 02",
    "nces": "465175000924",
    "state": "SD",
@@ -3176,7 +3176,7 @@
    "level": "middle"
   },
   {
-   "slug": "oglala-lakota-co-virtual-high-92",
+   "slug": "oglala-lakota-co-sd",
    "name": "Oglala Lakota County Virtual High School - 92",
    "nces": "466546001262",
    "state": "SD",
@@ -3189,20 +3189,7 @@
    "level": "high"
   },
   {
-   "slug": "oldham-ramona-rutland-hs",
-   "name": "Oldham-Ramona-Rutland High School",
-   "nces": "468044710803",
-   "state": "SD",
-   "city": "Rutland",
-   "district": "Oldham-Ramona-Rutland School District 39-6",
-   "leaid": "4680447",
-   "zip": "57054",
-   "phone": "(605)586-4352",
-   "enrollment": 77,
-   "level": "high"
-  },
-  {
-   "slug": "oldham-ramona-rutland-jr-hs",
+   "slug": "oldham-ra-rutlan-sd",
    "name": "Oldham-Ramona-Rutland Jr. High",
    "nces": "468044710805",
    "state": "SD",
@@ -3213,6 +3200,19 @@
    "phone": "(605)586-4352",
    "enrollment": 41,
    "level": "middle"
+  },
+  {
+   "slug": "oldham-ramona-ru-sd",
+   "name": "Oldham-Ramona-Rutland High School",
+   "nces": "468044710803",
+   "state": "SD",
+   "city": "Rutland",
+   "district": "Oldham-Ramona-Rutland School District 39-6",
+   "leaid": "4680447",
+   "zip": "57054",
+   "phone": "(605)586-4352",
+   "enrollment": 77,
+   "level": "high"
   },
   {
    "slug": "our-home",
@@ -3241,7 +3241,7 @@
    "level": "high"
   },
   {
-   "slug": "our-home-rediscovery-77",
+   "slug": "our-home-redisco-sd",
    "name": "Our Home Rediscovery - 77",
    "nces": "463548001279",
    "state": "SD",
@@ -3306,7 +3306,7 @@
    "level": "middle"
   },
   {
-   "slug": "patrick-henry-middle-07",
+   "slug": "patrick-henry-mi-sd",
    "name": "Patrick Henry Middle School - 07",
    "nces": "466627000604",
    "state": "SD",
@@ -3319,7 +3319,7 @@
    "level": "middle"
   },
   {
-   "slug": "pearl-creek-colony-elem-05",
+   "slug": "pearl-creek-colo-sd",
    "name": "Pearl Creek Colony Elementary - 05",
    "nces": "463615000340",
    "state": "SD",
@@ -3371,7 +3371,7 @@
    "level": "high"
   },
   {
-   "slug": "plankinton-middle-03",
+   "slug": "plankinton-middl-sd",
    "name": "Plankinton Middle School - 03",
    "nces": "465571000927",
    "state": "SD",
@@ -3384,7 +3384,7 @@
    "level": "middle"
   },
   {
-   "slug": "platte-geddes-high-01",
+   "slug": "platte-geddes-hi-sd",
    "name": "Platte - Geddes High School - 01",
    "nces": "468043801248",
    "state": "SD",
@@ -3397,7 +3397,7 @@
    "level": "high"
   },
   {
-   "slug": "platte-geddes-jr-high-03",
+   "slug": "platte-geddes-jr-sd",
    "name": "Platte - Geddes Jr. High - 03",
    "nces": "468043801250",
    "state": "SD",
@@ -3410,7 +3410,7 @@
    "level": "middle"
   },
   {
-   "slug": "project-search-avera-mckennan-07",
+   "slug": "project-search-a-sd",
    "name": "Project Search - Avera McKennan 07",
    "nces": "460002701399",
    "state": "SD",
@@ -3423,7 +3423,7 @@
    "level": "high"
   },
   {
-   "slug": "rapid-city-online-high-92",
+   "slug": "rapid-city-onlin-sd",
    "name": "Rapid City Online High School - 92",
    "nces": "465982001421",
    "state": "SD",
@@ -3514,20 +3514,7 @@
    "level": "middle"
   },
   {
-   "slug": "sanborn-central-high-01",
-   "name": "Sanborn Central High School - 01",
-   "nces": "460393200099",
-   "state": "SD",
-   "city": "Forestburg",
-   "district": "Sanborn Central School District 55-5",
-   "leaid": "4603932",
-   "zip": "57314",
-   "phone": "(605)495-4183",
-   "enrollment": 33,
-   "level": "high"
-  },
-  {
-   "slug": "sanborn-central-middle-02",
+   "slug": "sanborn-c-forest-sd",
    "name": "Sanborn Central Middle School - 02",
    "nces": "460393200102",
    "state": "SD",
@@ -3538,6 +3525,19 @@
    "phone": "(605)495-4183",
    "enrollment": 35,
    "level": "middle"
+  },
+  {
+   "slug": "sanborn-central-sd",
+   "name": "Sanborn Central High School - 01",
+   "nces": "460393200099",
+   "state": "SD",
+   "city": "Forestburg",
+   "district": "Sanborn Central School District 55-5",
+   "leaid": "4603932",
+   "zip": "57314",
+   "phone": "(605)495-4183",
+   "enrollment": 33,
+   "level": "high"
   },
   {
    "slug": "scotland-high-01",
@@ -3618,7 +3618,7 @@
    "level": "middle"
   },
   {
-   "slug": "sioux-valley-high-01",
+   "slug": "sioux-valley-hig-sd",
    "name": "Sioux Valley High School - 01",
    "nces": "466630000612",
    "state": "SD",
@@ -3631,7 +3631,7 @@
    "level": "high"
   },
   {
-   "slug": "sioux-valley-middle-04",
+   "slug": "sioux-valley-mid-sd",
    "name": "Sioux Valley Middle School - 04",
    "nces": "466630000613",
    "state": "SD",
@@ -3683,7 +3683,7 @@
    "level": "middle"
   },
   {
-   "slug": "spearfish-acad-at-canyon-hills-elem-09",
+   "slug": "spearfish-acad-a-sd",
    "name": "Spearfish Academy at Canyon Hills Elementary - 09",
    "nces": "466693001346",
    "state": "SD",
@@ -3694,19 +3694,6 @@
    "phone": "(605)717-1229",
    "enrollment": 2,
    "level": "middle"
-  },
-  {
-   "slug": "spearfish-acad-at-canyon-hills-high-10",
-   "name": "Spearfish Academy at Canyon Hills High School - 10",
-   "nces": "466693001347",
-   "state": "SD",
-   "city": "Spearfish",
-   "district": "Spearfish School District 40-2",
-   "leaid": "4666930",
-   "zip": "57783",
-   "phone": "(605)717-1229",
-   "enrollment": 21,
-   "level": "high"
   },
   {
    "slug": "spearfish-high-01",
@@ -3735,7 +3722,20 @@
    "level": "middle"
   },
   {
-   "slug": "spring-lake-colony-hs",
+   "slug": "spearfish-spearf-sd",
+   "name": "Spearfish Academy at Canyon Hills High School - 10",
+   "nces": "466693001347",
+   "state": "SD",
+   "city": "Spearfish",
+   "district": "Spearfish School District 40-2",
+   "leaid": "4666930",
+   "zip": "57783",
+   "phone": "(605)717-1229",
+   "enrollment": 21,
+   "level": "high"
+  },
+  {
+   "slug": "spring-lake-colo-sd",
    "name": "Spring Lake Colony High School",
    "nces": "468044710808",
    "state": "SD",
@@ -3774,7 +3774,7 @@
    "level": "high"
   },
   {
-   "slug": "stanley-co-middle-02",
+   "slug": "stanley-co-middl-sd",
    "name": "Stanley County Middle School - 02",
    "nces": "462485000841",
    "state": "SD",
@@ -3800,7 +3800,7 @@
    "level": "high"
   },
   {
-   "slug": "structured-teaching-12",
+   "slug": "structured-teach-sd",
    "name": "Structured Teaching - 12",
    "nces": "466627001138",
    "state": "SD",
@@ -3813,7 +3813,7 @@
    "level": "high"
   },
   {
-   "slug": "sturgis-brown-high-01",
+   "slug": "sturgis-brown-hi-sd",
    "name": "Sturgis Brown High School - 01",
    "nces": "466993000633",
    "state": "SD",
@@ -3826,7 +3826,7 @@
    "level": "high"
   },
   {
-   "slug": "sturgis-williams-middle-02",
+   "slug": "sturgis-williams-sd",
    "name": "Sturgis Williams Middle School - 02",
    "nces": "466993000653",
    "state": "SD",
@@ -3839,7 +3839,7 @@
    "level": "middle"
   },
   {
-   "slug": "sully-buttes-high-07",
+   "slug": "sully-buttes-hig-sd",
    "name": "Sully Buttes High School - 07",
    "nces": "460004200656",
    "state": "SD",
@@ -3852,7 +3852,7 @@
    "level": "high"
   },
   {
-   "slug": "sully-buttes-middle-06",
+   "slug": "sully-buttes-mid-sd",
    "name": "Sully Buttes Middle School - 06",
    "nces": "460004200939",
    "state": "SD",
@@ -3878,7 +3878,7 @@
    "level": "high"
   },
   {
-   "slug": "sunset-colony-high-06",
+   "slug": "sunset-colony-hi-sd",
    "name": "Sunset Colony High School - 06",
    "nces": "460004101364",
    "state": "SD",
@@ -3943,7 +3943,7 @@
    "level": "middle"
   },
   {
-   "slug": "teachwell-acad-high-01",
+   "slug": "teachwell-acad-h-sd",
    "name": "Teachwell Academy High School - 01",
    "nces": "460002700983",
    "state": "SD",
@@ -3956,7 +3956,7 @@
    "level": "high"
   },
   {
-   "slug": "teachwell-acad-middle-04",
+   "slug": "teachwell-acad-m-sd",
    "name": "Teachwell Academy Middle School - 04",
    "nces": "460002701361",
    "state": "SD",
@@ -3969,7 +3969,7 @@
    "level": "middle"
   },
   {
-   "slug": "teachwell-connect-92",
+   "slug": "teachwell-connec-sd",
    "name": "Teachwell Connect - 92",
    "nces": "460002701398",
    "state": "SD",
@@ -4021,7 +4021,7 @@
    "level": "high"
   },
   {
-   "slug": "timber-lake-middle-03",
+   "slug": "timber-lake-midd-sd",
    "name": "Timber Lake Middle School - 03",
    "nces": "467188000940",
    "state": "SD",
@@ -4034,20 +4034,7 @@
    "level": "middle"
   },
   {
-   "slug": "todd-co-achievement-high-17",
-   "name": "Todd County Achievement High School - 17",
-   "nces": "467209001376",
-   "state": "SD",
-   "city": "Mission",
-   "district": "Todd County School District 66-1",
-   "leaid": "4672090",
-   "zip": "57555",
-   "phone": "(605)856-3544",
-   "enrollment": 46,
-   "level": "high"
-  },
-  {
-   "slug": "todd-co-achievement-middle-18",
+   "slug": "todd-co-a-missio-sd",
    "name": "Todd County Achievement Middle School - 18",
    "nces": "467209001386",
    "state": "SD",
@@ -4058,6 +4045,19 @@
    "phone": "(605)856-3544",
    "enrollment": 9,
    "level": "middle"
+  },
+  {
+   "slug": "todd-co-achievem-sd",
+   "name": "Todd County Achievement High School - 17",
+   "nces": "467209001376",
+   "state": "SD",
+   "city": "Mission",
+   "district": "Todd County School District 66-1",
+   "leaid": "4672090",
+   "zip": "57555",
+   "phone": "(605)856-3544",
+   "enrollment": 46,
+   "level": "high"
   },
   {
    "slug": "todd-co-high-01",
@@ -4099,7 +4099,7 @@
    "level": "high"
   },
   {
-   "slug": "tri-valley-intermediate-03",
+   "slug": "tri-valley-inter-sd",
    "name": "Tri-Valley Intermediate School - 03",
    "nces": "464494000406",
    "state": "SD",
@@ -4112,7 +4112,7 @@
    "level": "middle"
   },
   {
-   "slug": "tripp-delmont-high-01",
+   "slug": "tripp-delmont-hi-sd",
    "name": "Tripp-Delmont High School - 01",
    "nces": "467245000050",
    "state": "SD",
@@ -4125,7 +4125,7 @@
    "level": "high"
   },
   {
-   "slug": "tripp-delmont-jr-high-02",
+   "slug": "tripp-delmont-jr-sd",
    "name": "Tripp-Delmont Jr. High - 02",
    "nces": "467245000059",
    "state": "SD",
@@ -4138,7 +4138,7 @@
    "level": "middle"
   },
   {
-   "slug": "turtle-creek-elem-06",
+   "slug": "turtle-creek-ele-sd",
    "name": "Turtle Creek Elementary School - 06",
    "nces": "466045001362",
    "state": "SD",
@@ -4151,7 +4151,7 @@
    "level": "middle"
   },
   {
-   "slug": "turtle-creek-high-04",
+   "slug": "turtle-creek-hig-sd",
    "name": "Turtle Creek High School - 04",
    "nces": "466045001102",
    "state": "SD",
@@ -4177,7 +4177,7 @@
    "level": "high"
   },
   {
-   "slug": "vermillion-middle-02",
+   "slug": "vermillion-middl-sd",
    "name": "Vermillion Middle School - 02",
    "nces": "467437000690",
    "state": "SD",
@@ -4190,7 +4190,7 @@
    "level": "middle"
   },
   {
-   "slug": "viborg-hurley-high-01",
+   "slug": "viborg-hurley-hi-sd",
    "name": "Viborg-Hurley High School - 01",
    "nces": "467452000693",
    "state": "SD",
@@ -4203,7 +4203,7 @@
    "level": "high"
   },
   {
-   "slug": "viborg-hurley-middle-03",
+   "slug": "viborg-hurley-mi-sd",
    "name": "Viborg-Hurley Middle School - 03",
    "nces": "467452000961",
    "state": "SD",
@@ -4372,7 +4372,7 @@
    "level": "high"
   },
   {
-   "slug": "watertown-intermediate-13",
+   "slug": "watertown-interm-sd",
    "name": "Watertown Intermediate School - 13",
    "nces": "467662001378",
    "state": "SD",
@@ -4424,7 +4424,7 @@
    "level": "middle"
   },
   {
-   "slug": "waverly-shore-high-01",
+   "slug": "waverly-shore-hi-sd",
    "name": "Waverly-South Shore High School - 01",
    "nces": "467674000722",
    "state": "SD",
@@ -4437,7 +4437,7 @@
    "level": "high"
   },
   {
-   "slug": "waverly-shore-middle-03",
+   "slug": "waverly-shore-mi-sd",
    "name": "Waverly-South Shore Middle School - 03",
    "nces": "467674000946",
    "state": "SD",
@@ -4450,7 +4450,7 @@
    "level": "middle"
   },
   {
-   "slug": "webster-area-high-01",
+   "slug": "webster-area-hig-sd",
    "name": "Webster Area High School - 01",
    "nces": "467699000724",
    "state": "SD",
@@ -4463,7 +4463,7 @@
    "level": "high"
   },
   {
-   "slug": "webster-area-middle-02",
+   "slug": "webster-area-mid-sd",
    "name": "Webster Area Middle School - 02",
    "nces": "467699000947",
    "state": "SD",
@@ -4476,20 +4476,7 @@
    "level": "middle"
   },
   {
-   "slug": "wessington-springs-high-01",
-   "name": "Wessington Springs High School - 01",
-   "nces": "467746000733",
-   "state": "SD",
-   "city": "Wessington Springs",
-   "district": "Wessington Springs School District 36-2",
-   "leaid": "4677460",
-   "zip": "57382",
-   "phone": "(605)539-9391",
-   "enrollment": 94,
-   "level": "high"
-  },
-  {
-   "slug": "wessington-springs-high-cyber-92",
+   "slug": "wessingto-wessin-sd",
    "name": "Wessington Springs High School Cyber School - 92",
    "nces": "467746001374",
    "state": "SD",
@@ -4502,7 +4489,7 @@
    "level": "high"
   },
   {
-   "slug": "wessington-springs-jr-high-04",
+   "slug": "wessington-spri-3ik",
    "name": "Wessington Springs Jr. High - 04",
    "nces": "467746000076",
    "state": "SD",
@@ -4515,7 +4502,7 @@
    "level": "middle"
   },
   {
-   "slug": "wessington-springs-middle-cyber-93",
+   "slug": "wessington-spri-4ik",
    "name": "Wessington Springs Middle School Cyber School - 93",
    "nces": "467746001372",
    "state": "SD",
@@ -4526,6 +4513,19 @@
    "phone": "(605)539-9311",
    "enrollment": 22,
    "level": "middle"
+  },
+  {
+   "slug": "wessington-sprin-sd",
+   "name": "Wessington Springs High School - 01",
+   "nces": "467746000733",
+   "state": "SD",
+   "city": "Wessington Springs",
+   "district": "Wessington Springs School District 36-2",
+   "leaid": "4677460",
+   "zip": "57382",
+   "phone": "(605)539-9391",
+   "enrollment": 94,
+   "level": "high"
   },
   {
    "slug": "west-middle-37",
@@ -4554,7 +4554,7 @@
    "level": "high"
   },
   {
-   "slug": "white-lake-middle-03",
+   "slug": "white-lake-middl-sd",
    "name": "White Lake Middle School - 03",
    "nces": "467851000950",
    "state": "SD",
@@ -4580,7 +4580,7 @@
    "level": "high"
   },
   {
-   "slug": "white-river-middle-04",
+   "slug": "white-river-midd-sd",
    "name": "White River Middle School - 04",
    "nces": "467857000951",
    "state": "SD",
@@ -4606,7 +4606,7 @@
    "level": "middle"
   },
   {
-   "slug": "whole-grade-sharing-with-burke-04",
+   "slug": "whole-grade-shar-sd",
    "name": "Whole Grade Sharing with Burke - 04",
    "nces": "460767001394",
    "state": "SD",
@@ -4632,7 +4632,7 @@
    "level": "high"
   },
   {
-   "slug": "willow-lake-middle-03",
+   "slug": "willow-lake-midd-sd",
    "name": "Willow Lake Middle School - 03",
    "nces": "467935000952",
    "state": "SD",
@@ -4697,20 +4697,7 @@
    "level": "middle"
   },
   {
-   "slug": "wolsey-wessington-high-01",
-   "name": "Wolsey Wessington High School - 01",
-   "nces": "468010000784",
-   "state": "SD",
-   "city": "Wolsey",
-   "district": "Wolsey Wessington School District 02-6",
-   "leaid": "4680100",
-   "zip": "57384",
-   "phone": "(605)883-4221",
-   "enrollment": 96,
-   "level": "high"
-  },
-  {
-   "slug": "wolsey-wessington-middle-03",
+   "slug": "wolsey-we-wolsey-sd",
    "name": "Wolsey Wessington Middle School - 03",
    "nces": "468010000546",
    "state": "SD",
@@ -4721,6 +4708,19 @@
    "phone": "(605)883-4221",
    "enrollment": 75,
    "level": "middle"
+  },
+  {
+   "slug": "wolsey-wessingto-sd",
+   "name": "Wolsey Wessington High School - 01",
+   "nces": "468010000784",
+   "state": "SD",
+   "city": "Wolsey",
+   "district": "Wolsey Wessington School District 02-6",
+   "leaid": "4680100",
+   "zip": "57384",
+   "phone": "(605)883-4221",
+   "enrollment": 96,
+   "level": "high"
   },
   {
    "slug": "woonsocket-high-01",

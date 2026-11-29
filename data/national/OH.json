@@ -17,6 +17,19 @@
    "level": "middle"
   },
   {
+   "slug": "acad-urban-schol-oh",
+   "name": "Academy for Urban Scholars Youngstown",
+   "nces": "390147205727",
+   "state": "OH",
+   "city": "Youngstown",
+   "district": "Academy for Urban Scholars Youngstown",
+   "leaid": "3901472",
+   "zip": "44507",
+   "phone": "(330)744-9070",
+   "enrollment": 374,
+   "level": "high"
+  },
+  {
    "slug": "acad-urban-scholars",
    "name": "The Academy for Urban Scholars",
    "nces": "390143305688",
@@ -27,19 +40,6 @@
    "zip": "43203",
    "phone": "(614)545-9890",
    "enrollment": 386,
-   "level": "high"
-  },
-  {
-   "slug": "acad-urban-scholars-youngstown",
-   "name": "Academy for Urban Scholars Youngstown",
-   "nces": "390147205727",
-   "state": "OH",
-   "city": "Youngstown",
-   "district": "Academy for Urban Scholars Youngstown",
-   "leaid": "3901472",
-   "zip": "44507",
-   "phone": "(330)744-9070",
-   "enrollment": 374,
    "level": "high"
   },
   {
@@ -56,7 +56,7 @@
    "level": "high"
   },
   {
-   "slug": "achievepoint-career-acad-cincinnati",
+   "slug": "achievepoint-car-oh",
    "name": "AchievePoint Career Academy - Cincinnati",
    "nces": "390160205984",
    "state": "OH",
@@ -108,7 +108,7 @@
    "level": "middle"
   },
   {
-   "slug": "aerospace-natural-sci-acad-toledo",
+   "slug": "aerospace-natura-oh",
    "name": "Aerospace & Natural Science Academy of Toledo",
    "nces": "390449010882",
    "state": "OH",
@@ -134,7 +134,7 @@
    "level": "high"
   },
   {
-   "slug": "akron-alternative-acad",
+   "slug": "akron-alternativ-oh",
    "name": "Akron Alternative Academy",
    "nces": "390434805266",
    "state": "OH",
@@ -147,7 +147,7 @@
    "level": "high"
   },
   {
-   "slug": "akron-career-tech-hs",
+   "slug": "akron-career-tec-oh",
    "name": "Akron Career Tech High School",
    "nces": "390163106180",
    "state": "OH",
@@ -160,7 +160,7 @@
    "level": "high"
   },
   {
-   "slug": "akron-early-college-hs",
+   "slug": "akron-early-coll-oh",
    "name": "Akron Early College High School",
    "nces": "390434805431",
    "state": "OH",
@@ -264,20 +264,7 @@
    "level": "middle"
   },
   {
-   "slug": "amanda-clearcreek-hs",
-   "name": "Amanda-Clearcreek High School",
-   "nces": "390468402672",
-   "state": "OH",
-   "city": "Amanda",
-   "district": "Amanda-Clearcreek Local",
-   "leaid": "3904684",
-   "zip": "43102",
-   "phone": "(740)969-7251",
-   "enrollment": 413,
-   "level": "high"
-  },
-  {
-   "slug": "amanda-clearcreek-ms",
+   "slug": "amanda-cl-amanda-oh",
    "name": "Amanda-Clearcreek Middle School",
    "nces": "390468400919",
    "state": "OH",
@@ -288,6 +275,19 @@
    "phone": "(740)969-7252",
    "enrollment": 319,
    "level": "middle"
+  },
+  {
+   "slug": "amanda-clearcree-oh",
+   "name": "Amanda-Clearcreek High School",
+   "nces": "390468402672",
+   "state": "OH",
+   "city": "Amanda",
+   "district": "Amanda-Clearcreek Local",
+   "leaid": "3904684",
+   "zip": "43102",
+   "phone": "(740)969-7251",
+   "enrollment": 413,
+   "level": "high"
   },
   {
    "slug": "amherst-jhs",
@@ -316,7 +316,7 @@
    "level": "high"
   },
   {
-   "slug": "ann-simpson-davis-ms",
+   "slug": "ann-simpson-davi-oh",
    "name": "Ann Simpson Davis Middle School",
    "nces": "390470204349",
    "state": "OH",
@@ -524,7 +524,7 @@
    "level": "high"
   },
   {
-   "slug": "arts-college-prep-acad",
+   "slug": "arts-college-pre-oh",
    "name": "Arts & College Preparatory Academy",
    "nces": "390022304747",
    "state": "OH",
@@ -537,7 +537,7 @@
    "level": "high"
   },
   {
-   "slug": "arts-impact-middle-aims",
+   "slug": "arts-impact-midd-oh",
    "name": "Arts Impact Middle School (Aims)",
    "nces": "390438000632",
    "state": "OH",
@@ -550,7 +550,7 @@
    "level": "middle"
   },
   {
-   "slug": "ashland-co-comm-acad",
+   "slug": "ashland-co-comm-oh",
    "name": "Ashland County Community Academy",
    "nces": "390135005447",
    "state": "OH",
@@ -563,7 +563,7 @@
    "level": "high"
   },
   {
-   "slug": "ashland-holmes-career-ctr",
+   "slug": "ashland-holmes-c-oh",
    "name": "Ashland-W Holmes Career Center",
    "nces": "390620404117",
    "state": "OH",
@@ -602,7 +602,7 @@
    "level": "middle"
   },
   {
-   "slug": "ashtabula-co-tech-career",
+   "slug": "ashtabula-co-tec-oh",
    "name": "Ashtabula County Technical and Career Campus",
    "nces": "390508104053",
    "state": "OH",
@@ -654,7 +654,7 @@
    "level": "high"
   },
   {
-   "slug": "auglaize-co-educational-acad",
+   "slug": "auglaize-co-educ-oh",
    "name": "Auglaize County Educational Academy",
    "nces": "390049005200",
    "state": "OH",
@@ -823,7 +823,7 @@
    "level": "middle"
   },
   {
-   "slug": "barberton-virtual-acad",
+   "slug": "barberton-virtua-oh",
    "name": "Barberton Virtual Academy",
    "nces": "390435306191",
    "state": "OH",
@@ -836,7 +836,7 @@
    "level": "middle"
   },
   {
-   "slug": "bard-early-college-cleveland",
+   "slug": "bard-early-colle-oh",
    "name": "Bard Early College Cleveland",
    "nces": "390437805821",
    "state": "OH",
@@ -1278,20 +1278,7 @@
    "level": "middle"
   },
   {
-   "slug": "berkshire-hs",
-   "name": "Berkshire High School",
-   "nces": "390471602780",
-   "state": "OH",
-   "city": "Burton",
-   "district": "Berkshire Local",
-   "leaid": "3904716",
-   "zip": "44021",
-   "phone": "(440)834-4110",
-   "enrollment": 437,
-   "level": "high"
-  },
-  {
-   "slug": "berkshire-ms-burton-oh",
+   "slug": "berkshire-burton-oh",
    "name": "Berkshire Middle School",
    "nces": "390471602781",
    "state": "OH",
@@ -1304,7 +1291,7 @@
    "level": "middle"
   },
   {
-   "slug": "berkshire-ms-galena-oh",
+   "slug": "berkshire-galena-oh",
    "name": "Berkshire Middle School",
    "nces": "390467605471",
    "state": "OH",
@@ -1315,6 +1302,19 @@
    "phone": "(740)657-5200",
    "enrollment": 883,
    "level": "middle"
+  },
+  {
+   "slug": "berkshire-hs",
+   "name": "Berkshire High School",
+   "nces": "390471602780",
+   "state": "OH",
+   "city": "Burton",
+   "district": "Berkshire Local",
+   "leaid": "3904716",
+   "zip": "44021",
+   "phone": "(440)834-4110",
+   "enrollment": 437,
+   "level": "high"
   },
   {
    "slug": "berne-union-hs",
@@ -1460,7 +1460,7 @@
    "level": "middle"
   },
   {
-   "slug": "black-river-career-prep-hs",
+   "slug": "black-river-care-oh",
    "name": "Black River Career Prep High School",
    "nces": "390017604700",
    "state": "OH",
@@ -1473,7 +1473,7 @@
    "level": "high"
   },
   {
-   "slug": "black-river-education-ctr-ms",
+   "slug": "black-river-educ-oh",
    "name": "Black River Education Center Middle School",
    "nces": "390484603260",
    "state": "OH",
@@ -1577,7 +1577,7 @@
    "level": "high"
   },
   {
-   "slug": "bluesky-virtual-acad",
+   "slug": "bluesky-virtual-oh",
    "name": "BlueSky Virtual Academy",
    "nces": "390505106175",
    "state": "OH",
@@ -1629,7 +1629,7 @@
    "level": "middle"
   },
   {
-   "slug": "boardman-glenwood-jhs",
+   "slug": "boardman-glenwoo-oh",
    "name": "Boardman Glenwood Junior High",
    "nces": "390483003197",
    "state": "OH",
@@ -1733,20 +1733,7 @@
    "level": "high"
   },
   {
-   "slug": "brecksville-broadview-heights-hs",
-   "name": "Brecksville-Broadview Heights High School",
-   "nces": "390436400194",
-   "state": "OH",
-   "city": "Broadview Heights",
-   "district": "Brecksville-Broadview Heights City",
-   "leaid": "3904364",
-   "zip": "44147",
-   "phone": "(440)740-4700",
-   "enrollment": 1181,
-   "level": "high"
-  },
-  {
-   "slug": "brecksville-broadview-heights-ms",
+   "slug": "brecksvil-broadv-oh",
    "name": "Brecksville-Broadview Heights Middle School",
    "nces": "390436400195",
    "state": "OH",
@@ -1757,6 +1744,19 @@
    "phone": "(440)740-4400",
    "enrollment": 790,
    "level": "middle"
+  },
+  {
+   "slug": "brecksville-broa-oh",
+   "name": "Brecksville-Broadview Heights High School",
+   "nces": "390436400194",
+   "state": "OH",
+   "city": "Broadview Heights",
+   "district": "Brecksville-Broadview Heights City",
+   "leaid": "3904364",
+   "zip": "44147",
+   "phone": "(440)740-4700",
+   "enrollment": 1181,
+   "level": "high"
   },
   {
    "slug": "briar-ms",
@@ -1993,7 +1993,7 @@
    "level": "high"
   },
   {
-   "slug": "buchtel-comm-learning-ctr",
+   "slug": "buchtel-comm-lea-oh",
    "name": "Buchtel Community Learning Center",
    "nces": "390434800051",
    "state": "OH",
@@ -2003,6 +2003,19 @@
    "zip": "44320",
    "phone": "(330)873-3300",
    "enrollment": 994,
+   "level": "high"
+  },
+  {
+   "slug": "buckeye-career-c-oh",
+   "name": "Buckeye Career Center Annex-Hiland Satellite",
+   "nces": "390516505883",
+   "state": "OH",
+   "city": "Millersburg",
+   "district": "Buckeye",
+   "leaid": "3905165",
+   "zip": "44654",
+   "phone": "(330)339-2288",
+   "enrollment": 6,
    "level": "high"
   },
   {
@@ -2016,19 +2029,6 @@
    "zip": "44663",
    "phone": "(330)339-2288",
    "enrollment": 876,
-   "level": "high"
-  },
-  {
-   "slug": "buckeye-career-ctr-annex-hiland-satellite",
-   "name": "Buckeye Career Center Annex-Hiland Satellite",
-   "nces": "390516505883",
-   "state": "OH",
-   "city": "Millersburg",
-   "district": "Buckeye",
-   "leaid": "3905165",
-   "zip": "44654",
-   "phone": "(330)339-2288",
-   "enrollment": 6,
    "level": "high"
   },
   {
@@ -2071,7 +2071,7 @@
    "level": "high"
   },
   {
-   "slug": "buckeye-comm-fremont",
+   "slug": "buckeye-comm-fre-oh",
    "name": "Buckeye Community School - Fremont",
    "nces": "391005110869",
    "state": "OH",
@@ -2110,7 +2110,7 @@
    "level": "high"
   },
   {
-   "slug": "buckeye-comm-springfield",
+   "slug": "buckeye-comm-spr-oh",
    "name": "Buckeye Community School - Springfield",
    "nces": "391007310909",
    "state": "OH",
@@ -2123,7 +2123,7 @@
    "level": "high"
   },
   {
-   "slug": "buckeye-hills-career-ctr",
+   "slug": "buckeye-hills-ca-oh",
    "name": "Buckeye Hills Career Center",
    "nces": "390620604118",
    "state": "OH",
@@ -2240,20 +2240,7 @@
    "level": "middle"
   },
   {
-   "slug": "buckeye-valley-local-hs",
-   "name": "Buckeye Valley Local High School",
-   "nces": "390467502645",
-   "state": "OH",
-   "city": "Delaware",
-   "district": "Buckeye Valley Local",
-   "leaid": "3904675",
-   "zip": "43015",
-   "phone": "(740)363-1349",
-   "enrollment": 597,
-   "level": "high"
-  },
-  {
-   "slug": "buckeye-valley-local-ms",
+   "slug": "buckeye-v-delawa-oh",
    "name": "Buckeye Valley Local Middle School",
    "nces": "390467500827",
    "state": "OH",
@@ -2264,6 +2251,19 @@
    "phone": "(740)363-6626",
    "enrollment": 612,
    "level": "middle"
+  },
+  {
+   "slug": "buckeye-valley-l-oh",
+   "name": "Buckeye Valley Local High School",
+   "nces": "390467502645",
+   "state": "OH",
+   "city": "Delaware",
+   "district": "Buckeye Valley Local",
+   "leaid": "3904675",
+   "zip": "43015",
+   "phone": "(740)363-1349",
+   "enrollment": 597,
+   "level": "high"
   },
   {
    "slug": "bucyrus-ms",
@@ -2370,7 +2370,7 @@
    "level": "high"
   },
   {
-   "slug": "butler-tech-bioscience-ctr",
+   "slug": "butler-tech-bios-oh",
    "name": "Butler Tech Bioscience Center",
    "nces": "390508805845",
    "state": "OH",
@@ -2383,7 +2383,7 @@
    "level": "high"
   },
   {
-   "slug": "butler-tech-lesourdsville-location",
+   "slug": "butler-tech-leso-oh",
    "name": "Butler Tech LeSourdsville Location",
    "nces": "390508805983",
    "state": "OH",
@@ -2396,7 +2396,7 @@
    "level": "high"
   },
   {
-   "slug": "butler-tech-natural-sci-ctr",
+   "slug": "butler-tech-natu-oh",
    "name": "Butler Tech Natural Science Center",
    "nces": "390508804943",
    "state": "OH",
@@ -2565,7 +2565,7 @@
    "level": "middle"
   },
   {
-   "slug": "capital-city-career-prep-hs",
+   "slug": "capital-city-car-oh",
    "name": "Capital City Career Prep High School",
    "nces": "390038104918",
    "state": "OH",
@@ -2617,20 +2617,7 @@
    "level": "middle"
   },
   {
-   "slug": "cardington-lincoln-hs",
-   "name": "Cardington-Lincoln High School",
-   "nces": "390487903405",
-   "state": "OH",
-   "city": "Cardington",
-   "district": "Cardington-Lincoln Local",
-   "leaid": "3904879",
-   "zip": "43315",
-   "phone": "(419)864-2691",
-   "enrollment": 245,
-   "level": "high"
-  },
-  {
-   "slug": "cardington-lincoln-ms",
+   "slug": "cardingto-cardin-oh",
    "name": "Cardington-Lincoln Middle School",
    "nces": "390487901051",
    "state": "OH",
@@ -2643,7 +2630,20 @@
    "level": "middle"
   },
   {
-   "slug": "career-prep-virtual-high-inc",
+   "slug": "cardington-linco-oh",
+   "name": "Cardington-Lincoln High School",
+   "nces": "390487903405",
+   "state": "OH",
+   "city": "Cardington",
+   "district": "Cardington-Lincoln Local",
+   "leaid": "3904879",
+   "zip": "43315",
+   "phone": "(419)864-2691",
+   "enrollment": 245,
+   "level": "high"
+  },
+  {
+   "slug": "career-prep-virt-oh",
    "name": "Career Prep Virtual High School. Inc.",
    "nces": "391007210908",
    "state": "OH",
@@ -2656,7 +2656,7 @@
    "level": "high"
   },
   {
-   "slug": "career-technology-educational-centers",
+   "slug": "career-technolog-oh",
    "name": "Career and Technology Educational Centers",
    "nces": "390512004073",
    "state": "OH",
@@ -2695,7 +2695,7 @@
    "level": "high"
   },
   {
-   "slug": "carlisle-intermediate-es",
+   "slug": "carlisle-interme-oh",
    "name": "Carlisle Intermediate Elementary School",
    "nces": "390504103936",
    "state": "OH",
@@ -2747,7 +2747,7 @@
    "level": "middle"
   },
   {
-   "slug": "cascade-career-prep-hs",
+   "slug": "cascade-career-p-oh",
    "name": "Cascade Career Prep High School",
    "nces": "390059305084",
    "state": "OH",
@@ -2916,7 +2916,7 @@
    "level": "high"
   },
   {
-   "slug": "chagrin-falls-intermediate-es",
+   "slug": "chagrin-falls-in-oh",
    "name": "Chagrin Falls Intermediate Elementary School",
    "nces": "390452802656",
    "state": "OH",
@@ -2955,7 +2955,7 @@
    "level": "high"
   },
   {
-   "slug": "challengeu-ohio-comm",
+   "slug": "challengeu-ohio-oh",
    "name": "ChallengeU Ohio Community School",
    "nces": "391004810866",
    "state": "OH",
@@ -2966,6 +2966,19 @@
    "phone": "(833)565-0745",
    "enrollment": 286,
    "level": "high"
+  },
+  {
+   "slug": "champion-columb-oh",
+   "name": "Champion Middle School",
+   "nces": "390438000605",
+   "state": "OH",
+   "city": "Columbus",
+   "district": "Columbus City Schools District",
+   "leaid": "3904380",
+   "zip": "43203",
+   "phone": "(614)365-6082",
+   "enrollment": 338,
+   "level": "middle"
   },
   {
    "slug": "champion-hs-oh",
@@ -2981,20 +2994,7 @@
    "level": "high"
   },
   {
-   "slug": "champion-ms-columbus-oh",
-   "name": "Champion Middle School",
-   "nces": "390438000605",
-   "state": "OH",
-   "city": "Columbus",
-   "district": "Columbus City Schools District",
-   "leaid": "3904380",
-   "zip": "43203",
-   "phone": "(614)365-6082",
-   "enrollment": 338,
-   "level": "middle"
-  },
-  {
-   "slug": "champion-ms-warren-oh",
+   "slug": "champion-warren-oh",
    "name": "Champion Middle School",
    "nces": "390501303845",
    "state": "OH",
@@ -3059,7 +3059,7 @@
    "level": "middle"
   },
   {
-   "slug": "charles-at-ohio-dominican-university",
+   "slug": "charles-at-ohio-oh",
    "name": "Charles School at Ohio Dominican University",
    "nces": "390058605078",
    "state": "OH",
@@ -3137,7 +3137,7 @@
    "level": "high"
   },
   {
-   "slug": "chippewa-virtual-learning-acad",
+   "slug": "chippewa-virtual-oh",
    "name": "Chippewa Virtual Learning Academy",
    "nces": "390505306176",
    "state": "OH",
@@ -3241,7 +3241,7 @@
    "level": "high"
   },
   {
-   "slug": "clay-high-school-oregon-oh",
+   "slug": "clay-hs-oregon-oh",
    "name": "Clay High School",
    "nces": "390446001475",
    "state": "OH",
@@ -3254,7 +3254,7 @@
    "level": "high"
   },
   {
-   "slug": "clay-high-school-portsmouth-oh",
+   "slug": "clay-hs-portsm-oh",
    "name": "Clay High School",
    "nces": "391002603644",
    "state": "OH",
@@ -3345,20 +3345,7 @@
    "level": "high"
   },
   {
-   "slug": "clermont-northeastern-hs",
-   "name": "Clermont Northeastern High School",
-   "nces": "390463202508",
-   "state": "OH",
-   "city": "Batavia",
-   "district": "Clermont Northeastern Local",
-   "leaid": "3904632",
-   "zip": "45103",
-   "phone": "(513)625-1211",
-   "enrollment": 405,
-   "level": "high"
-  },
-  {
-   "slug": "clermont-northeastern-ms",
+   "slug": "clermont-batavi-oh",
    "name": "Clermont Northeastern Middle School",
    "nces": "390463202510",
    "state": "OH",
@@ -3371,7 +3358,20 @@
    "level": "middle"
   },
   {
-   "slug": "cleveland-acad-scholarship-technology-leadership",
+   "slug": "clermont-northea-oh",
+   "name": "Clermont Northeastern High School",
+   "nces": "390463202508",
+   "state": "OH",
+   "city": "Batavia",
+   "district": "Clermont Northeastern Local",
+   "leaid": "3904632",
+   "zip": "45103",
+   "phone": "(513)625-1211",
+   "enrollment": 405,
+   "level": "high"
+  },
+  {
+   "slug": "cleveland-acad-s-oh",
    "name": "Cleveland Academy for Scholarship Technology and Leadership",
    "nces": "390028604731",
    "state": "OH",
@@ -3384,7 +3384,7 @@
    "level": "high"
   },
   {
-   "slug": "cleveland-architecture-design",
+   "slug": "cleveland-archit-oh",
    "name": "Cleveland School of Architecture & Design",
    "nces": "390437805538",
    "state": "OH",
@@ -3410,7 +3410,7 @@
    "level": "high"
   },
   {
-   "slug": "cleveland-early-college-hs",
+   "slug": "cleveland-early-oh",
    "name": "Cleveland Early College High",
    "nces": "390437800485",
    "state": "OH",
@@ -3423,7 +3423,7 @@
    "level": "high"
   },
   {
-   "slug": "cleveland-heights-hs",
+   "slug": "cleveland-height-oh",
    "name": "Cleveland Heights High School",
    "nces": "390437900571",
    "state": "OH",
@@ -3436,7 +3436,7 @@
    "level": "high"
   },
   {
-   "slug": "cleveland-high-digital-arts",
+   "slug": "cleveland-high-d-oh",
    "name": "Cleveland High School for the Digital Arts",
    "nces": "390437805831",
    "state": "OH",
@@ -3449,7 +3449,7 @@
    "level": "high"
   },
   {
-   "slug": "cleveland-sci-medicine",
+   "slug": "cleveland-sci-me-oh",
    "name": "Cleveland School of Science & Medicine",
    "nces": "390437805561",
    "state": "OH",
@@ -3696,7 +3696,7 @@
    "level": "high"
   },
   {
-   "slug": "columbus-africentric-early-college-hs",
+   "slug": "columbus-africen-oh",
    "name": "Columbus Africentric Early College High School",
    "nces": "390438004524",
    "state": "OH",
@@ -3709,20 +3709,7 @@
    "level": "high"
   },
   {
-   "slug": "columbus-africentric-early-college-ms",
-   "name": "Columbus Africentric Early College Middle School",
-   "nces": "390438005985",
-   "state": "OH",
-   "city": "Columbus",
-   "district": "Columbus City Schools District",
-   "leaid": "3904380",
-   "zip": "43209",
-   "phone": "(614)365-6517",
-   "enrollment": 198,
-   "level": "middle"
-  },
-  {
-   "slug": "columbus-alternative-hs",
+   "slug": "columbus-alterna-oh",
    "name": "Columbus Alternative High School",
    "nces": "390438000680",
    "state": "OH",
@@ -3735,20 +3722,7 @@
    "level": "high"
   },
   {
-   "slug": "columbus-city-prep-boys",
-   "name": "Columbus City Preparatory School for Boys",
-   "nces": "390438005572",
-   "state": "OH",
-   "city": "Columbus",
-   "district": "Columbus City Schools District",
-   "leaid": "3904380",
-   "zip": "43213",
-   "phone": "(614)365-6166",
-   "enrollment": 106,
-   "level": "middle"
-  },
-  {
-   "slug": "columbus-city-prep-girls",
+   "slug": "columbus-city-p-h7u",
    "name": "Columbus City Preparatory School for Girls",
    "nces": "390438005610",
    "state": "OH",
@@ -3761,7 +3735,33 @@
    "level": "middle"
   },
   {
-   "slug": "columbus-downtown-hs",
+   "slug": "columbus-city-pr-oh",
+   "name": "Columbus City Preparatory School for Boys",
+   "nces": "390438005572",
+   "state": "OH",
+   "city": "Columbus",
+   "district": "Columbus City Schools District",
+   "leaid": "3904380",
+   "zip": "43213",
+   "phone": "(614)365-6166",
+   "enrollment": 106,
+   "level": "middle"
+  },
+  {
+   "slug": "columbus-columb-oh",
+   "name": "Columbus Africentric Early College Middle School",
+   "nces": "390438005985",
+   "state": "OH",
+   "city": "Columbus",
+   "district": "Columbus City Schools District",
+   "leaid": "3904380",
+   "zip": "43209",
+   "phone": "(614)365-6517",
+   "enrollment": 198,
+   "level": "middle"
+  },
+  {
+   "slug": "columbus-downtow-oh",
    "name": "Columbus Downtown High School",
    "nces": "390438004238",
    "state": "OH",
@@ -3813,7 +3813,7 @@
    "level": "high"
   },
   {
-   "slug": "columbus-online-acad",
+   "slug": "columbus-online-oh",
    "name": "Columbus Online Academy",
    "nces": "390438010826",
    "state": "OH",
@@ -3826,7 +3826,7 @@
    "level": "high"
   },
   {
-   "slug": "columbus-scioto-6-12",
+   "slug": "columbus-scioto-oh",
    "name": "Columbus Scioto 6-12",
    "nces": "390438004430",
    "state": "OH",
@@ -3878,7 +3878,7 @@
    "level": "high"
   },
   {
-   "slug": "constellation-lorain-comm-ms",
+   "slug": "constellation-lo-oh",
    "name": "Constellation Schools: Lorain Community Middle",
    "nces": "390050705217",
    "state": "OH",
@@ -3891,7 +3891,7 @@
    "level": "middle"
   },
   {
-   "slug": "constellation-old-brooklyn-comm-ms",
+   "slug": "constellation-ol-oh",
    "name": "Constellation Schools: Old Brooklyn Community Middle",
    "nces": "390050805218",
    "state": "OH",
@@ -3904,7 +3904,7 @@
    "level": "middle"
   },
   {
-   "slug": "constellation-puritas-comm-ms",
+   "slug": "constellation-pu-oh",
    "name": "Constellation Schools: Puritas Community Middle",
    "nces": "390029104828",
    "state": "OH",
@@ -3917,7 +3917,7 @@
    "level": "middle"
   },
   {
-   "slug": "constellation-stockyard-comm-ms",
+   "slug": "constellation-st-oh",
    "name": "Constellation Schools: Stockyard Community Middle",
    "nces": "390140305599",
    "state": "OH",
@@ -3930,7 +3930,7 @@
    "level": "middle"
   },
   {
-   "slug": "constellation-westpark-comm-ms",
+   "slug": "constellation-we-oh",
    "name": "Constellation Schools: Westpark Community Middle",
    "nces": "390050305213",
    "state": "OH",
@@ -3943,7 +3943,7 @@
    "level": "middle"
   },
   {
-   "slug": "continental-local-hs",
+   "slug": "continental-loca-oh",
    "name": "Continental Local High School",
    "nces": "390493203562",
    "state": "OH",
@@ -3995,7 +3995,7 @@
    "level": "high"
   },
   {
-   "slug": "coshocton-co-career-ctr",
+   "slug": "coshocton-co-car-oh",
    "name": "Coshocton County Career Center",
    "nces": "390652204126",
    "state": "OH",
@@ -4021,7 +4021,7 @@
    "level": "high"
   },
   {
-   "slug": "coshocton-opportunity",
+   "slug": "coshocton-opport-oh",
    "name": "Coshocton Opportunity School",
    "nces": "390033104868",
    "state": "OH",
@@ -4099,7 +4099,7 @@
    "level": "middle"
   },
   {
-   "slug": "creekview-intermediate-es",
+   "slug": "creekview-interm-oh",
    "name": "Creekview Intermediate Elementary School",
    "nces": "390454704574",
    "state": "OH",
@@ -4138,7 +4138,7 @@
    "level": "high"
   },
   {
-   "slug": "crestview-hs-ashland-oh",
+   "slug": "crestview-ashlan-oh",
    "name": "Crestview High School",
    "nces": "390494203583",
    "state": "OH",
@@ -4151,7 +4151,7 @@
    "level": "high"
   },
   {
-   "slug": "crestview-hs-columbiana-oh",
+   "slug": "crestview-columb-oh",
    "name": "Crestview High School",
    "nces": "390464302552",
    "state": "OH",
@@ -4164,7 +4164,7 @@
    "level": "high"
   },
   {
-   "slug": "crestview-hs-convoy-oh",
+   "slug": "crestview-convoy-oh",
    "name": "Crestview High School",
    "nces": "390503503919",
    "state": "OH",
@@ -4177,20 +4177,7 @@
    "level": "high"
   },
   {
-   "slug": "crestview-ms-ashland-oh",
-   "name": "Crestview Middle School",
-   "nces": "390494203586",
-   "state": "OH",
-   "city": "Ashland",
-   "district": "Crestview Local",
-   "leaid": "3904942",
-   "zip": "44805",
-   "phone": "(419)895-1700",
-   "enrollment": 271,
-   "level": "middle"
-  },
-  {
-   "slug": "crestview-ms-columbiana-oh",
+   "slug": "crestview-ms-42i",
    "name": "Crestview Middle School",
    "nces": "390464302554",
    "state": "OH",
@@ -4203,7 +4190,7 @@
    "level": "middle"
   },
   {
-   "slug": "crestview-ms-convoy-oh",
+   "slug": "crestview-ms-det",
    "name": "Crestview Middle School",
    "nces": "390503505701",
    "state": "OH",
@@ -4213,6 +4200,19 @@
    "zip": "45832",
    "phone": "(419)749-9100",
    "enrollment": 195,
+   "level": "middle"
+  },
+  {
+   "slug": "crestview-ms-zuq",
+   "name": "Crestview Middle School",
+   "nces": "390494203586",
+   "state": "OH",
+   "city": "Ashland",
+   "district": "Crestview Local",
+   "leaid": "3904942",
+   "zip": "44805",
+   "phone": "(419)895-1700",
+   "enrollment": 271,
    "level": "middle"
   },
   {
@@ -4320,7 +4320,7 @@
    "level": "middle"
   },
   {
-   "slug": "cuyahoga-valley-career-ctr",
+   "slug": "cuyahoga-valley-oh",
    "name": "Cuyahoga Valley Career Center",
    "nces": "390509204058",
    "state": "OH",
@@ -4346,7 +4346,7 @@
    "level": "high"
   },
   {
-   "slug": "d-russel-lee-career-technology-ctr",
+   "slug": "d-russel-lee-car-oh",
    "name": "D Russel Lee Career-Technology Center",
    "nces": "390508804056",
    "state": "OH",
@@ -4424,7 +4424,7 @@
    "level": "high"
   },
   {
-   "slug": "david-anderson-jr-sr-hs",
+   "slug": "david-anderson-j-oh",
    "name": "David Anderson Jr/Sr High School",
    "nces": "390454502221",
    "state": "OH",
@@ -4437,7 +4437,7 @@
    "level": "high"
   },
   {
-   "slug": "david-ponitz-career-technology-ctr",
+   "slug": "david-ponitz-car-oh",
    "name": "David H. Ponitz Career Technology Center",
    "nces": "390438400823",
    "state": "OH",
@@ -4450,7 +4450,7 @@
    "level": "high"
   },
   {
-   "slug": "davis-aerospace-maritime-hs",
+   "slug": "davis-aerospace-oh",
    "name": "Davis Aerospace & Maritime High School",
    "nces": "390437805950",
    "state": "OH",
@@ -4489,7 +4489,7 @@
    "level": "middle"
   },
   {
-   "slug": "dayton-athletic-voc-acad",
+   "slug": "dayton-athletic-oh",
    "name": "Dayton Athletic Vocational Academy",
    "nces": "390158705880",
    "state": "OH",
@@ -4502,7 +4502,7 @@
    "level": "high"
   },
   {
-   "slug": "dayton-business-technology-hs",
+   "slug": "dayton-business-oh",
    "name": "Dayton Business Technology High School",
    "nces": "390064205309",
    "state": "OH",
@@ -4515,7 +4515,7 @@
    "level": "high"
   },
   {
-   "slug": "dayton-career-tech-hs",
+   "slug": "dayton-career-te-oh",
    "name": "Dayton Career Tech High School",
    "nces": "390163006179",
    "state": "OH",
@@ -4541,7 +4541,7 @@
    "level": "high"
   },
   {
-   "slug": "dayton-early-college-acad-inc",
+   "slug": "dayton-early-col-oh",
    "name": "Dayton Early College Academy Inc",
    "nces": "390130205399",
    "state": "OH",
@@ -4606,7 +4606,7 @@
    "level": "middle"
   },
   {
-   "slug": "delaware-area-career-ctr-s",
+   "slug": "delaware-area-ca-oh",
    "name": "Delaware Area Career Center South Campus",
    "nces": "390509801492",
    "state": "OH",
@@ -4788,7 +4788,7 @@
    "level": "high"
   },
   {
-   "slug": "dunbar-early-college-hs",
+   "slug": "dunbar-early-col-oh",
    "name": "Dunbar Early College High School",
    "nces": "390438400785",
    "state": "OH",
@@ -4918,7 +4918,7 @@
    "level": "high"
   },
   {
-   "slug": "early-college-acad-oh",
+   "slug": "early-college-ac-oh",
    "name": "Early College Academy",
    "nces": "390063805183",
    "state": "OH",
@@ -4983,7 +4983,7 @@
    "level": "middle"
   },
   {
-   "slug": "east-high-school-columbus-oh",
+   "slug": "east-hs-columb-oh",
    "name": "East High School",
    "nces": "390438000624",
    "state": "OH",
@@ -4996,7 +4996,7 @@
    "level": "high"
   },
   {
-   "slug": "east-high-school-youngstown-oh",
+   "slug": "east-hs-youngs-oh",
    "name": "East High School",
    "nces": "390451602082",
    "state": "OH",
@@ -5048,6 +5048,45 @@
    "level": "middle"
   },
   {
+   "slug": "eastern-h-beaver-oh",
+   "name": "Eastern High School",
+   "nces": "390491203499",
+   "state": "OH",
+   "city": "Beaver",
+   "district": "Eastern Local School District",
+   "leaid": "3904912",
+   "zip": "45613",
+   "phone": "(740)226-1544",
+   "enrollment": 163,
+   "level": "high"
+  },
+  {
+   "slug": "eastern-h-reedsv-oh",
+   "name": "Eastern High School",
+   "nces": "390485103279",
+   "state": "OH",
+   "city": "Reedsville",
+   "district": "Eastern Local",
+   "leaid": "3904851",
+   "zip": "45772",
+   "phone": "(740)985-3329",
+   "enrollment": 354,
+   "level": "high"
+  },
+  {
+   "slug": "eastern-h-winche-oh",
+   "name": "Eastern High School",
+   "nces": "390460302411",
+   "state": "OH",
+   "city": "Winchester",
+   "district": "Eastern Local School District",
+   "leaid": "3904603",
+   "zip": "45697",
+   "phone": "(937)695-6277",
+   "enrollment": 259,
+   "level": "high"
+  },
+  {
    "slug": "eastern-heights-ms",
    "name": "Eastern Heights Middle School",
    "nces": "390439400889",
@@ -5061,46 +5100,7 @@
    "level": "middle"
   },
   {
-   "slug": "eastern-hs-beaver-oh",
-   "name": "Eastern High School",
-   "nces": "390491203499",
-   "state": "OH",
-   "city": "Beaver",
-   "district": "Eastern Local School District",
-   "leaid": "3904912",
-   "zip": "45613",
-   "phone": "(740)226-1544",
-   "enrollment": 163,
-   "level": "high"
-  },
-  {
-   "slug": "eastern-hs-reedsville-oh",
-   "name": "Eastern High School",
-   "nces": "390485103279",
-   "state": "OH",
-   "city": "Reedsville",
-   "district": "Eastern Local",
-   "leaid": "3904851",
-   "zip": "45772",
-   "phone": "(740)985-3329",
-   "enrollment": 354,
-   "level": "high"
-  },
-  {
-   "slug": "eastern-hs-winchester-oh",
-   "name": "Eastern High School",
-   "nces": "390460302411",
-   "state": "OH",
-   "city": "Winchester",
-   "district": "Eastern Local School District",
-   "leaid": "3904603",
-   "zip": "45697",
-   "phone": "(937)695-6277",
-   "enrollment": 259,
-   "level": "high"
-  },
-  {
-   "slug": "eastern-ms-beaver-oh",
+   "slug": "eastern-m-beaver-oh",
    "name": "Eastern Middle School",
    "nces": "390491204653",
    "state": "OH",
@@ -5113,7 +5113,7 @@
    "level": "middle"
   },
   {
-   "slug": "eastern-ms-winchester-oh",
+   "slug": "eastern-m-winche-oh",
    "name": "Eastern MS",
    "nces": "390460300797",
    "state": "OH",
@@ -5230,7 +5230,7 @@
    "level": "high"
   },
   {
-   "slug": "edgewood-hs-ashtabula-oh",
+   "slug": "edgewood-ashtab-oh",
    "name": "Edgewood High School",
    "nces": "390458502358",
    "state": "OH",
@@ -5243,20 +5243,7 @@
    "level": "high"
   },
   {
-   "slug": "edgewood-hs-trenton-oh",
-   "name": "Edgewood High School",
-   "nces": "390460902424",
-   "state": "OH",
-   "city": "Trenton",
-   "district": "Edgewood City School District",
-   "leaid": "3904609",
-   "zip": "45067",
-   "phone": "(513)867-6300",
-   "enrollment": 1053,
-   "level": "high"
-  },
-  {
-   "slug": "edgewood-ms-trenton-oh",
+   "slug": "edgewood-ms-6va",
    "name": "Edgewood Middle School",
    "nces": "390460900294",
    "state": "OH",
@@ -5269,7 +5256,20 @@
    "level": "middle"
   },
   {
-   "slug": "edgewood-ms-wooster-oh",
+   "slug": "edgewood-trento-oh",
+   "name": "Edgewood High School",
+   "nces": "390460902424",
+   "state": "OH",
+   "city": "Trenton",
+   "district": "Edgewood City School District",
+   "leaid": "3904609",
+   "zip": "45067",
+   "phone": "(513)867-6300",
+   "enrollment": 1053,
+   "level": "high"
+  },
+  {
+   "slug": "edgewood-wooste-oh",
    "name": "Edgewood Middle School",
    "nces": "391003202025",
    "state": "OH",
@@ -5295,7 +5295,7 @@
    "level": "high"
   },
   {
-   "slug": "edison-hs-richmond-oh",
+   "slug": "edison-hs-richmo-oh",
    "name": "Edison High School",
    "nces": "390477902988",
    "state": "OH",
@@ -5321,7 +5321,7 @@
    "level": "middle"
   },
   {
-   "slug": "edison-middle-formerly-berlin-milan-ms",
+   "slug": "edison-middle-fo-oh",
    "name": "Edison Middle School (formerly Berlin-Milan Middle School)",
    "nces": "390467802652",
    "state": "OH",
@@ -5360,7 +5360,7 @@
    "level": "high"
   },
   {
-   "slug": "edwin-greene-intermediate-ms",
+   "slug": "edwin-greene-int-oh",
    "name": "Edwin H Greene Intermediate Middle School",
    "nces": "390448601738",
    "state": "OH",
@@ -5464,7 +5464,7 @@
    "level": "middle"
   },
   {
-   "slug": "ellet-comm-learning-ctr",
+   "slug": "ellet-comm-learn-oh",
    "name": "Ellet Community Learning Center",
    "nces": "390434800113",
    "state": "OH",
@@ -5633,7 +5633,7 @@
    "level": "high"
   },
   {
-   "slug": "facing-history-high-charles-mooney",
+   "slug": "facing-history-h-oh",
    "name": "Facing History High School@Charles Mooney",
    "nces": "390437805603",
    "state": "OH",
@@ -5672,7 +5672,7 @@
    "level": "middle"
   },
   {
-   "slug": "fairborn-digital-acad",
+   "slug": "fairborn-digital-oh",
    "name": "Fairborn Digital Academy",
    "nces": "390015504767",
    "state": "OH",
@@ -5711,7 +5711,7 @@
    "level": "middle"
   },
   {
-   "slug": "fairfield-career-ctr",
+   "slug": "fairfield-career-oh",
    "name": "Fairfield Career Center",
    "nces": "390510004285",
    "state": "OH",
@@ -5776,7 +5776,7 @@
    "level": "high"
   },
   {
-   "slug": "fairfield-union-rushville-ms",
+   "slug": "fairfield-union-oh",
    "name": "Fairfield Union Rushville Middle School",
    "nces": "390468702683",
    "state": "OH",
@@ -5867,7 +5867,7 @@
    "level": "high"
   },
   {
-   "slug": "fairview-hs-fairview-park-oh",
+   "slug": "fairview-fairvi-oh",
    "name": "Fairview High School",
    "nces": "390439700934",
    "state": "OH",
@@ -5877,19 +5877,6 @@
    "zip": "44126",
    "phone": "(440)356-3500",
    "enrollment": 484,
-   "level": "high"
-  },
-  {
-   "slug": "fairview-hs-sherwood-oh",
-   "name": "Fairview High School",
-   "nces": "390467102628",
-   "state": "OH",
-   "city": "Sherwood",
-   "district": "Central Local",
-   "leaid": "3904671",
-   "zip": "43556",
-   "phone": "(419)658-2378",
-   "enrollment": 254,
    "level": "high"
   },
   {
@@ -5904,6 +5891,19 @@
    "phone": "(419)658-2331",
    "enrollment": 217,
    "level": "middle"
+  },
+  {
+   "slug": "fairview-sherwo-oh",
+   "name": "Fairview High School",
+   "nces": "390467102628",
+   "state": "OH",
+   "city": "Sherwood",
+   "district": "Central Local",
+   "leaid": "3904671",
+   "zip": "43556",
+   "phone": "(419)658-2378",
+   "enrollment": 254,
+   "level": "high"
   },
   {
    "slug": "fallen-timbers-ms",
@@ -5945,20 +5945,7 @@
    "level": "high"
   },
   {
-   "slug": "fayetteville-perry-hs",
-   "name": "Fayetteville-Perry High School",
-   "nces": "390460402415",
-   "state": "OH",
-   "city": "Fayetteville",
-   "district": "Fayetteville-Perry Local",
-   "leaid": "3904604",
-   "zip": "45118",
-   "phone": "(513)875-3520",
-   "enrollment": 204,
-   "level": "high"
-  },
-  {
-   "slug": "fayetteville-perry-ms",
+   "slug": "fayettevi-fayett-oh",
    "name": "Fayetteville-Perry Middle School",
    "nces": "390460404163",
    "state": "OH",
@@ -5969,6 +5956,19 @@
    "phone": "(513)875-2829",
    "enrollment": 163,
    "level": "middle"
+  },
+  {
+   "slug": "fayetteville-per-oh",
+   "name": "Fayetteville-Perry High School",
+   "nces": "390460402415",
+   "state": "OH",
+   "city": "Fayetteville",
+   "district": "Fayetteville-Perry Local",
+   "leaid": "3904604",
+   "zip": "45118",
+   "phone": "(513)875-3520",
+   "enrollment": 204,
+   "level": "high"
   },
   {
    "slug": "federal-hocking-hs",
@@ -5997,20 +5997,7 @@
    "level": "middle"
   },
   {
-   "slug": "felicity-franklin-local-hs",
-   "name": "Felicity-Franklin Local High School",
-   "nces": "390463302514",
-   "state": "OH",
-   "city": "Felicity",
-   "district": "Felicity-Franklin Local",
-   "leaid": "3904633",
-   "zip": "45120",
-   "phone": "(513)362-5330",
-   "enrollment": 184,
-   "level": "high"
-  },
-  {
-   "slug": "felicity-franklin-local-jhs",
+   "slug": "felicity-felici-oh",
    "name": "Felicity-Franklin Local Junior High School",
    "nces": "390463300821",
    "state": "OH",
@@ -6021,6 +6008,19 @@
    "phone": "(513)362-5381",
    "enrollment": 106,
    "level": "middle"
+  },
+  {
+   "slug": "felicity-frankli-oh",
+   "name": "Felicity-Franklin Local High School",
+   "nces": "390463302514",
+   "state": "OH",
+   "city": "Felicity",
+   "district": "Felicity-Franklin Local",
+   "leaid": "3904633",
+   "zip": "45120",
+   "phone": "(513)362-5330",
+   "enrollment": 184,
+   "level": "high"
   },
   {
    "slug": "field-hs",
@@ -6049,7 +6049,7 @@
    "level": "middle"
   },
   {
-   "slug": "findlay-digital-acad",
+   "slug": "findlay-digital-oh",
    "name": "Findlay Digital Academy",
    "nces": "390052805238",
    "state": "OH",
@@ -6088,7 +6088,7 @@
    "level": "middle"
   },
   {
-   "slug": "finneytown-secondary-middle-hs",
+   "slug": "finneytown-secon-oh",
    "name": "Finneytown Secondary Campus - Middle and High School",
    "nces": "390473302840",
    "state": "OH",
@@ -6127,7 +6127,7 @@
    "level": "middle"
   },
   {
-   "slug": "firestone-comm-learning-ctr",
+   "slug": "firestone-comm-l-oh",
    "name": "Firestone Community Learning Center",
    "nces": "390434800016",
    "state": "OH",
@@ -6179,20 +6179,7 @@
    "level": "high"
   },
   {
-   "slug": "focus-learning-acad-southeastern-columbus",
-   "name": "Focus Learning Academy of Southeastern Columbus",
-   "nces": "390017804702",
-   "state": "OH",
-   "city": "Columbus",
-   "district": "Focus Learning Academy of Southeastern Columbus",
-   "leaid": "3900178",
-   "zip": "43232",
-   "phone": "(614)269-0150",
-   "enrollment": 242,
-   "level": "high"
-  },
-  {
-   "slug": "focus-learning-acad-southwestern-columbus",
+   "slug": "focus-lea-columb-oh",
    "name": "Focus Learning Academy of Southwestern Columbus",
    "nces": "390017704701",
    "state": "OH",
@@ -6202,6 +6189,19 @@
    "zip": "43207",
    "phone": "(614)545-2000",
    "enrollment": 477,
+   "level": "high"
+  },
+  {
+   "slug": "focus-learning-a-oh",
+   "name": "Focus Learning Academy of Southeastern Columbus",
+   "nces": "390017804702",
+   "state": "OH",
+   "city": "Columbus",
+   "district": "Focus Learning Academy of Southeastern Columbus",
+   "leaid": "3900178",
+   "zip": "43232",
+   "phone": "(614)269-0150",
+   "enrollment": 242,
    "level": "high"
   },
   {
@@ -6374,7 +6374,7 @@
    "level": "high"
   },
   {
-   "slug": "franklin-opportunity-on-site",
+   "slug": "franklin-opportu-oh",
    "name": "Franklin School of Opportunity - on Site",
    "nces": "390441910918",
    "state": "OH",
@@ -6491,7 +6491,7 @@
    "level": "high"
   },
   {
-   "slug": "frontier-local-virtual",
+   "slug": "frontier-local-v-oh",
    "name": "Frontier Local Virtual School",
    "nces": "390504906173",
    "state": "OH",
@@ -6504,7 +6504,7 @@
    "level": "high"
   },
   {
-   "slug": "ft-hayes-arts-academic-hs",
+   "slug": "ft-hayes-arts-ac-oh",
    "name": "Fort Hayes Arts and Academic HS",
    "nces": "390438004236",
    "state": "OH",
@@ -6556,7 +6556,7 @@
    "level": "middle"
   },
   {
-   "slug": "gahanna-lincoln-high-ols",
+   "slug": "gahanna-lincoln-oh",
    "name": "Gahanna Lincoln High School - OLS",
    "nces": "390469606116",
    "state": "OH",
@@ -6673,7 +6673,7 @@
    "level": "high"
   },
   {
-   "slug": "garfield-comm-learning-ctr",
+   "slug": "garfield-comm-le-oh",
    "name": "Garfield Community Learning Center",
    "nces": "390434800020",
    "state": "OH",
@@ -6684,6 +6684,19 @@
    "phone": "(330)848-4141",
    "enrollment": 912,
    "level": "high"
+  },
+  {
+   "slug": "garfield-hamilt-oh",
+   "name": "Garfield Middle School",
+   "nces": "390441001038",
+   "state": "OH",
+   "city": "Hamilton",
+   "district": "Hamilton City",
+   "leaid": "3904410",
+   "zip": "45011",
+   "phone": "(513)887-5035",
+   "enrollment": 814,
+   "level": "middle"
   },
   {
    "slug": "garfield-heights-hs",
@@ -6712,20 +6725,7 @@
    "level": "middle"
   },
   {
-   "slug": "garfield-ms-hamilton-oh",
-   "name": "Garfield Middle School",
-   "nces": "390441001038",
-   "state": "OH",
-   "city": "Hamilton",
-   "district": "Hamilton City",
-   "leaid": "3904410",
-   "zip": "45011",
-   "phone": "(513)887-5035",
-   "enrollment": 814,
-   "level": "middle"
-  },
-  {
-   "slug": "garfield-ms-lakewood-oh",
+   "slug": "garfield-lakewo-oh",
    "name": "Garfield Middle School",
    "nces": "390441905406",
    "state": "OH",
@@ -6738,7 +6738,7 @@
    "level": "middle"
   },
   {
-   "slug": "garrett-morgan-eng-innovation",
+   "slug": "garrett-morgan-e-oh",
    "name": "Garrett Morgan School of Engineering & Innovation",
    "nces": "390437804151",
    "state": "OH",
@@ -6751,7 +6751,7 @@
    "level": "high"
   },
   {
-   "slug": "garrett-morgan-leadership-innovation",
+   "slug": "garrett-morgan-l-oh",
    "name": "Garrett Morgan School of Leadership and Innovation",
    "nces": "390437806035",
    "state": "OH",
@@ -6764,7 +6764,7 @@
    "level": "high"
   },
   {
-   "slug": "gateway-online-acad-ohio",
+   "slug": "gateway-online-a-oh",
    "name": "Gateway Online Academy of Ohio",
    "nces": "391003910854",
    "state": "OH",
@@ -6777,7 +6777,7 @@
    "level": "high"
   },
   {
-   "slug": "gem-city-career-prep-hs",
+   "slug": "gem-city-career-oh",
    "name": "Gem City Career Prep High School",
    "nces": "390044805007",
    "state": "OH",
@@ -6790,7 +6790,7 @@
    "level": "high"
   },
   {
-   "slug": "general-johnnie-wilson-ms",
+   "slug": "general-johnnie-oh",
    "name": "General Johnnie Wilson Middle School",
    "nces": "390442605107",
    "state": "OH",
@@ -6972,7 +6972,7 @@
    "level": "middle"
   },
   {
-   "slug": "girard-intermediate-ms",
+   "slug": "girard-intermedi-oh",
    "name": "Girard Intermediate Middle School",
    "nces": "390440601009",
    "state": "OH",
@@ -7076,7 +7076,7 @@
    "level": "middle"
   },
   {
-   "slug": "global-impact-stem-acad",
+   "slug": "global-impact-st-oh",
    "name": "Global Impact STEM Academy",
    "nces": "390153505818",
    "state": "OH",
@@ -7180,7 +7180,7 @@
    "level": "middle"
   },
   {
-   "slug": "grandview-heights-hs",
+   "slug": "grandview-height-oh",
    "name": "Grandview Heights High School",
    "nces": "390440701011",
    "state": "OH",
@@ -7232,7 +7232,7 @@
    "level": "middle"
   },
   {
-   "slug": "greater-ohio-virtual",
+   "slug": "greater-ohio-vir-oh",
    "name": "Greater Ohio Virtual School",
    "nces": "390048805198",
    "state": "OH",
@@ -7245,7 +7245,7 @@
    "level": "high"
   },
   {
-   "slug": "green-hs-franklin-furnace-oh",
+   "slug": "green-hs-frankl-oh",
    "name": "Green High School",
    "nces": "390496103648",
    "state": "OH",
@@ -7258,7 +7258,7 @@
    "level": "high"
   },
   {
-   "slug": "green-hs-uniontown-oh",
+   "slug": "green-hs-uniont-oh",
    "name": "Green High School",
    "nces": "390500103797",
    "state": "OH",
@@ -7271,7 +7271,7 @@
    "level": "high"
   },
   {
-   "slug": "green-intermediate-es",
+   "slug": "green-intermedia-oh",
    "name": "Green Intermediate Elementary School",
    "nces": "390500100710",
    "state": "OH",
@@ -7297,7 +7297,7 @@
    "level": "middle"
   },
   {
-   "slug": "green-ms-smithville-oh",
+   "slug": "green-ms-smithv-oh",
    "name": "Green Middle School",
    "nces": "390505503983",
    "state": "OH",
@@ -7323,7 +7323,7 @@
    "level": "middle"
   },
   {
-   "slug": "greene-co-career-ctr-oh",
+   "slug": "greene-co-career-oh",
    "name": "Greene County Career Center",
    "nces": "390510404064",
    "state": "OH",
@@ -7453,33 +7453,7 @@
    "level": "high"
   },
   {
-   "slug": "groveport-madison-hs",
-   "name": "Groveport Madison High School",
-   "nces": "390469702728",
-   "state": "OH",
-   "city": "Groveport",
-   "district": "Groveport Madison Local",
-   "leaid": "3904697",
-   "zip": "43125",
-   "phone": "(614)836-4964",
-   "enrollment": 1863,
-   "level": "high"
-  },
-  {
-   "slug": "groveport-madison-middle-central",
-   "name": "Groveport Madison Middle School Central",
-   "nces": "390469702729",
-   "state": "OH",
-   "city": "Groveport",
-   "district": "Groveport Madison Local",
-   "leaid": "3904697",
-   "zip": "43125",
-   "phone": "(614)836-4957",
-   "enrollment": 489,
-   "level": "middle"
-  },
-  {
-   "slug": "groveport-madison-middle-n",
+   "slug": "groveport-columb-oh",
    "name": "Groveport Madison Middle School North",
    "nces": "390469702731",
    "state": "OH",
@@ -7492,7 +7466,20 @@
    "level": "middle"
   },
   {
-   "slug": "groveport-madison-middle-s",
+   "slug": "groveport-grovep-oh",
+   "name": "Groveport Madison Middle School Central",
+   "nces": "390469702729",
+   "state": "OH",
+   "city": "Groveport",
+   "district": "Groveport Madison Local",
+   "leaid": "3904697",
+   "zip": "43125",
+   "phone": "(614)836-4957",
+   "enrollment": 489,
+   "level": "middle"
+  },
+  {
+   "slug": "groveport-madis-uvb",
    "name": "Groveport Madison Middle School South",
    "nces": "390469702727",
    "state": "OH",
@@ -7503,6 +7490,19 @@
    "phone": "(614)836-4953",
    "enrollment": 465,
    "level": "middle"
+  },
+  {
+   "slug": "groveport-madiso-oh",
+   "name": "Groveport Madison High School",
+   "nces": "390469702728",
+   "state": "OH",
+   "city": "Groveport",
+   "district": "Groveport Madison Local",
+   "leaid": "3904697",
+   "zip": "43125",
+   "phone": "(614)836-4964",
+   "enrollment": 1863,
+   "level": "high"
   },
   {
    "slug": "hadley-watts-ms",
@@ -7557,7 +7557,7 @@
    "level": "middle"
   },
   {
-   "slug": "hamilton-township-hs",
+   "slug": "hamilton-townshi-oh",
    "name": "Hamilton Township High School",
    "nces": "390469502710",
    "state": "OH",
@@ -7609,7 +7609,7 @@
    "level": "high"
   },
   {
-   "slug": "harding-ms-lakewood-oh",
+   "slug": "harding-m-lakewo-oh",
    "name": "Harding Middle School",
    "nces": "390441905364",
    "state": "OH",
@@ -7622,7 +7622,7 @@
    "level": "middle"
   },
   {
-   "slug": "harding-ms-steubenville-oh",
+   "slug": "harding-m-steube-oh",
    "name": "Harding Middle School",
    "nces": "390448201707",
    "state": "OH",
@@ -7648,7 +7648,7 @@
    "level": "middle"
   },
   {
-   "slug": "harmon-ms-pickerington-oh",
+   "slug": "harmon-ms-picker-oh",
    "name": "Harmon Middle School",
    "nces": "390468903553",
    "state": "OH",
@@ -7674,7 +7674,7 @@
    "level": "high"
   },
   {
-   "slug": "harrison-central-jr-sr-hs",
+   "slug": "harrison-central-oh",
    "name": "Harrison Central Jr./Sr. High School",
    "nces": "390452402133",
    "state": "OH",
@@ -7804,7 +7804,7 @@
    "level": "middle"
   },
   {
-   "slug": "henry-defer-intermediate-es",
+   "slug": "henry-defer-inte-oh",
    "name": "Henry Defer Intermediate Elementary School",
    "nces": "390492304656",
    "state": "OH",
@@ -7843,7 +7843,7 @@
    "level": "middle"
   },
   {
-   "slug": "heritage-ms-newark-oh",
+   "slug": "heritage-newark-oh",
    "name": "Heritage Middle School",
    "nces": "390444505383",
    "state": "OH",
@@ -7856,7 +7856,7 @@
    "level": "middle"
   },
   {
-   "slug": "heritage-ms-painesville-oh",
+   "slug": "heritage-paines-oh",
    "name": "Heritage Middle School",
    "nces": "391001501491",
    "state": "OH",
@@ -7869,7 +7869,7 @@
    "level": "middle"
   },
   {
-   "slug": "heritage-ms-westerville-oh",
+   "slug": "heritage-wester-oh",
    "name": "Heritage Middle School",
    "nces": "390450404369",
    "state": "OH",
@@ -7934,7 +7934,7 @@
    "level": "middle"
   },
   {
-   "slug": "highland-hs-marengo-oh",
+   "slug": "highland-mareng-oh",
    "name": "Highland High School",
    "nces": "390488003408",
    "state": "OH",
@@ -7947,7 +7947,7 @@
    "level": "high"
   },
   {
-   "slug": "highland-hs-medina-oh",
+   "slug": "highland-medina-oh",
    "name": "Highland High School",
    "nces": "390484903274",
    "state": "OH",
@@ -7960,7 +7960,7 @@
    "level": "high"
   },
   {
-   "slug": "highland-ms-marengo-oh",
+   "slug": "highland-ms-3rl",
    "name": "Highland Middle School",
    "nces": "390488003409",
    "state": "OH",
@@ -7973,7 +7973,7 @@
    "level": "middle"
   },
   {
-   "slug": "highland-ms-medina-oh",
+   "slug": "highland-ms-nor",
    "name": "Highland Middle School",
    "nces": "390484903275",
    "state": "OH",
@@ -7986,7 +7986,7 @@
    "level": "middle"
   },
   {
-   "slug": "highview-6th-grade-ctr",
+   "slug": "highview-6th-gra-oh",
    "name": "Highview 6th Grade Center",
    "nces": "390444001338",
    "state": "OH",
@@ -8038,7 +8038,7 @@
    "level": "high"
   },
   {
-   "slug": "hilliard-davidson-hs",
+   "slug": "hilliard-davidso-oh",
    "name": "Hilliard Davidson High School",
    "nces": "390470102748",
    "state": "OH",
@@ -8051,7 +8051,7 @@
    "level": "high"
   },
   {
-   "slug": "hilliard-heritage-ms",
+   "slug": "hilliard-heritag-oh",
    "name": "Hilliard Heritage Middle School",
    "nces": "390470102749",
    "state": "OH",
@@ -8077,7 +8077,7 @@
    "level": "middle"
   },
   {
-   "slug": "hilliard-online-acad",
+   "slug": "hilliard-online-oh",
    "name": "Hilliard Online Academy",
    "nces": "390470106118",
    "state": "OH",
@@ -8090,7 +8090,7 @@
    "level": "high"
   },
   {
-   "slug": "hilliard-station-sixth-grade-es",
+   "slug": "hilliard-station-oh",
    "name": "Hilliard Station Sixth Grade Elementary School",
    "nces": "390470104495",
    "state": "OH",
@@ -8103,7 +8103,7 @@
    "level": "middle"
   },
   {
-   "slug": "hilliard-tharp-sixth-grade-es",
+   "slug": "hilliard-tharp-s-oh",
    "name": "Hilliard Tharp Sixth Grade Elementary School",
    "nces": "390470104610",
    "state": "OH",
@@ -8259,7 +8259,7 @@
    "level": "middle"
   },
   {
-   "slug": "hopewell-loudon-local-hs",
+   "slug": "hopewell-loudon-oh",
    "name": "Hopewell-Loudon Local High School",
    "nces": "390497003676",
    "state": "OH",
@@ -8272,20 +8272,7 @@
    "level": "high"
   },
   {
-   "slug": "horizon-sci-acad-cleveland",
-   "name": "Horizon Science Acad Cleveland",
-   "nces": "390004002939",
-   "state": "OH",
-   "city": "Cleveland",
-   "district": "Horizon Science Acad Cleveland",
-   "leaid": "3900040",
-   "zip": "44103",
-   "phone": "(216)432-3660",
-   "enrollment": 308,
-   "level": "high"
-  },
-  {
-   "slug": "horizon-sci-acad-columbus",
+   "slug": "horizon-s-columb-oh",
    "name": "Horizon Science Academy Columbus",
    "nces": "390004202978",
    "state": "OH",
@@ -8298,7 +8285,20 @@
    "level": "high"
   },
   {
-   "slug": "horizon-sci-acad-columbus-ms",
+   "slug": "horizon-s-dayton-oh",
+   "name": "Horizon Science Academy Dayton High School",
+   "nces": "390136605556",
+   "state": "OH",
+   "city": "Dayton",
+   "district": "Horizon Science Academy Dayton High School",
+   "leaid": "3901366",
+   "zip": "45415",
+   "phone": "(937)281-1480",
+   "enrollment": 300,
+   "level": "high"
+  },
+  {
+   "slug": "horizon-sci-aca-4ao",
    "name": "Horizon Science Academy Columbus Middle School",
    "nces": "390132205440",
    "state": "OH",
@@ -8311,16 +8311,16 @@
    "level": "middle"
   },
   {
-   "slug": "horizon-sci-acad-dayton-hs",
-   "name": "Horizon Science Academy Dayton High School",
-   "nces": "390136605556",
+   "slug": "horizon-sci-acad-oh",
+   "name": "Horizon Science Acad Cleveland",
+   "nces": "390004002939",
    "state": "OH",
-   "city": "Dayton",
-   "district": "Horizon Science Academy Dayton High School",
-   "leaid": "3901366",
-   "zip": "45415",
-   "phone": "(937)281-1480",
-   "enrollment": 300,
+   "city": "Cleveland",
+   "district": "Horizon Science Acad Cleveland",
+   "leaid": "3900040",
+   "zip": "44103",
+   "phone": "(216)432-3660",
+   "enrollment": 308,
    "level": "high"
   },
   {
@@ -8493,7 +8493,7 @@
    "level": "middle"
   },
   {
-   "slug": "hyre-comm-learning-ctr",
+   "slug": "hyre-comm-learni-oh",
    "name": "Hyre Community Learning Center",
    "nces": "390434800031",
    "state": "OH",
@@ -8519,7 +8519,7 @@
    "level": "middle"
   },
   {
-   "slug": "independence-hs-columbus-oh",
+   "slug": "independe-columb-oh",
    "name": "Independence High School",
    "nces": "390438000654",
    "state": "OH",
@@ -8532,7 +8532,7 @@
    "level": "high"
   },
   {
-   "slug": "independence-hs-independence-oh",
+   "slug": "independe-indepe-oh",
    "name": "Independence High School",
    "nces": "390465602589",
    "state": "OH",
@@ -8558,6 +8558,19 @@
    "level": "middle"
   },
   {
+   "slug": "indian-cre-mingo-oh",
+   "name": "Indian Creek Middle School Grades 7 & 8",
+   "nces": "390478003000",
+   "state": "OH",
+   "city": "Mingo Junction",
+   "district": "Indian Creek Local",
+   "leaid": "3904780",
+   "zip": "43938",
+   "phone": "(740)282-0834",
+   "enrollment": 249,
+   "level": "middle"
+  },
+  {
    "slug": "indian-creek-hs-oh",
    "name": "Indian Creek High School",
    "nces": "390478003004",
@@ -8571,7 +8584,7 @@
    "level": "high"
   },
   {
-   "slug": "indian-creek-middle-grades-5-6",
+   "slug": "indian-creek-mid-oh",
    "name": "Indian Creek Middle School Grades 5 & 6",
    "nces": "390478005768",
    "state": "OH",
@@ -8581,19 +8594,6 @@
    "zip": "43938",
    "phone": "(740)264-3502",
    "enrollment": 260,
-   "level": "middle"
-  },
-  {
-   "slug": "indian-creek-middle-grades-7-8",
-   "name": "Indian Creek Middle School Grades 7 & 8",
-   "nces": "390478003000",
-   "state": "OH",
-   "city": "Mingo Junction",
-   "district": "Indian Creek Local",
-   "leaid": "3904780",
-   "zip": "43938",
-   "phone": "(740)282-0834",
-   "enrollment": 249,
    "level": "middle"
   },
   {
@@ -8675,7 +8675,7 @@
    "level": "high"
   },
   {
-   "slug": "innes-comm-learning-ctr",
+   "slug": "innes-comm-learn-oh",
    "name": "Innes Community Learning Center",
    "nces": "390434800032",
    "state": "OH",
@@ -8688,7 +8688,7 @@
    "level": "middle"
   },
   {
-   "slug": "instructional-resource-ctr",
+   "slug": "instructional-re-oh",
    "name": "Instructional Resource Center",
    "nces": "390510605846",
    "state": "OH",
@@ -8766,7 +8766,7 @@
    "level": "high"
   },
   {
-   "slug": "jackson-hs-jackson-oh",
+   "slug": "jackson-h-jackso-oh",
    "name": "Jackson High School",
    "nces": "390441501075",
    "state": "OH",
@@ -8779,7 +8779,7 @@
    "level": "high"
   },
   {
-   "slug": "jackson-hs-massillon-oh",
+   "slug": "jackson-h-massil-oh",
    "name": "Jackson High School",
    "nces": "390498503715",
    "state": "OH",
@@ -8790,6 +8790,19 @@
    "phone": "(330)837-3501",
    "enrollment": 1881,
    "level": "high"
+  },
+  {
+   "slug": "jackson-m-jackso-oh",
+   "name": "Jackson Middle School",
+   "nces": "390441501077",
+   "state": "OH",
+   "city": "Jackson",
+   "district": "Jackson City",
+   "leaid": "3904415",
+   "zip": "45640",
+   "phone": "(740)286-7586",
+   "enrollment": 525,
+   "level": "middle"
   },
   {
    "slug": "jackson-mem-ms",
@@ -8831,7 +8844,7 @@
    "level": "middle"
   },
   {
-   "slug": "jackson-ms-grove-city-oh",
+   "slug": "jackson-ms-grove-oh",
    "name": "Jackson Middle School",
    "nces": "390448004552",
    "state": "OH",
@@ -8841,19 +8854,6 @@
    "zip": "43123",
    "phone": "(614)801-3800",
    "enrollment": 665,
-   "level": "middle"
-  },
-  {
-   "slug": "jackson-ms-jackson-oh",
-   "name": "Jackson Middle School",
-   "nces": "390441501077",
-   "state": "OH",
-   "city": "Jackson",
-   "district": "Jackson City",
-   "leaid": "3904415",
-   "zip": "45640",
-   "phone": "(740)286-7586",
-   "enrollment": 525,
    "level": "middle"
   },
   {
@@ -8870,7 +8870,7 @@
    "level": "middle"
   },
   {
-   "slug": "james-gamble-montessori-hs",
+   "slug": "james-gamble-mon-oh",
    "name": "James N. Gamble Montessori High School",
    "nces": "390437505375",
    "state": "OH",
@@ -8922,7 +8922,7 @@
    "level": "middle"
   },
   {
-   "slug": "jefferson-area-sr-hs",
+   "slug": "jefferson-area-s-oh",
    "name": "Jefferson Area Sr High School",
    "nces": "390458702372",
    "state": "OH",
@@ -9000,7 +9000,7 @@
    "level": "middle"
   },
   {
-   "slug": "jefferson-township-local",
+   "slug": "jefferson-townsh-oh",
    "name": "Jefferson Township Local School District",
    "nces": "390486806150",
    "state": "OH",
@@ -9013,7 +9013,7 @@
    "level": "middle"
   },
   {
-   "slug": "jennings-comm-learning-ctr",
+   "slug": "jennings-comm-le-oh",
    "name": "Jennings Community Learning Center",
    "nces": "390434800034",
    "state": "OH",
@@ -9039,7 +9039,7 @@
    "level": "high"
   },
   {
-   "slug": "john-adams-college-career-acad",
+   "slug": "john-adams-colle-oh",
    "name": "John Adams College & Career Academy",
    "nces": "390437805920",
    "state": "OH",
@@ -9091,7 +9091,7 @@
    "level": "high"
   },
   {
-   "slug": "john-marshall-business-civic-leadership",
+   "slug": "john-marshall-bu-oh",
    "name": "John Marshall School of Business and Civic Leadership",
    "nces": "390437805867",
    "state": "OH",
@@ -9117,7 +9117,7 @@
    "level": "high"
   },
   {
-   "slug": "john-marshall-information-technology",
+   "slug": "john-marshall-in-oh",
    "name": "John Marshall School of Information Technology",
    "nces": "390437805865",
    "state": "OH",
@@ -9208,7 +9208,7 @@
    "level": "middle"
   },
   {
-   "slug": "jones-leadership-acad-business",
+   "slug": "jones-leadership-oh",
    "name": "Jones Leadership Academy of Business",
    "nces": "390449001800",
    "state": "OH",
@@ -9338,7 +9338,7 @@
    "level": "high"
   },
   {
-   "slug": "kettering-city-mcesc-remote-learning-ctr",
+   "slug": "kettering-city-m-oh",
    "name": "Kettering City Schools MCESC Remote Learning Center",
    "nces": "390441806213",
    "state": "OH",
@@ -9351,7 +9351,7 @@
    "level": "middle"
   },
   {
-   "slug": "kettering-fairmont-hs",
+   "slug": "kettering-fairmo-oh",
    "name": "Kettering Fairmont High School",
    "nces": "390441801104",
    "state": "OH",
@@ -9624,7 +9624,7 @@
    "level": "middle"
   },
   {
-   "slug": "lakewood-hs-hebron-oh",
+   "slug": "lakewood-hebron-oh",
    "name": "Lakewood High School",
    "nces": "390479903070",
    "state": "OH",
@@ -9637,7 +9637,7 @@
    "level": "high"
   },
   {
-   "slug": "lakewood-hs-lakewood-oh",
+   "slug": "lakewood-lakewo-oh",
    "name": "Lakewood High School",
    "nces": "390441901123",
    "state": "OH",
@@ -9949,7 +9949,7 @@
    "level": "middle"
   },
   {
-   "slug": "liberty-benton-eagle-acad",
+   "slug": "liberty-benton-e-oh",
    "name": "Liberty-Benton Eagle Academy",
    "nces": "390474406129",
    "state": "OH",
@@ -10014,7 +10014,7 @@
    "level": "middle"
   },
   {
-   "slug": "liberty-hs-dayton-oh",
+   "slug": "liberty-h-dayton-oh",
    "name": "Liberty High School",
    "nces": "390159505936",
    "state": "OH",
@@ -10027,7 +10027,7 @@
    "level": "high"
   },
   {
-   "slug": "liberty-hs-youngstown-oh",
+   "slug": "liberty-h-youngs-oh",
    "name": "Liberty High School",
    "nces": "390501903871",
    "state": "OH",
@@ -10157,7 +10157,7 @@
    "level": "middle"
   },
   {
-   "slug": "licking-valley-online-learning",
+   "slug": "licking-valley-o-oh",
    "name": "Licking Valley Online Learning School",
    "nces": "390480106135",
    "state": "OH",
@@ -10209,7 +10209,7 @@
    "level": "middle"
   },
   {
-   "slug": "lincoln-global-studies",
+   "slug": "lincoln-global-s-oh",
    "name": "Lincoln West School of Global Studies",
    "nces": "390437805873",
    "state": "OH",
@@ -10248,7 +10248,7 @@
    "level": "high"
   },
   {
-   "slug": "lincolnview-jr-sr-hs",
+   "slug": "lincolnview-jr-s-oh",
    "name": "Lincolnview Jr/Sr High School",
    "nces": "391002203922",
    "state": "OH",
@@ -10261,7 +10261,7 @@
    "level": "high"
   },
   {
-   "slug": "linden-mckinley-stem-acad",
+   "slug": "linden-mckinley-oh",
    "name": "Linden-McKinley STEM Academy",
    "nces": "390438000672",
    "state": "OH",
@@ -10274,7 +10274,7 @@
    "level": "high"
   },
   {
-   "slug": "litchfield-comm-learning-ctr",
+   "slug": "litchfield-comm-oh",
    "name": "Litchfield Community Learning Center",
    "nces": "390434800042",
    "state": "OH",
@@ -10612,7 +10612,7 @@
    "level": "middle"
   },
   {
-   "slug": "mad-river-local-remote-learning-ctr",
+   "slug": "mad-river-local-oh",
    "name": "Mad River Local Schools Remote Learning Center",
    "nces": "390487006152",
    "state": "OH",
@@ -10664,7 +10664,7 @@
    "level": "middle"
   },
   {
-   "slug": "madison-hs-madison-oh",
+   "slug": "madison-h-madiso-oh",
    "name": "Madison High School",
    "nces": "390478803020",
    "state": "OH",
@@ -10677,7 +10677,7 @@
    "level": "high"
   },
   {
-   "slug": "madison-hs-mansfield-oh",
+   "slug": "madison-h-mansfi-oh",
    "name": "Madison High School",
    "nces": "390494503598",
    "state": "OH",
@@ -10690,7 +10690,7 @@
    "level": "high"
   },
   {
-   "slug": "madison-hs-middletown-oh",
+   "slug": "madison-h-middle-oh",
    "name": "Madison High School",
    "nces": "390461202443",
    "state": "OH",
@@ -10716,7 +10716,7 @@
    "level": "middle"
   },
   {
-   "slug": "madison-ms-madison-oh",
+   "slug": "madison-m-madiso-oh",
    "name": "Madison Middle School",
    "nces": "390478803024",
    "state": "OH",
@@ -10729,7 +10729,7 @@
    "level": "middle"
   },
   {
-   "slug": "madison-ms-mansfield-oh",
+   "slug": "madison-m-mansfi-oh",
    "name": "Madison Middle School",
    "nces": "390494503597",
    "state": "OH",
@@ -10794,7 +10794,7 @@
    "level": "middle"
   },
   {
-   "slug": "mahoning-career-tech",
+   "slug": "mahoning-career-oh",
    "name": "Mahoning Career & Technical",
    "nces": "390512404075",
    "state": "OH",
@@ -10807,7 +10807,7 @@
    "level": "high"
   },
   {
-   "slug": "mahoning-valley-comm",
+   "slug": "mahoning-valley-oh",
    "name": "Mahoning Valley Community School",
    "nces": "390132905451",
    "state": "OH",
@@ -10859,7 +10859,7 @@
    "level": "middle"
   },
   {
-   "slug": "manchester-hs-manchester-oh",
+   "slug": "mancheste-manche-oh",
    "name": "Manchester High School",
    "nces": "390053705248",
    "state": "OH",
@@ -10872,7 +10872,7 @@
    "level": "high"
   },
   {
-   "slug": "manchester-hs-new-franklin-oh",
+   "slug": "mancheste-new-fr-oh",
    "name": "Manchester High School",
    "nces": "390500003793",
    "state": "OH",
@@ -10963,7 +10963,7 @@
    "level": "middle"
   },
   {
-   "slug": "maplewood-career-ctr-building",
+   "slug": "maplewood-career-oh",
    "name": "Maplewood Career Center Building",
    "nces": "390513904083",
    "state": "OH",
@@ -11080,7 +11080,7 @@
    "level": "high"
   },
   {
-   "slug": "maritime-acad-toledo-the",
+   "slug": "maritime-acad-to-oh",
    "name": "Maritime Academy of Toledo the",
    "nces": "390042804987",
    "state": "OH",
@@ -11171,7 +11171,7 @@
    "level": "high"
   },
   {
-   "slug": "marysville-stem-early-college-hs",
+   "slug": "marysville-stem-oh",
    "name": "Marysville STEM Early College High School",
    "nces": "390454705841",
    "state": "OH",
@@ -11379,7 +11379,7 @@
    "level": "high"
   },
   {
-   "slug": "mccomb-local-jr-sr-hs",
+   "slug": "mccomb-local-jr-oh",
    "name": "McComb Local Jr/Sr High School",
    "nces": "390474502896",
    "state": "OH",
@@ -11392,7 +11392,7 @@
    "level": "high"
   },
   {
-   "slug": "mccomb-local-panther-acad",
+   "slug": "mccomb-local-pan-oh",
    "name": "McComb Local School Panther Academy",
    "nces": "390474510828",
    "state": "OH",
@@ -11418,7 +11418,7 @@
    "level": "middle"
   },
   {
-   "slug": "mccormick-ms-huron-oh",
+   "slug": "mccormick-huron-oh",
    "name": "McCormick Middle School",
    "nces": "390441301064",
    "state": "OH",
@@ -11431,7 +11431,7 @@
    "level": "middle"
   },
   {
-   "slug": "mccormick-ms-wellington-oh",
+   "slug": "mccormick-wellin-oh",
    "name": "Mccormick Middle School",
    "nces": "390456502321",
    "state": "OH",
@@ -11470,7 +11470,7 @@
    "level": "middle"
   },
   {
-   "slug": "mckinley-hs-canton-oh",
+   "slug": "mckinley-canton-oh",
    "name": "McKinley High School",
    "nces": "390437100253",
    "state": "OH",
@@ -11483,7 +11483,7 @@
    "level": "high"
   },
   {
-   "slug": "mckinley-hs-niles-oh",
+   "slug": "mckinley-h-niles-oh",
    "name": "McKinley High School",
    "nces": "390444901412",
    "state": "OH",
@@ -11496,7 +11496,7 @@
    "level": "high"
   },
   {
-   "slug": "mckinley-hs-sebring-oh",
+   "slug": "mckinley-sebrin-oh",
    "name": "Mckinley High School",
    "nces": "390483503222",
    "state": "OH",
@@ -11587,7 +11587,7 @@
    "level": "middle"
   },
   {
-   "slug": "medina-co-career-ctr",
+   "slug": "medina-co-career-oh",
    "name": "Medina County Career Center",
    "nces": "390621004119",
    "state": "OH",
@@ -11704,7 +11704,7 @@
    "level": "high"
   },
   {
-   "slug": "metro-early-college-hs",
+   "slug": "metro-early-coll-oh",
    "name": "Metro Early College High School",
    "nces": "390149005710",
    "state": "OH",
@@ -11795,7 +11795,7 @@
    "level": "high"
   },
   {
-   "slug": "miami-valley-ctc-alternative",
+   "slug": "miami-valley-ctc-oh",
    "name": "Miami Valley Ctc Alternative",
    "nces": "390512804668",
    "state": "OH",
@@ -11860,7 +11860,7 @@
    "level": "middle"
   },
   {
-   "slug": "midnimo-cross-cultural-ms",
+   "slug": "midnimo-cross-cu-oh",
    "name": "Midnimo Cross Cultural Middle School",
    "nces": "390043504994",
    "state": "OH",
@@ -11912,7 +11912,7 @@
    "level": "middle"
   },
   {
-   "slug": "midview-virtual-programming",
+   "slug": "midview-virtual-oh",
    "name": "Midview Virtual Programming",
    "nces": "390481706139",
    "state": "OH",
@@ -11925,7 +11925,7 @@
    "level": "high"
   },
   {
-   "slug": "mifflin-alternative-ms",
+   "slug": "mifflin-alternat-oh",
    "name": "Mifflin Alternative Middle School",
    "nces": "390438000684",
    "state": "OH",
@@ -12042,7 +12042,7 @@
    "level": "high"
   },
   {
-   "slug": "miller-visual-performing-arts",
+   "slug": "miller-visual-pe-oh",
    "name": "Miller-South Visual Performing Arts",
    "nces": "390434804409",
    "state": "OH",
@@ -12055,7 +12055,7 @@
    "level": "middle"
   },
   {
-   "slug": "millersport-jr-sr-hs",
+   "slug": "millersport-jr-s-oh",
    "name": "Millersport Jr/Sr High School",
    "nces": "390469002695",
    "state": "OH",
@@ -12068,7 +12068,7 @@
    "level": "high"
   },
   {
-   "slug": "millstream-career-ctr",
+   "slug": "millstream-caree-oh",
    "name": "Millstream Career Center",
    "nces": "391000005842",
    "state": "OH",
@@ -12198,7 +12198,7 @@
    "level": "high"
   },
   {
-   "slug": "mississinawa-valley-jr-sr-hs",
+   "slug": "mississinawa-val-oh",
    "name": "Mississinawa Valley JR/SR High School",
    "nces": "390466702619",
    "state": "OH",
@@ -12549,7 +12549,7 @@
    "level": "middle"
   },
   {
-   "slug": "n-ridgeville-academic-ctr",
+   "slug": "n-ridgeville-aca-oh",
    "name": "North Ridgeville Academic Center",
    "nces": "390445301440",
    "state": "OH",
@@ -12601,7 +12601,7 @@
    "level": "middle"
   },
   {
-   "slug": "n-woods-career-prep-hs",
+   "slug": "n-woods-career-p-oh",
    "name": "North Woods Career Prep High School",
    "nces": "390064305312",
    "state": "OH",
@@ -12640,20 +12640,7 @@
    "level": "high"
   },
   {
-   "slug": "national-inventors-hall-fame-ctr-stem",
-   "name": "National Inventors Hall of Fame School Center for STEM",
-   "nces": "390434805555",
-   "state": "OH",
-   "city": "Akron",
-   "district": "Akron City",
-   "leaid": "3904348",
-   "zip": "44308",
-   "phone": "(330)761-3195",
-   "enrollment": 391,
-   "level": "middle"
-  },
-  {
-   "slug": "national-inventors-hall-fame-stem-hs-at-robinson-clc",
+   "slug": "national-i-akron-oh",
    "name": "National Inventors Hall of Fame STEM HS at Robinson CLC",
    "nces": "390434805731",
    "state": "OH",
@@ -12664,6 +12651,19 @@
    "phone": "(330)761-1661",
    "enrollment": 319,
    "level": "high"
+  },
+  {
+   "slug": "national-invento-oh",
+   "name": "National Inventors Hall of Fame School Center for STEM",
+   "nces": "390434805555",
+   "state": "OH",
+   "city": "Akron",
+   "district": "Akron City",
+   "leaid": "3904348",
+   "zip": "44308",
+   "phone": "(330)761-3195",
+   "enrollment": 391,
+   "level": "middle"
   },
   {
    "slug": "national-trail-hs",
@@ -12718,7 +12718,7 @@
    "level": "high"
   },
   {
-   "slug": "nelsonville-york-jhs",
+   "slug": "nelsonville-york-oh",
    "name": "Nelsonville-York Junior High School",
    "nces": "390444401369",
    "state": "OH",
@@ -13043,7 +13043,7 @@
    "level": "middle"
   },
   {
-   "slug": "nordonia-digital-knights-acad",
+   "slug": "nordonia-digital-oh",
    "name": "Nordonia Digital Knights Academy",
    "nces": "390500406164",
    "state": "OH",
@@ -13134,7 +13134,7 @@
    "level": "high"
   },
   {
-   "slug": "north-hs-eastlake-oh",
+   "slug": "north-hs-eastla-oh",
    "name": "North High School",
    "nces": "390451002005",
    "state": "OH",
@@ -13225,7 +13225,7 @@
    "level": "high"
   },
   {
-   "slug": "northern-career-institute",
+   "slug": "northern-career-oh",
    "name": "Northern Career Institute",
    "nces": "390451002013",
    "state": "OH",
@@ -13290,7 +13290,7 @@
    "level": "high"
   },
   {
-   "slug": "northridge-hs-dayton-oh",
+   "slug": "northridg-dayton-oh",
    "name": "Northridge High School",
    "nces": "390487303380",
    "state": "OH",
@@ -13303,7 +13303,7 @@
    "level": "high"
   },
   {
-   "slug": "northridge-hs-johnstown-oh",
+   "slug": "northridg-johnst-oh",
    "name": "Northridge High School",
    "nces": "390480303093",
    "state": "OH",
@@ -13316,20 +13316,7 @@
    "level": "high"
   },
   {
-   "slug": "northridge-ms-dayton-oh",
-   "name": "Northridge Middle School",
-   "nces": "390487303378",
-   "state": "OH",
-   "city": "Dayton",
-   "district": "Northridge Local",
-   "leaid": "3904873",
-   "zip": "45414",
-   "phone": "(937)275-6833",
-   "enrollment": 355,
-   "level": "middle"
-  },
-  {
-   "slug": "northridge-ms-johnstown-oh",
+   "slug": "northridge-ms-394",
    "name": "Northridge Middle School",
    "nces": "390480304504",
    "state": "OH",
@@ -13342,68 +13329,16 @@
    "level": "middle"
   },
   {
-   "slug": "northwest-hs-canal-fulton-oh",
-   "name": "Northwest High School",
-   "nces": "390499003742",
+   "slug": "northridge-ms-3ma",
+   "name": "Northridge Middle School",
+   "nces": "390487303378",
    "state": "OH",
-   "city": "Canal Fulton",
-   "district": "Northwest Local",
-   "leaid": "3904990",
-   "zip": "44614",
-   "phone": "(330)854-2205",
-   "enrollment": 480,
-   "level": "high"
-  },
-  {
-   "slug": "northwest-hs-cincinnati-oh",
-   "name": "Northwest High School",
-   "nces": "390473602859",
-   "state": "OH",
-   "city": "Cincinnati",
-   "district": "Northwest Local",
-   "leaid": "3904736",
-   "zip": "45231",
-   "phone": "(513)851-7300",
-   "enrollment": 910,
-   "level": "high"
-  },
-  {
-   "slug": "northwest-hs-mc-dermott-oh",
-   "name": "Northwest High School",
-   "nces": "390496303654",
-   "state": "OH",
-   "city": "Mc Dermott",
-   "district": "Northwest Local",
-   "leaid": "3904963",
-   "zip": "45652",
-   "phone": "(740)259-2366",
-   "enrollment": 313,
-   "level": "high"
-  },
-  {
-   "slug": "northwest-ms-canal-fulton-oh",
-   "name": "Northwest Middle School",
-   "nces": "390499003743",
-   "state": "OH",
-   "city": "Canal Fulton",
-   "district": "Northwest Local",
-   "leaid": "3904990",
-   "zip": "44614",
-   "phone": "(330)854-3303",
-   "enrollment": 405,
-   "level": "middle"
-  },
-  {
-   "slug": "northwest-ms-mc-dermott-oh",
-   "name": "Northwest Middle School",
-   "nces": "390496300490",
-   "state": "OH",
-   "city": "Mc Dermott",
-   "district": "Northwest Local",
-   "leaid": "3904963",
-   "zip": "45652",
-   "phone": "(740)259-2528",
-   "enrollment": 247,
+   "city": "Dayton",
+   "district": "Northridge Local",
+   "leaid": "3904873",
+   "zip": "45414",
+   "phone": "(937)275-6833",
+   "enrollment": 355,
    "level": "middle"
   },
   {
@@ -13485,7 +13420,7 @@
    "level": "high"
   },
   {
-   "slug": "norton-ms-columbus-oh",
+   "slug": "norton-ms-columb-oh",
    "name": "Norton Middle School",
    "nces": "390448001668",
    "state": "OH",
@@ -13586,6 +13521,71 @@
    "zip": "45212",
    "phone": "(513)924-2700",
    "enrollment": 371,
+   "level": "middle"
+  },
+  {
+   "slug": "nw-hs-canal-oh",
+   "name": "Northwest High School",
+   "nces": "390499003742",
+   "state": "OH",
+   "city": "Canal Fulton",
+   "district": "Northwest Local",
+   "leaid": "3904990",
+   "zip": "44614",
+   "phone": "(330)854-2205",
+   "enrollment": 480,
+   "level": "high"
+  },
+  {
+   "slug": "nw-hs-cincin-oh",
+   "name": "Northwest High School",
+   "nces": "390473602859",
+   "state": "OH",
+   "city": "Cincinnati",
+   "district": "Northwest Local",
+   "leaid": "3904736",
+   "zip": "45231",
+   "phone": "(513)851-7300",
+   "enrollment": 910,
+   "level": "high"
+  },
+  {
+   "slug": "nw-hs-mc-der-oh",
+   "name": "Northwest High School",
+   "nces": "390496303654",
+   "state": "OH",
+   "city": "Mc Dermott",
+   "district": "Northwest Local",
+   "leaid": "3904963",
+   "zip": "45652",
+   "phone": "(740)259-2366",
+   "enrollment": 313,
+   "level": "high"
+  },
+  {
+   "slug": "nw-ms-canal-oh",
+   "name": "Northwest Middle School",
+   "nces": "390499003743",
+   "state": "OH",
+   "city": "Canal Fulton",
+   "district": "Northwest Local",
+   "leaid": "3904990",
+   "zip": "44614",
+   "phone": "(330)854-3303",
+   "enrollment": 405,
+   "level": "middle"
+  },
+  {
+   "slug": "nw-ms-mc-der-oh",
+   "name": "Northwest Middle School",
+   "nces": "390496300490",
+   "state": "OH",
+   "city": "Mc Dermott",
+   "district": "Northwest Local",
+   "leaid": "3904963",
+   "zip": "45652",
+   "phone": "(740)259-2528",
+   "enrollment": 247,
    "level": "middle"
   },
   {
@@ -13719,7 +13719,7 @@
    "level": "high"
   },
   {
-   "slug": "ohio-construction-acad",
+   "slug": "ohio-constructio-oh",
    "name": "Ohio Construction Academy",
    "nces": "390153005808",
    "state": "OH",
@@ -13732,7 +13732,7 @@
    "level": "high"
   },
   {
-   "slug": "ohio-digital-learning",
+   "slug": "ohio-digital-lea-oh",
    "name": "Ohio Digital Learning School",
    "nces": "390161506004",
    "state": "OH",
@@ -13758,7 +13758,7 @@
    "level": "high"
   },
   {
-   "slug": "ohio-valley-career-tech-ctr",
+   "slug": "ohio-valley-care-oh",
    "name": "Ohio Valley Career & Technical Center",
    "nces": "390619004234",
    "state": "OH",
@@ -13836,7 +13836,7 @@
    "level": "high"
   },
   {
-   "slug": "olentangy-liberty-hs",
+   "slug": "olentangy-libert-oh",
    "name": "Olentangy Liberty High School",
    "nces": "390467604599",
    "state": "OH",
@@ -13847,19 +13847,6 @@
    "phone": "(740)657-4200",
    "enrollment": 1847,
    "level": "high"
-  },
-  {
-   "slug": "olentangy-liberty-ms",
-   "name": "Olentangy Liberty Middle School",
-   "nces": "390467604598",
-   "state": "OH",
-   "city": "Powell",
-   "district": "Olentangy Local",
-   "leaid": "3904676",
-   "zip": "43065",
-   "phone": "(740)657-4400",
-   "enrollment": 1005,
-   "level": "middle"
   },
   {
    "slug": "olentangy-orange-ms",
@@ -13875,7 +13862,20 @@
    "level": "middle"
   },
   {
-   "slug": "olentangy-shanahan-ms",
+   "slug": "olentangy-powell-oh",
+   "name": "Olentangy Liberty Middle School",
+   "nces": "390467604598",
+   "state": "OH",
+   "city": "Powell",
+   "district": "Olentangy Local",
+   "leaid": "3904676",
+   "zip": "43065",
+   "phone": "(740)657-4400",
+   "enrollment": 1005,
+   "level": "middle"
+  },
+  {
+   "slug": "olentangy-shanah-oh",
    "name": "Olentangy Shanahan Middle School",
    "nces": "390467602650",
    "state": "OH",
@@ -13953,7 +13953,7 @@
    "level": "high"
   },
   {
-   "slug": "orange-hs-pepper-pike-oh",
+   "slug": "orange-hs-pepper-oh",
    "name": "Orange High School",
    "nces": "391001602600",
    "state": "OH",
@@ -14161,7 +14161,7 @@
    "level": "middle"
   },
   {
-   "slug": "parma-virtual-learning-acad",
+   "slug": "parma-virtual-le-oh",
    "name": "Parma Virtual Learning Academy",
    "nces": "390446310832",
    "state": "OH",
@@ -14278,7 +14278,7 @@
    "level": "high"
   },
   {
-   "slug": "perry-hs-massillon-oh",
+   "slug": "perry-hs-massil-oh",
    "name": "Perry High School",
    "nces": "390499203750",
    "state": "OH",
@@ -14317,7 +14317,7 @@
    "level": "middle"
   },
   {
-   "slug": "perry-ms-worthington-oh",
+   "slug": "perry-ms-worthi-oh",
    "name": "Perry Middle School",
    "nces": "390451306085",
    "state": "OH",
@@ -14434,7 +14434,7 @@
    "level": "high"
   },
   {
-   "slug": "pickerington-high-central",
+   "slug": "pickerington-hig-oh",
    "name": "Pickerington High School Central",
    "nces": "390468902690",
    "state": "OH",
@@ -14460,7 +14460,7 @@
    "level": "high"
   },
   {
-   "slug": "pickerington-lakeview-jhs",
+   "slug": "pickerington-lak-oh",
    "name": "Pickerington Lakeview Junior High",
    "nces": "390468904604",
    "state": "OH",
@@ -14473,7 +14473,7 @@
    "level": "middle"
   },
   {
-   "slug": "pickerington-ridgeview-jhs",
+   "slug": "pickerington-rid-oh",
    "name": "Pickerington Ridgeview Junior High School",
    "nces": "390468900171",
    "state": "OH",
@@ -14525,7 +14525,7 @@
    "level": "high"
   },
   {
-   "slug": "pioneer-career-technology",
+   "slug": "pioneer-career-t-oh",
    "name": "Pioneer Career & Technology",
    "nces": "390514104084",
    "state": "OH",
@@ -14707,7 +14707,7 @@
    "level": "middle"
   },
   {
-   "slug": "portage-lakes-career-ctr",
+   "slug": "portage-lakes-ca-oh",
    "name": "Portage Lakes Career Center",
    "nces": "390634904123",
    "state": "OH",
@@ -14720,7 +14720,7 @@
    "level": "high"
   },
   {
-   "slug": "portsmouth-jr-high-portsmouth-hs",
+   "slug": "portsmouth-jr-hi-oh",
    "name": "Portsmouth Junior High School/Portsmouth High School",
    "nces": "391002701544",
    "state": "OH",
@@ -14759,7 +14759,7 @@
    "level": "middle"
   },
   {
-   "slug": "preble-shawnee-high-hs",
+   "slug": "preble-shawnee-h-oh",
    "name": "Preble Shawnee High School High School",
    "nces": "390492803550",
    "state": "OH",
@@ -14785,7 +14785,7 @@
    "level": "middle"
   },
   {
-   "slug": "princeton-comm-ms-oh",
+   "slug": "princeton-comm-m-oh",
    "name": "Princeton Community Middle School",
    "nces": "390446701553",
    "state": "OH",
@@ -14811,7 +14811,7 @@
    "level": "high"
   },
   {
-   "slug": "princeton-innovation-ctr",
+   "slug": "princeton-innova-oh",
    "name": "Princeton Innovation Center",
    "nces": "390446705967",
    "state": "OH",
@@ -14850,20 +14850,7 @@
    "level": "high"
   },
   {
-   "slug": "pymatuning-valley-hs",
-   "name": "Pymatuning Valley High School",
-   "nces": "390458802374",
-   "state": "OH",
-   "city": "Andover",
-   "district": "Pymatuning Valley Local School District",
-   "leaid": "3904588",
-   "zip": "44003",
-   "phone": "(440)293-6263",
-   "enrollment": 357,
-   "level": "high"
-  },
-  {
-   "slug": "pymatuning-valley-ms",
+   "slug": "pymatunin-andove-oh",
    "name": "Pymatuning Valley Middle School",
    "nces": "390458802375",
    "state": "OH",
@@ -14874,6 +14861,19 @@
    "phone": "(440)293-6981",
    "enrollment": 287,
    "level": "middle"
+  },
+  {
+   "slug": "pymatuning-valle-oh",
+   "name": "Pymatuning Valley High School",
+   "nces": "390458802374",
+   "state": "OH",
+   "city": "Andover",
+   "district": "Pymatuning Valley Local School District",
+   "leaid": "3904588",
+   "zip": "44003",
+   "phone": "(440)293-6263",
+   "enrollment": 357,
+   "level": "high"
   },
   {
    "slug": "r-chamberlin-ms",
@@ -14889,7 +14889,7 @@
    "level": "middle"
   },
   {
-   "slug": "r-drage-career-tech-ctr",
+   "slug": "r-drage-career-t-oh",
    "name": "R G Drage Career Technical Ctr",
    "nces": "390620204116",
    "state": "OH",
@@ -14915,7 +14915,7 @@
    "level": "high"
   },
   {
-   "slug": "ram-nation-virtual-acad",
+   "slug": "ram-nation-virtu-oh",
    "name": "RAM Nation Virtual Academy",
    "nces": "390486906151",
    "state": "OH",
@@ -14941,7 +14941,7 @@
    "level": "high"
   },
   {
-   "slug": "ranger-high-tech-acad",
+   "slug": "ranger-high-tech-oh",
    "name": "Ranger High Tech Academy",
    "nces": "390445305909",
    "state": "OH",
@@ -14993,7 +14993,7 @@
    "level": "high"
   },
   {
-   "slug": "rayen-early-college-ms",
+   "slug": "rayen-early-coll-oh",
    "name": "Rayen Early College Middle School",
    "nces": "390451605519",
    "state": "OH",
@@ -15084,7 +15084,7 @@
    "level": "high"
   },
   {
-   "slug": "rhodes-college-career-acad",
+   "slug": "rhodes-college-c-oh",
    "name": "Rhodes College and Career Academy",
    "nces": "390437805947",
    "state": "OH",
@@ -15097,7 +15097,7 @@
    "level": "high"
   },
   {
-   "slug": "rhodes-environmental-studies",
+   "slug": "rhodes-environme-oh",
    "name": "Rhodes School of Environmental Studies",
    "nces": "390437805951",
    "state": "OH",
@@ -15123,7 +15123,7 @@
    "level": "high"
   },
   {
-   "slug": "richmond-heights-ms-oh",
+   "slug": "richmond-heights-oh",
    "name": "Richmond Heights Middle School",
    "nces": "390465905921",
    "state": "OH",
@@ -15201,20 +15201,7 @@
    "level": "middle"
   },
   {
-   "slug": "ripley-union-lewis-huntington-jhs",
-   "name": "Ripley Union Lewis Huntington Junior High School",
-   "nces": "390460705295",
-   "state": "OH",
-   "city": "Ripley",
-   "district": "Ripley-Union-Lewis-Huntington Local",
-   "leaid": "3904607",
-   "zip": "45167",
-   "phone": "(937)392-4384",
-   "enrollment": 102,
-   "level": "middle"
-  },
-  {
-   "slug": "ripley-union-lewis-huntington-shs",
+   "slug": "ripley-un-ripley-oh",
    "name": "Ripley-Union-Lewis-Huntington Senior High School",
    "nces": "390460702421",
    "state": "OH",
@@ -15225,6 +15212,19 @@
    "phone": "(937)392-4384",
    "enrollment": 192,
    "level": "high"
+  },
+  {
+   "slug": "ripley-union-lew-oh",
+   "name": "Ripley Union Lewis Huntington Junior High School",
+   "nces": "390460705295",
+   "state": "OH",
+   "city": "Ripley",
+   "district": "Ripley-Union-Lewis-Huntington Local",
+   "leaid": "3904607",
+   "zip": "45167",
+   "phone": "(937)392-4384",
+   "enrollment": 102,
+   "level": "middle"
   },
   {
    "slug": "rittman-academy",
@@ -15292,7 +15292,7 @@
    "level": "high"
   },
   {
-   "slug": "river-valley-hs-bidwell-oh",
+   "slug": "river-val-bidwel-oh",
    "name": "River Valley High School",
    "nces": "390656804135",
    "state": "OH",
@@ -15305,7 +15305,7 @@
    "level": "high"
   },
   {
-   "slug": "river-valley-hs-caledonia-oh",
+   "slug": "river-val-caledo-oh",
    "name": "River Valley High School",
    "nces": "390484403255",
    "state": "OH",
@@ -15318,7 +15318,7 @@
    "level": "high"
   },
   {
-   "slug": "river-valley-ms-bidwell-oh",
+   "slug": "river-valley-ms-38h",
    "name": "River Valley Middle School",
    "nces": "390656804129",
    "state": "OH",
@@ -15331,7 +15331,7 @@
    "level": "middle"
   },
   {
-   "slug": "river-valley-ms-caledonia-oh",
+   "slug": "river-valley-ms-xvc",
    "name": "River Valley Middle School",
    "nces": "390484403256",
    "state": "OH",
@@ -15409,7 +15409,7 @@
    "level": "high"
   },
   {
-   "slug": "robert-taft-information-technology-hs",
+   "slug": "robert-taft-info-oh",
    "name": "Robert A. Taft Information Technology High School",
    "nces": "390437500382",
    "state": "OH",
@@ -15526,7 +15526,7 @@
    "level": "middle"
   },
   {
-   "slug": "rootstown-mabel-schnee-bldg-ms",
+   "slug": "rootstown-mabel-oh",
    "name": "Rootstown/Mabel Schnee Bldg Middle School",
    "nces": "390492103533",
    "state": "OH",
@@ -15539,7 +15539,7 @@
    "level": "middle"
   },
   {
-   "slug": "rootstown-ward-davis-bldg-hs",
+   "slug": "rootstown-ward-d-oh",
    "name": "Rootstown/Ward Davis Bldg High School",
    "nces": "390492103532",
    "state": "OH",
@@ -15682,7 +15682,7 @@
    "level": "high"
   },
   {
-   "slug": "s-western-career-acad",
+   "slug": "s-western-career-oh",
    "name": "South-Western Career Academy",
    "nces": "390448004554",
    "state": "OH",
@@ -15851,7 +15851,7 @@
    "level": "middle"
   },
   {
-   "slug": "scioto-co-career-tech-ctr",
+   "slug": "scioto-co-career-oh",
    "name": "Scioto County Career Technical Center",
    "nces": "390514904088",
    "state": "OH",
@@ -15890,7 +15890,7 @@
    "level": "middle"
   },
   {
-   "slug": "sentinel-career-technology-ctr",
+   "slug": "sentinel-career-oh",
    "name": "Sentinel Career & Technology Center",
    "nces": "390514504278",
    "state": "OH",
@@ -16085,7 +16085,7 @@
    "level": "middle"
   },
   {
-   "slug": "shiloh-ms-plymouth-oh",
+   "slug": "shiloh-ms-plymou-oh",
    "name": "Shiloh Middle School",
    "nces": "390494603606",
    "state": "OH",
@@ -16163,7 +16163,7 @@
    "level": "middle"
   },
   {
-   "slug": "skyway-career-prep-hs",
+   "slug": "skyway-career-pr-oh",
    "name": "Skyway Career Prep High School",
    "nces": "390023104787",
    "state": "OH",
@@ -16254,7 +16254,7 @@
    "level": "middle"
   },
   {
-   "slug": "south-hs-columbus-oh",
+   "slug": "south-hs-columb-oh",
    "name": "South High School",
    "nces": "390438000714",
    "state": "OH",
@@ -16267,7 +16267,7 @@
    "level": "high"
   },
   {
-   "slug": "south-hs-willoughby-oh",
+   "slug": "south-hs-willou-oh",
    "name": "South High School",
    "nces": "390451002009",
    "state": "OH",
@@ -16436,7 +16436,7 @@
    "level": "high"
   },
   {
-   "slug": "southern-cleveland-drop-back-indba-innovative-career-acad",
+   "slug": "southern-clevela-oh",
    "name": "Southern Cleveland Drop Back Indba Innovative Career Academy",
    "nces": "390141405602",
    "state": "OH",
@@ -16449,7 +16449,7 @@
    "level": "high"
   },
   {
-   "slug": "southern-hills-career-tech-ctr",
+   "slug": "southern-hills-c-oh",
    "name": "Southern Hills Career Technical Center",
    "nces": "390507904052",
    "state": "OH",
@@ -16475,7 +16475,7 @@
    "level": "high"
   },
   {
-   "slug": "southern-local-jr-sr-hs",
+   "slug": "southern-local-j-oh",
    "name": "Southern Local Jr/Sr High School",
    "nces": "390464402559",
    "state": "OH",
@@ -16488,7 +16488,7 @@
    "level": "high"
   },
   {
-   "slug": "southern-ohio-career-acad",
+   "slug": "southern-ohio-ca-oh",
    "name": "Southern Ohio Career Academy",
    "nces": "391005510873",
    "state": "OH",
@@ -16566,7 +16566,7 @@
    "level": "middle"
   },
   {
-   "slug": "spinning-hills-middle-5-6",
+   "slug": "spinning-hills-m-oh",
    "name": "Spinning Hills Middle School (5-6)",
    "nces": "390487003359",
    "state": "OH",
@@ -16618,46 +16618,7 @@
    "level": "middle"
   },
   {
-   "slug": "springfield-city-online",
-   "name": "Springfield City Online",
-   "nces": "390448106070",
-   "state": "OH",
-   "city": "Springfield",
-   "district": "Springfield City School District",
-   "leaid": "3904481",
-   "zip": "45505",
-   "phone": "(937)505-4120",
-   "enrollment": 13,
-   "level": "high"
-  },
-  {
-   "slug": "springfield-clark-co",
-   "name": "Springfield-Clark County",
-   "nces": "390515304089",
-   "state": "OH",
-   "city": "Springfield",
-   "district": "Springfield-Clark County",
-   "leaid": "3905153",
-   "zip": "45505",
-   "phone": "(937)325-7368",
-   "enrollment": 657,
-   "level": "high"
-  },
-  {
-   "slug": "springfield-digital-acad-sda",
-   "name": "Springfield Digital Academy (SDA)",
-   "nces": "390482210850",
-   "state": "OH",
-   "city": "Holland",
-   "district": "Springfield Local",
-   "leaid": "3904822",
-   "zip": "43528",
-   "phone": "(419)867-5604",
-   "enrollment": 27,
-   "level": "high"
-  },
-  {
-   "slug": "springfield-hs-holland-oh",
+   "slug": "springfie-hollan-oh",
    "name": "Springfield High School",
    "nces": "390482203154",
    "state": "OH",
@@ -16670,7 +16631,7 @@
    "level": "high"
   },
   {
-   "slug": "springfield-hs-new-middletown-oh",
+   "slug": "springfie-new-mi-oh",
    "name": "Springfield High School",
    "nces": "390483703229",
    "state": "OH",
@@ -16683,7 +16644,7 @@
    "level": "high"
   },
   {
-   "slug": "springfield-hs-springfield-oh",
+   "slug": "springfie-spring-oh",
    "name": "Springfield High School",
    "nces": "390448101701",
    "state": "OH",
@@ -16696,7 +16657,46 @@
    "level": "high"
   },
   {
-   "slug": "springfield-innovation",
+   "slug": "springfield-city-oh",
+   "name": "Springfield City Online",
+   "nces": "390448106070",
+   "state": "OH",
+   "city": "Springfield",
+   "district": "Springfield City School District",
+   "leaid": "3904481",
+   "zip": "45505",
+   "phone": "(937)505-4120",
+   "enrollment": 13,
+   "level": "high"
+  },
+  {
+   "slug": "springfield-clar-oh",
+   "name": "Springfield-Clark County",
+   "nces": "390515304089",
+   "state": "OH",
+   "city": "Springfield",
+   "district": "Springfield-Clark County",
+   "leaid": "3905153",
+   "zip": "45505",
+   "phone": "(937)325-7368",
+   "enrollment": 657,
+   "level": "high"
+  },
+  {
+   "slug": "springfield-digi-oh",
+   "name": "Springfield Digital Academy (SDA)",
+   "nces": "390482210850",
+   "state": "OH",
+   "city": "Holland",
+   "district": "Springfield Local",
+   "leaid": "3904822",
+   "zip": "43528",
+   "phone": "(419)867-5604",
+   "enrollment": 27,
+   "level": "high"
+  },
+  {
+   "slug": "springfield-inno-oh",
    "name": "Springfield School of Innovation",
    "nces": "390448100117",
    "state": "OH",
@@ -16709,7 +16709,7 @@
    "level": "high"
   },
   {
-   "slug": "springfield-intermediate-ms",
+   "slug": "springfield-inte-oh",
    "name": "Springfield Intermediate Middle School",
    "nces": "390483703230",
    "state": "OH",
@@ -16722,7 +16722,7 @@
    "level": "middle"
   },
   {
-   "slug": "springfield-jr-shs-oh",
+   "slug": "springfield-jr-s-oh",
    "name": "Springfield Junior/Senior High School",
    "nces": "390500603827",
    "state": "OH",
@@ -16748,7 +16748,7 @@
    "level": "middle"
   },
   {
-   "slug": "st-bernard-elmwood-place-jr-shs",
+   "slug": "st-bernard-elmwo-oh",
    "name": "St Bernard-Elmwood Place Junior/Senior High School",
    "nces": "390447101581",
    "state": "OH",
@@ -16943,7 +16943,7 @@
    "level": "high"
   },
   {
-   "slug": "stow-munroe-falls-hs",
+   "slug": "stow-munroe-fall-oh",
    "name": "Stow-Munroe Falls High School",
    "nces": "390448301717",
    "state": "OH",
@@ -16956,7 +16956,7 @@
    "level": "high"
   },
   {
-   "slug": "strasburg-franklin-hs",
+   "slug": "strasburg-frankl-oh",
    "name": "Strasburg-Franklin High School",
    "nces": "390502903904",
    "state": "OH",
@@ -17021,7 +17021,7 @@
    "level": "middle"
   },
   {
-   "slug": "strongsville-online-learning-opportunity-acad",
+   "slug": "strongsville-onl-oh",
    "name": "Strongsville Online Learning Opportunity Academy",
    "nces": "390448406071",
    "state": "OH",
@@ -17073,46 +17073,7 @@
    "level": "high"
   },
   {
-   "slug": "summit-acad-akron-ms",
-   "name": "Summit Academy Akron Middle School",
-   "nces": "390009804167",
-   "state": "OH",
-   "city": "Akron",
-   "district": "Summit Academy Akron Middle School",
-   "leaid": "3900098",
-   "zip": "44312",
-   "phone": "(330)252-1510",
-   "enrollment": 67,
-   "level": "middle"
-  },
-  {
-   "slug": "summit-acad-alternative-learnerswarren-middle-secondary",
-   "name": "Summit Academy Alternative LearnersWarren Middle & Secondary",
-   "nces": "390034404881",
-   "state": "OH",
-   "city": "Warren",
-   "district": "Summit Academy Alternative LearnersWarren Middle & Secondary",
-   "leaid": "3900344",
-   "zip": "44485",
-   "phone": "(330)399-1692",
-   "enrollment": 68,
-   "level": "high"
-  },
-  {
-   "slug": "summit-acad-secondary-akron",
-   "name": "Summit Academy Secondary - Akron",
-   "nces": "390049405204",
-   "state": "OH",
-   "city": "Akron",
-   "district": "Summit Academy Secondary - Akron",
-   "leaid": "3900494",
-   "zip": "44320",
-   "phone": "(330)434-2343",
-   "enrollment": 60,
-   "level": "high"
-  },
-  {
-   "slug": "summit-acad-secondary-canton",
+   "slug": "summit-ac-canton-oh",
    "name": "Summit Academy Secondary - Canton",
    "nces": "390049505205",
    "state": "OH",
@@ -17125,46 +17086,7 @@
    "level": "high"
   },
   {
-   "slug": "summit-acad-secondary-middletown",
-   "name": "Summit Academy Secondary School - Middletown",
-   "nces": "390036104898",
-   "state": "OH",
-   "city": "Middletown",
-   "district": "Summit Academy Secondary School - Middletown",
-   "leaid": "3900361",
-   "zip": "45044",
-   "phone": "(513)420-9767",
-   "enrollment": 81,
-   "level": "high"
-  },
-  {
-   "slug": "summit-acad-secondary-youngstown",
-   "name": "Summit Academy Secondary - Youngstown",
-   "nces": "390049805208",
-   "state": "OH",
-   "city": "Youngstown",
-   "district": "Summit Academy Secondary - Youngstown",
-   "leaid": "3900498",
-   "zip": "44502",
-   "phone": "(234)228-8235",
-   "enrollment": 82,
-   "level": "high"
-  },
-  {
-   "slug": "summit-acad-transition-high-cincinnati",
-   "name": "Summit Academy Transition High School-Cincinnati",
-   "nces": "390033704874",
-   "state": "OH",
-   "city": "Cincinnati",
-   "district": "Summit Academy Transition High School-Cincinnati",
-   "leaid": "3900337",
-   "zip": "45224",
-   "phone": "(513)541-4000",
-   "enrollment": 44,
-   "level": "high"
-  },
-  {
-   "slug": "summit-acad-transition-high-columbus",
+   "slug": "summit-ac-columb-oh",
    "name": "Summit Academy Transition High School-Columbus",
    "nces": "390034204879",
    "state": "OH",
@@ -17177,7 +17099,7 @@
    "level": "high"
   },
   {
-   "slug": "summit-acad-transition-high-dayton",
+   "slug": "summit-ac-dayton-oh",
    "name": "Summit Academy Transition High School Dayton",
    "nces": "390034804885",
    "state": "OH",
@@ -17190,7 +17112,85 @@
    "level": "high"
   },
   {
-   "slug": "summit-station-intermediate",
+   "slug": "summit-ac-middle-oh",
+   "name": "Summit Academy Secondary School - Middletown",
+   "nces": "390036104898",
+   "state": "OH",
+   "city": "Middletown",
+   "district": "Summit Academy Secondary School - Middletown",
+   "leaid": "3900361",
+   "zip": "45044",
+   "phone": "(513)420-9767",
+   "enrollment": 81,
+   "level": "high"
+  },
+  {
+   "slug": "summit-ac-youngs-oh",
+   "name": "Summit Academy Secondary - Youngstown",
+   "nces": "390049805208",
+   "state": "OH",
+   "city": "Youngstown",
+   "district": "Summit Academy Secondary - Youngstown",
+   "leaid": "3900498",
+   "zip": "44502",
+   "phone": "(234)228-8235",
+   "enrollment": 82,
+   "level": "high"
+  },
+  {
+   "slug": "summit-acad-akro-oh",
+   "name": "Summit Academy Akron Middle School",
+   "nces": "390009804167",
+   "state": "OH",
+   "city": "Akron",
+   "district": "Summit Academy Akron Middle School",
+   "leaid": "3900098",
+   "zip": "44312",
+   "phone": "(330)252-1510",
+   "enrollment": 67,
+   "level": "middle"
+  },
+  {
+   "slug": "summit-acad-alte-oh",
+   "name": "Summit Academy Alternative LearnersWarren Middle & Secondary",
+   "nces": "390034404881",
+   "state": "OH",
+   "city": "Warren",
+   "district": "Summit Academy Alternative LearnersWarren Middle & Secondary",
+   "leaid": "3900344",
+   "zip": "44485",
+   "phone": "(330)399-1692",
+   "enrollment": 68,
+   "level": "high"
+  },
+  {
+   "slug": "summit-acad-seco-oh",
+   "name": "Summit Academy Secondary - Akron",
+   "nces": "390049405204",
+   "state": "OH",
+   "city": "Akron",
+   "district": "Summit Academy Secondary - Akron",
+   "leaid": "3900494",
+   "zip": "44320",
+   "phone": "(330)434-2343",
+   "enrollment": 60,
+   "level": "high"
+  },
+  {
+   "slug": "summit-acad-tran-oh",
+   "name": "Summit Academy Transition High School-Cincinnati",
+   "nces": "390033704874",
+   "state": "OH",
+   "city": "Cincinnati",
+   "district": "Summit Academy Transition High School-Cincinnati",
+   "leaid": "3900337",
+   "zip": "45224",
+   "phone": "(513)541-4000",
+   "enrollment": 44,
+   "level": "high"
+  },
+  {
+   "slug": "summit-station-i-oh",
    "name": "Summit Station Intermediate",
    "nces": "390480005322",
    "state": "OH",
@@ -17203,7 +17203,7 @@
    "level": "middle"
   },
   {
-   "slug": "superior-performing-arts",
+   "slug": "superior-perform-oh",
    "name": "Superior School for the Performing Arts",
    "nces": "390439010858",
    "state": "OH",
@@ -17242,7 +17242,7 @@
    "level": "middle"
   },
   {
-   "slug": "swiss-hills-career-ctr",
+   "slug": "swiss-hills-care-oh",
    "name": "Swiss Hills Career Center",
    "nces": "390486503338",
    "state": "OH",
@@ -17294,7 +17294,7 @@
    "level": "middle"
   },
   {
-   "slug": "sylvania-arbor-hills-jhs",
+   "slug": "sylvania-arbor-h-oh",
    "name": "Sylvania Arbor Hills Junior High School",
    "nces": "390448701749",
    "state": "OH",
@@ -17320,7 +17320,7 @@
    "level": "middle"
   },
   {
-   "slug": "sylvania-northview-hs",
+   "slug": "sylvania-northvi-oh",
    "name": "Sylvania Northview High School",
    "nces": "390448701751",
    "state": "OH",
@@ -17333,7 +17333,7 @@
    "level": "high"
   },
   {
-   "slug": "sylvania-southview-hs",
+   "slug": "sylvania-southvi-oh",
    "name": "Sylvania Southview High School",
    "nces": "390448701752",
    "state": "OH",
@@ -17346,7 +17346,7 @@
    "level": "high"
   },
   {
-   "slug": "sylvania-timberstone-jhs",
+   "slug": "sylvania-timbers-oh",
    "name": "Sylvania Timberstone Junior High School",
    "nces": "390448700758",
    "state": "OH",
@@ -17463,7 +17463,33 @@
    "level": "middle"
   },
   {
-   "slug": "teays-valley-digital-acad",
+   "slug": "teays-val-ashvil-oh",
+   "name": "Teays Valley East Middle School",
+   "nces": "390490903491",
+   "state": "OH",
+   "city": "Ashville",
+   "district": "Teays Valley Local",
+   "leaid": "3904909",
+   "zip": "43103",
+   "phone": "(740)983-5000",
+   "enrollment": 452,
+   "level": "middle"
+  },
+  {
+   "slug": "teays-val-commer-oh",
+   "name": "Teays Valley West Middle School",
+   "nces": "390490905551",
+   "state": "OH",
+   "city": "Commercial Point",
+   "district": "Teays Valley Local",
+   "leaid": "3904909",
+   "zip": "43116",
+   "phone": "(740)983-5000",
+   "enrollment": 574,
+   "level": "middle"
+  },
+  {
+   "slug": "teays-valley-dig-oh",
    "name": "Teays Valley Digital Academy",
    "nces": "390490910839",
    "state": "OH",
@@ -17487,32 +17513,6 @@
    "phone": "(740)983-5000",
    "enrollment": 1263,
    "level": "high"
-  },
-  {
-   "slug": "teays-valley-ms-ashville-oh",
-   "name": "Teays Valley East Middle School",
-   "nces": "390490903491",
-   "state": "OH",
-   "city": "Ashville",
-   "district": "Teays Valley Local",
-   "leaid": "3904909",
-   "zip": "43103",
-   "phone": "(740)983-5000",
-   "enrollment": 452,
-   "level": "middle"
-  },
-  {
-   "slug": "teays-valley-ms-commercial-point-oh",
-   "name": "Teays Valley West Middle School",
-   "nces": "390490905551",
-   "state": "OH",
-   "city": "Commercial Point",
-   "district": "Teays Valley Local",
-   "leaid": "3904909",
-   "zip": "43116",
-   "phone": "(740)983-5000",
-   "enrollment": 574,
-   "level": "middle"
   },
   {
    "slug": "technology-ctr",
@@ -17567,7 +17567,7 @@
    "level": "middle"
   },
   {
-   "slug": "theodore-roosevelt-hs",
+   "slug": "theodore-rooseve-oh",
    "name": "Theodore Roosevelt High School",
    "nces": "390441601086",
    "state": "OH",
@@ -17593,7 +17593,7 @@
    "level": "middle"
   },
   {
-   "slug": "thomas-worthington-hs",
+   "slug": "thomas-worthingt-oh",
    "name": "Thomas Worthington High School",
    "nces": "390451302039",
    "state": "OH",
@@ -17606,7 +17606,7 @@
    "level": "high"
   },
   {
-   "slug": "thurgood-marshall-hs",
+   "slug": "thurgood-marshal-oh",
    "name": "Thurgood Marshall High School",
    "nces": "390438400782",
    "state": "OH",
@@ -17697,7 +17697,7 @@
    "level": "high"
   },
   {
-   "slug": "toledo-early-college-hs",
+   "slug": "toledo-early-col-oh",
    "name": "Toledo Early College High School",
    "nces": "390449005317",
    "state": "OH",
@@ -17710,7 +17710,7 @@
    "level": "high"
   },
   {
-   "slug": "toledo-technology-acad-eng-hs",
+   "slug": "toledo-technolog-oh",
    "name": "Toledo Technology Academy of Engineering High School",
    "nces": "390449004560",
    "state": "OH",
@@ -17736,7 +17736,7 @@
    "level": "middle"
   },
   {
-   "slug": "tolles-career-tech-ctr",
+   "slug": "tolles-career-te-oh",
    "name": "Tolles Career & Technical Center",
    "nces": "390635104124",
    "state": "OH",
@@ -17827,7 +17827,7 @@
    "level": "high"
   },
   {
-   "slug": "tri-co-career-ctr-building",
+   "slug": "tri-co-career-ct-oh",
    "name": "Tri-County Career Center Building",
    "nces": "390516004090",
    "state": "OH",
@@ -17866,7 +17866,7 @@
    "level": "middle"
   },
   {
-   "slug": "tri-rivers-career-ctr",
+   "slug": "tri-rivers-caree-oh",
    "name": "Tri-Rivers Career Center",
    "nces": "390652604127",
    "state": "OH",
@@ -17879,7 +17879,7 @@
    "level": "high"
   },
   {
-   "slug": "tri-star-career-compact",
+   "slug": "tri-star-career-oh",
    "name": "Tri Star Career Compact",
    "nces": "391003006006",
    "state": "OH",
@@ -17983,7 +17983,7 @@
    "level": "middle"
   },
   {
-   "slug": "trimble-learning-acad",
+   "slug": "trimble-learning-oh",
    "name": "Trimble Learning Academy",
    "nces": "390459206106",
    "state": "OH",
@@ -18061,7 +18061,7 @@
    "level": "high"
   },
   {
-   "slug": "troy-intermediate-es",
+   "slug": "troy-intermediat-oh",
    "name": "Troy Intermediate Elementary School",
    "nces": "390481200966",
    "state": "OH",
@@ -18087,7 +18087,7 @@
    "level": "middle"
   },
   {
-   "slug": "trumbull-career-tech-ctr",
+   "slug": "trumbull-career-oh",
    "name": "Trumbull Career & Tech Center",
    "nces": "390516304091",
    "state": "OH",
@@ -18126,7 +18126,7 @@
    "level": "middle"
   },
   {
-   "slug": "tuscarawas-valley-mhs",
+   "slug": "tuscarawas-valle-oh",
    "name": "Tuscarawas Valley Middle-High School",
    "nces": "390503003908",
    "state": "OH",
@@ -18295,7 +18295,7 @@
    "level": "high"
   },
   {
-   "slug": "unlimited-classroom-dba-valley-virtual-remote-learning-a",
+   "slug": "unlimited-classr-oh",
    "name": "The Unlimited Classroom dba Valley Virtual Remote Learning A",
    "nces": "390014604758",
    "state": "OH",
@@ -18321,7 +18321,7 @@
    "level": "high"
   },
   {
-   "slug": "upper-arlington-online-acad",
+   "slug": "upper-arlington-oh",
    "name": "Upper Arlington Online Academy",
    "nces": "390449306078",
    "state": "OH",
@@ -18360,20 +18360,7 @@
    "level": "middle"
   },
   {
-   "slug": "upper-scioto-valley-hs",
-   "name": "Upper Scioto Valley High School",
-   "nces": "390475202913",
-   "state": "OH",
-   "city": "McGuffey",
-   "district": "Upper Scioto Valley Local",
-   "leaid": "3904752",
-   "zip": "45859",
-   "phone": "(419)757-3231",
-   "enrollment": 159,
-   "level": "high"
-  },
-  {
-   "slug": "upper-scioto-valley-ms",
+   "slug": "upper-sci-mc-guf-oh",
    "name": "Upper Scioto Valley Middle School",
    "nces": "390475202911",
    "state": "OH",
@@ -18386,7 +18373,20 @@
    "level": "middle"
   },
   {
-   "slug": "upper-valley-career-ctr",
+   "slug": "upper-scioto-val-oh",
+   "name": "Upper Scioto Valley High School",
+   "nces": "390475202913",
+   "state": "OH",
+   "city": "McGuffey",
+   "district": "Upper Scioto Valley Local",
+   "leaid": "3904752",
+   "zip": "45859",
+   "phone": "(419)757-3231",
+   "enrollment": 159,
+   "level": "high"
+  },
+  {
+   "slug": "upper-valley-car-oh",
    "name": "Upper Valley Career Center",
    "nces": "390621204120",
    "state": "OH",
@@ -18451,7 +18451,7 @@
    "level": "middle"
   },
   {
-   "slug": "utica-shale-acad-ohio",
+   "slug": "utica-shale-acad-oh",
    "name": "Utica Shale Academy of Ohio",
    "nces": "390156605837",
    "state": "OH",
@@ -18542,7 +18542,7 @@
    "level": "high"
   },
   {
-   "slug": "van-buren-ms-kettering-oh",
+   "slug": "van-buren-ketter-oh",
    "name": "Van Buren Middle School",
    "nces": "390441801114",
    "state": "OH",
@@ -18555,7 +18555,7 @@
    "level": "middle"
   },
   {
-   "slug": "van-buren-ms-van-buren-oh",
+   "slug": "van-buren-van-bu-oh",
    "name": "Van Buren Middle School",
    "nces": "391000103509",
    "state": "OH",
@@ -18659,7 +18659,7 @@
    "level": "high"
   },
   {
-   "slug": "vern-riffe-career-technology-c",
+   "slug": "vern-riffe-caree-oh",
    "name": "Vern Riffe Career Technology C",
    "nces": "390513704082",
    "state": "OH",
@@ -18737,7 +18737,7 @@
    "level": "high"
   },
   {
-   "slug": "w-branch-digital-acad",
+   "slug": "w-branch-digital-oh",
    "name": "West Branch Digital Academy",
    "nces": "390483806144",
    "state": "OH",
@@ -18789,7 +18789,7 @@
    "level": "middle"
   },
   {
-   "slug": "w-central-learning-acad-ii",
+   "slug": "w-central-learni-oh",
    "name": "West Central Learning Academy II",
    "nces": "390027604816",
    "state": "OH",
@@ -18802,7 +18802,7 @@
    "level": "high"
   },
   {
-   "slug": "w-cleveland-drop-back-in-dba-frederick-douglass-high-scho",
+   "slug": "w-cleveland-drop-oh",
    "name": "West Cleveland Drop Back in dba Frederick Douglass High Scho",
    "nces": "390141505601",
    "state": "OH",
@@ -18828,7 +18828,7 @@
    "level": "middle"
   },
   {
-   "slug": "w-holmes-digital-acad",
+   "slug": "w-holmes-digital-oh",
    "name": "West Holmes Digital Academy",
    "nces": "390476906130",
    "state": "OH",
@@ -18919,7 +18919,7 @@
    "level": "middle"
   },
   {
-   "slug": "wadsworth-city-online-acad",
+   "slug": "wadsworth-city-o-oh",
    "name": "Wadsworth City School District Online Academy",
    "nces": "391002906080",
    "state": "OH",
@@ -19075,7 +19075,7 @@
    "level": "middle"
   },
   {
-   "slug": "warren-co-career-ctr",
+   "slug": "warren-co-career-oh",
    "name": "Warren County Career Center",
    "nces": "390514704087",
    "state": "OH",
@@ -19088,7 +19088,7 @@
    "level": "high"
   },
   {
-   "slug": "warren-harding-hs-oh",
+   "slug": "warren-harding-h-oh",
    "name": "Warren G Harding High School",
    "nces": "390449901922",
    "state": "OH",
@@ -19127,20 +19127,7 @@
    "level": "middle"
   },
   {
-   "slug": "warrensville-heights-hs",
-   "name": "Warrensville Heights High School",
-   "nces": "390450001930",
-   "state": "OH",
-   "city": "Warrensville Heights",
-   "district": "Warrensville Heights City",
-   "leaid": "3904500",
-   "zip": "44128",
-   "phone": "(216)752-8585",
-   "enrollment": 618,
-   "level": "high"
-  },
-  {
-   "slug": "warrensville-heights-ms",
+   "slug": "warrensvi-warren-oh",
    "name": "Warrensville Heights Middle School",
    "nces": "390450001931",
    "state": "OH",
@@ -19151,6 +19138,19 @@
    "phone": "(216)752-4050",
    "enrollment": 403,
    "level": "middle"
+  },
+  {
+   "slug": "warrensville-hei-oh",
+   "name": "Warrensville Heights High School",
+   "nces": "390450001930",
+   "state": "OH",
+   "city": "Warrensville Heights",
+   "district": "Warrensville Heights City",
+   "leaid": "3904500",
+   "zip": "44128",
+   "phone": "(216)752-8585",
+   "enrollment": 618,
+   "level": "high"
   },
   {
    "slug": "warrior-academy-oh",
@@ -19166,20 +19166,7 @@
    "level": "high"
   },
   {
-   "slug": "washington-co-cc-barrett-bld",
-   "name": "Washington County CC Barrett Bld",
-   "nces": "390516904094",
-   "state": "OH",
-   "city": "Marietta",
-   "district": "Washington County Career Center District",
-   "leaid": "3905169",
-   "zip": "45750",
-   "phone": "(740)373-2766",
-   "enrollment": 394,
-   "level": "high"
-  },
-  {
-   "slug": "washington-hs-massillon-oh",
+   "slug": "washingto-massil-oh",
    "name": "Washington High School",
    "nces": "390443501286",
    "state": "OH",
@@ -19192,7 +19179,7 @@
    "level": "high"
   },
   {
-   "slug": "washington-hs-washington-court-house-oh",
+   "slug": "washingto-washin-oh",
    "name": "Washington High School",
    "nces": "391001101937",
    "state": "OH",
@@ -19202,6 +19189,19 @@
    "zip": "43160",
    "phone": "(740)636-4221",
    "enrollment": 522,
+   "level": "high"
+  },
+  {
+   "slug": "washington-co-cc-oh",
+   "name": "Washington County CC Barrett Bld",
+   "nces": "390516904094",
+   "state": "OH",
+   "city": "Marietta",
+   "district": "Washington County Career Center District",
+   "leaid": "3905169",
+   "zip": "45750",
+   "phone": "(740)373-2766",
+   "enrollment": 394,
    "level": "high"
   },
   {
@@ -19413,7 +19413,7 @@
    "level": "middle"
   },
   {
-   "slug": "waynesfield-goshen-local-hs",
+   "slug": "waynesfield-gosh-oh",
    "name": "Waynesfield-Goshen Local High School",
    "nces": "390459702393",
    "state": "OH",
@@ -19699,7 +19699,7 @@
    "level": "middle"
   },
   {
-   "slug": "western-hills-university-hs",
+   "slug": "western-hills-un-oh",
    "name": "Western Hills University High School",
    "nces": "390437504219",
    "state": "OH",
@@ -19725,7 +19725,7 @@
    "level": "high"
   },
   {
-   "slug": "western-reserve-hs-berlin-center-oh",
+   "slug": "western-r-berlin-oh",
    "name": "Western Reserve High School",
    "nces": "390483903239",
    "state": "OH",
@@ -19738,7 +19738,7 @@
    "level": "high"
   },
   {
-   "slug": "western-reserve-hs-collins-oh",
+   "slug": "western-r-collin-oh",
    "name": "Western Reserve High School",
    "nces": "390477402961",
    "state": "OH",
@@ -19751,7 +19751,7 @@
    "level": "high"
   },
   {
-   "slug": "western-reserve-ms-berlin-center-oh",
+   "slug": "western-reserve-81x",
    "name": "Western Reserve Middle School",
    "nces": "390483903237",
    "state": "OH",
@@ -19764,7 +19764,7 @@
    "level": "middle"
   },
   {
-   "slug": "western-reserve-ms-collins-oh",
+   "slug": "western-reserve-weq",
    "name": "Western Reserve Middle School",
    "nces": "390477402962",
    "state": "OH",
@@ -19777,7 +19777,7 @@
    "level": "middle"
   },
   {
-   "slug": "westerville-central-hs",
+   "slug": "westerville-cent-oh",
    "name": "Westerville Central High School",
    "nces": "390450404566",
    "state": "OH",
@@ -19959,7 +19959,7 @@
    "level": "middle"
   },
   {
-   "slug": "whitehall-yearling-hs",
+   "slug": "whitehall-yearli-oh",
    "name": "Whitehall Yearling High School",
    "nces": "390450701983",
    "state": "OH",
@@ -20037,7 +20037,7 @@
    "level": "high"
   },
   {
-   "slug": "wildcat-pathways-acad",
+   "slug": "wildcat-pathways-oh",
    "name": "Wildcat Pathways Academy",
    "nces": "390473810914",
    "state": "OH",
@@ -20089,7 +20089,7 @@
    "level": "middle"
   },
   {
-   "slug": "william-crawford-intermediate",
+   "slug": "william-crawford-oh",
    "name": "William Crawford Intermediate Schools",
    "nces": "390465102578",
    "state": "OH",
@@ -20102,7 +20102,7 @@
    "level": "middle"
   },
   {
-   "slug": "william-henry-harrison-hs-oh",
+   "slug": "william-henry-ha-oh",
    "name": "William Henry Harrison High School",
    "nces": "390473802881",
    "state": "OH",
@@ -20206,7 +20206,7 @@
    "level": "high"
   },
   {
-   "slug": "wilson-ms-hamilton-oh",
+   "slug": "wilson-ms-hamilt-oh",
    "name": "Wilson Middle School",
    "nces": "390441001054",
    "state": "OH",
@@ -20310,7 +20310,7 @@
    "level": "middle"
   },
   {
-   "slug": "withrow-university-hs",
+   "slug": "withrow-universi-oh",
    "name": "Withrow University High School",
    "nces": "390437504284",
    "state": "OH",
@@ -20388,7 +20388,7 @@
    "level": "middle"
   },
   {
-   "slug": "woodridge-virtual-acad",
+   "slug": "woodridge-virtua-oh",
    "name": "Woodridge Virtual Academy",
    "nces": "390499706161",
    "state": "OH",
@@ -20401,7 +20401,7 @@
    "level": "high"
   },
   {
-   "slug": "woodward-career-tech-hs",
+   "slug": "woodward-career-oh",
    "name": "Woodward Career Technical High School",
    "nces": "390437504416",
    "state": "OH",
@@ -20466,7 +20466,7 @@
    "level": "middle"
   },
   {
-   "slug": "worthington-kilbourne-hs",
+   "slug": "worthington-kilb-oh",
    "name": "Worthington Kilbourne High School",
    "nces": "390451304479",
    "state": "OH",
@@ -20583,7 +20583,7 @@
    "level": "high"
   },
   {
-   "slug": "yellow-springs-mckinney-hs",
+   "slug": "yellow-springs-m-oh",
    "name": "Yellow Springs/McKinney High School",
    "nces": "390456702330",
    "state": "OH",
@@ -20609,7 +20609,7 @@
    "level": "middle"
   },
   {
-   "slug": "youngstown-rayen-early-college-hs",
+   "slug": "youngstown-rayen-oh",
    "name": "Youngstown Rayen Early College High School",
    "nces": "390451604934",
    "state": "OH",
@@ -20622,7 +20622,7 @@
    "level": "high"
   },
   {
-   "slug": "youngstown-virtual-acad",
+   "slug": "youngstown-virtu-oh",
    "name": "Youngstown Virtual Academy",
    "nces": "390451606086",
    "state": "OH",

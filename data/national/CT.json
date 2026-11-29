@@ -43,20 +43,7 @@
    "level": "high"
   },
   {
-   "slug": "acad-computer-sci-eng",
-   "name": "Academy of Computer Science and Engineering",
-   "nces": "090070001532",
-   "state": "CT",
-   "city": "Enfield",
-   "district": "Capitol Region Education Council",
-   "leaid": "0900700",
-   "zip": "06082",
-   "phone": "(860)253-0274",
-   "enrollment": 550,
-   "level": "high"
-  },
-  {
-   "slug": "acad-computer-sci-eng-ms",
+   "slug": "acad-comp-east-h-ct",
    "name": "Academy of Computer Science and Engineering Middle School",
    "nces": "090070001364",
    "state": "CT",
@@ -69,7 +56,20 @@
    "level": "middle"
   },
   {
-   "slug": "acad-information-technology-eng",
+   "slug": "acad-computer-sc-ct",
+   "name": "Academy of Computer Science and Engineering",
+   "nces": "090070001532",
+   "state": "CT",
+   "city": "Enfield",
+   "district": "Capitol Region Education Council",
+   "leaid": "0900700",
+   "zip": "06082",
+   "phone": "(860)253-0274",
+   "enrollment": 550,
+   "level": "high"
+  },
+  {
+   "slug": "acad-information-ct",
    "name": "The Academy of Information Technology & Engineering",
    "nces": "090432001468",
    "state": "CT",
@@ -82,7 +82,7 @@
    "level": "high"
   },
   {
-   "slug": "acad-intl-studies-6-12",
+   "slug": "acad-intl-studie-ct",
    "name": "Academy of International Studies 6-12",
    "nces": "090070000880",
    "state": "CT",
@@ -121,7 +121,7 @@
    "level": "middle"
   },
   {
-   "slug": "aerospace-hydrospace-eng-physical-sci-magne",
+   "slug": "aerospace-hydros-ct",
    "name": "Aerospace/Hydrospace Engineering and Physical Sciences Magne",
    "nces": "090045001639",
    "state": "CT",
@@ -160,7 +160,7 @@
    "level": "middle"
   },
   {
-   "slug": "amity-middle-bethany",
+   "slug": "amity-middle-bet-ct",
    "name": "Amity Middle School: Bethany",
    "nces": "090366001114",
    "state": "CT",
@@ -225,7 +225,7 @@
    "level": "middle"
   },
   {
-   "slug": "arts-at-capitol-theater-magnet-act",
+   "slug": "arts-at-capitol-ct",
    "name": "Arts at the Capitol Theater Magnet School (ACT)",
    "nces": "090136001507",
    "state": "CT",
@@ -316,7 +316,7 @@
    "level": "middle"
   },
   {
-   "slug": "bennie-dover-jackson-ms",
+   "slug": "bennie-dover-jac-ct",
    "name": "Bennie Dover Jackson Middle School",
    "nces": "090282000596",
    "state": "CT",
@@ -342,7 +342,7 @@
    "level": "high"
   },
   {
-   "slug": "betances-stem-magnet",
+   "slug": "betances-stem-ma-ct",
    "name": "Betances STEM Magnet School",
    "nces": "090192001616",
    "state": "CT",
@@ -381,7 +381,7 @@
    "level": "middle"
   },
   {
-   "slug": "betsy-ross-arts-magnet",
+   "slug": "betsy-ross-arts-ct",
    "name": "Betsy Ross Arts Magnet School",
    "nces": "090279000545",
    "state": "CT",
@@ -394,7 +394,7 @@
    "level": "middle"
   },
   {
-   "slug": "biotechnology-research-zoological-studies-magnet-high-scho",
+   "slug": "biotechnology-re-ct",
    "name": "Biotechnology Research & Zoological Studies Magnet High Scho",
    "nces": "090045001636",
    "state": "CT",
@@ -472,7 +472,7 @@
    "level": "high"
   },
   {
-   "slug": "bridgeport-military-acad",
+   "slug": "bridgeport-milit-ct",
    "name": "Bridgeport Military Academy",
    "nces": "090045001631",
    "state": "CT",
@@ -485,7 +485,7 @@
    "level": "high"
   },
   {
-   "slug": "bridgeport-residential-ctr",
+   "slug": "bridgeport-resid-ct",
    "name": "Bridgeport Residential Center",
    "nces": "090022201927",
    "state": "CT",
@@ -511,7 +511,7 @@
    "level": "high"
   },
   {
-   "slug": "bristol-arts-innovation-magnet",
+   "slug": "bristol-arts-inn-ct",
    "name": "Bristol Arts and Innovation Magnet School",
    "nces": "090051001945",
    "state": "CT",
@@ -628,7 +628,7 @@
    "level": "high"
   },
   {
-   "slug": "bullard-havens-tech-hs",
+   "slug": "bullard-havens-t-ct",
    "name": "Bullard-Havens Technical High School",
    "nces": "090000201137",
    "state": "CT",
@@ -940,7 +940,7 @@
    "level": "high"
   },
   {
-   "slug": "connecticut-river-acad-at-goodwin-university",
+   "slug": "connecticut-rive-ct",
    "name": "Connecticut River Academy at Goodwin University",
    "nces": "090022601581",
    "state": "CT",
@@ -953,7 +953,7 @@
    "level": "high"
   },
   {
-   "slug": "cooperative-high-inter-magnet",
+   "slug": "cooperative-high-ct",
    "name": "Cooperative High School - Inter-District Magnet",
    "nces": "090279001207",
    "state": "CT",
@@ -1447,7 +1447,7 @@
    "level": "high"
   },
   {
-   "slug": "elisabeth-bennet-acad",
+   "slug": "elisabeth-bennet-ct",
    "name": "Elisabeth M. Bennet Academy",
    "nces": "090231001533",
    "state": "CT",
@@ -1499,7 +1499,7 @@
    "level": "middle"
   },
   {
-   "slug": "emmett-brien-tech-hs",
+   "slug": "emmett-brien-tec-ct",
    "name": "Emmett O'Brien Technical High School",
    "nces": "090000201141",
    "state": "CT",
@@ -1525,7 +1525,7 @@
    "level": "high"
   },
   {
-   "slug": "eng-sci-university-magnet",
+   "slug": "eng-sci-universi-ct",
    "name": "Engineering - Science University Magnet School",
    "nces": "090279001519",
    "state": "CT",
@@ -1551,7 +1551,7 @@
    "level": "high"
   },
   {
-   "slug": "fairfield-ludlowe-hs",
+   "slug": "fairfield-ludlow-ct",
    "name": "Fairfield Ludlowe High School",
    "nces": "090153001379",
    "state": "CT",
@@ -1681,7 +1681,7 @@
    "level": "high"
   },
   {
-   "slug": "global-experience-magnet",
+   "slug": "global-experienc-ct",
    "name": "Global Experience Magnet School",
    "nces": "090033001615",
    "state": "CT",
@@ -1733,7 +1733,7 @@
    "level": "high"
   },
   {
-   "slug": "great-path-acad-at-ct-state-manchester",
+   "slug": "great-path-acad-ct",
    "name": "Great Path Academy at CT State Manchester",
    "nces": "090192001403",
    "state": "CT",
@@ -1746,7 +1746,7 @@
    "level": "high"
   },
   {
-   "slug": "greater-hartford-acad-arts-high-full-day",
+   "slug": "greater-hartford-ct",
    "name": "Greater Hartford Academy of the Arts High School - Full Day",
    "nces": "090070001497",
    "state": "CT",
@@ -1798,7 +1798,7 @@
    "level": "middle"
   },
   {
-   "slug": "griswold-soule-street-acad",
+   "slug": "griswold-soule-s-ct",
    "name": "Griswold Soule Street Academy",
    "nces": "090174001721",
    "state": "CT",
@@ -1863,20 +1863,7 @@
    "level": "high"
   },
   {
-   "slug": "haddam-killingworth-hs",
-   "name": "Haddam-Killingworth High School",
-   "nces": "090353900759",
-   "state": "CT",
-   "city": "Higganum",
-   "district": "Regional School District 17",
-   "leaid": "0903539",
-   "zip": "06441",
-   "phone": "(860)345-8541",
-   "enrollment": 466,
-   "level": "high"
-  },
-  {
-   "slug": "haddam-killingworth-ms",
+   "slug": "haddam-ki-killin-ct",
    "name": "Haddam-Killingworth Middle School",
    "nces": "090353901201",
    "state": "CT",
@@ -1887,6 +1874,19 @@
    "phone": "(860)663-1241",
    "enrollment": 423,
    "level": "middle"
+  },
+  {
+   "slug": "haddam-killingwo-ct",
+   "name": "Haddam-Killingworth High School",
+   "nces": "090353900759",
+   "state": "CT",
+   "city": "Higganum",
+   "district": "Regional School District 17",
+   "leaid": "0903539",
+   "zip": "06441",
+   "phone": "(860)345-8541",
+   "enrollment": 466,
+   "level": "high"
   },
   {
    "slug": "hall-high-school",
@@ -1993,7 +1993,7 @@
    "level": "middle"
   },
   {
-   "slug": "hartford-magnet-trinity-college-acad",
+   "slug": "hartford-magnet-ct",
    "name": "Hartford Magnet Trinity College Academy",
    "nces": "090192001295",
    "state": "CT",
@@ -2019,7 +2019,7 @@
    "level": "high"
   },
   {
-   "slug": "hartford-residential-ctr",
+   "slug": "hartford-residen-ct",
    "name": "Hartford Residential Center",
    "nces": "090022201933",
    "state": "CT",
@@ -2045,7 +2045,7 @@
    "level": "middle"
   },
   {
-   "slug": "henry-abbott-tech-hs",
+   "slug": "henry-abbott-tec-ct",
    "name": "Henry Abbott Technical High School",
    "nces": "090000201144",
    "state": "CT",
@@ -2123,7 +2123,7 @@
    "level": "middle"
   },
   {
-   "slug": "housatonic-valley-reg-hs",
+   "slug": "housatonic-valle-ct",
    "name": "Housatonic Valley Regional High School",
    "nces": "090360000766",
    "state": "CT",
@@ -2136,7 +2136,7 @@
    "level": "high"
   },
   {
-   "slug": "house-arts-letters-sci-hals-acad",
+   "slug": "house-arts-lette-ct",
    "name": "House of Arts Letters and Science (HALS) Academy",
    "nces": "090267001445",
    "state": "CT",
@@ -2149,7 +2149,7 @@
    "level": "middle"
   },
   {
-   "slug": "howell-cheney-tech-hs",
+   "slug": "howell-cheney-te-ct",
    "name": "Howell Cheney Technical High School",
    "nces": "090000201145",
    "state": "CT",
@@ -2175,7 +2175,7 @@
    "level": "middle"
   },
   {
-   "slug": "information-technology-software-eng-magnet-high-sc",
+   "slug": "information-tech-ct",
    "name": "Information Technology & Software Engineering Magnet High Sc",
    "nces": "090045001633",
    "state": "CT",
@@ -2188,7 +2188,7 @@
    "level": "high"
   },
   {
-   "slug": "interdistrict-arts-communication",
+   "slug": "interdistrict-ar-ct",
    "name": "Interdistrict School for Arts and Communication",
    "nces": "090001100797",
    "state": "CT",
@@ -2305,20 +2305,7 @@
    "level": "high"
   },
   {
-   "slug": "john-kennedy-hs-ct",
-   "name": "John F. Kennedy High School",
-   "nces": "090483000979",
-   "state": "CT",
-   "city": "Waterbury",
-   "district": "Waterbury School District",
-   "leaid": "0904830",
-   "zip": "06708",
-   "phone": "(203)574-8153",
-   "enrollment": 1391,
-   "level": "high"
-  },
-  {
-   "slug": "john-kennedy-ms-enfield-ct",
+   "slug": "john-kenn-enfiel-ct",
    "name": "John F. Kennedy Middle School",
    "nces": "090147000249",
    "state": "CT",
@@ -2331,7 +2318,7 @@
    "level": "middle"
   },
   {
-   "slug": "john-kennedy-ms-plantsville-ct",
+   "slug": "john-kenn-plants-ct",
    "name": "John F. Kennedy Middle School",
    "nces": "090423000832",
    "state": "CT",
@@ -2342,6 +2329,19 @@
    "phone": "(860)628-3275",
    "enrollment": 659,
    "level": "middle"
+  },
+  {
+   "slug": "john-kennedy-hs-ct",
+   "name": "John F. Kennedy High School",
+   "nces": "090483000979",
+   "state": "CT",
+   "city": "Waterbury",
+   "district": "Waterbury School District",
+   "leaid": "0904830",
+   "zip": "06708",
+   "phone": "(203)574-8153",
+   "enrollment": 1391,
+   "level": "high"
   },
   {
    "slug": "john-read-ms",
@@ -2435,7 +2435,7 @@
    "level": "middle"
   },
   {
-   "slug": "kelly-steam-magnet-ms",
+   "slug": "kelly-steam-magn-ct",
    "name": "Kelly STEAM Magnet Middle School",
    "nces": "090312000670",
    "state": "CT",
@@ -2487,7 +2487,7 @@
    "level": "middle"
   },
   {
-   "slug": "kinsella-magnet-performing-arts-high-campu",
+   "slug": "kinsella-magnet-ct",
    "name": "Kinsella Magnet School of Performing Arts: High School Campu",
    "nces": "090192011232",
    "state": "CT",
@@ -2721,7 +2721,7 @@
    "level": "middle"
   },
   {
-   "slug": "marine-sci-magnet-hs",
+   "slug": "marine-sci-magne-ct",
    "name": "Marine Science Magnet High School",
    "nces": "090345001606",
    "state": "CT",
@@ -2799,7 +2799,7 @@
    "level": "middle"
   },
   {
-   "slug": "metropolitan-business-acad",
+   "slug": "metropolitan-bus-ct",
    "name": "Metropolitan Business Academy",
    "nces": "090279001485",
    "state": "CT",
@@ -3072,7 +3072,7 @@
    "level": "high"
   },
   {
-   "slug": "new-london-visual-performing-arts-magnet-pathway",
+   "slug": "new-london-visua-ct",
    "name": "New London Visual and Performing Arts Magnet Pathway",
    "nces": "090282001919",
    "state": "CT",
@@ -3293,7 +3293,7 @@
    "level": "high"
   },
   {
-   "slug": "oliver-wolcott-tech-hs",
+   "slug": "oliver-wolcott-t-ct",
    "name": "Oliver Wolcott Technical High School",
    "nces": "090000201148",
    "state": "CT",
@@ -3384,7 +3384,7 @@
    "level": "middle"
   },
   {
-   "slug": "pathways-acad-technology-design",
+   "slug": "pathways-acad-te-ct",
    "name": "Pathways Academy of Technology and Design",
    "nces": "090192001479",
    "state": "CT",
@@ -3488,7 +3488,7 @@
    "level": "high"
   },
   {
-   "slug": "ponus-ridge-steam-acad",
+   "slug": "ponus-ridge-stea-ct",
    "name": "Ponus Ridge STEAM Academy",
    "nces": "090309000656",
    "state": "CT",
@@ -3579,7 +3579,7 @@
    "level": "middle"
   },
   {
-   "slug": "quinebaug-middle-college",
+   "slug": "quinebaug-middle-ct",
    "name": "Quinebaug Middle College",
    "nces": "090136001530",
    "state": "CT",
@@ -3605,33 +3605,7 @@
    "level": "middle"
   },
   {
-   "slug": "regions-secure-bridgeport",
-   "name": "REGIONS secure Bridgeport",
-   "nces": "090022201935",
-   "state": "CT",
-   "city": "Bridgeport",
-   "district": "Judicial Centers",
-   "leaid": "0900222",
-   "zip": "06604",
-   "phone": "(203)579-6548",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "regions-secure-hamden",
-   "name": "REGIONS secure Hamden",
-   "nces": "090022201941",
-   "state": "CT",
-   "city": "Hamden",
-   "district": "Judicial Centers",
-   "leaid": "0900222",
-   "zip": "06514",
-   "phone": "(860)566-2030",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "regions-secure-hartford",
+   "slug": "regions-s-hartfo-ct",
    "name": "REGIONS secure Hartford",
    "nces": "090022201926",
    "state": "CT",
@@ -3644,20 +3618,7 @@
    "level": "high"
   },
   {
-   "slug": "regions-staff-secure-hartford",
-   "name": "REGIONS staff-secure Hartford",
-   "nces": "090022201940",
-   "state": "CT",
-   "city": "Hartford",
-   "district": "Judicial Centers",
-   "leaid": "0900222",
-   "zip": "06106",
-   "phone": "(860)566-2030",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "regions-staff-secure-waterbury",
+   "slug": "regions-s-waterb-ct",
    "name": "REGIONS staff secure Waterbury",
    "nces": "090022201924",
    "state": "CT",
@@ -3670,7 +3631,46 @@
    "level": "high"
   },
   {
-   "slug": "renzulli-gifted-talented-acad",
+   "slug": "regions-secure-b-ct",
+   "name": "REGIONS secure Bridgeport",
+   "nces": "090022201935",
+   "state": "CT",
+   "city": "Bridgeport",
+   "district": "Judicial Centers",
+   "leaid": "0900222",
+   "zip": "06604",
+   "phone": "(203)579-6548",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "regions-secure-h-ct",
+   "name": "REGIONS secure Hamden",
+   "nces": "090022201941",
+   "state": "CT",
+   "city": "Hamden",
+   "district": "Judicial Centers",
+   "leaid": "0900222",
+   "zip": "06514",
+   "phone": "(860)566-2030",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "regions-staff-se-ct",
+   "name": "REGIONS staff-secure Hartford",
+   "nces": "090022201940",
+   "state": "CT",
+   "city": "Hartford",
+   "district": "Judicial Centers",
+   "leaid": "0900222",
+   "zip": "06106",
+   "phone": "(860)566-2030",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "renzulli-gifted-ct",
    "name": "Renzulli Gifted and Talented Academy",
    "nces": "090192001582",
    "state": "CT",
@@ -3865,20 +3865,7 @@
    "level": "middle"
   },
   {
-   "slug": "sci-technology-magnet-pathway-high-grades",
-   "name": "Science and Technology Magnet Pathway for High School Grades",
-   "nces": "090282001913",
-   "state": "CT",
-   "city": "New London",
-   "district": "New London School District",
-   "leaid": "0902820",
-   "zip": "06320",
-   "phone": "(860)447-6400",
-   "enrollment": 171,
-   "level": "high"
-  },
-  {
-   "slug": "sci-technology-magnet-pathway-middle-grades",
+   "slug": "sci-techn-new-lo-ct",
    "name": "Science and Technology Magnet Pathway for Middle Grades",
    "nces": "090282001949",
    "state": "CT",
@@ -3889,6 +3876,19 @@
    "phone": "(860)437-6480",
    "enrollment": 133,
    "level": "middle"
+  },
+  {
+   "slug": "sci-technology-m-ct",
+   "name": "Science and Technology Magnet Pathway for High School Grades",
+   "nces": "090282001913",
+   "state": "CT",
+   "city": "New London",
+   "district": "New London School District",
+   "leaid": "0902820",
+   "zip": "06320",
+   "phone": "(860)447-6400",
+   "enrollment": 171,
+   "level": "high"
   },
   {
    "slug": "scofield-ms",
@@ -4086,7 +4086,7 @@
    "level": "high"
   },
   {
-   "slug": "sport-medical-sci-acad",
+   "slug": "sport-medical-sc-ct",
    "name": "Sport and Medical Sciences Academy",
    "nces": "090192001370",
    "state": "CT",
@@ -4242,7 +4242,7 @@
    "level": "middle"
   },
   {
-   "slug": "teachers-mem-global-studies-magnet-ms",
+   "slug": "teachers-mem-glo-ct",
    "name": "Teachers' Memorial Global Studies Magnet Middle School",
    "nces": "090312000674",
    "state": "CT",
@@ -4320,7 +4320,7 @@
    "level": "middle"
   },
   {
-   "slug": "three-rivers-middle-college-magnet",
+   "slug": "three-rivers-mid-ct",
    "name": "Three Rivers Middle College Magnet School",
    "nces": "090345001617",
    "state": "CT",
@@ -4463,7 +4463,7 @@
    "level": "middle"
   },
   {
-   "slug": "university-high-sci-eng",
+   "slug": "university-high-ct",
    "name": "University High School of Science and Engineering",
    "nces": "090192001381",
    "state": "CT",
@@ -4554,7 +4554,7 @@
    "level": "middle"
   },
   {
-   "slug": "warren-harding-hs-ct",
+   "slug": "warren-harding-h-ct",
    "name": "Warren Harding High School",
    "nces": "090045000067",
    "state": "CT",
@@ -4580,7 +4580,7 @@
    "level": "middle"
   },
   {
-   "slug": "waterbury-arts-magnet",
+   "slug": "waterbury-arts-m-ct",
    "name": "Waterbury Arts Magnet School",
    "nces": "090483001396",
    "state": "CT",
@@ -4593,7 +4593,7 @@
    "level": "high"
   },
   {
-   "slug": "waterbury-career-acad",
+   "slug": "waterbury-career-ct",
    "name": "Waterbury Career Academy",
    "nces": "090483001638",
    "state": "CT",
@@ -4775,7 +4775,7 @@
    "level": "middle"
   },
   {
-   "slug": "westside-middle-acad",
+   "slug": "westside-middle-ct",
    "name": "Westside Middle School Academy",
    "nces": "090102001691",
    "state": "CT",
@@ -4827,7 +4827,7 @@
    "level": "middle"
   },
   {
-   "slug": "whiting-forensic-hospital",
+   "slug": "whiting-forensic-ct",
    "name": "Whiting Forensic Hospital",
    "nces": "090002701922",
    "state": "CT",

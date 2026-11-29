@@ -9,16 +9,16 @@
   "total": 39715,
   "shardCount": 64,
   "shardBytes": {
-    "min": 106372,
-    "max": 125630,
-    "total": 7403484
+    "min": 105513,
+    "max": 123726,
+    "total": 7327431
   },
   "slugBudget": 19,
   "slugLadder": {
-    "rung1": 32425,
-    "rung2": 5604,
-    "rung3": 1599,
-    "rung4": 87,
+    "rung1": 24085,
+    "rung2": 13140,
+    "rung3": 2261,
+    "rung4": 229,
     "kept": 3
   },
   "byState": {

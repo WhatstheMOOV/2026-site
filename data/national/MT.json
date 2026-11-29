@@ -251,7 +251,7 @@
    "level": "high"
   },
   {
-   "slug": "barbara-gilligan-7-8",
+   "slug": "barbara-gilligan-mt",
    "name": "Barbara Gilligan 7-8",
    "nces": "300501001046",
    "state": "MT",
@@ -446,7 +446,7 @@
    "level": "high"
   },
   {
-   "slug": "billings-early-college",
+   "slug": "billings-early-c-mt",
    "name": "Billings Early College School",
    "nces": "300390001133",
    "state": "MT",
@@ -459,7 +459,7 @@
    "level": "high"
   },
   {
-   "slug": "billings-multilingual-acad-billings-mt-1132",
+   "slug": "billings-multil-8a4",
    "name": "Billings Multilingual Academy",
    "nces": "300390001132",
    "state": "MT",
@@ -472,7 +472,7 @@
    "level": "high"
   },
   {
-   "slug": "billings-multilingual-acad-billings-mt-1151",
+   "slug": "billings-multil-xhb",
    "name": "Billings Multilingual Academy",
    "nces": "300387001151",
    "state": "MT",
@@ -485,7 +485,7 @@
    "level": "middle"
   },
   {
-   "slug": "billings-opportunity",
+   "slug": "billings-opportu-mt",
    "name": "Billings Opportunity School",
    "nces": "300390001134",
    "state": "MT",
@@ -537,20 +537,7 @@
    "level": "middle"
   },
   {
-   "slug": "bitterroot-polytech-7-8",
-   "name": "Bitterroot Polytech 7-8",
-   "nces": "301326001150",
-   "state": "MT",
-   "city": "Hamilton",
-   "district": "Hamilton K-12 Schools",
-   "leaid": "3013260",
-   "zip": "99840",
-   "phone": "(406)363-2280",
-   "enrollment": 20,
-   "level": "middle"
-  },
-  {
-   "slug": "bitterroot-polytech-hs",
+   "slug": "bitterroo-hamilt-mt",
    "name": "Bitterroot Polytech HS",
    "nces": "301326001141",
    "state": "MT",
@@ -561,6 +548,19 @@
    "phone": "(406)363-2280",
    "enrollment": 87,
    "level": "high"
+  },
+  {
+   "slug": "bitterroot-polyt-mt",
+   "name": "Bitterroot Polytech 7-8",
+   "nces": "301326001150",
+   "state": "MT",
+   "city": "Hamilton",
+   "district": "Hamilton K-12 Schools",
+   "leaid": "3013260",
+   "zip": "99840",
+   "phone": "(406)363-2280",
+   "enrollment": 20,
+   "level": "middle"
   },
   {
    "slug": "bonner-6-8",
@@ -784,7 +784,7 @@
    "level": "high"
   },
   {
-   "slug": "c-anderson-middle-schl",
+   "slug": "c-anderson-middl-mt",
    "name": "C R Anderson Middle Schl",
    "nces": "300000500886",
    "state": "MT",
@@ -953,20 +953,7 @@
    "level": "high"
   },
   {
-   "slug": "chester-joplin-inverness-7-8",
-   "name": "Chester-Joplin-Inverness 7-8",
-   "nces": "300009800998",
-   "state": "MT",
-   "city": "Chester",
-   "district": "Chester-Joplin-Inverness El",
-   "leaid": "3000098",
-   "zip": "59522",
-   "phone": "(406)759-5108",
-   "enrollment": 30,
-   "level": "middle"
-  },
-  {
-   "slug": "chester-joplin-inverness-hs",
+   "slug": "chester-j-cheste-mt",
    "name": "Chester-Joplin-Inverness HS",
    "nces": "300010100179",
    "state": "MT",
@@ -977,6 +964,19 @@
    "phone": "(406)759-5108",
    "enrollment": 54,
    "level": "high"
+  },
+  {
+   "slug": "chester-joplin-i-mt",
+   "name": "Chester-Joplin-Inverness 7-8",
+   "nces": "300009800998",
+   "state": "MT",
+   "city": "Chester",
+   "district": "Chester-Joplin-Inverness El",
+   "leaid": "3000098",
+   "zip": "59522",
+   "phone": "(406)759-5108",
+   "enrollment": 30,
+   "level": "middle"
   },
   {
    "slug": "chief-joseph-ms-mt",
@@ -1096,7 +1096,7 @@
    "level": "high"
   },
   {
-   "slug": "columbia-falls-high-schl",
+   "slug": "columbia-falls-h-mt",
    "name": "Columbia Falls High Schl",
    "nces": "300714000203",
    "state": "MT",
@@ -1109,7 +1109,7 @@
    "level": "high"
   },
   {
-   "slug": "columbia-falls-jr-hs",
+   "slug": "columbia-falls-j-mt",
    "name": "Columbia Falls Jr HS",
    "nces": "300711000195",
    "state": "MT",
@@ -1187,7 +1187,7 @@
    "level": "high"
   },
   {
-   "slug": "csd-hs-rise-pathway-acad",
+   "slug": "csd-hs-rise-path-mt",
    "name": "CSD HS Rise Pathway Academy",
    "nces": "300741001140",
    "state": "MT",
@@ -1525,7 +1525,7 @@
    "level": "middle"
   },
   {
-   "slug": "east-ms-great-falls-mt",
+   "slug": "east-ms-great-mt",
    "name": "East Middle School",
    "nces": "301304000882",
    "state": "MT",
@@ -1759,19 +1759,6 @@
    "level": "high"
   },
   {
-   "slug": "florence-carlton-6-8",
-   "name": "Florence-Carlton 6-8",
-   "nces": "301110001039",
-   "state": "MT",
-   "city": "Florence",
-   "district": "Florence-Carlton K-12 Schls",
-   "leaid": "3011100",
-   "zip": "59833",
-   "phone": "(406)273-0587",
-   "enrollment": 180,
-   "level": "middle"
-  },
-  {
    "slug": "florence-carlton-hs",
    "name": "Florence-Carlton HS",
    "nces": "301110000301",
@@ -1783,6 +1770,19 @@
    "phone": "(406)273-6301",
    "enrollment": 237,
    "level": "high"
+  },
+  {
+   "slug": "florence-carlton-mt",
+   "name": "Florence-Carlton 6-8",
+   "nces": "301110001039",
+   "state": "MT",
+   "city": "Florence",
+   "district": "Florence-Carlton K-12 Schls",
+   "leaid": "3011100",
+   "zip": "59833",
+   "phone": "(406)273-0587",
+   "enrollment": 180,
+   "level": "middle"
   },
   {
    "slug": "forsyth-7-8",
@@ -1850,7 +1850,7 @@
    "level": "middle"
   },
   {
-   "slug": "frank-brattin-middle-schl",
+   "slug": "frank-brattin-mi-mt",
    "name": "Frank Brattin Middle Schl",
    "nces": "300705000874",
    "state": "MT",
@@ -1980,7 +1980,7 @@
    "level": "middle"
   },
   {
-   "slug": "gallatin-gateway-7-8",
+   "slug": "gallatin-gateway-mt",
    "name": "Gallatin Gateway 7-8",
    "nces": "301179000975",
    "state": "MT",
@@ -2357,7 +2357,7 @@
    "level": "middle"
   },
   {
-   "slug": "hays-lodge-pole-high-sch",
+   "slug": "hays-lodge-pole-mt",
    "name": "Hays-Lodge Pole High Sch",
    "nces": "301366000413",
    "state": "MT",
@@ -2448,7 +2448,7 @@
    "level": "high"
   },
   {
-   "slug": "hellgate-el-intermediate",
+   "slug": "hellgate-el-inte-mt",
    "name": "Hellgate El Intermediate",
    "nces": "301386001119",
    "state": "MT",
@@ -2617,7 +2617,7 @@
    "level": "middle"
   },
   {
-   "slug": "huntley-project-high-schl",
+   "slug": "huntley-project-mt",
    "name": "Huntley Project High Schl",
    "nces": "301470000452",
    "state": "MT",
@@ -2747,7 +2747,7 @@
    "level": "middle"
   },
   {
-   "slug": "kalispell-rising-wolf-ch",
+   "slug": "kalispell-rising-mt",
    "name": "Kalispell Rising Wolf Charter",
    "nces": "301542001137",
    "state": "MT",
@@ -3254,7 +3254,7 @@
    "level": "middle"
   },
   {
-   "slug": "missoula-connect-acad-hs",
+   "slug": "missoula-connect-mt",
    "name": "Missoula Connect Academy HS",
    "nces": "301854001149",
    "state": "MT",
@@ -3267,7 +3267,7 @@
    "level": "high"
   },
   {
-   "slug": "missoula-connect-acad-ms",
+   "slug": "missoula-missou-mt",
    "name": "Missoula Connect Academy MS",
    "nces": "301857001155",
    "state": "MT",
@@ -3293,7 +3293,7 @@
    "level": "middle"
   },
   {
-   "slug": "montana-city-middle-schl",
+   "slug": "montana-city-mid-mt",
    "name": "Montana City Middle Schl",
    "nces": "301878000990",
    "state": "MT",
@@ -3332,20 +3332,7 @@
    "level": "high"
   },
   {
-   "slug": "mt-ascension-learning-ac-hs",
-   "name": "Mount Ascension Learning Ac HS",
-   "nces": "301383001144",
-   "state": "MT",
-   "city": "Helena",
-   "district": "Helena H S",
-   "leaid": "3013830",
-   "zip": "59601",
-   "phone": "(406)324-2000",
-   "enrollment": 43,
-   "level": "high"
-  },
-  {
-   "slug": "mt-ascension-learning-ac-ms",
+   "slug": "mt-ascens-helena-mt",
    "name": "Mount Ascension Learning Ac MS",
    "nces": "300000501153",
    "state": "MT",
@@ -3356,6 +3343,19 @@
    "phone": "(406)324-2000",
    "enrollment": 22,
    "level": "middle"
+  },
+  {
+   "slug": "mt-ascension-lea-mt",
+   "name": "Mount Ascension Learning Ac HS",
+   "nces": "301383001144",
+   "state": "MT",
+   "city": "Helena",
+   "district": "Helena H S",
+   "leaid": "3013830",
+   "zip": "59601",
+   "phone": "(406)324-2000",
+   "enrollment": 43,
+   "level": "high"
   },
   {
    "slug": "mt-sch-deaf-blnd-hs",
@@ -3579,20 +3579,7 @@
    "level": "middle"
   },
   {
-   "slug": "pine-hills-youth-corr-facil-el",
-   "name": "Pine Hills Youth Corr Facil El",
-   "nces": "300009100138",
-   "state": "MT",
-   "city": "Miles City",
-   "district": "Dept of Corrections-Youth",
-   "leaid": "3000091",
-   "zip": "59301",
-   "phone": "(406)232-1377",
-   "enrollment": 3,
-   "level": "middle"
-  },
-  {
-   "slug": "pine-hills-youth-corr-facil-hs",
+   "slug": "pine-hills-miles-mt",
    "name": "Pine Hills Youth Corr Facil HS",
    "nces": "300009100861",
    "state": "MT",
@@ -3603,6 +3590,19 @@
    "phone": "(406)232-1377",
    "enrollment": 27,
    "level": "high"
+  },
+  {
+   "slug": "pine-hills-youth-mt",
+   "name": "Pine Hills Youth Corr Facil El",
+   "nces": "300009100138",
+   "state": "MT",
+   "city": "Miles City",
+   "district": "Dept of Corrections-Youth",
+   "leaid": "3000091",
+   "zip": "59301",
+   "phone": "(406)232-1377",
+   "enrollment": 3,
+   "level": "middle"
   },
   {
    "slug": "plains-7-8",
@@ -3787,7 +3787,7 @@
    "level": "middle"
   },
   {
-   "slug": "powder-river-co-dist-hs",
+   "slug": "powder-river-co-mt",
    "name": "Powder River Co Dist High",
    "nces": "300486000119",
    "state": "MT",
@@ -3982,19 +3982,6 @@
    "level": "high"
   },
   {
-   "slug": "rise-ch-distance-7-8",
-   "name": "Rise Charter & Distance 7-8",
-   "nces": "300741001157",
-   "state": "MT",
-   "city": "Corvallis",
-   "district": "Corvallis K-12 Schools",
-   "leaid": "3007410",
-   "zip": "59828",
-   "phone": "(406)381-5364",
-   "enrollment": 42,
-   "level": "middle"
-  },
-  {
    "slug": "rise-ch-distance-hs",
    "name": "Rise Charter & Distance HS",
    "nces": "300741001139",
@@ -4008,7 +3995,20 @@
    "level": "high"
   },
   {
-   "slug": "rise-ch-pathways-7-8",
+   "slug": "rise-ch-distance-mt",
+   "name": "Rise Charter & Distance 7-8",
+   "nces": "300741001157",
+   "state": "MT",
+   "city": "Corvallis",
+   "district": "Corvallis K-12 Schools",
+   "leaid": "3007410",
+   "zip": "59828",
+   "phone": "(406)381-5364",
+   "enrollment": 42,
+   "level": "middle"
+  },
+  {
+   "slug": "rise-ch-pathways-mt",
    "name": "Rise Charter & Pathways 7-8",
    "nces": "300741001159",
    "state": "MT",
@@ -4450,7 +4450,7 @@
    "level": "middle"
   },
   {
-   "slug": "shields-valley-high-schl",
+   "slug": "shields-valley-h-mt",
    "name": "Shields Valley High Schl",
    "nces": "300093301026",
    "state": "MT",
@@ -4515,7 +4515,7 @@
    "level": "high"
   },
   {
-   "slug": "sleeping-giant-middle-sch",
+   "slug": "sleeping-giant-m-mt",
    "name": "Sleeping Giant Middle Sch",
    "nces": "301688001021",
    "state": "MT",
@@ -4749,7 +4749,7 @@
    "level": "middle"
   },
   {
-   "slug": "sweet-grass-co-high-schl",
+   "slug": "sweet-grass-co-h-mt",
    "name": "Sweet Grass Co High Schl",
    "nces": "302556000732",
    "state": "MT",
@@ -4814,7 +4814,7 @@
    "level": "middle"
   },
   {
-   "slug": "thompson-falls-high-schl",
+   "slug": "thompson-falls-h-mt",
    "name": "Thompson Falls High Schl",
    "nces": "302610000738",
    "state": "MT",
@@ -5087,20 +5087,7 @@
    "level": "high"
   },
   {
-   "slug": "washington-middle-6-8",
-   "name": "Washington Middle School 6-8",
-   "nces": "301841000561",
-   "state": "MT",
-   "city": "Miles City",
-   "district": "Miles City Elem",
-   "leaid": "3018410",
-   "zip": "59301",
-   "phone": "(406)234-2084",
-   "enrollment": 326,
-   "level": "middle"
-  },
-  {
-   "slug": "washington-ms-glendive-mt",
+   "slug": "washingto-glendi-mt",
    "name": "Washington Middle School",
    "nces": "301251000952",
    "state": "MT",
@@ -5113,7 +5100,7 @@
    "level": "middle"
   },
   {
-   "slug": "washington-ms-missoula-mt",
+   "slug": "washingto-missou-mt",
    "name": "Washington Middle School",
    "nces": "301857000581",
    "state": "MT",
@@ -5123,6 +5110,19 @@
    "zip": "59801",
    "phone": "(406)542-4085",
    "enrollment": 669,
+   "level": "middle"
+  },
+  {
+   "slug": "washington-middl-mt",
+   "name": "Washington Middle School 6-8",
+   "nces": "301841000561",
+   "state": "MT",
+   "city": "Miles City",
+   "district": "Miles City Elem",
+   "leaid": "3018410",
+   "zip": "59301",
+   "phone": "(406)234-2084",
+   "enrollment": 326,
    "level": "middle"
   },
   {
@@ -5165,20 +5165,7 @@
    "level": "high"
   },
   {
-   "slug": "white-sulphur-springs-7-8",
-   "name": "White Sulphur Springs 7-8",
-   "nces": "302877001006",
-   "state": "MT",
-   "city": "White Sulphur Springs",
-   "district": "White Sulphur Spgs K-12",
-   "leaid": "3028770",
-   "zip": "59645",
-   "phone": "(406)547-3351",
-   "enrollment": 20,
-   "level": "middle"
-  },
-  {
-   "slug": "white-sulphur-springs-hs",
+   "slug": "white-sulp-white-mt",
    "name": "White Sulphur Springs HS",
    "nces": "302877000803",
    "state": "MT",
@@ -5189,6 +5176,19 @@
    "phone": "(406)547-3351",
    "enrollment": 54,
    "level": "high"
+  },
+  {
+   "slug": "white-sulphur-sp-mt",
+   "name": "White Sulphur Springs 7-8",
+   "nces": "302877001006",
+   "state": "MT",
+   "city": "White Sulphur Springs",
+   "district": "White Sulphur Spgs K-12",
+   "leaid": "3028770",
+   "zip": "59645",
+   "phone": "(406)547-3351",
+   "enrollment": 20,
+   "level": "middle"
   },
   {
    "slug": "whitefish-hs",
@@ -5204,7 +5204,7 @@
    "level": "high"
   },
   {
-   "slug": "whitefish-middle-5-8",
+   "slug": "whitefish-middle-mt",
    "name": "Whitefish Middle 5-8",
    "nces": "302774000830",
    "state": "MT",
@@ -5438,7 +5438,7 @@
    "level": "middle"
   },
   {
-   "slug": "yellowstone-acad-7-8",
+   "slug": "yellowstone-acad-mt",
    "name": "Yellowstone Academy 7-8",
    "nces": "302886001114",
    "state": "MT",

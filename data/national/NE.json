@@ -30,7 +30,7 @@
    "level": "high"
   },
   {
-   "slug": "adams-central-jr-sr-high-sch",
+   "slug": "adams-central-jr-ne",
    "name": "Adams Central Jr-Sr High Sch",
    "nces": "310277000003",
    "state": "NE",
@@ -95,7 +95,7 @@
    "level": "middle"
   },
   {
-   "slug": "alice-buffett-magnet-ms",
+   "slug": "alice-buffett-ma-ne",
    "name": "Alice Buffett Magnet Middle School",
    "nces": "317482001431",
    "state": "NE",
@@ -160,7 +160,7 @@
    "level": "high"
   },
   {
-   "slug": "alternatives-success-sch",
+   "slug": "alternatives-suc-ne",
    "name": "Alternatives for Success Sch",
    "nces": "317443001040",
    "state": "NE",
@@ -277,7 +277,7 @@
    "level": "high"
   },
   {
-   "slug": "arts-humanities-focus-prgm",
+   "slug": "arts-humanities-ne",
    "name": "Arts & Humanities Focus Prgm",
    "nces": "317284000681",
    "state": "NE",
@@ -290,20 +290,7 @@
    "level": "high"
   },
   {
-   "slug": "ashland-greenwood-hs",
-   "name": "Ashland-Greenwood High School",
-   "nces": "310003400035",
-   "state": "NE",
-   "city": "Ashland",
-   "district": "Ashland-Greenwood Public Schs",
-   "leaid": "3100034",
-   "zip": "68003",
-   "phone": "(402)944-2117",
-   "enrollment": 322,
-   "level": "high"
-  },
-  {
-   "slug": "ashland-greenwood-ms",
+   "slug": "ashland-g-ashlan-ne",
    "name": "Ashland-Greenwood Middle School",
    "nces": "310003401927",
    "state": "NE",
@@ -314,6 +301,19 @@
    "phone": "(402)944-2114",
    "enrollment": 247,
    "level": "middle"
+  },
+  {
+   "slug": "ashland-greenwoo-ne",
+   "name": "Ashland-Greenwood High School",
+   "nces": "310003400035",
+   "state": "NE",
+   "city": "Ashland",
+   "district": "Ashland-Greenwood Public Schs",
+   "leaid": "3100034",
+   "zip": "68003",
+   "phone": "(402)944-2117",
+   "enrollment": 322,
+   "level": "high"
   },
   {
    "slug": "aspen-creek-ms",
@@ -394,7 +394,7 @@
    "level": "high"
   },
   {
-   "slug": "bancroft-rosalie-jr-sr-hs",
+   "slug": "bancroft-rosalie-ne",
    "name": "Bancroft-Rosalie Jr/Sr High School",
    "nces": "310344000049",
    "state": "NE",
@@ -459,7 +459,7 @@
    "level": "high"
   },
   {
-   "slug": "bay-high-focus-program",
+   "slug": "bay-high-focus-p-ne",
    "name": "Bay High Focus Program",
    "nces": "317284002443",
    "state": "NE",
@@ -641,7 +641,7 @@
    "level": "middle"
   },
   {
-   "slug": "blackburn-alternative-program",
+   "slug": "blackburn-altern-ne",
    "name": "Blackburn Alternative Program",
    "nces": "317482001391",
    "state": "NE",
@@ -745,7 +745,7 @@
    "level": "middle"
   },
   {
-   "slug": "boyd-co-high-spencer",
+   "slug": "boyd-co-high-spe-ne",
    "name": "Boyd County High School (Spencer)",
    "nces": "310018702354",
    "state": "NE",
@@ -758,7 +758,7 @@
    "level": "high"
   },
   {
-   "slug": "boyd-co-middle-spencer",
+   "slug": "boyd-co-middle-s-ne",
    "name": "Boyd County Middle School (Spencer)",
    "nces": "310018702355",
    "state": "NE",
@@ -771,7 +771,7 @@
    "level": "middle"
   },
   {
-   "slug": "boys-town-intervention-assessment",
+   "slug": "boys-town-interv-ne",
    "name": "Boys Town Intervention and Assessment School",
    "nces": "310014602263",
    "state": "NE",
@@ -836,20 +836,7 @@
    "level": "middle"
   },
   {
-   "slug": "bruning-davenport-hs",
-   "name": "Bruning-Davenport High School",
-   "nces": "310012400853",
-   "state": "NE",
-   "city": "Bruning",
-   "district": "Bruning-Davenport Unified Sys",
-   "leaid": "3100124",
-   "zip": "68322",
-   "phone": "(402)353-4685",
-   "enrollment": 50,
-   "level": "high"
-  },
-  {
-   "slug": "bruning-davenport-middle-sch",
+   "slug": "bruning-d-davenp-ne",
    "name": "Bruning-Davenport Middle Sch",
    "nces": "310012400865",
    "state": "NE",
@@ -860,6 +847,19 @@
    "phone": "(402)364-2225",
    "enrollment": 51,
    "level": "middle"
+  },
+  {
+   "slug": "bruning-davenpor-ne",
+   "name": "Bruning-Davenport High School",
+   "nces": "310012400853",
+   "state": "NE",
+   "city": "Bruning",
+   "district": "Bruning-Davenport Unified Sys",
+   "leaid": "3100124",
+   "zip": "68322",
+   "phone": "(402)353-4685",
+   "enrollment": 50,
+   "level": "high"
   },
   {
    "slug": "bryan-community",
@@ -1005,7 +1005,7 @@
    "level": "high"
   },
   {
-   "slug": "career-pathways-institute",
+   "slug": "career-pathways-ne",
    "name": "Career Pathways Institute",
    "nces": "310001602324",
    "state": "NE",
@@ -1109,7 +1109,7 @@
    "level": "high"
   },
   {
-   "slug": "central-valley-hs-ne",
+   "slug": "central-valley-h-ne",
    "name": "Central Valley High School",
    "nces": "310018502310",
    "state": "NE",
@@ -1356,7 +1356,7 @@
    "level": "middle"
   },
   {
-   "slug": "creighton-comm-high-sch",
+   "slug": "creighton-comm-h-ne",
    "name": "Creighton Community High Sch",
    "nces": "310555000179",
    "state": "NE",
@@ -1460,7 +1460,7 @@
    "level": "middle"
   },
   {
-   "slug": "david-city-secondary",
+   "slug": "david-city-secon-ne",
    "name": "David City Secondary School",
    "nces": "310000200192",
    "state": "NE",
@@ -1499,7 +1499,7 @@
    "level": "high"
   },
   {
-   "slug": "diller-odell-secondary",
+   "slug": "diller-odell-sec-ne",
    "name": "Diller-Odell Secondary School",
    "nces": "310012500744",
    "state": "NE",
@@ -1512,7 +1512,7 @@
    "level": "high"
   },
   {
-   "slug": "doniphan-trumbull-secondary",
+   "slug": "doniphan-trumbul-ne",
    "name": "Doniphan-Trumbull Secondary",
    "nces": "310012100750",
    "state": "NE",
@@ -1538,7 +1538,7 @@
    "level": "high"
   },
   {
-   "slug": "douglas-co-falcon-achievement-ctr",
+   "slug": "douglas-co-falco-ne",
    "name": "Douglas Co West Falcon Achievement Center",
    "nces": "310016502358",
    "state": "NE",
@@ -1577,7 +1577,7 @@
    "level": "middle"
   },
   {
-   "slug": "douglas-co-youth-ctr",
+   "slug": "douglas-co-youth-ne",
    "name": "Douglas County Youth Center",
    "nces": "310014701538",
    "state": "NE",
@@ -1590,7 +1590,7 @@
    "level": "high"
   },
   {
-   "slug": "dundy-co-stratton-hs",
+   "slug": "dundy-co-stratto-ne",
    "name": "Dundy Co Stratton High School",
    "nces": "310007701885",
    "state": "NE",
@@ -1603,7 +1603,7 @@
    "level": "high"
   },
   {
-   "slug": "educational-service-unit-5",
+   "slug": "educational-serv-ne",
    "name": "Educational Service Unit 5",
    "nces": "318005001964",
    "state": "NE",
@@ -1642,7 +1642,7 @@
    "level": "high"
   },
   {
-   "slug": "elkhorn-grandview-ms",
+   "slug": "elkhorn-grandvie-ne",
    "name": "Elkhorn Grandview Middle School",
    "nces": "317011002305",
    "state": "NE",
@@ -1694,7 +1694,7 @@
    "level": "high"
   },
   {
-   "slug": "elkhorn-ridge-ms-omaha-ne-2182",
+   "slug": "elkhorn-ridge-m-yrq",
    "name": "Elkhorn Ridge Middle School",
    "nces": "317011002182",
    "state": "NE",
@@ -1707,7 +1707,7 @@
    "level": "middle"
   },
   {
-   "slug": "elkhorn-ridge-ms-omaha-ne-2426",
+   "slug": "elkhorn-ridge-m-yyi",
    "name": "Elkhorn North Ridge Middle School",
    "nces": "317011002426",
    "state": "NE",
@@ -1746,7 +1746,7 @@
    "level": "high"
   },
   {
-   "slug": "elkhorn-valley-view-ms",
+   "slug": "elkhorn-valley-v-ne",
    "name": "Elkhorn Valley View Middle School",
    "nces": "317011002245",
    "state": "NE",
@@ -1772,7 +1772,7 @@
    "level": "high"
   },
   {
-   "slug": "elmwood-murdock-jr-sr-high-sch",
+   "slug": "elmwood-murdock-ne",
    "name": "Elmwood-Murdock Jr/Sr High Sch",
    "nces": "310199201992",
    "state": "NE",
@@ -1824,7 +1824,7 @@
    "level": "middle"
   },
   {
-   "slug": "esl-teen-literacy-program",
+   "slug": "esl-teen-literac-ne",
    "name": "Esl Teen Literacy Program",
    "nces": "317482002258",
    "state": "NE",
@@ -2058,7 +2058,7 @@
    "level": "high"
   },
   {
-   "slug": "gateway-to-college-program",
+   "slug": "gateway-to-colle-ne",
    "name": "Gateway to College Program",
    "nces": "317482002247",
    "state": "NE",
@@ -2071,7 +2071,7 @@
    "level": "high"
   },
   {
-   "slug": "gerald-otte-blair-middle-sch",
+   "slug": "gerald-otte-blai-ne",
    "name": "Gerald Otte Blair Middle Sch",
    "nces": "310410000516",
    "state": "NE",
@@ -2175,7 +2175,7 @@
    "level": "middle"
   },
   {
-   "slug": "gothenburg-secondary",
+   "slug": "gothenburg-secon-ne",
    "name": "Gothenburg Secondary School",
    "nces": "317110001012",
    "state": "NE",
@@ -2266,7 +2266,7 @@
    "level": "high"
   },
   {
-   "slug": "harms-adv-tech-ctr-wncc",
+   "slug": "harms-adv-tech-c-ne",
    "name": "Harms Adv Tech Center-Wncc",
    "nces": "318013002212",
    "state": "NE",
@@ -2292,7 +2292,7 @@
    "level": "middle"
   },
   {
-   "slug": "hartington-newcastle-hs",
+   "slug": "hartington-newca-ne",
    "name": "Hartington Newcastle High School",
    "nces": "317152001047",
    "state": "NE",
@@ -2396,7 +2396,7 @@
    "level": "high"
   },
   {
-   "slug": "heartland-comm-high-sch",
+   "slug": "heartland-comm-h-ne",
    "name": "Heartland Community High Sch",
    "nces": "310011700602",
    "state": "NE",
@@ -2500,7 +2500,7 @@
    "level": "high"
   },
   {
-   "slug": "high-plains-comm-jr-sr-hs",
+   "slug": "high-plains-comm-ne",
    "name": "High Plains Community Jr/Sr High School",
    "nces": "310012300815",
    "state": "NE",
@@ -2513,7 +2513,7 @@
    "level": "high"
   },
   {
-   "slug": "high-student-support-program",
+   "slug": "high-student-sup-ne",
    "name": "High School Student Support Program",
    "nces": "317284001039",
    "state": "NE",
@@ -2526,7 +2526,7 @@
    "level": "high"
   },
   {
-   "slug": "hitchcock-co-jr-sr-hs",
+   "slug": "hitchcock-co-jr-ne",
    "name": "Hitchcock Co Jr/Sr High School",
    "nces": "310012001562",
    "state": "NE",
@@ -2747,7 +2747,7 @@
    "level": "middle"
   },
   {
-   "slug": "johnson-co-central-hs",
+   "slug": "johnson-co-centr-ne",
    "name": "Johnson Co Central High School",
    "nces": "310017602009",
    "state": "NE",
@@ -2760,7 +2760,7 @@
    "level": "high"
   },
   {
-   "slug": "johnson-co-central-middle-sch",
+   "slug": "johnson-co-cook-ne",
    "name": "Johnson Co Central Middle Sch",
    "nces": "310017602022",
    "state": "NE",
@@ -2773,7 +2773,7 @@
    "level": "middle"
   },
   {
-   "slug": "johnson-crossing-academic-ctr-5-6",
+   "slug": "johnson-crossing-ne",
    "name": "Johnson Crossing Academic Center (5-6)",
    "nces": "317071002246",
    "state": "NE",
@@ -2786,7 +2786,7 @@
    "level": "middle"
   },
   {
-   "slug": "jr-sr-high-at-palmyra",
+   "slug": "jr-sr-high-at-pa-ne",
    "name": "Jr-Sr High School at Palmyra",
    "nces": "317521001470",
    "state": "NE",
@@ -2799,7 +2799,7 @@
    "level": "high"
   },
   {
-   "slug": "jr-sr-high-at-sumner",
+   "slug": "jr-sr-high-at-su-ne",
    "name": "Junior-Senior High at Sumner",
    "nces": "317734001642",
    "state": "NE",
@@ -2825,7 +2825,7 @@
    "level": "high"
   },
   {
-   "slug": "keith-lutz-horizon-hs",
+   "slug": "keith-lutz-horiz-ne",
    "name": "Keith Lutz Horizon High School",
    "nces": "317374002375",
    "state": "NE",
@@ -2890,7 +2890,7 @@
    "level": "high"
   },
   {
-   "slug": "king-sci-tech-magnet-ms",
+   "slug": "king-sci-tech-ma-ne",
    "name": "King Science/Tech Magnet Middle School",
    "nces": "317482001940",
    "state": "NE",
@@ -2942,20 +2942,7 @@
    "level": "middle"
   },
   {
-   "slug": "laurel-concord-coleridge-hs",
-   "name": "Laurel-Concord-Coleridge High School",
-   "nces": "310000401122",
-   "state": "NE",
-   "city": "Laurel",
-   "district": "Laurel-Concord-Coleridge School",
-   "leaid": "3100004",
-   "zip": "68745",
-   "phone": "(402)256-3133",
-   "enrollment": 135,
-   "level": "high"
-  },
-  {
-   "slug": "laurel-concord-coleridge-ms",
+   "slug": "laurel-co-coleri-ne",
    "name": "Laurel-Concord-Coleridge Middle School",
    "nces": "310000402195",
    "state": "NE",
@@ -2966,6 +2953,19 @@
    "phone": "(402)256-3133",
    "enrollment": 82,
    "level": "middle"
+  },
+  {
+   "slug": "laurel-concord-c-ne",
+   "name": "Laurel-Concord-Coleridge High School",
+   "nces": "310000401122",
+   "state": "NE",
+   "city": "Laurel",
+   "district": "Laurel-Concord-Coleridge School",
+   "leaid": "3100004",
+   "zip": "68745",
+   "phone": "(402)256-3133",
+   "enrollment": 135,
+   "level": "high"
   },
   {
    "slug": "lawrence-nelson-hs",
@@ -3020,7 +3020,7 @@
    "level": "high"
   },
   {
-   "slug": "lewis-clark-ms-bellevue-ne",
+   "slug": "lewis-cla-bellev-ne",
    "name": "Lewis & Clark Middle School",
    "nces": "310381002001",
    "state": "NE",
@@ -3033,7 +3033,7 @@
    "level": "middle"
   },
   {
-   "slug": "lewis-clark-ms-omaha-ne",
+   "slug": "lewis-clar-omaha-ne",
    "name": "Lewis & Clark Middle School",
    "nces": "317482001399",
    "state": "NE",
@@ -3293,7 +3293,7 @@
    "level": "high"
   },
   {
-   "slug": "lps-graduation-pathways-program",
+   "slug": "lps-graduation-p-ne",
    "name": "Lps Graduation Pathways Program",
    "nces": "317284002382",
    "state": "NE",
@@ -3332,7 +3332,7 @@
    "level": "high"
   },
   {
-   "slug": "madison-ms-madison-ne",
+   "slug": "madison-m-madiso-ne",
    "name": "Madison Middle School",
    "nces": "317323000599",
    "state": "NE",
@@ -3345,7 +3345,7 @@
    "level": "middle"
   },
   {
-   "slug": "madison-ms-north-platte-ne",
+   "slug": "madison-ms-north-ne",
    "name": "Madison Middle School",
    "nces": "310002201327",
    "state": "NE",
@@ -3397,7 +3397,7 @@
    "level": "high"
   },
   {
-   "slug": "mc-cook-alternative-education",
+   "slug": "mc-cook-alternat-ne",
    "name": "Mc Cook Alternative Education",
    "nces": "317347001233",
    "state": "NE",
@@ -3449,7 +3449,7 @@
    "level": "middle"
   },
   {
-   "slug": "mc-pherson-co-secondary",
+   "slug": "mc-pherson-co-se-ne",
    "name": "Mc Pherson County Secondary School",
    "nces": "317356001229",
    "state": "NE",
@@ -3475,7 +3475,7 @@
    "level": "high"
   },
   {
-   "slug": "mccool-junction-jr-sr-high-sch",
+   "slug": "mccool-junction-ne",
    "name": "Mccool Junction Jr-Sr High Sch",
    "nces": "317350001227",
    "state": "NE",
@@ -3579,7 +3579,7 @@
    "level": "middle"
   },
   {
-   "slug": "middle-student-support-program",
+   "slug": "middle-student-s-ne",
    "name": "Middle School Student Support Program",
    "nces": "317284002374",
    "state": "NE",
@@ -3839,7 +3839,7 @@
    "level": "middle"
   },
   {
-   "slug": "nathan-hale-magnet-ms",
+   "slug": "nathan-hale-magn-ne",
    "name": "Nathan Hale Magnet Middle School",
    "nces": "317482001384",
    "state": "NE",
@@ -3865,7 +3865,7 @@
    "level": "high"
   },
   {
-   "slug": "ne-ne-juvenile-services",
+   "slug": "ne-ne-juvenile-s-ne",
    "name": "Northeast Ne Juvenile Services",
    "nces": "310015401728",
    "state": "NE",
@@ -4086,45 +4086,6 @@
    "level": "high"
   },
   {
-   "slug": "northwest-hs-grand-island-ne",
-   "name": "Northwest High School",
-   "nces": "317458001333",
-   "state": "NE",
-   "city": "Grand Island",
-   "district": "Northwest Public Schools",
-   "leaid": "3174580",
-   "zip": "68803",
-   "phone": "(308)385-6394",
-   "enrollment": 680,
-   "level": "high"
-  },
-  {
-   "slug": "northwest-hs-lincoln-ne",
-   "name": "Northwest High School",
-   "nces": "317284002441",
-   "state": "NE",
-   "city": "Lincoln",
-   "district": "Lincoln Public Schools",
-   "leaid": "3172840",
-   "zip": "68524",
-   "phone": "(402)436-1314",
-   "enrollment": 1017,
-   "level": "high"
-  },
-  {
-   "slug": "northwest-hs-omaha-ne",
-   "name": "Northwest High School",
-   "nces": "317482001417",
-   "state": "NE",
-   "city": "Omaha",
-   "district": "Omaha Public Schools",
-   "leaid": "3174820",
-   "zip": "68134",
-   "phone": "(531)299-2740",
-   "enrollment": 1517,
-   "level": "high"
-  },
-  {
    "slug": "nova-alternative",
    "name": "Nova Alternative School",
    "nces": "310014501480",
@@ -4138,7 +4099,7 @@
    "level": "high"
   },
   {
-   "slug": "nuernberger-education-ctr",
+   "slug": "nuernberger-educ-ne",
    "name": "Nuernberger Education Center",
    "nces": "317284002121",
    "state": "NE",
@@ -4149,6 +4110,45 @@
    "phone": "(402)436-1255",
    "enrollment": null,
    "level": "middle"
+  },
+  {
+   "slug": "nw-hs-grand-ne",
+   "name": "Northwest High School",
+   "nces": "317458001333",
+   "state": "NE",
+   "city": "Grand Island",
+   "district": "Northwest Public Schools",
+   "leaid": "3174580",
+   "zip": "68803",
+   "phone": "(308)385-6394",
+   "enrollment": 680,
+   "level": "high"
+  },
+  {
+   "slug": "nw-hs-lincol-ne",
+   "name": "Northwest High School",
+   "nces": "317284002441",
+   "state": "NE",
+   "city": "Lincoln",
+   "district": "Lincoln Public Schools",
+   "leaid": "3172840",
+   "zip": "68524",
+   "phone": "(402)436-1314",
+   "enrollment": 1017,
+   "level": "high"
+  },
+  {
+   "slug": "nw-hs-omaha-ne",
+   "name": "Northwest High School",
+   "nces": "317482001417",
+   "state": "NE",
+   "city": "Omaha",
+   "district": "Omaha Public Schools",
+   "leaid": "3174820",
+   "zip": "68134",
+   "phone": "(531)299-2740",
+   "enrollment": 1517,
+   "level": "high"
   },
   {
    "slug": "o-neill-hs",
@@ -4164,7 +4164,7 @@
    "level": "high"
   },
   {
-   "slug": "oakland-craig-jr-shs",
+   "slug": "oakland-craig-jr-ne",
    "name": "Oakland Craig Junior-Senior High",
    "nces": "317464001336",
    "state": "NE",
@@ -4333,7 +4333,7 @@
    "level": "middle"
   },
   {
-   "slug": "panhandle-beginnings-day-treatment",
+   "slug": "panhandle-beginn-ne",
    "name": "Panhandle Beginnings Day Treatment",
    "nces": "318013002421",
    "state": "NE",
@@ -4346,7 +4346,7 @@
    "level": "middle"
   },
   {
-   "slug": "papillion-la-vista-hs",
+   "slug": "papillion-la-vis-ne",
    "name": "Papillion La Vista South Hs",
    "nces": "317527001389",
    "state": "NE",
@@ -4356,19 +4356,6 @@
    "zip": "68046",
    "phone": "(402)829-4600",
    "enrollment": 2038,
-   "level": "high"
-  },
-  {
-   "slug": "papillion-la-vista-shs",
-   "name": "Papillion La Vista Senior High",
-   "nces": "317527001478",
-   "state": "NE",
-   "city": "Papillion",
-   "district": "Papillion La Vista Community Schools",
-   "leaid": "3175270",
-   "zip": "68046",
-   "phone": "(402)898-0400",
-   "enrollment": 1867,
    "level": "high"
   },
   {
@@ -4383,6 +4370,19 @@
    "phone": "(402)898-0424",
    "enrollment": 635,
    "level": "middle"
+  },
+  {
+   "slug": "papillion-papill-ne",
+   "name": "Papillion La Vista Senior High",
+   "nces": "317527001478",
+   "state": "NE",
+   "city": "Papillion",
+   "district": "Papillion La Vista Community Schools",
+   "leaid": "3175270",
+   "zip": "68046",
+   "phone": "(402)898-0400",
+   "enrollment": 1867,
+   "level": "high"
   },
   {
    "slug": "park-ms-ne",
@@ -4411,7 +4411,7 @@
    "level": "high"
   },
   {
-   "slug": "pathfinder-ed-prg-lancaster-co",
+   "slug": "pathfinder-ed-pr-ne",
    "name": "Pathfinder Ed Prg-Lancaster Co",
    "nces": "310015101708",
    "state": "NE",
@@ -4424,7 +4424,7 @@
    "level": "high"
   },
   {
-   "slug": "patrick-thomas-juvenile-cntr",
+   "slug": "patrick-thomas-j-ne",
    "name": "Patrick J Thomas Juvenile Cntr",
    "nces": "310016001762",
    "state": "NE",
@@ -4437,7 +4437,7 @@
    "level": "high"
   },
   {
-   "slug": "pawnee-city-secondary",
+   "slug": "pawnee-city-seco-ne",
    "name": "Pawnee City Secondary School",
    "nces": "317533001485",
    "state": "NE",
@@ -4502,7 +4502,7 @@
    "level": "high"
   },
   {
-   "slug": "pine-ridge-job-corps",
+   "slug": "pine-ridge-job-c-ne",
    "name": "Pine Ridge Job Corps",
    "nces": "310004701868",
    "state": "NE",
@@ -4528,7 +4528,7 @@
    "level": "high"
   },
   {
-   "slug": "platteview-central-jr-hs",
+   "slug": "platteview-centr-ne",
    "name": "Platteview Central Jr High School",
    "nces": "317563001902",
    "state": "NE",
@@ -4918,7 +4918,7 @@
    "level": "high"
   },
   {
-   "slug": "scribner-snyder-secondary-sch",
+   "slug": "scribner-snyder-ne",
    "name": "Scribner-Snyder Secondary Sch",
    "nces": "310007601585",
    "state": "NE",
@@ -4931,7 +4931,7 @@
    "level": "high"
   },
   {
-   "slug": "secondary-sch-at-raymond",
+   "slug": "secondary-sch-at-ne",
    "name": "Secondary Sch at Raymond",
    "nces": "310495000137",
    "state": "NE",
@@ -4944,7 +4944,7 @@
    "level": "high"
   },
   {
-   "slug": "secondary-success-program",
+   "slug": "secondary-succes-ne",
    "name": "Secondary Success Program",
    "nces": "317482002248",
    "state": "NE",
@@ -4983,20 +4983,7 @@
    "level": "middle"
   },
   {
-   "slug": "shelby-rising-city-hs",
-   "name": "Shelby - Rising City High School",
-   "nces": "317659001594",
-   "state": "NE",
-   "city": "Shelby",
-   "district": "Shelby - Rising City Public Schools",
-   "leaid": "3176590",
-   "zip": "68662",
-   "phone": "(402)527-5946",
-   "enrollment": 112,
-   "level": "high"
-  },
-  {
-   "slug": "shelby-rising-city-ms",
+   "slug": "shelby-ri-shelby-ne",
    "name": "Shelby - Rising City Middle School",
    "nces": "317659002257",
    "state": "NE",
@@ -5007,6 +4994,19 @@
    "phone": "(402)527-5946",
    "enrollment": 90,
    "level": "middle"
+  },
+  {
+   "slug": "shelby-rising-ci-ne",
+   "name": "Shelby - Rising City High School",
+   "nces": "317659001594",
+   "state": "NE",
+   "city": "Shelby",
+   "district": "Shelby - Rising City Public Schools",
+   "leaid": "3176590",
+   "zip": "68662",
+   "phone": "(402)527-5946",
+   "enrollment": 112,
+   "level": "high"
   },
   {
    "slug": "shelton-hs-ne",
@@ -5139,7 +5139,7 @@
    "level": "high"
   },
   {
-   "slug": "southern-valley-jr-sr-hs",
+   "slug": "southern-valley-ne",
    "name": "Southern Valley Jr/Sr High",
    "nces": "310010901464",
    "state": "NE",
@@ -5178,7 +5178,7 @@
    "level": "middle"
   },
   {
-   "slug": "special-ed-yankee-hill-program",
+   "slug": "special-ed-yanke-ne",
    "name": "Special Ed Yankee Hill Program",
    "nces": "317284000755",
    "state": "NE",
@@ -5412,20 +5412,7 @@
    "level": "high"
   },
   {
-   "slug": "transition-program-at-unmc-nebraska-medicine",
-   "name": "Transition Program at Unmc Nebraska Medicine",
-   "nces": "317482002314",
-   "state": "NE",
-   "city": "Omaha",
-   "district": "Omaha Public Schools",
-   "leaid": "3174820",
-   "zip": "68104",
-   "phone": "(531)299-9490",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "transition-program-n",
+   "slug": "transition-omaha-ne",
    "name": "Transition Program North",
    "nces": "317482002396",
    "state": "NE",
@@ -5438,7 +5425,7 @@
    "level": "high"
   },
   {
-   "slug": "transition-program-s",
+   "slug": "transition-prog-4sr",
    "name": "Transition Program South",
    "nces": "317482002315",
    "state": "NE",
@@ -5447,6 +5434,19 @@
    "leaid": "3174820",
    "zip": "68117",
    "phone": "(531)299-2970",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "transition-progr-ne",
+   "name": "Transition Program at Unmc Nebraska Medicine",
+   "nces": "317482002314",
+   "state": "NE",
+   "city": "Omaha",
+   "district": "Omaha Public Schools",
+   "leaid": "3174820",
+   "zip": "68104",
+   "phone": "(531)299-9490",
    "enrollment": null,
    "level": "high"
   },
@@ -5490,7 +5490,7 @@
    "level": "high"
   },
   {
-   "slug": "umo-ho-nation-middle-sch",
+   "slug": "umo-ho-nation-mi-ne",
    "name": "Umo N Ho N Nation Middle Sch",
    "nces": "311956002194",
    "state": "NE",
@@ -5503,7 +5503,7 @@
    "level": "middle"
   },
   {
-   "slug": "university-nebraska-hs",
+   "slug": "university-nebra-ne",
    "name": "University of Nebraska High School",
    "nces": "310005901875",
    "state": "NE",
@@ -5516,7 +5516,7 @@
    "level": "high"
   },
   {
-   "slug": "uta-halee-acad-program",
+   "slug": "uta-halee-acad-p-ne",
    "name": "Uta Halee Academy Program",
    "nces": "310016601796",
    "state": "NE",
@@ -5945,7 +5945,7 @@
    "level": "middle"
   },
   {
-   "slug": "wilcox-hildreth-jr-sr-hs",
+   "slug": "wilcox-hildreth-ne",
    "name": "Wilcox-Hildreth Jr/Sr High School",
    "nces": "310013401368",
    "state": "NE",
@@ -6075,7 +6075,7 @@
    "level": "middle"
   },
   {
-   "slug": "young-adult-program-fremont-ne",
+   "slug": "young-adu-fremon-ne",
    "name": "Young Adult Program",
    "nces": "317071002367",
    "state": "NE",
@@ -6088,7 +6088,7 @@
    "level": "high"
   },
   {
-   "slug": "young-adult-program-omaha-ne",
+   "slug": "young-adul-omaha-ne",
    "name": "Young Adult Program",
    "nces": "317374000995",
    "state": "NE",

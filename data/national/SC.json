@@ -43,7 +43,7 @@
    "level": "middle"
   },
   {
-   "slug": "abbeville-co-career-ctr",
+   "slug": "abbeville-co-car-sc",
    "name": "Abbeville County Career Center",
    "nces": "450069001188",
    "state": "SC",
@@ -82,7 +82,7 @@
    "level": "middle"
   },
   {
-   "slug": "acad-arts-sci-technology",
+   "slug": "acad-arts-sci-te-sc",
    "name": "Academy for Arts/Science/Technology",
    "nces": "450249000647",
    "state": "SC",
@@ -95,7 +95,7 @@
    "level": "high"
   },
   {
-   "slug": "acad-careers-technology-sc",
+   "slug": "acad-careers-tec-sc",
    "name": "Academy for Careers and Technology",
    "nces": "450390800767",
    "state": "SC",
@@ -108,7 +108,7 @@
    "level": "high"
   },
   {
-   "slug": "acad-technology-academics",
+   "slug": "acad-technology-sc",
    "name": "Academy for Technology and Academics",
    "nces": "450249001037",
    "state": "SC",
@@ -251,20 +251,7 @@
    "level": "high"
   },
   {
-   "slug": "allendale-fairfax-hs",
-   "name": "Allendale-Fairfax High",
-   "nces": "450075000064",
-   "state": "SC",
-   "city": "Fairfax",
-   "district": "Allendale 01",
-   "leaid": "4500750",
-   "zip": "29827",
-   "phone": "(803)584-2311",
-   "enrollment": 252,
-   "level": "high"
-  },
-  {
-   "slug": "allendale-fairfax-ms",
+   "slug": "allendale-fairf-9on",
    "name": "Allendale-Fairfax Middle",
    "nces": "450075001415",
    "state": "SC",
@@ -275,6 +262,19 @@
    "phone": "(803)584-3489",
    "enrollment": 196,
    "level": "middle"
+  },
+  {
+   "slug": "allendale-fairfa-sc",
+   "name": "Allendale-Fairfax High",
+   "nces": "450075000064",
+   "state": "SC",
+   "city": "Fairfax",
+   "district": "Allendale 01",
+   "leaid": "4500750",
+   "zip": "29827",
+   "phone": "(803)584-2311",
+   "enrollment": 252,
+   "level": "high"
   },
   {
    "slug": "allendale-high",
@@ -316,7 +316,7 @@
    "level": "high"
   },
   {
-   "slug": "anderson-institute-technology",
+   "slug": "anderson-institu-sc",
    "name": "Anderson Institute of Technology",
    "nces": "450391101720",
    "state": "SC",
@@ -329,7 +329,7 @@
    "level": "high"
   },
   {
-   "slug": "andrew-jackson-hs-sc",
+   "slug": "andrew-jackson-h-sc",
    "name": "Andrew Jackson High",
    "nces": "450258000688",
    "state": "SC",
@@ -342,7 +342,7 @@
    "level": "high"
   },
   {
-   "slug": "andrew-jackson-ms-sc",
+   "slug": "andrew-jackson-m-sc",
    "name": "Andrew Jackson Middle",
    "nces": "450258000685",
    "state": "SC",
@@ -368,7 +368,7 @@
    "level": "high"
   },
   {
-   "slug": "applied-technology-ctr-sc",
+   "slug": "applied-technolo-sc",
    "name": "Applied Technology Center",
    "nces": "450387001151",
    "state": "SC",
@@ -394,7 +394,7 @@
    "level": "high"
   },
   {
-   "slug": "atlantic-collegiate-acad",
+   "slug": "atlantic-collegi-sc",
    "name": "Atlantic Collegiate Academy",
    "nces": "450391901788",
    "state": "SC",
@@ -485,7 +485,7 @@
    "level": "high"
   },
   {
-   "slug": "barnwell-co-career-ctr",
+   "slug": "barnwell-co-care-sc",
    "name": "Barnwell County Career Center",
    "nces": "450108000127",
    "state": "SC",
@@ -537,20 +537,7 @@
    "level": "middle"
   },
   {
-   "slug": "batesburg-leesville-hs",
-   "name": "Batesburg-Leesville High School",
-   "nces": "450276000748",
-   "state": "SC",
-   "city": "Batesburg-Leesville",
-   "district": "Lexington 03",
-   "leaid": "4502760",
-   "zip": "29006",
-   "phone": "(803)532-9251",
-   "enrollment": 545,
-   "level": "high"
-  },
-  {
-   "slug": "batesburg-leesville-ms",
+   "slug": "batesburg-batesb-sc",
    "name": "Batesburg-Leesville Middle School",
    "nces": "450276001274",
    "state": "SC",
@@ -561,6 +548,19 @@
    "phone": "(803)532-3831",
    "enrollment": 462,
    "level": "middle"
+  },
+  {
+   "slug": "batesburg-leesvi-sc",
+   "name": "Batesburg-Leesville High School",
+   "nces": "450276000748",
+   "state": "SC",
+   "city": "Batesburg-Leesville",
+   "district": "Lexington 03",
+   "leaid": "4502760",
+   "zip": "29006",
+   "phone": "(803)532-9251",
+   "enrollment": 545,
+   "level": "high"
   },
   {
    "slug": "battery-creek-hs",
@@ -589,7 +589,7 @@
    "level": "high"
   },
   {
-   "slug": "beaufort-jasper-acad-career-excellence",
+   "slug": "beaufort-jasper-sc",
    "name": "Beaufort-Jasper Academy for Career Excellence",
    "nces": "450110000152",
    "state": "SC",
@@ -654,7 +654,7 @@
    "level": "middle"
   },
   {
-   "slug": "belton-honea-path-hs",
+   "slug": "belton-honea-pat-sc",
    "name": "Belton Honea Path High",
    "nces": "450081000084",
    "state": "SC",
@@ -706,7 +706,7 @@
    "level": "middle"
   },
   {
-   "slug": "berkeley-co-middle-college-hs",
+   "slug": "berkeley-co-midd-sc",
    "name": "Berkeley County Middle College High",
    "nces": "450117001556",
    "state": "SC",
@@ -745,7 +745,7 @@
    "level": "middle"
   },
   {
-   "slug": "bethune-bowman-middle-hs",
+   "slug": "bethune-bowman-m-sc",
    "name": "Bethune-Bowman Middle/High",
    "nces": "450391000850",
    "state": "SC",
@@ -810,7 +810,7 @@
    "level": "high"
   },
   {
-   "slug": "blenheim-middle-discovery",
+   "slug": "blenheim-middle-sc",
    "name": "Blenheim Middle School of Discovery",
    "nces": "450297000024",
    "state": "SC",
@@ -901,19 +901,6 @@
    "level": "middle"
   },
   {
-   "slug": "boiling-springs-hs-sc",
-   "name": "Boiling Springs High",
-   "nces": "450351001000",
-   "state": "SC",
-   "city": "Boiling Springs",
-   "district": "Spartanburg 02",
-   "leaid": "4503510",
-   "zip": "29316",
-   "phone": "(864)578-8465",
-   "enrollment": 2772,
-   "level": "high"
-  },
-  {
    "slug": "boiling-springs-ms",
    "name": "Boiling Springs Middle",
    "nces": "450351001002",
@@ -925,6 +912,19 @@
    "phone": "(864)578-5954",
    "enrollment": 1122,
    "level": "middle"
+  },
+  {
+   "slug": "boiling-springs-sc",
+   "name": "Boiling Springs High",
+   "nces": "450351001000",
+   "state": "SC",
+   "city": "Boiling Springs",
+   "district": "Spartanburg 02",
+   "leaid": "4503510",
+   "zip": "29316",
+   "phone": "(864)578-8465",
+   "enrollment": 2772,
+   "level": "high"
   },
   {
    "slug": "branchville-high",
@@ -940,7 +940,7 @@
    "level": "high"
   },
   {
-   "slug": "brashier-middle-college-ch-hs",
+   "slug": "brashier-middle-sc",
    "name": "Brashier Middle College Charter High",
    "nces": "450390901687",
    "state": "SC",
@@ -1096,7 +1096,7 @@
    "level": "middle"
   },
   {
-   "slug": "c-williams-middle-creative-scientific-art",
+   "slug": "c-williams-middl-sc",
    "name": "C. E. Williams Middle School for Creative and Scientific Art",
    "nces": "450144000249",
    "state": "SC",
@@ -1200,7 +1200,7 @@
    "level": "middle"
   },
   {
-   "slug": "career-technology-ctr-anderson-1-2",
+   "slug": "career-technolog-sc",
    "name": "Career and Technology Center of Anderson 1 & 2",
    "nces": "450076001380",
    "state": "SC",
@@ -1239,7 +1239,7 @@
    "level": "high"
   },
   {
-   "slug": "carolina-shores-acceleration-acad",
+   "slug": "carolina-shores-sc",
    "name": "Carolina Shores Acceleration Academy",
    "nces": "450390101777",
    "state": "SC",
@@ -1291,7 +1291,7 @@
    "level": "middle"
   },
   {
-   "slug": "carvers-bay-early-college-career-hs",
+   "slug": "carvers-bay-earl-sc",
    "name": "Carvers Bay Early College and Career High",
    "nces": "450228000554",
    "state": "SC",
@@ -1304,7 +1304,7 @@
    "level": "high"
   },
   {
-   "slug": "carvers-bay-middle-steam-acad",
+   "slug": "carvers-bay-midd-sc",
    "name": "Carvers Bay Middle STEAM Academy",
    "nces": "450228000555",
    "state": "SC",
@@ -1434,7 +1434,7 @@
    "level": "high"
   },
   {
-   "slug": "charleston-ch-math-sci",
+   "slug": "charleston-ch-ma-sc",
    "name": "Charleston Charter School for Math and Science",
    "nces": "450144001505",
    "state": "SC",
@@ -1486,7 +1486,7 @@
    "level": "middle"
   },
   {
-   "slug": "chester-co-career-ctr",
+   "slug": "chester-co-caree-sc",
    "name": "Chester County Career Center",
    "nces": "450153000302",
    "state": "SC",
@@ -1538,7 +1538,7 @@
    "level": "high"
   },
   {
-   "slug": "chesterfield-ruby-ms",
+   "slug": "chesterfield-rub-sc",
    "name": "Chesterfield-Ruby Middle",
    "nces": "450156001173",
    "state": "SC",
@@ -1720,7 +1720,7 @@
    "level": "middle"
   },
   {
-   "slug": "cooper-river-ctr-advanced-studies",
+   "slug": "cooper-river-ctr-sc",
    "name": "Cooper River Center for Advanced Studies",
    "nces": "450144001748",
    "state": "SC",
@@ -1733,7 +1733,7 @@
    "level": "high"
   },
   {
-   "slug": "cope-area-career-ctr",
+   "slug": "cope-area-career-sc",
    "name": "Cope Area Career Center",
    "nces": "450000800863",
    "state": "SC",
@@ -1798,7 +1798,7 @@
    "level": "high"
   },
   {
-   "slug": "crossroads-intermediate",
+   "slug": "crossroads-inter-sc",
    "name": "CrossRoads Intermediate",
    "nces": "450282001169",
    "state": "SC",
@@ -1811,7 +1811,7 @@
    "level": "middle"
   },
   {
-   "slug": "cte-innovation-ctr-at-roper-mountain",
+   "slug": "cte-innovation-c-sc",
    "name": "CTE Innovation Center at Roper Mountain",
    "nces": "450231001790",
    "state": "SC",
@@ -1824,7 +1824,7 @@
    "level": "high"
   },
   {
-   "slug": "ctr-advanced-tech-studies",
+   "slug": "ctr-advanced-tec-sc",
    "name": "Center for Advanced Technical Studies",
    "nces": "450282001599",
    "state": "SC",
@@ -1837,7 +1837,7 @@
    "level": "high"
   },
   {
-   "slug": "cyril-busbee-creative-arts-acad",
+   "slug": "cyril-busbee-cre-sc",
    "name": "Cyril B. Busbee Creative Arts Academy",
    "nces": "450273001270",
    "state": "SC",
@@ -1889,7 +1889,7 @@
    "level": "middle"
   },
   {
-   "slug": "daniel-morgan-technology-ctr",
+   "slug": "daniel-morgan-te-sc",
    "name": "Daniel Morgan Technology Center",
    "nces": "450347001056",
    "state": "SC",
@@ -1902,7 +1902,7 @@
    "level": "high"
   },
   {
-   "slug": "darlington-co-institute-technology",
+   "slug": "darlington-co-in-sc",
    "name": "Darlington County Institute of Technology",
    "nces": "450186001498",
    "state": "SC",
@@ -1993,7 +1993,7 @@
    "level": "middle"
   },
   {
-   "slug": "dillon-co-applied-technology-ctr",
+   "slug": "dillon-co-applie-sc",
    "name": "Dillon County Applied Technology Center",
    "nces": "450187000388",
    "state": "SC",
@@ -2045,7 +2045,7 @@
    "level": "high"
   },
   {
-   "slug": "donaldson-career-ctr",
+   "slug": "donaldson-career-sc",
    "name": "Donaldson Career Center",
    "nces": "450231000578",
    "state": "SC",
@@ -2058,7 +2058,7 @@
    "level": "high"
   },
   {
-   "slug": "dorchester-career-technology-ctr",
+   "slug": "dorchester-caree-sc",
    "name": "Dorchester Career and Technology Center",
    "nces": "450199000407",
    "state": "SC",
@@ -2084,7 +2084,7 @@
    "level": "high"
   },
   {
-   "slug": "dr-gilbert-woolard-technology-ctr",
+   "slug": "dr-gilbert-woola-sc",
    "name": "Dr. Gilbert G. Woolard Technology Center",
    "nces": "450255000669",
    "state": "SC",
@@ -2097,7 +2097,7 @@
    "level": "high"
   },
   {
-   "slug": "dr-phinnize-fisher-ms",
+   "slug": "dr-phinnize-fish-sc",
    "name": "Dr. Phinnize J. Fisher Middle",
    "nces": "450231001633",
    "state": "SC",
@@ -2162,7 +2162,7 @@
    "level": "middle"
   },
   {
-   "slug": "e-clarendon-middle-hs",
+   "slug": "e-clarendon-midd-sc",
    "name": "East Clarendon Middle-High",
    "nces": "450391500331",
    "state": "SC",
@@ -2175,7 +2175,7 @@
    "level": "high"
   },
   {
-   "slug": "e-cooper-ctr-advanced-studies",
+   "slug": "e-cooper-ctr-adv-sc",
    "name": "East Cooper Center for Advanced Studies",
    "nces": "450144001747",
    "state": "SC",
@@ -2292,7 +2292,7 @@
    "level": "high"
   },
   {
-   "slug": "empowerment-enrichment-acad",
+   "slug": "empowerment-enri-sc",
    "name": "Empowerment and Enrichment Academy",
    "nces": "450342001185",
    "state": "SC",
@@ -2344,7 +2344,7 @@
    "level": "high"
   },
   {
-   "slug": "fairfield-career-technology-ctr",
+   "slug": "fairfield-career-sc",
    "name": "Fairfield Career and Technology Center",
    "nces": "450210001232",
    "state": "SC",
@@ -2357,7 +2357,7 @@
    "level": "high"
   },
   {
-   "slug": "fairfield-central-hs",
+   "slug": "fairfield-centra-sc",
    "name": "Fairfield Central High",
    "nces": "450210001392",
    "state": "SC",
@@ -2409,7 +2409,7 @@
    "level": "middle"
   },
   {
-   "slug": "floyd-johnson-technology-ctr",
+   "slug": "floyd-johnson-te-sc",
    "name": "Floyd D. Johnson Technology Center",
    "nces": "450381001123",
    "state": "SC",
@@ -2500,7 +2500,7 @@
    "level": "high"
   },
   {
-   "slug": "frances-mack-intermediate",
+   "slug": "frances-mack-int-sc",
    "name": "Frances F. Mack Intermediate",
    "nces": "450279000749",
    "state": "SC",
@@ -2539,7 +2539,7 @@
    "level": "middle"
   },
   {
-   "slug": "g-frank-russell-technology-ctr",
+   "slug": "g-frank-russell-sc",
    "name": "G. Frank Russell Technology Center",
    "nces": "450000700597",
    "state": "SC",
@@ -2656,7 +2656,7 @@
    "level": "middle"
   },
   {
-   "slug": "golden-strip-career-technology-ctr",
+   "slug": "golden-strip-car-sc",
    "name": "Golden Strip Career and Technology Center",
    "nces": "450231001164",
    "state": "SC",
@@ -2682,7 +2682,7 @@
    "level": "high"
   },
   {
-   "slug": "gray-collegiate-acad",
+   "slug": "gray-collegiate-sc",
    "name": "Gray Collegiate Academy",
    "nces": "450390901650",
    "state": "SC",
@@ -2721,7 +2721,7 @@
    "level": "high"
   },
   {
-   "slug": "green-upstate-high-greenville",
+   "slug": "green-upstate-hi-sc",
    "name": "GREEN Upstate High School Greenville",
    "nces": "450390101745",
    "state": "SC",
@@ -2734,7 +2734,7 @@
    "level": "high"
   },
   {
-   "slug": "greenville-middle-acad",
+   "slug": "greenville-middl-sc",
    "name": "Greenville Middle Academy",
    "nces": "450231001243",
    "state": "SC",
@@ -2747,7 +2747,7 @@
    "level": "middle"
   },
   {
-   "slug": "greenville-sr-high-acad",
+   "slug": "greenville-sr-hi-sc",
    "name": "Greenville Senior High Academy",
    "nces": "450231000564",
    "state": "SC",
@@ -2760,7 +2760,7 @@
    "level": "high"
   },
   {
-   "slug": "greenville-tech-ch-hs",
+   "slug": "greenville-tech-sc",
    "name": "Greenville Technical Charter High School",
    "nces": "450390100460",
    "state": "SC",
@@ -2812,7 +2812,7 @@
    "level": "middle"
   },
   {
-   "slug": "greer-middle-college-ch-hs",
+   "slug": "greer-middle-col-sc",
    "name": "Greer Middle College Charter High",
    "nces": "450390101688",
    "state": "SC",
@@ -2877,7 +2877,7 @@
    "level": "middle"
   },
   {
-   "slug": "h-swofford-career-ctr",
+   "slug": "h-swofford-caree-sc",
    "name": "H. B. Swofford Career Center",
    "nces": "450001100991",
    "state": "SC",
@@ -2890,7 +2890,7 @@
    "level": "high"
   },
   {
-   "slug": "hamilton-career-technology-ctr",
+   "slug": "hamilton-career-sc",
    "name": "Hamilton Career and Technology Center",
    "nces": "450306000844",
    "state": "SC",
@@ -3033,7 +3033,7 @@
    "level": "middle"
   },
   {
-   "slug": "hcs-early-college-hs",
+   "slug": "hcs-early-colleg-sc",
    "name": "HCS Early College High",
    "nces": "450249001531",
    "state": "SC",
@@ -3046,7 +3046,7 @@
    "level": "high"
   },
   {
-   "slug": "hcs-scholars-acad-hs",
+   "slug": "hcs-scholars-aca-sc",
    "name": "HCS Scholars Academy High",
    "nces": "450249001752",
    "state": "SC",
@@ -3059,7 +3059,7 @@
    "level": "high"
   },
   {
-   "slug": "hemingway-career-technology-ctr",
+   "slug": "hemingway-career-sc",
    "name": "Hemingway Career and Technology Center",
    "nces": "450378000237",
    "state": "SC",
@@ -3111,7 +3111,7 @@
    "level": "middle"
   },
   {
-   "slug": "heron-virtual-acad-carolina",
+   "slug": "heron-virtual-ac-sc",
    "name": "Heron Virtual Academy of South Carolina",
    "nces": "450390901784",
    "state": "SC",
@@ -3150,6 +3150,19 @@
    "level": "middle"
   },
   {
+   "slug": "hillcrest-dalzel-sc",
+   "name": "Hillcrest Middle",
+   "nces": "450390201079",
+   "state": "SC",
+   "city": "Dalzell",
+   "district": "Sumter 01",
+   "leaid": "4503902",
+   "zip": "29040",
+   "phone": "(803)499-3341",
+   "enrollment": 365,
+   "level": "middle"
+  },
+  {
    "slug": "hillcrest-high-sc",
    "name": "Hillcrest High",
    "nces": "450231000567",
@@ -3163,20 +3176,7 @@
    "level": "high"
   },
   {
-   "slug": "hillcrest-middle-dalzell-sc",
-   "name": "Hillcrest Middle",
-   "nces": "450390201079",
-   "state": "SC",
-   "city": "Dalzell",
-   "district": "Sumter 01",
-   "leaid": "4503902",
-   "zip": "29040",
-   "phone": "(803)499-3341",
-   "enrollment": 365,
-   "level": "middle"
-  },
-  {
-   "slug": "hillcrest-middle-simpsonville-sc",
+   "slug": "hillcrest-simpso-sc",
    "name": "Hillcrest Middle",
    "nces": "450231001245",
    "state": "SC",
@@ -3189,20 +3189,7 @@
    "level": "middle"
   },
   {
-   "slug": "hilton-head-island-hs",
-   "name": "Hilton Head Island High",
-   "nces": "450111001350",
-   "state": "SC",
-   "city": "Hilton Head Island",
-   "district": "Beaufort 01",
-   "leaid": "4501110",
-   "zip": "29926",
-   "phone": "(843)689-4800",
-   "enrollment": 1265,
-   "level": "high"
-  },
-  {
-   "slug": "hilton-head-island-ms",
+   "slug": "hilton-he-hilton-sc",
    "name": "Hilton Head Island Middle",
    "nces": "450111001361",
    "state": "SC",
@@ -3213,6 +3200,19 @@
    "phone": "(843)689-4500",
    "enrollment": 778,
    "level": "middle"
+  },
+  {
+   "slug": "hilton-head-isla-sc",
+   "name": "Hilton Head Island High",
+   "nces": "450111001350",
+   "state": "SC",
+   "city": "Hilton Head Island",
+   "district": "Beaufort 01",
+   "leaid": "4501110",
+   "zip": "29926",
+   "phone": "(843)689-4800",
+   "enrollment": 1265,
+   "level": "high"
   },
   {
    "slug": "honea-path-ms",
@@ -3241,7 +3241,7 @@
    "level": "middle"
   },
   {
-   "slug": "hughes-acad-sci-technology",
+   "slug": "hughes-acad-sci-sc",
    "name": "Hughes Academy of Science and Technology",
    "nces": "450231001247",
    "state": "SC",
@@ -3254,7 +3254,7 @@
    "level": "middle"
   },
   {
-   "slug": "hunter-kinard-tyler-hs",
+   "slug": "hunter-kinard-ty-sc",
    "name": "Hunter-Kinard-Tyler High",
    "nces": "450391000196",
    "state": "SC",
@@ -3280,7 +3280,7 @@
    "level": "high"
   },
   {
-   "slug": "indian-land-intermediate",
+   "slug": "indian-land-inte-sc",
    "name": "Indian Land Intermediate",
    "nces": "450258001764",
    "state": "SC",
@@ -3319,7 +3319,7 @@
    "level": "middle"
   },
   {
-   "slug": "institute-innovation",
+   "slug": "institute-innova-sc",
    "name": "Institute of Innovation",
    "nces": "450150000288",
    "state": "SC",
@@ -3358,7 +3358,7 @@
    "level": "middle"
   },
   {
-   "slug": "j-harley-bonds-career-ctr",
+   "slug": "j-harley-bonds-c-sc",
    "name": "J. Harley Bonds Career Center",
    "nces": "450231000579",
    "state": "SC",
@@ -3384,7 +3384,7 @@
    "level": "high"
   },
   {
-   "slug": "j-paul-truluck-creative-arts-sci-magnet",
+   "slug": "j-paul-truluck-c-sc",
    "name": "J. Paul Truluck Creative Arts and Science Magnet",
    "nces": "450219001709",
    "state": "SC",
@@ -3436,7 +3436,7 @@
    "level": "high"
   },
   {
-   "slug": "jerry-zucker-middle-sci",
+   "slug": "jerry-zucker-mid-sc",
    "name": "Jerry Zucker Middle School of Science",
    "nces": "450144001533",
    "state": "SC",
@@ -3514,7 +3514,7 @@
    "level": "middle"
   },
   {
-   "slug": "johnston-edgefield-trenton-ms",
+   "slug": "johnston-edgefie-sc",
    "name": "Johnston-Edgefield-Trenton Middle",
    "nces": "450207000037",
    "state": "SC",
@@ -3553,7 +3553,7 @@
    "level": "high"
   },
   {
-   "slug": "kingstree-middle-magnet",
+   "slug": "kingstree-middle-sc",
    "name": "Kingstree Middle Magnet",
    "nces": "450378001107",
    "state": "SC",
@@ -3657,7 +3657,7 @@
    "level": "middle"
   },
   {
-   "slug": "lake-marion-technology-ctr",
+   "slug": "lake-marion-tech-sc",
    "name": "Lake Marion Technology Center",
    "nces": "450391001766",
    "state": "SC",
@@ -3735,7 +3735,7 @@
    "level": "high"
   },
   {
-   "slug": "lancaster-co-career-ctr",
+   "slug": "lancaster-co-car-sc",
    "name": "Lancaster County School District Career Center",
    "nces": "450258001704",
    "state": "SC",
@@ -3787,7 +3787,7 @@
    "level": "middle"
   },
   {
-   "slug": "langley-bath-clearwater-ms",
+   "slug": "langley-bath-cle-sc",
    "name": "Langley-Bath-Clearwater Middle",
    "nces": "450072001194",
    "state": "SC",
@@ -3878,7 +3878,7 @@
    "level": "middle"
   },
   {
-   "slug": "learn4life-high-charleston",
+   "slug": "learn4life-high-sc",
    "name": "Learn4Life High School-Charleston",
    "nces": "450390101740",
    "state": "SC",
@@ -3891,7 +3891,7 @@
    "level": "high"
   },
   {
-   "slug": "leavelle-mccampbell-ms",
+   "slug": "leavelle-mccampb-sc",
    "name": "Leavelle McCampbell Middle",
    "nces": "450072001196",
    "state": "SC",
@@ -3943,7 +3943,7 @@
    "level": "high"
   },
   {
-   "slug": "legion-collegiate-acad",
+   "slug": "legion-collegiat-sc",
    "name": "Legion Collegiate Academy",
    "nces": "450391901715",
    "state": "SC",
@@ -4021,7 +4021,7 @@
    "level": "high"
   },
   {
-   "slug": "lexington-technology-ctr",
+   "slug": "lexington-techno-sc",
    "name": "Lexington Technology Center",
    "nces": "450270000727",
    "state": "SC",
@@ -4034,7 +4034,7 @@
    "level": "high"
   },
   {
-   "slug": "lexington-two-innovation-ctr",
+   "slug": "lexington-two-in-sc",
    "name": "Lexington Two Innovation Center",
    "nces": "450273001705",
    "state": "SC",
@@ -4125,7 +4125,7 @@
    "level": "middle"
   },
   {
-   "slug": "lowcountry-acceleration-acad",
+   "slug": "lowcountry-accel-sc",
    "name": "Lowcountry Acceleration Academy",
    "nces": "450390101742",
    "state": "SC",
@@ -4151,7 +4151,7 @@
    "level": "high"
   },
   {
-   "slug": "lucy-garrett-beckham-hs",
+   "slug": "lucy-garrett-bec-sc",
    "name": "Lucy Garrett Beckham High",
    "nces": "450144001746",
    "state": "SC",
@@ -4229,7 +4229,7 @@
    "level": "middle"
   },
   {
-   "slug": "manning-high-columbia-sc",
+   "slug": "manning-h-columb-sc",
    "name": "Manning High",
    "nces": "450000100939",
    "state": "SC",
@@ -4242,7 +4242,7 @@
    "level": "high"
   },
   {
-   "slug": "manning-high-manning-sc",
+   "slug": "manning-h-mannin-sc",
    "name": "Manning High",
    "nces": "450391500327",
    "state": "SC",
@@ -4294,7 +4294,7 @@
    "level": "high"
   },
   {
-   "slug": "marrington-middle-arts",
+   "slug": "marrington-middl-sc",
    "name": "Marrington Middle School of the Arts",
    "nces": "450117001158",
    "state": "SC",
@@ -4346,7 +4346,7 @@
    "level": "high"
   },
   {
-   "slug": "mayo-high-math-sci-technology",
+   "slug": "mayo-high-math-s-sc",
    "name": "Mayo High for Math Science & Technology",
    "nces": "450186000190",
    "state": "SC",
@@ -4489,7 +4489,7 @@
    "level": "high"
   },
   {
-   "slug": "midlands-middle-college",
+   "slug": "midlands-middle-sc",
    "name": "Midlands Middle College",
    "nces": "450390101614",
    "state": "SC",
@@ -4502,7 +4502,7 @@
    "level": "high"
   },
   {
-   "slug": "military-magnet-acad",
+   "slug": "military-magnet-sc",
    "name": "Military Magnet Academy",
    "nces": "450144001330",
    "state": "SC",
@@ -4632,7 +4632,7 @@
    "level": "high"
   },
   {
-   "slug": "new-ellenton-steam-magnet-ms",
+   "slug": "new-ellenton-ste-sc",
    "name": "New Ellenton STEAM Magnet Middle",
    "nces": "450072001199",
    "state": "SC",
@@ -4658,7 +4658,7 @@
    "level": "middle"
   },
   {
-   "slug": "newberry-co-career-ctr",
+   "slug": "newberry-co-care-sc",
    "name": "Newberry County Career Center",
    "nces": "450303000821",
    "state": "SC",
@@ -4788,7 +4788,7 @@
    "level": "middle"
   },
   {
-   "slug": "northside-middle-greenwood-sc",
+   "slug": "northside-greenw-sc",
    "name": "Northside Middle",
    "nces": "450234000594",
    "state": "SC",
@@ -4801,7 +4801,7 @@
    "level": "middle"
   },
   {
-   "slug": "northside-middle-west-columbia-sc",
+   "slug": "northside-west-c-sc",
    "name": "Northside Middle",
    "nces": "450273001271",
    "state": "SC",
@@ -4905,7 +4905,7 @@
    "level": "middle"
   },
   {
-   "slug": "oceanside-collegiate-acad",
+   "slug": "oceanside-colleg-sc",
    "name": "Oceanside Collegiate Academy",
    "nces": "450391901663",
    "state": "SC",
@@ -4918,7 +4918,7 @@
    "level": "high"
   },
   {
-   "slug": "odyssey-online-learning",
+   "slug": "odyssey-online-l-sc",
    "name": "Odyssey Online Learning",
    "nces": "450390901527",
    "state": "SC",
@@ -4931,7 +4931,7 @@
    "level": "high"
   },
   {
-   "slug": "orangeburg-career-technology-ctr",
+   "slug": "orangeburg-caree-sc",
    "name": "The Orangeburg Career & Technology Center",
    "nces": "450391700912",
    "state": "SC",
@@ -4944,7 +4944,7 @@
    "level": "high"
   },
   {
-   "slug": "orangeburg-high-health-professions",
+   "slug": "orangeburg-high-sc",
    "name": "Orangeburg High School for Health Professions",
    "nces": "450391901604",
    "state": "SC",
@@ -4957,7 +4957,7 @@
    "level": "high"
   },
   {
-   "slug": "orangeburg-wilkinson-hs",
+   "slug": "orangeburg-wilki-sc",
    "name": "Orangeburg Wilkinson High",
    "nces": "450391000873",
    "state": "SC",
@@ -4970,7 +4970,7 @@
    "level": "high"
   },
   {
-   "slug": "palmetto-acad-learning-motorsports-palm",
+   "slug": "palmetto-acad-le-sc",
    "name": "Palmetto Academy of Learning Motorsports (PALM)",
    "nces": "450249001595",
    "state": "SC",
@@ -4983,7 +4983,7 @@
    "level": "high"
   },
   {
-   "slug": "palmetto-achievement-ctr-excellence-acad",
+   "slug": "palmetto-achieve-sc",
    "name": "Palmetto Achievement Center for Excellence Academy",
    "nces": "450390101743",
    "state": "SC",
@@ -4996,7 +4996,7 @@
    "level": "middle"
   },
   {
-   "slug": "palmetto-empowerment-enrichment-acad",
+   "slug": "palmetto-empower-sc",
    "name": "The Palmetto Empowerment and Enrichment Academy",
    "nces": "450342001187",
    "state": "SC",
@@ -5035,7 +5035,7 @@
    "level": "high"
   },
   {
-   "slug": "palmetto-middle-mullins-sc",
+   "slug": "palmetto-mullin-sc",
    "name": "Palmetto Middle",
    "nces": "450390800772",
    "state": "SC",
@@ -5048,20 +5048,7 @@
    "level": "middle"
   },
   {
-   "slug": "palmetto-middle-williamston-sc",
-   "name": "Palmetto Middle",
-   "nces": "450078000074",
-   "state": "SC",
-   "city": "Williamston",
-   "district": "Anderson 01",
-   "leaid": "4500780",
-   "zip": "29697",
-   "phone": "(864)847-4333",
-   "enrollment": 749,
-   "level": "middle"
-  },
-  {
-   "slug": "palmetto-scholars-acad",
+   "slug": "palmetto-scholar-sc",
    "name": "Palmetto Scholars Academy",
    "nces": "450390101542",
    "state": "SC",
@@ -5072,6 +5059,19 @@
    "phone": "(843)300-4118",
    "enrollment": 507,
    "level": "high"
+  },
+  {
+   "slug": "palmetto-willia-sc",
+   "name": "Palmetto Middle",
+   "nces": "450078000074",
+   "state": "SC",
+   "city": "Williamston",
+   "district": "Anderson 01",
+   "leaid": "4500780",
+   "zip": "29697",
+   "phone": "(864)847-4333",
+   "enrollment": 749,
+   "level": "middle"
   },
   {
    "slug": "paul-knox-middle",
@@ -5152,7 +5152,7 @@
    "level": "middle"
   },
   {
-   "slug": "pickens-co-career-technology-ctr",
+   "slug": "pickens-co-caree-sc",
    "name": "Pickens County Career and Technology Center",
    "nces": "450333000905",
    "state": "SC",
@@ -5256,7 +5256,7 @@
    "level": "middle"
   },
   {
-   "slug": "r-anderson-applied-technology-ctr",
+   "slug": "r-anderson-appli-sc",
    "name": "R. D. Anderson Applied Technology Center",
    "nces": "450001001039",
    "state": "SC",
@@ -5386,7 +5386,7 @@
    "level": "high"
   },
   {
-   "slug": "richland-one-ch-middle-college",
+   "slug": "richland-one-ch-sc",
    "name": "Richland One Charter Middle College",
    "nces": "450336001195",
    "state": "SC",
@@ -5399,7 +5399,7 @@
    "level": "high"
   },
   {
-   "slug": "ridge-spring-monetta-middle-hs",
+   "slug": "ridge-spring-mon-sc",
    "name": "Ridge Spring-Monetta Middle/ High",
    "nces": "450072000056",
    "state": "SC",
@@ -5438,7 +5438,7 @@
    "level": "high"
   },
   {
-   "slug": "ridgeland-secondary-acad-excellence",
+   "slug": "ridgeland-second-sc",
    "name": "Ridgeland Secondary Academy of Excellence",
    "nces": "450252001487",
    "state": "SC",
@@ -5477,6 +5477,19 @@
    "level": "middle"
   },
   {
+   "slug": "riverside-greer-sc",
+   "name": "Riverside Middle",
+   "nces": "450231000459",
+   "state": "SC",
+   "city": "Greer",
+   "district": "Greenville 01",
+   "leaid": "4502310",
+   "zip": "29650",
+   "phone": "(864)355-7900",
+   "enrollment": 1086,
+   "level": "middle"
+  },
+  {
    "slug": "riverside-high-sc",
    "name": "Riverside High",
    "nces": "450231000571",
@@ -5490,20 +5503,7 @@
    "level": "high"
   },
   {
-   "slug": "riverside-middle-greer-sc",
-   "name": "Riverside Middle",
-   "nces": "450231000459",
-   "state": "SC",
-   "city": "Greer",
-   "district": "Greenville 01",
-   "leaid": "4502310",
-   "zip": "29650",
-   "phone": "(864)355-7900",
-   "enrollment": 1086,
-   "level": "middle"
-  },
-  {
-   "slug": "riverside-middle-pendleton-sc",
+   "slug": "riverside-pendle-sc",
    "name": "Riverside Middle",
    "nces": "450087001326",
    "state": "SC",
@@ -5555,7 +5555,7 @@
    "level": "high"
   },
   {
-   "slug": "rollings-middle-arts",
+   "slug": "rollings-middle-sc",
    "name": "Rollings Middle School of the Arts",
    "nces": "450201000399",
    "state": "SC",
@@ -5594,20 +5594,7 @@
    "level": "middle"
   },
   {
-   "slug": "s-carolina-prep-acad",
-   "name": "South Carolina Preparatory Academy",
-   "nces": "450391901759",
-   "state": "SC",
-   "city": "Anderson",
-   "district": "Limestone Charters Association",
-   "leaid": "4503919",
-   "zip": "29621",
-   "phone": "(864)280-9806",
-   "enrollment": 391,
-   "level": "high"
-  },
-  {
-   "slug": "s-carolina-prep-leadership",
+   "slug": "s-carolin-anders-sc",
    "name": "South Carolina Preparatory Leadership School",
    "nces": "450391901809",
    "state": "SC",
@@ -5617,6 +5604,19 @@
    "zip": "29621",
    "phone": "(864)202-6341",
    "enrollment": 1005,
+   "level": "high"
+  },
+  {
+   "slug": "s-carolina-prep-sc",
+   "name": "South Carolina Preparatory Academy",
+   "nces": "450391901759",
+   "state": "SC",
+   "city": "Anderson",
+   "district": "Limestone Charters Association",
+   "leaid": "4503919",
+   "zip": "29621",
+   "phone": "(864)280-9806",
+   "enrollment": 391,
    "level": "high"
   },
   {
@@ -5672,7 +5672,7 @@
    "level": "middle"
   },
   {
-   "slug": "samuel-heyward-career-technology-ctr",
+   "slug": "samuel-heyward-c-sc",
    "name": "Samuel A. Heyward Career and Technology Center",
    "nces": "450336000963",
    "state": "SC",
@@ -5763,7 +5763,7 @@
    "level": "high"
   },
   {
-   "slug": "sc-governor-agriculture-at-john-de-la-howe",
+   "slug": "sc-governor-agri-sc",
    "name": "SC Governor's School for Agriculture at John de la Howe",
    "nces": "450390301754",
    "state": "SC",
@@ -5776,7 +5776,7 @@
    "level": "high"
   },
   {
-   "slug": "sc-governor-arts-humanities",
+   "slug": "sc-governor-arts-sc",
    "name": "SC Governor's School for Arts and Humanities",
    "nces": "450390401580",
    "state": "SC",
@@ -5789,7 +5789,7 @@
    "level": "high"
   },
   {
-   "slug": "sc-governor-sci-mathematics",
+   "slug": "sc-governor-sci-sc",
    "name": "SC Governor's School for Science and Mathematics",
    "nces": "450390701579",
    "state": "SC",
@@ -5854,7 +5854,7 @@
    "level": "middle"
   },
   {
-   "slug": "sea-islands-heritage-acad",
+   "slug": "sea-islands-heri-sc",
    "name": "Sea Islands Heritage Academy",
    "nces": "450390101803",
    "state": "SC",
@@ -6166,7 +6166,7 @@
    "level": "high"
   },
   {
-   "slug": "st-james-intermediate",
+   "slug": "st-james-interme-sc",
    "name": "St. James Intermediate",
    "nces": "450249001679",
    "state": "SC",
@@ -6244,7 +6244,7 @@
    "level": "high"
   },
   {
-   "slug": "strom-thurmond-career-technology-ctr",
+   "slug": "strom-thurmond-c-sc",
    "name": "Strom Thurmond Career and Technology Center",
    "nces": "450207001417",
    "state": "SC",
@@ -6296,7 +6296,7 @@
    "level": "middle"
   },
   {
-   "slug": "sumter-career-technology-ctr",
+   "slug": "sumter-career-te-sc",
    "name": "Sumter Career and Technology Center",
    "nces": "450390201388",
    "state": "SC",
@@ -6361,7 +6361,7 @@
    "level": "high"
   },
   {
-   "slug": "tall-pines-stem-acad",
+   "slug": "tall-pines-stem-sc",
    "name": "Tall Pines STEM Academy",
    "nces": "450390101665",
    "state": "SC",
@@ -6413,7 +6413,7 @@
    "level": "middle"
   },
   {
-   "slug": "thunderbolt-career-technology-ctr",
+   "slug": "thunderbolt-care-sc",
    "name": "Thunderbolt Career and Technology Center",
    "nces": "450183000348",
    "state": "SC",
@@ -6491,7 +6491,7 @@
    "level": "high"
   },
   {
-   "slug": "union-co-career-technology-ctr",
+   "slug": "union-co-career-sc",
    "name": "Union County Career and Technology Center",
    "nces": "450375001612",
    "state": "SC",
@@ -6530,7 +6530,7 @@
    "level": "middle"
   },
   {
-   "slug": "w-ashley-ctr-advance-studies",
+   "slug": "w-ashley-ctr-adv-sc",
    "name": "West Ashley Center for Advance Studies",
    "nces": "450144001761",
    "state": "SC",
@@ -6595,7 +6595,7 @@
    "level": "high"
   },
   {
-   "slug": "waccamaw-intermediate",
+   "slug": "waccamaw-interme-sc",
    "name": "Waccamaw Intermediate",
    "nces": "450228001518",
    "state": "SC",
@@ -6777,20 +6777,7 @@
    "level": "high"
   },
   {
-   "slug": "westview-middle-goose-creek-sc",
-   "name": "Westview Middle",
-   "nces": "450117001210",
-   "state": "SC",
-   "city": "Goose Creek",
-   "district": "Berkeley 01",
-   "leaid": "4501170",
-   "zip": "29445",
-   "phone": "(843)572-1700",
-   "enrollment": 840,
-   "level": "middle"
-  },
-  {
-   "slug": "westview-middle-greenwood-sc",
+   "slug": "westview-greenw-sc",
    "name": "Westview Middle",
    "nces": "450234000871",
    "state": "SC",
@@ -6800,6 +6787,19 @@
    "zip": "29646",
    "phone": "(864)229-4301",
    "enrollment": 692,
+   "level": "middle"
+  },
+  {
+   "slug": "westview-m-goose-sc",
+   "name": "Westview Middle",
+   "nces": "450117001210",
+   "state": "SC",
+   "city": "Goose Creek",
+   "district": "Berkeley 01",
+   "leaid": "4501170",
+   "zip": "29445",
+   "phone": "(843)572-1700",
+   "enrollment": 840,
    "level": "middle"
   },
   {
@@ -6816,7 +6816,7 @@
    "level": "high"
   },
   {
-   "slug": "whale-branch-early-college-hs",
+   "slug": "whale-branch-ear-sc",
    "name": "Whale Branch Early College High",
    "nces": "450111001550",
    "state": "SC",
@@ -7076,7 +7076,7 @@
    "level": "middle"
   },
   {
-   "slug": "york-comprehensive-hs",
+   "slug": "york-comprehensi-sc",
    "name": "York Comprehensive High",
    "nces": "450381001122",
    "state": "SC",
@@ -7115,7 +7115,7 @@
    "level": "middle"
   },
   {
-   "slug": "youth-leadership-acad",
+   "slug": "youth-leadership-sc",
    "name": "Youth Leadership Academy",
    "nces": "450390101589",
    "state": "SC",

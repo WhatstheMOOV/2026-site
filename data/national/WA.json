@@ -17,7 +17,7 @@
    "level": "middle"
   },
   {
-   "slug": "a-3-multiagency-adolescent-prog",
+   "slug": "a-3-multiagency-wa",
    "name": "A-3 Multiagency Adolescent Prog",
    "nces": "530825002361",
    "state": "WA",
@@ -43,7 +43,7 @@
    "level": "high"
   },
   {
-   "slug": "acceleration-acad-wa",
+   "slug": "acceleration-aca-wa",
    "name": "Acceleration Academy",
    "nces": "530048003466",
    "state": "WA",
@@ -121,7 +121,7 @@
    "level": "high"
   },
   {
-   "slug": "albert-einstein-ms-wa",
+   "slug": "albert-einstein-wa",
    "name": "Albert Einstein Middle School",
    "nces": "530792001297",
    "state": "WA",
@@ -173,7 +173,7 @@
    "level": "middle"
   },
   {
-   "slug": "almira-coulee-hartline-hs",
+   "slug": "almira-coulee-ha-wa",
    "name": "Almira Coulee Hartline High School",
    "nces": "530344000514",
    "state": "WA",
@@ -186,7 +186,7 @@
    "level": "high"
   },
   {
-   "slug": "alternative-spcl-needs-div-occ",
+   "slug": "alternative-spcl-wa",
    "name": "Alternative Spcl Needs Div Occ",
    "nces": "530870003051",
    "state": "WA",
@@ -199,7 +199,7 @@
    "level": "high"
   },
   {
-   "slug": "alternative-tamarack",
+   "slug": "alternative-tama-wa",
    "name": "Alternative Tamarack School",
    "nces": "530825000074",
    "state": "WA",
@@ -277,7 +277,7 @@
    "level": "high"
   },
   {
-   "slug": "arlington-open-doors",
+   "slug": "arlington-open-d-wa",
    "name": "Arlington Open Doors",
    "nces": "530024003594",
    "state": "WA",
@@ -316,7 +316,7 @@
    "level": "middle"
   },
   {
-   "slug": "at-pearl-youth-residence",
+   "slug": "at-pearl-youth-r-wa",
    "name": "The School at Pearl Youth Residence",
    "nces": "530870002177",
    "state": "WA",
@@ -329,7 +329,7 @@
    "level": "high"
   },
   {
-   "slug": "auburn-mountainview-hs",
+   "slug": "auburn-mountainv-wa",
    "name": "Auburn Mountainview High School",
    "nces": "530030002978",
    "state": "WA",
@@ -342,7 +342,7 @@
    "level": "high"
   },
   {
-   "slug": "auburn-opportunity-project",
+   "slug": "auburn-opportuni-wa",
    "name": "Auburn Opportunity Project",
    "nces": "530030003668",
    "state": "WA",
@@ -459,7 +459,7 @@
    "level": "middle"
   },
   {
-   "slug": "bates-tech-college-open-doors",
+   "slug": "bates-tech-colle-wa",
    "name": "Bates Technical College - Open Doors",
    "nces": "530001403585",
    "state": "WA",
@@ -511,7 +511,7 @@
    "level": "middle"
   },
   {
-   "slug": "bellevue-big-picture",
+   "slug": "bellevue-big-pic-wa",
    "name": "Bellevue Big Picture School",
    "nces": "530039003354",
    "state": "WA",
@@ -537,7 +537,7 @@
    "level": "high"
   },
   {
-   "slug": "bellevue-open-doors-reengagement",
+   "slug": "bellevue-open-do-wa",
    "name": "Bellevue Open Doors Reengagement",
    "nces": "530039003462",
    "state": "WA",
@@ -563,7 +563,7 @@
    "level": "high"
   },
   {
-   "slug": "bellingham-re-engagement-program",
+   "slug": "bellingham-re-en-wa",
    "name": "Bellingham Re-Engagement Program",
    "nces": "530042003488",
    "state": "WA",
@@ -589,7 +589,7 @@
    "level": "high"
   },
   {
-   "slug": "benton-franklin-juvenile-justice-ctr",
+   "slug": "benton-franklin-wa",
    "name": "Benton/Franklin Juvenile Justice Center",
    "nces": "530393002546",
    "state": "WA",
@@ -667,7 +667,7 @@
    "level": "middle"
   },
   {
-   "slug": "blaine-re-engagement",
+   "slug": "blaine-re-engage-wa",
    "name": "Blaine Re-Engagement",
    "nces": "530057003574",
    "state": "WA",
@@ -745,7 +745,7 @@
    "level": "high"
   },
   {
-   "slug": "brewster-alternative",
+   "slug": "brewster-alterna-wa",
    "name": "Brewster Alternative School",
    "nces": "530069003381",
    "state": "WA",
@@ -784,7 +784,7 @@
    "level": "middle"
   },
   {
-   "slug": "bridgeport-aurora-hs",
+   "slug": "bridgeport-auror-wa",
    "name": "Bridgeport Aurora High School",
    "nces": "530072002890",
    "state": "WA",
@@ -836,7 +836,7 @@
    "level": "middle"
   },
   {
-   "slug": "bryant-montessori-ms",
+   "slug": "bryant-montessor-wa",
    "name": "Bryant Montessori Middle School",
    "nces": "530870003757",
    "state": "WA",
@@ -849,20 +849,7 @@
    "level": "middle"
   },
   {
-   "slug": "burlington-edison-alternative",
-   "name": "Burlington-Edison Alternative School",
-   "nces": "530078003103",
-   "state": "WA",
-   "city": "Burlington",
-   "district": "Burlington-Edison School District",
-   "leaid": "5300780",
-   "zip": "98233",
-   "phone": "(360)757-3311",
-   "enrollment": 4,
-   "level": "high"
-  },
-  {
-   "slug": "burlington-edison-hs",
+   "slug": "burlingto-burlin-wa",
    "name": "Burlington Edison High School",
    "nces": "530078000155",
    "state": "WA",
@@ -872,6 +859,19 @@
    "zip": "98233",
    "phone": "(360)757-4074",
    "enrollment": 1047,
+   "level": "high"
+  },
+  {
+   "slug": "burlington-ediso-wa",
+   "name": "Burlington-Edison Alternative School",
+   "nces": "530078003103",
+   "state": "WA",
+   "city": "Burlington",
+   "district": "Burlington-Edison School District",
+   "leaid": "5300780",
+   "zip": "98233",
+   "phone": "(360)757-3311",
+   "enrollment": 4,
    "level": "high"
   },
   {
@@ -966,7 +966,7 @@
    "level": "high"
   },
   {
-   "slug": "career-acad-at-truman-hs",
+   "slug": "career-acad-at-t-wa",
    "name": "Career Academy at Truman High School",
    "nces": "530282003306",
    "state": "WA",
@@ -1031,7 +1031,7 @@
    "level": "high"
   },
   {
-   "slug": "cascade-hs-everett-wa",
+   "slug": "cascade-h-everet-wa",
    "name": "Cascade High School",
    "nces": "530267000391",
    "state": "WA",
@@ -1044,7 +1044,7 @@
    "level": "high"
   },
   {
-   "slug": "cascade-hs-leavenworth-wa",
+   "slug": "cascade-h-leaven-wa",
    "name": "Cascade High School",
    "nces": "530095001935",
    "state": "WA",
@@ -1057,7 +1057,7 @@
    "level": "high"
   },
   {
-   "slug": "cascade-ms-auburn-wa",
+   "slug": "cascade-m-auburn-wa",
    "name": "Cascade Middle School",
    "nces": "530030000033",
    "state": "WA",
@@ -1070,7 +1070,7 @@
    "level": "middle"
   },
   {
-   "slug": "cascade-ms-longview-wa",
+   "slug": "cascade-m-longvi-wa",
    "name": "Cascade Middle School",
    "nces": "530447000699",
    "state": "WA",
@@ -1083,7 +1083,7 @@
    "level": "middle"
   },
   {
-   "slug": "cascade-ms-seattle-wa",
+   "slug": "cascade-m-seattl-wa",
    "name": "Cascade Middle School",
    "nces": "530354000522",
    "state": "WA",
@@ -1096,20 +1096,7 @@
    "level": "middle"
   },
   {
-   "slug": "cascade-ms-sedro-woolley-wa",
-   "name": "Cascade Middle School",
-   "nces": "530774001273",
-   "state": "WA",
-   "city": "Sedro-Woolley",
-   "district": "Sedro-Woolley School District",
-   "leaid": "5307740",
-   "zip": "98284",
-   "phone": "(360)855-3520",
-   "enrollment": 670,
-   "level": "middle"
-  },
-  {
-   "slug": "cascade-ms-vancouver-wa",
+   "slug": "cascade-m-vancou-wa",
    "name": "Cascade Middle School",
    "nces": "530270000414",
    "state": "WA",
@@ -1119,6 +1106,19 @@
    "zip": "98684",
    "phone": "(360)604-3600",
    "enrollment": 815,
+   "level": "middle"
+  },
+  {
+   "slug": "cascade-ms-sedro-wa",
+   "name": "Cascade Middle School",
+   "nces": "530774001273",
+   "state": "WA",
+   "city": "Sedro-Woolley",
+   "district": "Sedro-Woolley School District",
+   "leaid": "5307740",
+   "zip": "98284",
+   "phone": "(360)855-3520",
+   "enrollment": 670,
    "level": "middle"
   },
   {
@@ -1135,7 +1135,7 @@
    "level": "high"
   },
   {
-   "slug": "cascadia-tech-acad-skills-ctr",
+   "slug": "cascadia-tech-ac-wa",
    "name": "Cascadia Technical Academy Skills Center",
    "nces": "530270002097",
    "state": "WA",
@@ -1200,7 +1200,7 @@
    "level": "middle"
   },
   {
-   "slug": "cedar-heights-ms-covington-wa",
+   "slug": "cedar-hei-coving-wa",
    "name": "Cedar Heights Middle School",
    "nces": "530396001142",
    "state": "WA",
@@ -1213,7 +1213,7 @@
    "level": "middle"
   },
   {
-   "slug": "cedar-heights-ms-port-orchard-wa",
+   "slug": "cedar-hei-port-o-wa",
    "name": "Cedar Heights Middle School",
    "nces": "530816001346",
    "state": "WA",
@@ -1278,7 +1278,7 @@
    "level": "middle"
   },
   {
-   "slug": "centennial-ms-snohomish-wa",
+   "slug": "centennia-snohom-wa",
    "name": "Centennial Middle School",
    "nces": "530802000540",
    "state": "WA",
@@ -1291,7 +1291,7 @@
    "level": "middle"
   },
   {
-   "slug": "centennial-ms-spokane-wa",
+   "slug": "centennia-spokan-wa",
    "name": "Centennial Middle School",
    "nces": "530969001645",
    "state": "WA",
@@ -1343,7 +1343,7 @@
    "level": "middle"
   },
   {
-   "slug": "central-valley-hs-wa",
+   "slug": "central-valley-h-wa",
    "name": "Central Valley High School",
    "nces": "530111000191",
    "state": "WA",
@@ -1356,7 +1356,7 @@
    "level": "high"
   },
   {
-   "slug": "central-valley-virtual-learning-hs",
+   "slug": "central-valley-v-wa",
    "name": "Central Valley Virtual Learning High School",
    "nces": "530111003932",
    "state": "WA",
@@ -1408,7 +1408,7 @@
    "level": "high"
   },
   {
-   "slug": "charles-francis-adams-hs",
+   "slug": "charles-francis-wa",
    "name": "Charles Francis Adams High School",
    "nces": "530132000234",
    "state": "WA",
@@ -1525,7 +1525,7 @@
    "level": "high"
   },
   {
-   "slug": "chewelah-open-doors-reengagement-program",
+   "slug": "chewelah-open-do-wa",
    "name": "Chewelah Open Doors Reengagement Program",
    "nces": "530126003649",
    "state": "WA",
@@ -1577,7 +1577,7 @@
    "level": "middle"
   },
   {
-   "slug": "chief-sealth-intl-hs",
+   "slug": "chief-sealth-int-wa",
    "name": "Chief Sealth International High School",
    "nces": "530771001149",
    "state": "WA",
@@ -1616,7 +1616,7 @@
    "level": "high"
   },
   {
-   "slug": "chinook-ms-bellevue-wa",
+   "slug": "chinook-m-bellev-wa",
    "name": "Chinook Middle School",
    "nces": "530039000064",
    "state": "WA",
@@ -1629,7 +1629,7 @@
    "level": "middle"
   },
   {
-   "slug": "chinook-ms-kennewick-wa",
+   "slug": "chinook-m-kennew-wa",
    "name": "Chinook Middle School",
    "nces": "530393003586",
    "state": "WA",
@@ -1639,6 +1639,19 @@
    "zip": "99338",
    "phone": "(509)222-7500",
    "enrollment": 950,
+   "level": "middle"
+  },
+  {
+   "slug": "chinook-m-seatac-wa",
+   "name": "Chinook Middle School",
+   "nces": "530354000524",
+   "state": "WA",
+   "city": "SeaTac",
+   "district": "Highline School District",
+   "leaid": "5303540",
+   "zip": "98188",
+   "phone": "(206)631-5700",
+   "enrollment": 620,
    "level": "middle"
   },
   {
@@ -1655,20 +1668,7 @@
    "level": "middle"
   },
   {
-   "slug": "chinook-ms-seatac-wa",
-   "name": "Chinook Middle School",
-   "nces": "530354000524",
-   "state": "WA",
-   "city": "SeaTac",
-   "district": "Highline School District",
-   "leaid": "5303540",
-   "zip": "98188",
-   "phone": "(206)631-5700",
-   "enrollment": 620,
-   "level": "middle"
-  },
-  {
-   "slug": "choice-academy-kingston-wa",
+   "slug": "choice-ac-kingst-wa",
    "name": "Choice Academy",
    "nces": "530576003627",
    "state": "WA",
@@ -1681,7 +1681,7 @@
    "level": "high"
   },
   {
-   "slug": "choice-academy-seattle-wa",
+   "slug": "choice-ac-seattl-wa",
    "name": "CHOICE Academy",
    "nces": "530354002640",
    "state": "WA",
@@ -1707,7 +1707,7 @@
    "level": "high"
   },
   {
-   "slug": "clallam-co-juvenile-detention",
+   "slug": "clallam-co-juven-wa",
    "name": "Clallam Co Juvenile Detention",
    "nces": "530000702914",
    "state": "WA",
@@ -1811,7 +1811,7 @@
    "level": "middle"
   },
   {
-   "slug": "college-place-open-doors-program",
+   "slug": "college-place-op-wa",
    "name": "College Place Open Doors Program",
    "nces": "530147003684",
    "state": "WA",
@@ -1824,7 +1824,7 @@
    "level": "high"
   },
   {
-   "slug": "columbia-alternative",
+   "slug": "columbia-alterna-wa",
    "name": "Columbia Alternative School",
    "nces": "530156003404",
    "state": "WA",
@@ -1837,7 +1837,7 @@
    "level": "high"
   },
   {
-   "slug": "columbia-basin-tech-skills-ctr",
+   "slug": "columbia-basin-t-wa",
    "name": "Columbia Basin Technical Skills Center",
    "nces": "530522003392",
    "state": "WA",
@@ -1850,7 +1850,7 @@
    "level": "high"
   },
   {
-   "slug": "columbia-hs-burbank-wa",
+   "slug": "columbia-burban-wa",
    "name": "Columbia High School",
    "nces": "530159001758",
    "state": "WA",
@@ -1863,7 +1863,7 @@
    "level": "high"
   },
   {
-   "slug": "columbia-hs-white-salmon-wa",
+   "slug": "columbia-h-white-wa",
    "name": "Columbia High School",
    "nces": "530981001664",
    "state": "WA",
@@ -1876,20 +1876,7 @@
    "level": "high"
   },
   {
-   "slug": "columbia-ms-burbank-wa",
-   "name": "Columbia Middle School",
-   "nces": "530159000280",
-   "state": "WA",
-   "city": "Burbank",
-   "district": "Columbia (Walla Walla) School District",
-   "leaid": "5301590",
-   "zip": "99323",
-   "phone": "(509)545-8571",
-   "enrollment": 174,
-   "level": "middle"
-  },
-  {
-   "slug": "columbia-ms-moses-lake-wa",
+   "slug": "columbia-m-moses-wa",
    "name": "Columbia Middle School",
    "nces": "530522000785",
    "state": "WA",
@@ -1899,6 +1886,19 @@
    "zip": "98837",
    "phone": "(509)766-2661",
    "enrollment": 875,
+   "level": "middle"
+  },
+  {
+   "slug": "columbia-ms-aoo",
+   "name": "Columbia Middle School",
+   "nces": "530159000280",
+   "state": "WA",
+   "city": "Burbank",
+   "district": "Columbia (Walla Walla) School District",
+   "leaid": "5301590",
+   "zip": "99323",
+   "phone": "(509)545-8571",
+   "enrollment": 174,
    "level": "middle"
   },
   {
@@ -1915,7 +1915,7 @@
    "level": "high"
   },
   {
-   "slug": "columbia-virtual-acad-kettle-falls",
+   "slug": "columbia-virtual-wa",
    "name": "Columbia Virtual Academy - Kettle Falls",
    "nces": "530399003270",
    "state": "WA",
@@ -1928,7 +1928,7 @@
    "level": "high"
   },
   {
-   "slug": "colville-fish-hatchery",
+   "slug": "colville-fish-ha-wa",
    "name": "Colville Fish Hatchery",
    "nces": "530163003680",
    "state": "WA",
@@ -1967,7 +1967,7 @@
    "level": "high"
   },
   {
-   "slug": "comm-based-trans-program",
+   "slug": "comm-based-trans-wa",
    "name": "Comm Based Trans Program",
    "nces": "530870002413",
    "state": "WA",
@@ -1993,7 +1993,7 @@
    "level": "high"
   },
   {
-   "slug": "computer-acad-toppenish-hs",
+   "slug": "computer-acad-to-wa",
    "name": "Computer Academy Toppenish High School",
    "nces": "530897002378",
    "state": "WA",
@@ -2045,7 +2045,7 @@
    "level": "high"
   },
   {
-   "slug": "contract-learning-ctr",
+   "slug": "contract-learnin-wa",
    "name": "Contract Learning Center",
    "nces": "530315002701",
    "state": "WA",
@@ -2058,7 +2058,7 @@
    "level": "high"
   },
   {
-   "slug": "cougar-mountain-ms-graham-wa",
+   "slug": "cougar-mo-graham-wa",
    "name": "Cougar Mountain Middle School",
    "nces": "530048003158",
    "state": "WA",
@@ -2071,7 +2071,7 @@
    "level": "middle"
   },
   {
-   "slug": "cougar-mountain-ms-issaquah-wa",
+   "slug": "cougar-mo-issaqu-wa",
    "name": "Cougar Mountain Middle School",
    "nces": "530375003795",
    "state": "WA",
@@ -2123,7 +2123,7 @@
    "level": "middle"
   },
   {
-   "slug": "coupeville-open-acad",
+   "slug": "coupeville-open-wa",
    "name": "Coupeville Open Academy",
    "nces": "530180003514",
    "state": "WA",
@@ -2162,7 +2162,7 @@
    "level": "middle"
   },
   {
-   "slug": "cowlitz-co-youth-services-ctr",
+   "slug": "cowlitz-co-youth-wa",
    "name": "Cowlitz County Youth Services Center",
    "nces": "530000502917",
    "state": "WA",
@@ -2175,7 +2175,7 @@
    "level": "high"
   },
   {
-   "slug": "cowlitz-prairie-acad",
+   "slug": "cowlitz-prairie-wa",
    "name": "Cowlitz Prairie Academy",
    "nces": "530891003310",
    "state": "WA",
@@ -2188,7 +2188,7 @@
    "level": "high"
   },
   {
-   "slug": "cpsd-open-doors-program",
+   "slug": "cpsd-open-doors-wa",
    "name": "CPSD Open Doors Program",
    "nces": "530141003535",
    "state": "WA",
@@ -2266,7 +2266,7 @@
    "level": "high"
   },
   {
-   "slug": "cvsd-open-doors-programs",
+   "slug": "cvsd-open-doors-wa",
    "name": "CVSD Open Doors Programs",
    "nces": "530111003437",
    "state": "WA",
@@ -2344,7 +2344,7 @@
    "level": "middle"
   },
   {
-   "slug": "dayton-alternative-program",
+   "slug": "dayton-alternati-wa",
    "name": "Dayton School District Alternative Program",
    "nces": "530204003732",
    "state": "WA",
@@ -2396,7 +2396,7 @@
    "level": "high"
   },
   {
-   "slug": "deer-park-achievement-hs",
+   "slug": "deer-park-achiev-wa",
    "name": "Deer Park Achievement High School",
    "nces": "530207003903",
    "state": "WA",
@@ -2474,7 +2474,7 @@
    "level": "high"
   },
   {
-   "slug": "digital-learning-ctr",
+   "slug": "digital-learning-wa",
    "name": "Digital Learning Center",
    "nces": "530522003800",
    "state": "WA",
@@ -2513,20 +2513,7 @@
    "level": "high"
   },
   {
-   "slug": "discovery-high-achieve",
-   "name": "Discovery High School-Achieve",
-   "nces": "530447003511",
-   "state": "WA",
-   "city": "Longview",
-   "district": "Longview School District",
-   "leaid": "5304470",
-   "zip": "98632",
-   "phone": "(360)414-2929",
-   "enrollment": 57,
-   "level": "high"
-  },
-  {
-   "slug": "discovery-hs-camas-wa",
+   "slug": "discovery-camas-wa",
    "name": "Discovery High School",
    "nces": "530081003662",
    "state": "WA",
@@ -2539,7 +2526,20 @@
    "level": "high"
   },
   {
-   "slug": "discovery-hs-longview-wa",
+   "slug": "discovery-high-a-wa",
+   "name": "Discovery High School-Achieve",
+   "nces": "530447003511",
+   "state": "WA",
+   "city": "Longview",
+   "district": "Longview School District",
+   "leaid": "5304470",
+   "zip": "98632",
+   "phone": "(360)414-2929",
+   "enrollment": 57,
+   "level": "high"
+  },
+  {
+   "slug": "discovery-longvi-wa",
    "name": "Discovery High School",
    "nces": "530447003454",
    "state": "WA",
@@ -2604,7 +2604,7 @@
    "level": "high"
   },
   {
-   "slug": "dropout-prevention-reengagement-acad",
+   "slug": "dropout-preventi-wa",
    "name": "Dropout Prevention and Reengagement Academy",
    "nces": "530000603748",
    "state": "WA",
@@ -2656,7 +2656,7 @@
    "level": "high"
   },
   {
-   "slug": "e-grays-harbor-open-doors",
+   "slug": "e-grays-harbor-o-wa",
    "name": "East Grays Harbor Open Doors",
    "nces": "530249003530",
    "state": "WA",
@@ -2682,20 +2682,7 @@
    "level": "middle"
   },
   {
-   "slug": "eagle-harbor-hs",
-   "name": "Eagle Harbor High School",
-   "nces": "530033003110",
-   "state": "WA",
-   "city": "Bainbridge Island",
-   "district": "Bainbridge Island School District",
-   "leaid": "5300330",
-   "zip": "98110",
-   "phone": "(206)780-1387",
-   "enrollment": 81,
-   "level": "high"
-  },
-  {
-   "slug": "east-valley-hs-spokane-valley-wa",
+   "slug": "e-valley-spokan-wa",
    "name": "East Valley High School",
    "nces": "530228000312",
    "state": "WA",
@@ -2708,7 +2695,7 @@
    "level": "high"
   },
   {
-   "slug": "east-valley-hs-yakima-wa",
+   "slug": "e-valley-yakima-wa",
    "name": "East Valley High School",
    "nces": "530537000805",
    "state": "WA",
@@ -2718,6 +2705,19 @@
    "zip": "98901",
    "phone": "(509)573-7420",
    "enrollment": 1064,
+   "level": "high"
+  },
+  {
+   "slug": "eagle-harbor-hs",
+   "name": "Eagle Harbor High School",
+   "nces": "530033003110",
+   "state": "WA",
+   "city": "Bainbridge Island",
+   "district": "Bainbridge Island School District",
+   "leaid": "5300330",
+   "zip": "98110",
+   "phone": "(206)780-1387",
+   "enrollment": 81,
    "level": "high"
   },
   {
@@ -2799,7 +2799,7 @@
    "level": "middle"
   },
   {
-   "slug": "eatonville-online-acad",
+   "slug": "eatonville-onlin-wa",
    "name": "Eatonville Online Academy",
    "nces": "530237003645",
    "state": "WA",
@@ -2851,7 +2851,7 @@
    "level": "middle"
   },
   {
-   "slug": "edmonds-career-access-program",
+   "slug": "edmonds-career-a-wa",
    "name": "Edmonds Career Access Program",
    "nces": "530240003490",
    "state": "WA",
@@ -2864,7 +2864,7 @@
    "level": "high"
   },
   {
-   "slug": "edmonds-elearning-acad",
+   "slug": "edmonds-elearnin-wa",
    "name": "Edmonds eLearning Academy",
    "nces": "530240002205",
    "state": "WA",
@@ -2903,20 +2903,7 @@
    "level": "high"
   },
   {
-   "slug": "educational-opportunity-ctr",
-   "name": "Educational Opportunity Center",
-   "nces": "530132000990",
-   "state": "WA",
-   "city": "Clarkston",
-   "district": "Clarkston School District",
-   "leaid": "5301320",
-   "zip": "99403",
-   "phone": "(509)758-4508",
-   "enrollment": 88,
-   "level": "high"
-  },
-  {
-   "slug": "educational-opportunity-ctr-reengagement",
+   "slug": "education-clarks-wa",
    "name": "Educational Opportunity Center Reengagement",
    "nces": "530132003506",
    "state": "WA",
@@ -2926,6 +2913,19 @@
    "zip": "99403",
    "phone": "(509)758-4508",
    "enrollment": 9,
+   "level": "high"
+  },
+  {
+   "slug": "educational-oppo-wa",
+   "name": "Educational Opportunity Center",
+   "nces": "530132000990",
+   "state": "WA",
+   "city": "Clarkston",
+   "district": "Clarkston School District",
+   "leaid": "5301320",
+   "zip": "99403",
+   "phone": "(509)758-4508",
+   "enrollment": 88,
    "level": "high"
   },
   {
@@ -2981,7 +2981,7 @@
    "level": "high"
   },
   {
-   "slug": "ellensburg-open-doors",
+   "slug": "ellensburg-open-wa",
    "name": "Ellensburg Open Doors",
    "nces": "530246003935",
    "state": "WA",
@@ -3046,7 +3046,7 @@
    "level": "high"
   },
   {
-   "slug": "employment-transition-program",
+   "slug": "employment-trans-wa",
    "name": "Employment Transition Program",
    "nces": "530282003124",
    "state": "WA",
@@ -3137,7 +3137,7 @@
    "level": "high"
   },
   {
-   "slug": "environmental-adventure",
+   "slug": "environmental-ad-wa",
    "name": "Environmental & Adventure School",
    "nces": "530423002726",
    "state": "WA",
@@ -3150,7 +3150,7 @@
    "level": "middle"
   },
   {
-   "slug": "envision-career-acad",
+   "slug": "envision-career-wa",
    "name": "Envision Career Academy",
    "nces": "530585003771",
    "state": "WA",
@@ -3202,7 +3202,7 @@
    "level": "high"
   },
   {
-   "slug": "esd-112-open-doors-reengagement",
+   "slug": "esd-112-open-doo-wa",
    "name": "ESD 112 Open Doors Reengagement",
    "nces": "530000503538",
    "state": "WA",
@@ -3215,7 +3215,7 @@
    "level": "high"
   },
   {
-   "slug": "esd-113-consortium-reengagement-program",
+   "slug": "esd-113-consorti-wa",
    "name": "ESD 113 Consortium Reengagement Program",
    "nces": "530001103422",
    "state": "WA",
@@ -3254,7 +3254,7 @@
    "level": "high"
   },
   {
-   "slug": "everett-reengagement-acad",
+   "slug": "everett-reengage-wa",
    "name": "Everett Reengagement Academy",
    "nces": "530267003452",
    "state": "WA",
@@ -3267,7 +3267,7 @@
    "level": "high"
   },
   {
-   "slug": "everett-virtual-acad",
+   "slug": "everett-virtual-wa",
    "name": "Everett Virtual Academy",
    "nces": "530267003904",
    "state": "WA",
@@ -3280,33 +3280,7 @@
    "level": "high"
   },
   {
-   "slug": "evergreen-hs-seattle-wa",
-   "name": "Evergreen High School",
-   "nces": "530354000526",
-   "state": "WA",
-   "city": "Seattle",
-   "district": "Highline School District",
-   "leaid": "5303540",
-   "zip": "98146",
-   "phone": "(206)631-6150",
-   "enrollment": 1080,
-   "level": "high"
-  },
-  {
-   "slug": "evergreen-hs-vancouver-wa",
-   "name": "Evergreen High School",
-   "nces": "530270000418",
-   "state": "WA",
-   "city": "Vancouver",
-   "district": "Evergreen School District (Clark)",
-   "leaid": "5302700",
-   "zip": "98684",
-   "phone": "(360)604-3700",
-   "enrollment": 1427,
-   "level": "high"
-  },
-  {
-   "slug": "evergreen-ms-everett-wa",
+   "slug": "evergreen-everet-wa",
    "name": "Evergreen Middle School",
    "nces": "530267000397",
    "state": "WA",
@@ -3319,7 +3293,7 @@
    "level": "middle"
   },
   {
-   "slug": "evergreen-ms-kent-wa",
+   "slug": "evergreen-m-kent-wa",
    "name": "Evergreen Middle School",
    "nces": "530282000452",
    "state": "WA",
@@ -3332,7 +3306,7 @@
    "level": "middle"
   },
   {
-   "slug": "evergreen-ms-redmond-wa",
+   "slug": "evergreen-redmon-wa",
    "name": "Evergreen Middle School",
    "nces": "530423001841",
    "state": "WA",
@@ -3345,7 +3319,20 @@
    "level": "middle"
   },
   {
-   "slug": "evergreen-ms-spokane-valley-wa",
+   "slug": "evergreen-seattl-wa",
+   "name": "Evergreen High School",
+   "nces": "530354000526",
+   "state": "WA",
+   "city": "Seattle",
+   "district": "Highline School District",
+   "leaid": "5303540",
+   "zip": "98146",
+   "phone": "(206)631-6150",
+   "enrollment": 1080,
+   "level": "high"
+  },
+  {
+   "slug": "evergreen-spokan-wa",
    "name": "Evergreen Middle School",
    "nces": "530111000193",
    "state": "WA",
@@ -3356,6 +3343,19 @@
    "phone": "(509)558-3700",
    "enrollment": 668,
    "level": "middle"
+  },
+  {
+   "slug": "evergreen-vancou-wa",
+   "name": "Evergreen High School",
+   "nces": "530270000418",
+   "state": "WA",
+   "city": "Vancouver",
+   "district": "Evergreen School District (Clark)",
+   "leaid": "5302700",
+   "zip": "98684",
+   "phone": "(360)604-3700",
+   "enrollment": 1427,
+   "level": "high"
   },
   {
    "slug": "explorer-ms-wa",
@@ -3410,7 +3410,7 @@
    "level": "high"
   },
   {
-   "slug": "federal-way-public-acad",
+   "slug": "federal-way-publ-wa",
    "name": "Federal Way Public Academy",
    "nces": "530282002719",
    "state": "WA",
@@ -3423,7 +3423,7 @@
    "level": "middle"
   },
   {
-   "slug": "federal-way-running-start-home",
+   "slug": "federal-way-runn-wa",
    "name": "Federal Way Running Start Home School",
    "nces": "530282003232",
    "state": "WA",
@@ -3449,7 +3449,7 @@
    "level": "high"
   },
   {
-   "slug": "ferndale-re-engagement",
+   "slug": "ferndale-re-enga-wa",
    "name": "Ferndale Re-Engagement",
    "nces": "530285003576",
    "state": "WA",
@@ -3488,7 +3488,7 @@
    "level": "middle"
   },
   {
-   "slug": "ferry-co-open-doors-youth-reengagement",
+   "slug": "ferry-co-open-do-wa",
    "name": "Ferry County Open Doors - Youth Reengagement",
    "nces": "530189003648",
    "state": "WA",
@@ -3722,7 +3722,7 @@
    "level": "middle"
   },
   {
-   "slug": "frontier-ms-graham-wa",
+   "slug": "frontier-graham-wa",
    "name": "Frontier Middle School",
    "nces": "530048000595",
    "state": "WA",
@@ -3735,7 +3735,7 @@
    "level": "middle"
   },
   {
-   "slug": "frontier-ms-moses-lake-wa",
+   "slug": "frontier-m-moses-wa",
    "name": "Frontier Middle School",
    "nces": "530522002625",
    "state": "WA",
@@ -3748,7 +3748,7 @@
    "level": "middle"
   },
   {
-   "slug": "frontier-ms-vancouver-wa",
+   "slug": "frontier-vancou-wa",
    "name": "Frontier Middle School",
    "nces": "530270002510",
    "state": "WA",
@@ -3813,7 +3813,7 @@
    "level": "middle"
   },
   {
-   "slug": "garfield-at-palouse-hs",
+   "slug": "garfield-at-palo-wa",
    "name": "Garfield at Palouse High School",
    "nces": "530300003135",
    "state": "WA",
@@ -3891,7 +3891,7 @@
    "level": "middle"
   },
   {
-   "slug": "gate-work-study-program",
+   "slug": "gate-work-study-wa",
    "name": "Gate Work Study Program",
    "nces": "530927002554",
    "state": "WA",
@@ -3930,7 +3930,7 @@
    "level": "middle"
   },
   {
-   "slug": "gateway-to-college-burien-wa",
+   "slug": "gateway-t-burien-wa",
    "name": "Gateway to College",
    "nces": "530354003373",
    "state": "WA",
@@ -3943,7 +3943,7 @@
    "level": "high"
   },
   {
-   "slug": "gateway-to-college-des-moines-wa",
+   "slug": "gateway-t-des-mo-wa",
    "name": "Gateway to College",
    "nces": "530813003429",
    "state": "WA",
@@ -3956,7 +3956,7 @@
    "level": "high"
   },
   {
-   "slug": "gateway-to-college-federal-way-wa",
+   "slug": "gateway-t-federa-wa",
    "name": "Gateway to College",
    "nces": "530282003374",
    "state": "WA",
@@ -3969,7 +3969,7 @@
    "level": "high"
   },
   {
-   "slug": "general-william-harrison-prep",
+   "slug": "general-william-wa",
    "name": "General William H. Harrison Preparatory School",
    "nces": "530141003000",
    "state": "WA",
@@ -4021,7 +4021,7 @@
    "level": "high"
   },
   {
-   "slug": "glacier-ms-buckley-wa",
+   "slug": "glacier-m-buckle-wa",
    "name": "Glacier Middle School",
    "nces": "530978003005",
    "state": "WA",
@@ -4034,7 +4034,7 @@
    "level": "middle"
   },
   {
-   "slug": "glacier-ms-seatac-wa",
+   "slug": "glacier-m-seatac-wa",
    "name": "Glacier Middle School",
    "nces": "530354003674",
    "state": "WA",
@@ -4242,7 +4242,7 @@
    "level": "middle"
   },
   {
-   "slug": "granite-falls-open-doors",
+   "slug": "granite-falls-op-wa",
    "name": "Granite Falls Open Doors",
    "nces": "530321003485",
    "state": "WA",
@@ -4268,7 +4268,7 @@
    "level": "middle"
   },
   {
-   "slug": "grays-harbor-juvenile-detention",
+   "slug": "grays-harbor-juv-wa",
    "name": "Grays Harbor Juvenile Detention",
    "nces": "530003002055",
    "state": "WA",
@@ -4307,7 +4307,7 @@
    "level": "middle"
   },
   {
-   "slug": "griffin-bay-open-doors",
+   "slug": "griffin-bay-open-wa",
    "name": "Griffin Bay School Open Doors",
    "nces": "530765003700",
    "state": "WA",
@@ -4528,7 +4528,7 @@
    "level": "middle"
   },
   {
-   "slug": "henderson-bay-alt-hs",
+   "slug": "henderson-bay-al-wa",
    "name": "Henderson Bay Alt High School",
    "nces": "530669002463",
    "state": "WA",
@@ -4541,7 +4541,7 @@
    "level": "high"
   },
   {
-   "slug": "henrietta-lacks-health-bioscience-hs",
+   "slug": "henrietta-lacks-wa",
    "name": "Henrietta Lacks Health and Bioscience High School",
    "nces": "530270003463",
    "state": "WA",
@@ -4619,6 +4619,32 @@
    "level": "high"
   },
   {
+   "slug": "highland-bellev-wa",
+   "name": "Highland Middle School",
+   "nces": "530039000068",
+   "state": "WA",
+   "city": "Bellevue",
+   "district": "Bellevue School District",
+   "leaid": "5300390",
+   "zip": "98007",
+   "phone": "(425)456-6469",
+   "enrollment": 589,
+   "level": "middle"
+  },
+  {
+   "slug": "highland-cowich-wa",
+   "name": "Highland Middle School",
+   "nces": "530351003148",
+   "state": "WA",
+   "city": "Cowiche",
+   "district": "Highland School District",
+   "leaid": "5303510",
+   "zip": "98923",
+   "phone": "(509)678-8870",
+   "enrollment": 243,
+   "level": "middle"
+  },
+  {
    "slug": "highland-hs-wa",
    "name": "Highland High School",
    "nces": "530351002876",
@@ -4632,33 +4658,7 @@
    "level": "high"
   },
   {
-   "slug": "highland-ms-bellevue-wa",
-   "name": "Highland Middle School",
-   "nces": "530039000068",
-   "state": "WA",
-   "city": "Bellevue",
-   "district": "Bellevue School District",
-   "leaid": "5300390",
-   "zip": "98007",
-   "phone": "(425)456-6469",
-   "enrollment": 589,
-   "level": "middle"
-  },
-  {
-   "slug": "highland-ms-cowiche-wa",
-   "name": "Highland Middle School",
-   "nces": "530351003148",
-   "state": "WA",
-   "city": "Cowiche",
-   "district": "Highland School District",
-   "leaid": "5303510",
-   "zip": "98923",
-   "phone": "(509)678-8870",
-   "enrollment": 243,
-   "level": "middle"
-  },
-  {
-   "slug": "highland-ms-spokane-wa",
+   "slug": "highland-spokan-wa",
    "name": "Highland Middle School",
    "nces": "530492003767",
    "state": "WA",
@@ -4697,7 +4697,7 @@
    "level": "high"
   },
   {
-   "slug": "highline-open-doors-1418",
+   "slug": "highline-open-do-wa",
    "name": "Highline Open Doors 1418",
    "nces": "530354003484",
    "state": "WA",
@@ -4788,7 +4788,7 @@
    "level": "middle"
   },
   {
-   "slug": "horizon-ms-ferndale-wa",
+   "slug": "horizon-m-fernda-wa",
    "name": "Horizon Middle School",
    "nces": "530285002832",
    "state": "WA",
@@ -4801,7 +4801,7 @@
    "level": "middle"
   },
   {
-   "slug": "horizon-ms-spokane-valley-wa",
+   "slug": "horizon-m-spokan-wa",
    "name": "Horizon Middle School",
    "nces": "530111001826",
    "state": "WA",
@@ -4814,7 +4814,7 @@
    "level": "middle"
   },
   {
-   "slug": "horse-heaven-hills-ms",
+   "slug": "horse-heaven-hil-wa",
    "name": "Horse Heaven Hills Middle School",
    "nces": "530393000750",
    "state": "WA",
@@ -4944,7 +4944,7 @@
    "level": "high"
   },
   {
-   "slug": "impact-reengagement-program",
+   "slug": "impact-reengagem-wa",
    "name": "IMPACT Reengagement Program",
    "nces": "530462003592",
    "state": "WA",
@@ -4983,7 +4983,7 @@
    "level": "middle"
   },
   {
-   "slug": "individualized-graduation-degree-program",
+   "slug": "individualized-g-wa",
    "name": "Individualized Graduation & Degree Program",
    "nces": "530396003382",
    "state": "WA",
@@ -4996,7 +4996,7 @@
    "level": "high"
   },
   {
-   "slug": "industrial-design-eng-arts",
+   "slug": "industrial-desig-wa",
    "name": "Industrial Design Engineering and Arts",
    "nces": "530870003575",
    "state": "WA",
@@ -5048,7 +5048,7 @@
    "level": "high"
   },
   {
-   "slug": "innovation-heights-acad",
+   "slug": "innovation-heigh-wa",
    "name": "Innovation Heights Academy",
    "nces": "530354002967",
    "state": "WA",
@@ -5087,7 +5087,7 @@
    "level": "high"
   },
   {
-   "slug": "insight-wa-open-doors-program",
+   "slug": "insight-wa-open-wa",
    "name": "Insight School of WA Open Doors Program",
    "nces": "530702003665",
    "state": "WA",
@@ -5100,7 +5100,7 @@
    "level": "high"
   },
   {
-   "slug": "interagency-detention",
+   "slug": "interagency-dete-wa",
    "name": "Interagency Detention School",
    "nces": "530771002928",
    "state": "WA",
@@ -5113,7 +5113,7 @@
    "level": "high"
   },
   {
-   "slug": "interagency-open-doors",
+   "slug": "interagency-open-wa",
    "name": "Interagency Open Doors",
    "nces": "530771003505",
    "state": "WA",
@@ -5126,7 +5126,7 @@
    "level": "high"
   },
   {
-   "slug": "interagency-programs",
+   "slug": "interagency-prog-wa",
    "name": "Interagency Programs",
    "nces": "530771001365",
    "state": "WA",
@@ -5139,7 +5139,7 @@
    "level": "high"
   },
   {
-   "slug": "intergenerational-hs",
+   "slug": "intergenerationa-wa",
    "name": "Intergenerational High School",
    "nces": "530035103831",
    "state": "WA",
@@ -5191,7 +5191,7 @@
    "level": "high"
   },
   {
-   "slug": "island-co-corrections-facility-ed-program",
+   "slug": "island-co-correc-wa",
    "name": "Island County Corrections Facility Ed Program",
    "nces": "530180003350",
    "state": "WA",
@@ -5204,7 +5204,7 @@
    "level": "high"
   },
   {
-   "slug": "island-juvenile-detention-education-program",
+   "slug": "island-juvenile-wa",
    "name": "Island Juvenile Detention Education Program",
    "nces": "530180003266",
    "state": "WA",
@@ -5386,7 +5386,7 @@
    "level": "high"
   },
   {
-   "slug": "juvenile-detention-ctr-wa",
+   "slug": "juvenile-detenti-wa",
    "name": "Juvenile Detention Center",
    "nces": "531011002932",
    "state": "WA",
@@ -5490,7 +5490,7 @@
    "level": "middle"
   },
   {
-   "slug": "kelso-goal-oriented-learning-design",
+   "slug": "kelso-goal-orien-wa",
    "name": "Kelso Goal Oriented Learning Design",
    "nces": "530000303667",
    "state": "WA",
@@ -5685,20 +5685,7 @@
    "level": "middle"
   },
   {
-   "slug": "kiona-benton-city-hs",
-   "name": "Kiona-Benton City High School",
-   "nces": "530402000639",
-   "state": "WA",
-   "city": "Benton City",
-   "district": "Kiona-Benton City School District",
-   "leaid": "5304020",
-   "zip": "99320",
-   "phone": "(509)588-2140",
-   "enrollment": 435,
-   "level": "high"
-  },
-  {
-   "slug": "kiona-benton-city-ms",
+   "slug": "kiona-ben-benton-wa",
    "name": "Kiona-Benton City Middle School",
    "nces": "530402000640",
    "state": "WA",
@@ -5709,6 +5696,19 @@
    "phone": "(509)588-2040",
    "enrollment": 340,
    "level": "middle"
+  },
+  {
+   "slug": "kiona-benton-cit-wa",
+   "name": "Kiona-Benton City High School",
+   "nces": "530402000639",
+   "state": "WA",
+   "city": "Benton City",
+   "district": "Kiona-Benton City School District",
+   "leaid": "5304020",
+   "zip": "99320",
+   "phone": "(509)588-2140",
+   "enrollment": 435,
+   "level": "high"
   },
   {
    "slug": "kirkland-ms",
@@ -5724,7 +5724,7 @@
    "level": "middle"
   },
   {
-   "slug": "kitsap-co-detention-ctr",
+   "slug": "kitsap-co-detent-wa",
    "name": "Kitsap Co Detention Ctr",
    "nces": "530000702927",
    "state": "WA",
@@ -5893,7 +5893,7 @@
    "level": "high"
   },
   {
-   "slug": "lake-roosevelt-alternative",
+   "slug": "lake-roosevelt-a-wa",
    "name": "Lake Roosevelt Alternative School",
    "nces": "530313003448",
    "state": "WA",
@@ -5906,7 +5906,7 @@
    "level": "high"
   },
   {
-   "slug": "lake-roosevelt-jr-sr-hs",
+   "slug": "lake-roosevelt-j-wa",
    "name": "Lake Roosevelt Jr/Sr High School",
    "nces": "530313000496",
    "state": "WA",
@@ -5958,7 +5958,7 @@
    "level": "high"
   },
   {
-   "slug": "lake-washington-tech-acad",
+   "slug": "lake-washington-wa",
    "name": "Lake Washington Technical Academy",
    "nces": "530031303265",
    "state": "WA",
@@ -6101,7 +6101,7 @@
    "level": "high"
   },
   {
-   "slug": "legacy-hs-kennewick-wa",
+   "slug": "legacy-hs-kennew-wa",
    "name": "Legacy High School",
    "nces": "530393003258",
    "state": "WA",
@@ -6114,7 +6114,7 @@
    "level": "high"
   },
   {
-   "slug": "legacy-hs-marysville-wa",
+   "slug": "legacy-hs-marysv-wa",
    "name": "Legacy High School",
    "nces": "530486003102",
    "state": "WA",
@@ -6127,7 +6127,7 @@
    "level": "high"
   },
   {
-   "slug": "legacy-hs-vancouver-wa",
+   "slug": "legacy-hs-vancou-wa",
    "name": "Legacy High School",
    "nces": "530270000412",
    "state": "WA",
@@ -6166,7 +6166,7 @@
    "level": "middle"
   },
   {
-   "slug": "lewis-clark-hs-spokane-wa",
+   "slug": "lewis-cla-spokan-wa",
    "name": "Lewis & Clark High School",
    "nces": "530825001388",
    "state": "WA",
@@ -6179,7 +6179,7 @@
    "level": "high"
   },
   {
-   "slug": "lewis-clark-hs-vancouver-wa",
+   "slug": "lewis-cla-vancou-wa",
    "name": "Lewis and Clark High School",
    "nces": "530927001579",
    "state": "WA",
@@ -6205,7 +6205,7 @@
    "level": "middle"
   },
   {
-   "slug": "lewis-co-alternative",
+   "slug": "lewis-co-alterna-wa",
    "name": "Lewis County Alternative School",
    "nces": "530117003486",
    "state": "WA",
@@ -6231,7 +6231,7 @@
    "level": "high"
   },
   {
-   "slug": "lewis-co-juvenile-detention",
+   "slug": "lewis-co-juvenil-wa",
    "name": "Lewis County Juvenile Detention",
    "nces": "530117002883",
    "state": "WA",
@@ -6244,7 +6244,7 @@
    "level": "high"
   },
   {
-   "slug": "liberty-bell-jr-sr-hs",
+   "slug": "liberty-bell-jr-wa",
    "name": "Liberty Bell Jr Sr High",
    "nces": "530502000770",
    "state": "WA",
@@ -6270,6 +6270,19 @@
    "level": "high"
   },
   {
+   "slug": "liberty-m-spanaw-wa",
+   "name": "Liberty Middle School",
+   "nces": "530048003343",
+   "state": "WA",
+   "city": "Spanaway",
+   "district": "Bethel School District",
+   "leaid": "5300480",
+   "zip": "98387",
+   "phone": "(253)800-6500",
+   "enrollment": 857,
+   "level": "middle"
+  },
+  {
    "slug": "liberty-ms-camas-wa",
    "name": "Liberty Middle School",
    "nces": "530081003066",
@@ -6280,19 +6293,6 @@
    "zip": "98607",
    "phone": "(360)833-5850",
    "enrollment": 708,
-   "level": "middle"
-  },
-  {
-   "slug": "liberty-ms-spanaway-wa",
-   "name": "Liberty Middle School",
-   "nces": "530048003343",
-   "state": "WA",
-   "city": "Spanaway",
-   "district": "Bethel School District",
-   "leaid": "5300480",
-   "zip": "98387",
-   "phone": "(253)800-6500",
-   "enrollment": 857,
    "level": "middle"
   },
   {
@@ -6322,7 +6322,7 @@
    "level": "middle"
   },
   {
-   "slug": "lincoln-co-pathways-acad",
+   "slug": "lincoln-co-pathw-wa",
    "name": "Lincoln County Pathways Academy",
    "nces": "530201003897",
    "state": "WA",
@@ -6348,6 +6348,45 @@
    "level": "high"
   },
   {
+   "slug": "lincoln-h-port-a-wa",
+   "name": "Lincoln High School",
+   "nces": "530682000995",
+   "state": "WA",
+   "city": "Port Angeles",
+   "district": "Port Angeles School District",
+   "leaid": "5306820",
+   "zip": "98363",
+   "phone": "(360)452-9502",
+   "enrollment": 59,
+   "level": "high"
+  },
+  {
+   "slug": "lincoln-h-seattl-wa",
+   "name": "Lincoln High School",
+   "nces": "530771003719",
+   "state": "WA",
+   "city": "Seattle",
+   "district": "Seattle School District No. 1",
+   "leaid": "5307710",
+   "zip": "98103",
+   "phone": "(206)413-2500",
+   "enrollment": 1770,
+   "level": "high"
+  },
+  {
+   "slug": "lincoln-h-tacoma-wa",
+   "name": "Lincoln High School",
+   "nces": "530870001476",
+   "state": "WA",
+   "city": "Tacoma",
+   "district": "Tacoma School District",
+   "leaid": "5308700",
+   "zip": "98418",
+   "phone": "(253)571-6670",
+   "enrollment": 1556,
+   "level": "high"
+  },
+  {
    "slug": "lincoln-hill-hs",
    "name": "Lincoln Hill High School",
    "nces": "530834002594",
@@ -6361,46 +6400,7 @@
    "level": "high"
   },
   {
-   "slug": "lincoln-hs-port-angeles-wa",
-   "name": "Lincoln High School",
-   "nces": "530682000995",
-   "state": "WA",
-   "city": "Port Angeles",
-   "district": "Port Angeles School District",
-   "leaid": "5306820",
-   "zip": "98363",
-   "phone": "(360)452-9502",
-   "enrollment": 59,
-   "level": "high"
-  },
-  {
-   "slug": "lincoln-hs-seattle-wa",
-   "name": "Lincoln High School",
-   "nces": "530771003719",
-   "state": "WA",
-   "city": "Seattle",
-   "district": "Seattle School District No. 1",
-   "leaid": "5307710",
-   "zip": "98103",
-   "phone": "(206)413-2500",
-   "enrollment": 1770,
-   "level": "high"
-  },
-  {
-   "slug": "lincoln-hs-tacoma-wa",
-   "name": "Lincoln High School",
-   "nces": "530870001476",
-   "state": "WA",
-   "city": "Tacoma",
-   "district": "Tacoma School District",
-   "leaid": "5308700",
-   "zip": "98418",
-   "phone": "(253)571-6670",
-   "enrollment": 1556,
-   "level": "high"
-  },
-  {
-   "slug": "lincoln-hs-walla-walla-wa",
+   "slug": "lincoln-hs-walla-wa",
    "name": "Lincoln High School",
    "nces": "530945001607",
    "state": "WA",
@@ -6413,7 +6413,7 @@
    "level": "high"
   },
   {
-   "slug": "lincoln-ms-clarkston-wa",
+   "slug": "lincoln-m-clarks-wa",
    "name": "Lincoln Middle School",
    "nces": "530132000237",
    "state": "WA",
@@ -6426,7 +6426,7 @@
    "level": "middle"
   },
   {
-   "slug": "lincoln-ms-pullman-wa",
+   "slug": "lincoln-m-pullma-wa",
    "name": "Lincoln Middle School",
    "nces": "530693001019",
    "state": "WA",
@@ -6436,6 +6436,19 @@
    "zip": "99163",
    "phone": "(509)334-3411",
    "enrollment": 643,
+   "level": "middle"
+  },
+  {
+   "slug": "lind-ritzville-cd6",
+   "name": "Lind Ritzville Middle School",
+   "nces": "530738003418",
+   "state": "WA",
+   "city": "Lind",
+   "district": "Ritzville School District",
+   "leaid": "5307380",
+   "zip": "99341",
+   "phone": "(509)677-3408",
+   "enrollment": 89,
    "level": "middle"
   },
   {
@@ -6452,7 +6465,7 @@
    "level": "high"
   },
   {
-   "slug": "lind-ritzville-ms-lind-wa-3416",
+   "slug": "lind-ritzville-lp4",
    "name": "Lind-Ritzville Middle School",
    "nces": "530441003416",
    "state": "WA",
@@ -6462,19 +6475,6 @@
    "zip": "99341",
    "phone": "(509)677-3408",
    "enrollment": 41,
-   "level": "middle"
-  },
-  {
-   "slug": "lind-ritzville-ms-lind-wa-3418",
-   "name": "Lind Ritzville Middle School",
-   "nces": "530738003418",
-   "state": "WA",
-   "city": "Lind",
-   "district": "Ritzville School District",
-   "leaid": "5307380",
-   "zip": "99341",
-   "phone": "(509)677-3408",
-   "enrollment": 89,
    "level": "middle"
   },
   {
@@ -6504,7 +6504,7 @@
    "level": "middle"
   },
   {
-   "slug": "longview-virtual-acad",
+   "slug": "longview-virtual-wa",
    "name": "Longview Virtual Academy",
    "nces": "530447003733",
    "state": "WA",
@@ -6647,7 +6647,7 @@
    "level": "high"
   },
   {
-   "slug": "mabton-step-up-to-college",
+   "slug": "mabton-step-up-t-wa",
    "name": "Mabton Step Up to College",
    "nces": "530465003558",
    "state": "WA",
@@ -6712,7 +6712,7 @@
    "level": "middle"
   },
   {
-   "slug": "marcus-whitman-ms-wa",
+   "slug": "marcus-whitman-m-wa",
    "name": "Marcus Whitman Middle School",
    "nces": "530816001351",
    "state": "WA",
@@ -6764,7 +6764,7 @@
    "level": "high"
   },
   {
-   "slug": "martin-hall-detention-ctr",
+   "slug": "martin-hall-dete-wa",
    "name": "Martin Hall Detention Ctr",
    "nces": "530001002919",
    "state": "WA",
@@ -6790,7 +6790,7 @@
    "level": "high"
   },
   {
-   "slug": "marysville-getchell-hs",
+   "slug": "marysville-getch-wa",
    "name": "Marysville Getchell High School",
    "nces": "530486003607",
    "state": "WA",
@@ -6816,7 +6816,7 @@
    "level": "middle"
   },
   {
-   "slug": "marysville-nwesd-189-youth-engagement",
+   "slug": "marysville-nwesd-wa",
    "name": "Marysville NWESD 189 Youth Engagement",
    "nces": "530486003534",
    "state": "WA",
@@ -6829,7 +6829,7 @@
    "level": "high"
   },
   {
-   "slug": "marysville-online-hs",
+   "slug": "marysville-onlin-wa",
    "name": "Marysville Online High School",
    "nces": "530486003900",
    "state": "WA",
@@ -6842,7 +6842,7 @@
    "level": "high"
   },
   {
-   "slug": "marysville-pilchuck-hs",
+   "slug": "marysville-pilch-wa",
    "name": "Marysville Pilchuck High School",
    "nces": "530486003317",
    "state": "WA",
@@ -6855,7 +6855,7 @@
    "level": "high"
   },
   {
-   "slug": "mason-co-detention-ctr",
+   "slug": "mason-co-detenti-wa",
    "name": "Mason County Detention Center",
    "nces": "530790002865",
    "state": "WA",
@@ -6946,20 +6946,7 @@
    "level": "middle"
   },
   {
-   "slug": "mcloughlin-ms-pasco-wa",
-   "name": "Mcloughlin Middle School",
-   "nces": "530657000967",
-   "state": "WA",
-   "city": "Pasco",
-   "district": "Pasco School District",
-   "leaid": "5306570",
-   "zip": "99301",
-   "phone": "(509)547-4542",
-   "enrollment": 1171,
-   "level": "middle"
-  },
-  {
-   "slug": "mcloughlin-ms-vancouver-wa",
+   "slug": "mcloughli-vancou-wa",
    "name": "Mcloughlin Middle School",
    "nces": "530927001577",
    "state": "WA",
@@ -6969,6 +6956,19 @@
    "zip": "98661",
    "phone": "(360)313-3600",
    "enrollment": 849,
+   "level": "middle"
+  },
+  {
+   "slug": "mcloughlin-pasco-wa",
+   "name": "Mcloughlin Middle School",
+   "nces": "530657000967",
+   "state": "WA",
+   "city": "Pasco",
+   "district": "Pasco School District",
+   "leaid": "5306570",
+   "zip": "99301",
+   "phone": "(509)547-4542",
+   "enrollment": 1171,
    "level": "middle"
   },
   {
@@ -7128,7 +7128,7 @@
    "level": "high"
   },
   {
-   "slug": "meridian-impact-re-engagement",
+   "slug": "meridian-impact-wa",
    "name": "Meridian Impact Re-Engagement",
    "nces": "530501003563",
    "state": "WA",
@@ -7139,6 +7139,19 @@
    "phone": "(360)318-2280",
    "enrollment": 21,
    "level": "high"
+  },
+  {
+   "slug": "meridian-lynden-wa",
+   "name": "Meridian Middle School",
+   "nces": "530501000767",
+   "state": "WA",
+   "city": "Lynden",
+   "district": "Meridian School District",
+   "leaid": "5305010",
+   "zip": "98264",
+   "phone": "(360)398-2291",
+   "enrollment": 350,
+   "level": "middle"
   },
   {
    "slug": "meridian-ms-kent-wa",
@@ -7154,20 +7167,7 @@
    "level": "middle"
   },
   {
-   "slug": "meridian-ms-lynden-wa",
-   "name": "Meridian Middle School",
-   "nces": "530501000767",
-   "state": "WA",
-   "city": "Lynden",
-   "district": "Meridian School District",
-   "leaid": "5305010",
-   "zip": "98264",
-   "phone": "(360)398-2291",
-   "enrollment": 350,
-   "level": "middle"
-  },
-  {
-   "slug": "methow-valley-ind-learning-ctr",
+   "slug": "methow-valley-in-wa",
    "name": "Methow Valley Independent Learning Center",
    "nces": "530502001170",
    "state": "WA",
@@ -7193,7 +7193,7 @@
    "level": "high"
   },
   {
-   "slug": "middle-college-hs-wa",
+   "slug": "middle-college-h-wa",
    "name": "Middle College High School",
    "nces": "530771002349",
    "state": "WA",
@@ -7232,7 +7232,7 @@
    "level": "middle"
   },
   {
-   "slug": "mlsd-open-doors-re-engagement-program",
+   "slug": "mlsd-open-doors-wa",
    "name": "MLSD Open Doors Re-Engagement Program",
    "nces": "530522003443",
    "state": "WA",
@@ -7492,20 +7492,7 @@
    "level": "high"
   },
   {
-   "slug": "mountain-view-hs-wa",
-   "name": "Mountain View High School",
-   "nces": "530270001834",
-   "state": "WA",
-   "city": "Vancouver",
-   "district": "Evergreen School District (Clark)",
-   "leaid": "5302700",
-   "zip": "98683",
-   "phone": "(360)604-6100",
-   "enrollment": 1523,
-   "level": "high"
-  },
-  {
-   "slug": "mountain-view-ms-bonney-lake-wa",
+   "slug": "mountain-bonney-wa",
    "name": "Mountain View Middle School",
    "nces": "530861002580",
    "state": "WA",
@@ -7518,7 +7505,7 @@
    "level": "middle"
   },
   {
-   "slug": "mountain-view-ms-bremerton-wa",
+   "slug": "mountain-bremer-wa",
    "name": "Mountain View Middle School",
    "nces": "530066001144",
    "state": "WA",
@@ -7529,6 +7516,19 @@
    "phone": "(360)473-0600",
    "enrollment": 856,
    "level": "middle"
+  },
+  {
+   "slug": "mountain-view-hs-wa",
+   "name": "Mountain View High School",
+   "nces": "530270001834",
+   "state": "WA",
+   "city": "Vancouver",
+   "district": "Evergreen School District (Clark)",
+   "leaid": "5302700",
+   "zip": "98683",
+   "phone": "(360)604-6100",
+   "enrollment": 1523,
+   "level": "high"
   },
   {
    "slug": "mountainside-ms-wa",
@@ -7544,7 +7544,7 @@
    "level": "middle"
   },
   {
-   "slug": "mountlake-terrace-hs",
+   "slug": "mountlake-terrac-wa",
    "name": "Mountlake Terrace High School",
    "nces": "530240000356",
    "state": "WA",
@@ -7596,7 +7596,7 @@
    "level": "high"
   },
   {
-   "slug": "mt-vernon-open-doors",
+   "slug": "mt-vernon-open-d-wa",
    "name": "Mount Vernon Open Doors",
    "nces": "530540003579",
    "state": "WA",
@@ -7609,7 +7609,7 @@
    "level": "high"
   },
   {
-   "slug": "mukilteo-reengagement-acad-open-doors",
+   "slug": "mukilteo-reengag-wa",
    "name": "Mukilteo Reengagement Academy Open Doors",
    "nces": "530543003597",
    "state": "WA",
@@ -7635,7 +7635,7 @@
    "level": "high"
   },
   {
-   "slug": "naches-valley-esd-105-open-doors",
+   "slug": "naches-valley-es-wa",
    "name": "Naches Valley Esd 105 Open Doors",
    "nces": "530546003679",
    "state": "WA",
@@ -7687,7 +7687,7 @@
    "level": "high"
   },
   {
-   "slug": "narrows-view-intermediate",
+   "slug": "narrows-view-int-wa",
    "name": "Narrows View Intermediate",
    "nces": "530918001550",
    "state": "WA",
@@ -7700,7 +7700,7 @@
    "level": "middle"
   },
   {
-   "slug": "naselle-grays-river-valley-jr-sr-high",
+   "slug": "naselle-grays-ri-wa",
    "name": "Naselle-Grays River Valley Jr Sr High Schools",
    "nces": "530552000831",
    "state": "WA",
@@ -7778,7 +7778,7 @@
    "level": "high"
   },
   {
-   "slug": "new-market-skills-ctr",
+   "slug": "new-market-skill-wa",
    "name": "New Market Skills Center",
    "nces": "530910002186",
    "state": "WA",
@@ -7791,7 +7791,7 @@
    "level": "high"
   },
   {
-   "slug": "newesd-101-open-doors",
+   "slug": "newesd-101-open-wa",
    "name": "NEWESD 101 Open Doors",
    "nces": "530001003583",
    "state": "WA",
@@ -7830,7 +7830,7 @@
    "level": "high"
   },
   {
-   "slug": "nikola-tesla-stem-hs",
+   "slug": "nikola-tesla-ste-wa",
    "name": "Nikola Tesla STEM High School",
    "nces": "530423003432",
    "state": "WA",
@@ -7856,7 +7856,7 @@
    "level": "middle"
   },
   {
-   "slug": "nooksack-reengagement",
+   "slug": "nooksack-reengag-wa",
    "name": "Nooksack Reengagement",
    "nces": "530567003691",
    "state": "WA",
@@ -8064,7 +8064,7 @@
    "level": "middle"
   },
   {
-   "slug": "northshore-online-reengagement-program",
+   "slug": "northshore-onlin-wa",
    "name": "Northshore Online Reengagement Program",
    "nces": "530591003453",
    "state": "WA",
@@ -8090,7 +8090,7 @@
    "level": "middle"
   },
   {
-   "slug": "northwood-ms-renton-wa",
+   "slug": "northwood-renton-wa",
    "name": "Northwood Middle School",
    "nces": "530396002521",
    "state": "WA",
@@ -8103,7 +8103,7 @@
    "level": "middle"
   },
   {
-   "slug": "northwood-ms-spokane-wa",
+   "slug": "northwood-spokan-wa",
    "name": "Northwood Middle School",
    "nces": "530492000748",
    "state": "WA",
@@ -8129,7 +8129,7 @@
    "level": "high"
   },
   {
-   "slug": "nw-career-tech-acad-wa-skills-ctr",
+   "slug": "nw-career-tech-a-wa",
    "name": "Northwest Career & Technical Academy/A WA Skills Center",
    "nces": "530540003297",
    "state": "WA",
@@ -8311,7 +8311,7 @@
    "level": "middle"
   },
   {
-   "slug": "okanogan-alternative-hs",
+   "slug": "okanogan-alterna-wa",
    "name": "Okanogan Alternative High School",
    "nces": "530615002991",
    "state": "WA",
@@ -8324,7 +8324,7 @@
    "level": "high"
   },
   {
-   "slug": "okanogan-co-juvenile-detention",
+   "slug": "okanogan-co-juve-wa",
    "name": "Okanogan Co Juvenile Detention",
    "nces": "530615002915",
    "state": "WA",
@@ -8363,7 +8363,7 @@
    "level": "middle"
   },
   {
-   "slug": "okanogan-outreach-alternative",
+   "slug": "okanogan-outreac-wa",
    "name": "Okanogan Outreach Alternative School",
    "nces": "530615003247",
    "state": "WA",
@@ -8402,7 +8402,7 @@
    "level": "high"
   },
   {
-   "slug": "olympic-ms-auburn-wa",
+   "slug": "olympic-m-auburn-wa",
    "name": "Olympic Middle School",
    "nces": "530030000038",
    "state": "WA",
@@ -8415,7 +8415,7 @@
    "level": "middle"
   },
   {
-   "slug": "olympic-ms-shelton-wa",
+   "slug": "olympic-m-shelto-wa",
    "name": "Olympic Middle School",
    "nces": "530790002990",
    "state": "WA",
@@ -8506,7 +8506,46 @@
    "level": "middle"
   },
   {
-   "slug": "open-door-re-engagement",
+   "slug": "open-door-anacor-wa",
+   "name": "Open Doors",
+   "nces": "530015003704",
+   "state": "WA",
+   "city": "Anacortes",
+   "district": "Anacortes School District",
+   "leaid": "5300150",
+   "zip": "98221",
+   "phone": "(360)503-1300",
+   "enrollment": 7,
+   "level": "high"
+  },
+  {
+   "slug": "open-door-federa-wa",
+   "name": "Open Doors Youth Reengagement (1418)",
+   "nces": "530282003479",
+   "state": "WA",
+   "city": "Federal Way",
+   "district": "Federal Way School District",
+   "leaid": "5302820",
+   "zip": "98003",
+   "phone": "(253)945-4590",
+   "enrollment": 154,
+   "level": "high"
+  },
+  {
+   "slug": "open-door-mt-ver-wa",
+   "name": "Open Doors",
+   "nces": "530078003639",
+   "state": "WA",
+   "city": "Mt. Vernon",
+   "district": "Burlington-Edison School District",
+   "leaid": "5300780",
+   "zip": "98273",
+   "phone": "(360)757-3311",
+   "enrollment": 12,
+   "level": "high"
+  },
+  {
+   "slug": "open-door-re-eng-wa",
    "name": "Open Door Re-Engagement",
    "nces": "530648003724",
    "state": "WA",
@@ -8519,7 +8558,46 @@
    "level": "high"
   },
   {
-   "slug": "open-door-youth-reengagement",
+   "slug": "open-door-spokan-wa",
+   "name": "Open Doors",
+   "nces": "530825003491",
+   "state": "WA",
+   "city": "Spokane",
+   "district": "Spokane School District",
+   "leaid": "5308250",
+   "zip": "99201",
+   "phone": "(509)340-7800",
+   "enrollment": 145,
+   "level": "high"
+  },
+  {
+   "slug": "open-door-vancou-wa",
+   "name": "Open Doors",
+   "nces": "530927003477",
+   "state": "WA",
+   "city": "Vancouver",
+   "district": "Vancouver School District",
+   "leaid": "5309270",
+   "zip": "98661",
+   "phone": "(360)313-4990",
+   "enrollment": 284,
+   "level": "high"
+  },
+  {
+   "slug": "open-door-wenatc-wa",
+   "name": "Open Doors Re-Engagement",
+   "nces": "530966003459",
+   "state": "WA",
+   "city": "Wenatchee",
+   "district": "Wenatchee School District",
+   "leaid": "5309660",
+   "zip": "98801",
+   "phone": "(509)663-3091",
+   "enrollment": 91,
+   "level": "high"
+  },
+  {
+   "slug": "open-door-youth-wa",
    "name": "Open Door Youth Reengagement",
    "nces": "530723003450",
    "state": "WA",
@@ -8529,19 +8607,6 @@
    "zip": "98055",
    "phone": "(425)204-2520",
    "enrollment": 50,
-   "level": "high"
-  },
-  {
-   "slug": "open-doors-anacortes-wa",
-   "name": "Open Doors",
-   "nces": "530015003704",
-   "state": "WA",
-   "city": "Anacortes",
-   "district": "Anacortes School District",
-   "leaid": "5300150",
-   "zip": "98221",
-   "phone": "(360)503-1300",
-   "enrollment": 7,
    "level": "high"
   },
   {
@@ -8558,7 +8623,7 @@
    "level": "high"
   },
   {
-   "slug": "open-doors-battle-ground",
+   "slug": "open-doors-battl-wa",
    "name": "Open Doors Battle Ground",
    "nces": "530038003501",
    "state": "WA",
@@ -8571,7 +8636,7 @@
    "level": "high"
   },
   {
-   "slug": "open-doors-evergreen",
+   "slug": "open-doors-everg-wa",
    "name": "Open Doors Evergreen",
    "nces": "530270003567",
    "state": "WA",
@@ -8584,20 +8649,7 @@
    "level": "high"
   },
   {
-   "slug": "open-doors-mt-vernon-wa",
-   "name": "Open Doors",
-   "nces": "530078003639",
-   "state": "WA",
-   "city": "Mt. Vernon",
-   "district": "Burlington-Edison School District",
-   "leaid": "5300780",
-   "zip": "98273",
-   "phone": "(360)757-3311",
-   "enrollment": 12,
-   "level": "high"
-  },
-  {
-   "slug": "open-doors-re-engagement-spokane-wa",
+   "slug": "open-doors-re-e-h59",
    "name": "Open Doors re-engagement",
    "nces": "530969003469",
    "state": "WA",
@@ -8610,20 +8662,7 @@
    "level": "high"
   },
   {
-   "slug": "open-doors-re-engagement-wenatchee-wa",
-   "name": "Open Doors Re-Engagement",
-   "nces": "530966003459",
-   "state": "WA",
-   "city": "Wenatchee",
-   "district": "Wenatchee School District",
-   "leaid": "5309660",
-   "zip": "98801",
-   "phone": "(509)663-3091",
-   "enrollment": 91,
-   "level": "high"
-  },
-  {
-   "slug": "open-doors-reengagement-program",
+   "slug": "open-doors-reeng-wa",
    "name": "Open Doors Reengagement Program",
    "nces": "530129003532",
    "state": "WA",
@@ -8636,59 +8675,7 @@
    "level": "high"
   },
   {
-   "slug": "open-doors-spokane-wa",
-   "name": "Open Doors",
-   "nces": "530825003491",
-   "state": "WA",
-   "city": "Spokane",
-   "district": "Spokane School District",
-   "leaid": "5308250",
-   "zip": "99201",
-   "phone": "(509)340-7800",
-   "enrollment": 145,
-   "level": "high"
-  },
-  {
-   "slug": "open-doors-vancouver-wa",
-   "name": "Open Doors",
-   "nces": "530927003477",
-   "state": "WA",
-   "city": "Vancouver",
-   "district": "Vancouver School District",
-   "leaid": "5309270",
-   "zip": "98661",
-   "phone": "(360)313-4990",
-   "enrollment": 284,
-   "level": "high"
-  },
-  {
-   "slug": "open-doors-youth-reengagement",
-   "name": "Open Doors Youth Reengagement",
-   "nces": "530855003446",
-   "state": "WA",
-   "city": "Sultan",
-   "district": "Sultan School District",
-   "leaid": "5308550",
-   "zip": "98296",
-   "phone": "(360)793-9810",
-   "enrollment": 11,
-   "level": "high"
-  },
-  {
-   "slug": "open-doors-youth-reengagement-1418",
-   "name": "Open Doors Youth Reengagement (1418)",
-   "nces": "530282003479",
-   "state": "WA",
-   "city": "Federal Way",
-   "district": "Federal Way School District",
-   "leaid": "5302820",
-   "zip": "98003",
-   "phone": "(253)945-4590",
-   "enrollment": 154,
-   "level": "high"
-  },
-  {
-   "slug": "open-doors-youth-reengagement-program",
+   "slug": "open-doors-yout-lcp",
    "name": "Open Doors - Youth Reengagement Program",
    "nces": "530000803609",
    "state": "WA",
@@ -8698,6 +8685,19 @@
    "zip": "98221",
    "phone": "(360)299-4010",
    "enrollment": 63,
+   "level": "high"
+  },
+  {
+   "slug": "open-doors-youth-wa",
+   "name": "Open Doors Youth Reengagement",
+   "nces": "530855003446",
+   "state": "WA",
+   "city": "Sultan",
+   "district": "Sultan School District",
+   "leaid": "5308550",
+   "zip": "98296",
+   "phone": "(360)793-9810",
+   "enrollment": 11,
    "level": "high"
   },
   {
@@ -8818,7 +8818,7 @@
    "level": "high"
   },
   {
-   "slug": "outcomes-academic-resilience",
+   "slug": "outcomes-academi-wa",
    "name": "Outcomes for Academic Resilience",
    "nces": "530420003562",
    "state": "WA",
@@ -8883,7 +8883,7 @@
    "level": "high"
   },
   {
-   "slug": "pacific-crest-innovation-acad",
+   "slug": "pacific-crest-in-wa",
    "name": "Pacific Crest Innovation Academy",
    "nces": "530504003616",
    "state": "WA",
@@ -8896,7 +8896,7 @@
    "level": "high"
   },
   {
-   "slug": "pacific-ms-des-moines-wa",
+   "slug": "pacific-m-des-mo-wa",
    "name": "Pacific Middle School",
    "nces": "530354000543",
    "state": "WA",
@@ -8909,7 +8909,7 @@
    "level": "middle"
   },
   {
-   "slug": "pacific-ms-vancouver-wa",
+   "slug": "pacific-m-vancou-wa",
    "name": "Pacific Middle School",
    "nces": "530270001901",
    "state": "WA",
@@ -8935,7 +8935,7 @@
    "level": "high"
   },
   {
-   "slug": "palouse-at-garfield-ms",
+   "slug": "palouse-at-garfi-wa",
    "name": "Palouse at Garfield Middle School",
    "nces": "530654003134",
    "state": "WA",
@@ -9000,7 +9000,7 @@
    "level": "middle"
   },
   {
-   "slug": "parke-creek-treatment-ctr",
+   "slug": "parke-creek-trea-wa",
    "name": "Parke Creek Treatment Ctr",
    "nces": "530405002916",
    "state": "WA",
@@ -9130,7 +9130,7 @@
    "level": "high"
   },
   {
-   "slug": "pierce-co-skills-ctr",
+   "slug": "pierce-co-skills-wa",
    "name": "Pierce County Skills Center",
    "nces": "530048003284",
    "state": "WA",
@@ -9169,6 +9169,32 @@
    "level": "middle"
   },
   {
+   "slug": "pioneer-m-shelto-wa",
+   "name": "Pioneer Middle School",
+   "nces": "530675000992",
+   "state": "WA",
+   "city": "Shelton",
+   "district": "Pioneer School District",
+   "leaid": "5306750",
+   "zip": "98584",
+   "phone": "(360)426-8291",
+   "enrollment": 250,
+   "level": "middle"
+  },
+  {
+   "slug": "pioneer-m-wenatc-wa",
+   "name": "Pioneer Middle School",
+   "nces": "530966001635",
+   "state": "WA",
+   "city": "Wenatchee",
+   "district": "Wenatchee School District",
+   "leaid": "5309660",
+   "zip": "98801",
+   "phone": "(509)663-7171",
+   "enrollment": 488,
+   "level": "middle"
+  },
+  {
    "slug": "pioneer-middle-wa",
    "name": "Pioneer Middle",
    "nces": "530846001431",
@@ -9182,20 +9208,7 @@
    "level": "middle"
   },
   {
-   "slug": "pioneer-ms-shelton-wa",
-   "name": "Pioneer Middle School",
-   "nces": "530675000992",
-   "state": "WA",
-   "city": "Shelton",
-   "district": "Pioneer School District",
-   "leaid": "5306750",
-   "zip": "98584",
-   "phone": "(360)426-8291",
-   "enrollment": 250,
-   "level": "middle"
-  },
-  {
-   "slug": "pioneer-ms-walla-walla-wa",
+   "slug": "pioneer-ms-walla-wa",
    "name": "Pioneer Middle School",
    "nces": "530945001605",
    "state": "WA",
@@ -9208,20 +9221,7 @@
    "level": "middle"
   },
   {
-   "slug": "pioneer-ms-wenatchee-wa",
-   "name": "Pioneer Middle School",
-   "nces": "530966001635",
-   "state": "WA",
-   "city": "Wenatchee",
-   "district": "Wenatchee School District",
-   "leaid": "5309660",
-   "zip": "98801",
-   "phone": "(509)663-7171",
-   "enrollment": 488,
-   "level": "middle"
-  },
-  {
-   "slug": "pleasant-valley-ms-wa",
+   "slug": "pleasant-valley-wa",
    "name": "Pleasant Valley Middle",
    "nces": "530038000054",
    "state": "WA",
@@ -9390,7 +9390,7 @@
    "level": "high"
   },
   {
-   "slug": "prosser-opportunity-acad",
+   "slug": "prosser-opportun-wa",
    "name": "Prosser Opportunity Academy",
    "nces": "530690003664",
    "state": "WA",
@@ -9429,7 +9429,7 @@
    "level": "high"
   },
   {
-   "slug": "puget-sound-skills-ctr",
+   "slug": "puget-sound-skil-wa",
    "name": "Puget Sound Skills Center",
    "nces": "530354002103",
    "state": "WA",
@@ -9468,7 +9468,7 @@
    "level": "high"
   },
   {
-   "slug": "puyallup-open-doors-pod",
+   "slug": "puyallup-open-do-wa",
    "name": "Puyallup Open Doors/POD",
    "nces": "530696003442",
    "state": "WA",
@@ -9494,7 +9494,7 @@
    "level": "high"
   },
   {
-   "slug": "quincy-innovation-acad-big-picture",
+   "slug": "quincy-innovatio-wa",
    "name": "Quincy Innovation Academy Big Picture",
    "nces": "530708003738",
    "state": "WA",
@@ -9546,7 +9546,7 @@
    "level": "high"
   },
   {
-   "slug": "rainier-ms-auburn-wa",
+   "slug": "rainier-m-auburn-wa",
    "name": "Rainier Middle School",
    "nces": "530030002434",
    "state": "WA",
@@ -9559,7 +9559,7 @@
    "level": "middle"
   },
   {
-   "slug": "rainier-ms-rainier-wa",
+   "slug": "rainier-m-rainie-wa",
    "name": "Rainier Middle School",
    "nces": "530711001057",
    "state": "WA",
@@ -9598,7 +9598,7 @@
    "level": "high"
   },
   {
-   "slug": "raisbeck-aviation-hs",
+   "slug": "raisbeck-aviatio-wa",
    "name": "Raisbeck Aviation High School",
    "nces": "530354002974",
    "state": "WA",
@@ -9637,7 +9637,7 @@
    "level": "high"
   },
   {
-   "slug": "re-engagement-nine-mile-falls",
+   "slug": "re-engagement-ni-wa",
    "name": "Re-Engagement School (Nine Mile Falls)",
    "nces": "530564003523",
    "state": "WA",
@@ -9741,7 +9741,7 @@
    "level": "high"
   },
   {
-   "slug": "remann-hall-juvenile-detention-ctr",
+   "slug": "remann-hall-juve-wa",
    "name": "Remann Hall Juvenile Detention Center",
    "nces": "530870002171",
    "state": "WA",
@@ -9754,7 +9754,7 @@
    "level": "high"
   },
   {
-   "slug": "renaissance-alternative-hs-wa",
+   "slug": "renaissance-alte-wa",
    "name": "Renaissance Alternative High School",
    "nces": "530066002573",
    "state": "WA",
@@ -9767,7 +9767,7 @@
    "level": "high"
   },
   {
-   "slug": "renaissance-art-reasoning",
+   "slug": "renaissance-art-wa",
    "name": "Renaissance School of Art and Reasoning",
    "nces": "530423003070",
    "state": "WA",
@@ -9910,7 +9910,7 @@
    "level": "middle"
   },
   {
-   "slug": "ridgeview-group-home",
+   "slug": "ridgeview-group-wa",
    "name": "Ridgeview Group Home",
    "nces": "531011003420",
    "state": "WA",
@@ -10014,7 +10014,7 @@
    "level": "middle"
   },
   {
-   "slug": "robert-eagle-staff-ms",
+   "slug": "robert-eagle-sta-wa",
    "name": "Robert Eagle Staff Middle School",
    "nces": "530771003620",
    "state": "WA",
@@ -10170,7 +10170,7 @@
    "level": "high"
   },
   {
-   "slug": "sacajawea-ms-federal-way-wa",
+   "slug": "sacajawea-federa-wa",
    "name": "Sacajawea Middle School",
    "nces": "530282000448",
    "state": "WA",
@@ -10183,7 +10183,7 @@
    "level": "middle"
   },
   {
-   "slug": "sacajawea-ms-spokane-wa",
+   "slug": "sacajawea-spokan-wa",
    "name": "Sacajawea Middle School",
    "nces": "530825001405",
    "state": "WA",
@@ -10209,7 +10209,7 @@
    "level": "middle"
   },
   {
-   "slug": "sage-hills-open-doors-youth-re-engagement-program",
+   "slug": "sage-hills-open-wa",
    "name": "Sage Hills Open Doors Youth Re-Engagement Program",
    "nces": "530261003600",
    "state": "WA",
@@ -10326,7 +10326,7 @@
    "level": "high"
   },
   {
-   "slug": "se-area-tech-skills-ctr",
+   "slug": "se-area-tech-ski-wa",
    "name": "Se Area Technical Skills Center",
    "nces": "530945003481",
    "state": "WA",
@@ -10365,7 +10365,7 @@
    "level": "high"
   },
   {
-   "slug": "secondary-acad-success",
+   "slug": "secondary-acad-s-wa",
    "name": "Secondary Academy for Success",
    "nces": "530591000892",
    "state": "WA",
@@ -10404,7 +10404,7 @@
    "level": "high"
   },
   {
-   "slug": "selah-acad-auxiliary",
+   "slug": "selah-acad-auxil-wa",
    "name": "Selah Academy Auxiliary",
    "nces": "530777003676",
    "state": "WA",
@@ -10430,7 +10430,7 @@
    "level": "high"
   },
   {
-   "slug": "selah-acad-reengagement-program",
+   "slug": "selah-acad-reeng-wa",
    "name": "Selah Academy Reengagement Program",
    "nces": "530777003457",
    "state": "WA",
@@ -10495,6 +10495,19 @@
    "level": "high"
   },
   {
+   "slug": "selkirk-m-libert-wa",
+   "name": "Selkirk Middle School",
+   "nces": "530111003706",
+   "state": "WA",
+   "city": "Liberty Lake",
+   "district": "Central Valley School District",
+   "leaid": "5301110",
+   "zip": "99016",
+   "phone": "(509)558-6200",
+   "enrollment": 613,
+   "level": "middle"
+  },
+  {
    "slug": "selkirk-ms-ione-wa",
    "name": "Selkirk Middle School",
    "nces": "530780003341",
@@ -10505,19 +10518,6 @@
    "zip": "99139",
    "phone": "(509)446-3505",
    "enrollment": 52,
-   "level": "middle"
-  },
-  {
-   "slug": "selkirk-ms-liberty-lake-wa",
-   "name": "Selkirk Middle School",
-   "nces": "530111003706",
-   "state": "WA",
-   "city": "Liberty Lake",
-   "district": "Central Valley School District",
-   "leaid": "5301110",
-   "zip": "99016",
-   "phone": "(509)558-6200",
-   "enrollment": 613,
    "level": "middle"
   },
   {
@@ -10690,7 +10690,7 @@
    "level": "middle"
   },
   {
-   "slug": "shs-graduation-alliance",
+   "slug": "shs-graduation-a-wa",
    "name": "SHS Graduation Alliance",
    "nces": "530867003504",
    "state": "WA",
@@ -10729,7 +10729,7 @@
    "level": "middle"
   },
   {
-   "slug": "skagit-co-detention-ctr",
+   "slug": "skagit-co-detent-wa",
    "name": "Skagit County Detention Center",
    "nces": "530000802921",
    "state": "WA",
@@ -10859,7 +10859,7 @@
    "level": "high"
   },
   {
-   "slug": "snohomish-detention-ctr",
+   "slug": "snohomish-detent-wa",
    "name": "Snohomish Detention Center",
    "nces": "530000802095",
    "state": "WA",
@@ -10924,7 +10924,7 @@
    "level": "high"
   },
   {
-   "slug": "sonoji-sakai-intermediate",
+   "slug": "sonoji-sakai-int-wa",
    "name": "Sonoji Sakai Intermediate",
    "nces": "530033002734",
    "state": "WA",
@@ -11028,7 +11028,7 @@
    "level": "middle"
   },
   {
-   "slug": "spokane-area-professional-tech-skills-ctr",
+   "slug": "spokane-area-pro-wa",
    "name": "Spokane Area Professional-Technical Skills Center",
    "nces": "530825002164",
    "state": "WA",
@@ -11054,7 +11054,7 @@
    "level": "high"
   },
   {
-   "slug": "spokane-juvenile-detention",
+   "slug": "spokane-juvenile-wa",
    "name": "Spokane Juvenile Detention School",
    "nces": "530001002930",
    "state": "WA",
@@ -11080,7 +11080,7 @@
    "level": "high"
   },
   {
-   "slug": "spokane-valley-tech-skills-ctr",
+   "slug": "spokane-valley-t-wa",
    "name": "Spokane Valley Tech Skills Center",
    "nces": "530111003387",
    "state": "WA",
@@ -11249,7 +11249,7 @@
    "level": "high"
   },
   {
-   "slug": "step-to-college-open-doors-hs",
+   "slug": "step-to-college-wa",
    "name": "Step to College Open Doors High School",
    "nces": "530315003550",
    "state": "WA",
@@ -11275,6 +11275,19 @@
    "level": "middle"
   },
   {
+   "slug": "stevens-m-port-a-wa",
+   "name": "Stevens Middle School",
+   "nces": "530682001004",
+   "state": "WA",
+   "city": "Port Angeles",
+   "district": "Port Angeles School District",
+   "leaid": "5306820",
+   "zip": "98363",
+   "phone": "(360)452-5590",
+   "enrollment": 461,
+   "level": "middle"
+  },
+  {
    "slug": "stevens-ms-pasco-wa",
    "name": "Stevens Middle School",
    "nces": "530657000973",
@@ -11285,19 +11298,6 @@
    "zip": "99301",
    "phone": "(509)543-6798",
    "enrollment": 956,
-   "level": "middle"
-  },
-  {
-   "slug": "stevens-ms-port-angeles-wa",
-   "name": "Stevens Middle School",
-   "nces": "530682001004",
-   "state": "WA",
-   "city": "Port Angeles",
-   "district": "Port Angeles School District",
-   "leaid": "5306820",
-   "zip": "98363",
-   "phone": "(360)452-5590",
-   "enrollment": 461,
    "level": "middle"
   },
   {
@@ -11327,7 +11327,7 @@
    "level": "middle"
   },
   {
-   "slug": "structural-alt-confinement",
+   "slug": "structural-alt-c-wa",
    "name": "Structural Alt Confinement School",
    "nces": "530001002929",
    "state": "WA",
@@ -11509,7 +11509,7 @@
    "level": "middle"
   },
   {
-   "slug": "sw-youth-family-services",
+   "slug": "sw-youth-family-wa",
    "name": "Southwest Youth and Family Services",
    "nces": "530354003384",
    "state": "WA",
@@ -11522,7 +11522,7 @@
    "level": "high"
   },
   {
-   "slug": "swiftwater-alternative-hs",
+   "slug": "swiftwater-alter-wa",
    "name": "Swiftwater Alternative High School",
    "nces": "530135002987",
    "state": "WA",
@@ -11600,7 +11600,7 @@
    "level": "high"
   },
   {
-   "slug": "tacoma-pierce-co-education-ctr",
+   "slug": "tacoma-pierce-co-wa",
    "name": "Tacoma Pierce County Education Center",
    "nces": "530870003313",
    "state": "WA",
@@ -11665,7 +11665,7 @@
    "level": "high"
   },
   {
-   "slug": "technology-access-foundation-acad-at-saghalie",
+   "slug": "technology-acces-wa",
    "name": "Technology Access Foundation Academy at Saghalie",
    "nces": "530282003610",
    "state": "WA",
@@ -11717,20 +11717,7 @@
    "level": "middle"
   },
   {
-   "slug": "thomas-jefferson-hs-wa",
-   "name": "Thomas Jefferson High School",
-   "nces": "530282000451",
-   "state": "WA",
-   "city": "Auburn",
-   "district": "Federal Way School District",
-   "leaid": "5302820",
-   "zip": "98001",
-   "phone": "(253)945-5600",
-   "enrollment": 1810,
-   "level": "high"
-  },
-  {
-   "slug": "thomas-jefferson-ms-wa",
+   "slug": "thomas-je-vancou-wa",
    "name": "Thomas Jefferson Middle School",
    "nces": "530927002944",
    "state": "WA",
@@ -11741,6 +11728,19 @@
    "phone": "(360)313-3700",
    "enrollment": 786,
    "level": "middle"
+  },
+  {
+   "slug": "thomas-jefferson-wa",
+   "name": "Thomas Jefferson High School",
+   "nces": "530282000451",
+   "state": "WA",
+   "city": "Auburn",
+   "district": "Federal Way School District",
+   "leaid": "5302820",
+   "zip": "98001",
+   "phone": "(253)945-5600",
+   "enrollment": 1810,
+   "level": "high"
   },
   {
    "slug": "thomas-ms-wa",
@@ -11769,7 +11769,7 @@
    "level": "high"
   },
   {
-   "slug": "thunder-mountain-ms-wa",
+   "slug": "thunder-mountain-wa",
    "name": "Thunder Mountain Middle School",
    "nces": "530000102795",
    "state": "WA",
@@ -11782,7 +11782,7 @@
    "level": "middle"
   },
   {
-   "slug": "thurgood-marshall-ms-wa",
+   "slug": "thurgood-marshal-wa",
    "name": "Thurgood Marshall Middle School",
    "nces": "530618001737",
    "state": "WA",
@@ -11795,7 +11795,7 @@
    "level": "middle"
   },
   {
-   "slug": "thurs-co-juv-det-tumwater-e",
+   "slug": "thurs-co-juv-det-wa",
    "name": "Thurs Co Juv Det/Tumwater West E",
    "nces": "530910002380",
    "state": "WA",
@@ -12016,7 +12016,7 @@
    "level": "high"
   },
   {
-   "slug": "transition-18-21-program",
+   "slug": "transition-18-21-wa",
    "name": "Transition 18-21 Program",
    "nces": "530048003923",
    "state": "WA",
@@ -12029,7 +12029,7 @@
    "level": "high"
   },
   {
-   "slug": "transition-day-students",
+   "slug": "transition-day-s-wa",
    "name": "Transition Day Students",
    "nces": "530141003396",
    "state": "WA",
@@ -12107,7 +12107,7 @@
    "level": "middle"
   },
   {
-   "slug": "tukwila-online-learning",
+   "slug": "tukwila-online-l-wa",
    "name": "Tukwila Online Learning",
    "nces": "530813003650",
    "state": "WA",
@@ -12172,7 +12172,7 @@
    "level": "middle"
   },
   {
-   "slug": "twin-harbors-branch-new-market-skills-ctr",
+   "slug": "twin-harbors-bra-wa",
    "name": "Twin Harbors A Branch of New Market Skills Center",
    "nces": "530003003334",
    "state": "WA",
@@ -12185,7 +12185,7 @@
    "level": "high"
   },
   {
-   "slug": "twin-rivers-group-home",
+   "slug": "twin-rivers-grou-wa",
    "name": "Twin Rivers Group Home",
    "nces": "530732002925",
    "state": "WA",
@@ -12237,7 +12237,7 @@
    "level": "middle"
   },
   {
-   "slug": "ugrad-esd123-re-engagement-program",
+   "slug": "ugrad-esd123-re-wa",
    "name": "Ugrad ESD123 Re-Engagement Program",
    "nces": "530001203521",
    "state": "WA",
@@ -12289,7 +12289,7 @@
    "level": "middle"
   },
   {
-   "slug": "vancouver-arts-academics",
+   "slug": "vancouver-arts-a-wa",
    "name": "Vancouver School of Arts and Academics",
    "nces": "530927002508",
    "state": "WA",
@@ -12302,7 +12302,7 @@
    "level": "high"
   },
   {
-   "slug": "vancouver-contracted-programs",
+   "slug": "vancouver-contra-wa",
    "name": "Vancouver Contracted Programs",
    "nces": "530927003383",
    "state": "WA",
@@ -12315,7 +12315,7 @@
    "level": "high"
   },
   {
-   "slug": "vancouver-itech-prep",
+   "slug": "vancouver-itech-wa",
    "name": "Vancouver iTech Preparatory",
    "nces": "530927003415",
    "state": "WA",
@@ -12380,7 +12380,7 @@
    "level": "middle"
   },
   {
-   "slug": "visions-seamar-youth-ctr",
+   "slug": "visions-seamar-y-wa",
    "name": "Visions (Seamar Youth Center)",
    "nces": "530042002774",
    "state": "WA",
@@ -12432,7 +12432,7 @@
    "level": "high"
   },
   {
-   "slug": "w-sound-tech-skills-ctr",
+   "slug": "w-sound-tech-ski-wa",
    "name": "West Sound Technical Skills Center",
    "nces": "530066002081",
    "state": "WA",
@@ -12445,7 +12445,7 @@
    "level": "high"
   },
   {
-   "slug": "w-valley-innovation-ctr",
+   "slug": "w-valley-innovat-wa",
    "name": "West Valley Innovation Center",
    "nces": "530972003820",
    "state": "WA",
@@ -12484,7 +12484,33 @@
    "level": "high"
   },
   {
-   "slug": "w-valley-virtual-acad-7-8",
+   "slug": "w-valley-spokan-wa",
+   "name": "West Valley High School",
+   "nces": "530969001648",
+   "state": "WA",
+   "city": "Spokane",
+   "district": "West Valley School District (Spokane)",
+   "leaid": "5309690",
+   "zip": "99212",
+   "phone": "(509)922-5488",
+   "enrollment": 836,
+   "level": "high"
+  },
+  {
+   "slug": "w-valley-virtua-s74",
+   "name": "West Valley Virtual University",
+   "nces": "530972003776",
+   "state": "WA",
+   "city": "Yakima",
+   "district": "West Valley School District (Yakima)",
+   "leaid": "5309720",
+   "zip": "98908",
+   "phone": "(509)972-5900",
+   "enrollment": 2,
+   "level": "high"
+  },
+  {
+   "slug": "w-valley-virtual-wa",
    "name": "West Valley Virtual Academy 7-8",
    "nces": "530972003619",
    "state": "WA",
@@ -12497,7 +12523,7 @@
    "level": "middle"
   },
   {
-   "slug": "w-valley-virtual-acad-9-12",
+   "slug": "w-valley-yakima-wa",
    "name": "West Valley Virtual Academy 9-12",
    "nces": "530972003614",
    "state": "WA",
@@ -12507,19 +12533,6 @@
    "zip": "98908",
    "phone": "(509)823-2602",
    "enrollment": 167,
-   "level": "high"
-  },
-  {
-   "slug": "w-valley-virtual-university",
-   "name": "West Valley Virtual University",
-   "nces": "530972003776",
-   "state": "WA",
-   "city": "Yakima",
-   "district": "West Valley School District (Yakima)",
-   "leaid": "5309720",
-   "zip": "98908",
-   "phone": "(509)972-5900",
-   "enrollment": 2,
    "level": "high"
   },
   {
@@ -12588,7 +12601,7 @@
    "level": "high"
   },
   {
-   "slug": "walla-walla-co-juvenile-detention",
+   "slug": "walla-walla-co-j-wa",
    "name": "Walla Walla County Juvenile Detention",
    "nces": "530945003826",
    "state": "WA",
@@ -12614,7 +12627,7 @@
    "level": "high"
   },
   {
-   "slug": "walla-walla-open-doors",
+   "slug": "walla-walla-open-wa",
    "name": "Walla Walla Open Doors",
    "nces": "530945003590",
    "state": "WA",
@@ -12627,7 +12640,7 @@
    "level": "high"
   },
   {
-   "slug": "wallace-priscilla-stevenson-is",
+   "slug": "wallace-priscill-wa",
    "name": "Wallace & Priscilla Stevenson Intermediate School",
    "nces": "530981003500",
    "state": "WA",
@@ -12653,7 +12666,7 @@
    "level": "middle"
   },
   {
-   "slug": "wapato-esd-105-open-doors",
+   "slug": "wapato-esd-105-o-wa",
    "name": "Wapato ESD 105 Open Doors",
    "nces": "530948003698",
    "state": "WA",
@@ -12692,20 +12705,7 @@
    "level": "middle"
   },
   {
-   "slug": "wapato-online-acad-6-8",
-   "name": "Wapato Online Academy 6-8",
-   "nces": "530948003893",
-   "state": "WA",
-   "city": "Wapato",
-   "district": "Wapato School District",
-   "leaid": "5309480",
-   "zip": "98951",
-   "phone": "(509)877-4181",
-   "enrollment": 8,
-   "level": "middle"
-  },
-  {
-   "slug": "wapato-online-acad-9-12",
+   "slug": "wapato-on-wapato-wa",
    "name": "Wapato Online Academy 9-12",
    "nces": "530948003894",
    "state": "WA",
@@ -12716,6 +12716,19 @@
    "phone": "(509)877-4181",
    "enrollment": 33,
    "level": "high"
+  },
+  {
+   "slug": "wapato-online-ac-wa",
+   "name": "Wapato Online Academy 6-8",
+   "nces": "530948003893",
+   "state": "WA",
+   "city": "Wapato",
+   "district": "Wapato School District",
+   "leaid": "5309480",
+   "zip": "98951",
+   "phone": "(509)877-4181",
+   "enrollment": 8,
+   "level": "middle"
   },
   {
    "slug": "warden-hs",
@@ -12744,6 +12757,45 @@
    "level": "middle"
   },
   {
+   "slug": "washingto-olympi-wa",
+   "name": "Washington Middle School",
+   "nces": "530618000935",
+   "state": "WA",
+   "city": "Olympia",
+   "district": "Olympia School District",
+   "leaid": "5306180",
+   "zip": "98501",
+   "phone": "(360)596-3000",
+   "enrollment": 702,
+   "level": "middle"
+  },
+  {
+   "slug": "washingto-seattl-wa",
+   "name": "Washington Middle School",
+   "nces": "530771001259",
+   "state": "WA",
+   "city": "Seattle",
+   "district": "Seattle School District No. 1",
+   "leaid": "5307710",
+   "zip": "98144",
+   "phone": "(206)252-2600",
+   "enrollment": 566,
+   "level": "middle"
+  },
+  {
+   "slug": "washingto-yakima-wa",
+   "name": "Washington Middle School",
+   "nces": "531011001708",
+   "state": "WA",
+   "city": "Yakima",
+   "district": "Yakima School District",
+   "leaid": "5310110",
+   "zip": "98901",
+   "phone": "(509)573-2300",
+   "enrollment": 748,
+   "level": "middle"
+  },
+  {
    "slug": "washington-hs-wa",
    "name": "Washington High School",
    "nces": "530294000483",
@@ -12757,46 +12809,7 @@
    "level": "high"
   },
   {
-   "slug": "washington-ms-olympia-wa",
-   "name": "Washington Middle School",
-   "nces": "530618000935",
-   "state": "WA",
-   "city": "Olympia",
-   "district": "Olympia School District",
-   "leaid": "5306180",
-   "zip": "98501",
-   "phone": "(360)596-3000",
-   "enrollment": 702,
-   "level": "middle"
-  },
-  {
-   "slug": "washington-ms-seattle-wa",
-   "name": "Washington Middle School",
-   "nces": "530771001259",
-   "state": "WA",
-   "city": "Seattle",
-   "district": "Seattle School District No. 1",
-   "leaid": "5307710",
-   "zip": "98144",
-   "phone": "(206)252-2600",
-   "enrollment": 566,
-   "level": "middle"
-  },
-  {
-   "slug": "washington-ms-yakima-wa",
-   "name": "Washington Middle School",
-   "nces": "531011001708",
-   "state": "WA",
-   "city": "Yakima",
-   "district": "Yakima School District",
-   "leaid": "5310110",
-   "zip": "98901",
-   "phone": "(509)573-2300",
-   "enrollment": 748,
-   "level": "middle"
-  },
-  {
-   "slug": "washington-network-innovative-careers-skill-ctr",
+   "slug": "washington-netwo-wa",
    "name": "Washington Network for Innovative Careers Skill Center",
    "nces": "530423003289",
    "state": "WA",
@@ -12809,33 +12822,7 @@
    "level": "high"
   },
   {
-   "slug": "washington-state-blind",
-   "name": "Washington State School for the Blind",
-   "nces": "530031802385",
-   "state": "WA",
-   "city": "Vancouver",
-   "district": "Office of the Governor (Sch for Blind)",
-   "leaid": "5300318",
-   "zip": "98661",
-   "phone": "(360)696-6321",
-   "enrollment": 50,
-   "level": "high"
-  },
-  {
-   "slug": "washington-virtual-acad-omak-hs",
-   "name": "Washington Virtual Academy Omak High School",
-   "nces": "530622003304",
-   "state": "WA",
-   "city": "Omak",
-   "district": "Omak School District",
-   "leaid": "5306220",
-   "zip": "98841",
-   "phone": "(509)826-8681",
-   "enrollment": 1841,
-   "level": "high"
-  },
-  {
-   "slug": "washington-virtual-acad-omak-ms",
+   "slug": "washington-omak-wa",
    "name": "Washington Virtual Academy Omak Middle School",
    "nces": "530622003307",
    "state": "WA",
@@ -12848,7 +12835,33 @@
    "level": "middle"
   },
   {
-   "slug": "washington-youth-acad",
+   "slug": "washington-state-wa",
+   "name": "Washington State School for the Blind",
+   "nces": "530031802385",
+   "state": "WA",
+   "city": "Vancouver",
+   "district": "Office of the Governor (Sch for Blind)",
+   "leaid": "5300318",
+   "zip": "98661",
+   "phone": "(360)696-6321",
+   "enrollment": 50,
+   "level": "high"
+  },
+  {
+   "slug": "washington-virtu-wa",
+   "name": "Washington Virtual Academy Omak High School",
+   "nces": "530622003304",
+   "state": "WA",
+   "city": "Omak",
+   "district": "Omak School District",
+   "leaid": "5306220",
+   "zip": "98841",
+   "phone": "(509)826-8681",
+   "enrollment": 1841,
+   "level": "high"
+  },
+  {
+   "slug": "washington-youth-wa",
    "name": "Washington Youth Academy",
    "nces": "530032403412",
    "state": "WA",
@@ -12926,7 +12939,7 @@
    "level": "middle"
   },
   {
-   "slug": "wellpinit-open-doors-hs",
+   "slug": "wellpinit-open-d-wa",
    "name": "Wellpinit Open Doors High School",
    "nces": "530963003572",
    "state": "WA",
@@ -12952,7 +12965,7 @@
    "level": "high"
   },
   {
-   "slug": "wenatchee-valley-tech-skills-ctr",
+   "slug": "wenatchee-valley-wa",
    "name": "Wenatchee Valley Technical Skills Center",
    "nces": "530966002783",
    "state": "WA",
@@ -12991,20 +13004,7 @@
    "level": "middle"
   },
   {
-   "slug": "west-valley-hs-spokane-wa",
-   "name": "West Valley High School",
-   "nces": "530969001648",
-   "state": "WA",
-   "city": "Spokane",
-   "district": "West Valley School District (Spokane)",
-   "leaid": "5309690",
-   "zip": "99212",
-   "phone": "(509)922-5488",
-   "enrollment": 836,
-   "level": "high"
-  },
-  {
-   "slug": "west-valley-hs-yakima-wa",
+   "slug": "west-valley-hs-qk6",
    "name": "West Valley High School",
    "nces": "530972001654",
    "state": "WA",
@@ -13056,7 +13056,7 @@
    "level": "middle"
   },
   {
-   "slug": "whatcom-co-detention-ctr",
+   "slug": "whatcom-co-deten-wa",
    "name": "Whatcom Co Detention Center",
    "nces": "530000802923",
    "state": "WA",
@@ -13108,7 +13108,7 @@
    "level": "high"
   },
   {
-   "slug": "white-river-reengagement-program",
+   "slug": "white-river-reen-wa",
    "name": "White River Reengagement Program",
    "nces": "530978003465",
    "state": "WA",
@@ -13173,7 +13173,7 @@
    "level": "high"
   },
   {
-   "slug": "willapa-valley-middle-hs",
+   "slug": "willapa-valley-m-wa",
    "name": "Willapa Valley Middle-High",
    "nces": "530987001673",
    "state": "WA",
@@ -13264,7 +13264,7 @@
    "level": "high"
   },
   {
-   "slug": "winolequa-learning-acad",
+   "slug": "winolequa-learni-wa",
    "name": "Winolequa Learning Academy",
    "nces": "530993002804",
    "state": "WA",
@@ -13277,7 +13277,7 @@
    "level": "high"
   },
   {
-   "slug": "woodinville-comm-ctr",
+   "slug": "woodinville-comm-wa",
    "name": "Woodinville Community Center",
    "nces": "530591002922",
    "state": "WA",
@@ -13303,7 +13303,7 @@
    "level": "high"
   },
   {
-   "slug": "woodland-alternative",
+   "slug": "woodland-alterna-wa",
    "name": "Woodland Alternative School",
    "nces": "531005002713",
    "state": "WA",
@@ -13407,7 +13407,7 @@
    "level": "high"
   },
   {
-   "slug": "yakima-satellite-alternative-programs",
+   "slug": "yakima-satellite-wa",
    "name": "Yakima Satellite Alternative Programs",
    "nces": "531011003324",
    "state": "WA",
@@ -13420,7 +13420,7 @@
    "level": "high"
   },
   {
-   "slug": "yakima-valley-tech-skills-ctr",
+   "slug": "yakima-valley-te-wa",
    "name": "Yakima Valley Technical Skills Center",
    "nces": "531011002195",
    "state": "WA",

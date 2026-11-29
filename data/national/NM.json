@@ -30,7 +30,7 @@
    "level": "high"
   },
   {
-   "slug": "acad-technology-classics",
+   "slug": "acad-technology-nm",
    "name": "Academy for Technology & Classics",
    "nces": "350237000841",
    "state": "NM",
@@ -69,7 +69,7 @@
    "level": "high"
   },
   {
-   "slug": "albuquerque-aviation-acad",
+   "slug": "albuquerque-avia-nm",
    "name": "Albuquerque Aviation Academy",
    "nces": "350015101088",
    "state": "NM",
@@ -95,7 +95,7 @@
    "level": "high"
   },
   {
-   "slug": "albuquerque-institute-math-sci",
+   "slug": "albuquerque-inst-nm",
    "name": "Albuquerque Institute of Math & Science",
    "nces": "350013000921",
    "state": "NM",
@@ -108,7 +108,7 @@
    "level": "high"
   },
   {
-   "slug": "albuquerque-talent-development-ch",
+   "slug": "albuquerque-tale-nm",
    "name": "Albuquerque Talent Development Charter",
    "nces": "350006001026",
    "state": "NM",
@@ -147,7 +147,7 @@
    "level": "high"
   },
   {
-   "slug": "alta-vista-early-college-hs",
+   "slug": "alta-vista-early-nm",
    "name": "Alta Vista Early College High School",
    "nces": "350108001104",
    "state": "NM",
@@ -212,7 +212,7 @@
    "level": "middle"
   },
   {
-   "slug": "arrowhead-park-early-college-hs",
+   "slug": "arrowhead-park-e-nm",
    "name": "Arrowhead Park Early College High School",
    "nces": "350150001064",
    "state": "NM",
@@ -238,7 +238,7 @@
    "level": "high"
   },
   {
-   "slug": "artesia-zia-intermediate",
+   "slug": "artesia-zia-inte-nm",
    "name": "Artesia Zia Intermediate",
    "nces": "350012000134",
    "state": "NM",
@@ -251,7 +251,7 @@
    "level": "middle"
   },
   {
-   "slug": "atrisco-heritage-acad-hs",
+   "slug": "atrisco-heritage-nm",
    "name": "Atrisco Heritage Academy Hs",
    "nces": "350006001037",
    "state": "NM",
@@ -472,7 +472,7 @@
    "level": "high"
   },
   {
-   "slug": "career-prep-alternative",
+   "slug": "career-prep-alte-nm",
    "name": "Career Prep Alternative",
    "nces": "350039000772",
    "state": "NM",
@@ -498,7 +498,7 @@
    "level": "middle"
   },
   {
-   "slug": "carlsbad-early-college-hs",
+   "slug": "carlsbad-early-c-nm",
    "name": "Carlsbad Early College High",
    "nces": "350030001109",
    "state": "NM",
@@ -524,7 +524,7 @@
    "level": "high"
   },
   {
-   "slug": "carlsbad-intermediate-pr-leyva",
+   "slug": "carlsbad-interme-nm",
    "name": "Carlsbad Intermediate School - Pr Leyva Campus",
    "nces": "350030000169",
    "state": "NM",
@@ -537,7 +537,7 @@
    "level": "middle"
   },
   {
-   "slug": "carlsbad-sixth-grade-acad-alta-vista",
+   "slug": "carlsbad-sixth-g-nm",
    "name": "Carlsbad Sixth Grade Academy - Alta Vista Campus",
    "nces": "350030000162",
    "state": "NM",
@@ -615,7 +615,7 @@
    "level": "middle"
   },
   {
-   "slug": "central-nm-corrections",
+   "slug": "central-nm-corre-nm",
    "name": "Central Nm Corrections",
    "nces": "350001200986",
    "state": "NM",
@@ -641,7 +641,7 @@
    "level": "high"
   },
   {
-   "slug": "cesar-chavez-comm-nm",
+   "slug": "cesar-chavez-com-nm",
    "name": "Cesar Chavez Community School",
    "nces": "350011700891",
    "state": "NM",
@@ -652,6 +652,32 @@
    "phone": "(505)877-0558",
    "enrollment": 181,
    "level": "high"
+  },
+  {
+   "slug": "chaparral-alamog-nm",
+   "name": "Chaparral Middle",
+   "nces": "350003000003",
+   "state": "NM",
+   "city": "Alamogordo",
+   "district": "Alamogordo",
+   "leaid": "3500030",
+   "zip": "88310",
+   "phone": "(575)812-6300",
+   "enrollment": 513,
+   "level": "middle"
+  },
+  {
+   "slug": "chaparral-chapar-nm",
+   "name": "Chaparral Middle",
+   "nces": "350108000202",
+   "state": "NM",
+   "city": "Chaparral",
+   "district": "Gadsden",
+   "leaid": "3501080",
+   "zip": "88021",
+   "phone": "(575)882-6203",
+   "enrollment": 546,
+   "level": "middle"
   },
   {
    "slug": "chaparral-high-nm",
@@ -665,32 +691,6 @@
    "phone": "(575)882-6203",
    "enrollment": 1067,
    "level": "high"
-  },
-  {
-   "slug": "chaparral-middle-alamogordo-nm",
-   "name": "Chaparral Middle",
-   "nces": "350003000003",
-   "state": "NM",
-   "city": "Alamogordo",
-   "district": "Alamogordo",
-   "leaid": "3500030",
-   "zip": "88310",
-   "phone": "(575)812-6300",
-   "enrollment": 513,
-   "level": "middle"
-  },
-  {
-   "slug": "chaparral-middle-chaparral-nm",
-   "name": "Chaparral Middle",
-   "nces": "350108000202",
-   "state": "NM",
-   "city": "Chaparral",
-   "district": "Gadsden",
-   "leaid": "3501080",
-   "zip": "88021",
-   "phone": "(575)882-6203",
-   "enrollment": 546,
-   "level": "middle"
   },
   {
    "slug": "charlie-brown-alt",
@@ -719,7 +719,7 @@
    "level": "middle"
   },
   {
-   "slug": "chrysalis-alternative",
+   "slug": "chrysalis-altern-nm",
    "name": "Chrysalis Alternative",
    "nces": "350252000914",
    "state": "NM",
@@ -966,7 +966,7 @@
    "level": "middle"
   },
   {
-   "slug": "cottonwood-classical-prep",
+   "slug": "cottonwood-class-nm",
    "name": "Cottonwood Classical Prep",
    "nces": "350010801031",
    "state": "NM",
@@ -1148,7 +1148,7 @@
    "level": "middle"
   },
   {
-   "slug": "digital-arts-technology-acad",
+   "slug": "digital-arts-tec-nm",
    "name": "Digital Arts and Technology Academy",
    "nces": "350006000853",
    "state": "NM",
@@ -1213,7 +1213,7 @@
    "level": "middle"
   },
   {
-   "slug": "dzit-dit-lool-empowerment-action-perseverance",
+   "slug": "dzit-dit-lool-em-nm",
    "name": "Dzit Dit Lool School of Empowerment Action and Perseverance",
    "nces": "350017401113",
    "state": "NM",
@@ -1252,20 +1252,7 @@
    "level": "middle"
   },
   {
-   "slug": "early-college-acad-nm",
-   "name": "Early College Academy",
-   "nces": "350006000916",
-   "state": "NM",
-   "city": "Albuquerque",
-   "district": "Albuquerque",
-   "leaid": "3500060",
-   "zip": "87102",
-   "phone": "(505)247-3658",
-   "enrollment": 212,
-   "level": "high"
-  },
-  {
-   "slug": "early-college-hs-deming-nm",
+   "slug": "early-col-deming-nm",
    "name": "Early College High School",
    "nces": "350069001144",
    "state": "NM",
@@ -1278,7 +1265,7 @@
    "level": "high"
   },
   {
-   "slug": "early-college-hs-roswell-nm",
+   "slug": "early-col-roswel-nm",
    "name": "Early College High School",
    "nces": "350225001128",
    "state": "NM",
@@ -1291,7 +1278,20 @@
    "level": "high"
   },
   {
-   "slug": "early-college-opportunities",
+   "slug": "early-college-ac-nm",
+   "name": "Early College Academy",
+   "nces": "350006000916",
+   "state": "NM",
+   "city": "Albuquerque",
+   "district": "Albuquerque",
+   "leaid": "3500060",
+   "zip": "87102",
+   "phone": "(505)247-3658",
+   "enrollment": 212,
+   "level": "high"
+  },
+  {
+   "slug": "early-college-op-nm",
    "name": "Early College Opportunities",
    "nces": "350237001120",
    "state": "NM",
@@ -1577,7 +1577,7 @@
    "level": "middle"
   },
   {
-   "slug": "gallup-central-alternative",
+   "slug": "gallup-central-a-nm",
    "name": "Gallup Central Alternative",
    "nces": "350111000545",
    "state": "NM",
@@ -1629,7 +1629,7 @@
    "level": "middle"
   },
   {
-   "slug": "gccs-early-college-hs",
+   "slug": "gccs-early-colle-nm",
    "name": "Gccs Early College High School",
    "nces": "350117001153",
    "state": "NM",
@@ -1746,7 +1746,7 @@
    "level": "high"
   },
   {
-   "slug": "guadalupe-co-corrections",
+   "slug": "guadalupe-co-cor-nm",
    "name": "Guadalupe County Corrections",
    "nces": "350001200976",
    "state": "NM",
@@ -1837,7 +1837,7 @@
    "level": "middle"
   },
   {
-   "slug": "health-leadership-hs",
+   "slug": "health-leadershi-nm",
    "name": "Health Leadership High School",
    "nces": "350006001098",
    "state": "NM",
@@ -2227,7 +2227,7 @@
    "level": "middle"
   },
   {
-   "slug": "la-academia-de-esperanza",
+   "slug": "la-academia-de-e-nm",
    "name": "La Academia De Esperanza",
    "nces": "350006000875",
    "state": "NM",
@@ -2240,7 +2240,7 @@
    "level": "high"
   },
   {
-   "slug": "la-academia-dolores-huerta",
+   "slug": "la-academia-dolo-nm",
    "name": "La Academia Dolores Huerta",
    "nces": "350016600901",
    "state": "NM",
@@ -2370,7 +2370,7 @@
    "level": "high"
   },
   {
-   "slug": "lazaro-larry-garcia-ms",
+   "slug": "lazaro-larry-gar-nm",
    "name": "Lazaro Larry Garcia Middle",
    "nces": "350186000784",
    "state": "NM",
@@ -2396,7 +2396,7 @@
    "level": "middle"
   },
   {
-   "slug": "lindsey-steiner-elem",
+   "slug": "lindsey-steiner-nm",
    "name": "Lindsey-Steiner Elementary",
    "nces": "350210001073",
    "state": "NM",
@@ -2409,7 +2409,7 @@
    "level": "middle"
   },
   {
-   "slug": "llano-estacado-online",
+   "slug": "llano-estacado-o-nm",
    "name": "Llano Estacado Online",
    "nces": "350114030030",
    "state": "NM",
@@ -2565,7 +2565,7 @@
    "level": "middle"
   },
   {
-   "slug": "lovington-6th-grade-acad",
+   "slug": "lovington-6th-gr-nm",
    "name": "Lovington 6th Grade Academy",
    "nces": "350174000444",
    "state": "NM",
@@ -2643,7 +2643,7 @@
    "level": "middle"
   },
   {
-   "slug": "mandela-intl-magnet-mims",
+   "slug": "mandela-intl-mag-nm",
    "name": "Mandela International Magnet (Mims)",
    "nces": "350237001106",
    "state": "NM",
@@ -2669,7 +2669,7 @@
    "level": "high"
   },
   {
-   "slug": "marshall-6th-grade-acad",
+   "slug": "marshall-6th-gra-nm",
    "name": "Marshall 6th Grade Academy",
    "nces": "350057000218",
    "state": "NM",
@@ -2799,7 +2799,7 @@
    "level": "middle"
   },
   {
-   "slug": "mesa-middle-las-cruces-nm",
+   "slug": "mesa-ms-las-cr-nm",
    "name": "Mesa Middle",
    "nces": "350150001063",
    "state": "NM",
@@ -2812,7 +2812,7 @@
    "level": "middle"
   },
   {
-   "slug": "mesa-middle-roswell-nm",
+   "slug": "mesa-ms-roswel-nm",
    "name": "Mesa Middle",
    "nces": "350225000514",
    "state": "NM",
@@ -2864,7 +2864,7 @@
    "level": "middle"
   },
   {
-   "slug": "mesilla-valley-leadership-acad",
+   "slug": "mesilla-valley-l-nm",
    "name": "Mesilla Valley Leadership Academy",
    "nces": "350150001078",
    "state": "NM",
@@ -2877,7 +2877,7 @@
    "level": "middle"
   },
   {
-   "slug": "middle-college-high-ch-gallup",
+   "slug": "middle-college-h-nm",
    "name": "Middle College High School Charter - Gallup",
    "nces": "350018600860",
    "state": "NM",
@@ -3007,7 +3007,7 @@
    "level": "high"
   },
   {
-   "slug": "mountain-view-ms-alamogordo-nm",
+   "slug": "mountain-alamog-nm",
    "name": "Mountain View Middle",
    "nces": "350003000798",
    "state": "NM",
@@ -3020,7 +3020,7 @@
    "level": "middle"
   },
   {
-   "slug": "mountain-view-ms-rio-rancho-nm",
+   "slug": "mountain-rio-ra-nm",
    "name": "Mountain View Middle",
    "nces": "350001000739",
    "state": "NM",
@@ -3033,7 +3033,7 @@
    "level": "middle"
   },
   {
-   "slug": "mountain-view-ms-roswell-nm",
+   "slug": "mountain-roswel-nm",
    "name": "Mountain View Middle",
    "nces": "350225000518",
    "state": "NM",
@@ -3111,7 +3111,7 @@
    "level": "high"
   },
   {
-   "slug": "new-america-las-cruces",
+   "slug": "new-america-las-nm",
    "name": "New America School - Las Cruces",
    "nces": "350015601082",
    "state": "NM",
@@ -3150,7 +3150,7 @@
    "level": "high"
   },
   {
-   "slug": "new-hope-alternative-hs",
+   "slug": "new-hope-alterna-nm",
    "name": "New Hope Alternative High",
    "nces": "350174000796",
    "state": "NM",
@@ -3163,7 +3163,7 @@
    "level": "high"
   },
   {
-   "slug": "new-mexico-acad-media-arts",
+   "slug": "new-mexico-acad-nm",
    "name": "New Mexico Academy for the Media Arts",
    "nces": "350010901030",
    "state": "NM",
@@ -3228,7 +3228,7 @@
    "level": "high"
   },
   {
-   "slug": "northeastern-nm-correctional-facility",
+   "slug": "northeastern-nm-nm",
    "name": "Northeastern Nm Correctional Facility",
    "nces": "350001201049",
    "state": "NM",
@@ -3254,7 +3254,7 @@
    "level": "high"
   },
   {
-   "slug": "northwestern-nm-corrections",
+   "slug": "northwestern-nm-nm",
    "name": "Northwestern Nm Corrections",
    "nces": "350001200987",
    "state": "NM",
@@ -3358,7 +3358,7 @@
    "level": "middle"
   },
   {
-   "slug": "penitentiary-nm-santa-fe",
+   "slug": "penitentiary-nm-nm",
    "name": "Penitentiary of Nm-Santa Fe",
    "nces": "350001200977",
    "state": "NM",
@@ -3462,7 +3462,7 @@
    "level": "middle"
   },
   {
-   "slug": "public-acad-performing-arts",
+   "slug": "public-acad-perf-nm",
    "name": "Public Academy for Performing Arts",
    "nces": "350006000822",
    "state": "NM",
@@ -3605,7 +3605,7 @@
    "level": "high"
   },
   {
-   "slug": "rio-grande-prep-institute",
+   "slug": "rio-grande-prep-nm",
    "name": "Rio Grande Preparatory Institute",
    "nces": "350150000932",
    "state": "NM",
@@ -3618,7 +3618,7 @@
    "level": "high"
   },
   {
-   "slug": "rio-rancho-cyber-acad",
+   "slug": "rio-rancho-cyber-nm",
    "name": "Rio Rancho Cyber Academy",
    "nces": "350001000954",
    "state": "NM",
@@ -3969,7 +3969,7 @@
    "level": "high"
   },
   {
-   "slug": "siembra-leadership-hs",
+   "slug": "siembra-leadersh-nm",
    "name": "Siembra Leadership High School",
    "nces": "350006001117",
    "state": "NM",
@@ -3995,7 +3995,7 @@
    "level": "high"
   },
   {
-   "slug": "sierra-middle-las-cruces-nm",
+   "slug": "sierra-ms-las-cr-nm",
    "name": "Sierra Middle",
    "nces": "350150000455",
    "state": "NM",
@@ -4008,7 +4008,7 @@
    "level": "middle"
   },
   {
-   "slug": "sierra-middle-roswell-nm",
+   "slug": "sierra-ms-roswel-nm",
    "name": "Sierra Middle",
    "nces": "350225000522",
    "state": "NM",
@@ -4047,7 +4047,7 @@
    "level": "high"
   },
   {
-   "slug": "six-directions-indigenous",
+   "slug": "six-directions-i-nm",
    "name": "Six Directions Indigenous School",
    "nces": "350017701126",
    "state": "NM",
@@ -4099,7 +4099,7 @@
    "level": "high"
   },
   {
-   "slug": "solare-collegiate-ch",
+   "slug": "solare-collegiat-nm",
    "name": "Solare Collegiate Charter School",
    "nces": "350018301143",
    "state": "NM",
@@ -4112,7 +4112,7 @@
    "level": "middle"
   },
   {
-   "slug": "southern-nm-corrections",
+   "slug": "southern-nm-corr-nm",
    "name": "Southern Nm Corrections",
    "nces": "350001200982",
    "state": "NM",
@@ -4125,7 +4125,7 @@
    "level": "high"
   },
   {
-   "slug": "spartan-learning-acad",
+   "slug": "spartan-learning-nm",
    "name": "Spartan Learning Academy",
    "nces": "350021000149",
    "state": "NM",
@@ -4138,7 +4138,7 @@
    "level": "middle"
   },
   {
-   "slug": "springer-correctional-facility",
+   "slug": "springer-correct-nm",
    "name": "Springer Correctional Facility",
    "nces": "350001201046",
    "state": "NM",
@@ -4268,7 +4268,7 @@
    "level": "middle"
   },
   {
-   "slug": "taylor-middle-los-ranchos-de-albuquerque-nm",
+   "slug": "taylor-ms-los-ra-nm",
    "name": "Taylor Middle",
    "nces": "350006000112",
    "state": "NM",
@@ -4281,7 +4281,7 @@
    "level": "middle"
   },
   {
-   "slug": "taylor-middle-lovington-nm",
+   "slug": "taylor-ms-loving-nm",
    "name": "Taylor Middle",
    "nces": "350174000450",
    "state": "NM",
@@ -4294,7 +4294,7 @@
    "level": "middle"
   },
   {
-   "slug": "technology-leadership-hs",
+   "slug": "technology-leade-nm",
    "name": "Technology Leadership High School",
    "nces": "350006001112",
    "state": "NM",
@@ -4541,7 +4541,7 @@
    "level": "middle"
   },
   {
-   "slug": "twin-buttes-cyber-acad",
+   "slug": "twin-buttes-cybe-nm",
    "name": "Twin Buttes Cyber Academy",
    "nces": "350280000677",
    "state": "NM",
@@ -4580,7 +4580,7 @@
    "level": "high"
   },
   {
-   "slug": "ute-lake-online-learning-ctr",
+   "slug": "ute-lake-online-nm",
    "name": "Ute Lake Online Learning Center",
    "nces": "350159001147",
    "state": "NM",
@@ -4671,7 +4671,7 @@
    "level": "high"
   },
   {
-   "slug": "vision-quest-alternative-ms",
+   "slug": "vision-quest-alt-nm",
    "name": "Vision Quest Alternative Middle",
    "nces": "350006000856",
    "state": "NM",
@@ -4736,7 +4736,7 @@
    "level": "high"
   },
   {
-   "slug": "voz-collegiate-prep-ch",
+   "slug": "voz-collegiate-p-nm",
    "name": "Voz Collegiate Preparatory Charter School",
    "nces": "350006001164",
    "state": "NM",
@@ -4840,7 +4840,7 @@
    "level": "high"
   },
   {
-   "slug": "western-nm-corrections",
+   "slug": "western-nm-corre-nm",
    "name": "Western Nm Corrections",
    "nces": "350001200979",
    "state": "NM",
@@ -4866,7 +4866,7 @@
    "level": "middle"
   },
   {
-   "slug": "wlv-family-partnership",
+   "slug": "wlv-family-partn-nm",
    "name": "Wlv Family Partnership",
    "nces": "350156000815",
    "state": "NM",

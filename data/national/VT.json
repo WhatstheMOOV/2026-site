@@ -43,7 +43,7 @@
    "level": "middle"
   },
   {
-   "slug": "bellows-falls-union-hs",
+   "slug": "bellows-falls-un-vt",
    "name": "Bellows Falls Union High School",
    "nces": "500824600346",
    "state": "VT",
@@ -56,20 +56,7 @@
    "level": "high"
   },
   {
-   "slug": "bellows-free-acad-middle-high-fairfax",
-   "name": "Bellows Free Academy Middle/High School (Fairfax)",
-   "nces": "500393000204",
-   "state": "VT",
-   "city": "Fairfax",
-   "district": "Fairfax School District",
-   "leaid": "5003930",
-   "zip": "05454",
-   "phone": "(802)849-6711",
-   "enrollment": 393,
-   "level": "high"
-  },
-  {
-   "slug": "bellows-free-acad-st-albans",
+   "slug": "bellows-fr-saint-vt",
    "name": "Bellows Free Academy (St. Albans)",
    "nces": "500039900205",
    "state": "VT",
@@ -79,6 +66,19 @@
    "zip": "05478",
    "phone": "(802)527-6555",
    "enrollment": 905,
+   "level": "high"
+  },
+  {
+   "slug": "bellows-free-aca-vt",
+   "name": "Bellows Free Academy Middle/High School (Fairfax)",
+   "nces": "500393000204",
+   "state": "VT",
+   "city": "Fairfax",
+   "district": "Fairfax School District",
+   "leaid": "5003930",
+   "zip": "05454",
+   "phone": "(802)849-6711",
+   "enrollment": 393,
    "level": "high"
   },
   {
@@ -95,7 +95,7 @@
    "level": "middle"
   },
   {
-   "slug": "brattleboro-union-hs",
+   "slug": "brattleboro-unio-vt",
    "name": "Brattleboro Union High School",
    "nces": "500043100051",
    "state": "VT",
@@ -160,7 +160,7 @@
    "level": "middle"
   },
   {
-   "slug": "canaan-high-cte-program",
+   "slug": "canaan-high-cte-vt",
    "name": "Canaan High School CTE Program",
    "nces": "500294009275",
    "state": "VT",
@@ -173,7 +173,7 @@
    "level": "high"
   },
   {
-   "slug": "central-vermont-career-ctr",
+   "slug": "central-vermont-vt",
    "name": "Central Vermont Career Center",
    "nces": "509996200119",
    "state": "VT",
@@ -186,7 +186,7 @@
    "level": "high"
   },
   {
-   "slug": "champlain-valley-union-hs",
+   "slug": "champlain-valley-vt",
    "name": "Champlain Valley Union High School",
    "nces": "500039600082",
    "state": "VT",
@@ -225,7 +225,7 @@
    "level": "middle"
   },
   {
-   "slug": "cold-hollow-career-ctr",
+   "slug": "cold-hollow-care-vt",
    "name": "Cold Hollow Career Center",
    "nces": "500044400089",
    "state": "VT",
@@ -251,7 +251,7 @@
    "level": "middle"
   },
   {
-   "slug": "ctr-technology-essex",
+   "slug": "ctr-technology-e-vt",
    "name": "The Center for Technology - Essex",
    "nces": "500039500122",
    "state": "VT",
@@ -316,7 +316,7 @@
    "level": "middle"
   },
   {
-   "slug": "fair-haven-union-middle-hs",
+   "slug": "fair-haven-union-vt",
    "name": "Fair Haven Union Middle and High School",
    "nces": "500044000127",
    "state": "VT",
@@ -355,7 +355,7 @@
    "level": "middle"
   },
   {
-   "slug": "green-mountain-technology-career-ctr",
+   "slug": "green-mountain-t-vt",
    "name": "Green Mountain Technology and Career Center",
    "nces": "500039700106",
    "state": "VT",
@@ -368,7 +368,7 @@
    "level": "high"
   },
   {
-   "slug": "green-mountain-union-hs",
+   "slug": "green-mountain-u-vt",
    "name": "Green Mountain Union High School",
    "nces": "500042700348",
    "state": "VT",
@@ -381,7 +381,7 @@
    "level": "high"
   },
   {
-   "slug": "hartford-area-career-technology-ctr",
+   "slug": "hartford-area-ca-vt",
    "name": "Hartford Area Career & Technology Center",
    "nces": "500459000093",
    "state": "VT",
@@ -446,7 +446,7 @@
    "level": "high"
   },
   {
-   "slug": "lake-region-union-hs",
+   "slug": "lake-region-unio-vt",
    "name": "Lake Region Union High School",
    "nces": "500505000170",
    "state": "VT",
@@ -485,7 +485,7 @@
    "level": "middle"
   },
   {
-   "slug": "leland-gray-union-middle-hs",
+   "slug": "leland-gray-unio-vt",
    "name": "Leland & Gray Union Middle & High School",
    "nces": "500043200173",
    "state": "VT",
@@ -589,7 +589,7 @@
    "level": "high"
   },
   {
-   "slug": "missisquoi-valley-union-hs",
+   "slug": "missisquoi-valle-vt",
    "name": "Missisquoi Valley Union High School",
    "nces": "500043300195",
    "state": "VT",
@@ -628,7 +628,7 @@
    "level": "high"
   },
   {
-   "slug": "mt-anthony-sr-union-hs",
+   "slug": "mt-anthony-sr-un-vt",
    "name": "Mt. Anthony Senior Union High School",
    "nces": "500581000208",
    "state": "VT",
@@ -654,7 +654,7 @@
    "level": "middle"
   },
   {
-   "slug": "mt-mansfield-union-hs",
+   "slug": "mt-mansfield-uni-vt",
    "name": "Mt. Mansfield Union High School",
    "nces": "500044300210",
    "state": "VT",
@@ -667,7 +667,7 @@
    "level": "high"
   },
   {
-   "slug": "n-country-career-ctr",
+   "slug": "n-country-career-vt",
    "name": "North Country Career Center",
    "nces": "500960000107",
    "state": "VT",
@@ -745,7 +745,7 @@
    "level": "middle"
   },
   {
-   "slug": "otter-valley-union-hs",
+   "slug": "otter-valley-uni-vt",
    "name": "Otter Valley Union High School",
    "nces": "500039200234",
    "state": "VT",
@@ -771,7 +771,7 @@
    "level": "high"
   },
   {
-   "slug": "patricia-hannaford-career-ctr",
+   "slug": "patricia-hannafo-vt",
    "name": "Patricia A. Hannaford Career Center",
    "nces": "500002100099",
    "state": "VT",
@@ -849,7 +849,7 @@
    "level": "middle"
   },
   {
-   "slug": "randolph-tech-career-ctr",
+   "slug": "randolph-tech-ca-vt",
    "name": "Randolph Technical Career Center",
    "nces": "500040000098",
    "state": "VT",
@@ -901,7 +901,7 @@
    "level": "high"
   },
   {
-   "slug": "river-bend-career-tech-ctr",
+   "slug": "river-bend-caree-vt",
    "name": "River Bend Career & Technical Center",
    "nces": "500043700118",
    "state": "VT",
@@ -914,7 +914,7 @@
    "level": "high"
   },
   {
-   "slug": "river-valley-tech-ctr",
+   "slug": "river-valley-tec-vt",
    "name": "River Valley Technical Center",
    "nces": "500037100097",
    "state": "VT",
@@ -1109,20 +1109,7 @@
    "level": "middle"
   },
   {
-   "slug": "white-river-valley-hs-vt",
-   "name": "White River Valley High School",
-   "nces": "500042600543",
-   "state": "VT",
-   "city": "South Royalton",
-   "district": "White River Unified School District #79",
-   "leaid": "5000426",
-   "zip": "05068",
-   "phone": "(802)763-7740",
-   "enrollment": 224,
-   "level": "high"
-  },
-  {
-   "slug": "white-river-valley-ms-vt",
+   "slug": "white-riv-bethel-vt",
    "name": "White River Valley Middle School",
    "nces": "500042600545",
    "state": "VT",
@@ -1133,6 +1120,19 @@
    "phone": "(802)234-9966",
    "enrollment": 133,
    "level": "middle"
+  },
+  {
+   "slug": "white-river-vall-vt",
+   "name": "White River Valley High School",
+   "nces": "500042600543",
+   "state": "VT",
+   "city": "South Royalton",
+   "district": "White River Unified School District #79",
+   "leaid": "5000426",
+   "zip": "05068",
+   "phone": "(802)763-7740",
+   "enrollment": 224,
+   "level": "high"
   },
   {
    "slug": "williamstown-mhs",
@@ -1148,7 +1148,7 @@
    "level": "high"
   },
   {
-   "slug": "windham-reg-career-ctr",
+   "slug": "windham-reg-care-vt",
    "name": "Windham Regional Career Center",
    "nces": "500043100102",
    "state": "VT",

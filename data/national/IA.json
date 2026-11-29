@@ -4,7 +4,7 @@
  "count": 589,
  "schools": [
   {
-   "slug": "abraham-lincoln-hs-ia",
+   "slug": "abraham-lincoln-ia",
    "name": "Abraham Lincoln High School",
    "nces": "190822000409",
    "state": "IA",
@@ -316,7 +316,7 @@
    "level": "middle"
   },
   {
-   "slug": "ankeny-centennial-hs",
+   "slug": "ankeny-centennia-ia",
    "name": "Ankeny Centennial High School",
    "nces": "190369002187",
    "state": "IA",
@@ -342,20 +342,7 @@
    "level": "high"
   },
   {
-   "slug": "aplington-parkersburg-hs",
-   "name": "Aplington-Parkersburg High School",
-   "nces": "190375001337",
-   "state": "IA",
-   "city": "Parkersburg",
-   "district": "Aplington-Parkersburg Comm School District",
-   "leaid": "1903750",
-   "zip": "50665",
-   "phone": "(319)346-1571",
-   "enrollment": 247,
-   "level": "high"
-  },
-  {
-   "slug": "aplington-parkersburg-ms",
+   "slug": "aplington-apling-ia",
    "name": "Aplington-Parkersburg Middle School",
    "nces": "190375000082",
    "state": "IA",
@@ -366,6 +353,19 @@
    "phone": "(319)347-6621",
    "enrollment": 198,
    "level": "middle"
+  },
+  {
+   "slug": "aplington-parker-ia",
+   "name": "Aplington-Parkersburg High School",
+   "nces": "190375001337",
+   "state": "IA",
+   "city": "Parkersburg",
+   "district": "Aplington-Parkersburg Comm School District",
+   "leaid": "1903750",
+   "zip": "50665",
+   "phone": "(319)346-1571",
+   "enrollment": 247,
+   "level": "high"
   },
   {
    "slug": "atlantic-hs-ia",
@@ -498,7 +498,7 @@
    "level": "high"
   },
   {
-   "slug": "belle-plaine-jr-sr-hs",
+   "slug": "belle-plaine-jr-ia",
    "name": "Belle Plaine Jr/Sr High School",
    "nces": "190462000124",
    "state": "IA",
@@ -524,7 +524,7 @@
    "level": "high"
   },
   {
-   "slug": "belmond-klemme-alternative",
+   "slug": "belmond-klemme-a-ia",
    "name": "Belmond-Klemme Alternative School",
    "nces": "190468001436",
    "state": "IA",
@@ -537,7 +537,7 @@
    "level": "high"
   },
   {
-   "slug": "belmond-klemme-comm-jr-sr-hs",
+   "slug": "belmond-klemme-c-ia",
    "name": "Belmond-Klemme Community Jr-Sr High School",
    "nces": "190468000130",
    "state": "IA",
@@ -628,6 +628,19 @@
    "level": "high"
   },
   {
+   "slug": "bondurant-farrar-ia",
+   "name": "Bondurant-Farrar Junior High",
+   "nces": "190507002313",
+   "state": "IA",
+   "city": "Bondurant",
+   "district": "Bondurant-Farrar Comm School District",
+   "leaid": "1905070",
+   "zip": "50035",
+   "phone": "(515)957-7970",
+   "enrollment": 398,
+   "level": "middle"
+  },
+  {
    "slug": "bondurant-farrar-is",
    "name": "Bondurant - Farrar Intermediate School",
    "nces": "190507002125",
@@ -638,19 +651,6 @@
    "zip": "50035",
    "phone": "(515)967-3711",
    "enrollment": 445,
-   "level": "middle"
-  },
-  {
-   "slug": "bondurant-farrar-jhs",
-   "name": "Bondurant-Farrar Junior High",
-   "nces": "190507002313",
-   "state": "IA",
-   "city": "Bondurant",
-   "district": "Bondurant-Farrar Comm School District",
-   "leaid": "1905070",
-   "zip": "50035",
-   "phone": "(515)957-7970",
-   "enrollment": 398,
    "level": "middle"
   },
   {
@@ -732,7 +732,7 @@
    "level": "middle"
   },
   {
-   "slug": "brooklyn-guernsey-malcom-jr-sr-hs",
+   "slug": "brooklyn-guernse-ia",
    "name": "Brooklyn-Guernsey-Malcom Jr-Sr High School",
    "nces": "190549000174",
    "state": "IA",
@@ -771,7 +771,7 @@
    "level": "high"
   },
   {
-   "slug": "calamus-wheatland-secondary-attendance-ctr",
+   "slug": "calamus-wheatlan-ia",
    "name": "Calamus-Wheatland Secondary Attendance Center",
    "nces": "190600002042",
    "state": "IA",
@@ -966,7 +966,7 @@
    "level": "high"
   },
   {
-   "slug": "central-decatur-ms-hs-hs",
+   "slug": "central-decatur-ia",
    "name": "Central Decatur MS/HS High School",
    "nces": "190690000297",
    "state": "IA",
@@ -1057,7 +1057,7 @@
    "level": "middle"
   },
   {
-   "slug": "central-lyon-secondary",
+   "slug": "central-lyon-sec-ia",
    "name": "Central Lyon Secondary School",
    "nces": "190696000308",
    "state": "IA",
@@ -1226,20 +1226,7 @@
    "level": "high"
   },
   {
-   "slug": "clarion-goldfield-dows-hs",
-   "name": "Clarion-Goldfield-Dows High School",
-   "nces": "190738000347",
-   "state": "IA",
-   "city": "Clarion",
-   "district": "Clarion-Goldfield-Dows Comm School District",
-   "leaid": "1907380",
-   "zip": "50525",
-   "phone": "(515)532-2895",
-   "enrollment": 291,
-   "level": "high"
-  },
-  {
-   "slug": "clarion-goldfield-dows-ms",
+   "slug": "clarion-g-clario-ia",
    "name": "Clarion-Goldfield-Dows Middle School",
    "nces": "190738000348",
    "state": "IA",
@@ -1250,6 +1237,19 @@
    "phone": "(515)532-2412",
    "enrollment": null,
    "level": "middle"
+  },
+  {
+   "slug": "clarion-goldfiel-ia",
+   "name": "Clarion-Goldfield-Dows High School",
+   "nces": "190738000347",
+   "state": "IA",
+   "city": "Clarion",
+   "district": "Clarion-Goldfield-Dows Comm School District",
+   "leaid": "1907380",
+   "zip": "50525",
+   "phone": "(515)532-2895",
+   "enrollment": 291,
+   "level": "high"
   },
   {
    "slug": "clarke-comm-hs",
@@ -1317,20 +1317,7 @@
    "level": "middle"
   },
   {
-   "slug": "clear-creek-amana-hs",
-   "name": "Clear Creek Amana High School",
-   "nces": "190759000361",
-   "state": "IA",
-   "city": "Tiffin",
-   "district": "Clear Creek Amana Comm School District",
-   "leaid": "1907590",
-   "zip": "52340",
-   "phone": "(319)545-2361",
-   "enrollment": 800,
-   "level": "high"
-  },
-  {
-   "slug": "clear-creek-amana-ms",
+   "slug": "clear-cre-tiffin-ia",
    "name": "Clear Creek Amana Middle School",
    "nces": "190759001903",
    "state": "IA",
@@ -1341,6 +1328,19 @@
    "phone": "(319)545-4490",
    "enrollment": 702,
    "level": "middle"
+  },
+  {
+   "slug": "clear-creek-aman-ia",
+   "name": "Clear Creek Amana High School",
+   "nces": "190759000361",
+   "state": "IA",
+   "city": "Tiffin",
+   "district": "Clear Creek Amana Comm School District",
+   "leaid": "1907590",
+   "zip": "52340",
+   "phone": "(319)545-2361",
+   "enrollment": 800,
+   "level": "high"
   },
   {
    "slug": "clear-lake-hs",
@@ -1395,7 +1395,7 @@
    "level": "middle"
   },
   {
-   "slug": "colfax-mingo-jr-sr-hs",
+   "slug": "colfax-mingo-jr-ia",
    "name": "Colfax-Mingo Jr/Sr High School",
    "nces": "190000900386",
    "state": "IA",
@@ -1460,7 +1460,7 @@
    "level": "middle"
   },
   {
-   "slug": "coon-rapids-bayard-6-12-attendance-ctr",
+   "slug": "coon-rapids-baya-ia",
    "name": "Coon Rapids-Bayard 6-12 Attendance Center",
    "nces": "190807000402",
    "state": "IA",
@@ -1551,20 +1551,7 @@
    "level": "middle"
   },
   {
-   "slug": "dallas-ctr-grimes-hs",
-   "name": "Dallas Center-Grimes High School",
-   "nces": "190852000451",
-   "state": "IA",
-   "city": "Grimes",
-   "district": "Dallas Center-Grimes Comm School District",
-   "leaid": "1908520",
-   "zip": "50111",
-   "phone": "(515)986-9747",
-   "enrollment": 1073,
-   "level": "high"
-  },
-  {
-   "slug": "dallas-ctr-grimes-ms",
+   "slug": "dallas-ct-dallas-ia",
    "name": "Dallas Center-Grimes Middle School",
    "nces": "190852000453",
    "state": "IA",
@@ -1575,6 +1562,19 @@
    "phone": "(515)992-4343",
    "enrollment": 586,
    "level": "middle"
+  },
+  {
+   "slug": "dallas-ctr-grime-ia",
+   "name": "Dallas Center-Grimes High School",
+   "nces": "190852000451",
+   "state": "IA",
+   "city": "Grimes",
+   "district": "Dallas Center-Grimes Comm School District",
+   "leaid": "1908520",
+   "zip": "50111",
+   "phone": "(515)986-9747",
+   "enrollment": 1073,
+   "level": "high"
   },
   {
    "slug": "danville-jr-shs",
@@ -1746,7 +1746,7 @@
    "level": "high"
   },
   {
-   "slug": "dike-new-hartford-hs",
+   "slug": "dike-new-hartfor-ia",
    "name": "Dike-New Hartford High School",
    "nces": "190912000596",
    "state": "IA",
@@ -1759,7 +1759,7 @@
    "level": "high"
   },
   {
-   "slug": "dike-new-hartford-jhs",
+   "slug": "dike-new-new-ha-ia",
    "name": "Dike-New Hartford Junior High School",
    "nces": "190912001207",
    "state": "IA",
@@ -1928,7 +1928,7 @@
    "level": "middle"
   },
   {
-   "slug": "east-high-school-des-moines-ia",
+   "slug": "east-hs-des-mo-ia",
    "name": "East High School",
    "nces": "190897000528",
    "state": "IA",
@@ -1941,7 +1941,7 @@
    "level": "high"
   },
   {
-   "slug": "east-high-school-sioux-city-ia",
+   "slug": "east-hs-sioux-ia",
    "name": "East High School",
    "nces": "192640001504",
    "state": "IA",
@@ -1954,7 +1954,7 @@
    "level": "high"
   },
   {
-   "slug": "east-high-school-waterloo-ia",
+   "slug": "east-hs-waterl-ia",
    "name": "East High School",
    "nces": "193048001714",
    "state": "IA",
@@ -2019,7 +2019,7 @@
    "level": "high"
   },
   {
-   "slug": "easton-valley-jr-high-hs",
+   "slug": "easton-valley-jr-ia",
    "name": "Easton Valley Junior High / High School",
    "nces": "191013002201",
    "state": "IA",
@@ -2032,7 +2032,7 @@
    "level": "high"
   },
   {
-   "slug": "eddyville-blakesburg-fremont-jr-sr-hs",
+   "slug": "eddyville-blakes-ia",
    "name": "Eddyville-Blakesburg-Fremont Jr/Sr High",
    "nces": "190495000668",
    "state": "IA",
@@ -2045,7 +2045,7 @@
    "level": "high"
   },
   {
-   "slug": "edgewood-colesburg-hs",
+   "slug": "edgewood-colesbu-ia",
    "name": "Edgewood-Colesburg High School",
    "nces": "191050000670",
    "state": "IA",
@@ -2071,7 +2071,7 @@
    "level": "middle"
   },
   {
-   "slug": "eleanor-roosevelt-ms",
+   "slug": "eleanor-roosevel-ia",
    "name": "Eleanor Roosevelt Middle School",
    "nces": "190948000976",
    "state": "IA",
@@ -2084,7 +2084,7 @@
    "level": "middle"
   },
   {
-   "slug": "elizabeth-tate-alt-hs",
+   "slug": "elizabeth-tate-a-ia",
    "name": "Elizabeth Tate Alt. High School",
    "nces": "191470001030",
    "state": "IA",
@@ -2123,7 +2123,7 @@
    "level": "middle"
   },
   {
-   "slug": "empowering-excellence-ch",
+   "slug": "empowering-excel-ia",
    "name": "Empowering Excellence Charter School",
    "nces": "199902102327",
    "state": "IA",
@@ -2136,7 +2136,7 @@
    "level": "high"
   },
   {
-   "slug": "english-valleys-jr-sr-hs",
+   "slug": "english-valleys-ia",
    "name": "English Valleys Jr-Sr High School",
    "nces": "191098000679",
    "state": "IA",
@@ -2162,20 +2162,7 @@
    "level": "high"
   },
   {
-   "slug": "estherville-lincoln-central-hs",
-   "name": "Estherville Lincoln Central High School",
-   "nces": "191107000685",
-   "state": "IA",
-   "city": "Estherville",
-   "district": "Estherville Lincoln Central Comm School District",
-   "leaid": "1911070",
-   "zip": "51334",
-   "phone": "(712)362-2659",
-   "enrollment": 359,
-   "level": "high"
-  },
-  {
-   "slug": "estherville-lincoln-central-ms",
+   "slug": "esthervil-esther-ia",
    "name": "Estherville Lincoln Central Middle School",
    "nces": "191107000686",
    "state": "IA",
@@ -2186,6 +2173,19 @@
    "phone": "(712)362-2335",
    "enrollment": 308,
    "level": "middle"
+  },
+  {
+   "slug": "estherville-linc-ia",
+   "name": "Estherville Lincoln Central High School",
+   "nces": "191107000685",
+   "state": "IA",
+   "city": "Estherville",
+   "district": "Estherville Lincoln Central Comm School District",
+   "leaid": "1911070",
+   "zip": "51334",
+   "phone": "(712)362-2659",
+   "enrollment": 359,
+   "level": "high"
   },
   {
    "slug": "excelsior-ms",
@@ -2201,7 +2201,7 @@
    "level": "middle"
   },
   {
-   "slug": "exiraelk-horn-kimballton-hs",
+   "slug": "exiraelk-horn-ki-ia",
    "name": "ExiraElk Horn-Kimballton High School",
    "nces": "191125000674",
    "state": "IA",
@@ -2214,7 +2214,7 @@
    "level": "high"
   },
   {
-   "slug": "expo-alternative-learning-ctr",
+   "slug": "expo-alternative-ia",
    "name": "Expo Alternative Learning Center",
    "nces": "193048002126",
    "state": "IA",
@@ -2331,7 +2331,7 @@
    "level": "middle"
   },
   {
-   "slug": "fremont-mills-middle-shs",
+   "slug": "fremont-mills-mi-ia",
    "name": "Fremont-Mills Middle and Senior High School",
    "nces": "191212000745",
    "state": "IA",
@@ -2357,7 +2357,7 @@
    "level": "high"
   },
   {
-   "slug": "galva-holstein-upper-elem",
+   "slug": "galva-holstein-u-ia",
    "name": "Galva-Holstein Upper Elementary",
    "nces": "191223002122",
    "state": "IA",
@@ -2370,20 +2370,7 @@
    "level": "middle"
   },
   {
-   "slug": "garner-hayfield-ventura-hs",
-   "name": "Garner-Hayfield-Ventura High School",
-   "nces": "191233000753",
-   "state": "IA",
-   "city": "Garner",
-   "district": "Garner-Hayfield-Ventura Comm School District",
-   "leaid": "1912330",
-   "zip": "50438",
-   "phone": "(641)923-2632",
-   "enrollment": 295,
-   "level": "high"
-  },
-  {
-   "slug": "garner-hayfield-ventura-ms",
+   "slug": "garner-ha-garner-ia",
    "name": "Garner-Hayfield-Ventura Middle School",
    "nces": "191233002181",
    "state": "IA",
@@ -2394,6 +2381,19 @@
    "phone": "(641)923-2831",
    "enrollment": 255,
    "level": "middle"
+  },
+  {
+   "slug": "garner-hayfield-ia",
+   "name": "Garner-Hayfield-Ventura High School",
+   "nces": "191233000753",
+   "state": "IA",
+   "city": "Garner",
+   "district": "Garner-Hayfield-Ventura Comm School District",
+   "leaid": "1912330",
+   "zip": "50438",
+   "phone": "(641)923-2632",
+   "enrollment": 295,
+   "level": "high"
   },
   {
    "slug": "gateway-hs-ia",
@@ -2409,20 +2409,7 @@
    "level": "high"
   },
   {
-   "slug": "george-little-rock-ms",
-   "name": "George-Little Rock Middle School",
-   "nces": "191248001011",
-   "state": "IA",
-   "city": "George",
-   "district": "George-Little Rock Comm School District",
-   "leaid": "1912480",
-   "zip": "51237",
-   "phone": "(712)475-3311",
-   "enrollment": 61,
-   "level": "middle"
-  },
-  {
-   "slug": "george-little-rock-shs",
+   "slug": "george-li-george-ia",
    "name": "George-Little Rock Senior High School",
    "nces": "191248000758",
    "state": "IA",
@@ -2435,20 +2422,33 @@
    "level": "high"
   },
   {
-   "slug": "george-washington-carver-acad",
-   "name": "George Washington Carver Academy",
-   "nces": "193048001725",
+   "slug": "george-little-ro-ia",
+   "name": "George-Little Rock Middle School",
+   "nces": "191248001011",
    "state": "IA",
-   "city": "Waterloo",
-   "district": "Waterloo Comm School District",
-   "leaid": "1930480",
-   "zip": "50703",
-   "phone": "(319)433-2500",
-   "enrollment": 455,
+   "city": "George",
+   "district": "George-Little Rock Comm School District",
+   "leaid": "1912480",
+   "zip": "51237",
+   "phone": "(712)475-3311",
+   "enrollment": 61,
    "level": "middle"
   },
   {
-   "slug": "george-washington-hs-ia",
+   "slug": "george-wa-dubuqu-ia",
+   "name": "George Washington Middle School",
+   "nces": "190948000620",
+   "state": "IA",
+   "city": "Dubuque",
+   "district": "Dubuque Comm School District",
+   "leaid": "1909480",
+   "zip": "52001",
+   "phone": "(563)552-4800",
+   "enrollment": 584,
+   "level": "middle"
+  },
+  {
+   "slug": "george-was-cedar-ia",
    "name": "George Washington High School",
    "nces": "190654000241",
    "state": "IA",
@@ -2461,16 +2461,16 @@
    "level": "high"
   },
   {
-   "slug": "george-washington-ms-ia",
-   "name": "George Washington Middle School",
-   "nces": "190948000620",
+   "slug": "george-washingto-ia",
+   "name": "George Washington Carver Academy",
+   "nces": "193048001725",
    "state": "IA",
-   "city": "Dubuque",
-   "district": "Dubuque Comm School District",
-   "leaid": "1909480",
-   "zip": "52001",
-   "phone": "(563)552-4800",
-   "enrollment": 584,
+   "city": "Waterloo",
+   "district": "Waterloo Comm School District",
+   "leaid": "1930480",
+   "zip": "50703",
+   "phone": "(319)433-2500",
+   "enrollment": 455,
    "level": "middle"
   },
   {
@@ -2513,7 +2513,7 @@
    "level": "middle"
   },
   {
-   "slug": "gladbrook-reinbeck-jr-high-hs",
+   "slug": "gladbrook-reinbe-ia",
    "name": "Gladbrook-Reinbeck Jr. High & High School",
    "nces": "191266001402",
    "state": "IA",
@@ -2552,7 +2552,7 @@
    "level": "high"
   },
   {
-   "slug": "glidden-ralston-jr-sr-hs",
+   "slug": "glidden-ralston-ia",
    "name": "Glidden-Ralston Jr-Sr High School",
    "nces": "191275000772",
    "state": "IA",
@@ -2591,20 +2591,7 @@
    "level": "middle"
   },
   {
-   "slug": "graettinger-terril-hs",
-   "name": "Graettinger-Terril High School",
-   "nces": "191281000776",
-   "state": "IA",
-   "city": "Graettinger",
-   "district": "Graettinger-Terril Comm School District",
-   "leaid": "1912810",
-   "zip": "51342",
-   "phone": "(712)859-3286",
-   "enrollment": 128,
-   "level": "high"
-  },
-  {
-   "slug": "graettinger-terril-ms",
+   "slug": "graetting-graett-ia",
    "name": "Graettinger-Terril Middle School",
    "nces": "191281002118",
    "state": "IA",
@@ -2617,7 +2604,20 @@
    "level": "middle"
   },
   {
-   "slug": "great-oaks-high-career-ctr",
+   "slug": "graettinger-terr-ia",
+   "name": "Graettinger-Terril High School",
+   "nces": "191281000776",
+   "state": "IA",
+   "city": "Graettinger",
+   "district": "Graettinger-Terril Comm School District",
+   "leaid": "1912810",
+   "zip": "51342",
+   "phone": "(712)859-3286",
+   "enrollment": 128,
+   "level": "high"
+  },
+  {
+   "slug": "great-oaks-high-ia",
    "name": "Great Oaks High School and Career Center",
    "nces": "199902202328",
    "state": "IA",
@@ -2656,7 +2656,7 @@
    "level": "middle"
   },
   {
-   "slug": "greenview-alternative",
+   "slug": "greenview-altern-ia",
    "name": "Greenview Alternative School",
    "nces": "193054000832",
    "state": "IA",
@@ -2812,20 +2812,7 @@
    "level": "middle"
   },
   {
-   "slug": "harding-ms-cedar-rapids-ia",
-   "name": "Harding Middle School",
-   "nces": "190654000244",
-   "state": "IA",
-   "city": "Cedar Rapids",
-   "district": "Cedar Rapids Comm School District",
-   "leaid": "1906540",
-   "zip": "52405",
-   "phone": "(319)558-2254",
-   "enrollment": 710,
-   "level": "middle"
-  },
-  {
-   "slug": "harding-ms-des-moines-ia",
+   "slug": "harding-m-des-mo-ia",
    "name": "Harding Middle School",
    "nces": "190897000540",
    "state": "IA",
@@ -2835,6 +2822,19 @@
    "zip": "50313",
    "phone": "(515)242-8445",
    "enrollment": 603,
+   "level": "middle"
+  },
+  {
+   "slug": "harding-ms-cedar-ia",
+   "name": "Harding Middle School",
+   "nces": "190654000244",
+   "state": "IA",
+   "city": "Cedar Rapids",
+   "district": "Cedar Rapids Comm School District",
+   "leaid": "1906540",
+   "zip": "52405",
+   "phone": "(319)558-2254",
+   "enrollment": 710,
    "level": "middle"
   },
   {
@@ -2877,20 +2877,7 @@
    "level": "high"
   },
   {
-   "slug": "hartley-melvin-sanborn-hs",
-   "name": "Hartley-Melvin-Sanborn High School",
-   "nces": "191366001963",
-   "state": "IA",
-   "city": "Hartley",
-   "district": "Hartley-Melvin-Sanborn Comm School District",
-   "leaid": "1913660",
-   "zip": "51346",
-   "phone": "(712)928-3406",
-   "enrollment": 203,
-   "level": "high"
-  },
-  {
-   "slug": "hartley-melvin-sanborn-ms",
+   "slug": "hartley-m-sanbor-ia",
    "name": "Hartley-Melvin-Sanborn Middle School",
    "nces": "191366002065",
    "state": "IA",
@@ -2901,6 +2888,19 @@
    "phone": "(712)930-3281",
    "enrollment": 165,
    "level": "middle"
+  },
+  {
+   "slug": "hartley-melvin-s-ia",
+   "name": "Hartley-Melvin-Sanborn High School",
+   "nces": "191366001963",
+   "state": "IA",
+   "city": "Hartley",
+   "district": "Hartley-Melvin-Sanborn Comm School District",
+   "leaid": "1913660",
+   "zip": "51346",
+   "phone": "(712)928-3406",
+   "enrollment": 203,
+   "level": "high"
   },
   {
    "slug": "hazel-point-is",
@@ -3176,7 +3176,7 @@
    "level": "middle"
   },
   {
-   "slug": "individualized-learning-ctr",
+   "slug": "individualized-l-ia",
    "name": "Individualized Learning Center",
    "nces": "191653001101",
    "state": "IA",
@@ -3215,20 +3215,7 @@
    "level": "high"
   },
   {
-   "slug": "iowa-connections-acad-hs",
-   "name": "Iowa Connections Academy High School",
-   "nces": "190594002169",
-   "state": "IA",
-   "city": "Anita",
-   "district": "CAM Comm School District",
-   "leaid": "1905940",
-   "zip": "50020",
-   "phone": "(712)581-0200",
-   "enrollment": 1022,
-   "level": "high"
-  },
-  {
-   "slug": "iowa-connections-acad-ms",
+   "slug": "iowa-conne-anita-ia",
    "name": "Iowa Connections Academy Middle School",
    "nces": "190594002176",
    "state": "IA",
@@ -3239,6 +3226,19 @@
    "phone": "(712)581-0200",
    "enrollment": 308,
    "level": "middle"
+  },
+  {
+   "slug": "iowa-connections-ia",
+   "name": "Iowa Connections Academy High School",
+   "nces": "190594002169",
+   "state": "IA",
+   "city": "Anita",
+   "district": "CAM Comm School District",
+   "leaid": "1905940",
+   "zip": "50020",
+   "phone": "(712)581-0200",
+   "enrollment": 1022,
+   "level": "high"
   },
   {
    "slug": "iowa-falls-alden-hs",
@@ -3254,7 +3254,7 @@
    "level": "high"
   },
   {
-   "slug": "iowa-valley-jr-sr-hs",
+   "slug": "iowa-valley-jr-s-ia",
    "name": "Iowa Valley Jr-Sr High School",
    "nces": "191485000910",
    "state": "IA",
@@ -3280,7 +3280,7 @@
    "level": "high"
   },
   {
-   "slug": "jefferson-intermediate",
+   "slug": "jefferson-interm-ia",
    "name": "Jefferson Intermediate",
    "nces": "192247000116",
    "state": "IA",
@@ -3527,7 +3527,7 @@
    "level": "middle"
   },
   {
-   "slug": "lawton-bronson-jr-shs",
+   "slug": "lawton-bronson-j-ia",
    "name": "Lawton-Bronson Junior-Senior High School",
    "nces": "191644000981",
    "state": "IA",
@@ -3657,7 +3657,7 @@
    "level": "high"
   },
   {
-   "slug": "lincoln-intermediate-ia",
+   "slug": "lincoln-intermed-ia",
    "name": "Lincoln Intermediate",
    "nces": "191878002115",
    "state": "IA",
@@ -3696,7 +3696,7 @@
    "level": "high"
   },
   {
-   "slug": "logan-magnolia-jr-sr-hs",
+   "slug": "logan-magnolia-j-ia",
    "name": "Logan-Magnolia Jr-Sr High School",
    "nces": "191746001014",
    "state": "IA",
@@ -3709,7 +3709,7 @@
    "level": "high"
   },
   {
-   "slug": "lone-tree-middle-shs",
+   "slug": "lone-tree-middle-ia",
    "name": "Lone Tree Middle-Senior High School",
    "nces": "191755001019",
    "state": "IA",
@@ -3722,7 +3722,7 @@
    "level": "high"
   },
   {
-   "slug": "louisa-muscatine-jr-sr-hs",
+   "slug": "louisa-muscatine-ia",
    "name": "Louisa-Muscatine JR/SR High School",
    "nces": "191782001025",
    "state": "IA",
@@ -3787,7 +3787,7 @@
    "level": "middle"
   },
   {
-   "slug": "manson-nw-webster-jr-high-hs",
+   "slug": "manson-nw-webste-ia",
    "name": "Manson Northwest Webster Junior High/High School",
    "nces": "191833001053",
    "state": "IA",
@@ -3800,7 +3800,7 @@
    "level": "high"
   },
   {
-   "slug": "maple-valley-anthon-oto-hs",
+   "slug": "maple-valley-ant-ia",
    "name": "Maple Valley-Anthon Oto High School",
    "nces": "191848001057",
    "state": "IA",
@@ -3839,6 +3839,19 @@
    "level": "middle"
   },
   {
+   "slug": "maquoketa-valley-ia",
+   "name": "Maquoketa Valley Senior High School",
+   "nces": "191854001067",
+   "state": "IA",
+   "city": "Delhi",
+   "district": "Maquoketa Valley Comm School District",
+   "leaid": "1918540",
+   "zip": "52223",
+   "phone": "(563)922-2091",
+   "enrollment": 206,
+   "level": "high"
+  },
+  {
    "slug": "maquoketa-valley-ms",
    "name": "Maquoketa Valley Middle School",
    "nces": "191854000725",
@@ -3850,19 +3863,6 @@
    "phone": "(563)922-9411",
    "enrollment": 145,
    "level": "middle"
-  },
-  {
-   "slug": "maquoketa-valley-shs",
-   "name": "Maquoketa Valley Senior High School",
-   "nces": "191854001067",
-   "state": "IA",
-   "city": "Delhi",
-   "district": "Maquoketa Valley Comm School District",
-   "leaid": "1918540",
-   "zip": "52223",
-   "phone": "(563)922-2091",
-   "enrollment": 206,
-   "level": "high"
   },
   {
    "slug": "marion-hs-ia",
@@ -3891,7 +3891,7 @@
    "level": "high"
   },
   {
-   "slug": "marshalltown-virtual-acad",
+   "slug": "marshalltown-vir-ia",
    "name": "Marshalltown Virtual Academy",
    "nces": "191872002289",
    "state": "IA",
@@ -3904,7 +3904,7 @@
    "level": "high"
   },
   {
-   "slug": "martensdale-st-marys-jr-sr-hs",
+   "slug": "martensdale-st-m-ia",
    "name": "Martensdale-St Marys Jr-Sr High School",
    "nces": "191875001097",
    "state": "IA",
@@ -3930,7 +3930,7 @@
    "level": "high"
   },
   {
-   "slug": "mason-city-virtual-acad",
+   "slug": "mason-city-virtu-ia",
    "name": "Mason City Virtual Academy",
    "nces": "191878002290",
    "state": "IA",
@@ -4255,7 +4255,7 @@
    "level": "high"
   },
   {
-   "slug": "mormon-trail-jr-sr-hs",
+   "slug": "mormon-trail-jr-ia",
    "name": "Mormon Trail Jr-Sr High School",
    "nces": "191974001160",
    "state": "IA",
@@ -4450,7 +4450,7 @@
    "level": "high"
   },
   {
-   "slug": "nashua-plainfield-jr-shs",
+   "slug": "nashua-plainfiel-ia",
    "name": "Nashua-Plainfield Junior-Senior High School",
    "nces": "192019001197",
    "state": "IA",
@@ -4606,7 +4606,7 @@
    "level": "middle"
   },
   {
-   "slug": "north-hs-davenport-ia",
+   "slug": "north-hs-davenp-ia",
    "name": "North High School",
    "nces": "190858001977",
    "state": "IA",
@@ -4619,7 +4619,7 @@
    "level": "high"
   },
   {
-   "slug": "north-hs-des-moines-ia",
+   "slug": "north-hs-des-mo-ia",
    "name": "North High School",
    "nces": "190897000566",
    "state": "IA",
@@ -4632,7 +4632,7 @@
    "level": "high"
   },
   {
-   "slug": "north-hs-sioux-city-ia",
+   "slug": "north-hs-sioux-ia",
    "name": "North High School",
    "nces": "192640001522",
    "state": "IA",
@@ -4840,7 +4840,7 @@
    "level": "middle"
   },
   {
-   "slug": "northwood-kensett-mhs",
+   "slug": "northwood-kenset-ia",
    "name": "Northwood-Kensett Middle/High School",
    "nces": "192121001271",
    "state": "IA",
@@ -4905,20 +4905,7 @@
    "level": "middle"
   },
   {
-   "slug": "odebolt-arthur-battle-creek-ida-grove-hs",
-   "name": "Odebolt Arthur Battle Creek Ida Grove High School",
-   "nces": "192160002248",
-   "state": "IA",
-   "city": "Ida Grove",
-   "district": "Odebolt Arthur Battle Creek Ida Grove Comm School District",
-   "leaid": "1921600",
-   "zip": "51445",
-   "phone": "(712)364-3371",
-   "enrollment": 326,
-   "level": "high"
-  },
-  {
-   "slug": "odebolt-arthur-battle-creek-ida-grove-ms",
+   "slug": "odebolt-a-odebol-ia",
    "name": "Odebolt Arthur Battle Creek Ida Grove Middle School",
    "nces": "192160001285",
    "state": "IA",
@@ -4929,6 +4916,19 @@
    "phone": "(712)364-6066",
    "enrollment": 186,
    "level": "middle"
+  },
+  {
+   "slug": "odebolt-arthur-b-ia",
+   "name": "Odebolt Arthur Battle Creek Ida Grove High School",
+   "nces": "192160002248",
+   "state": "IA",
+   "city": "Ida Grove",
+   "district": "Odebolt Arthur Battle Creek Ida Grove Comm School District",
+   "leaid": "1921600",
+   "zip": "51445",
+   "phone": "(712)364-3371",
+   "enrollment": 326,
+   "level": "high"
   },
   {
    "slug": "oelwein-hs",
@@ -5009,7 +5009,7 @@
    "level": "middle"
   },
   {
-   "slug": "orient-macksburg-shs",
+   "slug": "orient-macksburg-ia",
    "name": "Orient-Macksburg Senior High School",
    "nces": "192181001299",
    "state": "IA",
@@ -5126,7 +5126,7 @@
    "level": "middle"
   },
   {
-   "slug": "paton-churdan-jr-sr-hs",
+   "slug": "paton-churdan-jr-ia",
    "name": "Paton-Churdan Jr-Sr High School",
    "nces": "192238001339",
    "state": "IA",
@@ -5256,7 +5256,7 @@
    "level": "middle"
   },
   {
-   "slug": "pleasant-valley-hs-ia",
+   "slug": "pleasant-valley-ia",
    "name": "Pleasant Valley High School",
    "nces": "192311001364",
    "state": "IA",
@@ -5308,6 +5308,19 @@
    "level": "middle"
   },
   {
+   "slug": "pocahontas-area-ia",
+   "name": "Pocahontas Area Regional Learning Center",
+   "nces": "192319000377",
+   "state": "IA",
+   "city": "Pocahontas",
+   "district": "Pocahontas Area Comm School District",
+   "leaid": "1923190",
+   "zip": "50574",
+   "phone": "(712)335-5971",
+   "enrollment": 27,
+   "level": "high"
+  },
+  {
    "slug": "pocahontas-area-mhs",
    "name": "Pocahontas Area Middle/ High School",
    "nces": "192319001373",
@@ -5318,19 +5331,6 @@
    "zip": "50574",
    "phone": "(712)335-4848",
    "enrollment": 367,
-   "level": "high"
-  },
-  {
-   "slug": "pocahontas-area-reg-learning-ctr",
-   "name": "Pocahontas Area Regional Learning Center",
-   "nces": "192319000377",
-   "state": "IA",
-   "city": "Pocahontas",
-   "district": "Pocahontas Area Comm School District",
-   "leaid": "1923190",
-   "zip": "50574",
-   "phone": "(712)335-5971",
-   "enrollment": 27,
    "level": "high"
   },
   {
@@ -5464,7 +5464,7 @@
    "level": "middle"
   },
   {
-   "slug": "riverside-middle-shs",
+   "slug": "riverside-middle-ia",
    "name": "Riverside Middle/Senior High School",
    "nces": "190002700260",
    "state": "IA",
@@ -5555,7 +5555,7 @@
    "level": "middle"
   },
   {
-   "slug": "roosevelt-creative-corridor-business-acad",
+   "slug": "roosevelt-creati-ia",
    "name": "Roosevelt Creative Corridor Business Academy",
    "nces": "190654000258",
    "state": "IA",
@@ -5607,7 +5607,7 @@
    "level": "high"
   },
   {
-   "slug": "s-central-calhoun-hs",
+   "slug": "s-central-calhou-ia",
    "name": "South Central Calhoun High School",
    "nces": "190002400961",
    "state": "IA",
@@ -5620,7 +5620,7 @@
    "level": "high"
   },
   {
-   "slug": "s-central-calhoun-ms",
+   "slug": "s-central-rockwe-ia",
    "name": "South Central Calhoun Middle School",
    "nces": "190002402153",
    "state": "IA",
@@ -5633,7 +5633,7 @@
    "level": "middle"
   },
   {
-   "slug": "s-hamilton-middle-hs",
+   "slug": "s-hamilton-middl-ia",
    "name": "South Hamilton Middle and High School",
    "nces": "192664001549",
    "state": "IA",
@@ -5685,7 +5685,7 @@
    "level": "high"
   },
   {
-   "slug": "schaller-crestland-ridge-view-ms",
+   "slug": "schaller-crestla-ia",
    "name": "Schaller-Crestland Ridge View Middle School",
    "nces": "192538002121",
    "state": "IA",
@@ -5776,7 +5776,7 @@
    "level": "high"
   },
   {
-   "slug": "sergeant-bluff-luton-ms",
+   "slug": "sergeant-bluff-l-ia",
    "name": "Sergeant Bluff-Luton Middle School",
    "nces": "192559001891",
    "state": "IA",
@@ -5789,7 +5789,7 @@
    "level": "middle"
   },
   {
-   "slug": "sergeant-bluff-luton-shs",
+   "slug": "sergeant-sergea-ia",
    "name": "Sergeant Bluff-Luton Senior High School",
    "nces": "192559001460",
    "state": "IA",
@@ -5906,7 +5906,7 @@
    "level": "high"
   },
   {
-   "slug": "sigourney-jr-sr-high-sch",
+   "slug": "sigourney-jr-sr-ia",
    "name": "Sigourney Jr-Sr High Sch",
    "nces": "192628001491",
    "state": "IA",
@@ -6127,7 +6127,7 @@
    "level": "middle"
   },
   {
-   "slug": "springville-secondary",
+   "slug": "springville-seco-ia",
    "name": "Springville Secondary School",
    "nces": "192706001587",
    "state": "IA",
@@ -6166,7 +6166,7 @@
    "level": "middle"
   },
   {
-   "slug": "st-lake-ia-cntrl-buena-vista-early-college-hs",
+   "slug": "st-lake-ia-cntrl-ia",
    "name": "St Lake/IA Cntrl/Buena Vista Early College HS",
    "nces": "192739000847",
    "state": "IA",
@@ -6283,20 +6283,7 @@
    "level": "middle"
   },
   {
-   "slug": "sumner-fredericksburg-hs",
-   "name": "Sumner-Fredericksburg High School",
-   "nces": "192760001610",
-   "state": "IA",
-   "city": "Sumner",
-   "district": "Sumner-Fredericksburg Comm School District",
-   "leaid": "1927600",
-   "zip": "50674",
-   "phone": "(563)578-3341",
-   "enrollment": 243,
-   "level": "high"
-  },
-  {
-   "slug": "sumner-fredericksburg-ms",
+   "slug": "sumner-fr-freder-ia",
    "name": "Sumner-Fredericksburg Middle School",
    "nces": "192760000742",
    "state": "IA",
@@ -6307,6 +6294,19 @@
    "phone": "(563)237-5334",
    "enrollment": 217,
    "level": "middle"
+  },
+  {
+   "slug": "sumner-frederick-ia",
+   "name": "Sumner-Fredericksburg High School",
+   "nces": "192760001610",
+   "state": "IA",
+   "city": "Sumner",
+   "district": "Sumner-Fredericksburg Comm School District",
+   "leaid": "1927600",
+   "zip": "50674",
+   "phone": "(563)578-3341",
+   "enrollment": 243,
+   "level": "high"
   },
   {
    "slug": "susan-clark-jhs",
@@ -6361,20 +6361,7 @@
    "level": "middle"
   },
   {
-   "slug": "thomas-jefferson-hs-cedar-rapids-ia",
-   "name": "Thomas Jefferson High School",
-   "nces": "190654000263",
-   "state": "IA",
-   "city": "Cedar Rapids",
-   "district": "Cedar Rapids Comm School District",
-   "leaid": "1906540",
-   "zip": "52404",
-   "phone": "(319)558-2435",
-   "enrollment": 1501,
-   "level": "high"
-  },
-  {
-   "slug": "thomas-jefferson-hs-council-bluffs-ia",
+   "slug": "thomas-je-counci-ia",
    "name": "Thomas Jefferson High School",
    "nces": "190822000435",
    "state": "IA",
@@ -6387,7 +6374,20 @@
    "level": "high"
   },
   {
-   "slug": "thomas-jefferson-ms-ia",
+   "slug": "thomas-jef-cedar-ia",
+   "name": "Thomas Jefferson High School",
+   "nces": "190654000263",
+   "state": "IA",
+   "city": "Cedar Rapids",
+   "district": "Cedar Rapids Comm School District",
+   "leaid": "1906540",
+   "zip": "52404",
+   "phone": "(319)558-2435",
+   "enrollment": 1501,
+   "level": "high"
+  },
+  {
+   "slug": "thomas-jefferson-ia",
    "name": "Thomas Jefferson Middle School",
    "nces": "190948000612",
    "state": "IA",
@@ -6504,7 +6504,7 @@
    "level": "high"
   },
   {
-   "slug": "tripoli-middle-sr-hs",
+   "slug": "tripoli-middle-s-ia",
    "name": "Tripoli Middle/Sr High School",
    "nces": "192805001638",
    "state": "IA",
@@ -6517,7 +6517,7 @@
    "level": "high"
   },
   {
-   "slug": "turkey-valley-jr-sr-hs",
+   "slug": "turkey-valley-jr-ia",
    "name": "Turkey Valley Jr-Sr High School",
    "nces": "192811001640",
    "state": "IA",
@@ -6530,7 +6530,7 @@
    "level": "high"
   },
   {
-   "slug": "twin-cedars-jr-sr-hs",
+   "slug": "twin-cedars-jr-s-ia",
    "name": "Twin Cedars Jr-Sr High School",
    "nces": "192817001642",
    "state": "IA",
@@ -6634,7 +6634,7 @@
    "level": "high"
   },
   {
-   "slug": "van-buren-co-comm-middle-hs",
+   "slug": "van-buren-co-com-ia",
    "name": "Van Buren County Community Middle & High School",
    "nces": "192898001670",
    "state": "IA",
@@ -6686,20 +6686,7 @@
    "level": "middle"
   },
   {
-   "slug": "vinton-shellsburg-hs",
-   "name": "Vinton-Shellsburg High School",
-   "nces": "192931001681",
-   "state": "IA",
-   "city": "Vinton",
-   "district": "Vinton-Shellsburg Comm School District",
-   "leaid": "1929310",
-   "zip": "52349",
-   "phone": "(319)436-4728",
-   "enrollment": 414,
-   "level": "high"
-  },
-  {
-   "slug": "vinton-shellsburg-ms",
+   "slug": "vinton-sh-vinton-ia",
    "name": "Vinton-Shellsburg Middle School",
    "nces": "192931001680",
    "state": "IA",
@@ -6710,6 +6697,19 @@
    "phone": "(319)436-4728",
    "enrollment": 331,
    "level": "middle"
+  },
+  {
+   "slug": "vinton-shellsbur-ia",
+   "name": "Vinton-Shellsburg High School",
+   "nces": "192931001681",
+   "state": "IA",
+   "city": "Vinton",
+   "district": "Vinton-Shellsburg Comm School District",
+   "leaid": "1929310",
+   "zip": "52349",
+   "phone": "(319)436-4728",
+   "enrollment": 414,
+   "level": "high"
   },
   {
    "slug": "virtual-campus",
@@ -6764,7 +6764,7 @@
    "level": "middle"
   },
   {
-   "slug": "w-burlington-arnold-jr-sr-hs",
+   "slug": "w-burlington-arn-ia",
    "name": "West Burlington Arnold Jr./Sr. High School",
    "nces": "193078001776",
    "state": "IA",
@@ -6816,7 +6816,7 @@
    "level": "middle"
   },
   {
-   "slug": "w-harrison-middle-hs",
+   "slug": "w-harrison-middl-ia",
    "name": "West Harrison Middle School/High School",
    "nces": "193096001801",
    "state": "IA",
@@ -6907,7 +6907,7 @@
    "level": "high"
   },
   {
-   "slug": "washington-hs-cherokee-ia",
+   "slug": "washingto-cherok-ia",
    "name": "Washington High School",
    "nces": "190717000333",
    "state": "IA",
@@ -6920,7 +6920,7 @@
    "level": "high"
   },
   {
-   "slug": "washington-hs-washington-ia",
+   "slug": "washingto-washin-ia",
    "name": "Washington High School",
    "nces": "193024001704",
    "state": "IA",
@@ -6998,20 +6998,7 @@
    "level": "middle"
   },
   {
-   "slug": "waverly-shell-rock-ms",
-   "name": "Waverly-Shell Rock Middle School",
-   "nces": "193054002163",
-   "state": "IA",
-   "city": "Waverly",
-   "district": "Waverly-Shell Rock Comm School District",
-   "leaid": "1930540",
-   "zip": "50677",
-   "phone": "(319)352-3632",
-   "enrollment": 681,
-   "level": "middle"
-  },
-  {
-   "slug": "waverly-shell-rock-shs",
+   "slug": "waverly-s-waverl-ia",
    "name": "Waverly-Shell Rock Senior High School",
    "nces": "193054001749",
    "state": "IA",
@@ -7022,6 +7009,19 @@
    "phone": "(319)352-2087",
    "enrollment": 737,
    "level": "high"
+  },
+  {
+   "slug": "waverly-shell-ro-ia",
+   "name": "Waverly-Shell Rock Middle School",
+   "nces": "193054002163",
+   "state": "IA",
+   "city": "Waverly",
+   "district": "Waverly-Shell Rock Comm School District",
+   "leaid": "1930540",
+   "zip": "50677",
+   "phone": "(319)352-3632",
+   "enrollment": 681,
+   "level": "middle"
   },
   {
    "slug": "wayne-comm-jr-sr-hs",
@@ -7180,7 +7180,7 @@
    "level": "middle"
   },
   {
-   "slug": "west-high-school-davenport-ia",
+   "slug": "west-hs-davenp-ia",
    "name": "West High School",
    "nces": "190858000487",
    "state": "IA",
@@ -7193,7 +7193,7 @@
    "level": "high"
   },
   {
-   "slug": "west-high-school-sioux-city-ia",
+   "slug": "west-hs-sioux-ia",
    "name": "West High School",
    "nces": "192640001533",
    "state": "IA",
@@ -7206,7 +7206,7 @@
    "level": "high"
   },
   {
-   "slug": "west-high-school-waterloo-ia",
+   "slug": "west-hs-waterl-ia",
    "name": "West High School",
    "nces": "193048001738",
    "state": "IA",
@@ -7440,7 +7440,7 @@
    "level": "middle"
   },
   {
-   "slug": "williamsburg-jr-sr-hs",
+   "slug": "williamsburg-jr-ia",
    "name": "Williamsburg Jr-Sr High School",
    "nces": "193168001845",
    "state": "IA",
@@ -7479,7 +7479,7 @@
    "level": "high"
   },
   {
-   "slug": "winfield-mt-union-jr-sr-hs",
+   "slug": "winfield-mt-unio-ia",
    "name": "Winfield-Mt Union Jr-Sr High School",
    "nces": "193183001852",
    "state": "IA",
@@ -7531,7 +7531,7 @@
    "level": "high"
   },
   {
-   "slug": "wisdomquest-education-ctr",
+   "slug": "wisdomquest-educ-ia",
    "name": "WisdomQuest Education Center",
    "nces": "191989001015",
    "state": "IA",
@@ -7596,7 +7596,7 @@
    "level": "middle"
   },
   {
-   "slug": "woodrow-wilson-ms-ia",
+   "slug": "woodrow-wilson-m-ia",
    "name": "Woodrow Wilson Middle School",
    "nces": "190822000440",
    "state": "IA",

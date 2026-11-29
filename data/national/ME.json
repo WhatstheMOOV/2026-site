@@ -4,7 +4,7 @@
  "count": 199,
  "schools": [
   {
-   "slug": "arthur-gould-sch-lcydc",
+   "slug": "arthur-gould-sch-me",
    "name": "Arthur R. Gould Sch--LCYDC",
    "nces": "230005000377",
    "state": "ME",
@@ -56,7 +56,7 @@
    "level": "middle"
   },
   {
-   "slug": "baxter-acad-tech-sci",
+   "slug": "baxter-acad-tech-me",
    "name": "Baxter Academy for Tech & Sciences",
    "nces": "231481223141",
    "state": "ME",
@@ -355,7 +355,7 @@
    "level": "high"
   },
   {
-   "slug": "central-aroostook-jr-sr-s",
+   "slug": "central-aroostoo-me",
    "name": "Central Aroostook Jr-Sr H S",
    "nces": "231161000497",
    "state": "ME",
@@ -446,7 +446,7 @@
    "level": "middle"
   },
   {
-   "slug": "deer-isle-stonington-high-sch",
+   "slug": "deer-isle-stonin-me",
    "name": "Deer Isle-Stonington High Sch",
    "nces": "230489500127",
    "state": "ME",
@@ -498,7 +498,7 @@
    "level": "high"
   },
   {
-   "slug": "easton-jr-sr-high-sch",
+   "slug": "easton-jr-sr-hig-me",
    "name": "Easton Junior-Senior High Sch",
    "nces": "230531000136",
    "state": "ME",
@@ -511,7 +511,7 @@
    "level": "high"
   },
   {
-   "slug": "ecology-learning-ctr",
+   "slug": "ecology-learning-me",
    "name": "Ecology Learning Ctr",
    "nces": "231484123186",
    "state": "ME",
@@ -693,20 +693,7 @@
    "level": "middle"
   },
   {
-   "slug": "gray-new-gloucester-hs",
-   "name": "Gray-New Gloucester High School",
-   "nces": "231071000346",
-   "state": "ME",
-   "city": "Gray",
-   "district": "Rsu 15/Msad 15",
-   "leaid": "2310710",
-   "zip": "04039",
-   "phone": "(207)657-3323",
-   "enrollment": 573,
-   "level": "high"
-  },
-  {
-   "slug": "gray-new-gloucester-ms",
+   "slug": "gray-new-gl-gray-me",
    "name": "Gray-New Gloucester Middle School",
    "nces": "231071001019",
    "state": "ME",
@@ -717,6 +704,19 @@
    "phone": "(207)657-4994",
    "enrollment": 519,
    "level": "middle"
+  },
+  {
+   "slug": "gray-new-glouces-me",
+   "name": "Gray-New Gloucester High School",
+   "nces": "231071000346",
+   "state": "ME",
+   "city": "Gray",
+   "district": "Rsu 15/Msad 15",
+   "leaid": "2310710",
+   "zip": "04039",
+   "phone": "(207)657-3323",
+   "enrollment": 573,
+   "level": "high"
   },
   {
    "slug": "greely-hs",
@@ -1135,7 +1135,7 @@
    "level": "high"
   },
   {
-   "slug": "maine-acad-natural-sci",
+   "slug": "maine-acad-natur-me",
    "name": "Maine Academy of Natural Sciences",
    "nces": "231480823134",
    "state": "ME",
@@ -1161,7 +1161,7 @@
    "level": "high"
   },
   {
-   "slug": "maine-connections-acad",
+   "slug": "maine-connection-me",
    "name": "Maine Connections Academy",
    "nces": "231481923145",
    "state": "ME",
@@ -1187,20 +1187,7 @@
    "level": "high"
   },
   {
-   "slug": "maranacook-comm-high-sch",
-   "name": "Maranacook Community High Sch",
-   "nces": "231478800234",
-   "state": "ME",
-   "city": "Readfield",
-   "district": "Rsu 38",
-   "leaid": "2314788",
-   "zip": "04355",
-   "phone": "(207)685-4923",
-   "enrollment": 385,
-   "level": "high"
-  },
-  {
-   "slug": "maranacook-comm-middle-sch",
+   "slug": "maranacoo-readfi-me",
    "name": "Maranacook Community Middle Sch",
    "nces": "231478800540",
    "state": "ME",
@@ -1211,6 +1198,19 @@
    "phone": "(207)685-3128",
    "enrollment": 290,
    "level": "middle"
+  },
+  {
+   "slug": "maranacook-comm-me",
+   "name": "Maranacook Community High Sch",
+   "nces": "231478800234",
+   "state": "ME",
+   "city": "Readfield",
+   "district": "Rsu 38",
+   "leaid": "2314788",
+   "zip": "04355",
+   "phone": "(207)685-4923",
+   "enrollment": 385,
+   "level": "high"
   },
   {
    "slug": "marshwood-hs",
@@ -1291,7 +1291,7 @@
    "level": "middle"
   },
   {
-   "slug": "me-sch-sci-mathematics",
+   "slug": "me-sch-sci-mathe-me",
    "name": "ME Sch of Science & Mathematics",
    "nces": "230004900293",
    "state": "ME",
@@ -1668,7 +1668,7 @@
    "level": "middle"
   },
   {
-   "slug": "old-orchard-beach-hs",
+   "slug": "old-orchard-beac-me",
    "name": "Old Orchard Beach High School",
    "nces": "231478400921",
    "state": "ME",
@@ -1733,7 +1733,7 @@
    "level": "high"
   },
   {
-   "slug": "oxford-hills-comprehensive-s",
+   "slug": "oxford-hills-com-me",
    "name": "Oxford Hills Comprehensive H S",
    "nces": "231077000361",
    "state": "ME",
@@ -1798,7 +1798,7 @@
    "level": "middle"
   },
   {
-   "slug": "piscataquis-comm-secondary",
+   "slug": "piscataquis-comm-me",
    "name": "Piscataquis Community Secondary School",
    "nces": "231173023187",
    "state": "ME",
@@ -1954,7 +1954,7 @@
    "level": "middle"
   },
   {
-   "slug": "sacopee-valley-high-sch",
+   "slug": "sacopee-valley-h-me",
    "name": "Sacopee Valley High Sch",
    "nces": "231419000667",
    "state": "ME",
@@ -2279,7 +2279,7 @@
    "level": "middle"
   },
   {
-   "slug": "upper-kennebec-valley-middle-shs",
+   "slug": "upper-kennebec-v-me",
    "name": "Upper Kennebec Valley Middle/Senior High School",
    "nces": "231065023166",
    "state": "ME",
@@ -2305,7 +2305,7 @@
    "level": "middle"
   },
   {
-   "slug": "van-buren-secondary-sch",
+   "slug": "van-buren-second-me",
    "name": "Van Buren District Secondary Sch",
    "nces": "231101000396",
    "state": "ME",

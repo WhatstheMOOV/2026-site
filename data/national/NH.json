@@ -17,7 +17,7 @@
    "level": "middle"
   },
   {
-   "slug": "acad-sci-design-ch-h",
+   "slug": "acad-sci-design-nh",
    "name": "Academy for Science and Design Charter (H)",
    "nces": "330004000684",
    "state": "NH",
@@ -30,7 +30,7 @@
    "level": "high"
   },
   {
-   "slug": "acad-sci-design-ch-m",
+   "slug": "acad-sci-nashua-nh",
    "name": "Academy for Science and Design Charter (M)",
    "nces": "330004000678",
    "state": "NH",
@@ -69,7 +69,7 @@
    "level": "middle"
   },
   {
-   "slug": "arts-acad-new-hampshire-chartered-public-hs",
+   "slug": "arts-acad-new-ha-nh",
    "name": "Arts Academy of New Hampshire Chartered Public High School",
    "nces": "330329600711",
    "state": "NH",
@@ -134,7 +134,7 @@
    "level": "middle"
   },
   {
-   "slug": "benjamin-franklin-acad-chartered-h",
+   "slug": "benjamin-frankli-nh",
    "name": "Benjamin Franklin Academy Chartered Public School (H)",
    "nces": "339997610042",
    "state": "NH",
@@ -147,7 +147,7 @@
    "level": "high"
   },
   {
-   "slug": "benjamin-franklin-acad-chartered-m",
+   "slug": "benjamin-loudon-nh",
    "name": "Benjamin Franklin Academy Chartered Public School (M)",
    "nces": "339997610041",
    "state": "NH",
@@ -277,7 +277,7 @@
    "level": "high"
   },
   {
-   "slug": "captain-samuel-douglass-acad",
+   "slug": "captain-samuel-d-nh",
    "name": "Captain Samuel Douglass Academy",
    "nces": "330207000670",
    "state": "NH",
@@ -316,7 +316,7 @@
    "level": "middle"
   },
   {
-   "slug": "coe-brown-northwood-acad",
+   "slug": "coe-brown-northw-nh",
    "name": "Coe-Brown Northwood Academy",
    "nces": "330733000519",
    "state": "NH",
@@ -329,7 +329,7 @@
    "level": "high"
   },
   {
-   "slug": "colebrook-acad-elem-h",
+   "slug": "colebrook-acad-e-nh",
    "name": "Colebrook Academy and Elementary School (H)",
    "nces": "330240000049",
    "state": "NH",
@@ -342,7 +342,7 @@
    "level": "high"
   },
   {
-   "slug": "compass-classical-acad-ch-h",
+   "slug": "compass-classica-nh",
    "name": "Compass Classical Academy Charter School (H)",
    "nces": "330330100739",
    "state": "NH",
@@ -355,20 +355,7 @@
    "level": "high"
   },
   {
-   "slug": "conant-middle-high-h",
-   "name": "Conant Middle High School (H)",
-   "nces": "330403000188",
-   "state": "NH",
-   "city": "Jaffrey",
-   "district": "Jaffrey-Rindge Cooperative School District",
-   "leaid": "3304030",
-   "zip": "03452",
-   "phone": "(603)532-8131",
-   "enrollment": 336,
-   "level": "high"
-  },
-  {
-   "slug": "conant-middle-high-m",
+   "slug": "conant-mi-jaffre-nh",
    "name": "Conant Middle High School (M)",
    "nces": "330403000190",
    "state": "NH",
@@ -379,6 +366,19 @@
    "phone": "(603)532-8122",
    "enrollment": 241,
    "level": "middle"
+  },
+  {
+   "slug": "conant-middle-hi-nh",
+   "name": "Conant Middle High School (H)",
+   "nces": "330403000188",
+   "state": "NH",
+   "city": "Jaffrey",
+   "district": "Jaffrey-Rindge Cooperative School District",
+   "leaid": "3304030",
+   "zip": "03452",
+   "phone": "(603)532-8131",
+   "enrollment": 336,
+   "level": "high"
   },
   {
    "slug": "concord-hs-nh",
@@ -550,7 +550,7 @@
    "level": "middle"
   },
   {
-   "slug": "fall-mountain-reg-hs",
+   "slug": "fall-mountain-re-nh",
    "name": "Fall Mountain Regional High School",
    "nces": "330299000116",
    "state": "NH",
@@ -641,7 +641,7 @@
    "level": "middle"
   },
   {
-   "slug": "gathering-waters-ch-h",
+   "slug": "gathering-waters-nh",
    "name": "Gathering Waters Charter School (H)",
    "nces": "330331800745",
    "state": "NH",
@@ -836,7 +836,7 @@
    "level": "high"
   },
   {
-   "slug": "haverhill-cooperative-ms",
+   "slug": "haverhill-cooper-nh",
    "name": "Haverhill Cooperative Middle School",
    "nces": "330366000020",
    "state": "NH",
@@ -849,7 +849,7 @@
    "level": "middle"
   },
   {
-   "slug": "henry-mclaughlin-jr-ms",
+   "slug": "henry-mclaughlin-nh",
    "name": "Henry J. McLaughlin Jr. Middle School",
    "nces": "330459000576",
    "state": "NH",
@@ -875,7 +875,7 @@
    "level": "middle"
   },
   {
-   "slug": "hillsboro-deering-hs",
+   "slug": "hillsboro-deerin-nh",
    "name": "Hillsboro-Deering High School",
    "nces": "330375000166",
    "state": "NH",
@@ -888,7 +888,7 @@
    "level": "high"
   },
   {
-   "slug": "hillsboro-deering-ms",
+   "slug": "hillsboro-hillsb-nh",
    "name": "Hillsboro-Deering Middle School",
    "nces": "330375000481",
    "state": "NH",
@@ -1070,7 +1070,7 @@
    "level": "middle"
   },
   {
-   "slug": "james-mastricola-upper-es",
+   "slug": "james-mastricola-nh",
    "name": "James Mastricola Upper Elementary School",
    "nces": "330474000277",
    "state": "NH",
@@ -1187,20 +1187,7 @@
    "level": "middle"
   },
   {
-   "slug": "kreiva-acad-public-ch-h",
-   "name": "Kreiva Academy Public Charter School (H)",
-   "nces": "330330800727",
-   "state": "NH",
-   "city": "Manchester",
-   "district": "Kreiva Academy Public Charter School",
-   "leaid": "3303308",
-   "zip": "03104",
-   "phone": "(603)232-7974",
-   "enrollment": 76,
-   "level": "high"
-  },
-  {
-   "slug": "kreiva-acad-public-ch-m",
+   "slug": "kreiva-ac-manche-nh",
    "name": "Kreiva Academy Public Charter School (M)",
    "nces": "330330800726",
    "state": "NH",
@@ -1211,6 +1198,19 @@
    "phone": "(603)232-7974",
    "enrollment": 42,
    "level": "middle"
+  },
+  {
+   "slug": "kreiva-acad-publ-nh",
+   "name": "Kreiva Academy Public Charter School (H)",
+   "nces": "330330800727",
+   "state": "NH",
+   "city": "Manchester",
+   "district": "Kreiva Academy Public Charter School",
+   "leaid": "3303308",
+   "zip": "03104",
+   "phone": "(603)232-7974",
+   "enrollment": 76,
+   "level": "high"
   },
   {
    "slug": "laconia-hs",
@@ -1382,7 +1382,7 @@
    "level": "high"
   },
   {
-   "slug": "making-comm-connections-ch-monadnock",
+   "slug": "making-comm-conn-nh",
    "name": "Making Community Connections Charter School - Monadnock",
    "nces": "330328900720",
    "state": "NH",
@@ -1395,7 +1395,7 @@
    "level": "high"
   },
   {
-   "slug": "manchester-central-hs",
+   "slug": "manchester-centr-nh",
    "name": "Manchester Central High School",
    "nces": "330459000244",
    "state": "NH",
@@ -1421,7 +1421,7 @@
    "level": "high"
   },
   {
-   "slug": "manchester-technology-hs",
+   "slug": "manchester-techn-nh",
    "name": "Manchester School of Technology (High School)",
    "nces": "330459000708",
    "state": "NH",
@@ -1473,7 +1473,7 @@
    "level": "high"
   },
   {
-   "slug": "mascoma-valley-reg-hs",
+   "slug": "mascoma-valley-r-nh",
    "name": "Mascoma Valley Regional High School",
    "nces": "330468000275",
    "state": "NH",
@@ -1551,7 +1551,7 @@
    "level": "middle"
   },
   {
-   "slug": "middle-at-parkside-nh",
+   "slug": "middle-at-parksi-nh",
    "name": "Middle School at Parkside",
    "nces": "330459000255",
    "state": "NH",
@@ -1629,7 +1629,7 @@
    "level": "high"
   },
   {
-   "slug": "moultonborough-middle-level",
+   "slug": "moultonborough-m-nh",
    "name": "Moultonborough Middle Level",
    "nces": "330496000092",
    "state": "NH",
@@ -1733,19 +1733,6 @@
    "level": "high"
   },
   {
-   "slug": "newmarket-jr-sr-high-elem",
-   "name": "Newmarket Jr.-Sr. High (Elem)",
-   "nces": "330528000542",
-   "state": "NH",
-   "city": "Newmarket",
-   "district": "Newmarket School District",
-   "leaid": "3305280",
-   "zip": "03857",
-   "phone": "(603)659-3271",
-   "enrollment": 225,
-   "level": "middle"
-  },
-  {
    "slug": "newmarket-jr-sr-hs",
    "name": "Newmarket Jr.-Sr. High School",
    "nces": "330528000518",
@@ -1759,7 +1746,20 @@
    "level": "high"
   },
   {
-   "slug": "newport-middle-high-hs",
+   "slug": "newmarket-jr-sr-nh",
+   "name": "Newmarket Jr.-Sr. High (Elem)",
+   "nces": "330528000542",
+   "state": "NH",
+   "city": "Newmarket",
+   "district": "Newmarket School District",
+   "leaid": "3305280",
+   "zip": "03857",
+   "phone": "(603)659-3271",
+   "enrollment": 225,
+   "level": "middle"
+  },
+  {
+   "slug": "newport-middle-h-nh",
    "name": "Newport Middle High School (High)",
    "nces": "330531000342",
    "state": "NH",
@@ -2045,7 +2045,7 @@
    "level": "high"
   },
   {
-   "slug": "prospect-mountain-hs",
+   "slug": "prospect-mountai-nh",
    "name": "Prospect Mountain High School",
    "nces": "330004900619",
    "state": "NH",
@@ -2071,7 +2071,7 @@
    "level": "high"
   },
   {
-   "slug": "river-view-chartered",
+   "slug": "river-view-chart-nh",
    "name": "River View Chartered Public School",
    "nces": "339997510040",
    "state": "NH",
@@ -2266,7 +2266,7 @@
    "level": "middle"
   },
   {
-   "slug": "spark-acad-advanced-technologies-ch",
+   "slug": "spark-acad-advan-nh",
    "name": "Spark Academy of Advanced Technologies Charter School",
    "nces": "330331500736",
    "state": "NH",
@@ -2331,7 +2331,7 @@
    "level": "high"
   },
   {
-   "slug": "synergy-acad-chartered",
+   "slug": "synergy-acad-cha-nh",
    "name": "Synergy Academy Chartered Public School",
    "nces": "339997810048",
    "state": "NH",
@@ -2396,7 +2396,7 @@
    "level": "middle"
   },
   {
-   "slug": "virtual-learning-acad-h",
+   "slug": "virtual-learning-nh",
    "name": "Virtual Learning Academy (H)",
    "nces": "330327100679",
    "state": "NH",
@@ -2448,7 +2448,7 @@
    "level": "middle"
   },
   {
-   "slug": "white-mountains-reg-hs",
+   "slug": "white-mountains-nh",
    "name": "White Mountains Regional High School",
    "nces": "330705000454",
    "state": "NH",
@@ -2474,7 +2474,7 @@
    "level": "middle"
   },
   {
-   "slug": "wilton-lyndeboro-shs",
+   "slug": "wilton-lyndeboro-nh",
    "name": "Wilton-Lyndeboro Senior High School",
    "nces": "330711500457",
    "state": "NH",

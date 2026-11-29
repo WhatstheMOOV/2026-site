@@ -17,7 +17,7 @@
    "level": "middle"
   },
   {
-   "slug": "7th-8th-grade-academic-ctr",
+   "slug": "7th-8th-grade-ac-ok",
    "name": "7th and 8th Grade Academic Ctr",
    "nces": "402487002915",
    "state": "OK",
@@ -888,7 +888,7 @@
    "level": "high"
   },
   {
-   "slug": "booker-washington-hs-ok",
+   "slug": "booker-washingto-ok",
    "name": "Booker T. Washington Hs",
    "nces": "403024001583",
    "state": "OK",
@@ -1109,7 +1109,7 @@
    "level": "high"
   },
   {
-   "slug": "burns-flat-dill-city-hs",
+   "slug": "burns-flat-dill-ok",
    "name": "Burns Flat-Dill City Hs",
    "nces": "400001401582",
    "state": "OK",
@@ -1538,6 +1538,19 @@
    "level": "middle"
   },
   {
+   "slug": "central-h-sallis-ok",
+   "name": "Central Hs",
+   "nces": "400714000280",
+   "state": "OK",
+   "city": "Sallisaw",
+   "district": "Central",
+   "leaid": "4007140",
+   "zip": "74955",
+   "phone": "(918)775-5525",
+   "enrollment": 166,
+   "level": "high"
+  },
+  {
    "slug": "central-high-hs",
    "name": "Central High Hs",
    "nces": "400717000282",
@@ -1562,19 +1575,6 @@
    "phone": "(580)658-6858",
    "enrollment": 103,
    "level": "middle"
-  },
-  {
-   "slug": "central-hs-sallisaw-ok",
-   "name": "Central Hs",
-   "nces": "400714000280",
-   "state": "OK",
-   "city": "Sallisaw",
-   "district": "Central",
-   "leaid": "4007140",
-   "zip": "74955",
-   "phone": "(918)775-5525",
-   "enrollment": 166,
-   "level": "high"
   },
   {
    "slug": "central-hs-tulsa-ok",
@@ -1616,7 +1616,7 @@
    "level": "middle"
   },
   {
-   "slug": "central-ms-bartlesville-ok",
+   "slug": "central-m-bartle-ok",
    "name": "Central Ms",
    "nces": "400363029824",
    "state": "OK",
@@ -1629,7 +1629,7 @@
    "level": "middle"
   },
   {
-   "slug": "central-ms-edmond-ok",
+   "slug": "central-m-edmond-ok",
    "name": "Central Ms",
    "nces": "401059001326",
    "state": "OK",
@@ -1642,7 +1642,7 @@
    "level": "middle"
   },
   {
-   "slug": "central-ms-lawton-ok",
+   "slug": "central-m-lawton-ok",
    "name": "Central Ms",
    "nces": "401725002393",
    "state": "OK",
@@ -1993,7 +1993,7 @@
    "level": "high"
   },
   {
-   "slug": "classen-hs-advanced-studies",
+   "slug": "classen-hs-advan-ok",
    "name": "Classen Hs of Advanced Studies",
    "nces": "402277001885",
    "state": "OK",
@@ -2006,7 +2006,7 @@
    "level": "high"
   },
   {
-   "slug": "classen-ms-advanced-studies",
+   "slug": "classen-ms-advan-ok",
    "name": "Classen Ms of Advanced Studies",
    "nces": "402277001877",
    "state": "OK",
@@ -2292,7 +2292,7 @@
    "level": "middle"
   },
   {
-   "slug": "covington-douglas-hs",
+   "slug": "covington-dougla-ok",
    "name": "Covington-Douglas Hs",
    "nces": "400879000371",
    "state": "OK",
@@ -2500,7 +2500,7 @@
    "level": "high"
   },
   {
-   "slug": "daniel-webster-ms-ok",
+   "slug": "daniel-webster-m-ok",
    "name": "Daniel Webster Ms",
    "nces": "403024001601",
    "state": "OK",
@@ -2578,7 +2578,7 @@
    "level": "middle"
   },
   {
-   "slug": "deer-creek-lamont-hs",
+   "slug": "deer-creek-lamon-ok",
    "name": "Deer Creek-Lamont Hs",
    "nces": "401702000789",
    "state": "OK",
@@ -2812,7 +2812,7 @@
    "level": "high"
   },
   {
-   "slug": "dove-sci-acad-hs-tulsa",
+   "slug": "dove-sci-acad-hs-ok",
    "name": "Dove Science Academy Hs Tulsa",
    "nces": "400075302851",
    "state": "OK",
@@ -2838,7 +2838,7 @@
    "level": "middle"
   },
   {
-   "slug": "dove-sci-acad-ms-okc",
+   "slug": "dove-sci-acad-ms-ok",
    "name": "Dove Science Academy Ms-South Okc",
    "nces": "400079902936",
    "state": "OK",
@@ -2916,7 +2916,7 @@
    "level": "high"
   },
   {
-   "slug": "dunbar-intermediate-es",
+   "slug": "dunbar-intermedi-ok",
    "name": "Dunbar Intermediate Es",
    "nces": "402280001211",
    "state": "OK",
@@ -2968,7 +2968,7 @@
    "level": "high"
   },
   {
-   "slug": "durant-intermediate-es",
+   "slug": "durant-intermedi-ok",
    "name": "Durant Intermediate Es",
    "nces": "401035002112",
    "state": "OK",
@@ -3228,7 +3228,7 @@
    "level": "middle"
   },
   {
-   "slug": "elmore-city-pernell-hs",
+   "slug": "elmore-city-pern-ok",
    "name": "Elmore City-Pernell Hs",
    "nces": "401086029670",
    "state": "OK",
@@ -3241,20 +3241,7 @@
    "level": "high"
   },
   {
-   "slug": "emerson-alternative-ed-hs",
-   "name": "Emerson Alternative Ed. (Hs)",
-   "nces": "402277001928",
-   "state": "OK",
-   "city": "Oklahoma City",
-   "district": "Oklahoma City",
-   "leaid": "4022770",
-   "zip": "73102",
-   "phone": "(405)587-7900",
-   "enrollment": 530,
-   "level": "high"
-  },
-  {
-   "slug": "emerson-alternative-ed-ms",
+   "slug": "emerson-a-oklaho-ok",
    "name": "Emerson Alternative Ed. (Ms)",
    "nces": "402277002326",
    "state": "OK",
@@ -3265,6 +3252,19 @@
    "phone": "(405)587-7900",
    "enrollment": 84,
    "level": "middle"
+  },
+  {
+   "slug": "emerson-alternat-ok",
+   "name": "Emerson Alternative Ed. (Hs)",
+   "nces": "402277001928",
+   "state": "OK",
+   "city": "Oklahoma City",
+   "district": "Oklahoma City",
+   "leaid": "4022770",
+   "zip": "73102",
+   "phone": "(405)587-7900",
+   "enrollment": 530,
+   "level": "high"
   },
   {
    "slug": "emerson-ms-ok",
@@ -4060,7 +4060,7 @@
    "level": "high"
   },
   {
-   "slug": "harding-ch-prep-ms-at-independence",
+   "slug": "harding-ch-prep-ok",
    "name": "HARDING CHARTER PREPARATORY MS at INDEPENDENCE",
    "nces": "400080902940",
    "state": "OK",
@@ -4073,20 +4073,7 @@
    "level": "middle"
   },
   {
-   "slug": "harding-fine-arts-hs",
-   "name": "Harding Fine Arts Hs",
-   "nces": "400077302385",
-   "state": "OK",
-   "city": "Oklahoma City",
-   "district": "Harding Fine Arts Charter Academy",
-   "leaid": "4000773",
-   "zip": "73118",
-   "phone": "(405)702-4322",
-   "enrollment": 400,
-   "level": "high"
-  },
-  {
-   "slug": "harding-fine-arts-ms",
+   "slug": "harding-f-oklaho-ok",
    "name": "Harding Fine Arts Ms",
    "nces": "400077329886",
    "state": "OK",
@@ -4097,6 +4084,19 @@
    "phone": "(405)702-4322",
    "enrollment": 92,
    "level": "middle"
+  },
+  {
+   "slug": "harding-fine-art-ok",
+   "name": "Harding Fine Arts Hs",
+   "nces": "400077302385",
+   "state": "OK",
+   "city": "Oklahoma City",
+   "district": "Harding Fine Arts Charter Academy",
+   "leaid": "4000773",
+   "zip": "73118",
+   "phone": "(405)702-4322",
+   "enrollment": 400,
+   "level": "high"
   },
   {
    "slug": "harrah-hs",
@@ -4320,7 +4320,7 @@
    "level": "middle"
   },
   {
-   "slug": "heritage-intermediate-grd-ctr",
+   "slug": "heritage-interme-ok",
    "name": "Heritage Intermediate Grd Ctr",
    "nces": "400885002697",
    "state": "OK",
@@ -4632,7 +4632,7 @@
    "level": "middle"
   },
   {
-   "slug": "independence-intermediate-schl",
+   "slug": "independence-int-ok",
    "name": "Independence Intermediate Schl",
    "nces": "403348001851",
    "state": "OK",
@@ -4827,7 +4827,7 @@
    "level": "high"
   },
   {
-   "slug": "jenks-intermediate-es-jenks-ok",
+   "slug": "jenks-inte-jenks-ok",
    "name": "Jenks West Intermediate Es",
    "nces": "401572002251",
    "state": "OK",
@@ -4840,7 +4840,7 @@
    "level": "middle"
   },
   {
-   "slug": "jenks-intermediate-es-tulsa-ok",
+   "slug": "jenks-inte-tulsa-ok",
    "name": "Jenks East Intermediate Es",
    "nces": "401572002314",
    "state": "OK",
@@ -5061,7 +5061,7 @@
    "level": "middle"
   },
   {
-   "slug": "kingfisher-upper-elem",
+   "slug": "kingfisher-upper-ok",
    "name": "Kingfisher Upper Elementary",
    "nces": "401656029858",
    "state": "OK",
@@ -5126,7 +5126,7 @@
    "level": "high"
   },
   {
-   "slug": "kipp-tulsa-hs-university-prep",
+   "slug": "kipp-tulsa-hs-un-ok",
    "name": "Kipp Tulsa Hs University Prep",
    "nces": "400078002874",
    "state": "OK",
@@ -5139,7 +5139,7 @@
    "level": "high"
   },
   {
-   "slug": "kipp-tulsa-ms-college-prep",
+   "slug": "kipp-tulsa-ms-co-ok",
    "name": "Kipp Tulsa Ms College Prep",
    "nces": "400078002744",
    "state": "OK",
@@ -5178,7 +5178,7 @@
    "level": "middle"
   },
   {
-   "slug": "kremlin-hillsdale-hs",
+   "slug": "kremlin-hillsdal-ok",
    "name": "Kremlin-Hillsdale Hs",
    "nces": "401674000785",
    "state": "OK",
@@ -5295,7 +5295,7 @@
    "level": "high"
   },
   {
-   "slug": "leslie-roblyer-learning-ctr",
+   "slug": "leslie-roblyer-l-ok",
    "name": "Leslie F Roblyer Learning Ctr",
    "nces": "401065002103",
    "state": "OK",
@@ -5503,20 +5503,7 @@
    "level": "high"
   },
   {
-   "slug": "longfellow-ms-enid-ok",
-   "name": "Longfellow Ms",
-   "nces": "401092002686",
-   "state": "OK",
-   "city": "Enid",
-   "district": "Enid",
-   "leaid": "4010920",
-   "zip": "73701",
-   "phone": "(580)366-8200",
-   "enrollment": 519,
-   "level": "middle"
-  },
-  {
-   "slug": "longfellow-ms-norman-ok",
+   "slug": "longfello-norman-ok",
    "name": "Longfellow Ms",
    "nces": "402172001078",
    "state": "OK",
@@ -5526,6 +5513,19 @@
    "zip": "73071",
    "phone": "(405)366-5948",
    "enrollment": 708,
+   "level": "middle"
+  },
+  {
+   "slug": "longfellow-enid-ok",
+   "name": "Longfellow Ms",
+   "nces": "401092002686",
+   "state": "OK",
+   "city": "Enid",
+   "district": "Enid",
+   "leaid": "4010920",
+   "zip": "73701",
+   "phone": "(580)366-8200",
+   "enrollment": 519,
    "level": "middle"
   },
   {
@@ -5919,7 +5919,7 @@
    "level": "middle"
   },
   {
-   "slug": "meadow-brook-intermediate-es",
+   "slug": "meadow-brook-int-ok",
    "name": "Meadow Brook Intermediate Es",
    "nces": "402100002880",
    "state": "OK",
@@ -5971,7 +5971,7 @@
    "level": "middle"
   },
   {
-   "slug": "memorial-hs-edmond-ok",
+   "slug": "mem-hs-edmond-ok",
    "name": "Memorial Hs",
    "nces": "401059000474",
    "state": "OK",
@@ -5984,7 +5984,7 @@
    "level": "high"
   },
   {
-   "slug": "memorial-hs-tulsa-ok",
+   "slug": "mem-hs-tulsa-ok",
    "name": "Memorial Hs",
    "nces": "403024001650",
    "state": "OK",
@@ -6114,7 +6114,7 @@
    "level": "high"
   },
   {
-   "slug": "millwood-arts-acad-ms",
+   "slug": "millwood-arts-ac-ok",
    "name": "Millwood Arts Academy Ms",
    "nces": "402008002888",
    "state": "OK",
@@ -6166,7 +6166,7 @@
    "level": "middle"
   },
   {
-   "slug": "mission-intermediate-grd-ctr",
+   "slug": "mission-intermed-ok",
    "name": "Mission Intermediate Grd Ctr",
    "nces": "400885029814",
    "state": "OK",
@@ -6179,7 +6179,7 @@
    "level": "middle"
   },
   {
-   "slug": "monroe-demonstration-ms",
+   "slug": "monroe-demonstra-ok",
    "name": "Monroe Demonstration Ms",
    "nces": "403024002739",
    "state": "OK",
@@ -6309,7 +6309,7 @@
    "level": "high"
   },
   {
-   "slug": "mountain-view-gotebo-hs",
+   "slug": "mountain-view-go-ok",
    "name": "Mountain View-Gotebo Hs",
    "nces": "402988629691",
    "state": "OK",
@@ -6465,7 +6465,7 @@
    "level": "high"
   },
   {
-   "slug": "n-rock-creek-intermediate",
+   "slug": "n-rock-creek-int-ok",
    "name": "North Rock Creek Intermediate",
    "nces": "400080202908",
    "state": "OK",
@@ -6920,20 +6920,7 @@
    "level": "middle"
   },
   {
-   "slug": "okla-virtual-ch-acad-hs",
-   "name": "Okla Virtual Charter Acad Hs",
-   "nces": "400077802788",
-   "state": "OK",
-   "city": "Midwest City",
-   "district": "Oklahoma Virtual Charter Academy",
-   "leaid": "4000778",
-   "zip": "73130",
-   "phone": "(405)259-9478",
-   "enrollment": 1229,
-   "level": "high"
-  },
-  {
-   "slug": "okla-virtual-ch-acad-ms",
+   "slug": "okla-virt-midwes-ok",
    "name": "Okla Virtual Charter Acad Ms",
    "nces": "400077802784",
    "state": "OK",
@@ -6946,20 +6933,20 @@
    "level": "middle"
   },
   {
-   "slug": "okla-youth-acad-hs-tecumseh",
-   "name": "Okla Youth Academy Hs-Tecumseh",
-   "nces": "400078902813",
+   "slug": "okla-virtual-ch-ok",
+   "name": "Okla Virtual Charter Acad Hs",
+   "nces": "400077802788",
    "state": "OK",
-   "city": "Tecumseh",
-   "district": "Oklahoma Youth Academy (Charter)",
-   "leaid": "4000789",
-   "zip": "74873",
-   "phone": "(405)598-4143",
-   "enrollment": 49,
+   "city": "Midwest City",
+   "district": "Oklahoma Virtual Charter Academy",
+   "leaid": "4000778",
+   "zip": "73130",
+   "phone": "(405)259-9478",
+   "enrollment": 1229,
    "level": "high"
   },
   {
-   "slug": "okla-youth-acad-ms-tecumseh",
+   "slug": "okla-yout-tecums-ok",
    "name": "Okla Youth Academy Ms-Tecumseh",
    "nces": "400078902815",
    "state": "OK",
@@ -6972,20 +6959,20 @@
    "level": "middle"
   },
   {
-   "slug": "oklahoma-connections-acad-hs",
-   "name": "Oklahoma Connections Acad Hs",
-   "nces": "400078602804",
+   "slug": "okla-youth-acad-ok",
+   "name": "Okla Youth Academy Hs-Tecumseh",
+   "nces": "400078902813",
    "state": "OK",
-   "city": "Bartlesville",
-   "district": "Oklahoma Connections Academy (Charter)",
-   "leaid": "4000786",
-   "zip": "74006",
-   "phone": "(918)200-9359",
-   "enrollment": 560,
+   "city": "Tecumseh",
+   "district": "Oklahoma Youth Academy (Charter)",
+   "leaid": "4000789",
+   "zip": "74873",
+   "phone": "(405)598-4143",
+   "enrollment": 49,
    "level": "high"
   },
   {
-   "slug": "oklahoma-connections-acad-ms",
+   "slug": "oklahoma-bartle-ok",
    "name": "Oklahoma Connections Acad Ms",
    "nces": "400078602800",
    "state": "OK",
@@ -6996,6 +6983,19 @@
    "phone": "(918)200-9359",
    "enrollment": 360,
    "level": "middle"
+  },
+  {
+   "slug": "oklahoma-connect-ok",
+   "name": "Oklahoma Connections Acad Hs",
+   "nces": "400078602804",
+   "state": "OK",
+   "city": "Bartlesville",
+   "district": "Oklahoma Connections Academy (Charter)",
+   "leaid": "4000786",
+   "zip": "74006",
+   "phone": "(918)200-9359",
+   "enrollment": 560,
+   "level": "high"
   },
   {
    "slug": "oklahoma-deaf",
@@ -7011,20 +7011,7 @@
    "level": "high"
   },
   {
-   "slug": "oklahoma-schl-blind-hs",
-   "name": "Oklahoma Schl for the Blind Hs",
-   "nces": "400007602350",
-   "state": "OK",
-   "city": "Muskogee",
-   "district": "Oklahoma School for the Blind",
-   "leaid": "4000076",
-   "zip": "74403",
-   "phone": "(918)781-8200",
-   "enrollment": 48,
-   "level": "high"
-  },
-  {
-   "slug": "oklahoma-schl-blind-ms",
+   "slug": "oklahoma-muskog-ok",
    "name": "Oklahoma Schl for the Blind Ms",
    "nces": "400007602916",
    "state": "OK",
@@ -7035,6 +7022,19 @@
    "phone": "(918)781-8200",
    "enrollment": 17,
    "level": "middle"
+  },
+  {
+   "slug": "oklahoma-schl-bl-ok",
+   "name": "Oklahoma Schl for the Blind Hs",
+   "nces": "400007602350",
+   "state": "OK",
+   "city": "Muskogee",
+   "district": "Oklahoma School for the Blind",
+   "leaid": "4000076",
+   "zip": "74403",
+   "phone": "(918)781-8200",
+   "enrollment": 48,
+   "level": "high"
   },
   {
    "slug": "oklahoma-union-hs",
@@ -7167,7 +7167,7 @@
    "level": "middle"
   },
   {
-   "slug": "owasso-6th-grade-ctr",
+   "slug": "owasso-6th-grade-ok",
    "name": "Owasso 6th Grade Ctr",
    "nces": "402328002253",
    "state": "OK",
@@ -7180,7 +7180,7 @@
    "level": "middle"
   },
   {
-   "slug": "owasso-7th-grade-ctr",
+   "slug": "owasso-7th-grade-ok",
    "name": "Owasso 7th Grade Ctr",
    "nces": "402328001236",
    "state": "OK",
@@ -7193,7 +7193,7 @@
    "level": "middle"
   },
   {
-   "slug": "owasso-8th-grade-ctr",
+   "slug": "owasso-8th-grade-ok",
    "name": "Owasso 8th Grade Ctr",
    "nces": "402328029813",
    "state": "OK",
@@ -7284,7 +7284,7 @@
    "level": "high"
   },
   {
-   "slug": "parker-intermediate-ctr",
+   "slug": "parker-intermedi-ok",
    "name": "Parker Intermediate Ctr",
    "nces": "401944002388",
    "state": "OK",
@@ -7453,7 +7453,7 @@
    "level": "high"
   },
   {
-   "slug": "piedmont-intermediate-es",
+   "slug": "piedmont-interme-ok",
    "name": "Piedmont Intermediate Es",
    "nces": "402397002759",
    "state": "OK",
@@ -7479,20 +7479,7 @@
    "level": "middle"
   },
   {
-   "slug": "pioneer-pleasant-vale-hs",
-   "name": "Pioneer-Pleasant Vale Hs",
-   "nces": "402451001284",
-   "state": "OK",
-   "city": "Waukomis",
-   "district": "Pioneer-Pleasant Vale",
-   "leaid": "4024510",
-   "zip": "73773",
-   "phone": "(580)758-3282",
-   "enrollment": 118,
-   "level": "high"
-  },
-  {
-   "slug": "pioneer-pleasant-vale-jhs",
+   "slug": "pioneer-p-waukom-ok",
    "name": "Pioneer-Pleasant Vale Jhs",
    "nces": "402451029667",
    "state": "OK",
@@ -7503,6 +7490,19 @@
    "phone": "(580)758-3282",
    "enrollment": 76,
    "level": "middle"
+  },
+  {
+   "slug": "pioneer-pleasant-ok",
+   "name": "Pioneer-Pleasant Vale Hs",
+   "nces": "402451001284",
+   "state": "OK",
+   "city": "Waukomis",
+   "district": "Pioneer-Pleasant Vale",
+   "leaid": "4024510",
+   "zip": "73773",
+   "phone": "(580)758-3282",
+   "enrollment": 118,
+   "level": "high"
   },
   {
    "slug": "pittsburg-hs-ok",
@@ -7609,7 +7609,7 @@
    "level": "middle"
   },
   {
-   "slug": "pond-creek-hunter-hs",
+   "slug": "pond-creek-hunte-ok",
    "name": "Pond Creek-Hunter Hs",
    "nces": "402472001303",
    "state": "OK",
@@ -7700,7 +7700,7 @@
    "level": "high"
   },
   {
-   "slug": "proud-to-partner-leadership-hs",
+   "slug": "proud-to-partner-ok",
    "name": "Proud to Partner Leadership Hs",
    "nces": "403360829880",
    "state": "OK",
@@ -7817,20 +7817,7 @@
    "level": "high"
   },
   {
-   "slug": "putnam-heights-acad-hs",
-   "name": "Putnam Heights Academy Hs",
-   "nces": "402277002889",
-   "state": "OK",
-   "city": "Oklahoma City",
-   "district": "Oklahoma City",
-   "leaid": "4022770",
-   "zip": "73118",
-   "phone": "(405)587-2700",
-   "enrollment": 95,
-   "level": "high"
-  },
-  {
-   "slug": "putnam-heights-acad-ms",
+   "slug": "putnam-he-oklaho-ok",
    "name": "Putnam Heights Academy Ms",
    "nces": "402277002910",
    "state": "OK",
@@ -7841,6 +7828,19 @@
    "phone": "(405)587-2700",
    "enrollment": 31,
    "level": "middle"
+  },
+  {
+   "slug": "putnam-heights-a-ok",
+   "name": "Putnam Heights Academy Hs",
+   "nces": "402277002889",
+   "state": "OK",
+   "city": "Oklahoma City",
+   "district": "Oklahoma City",
+   "leaid": "4022770",
+   "zip": "73118",
+   "phone": "(405)587-2700",
+   "enrollment": 95,
+   "level": "high"
   },
   {
    "slug": "quapaw-hs",
@@ -8233,7 +8233,7 @@
    "level": "high"
   },
   {
-   "slug": "santa-fe-pathways-mid-college",
+   "slug": "santa-fe-pathway-ok",
    "name": "Santa Fe South Pathways Mid-College",
    "nces": "400079602831",
    "state": "OK",
@@ -8441,20 +8441,7 @@
    "level": "high"
   },
   {
-   "slug": "sequoyah-hs-ok",
-   "name": "Sequoyah Hs",
-   "nces": "402739001446",
-   "state": "OK",
-   "city": "Claremore",
-   "district": "Sequoyah",
-   "leaid": "4027390",
-   "zip": "74017",
-   "phone": "(918)341-0642",
-   "enrollment": 366,
-   "level": "high"
-  },
-  {
-   "slug": "sequoyah-ms-broken-arrow-ok",
+   "slug": "sequoyah-broken-ok",
    "name": "Sequoyah Ms",
    "nces": "400549000205",
    "state": "OK",
@@ -8467,7 +8454,7 @@
    "level": "middle"
   },
   {
-   "slug": "sequoyah-ms-claremore-ok",
+   "slug": "sequoyah-clarem-ok",
    "name": "Sequoyah Ms",
    "nces": "402739002706",
    "state": "OK",
@@ -8480,7 +8467,7 @@
    "level": "middle"
   },
   {
-   "slug": "sequoyah-ms-edmond-ok",
+   "slug": "sequoyah-edmond-ok",
    "name": "Sequoyah Ms",
    "nces": "401059000481",
    "state": "OK",
@@ -8491,6 +8478,19 @@
    "phone": "(405)340-2900",
    "enrollment": 1053,
    "level": "middle"
+  },
+  {
+   "slug": "sequoyah-hs-ok",
+   "name": "Sequoyah Hs",
+   "nces": "402739001446",
+   "state": "OK",
+   "city": "Claremore",
+   "district": "Sequoyah",
+   "leaid": "4027390",
+   "zip": "74017",
+   "phone": "(918)341-0642",
+   "enrollment": 366,
+   "level": "high"
   },
   {
    "slug": "sharon-mutual-hs",
@@ -9208,7 +9208,7 @@
    "level": "middle"
   },
   {
-   "slug": "thomas-edison-prep-hs",
+   "slug": "thomas-edison-pr-ok",
    "name": "Thomas Edison Preparatory Hs",
    "nces": "403024001608",
    "state": "OK",
@@ -9221,20 +9221,7 @@
    "level": "high"
   },
   {
-   "slug": "thomas-fay-custer-unified-hs",
-   "name": "Thomas-Fay-Custer Unified Hs",
-   "nces": "400001501659",
-   "state": "OK",
-   "city": "Thomas",
-   "district": "Thomas-Fay-Custer Unified Dist",
-   "leaid": "4000015",
-   "zip": "73669",
-   "phone": "(580)661-3522",
-   "enrollment": 105,
-   "level": "high"
-  },
-  {
-   "slug": "thomas-fay-custer-unified-jhs",
+   "slug": "thomas-fa-thomas-ok",
    "name": "Thomas-Fay-Custer Unified Jhs",
    "nces": "400001501641",
    "state": "OK",
@@ -9245,6 +9232,19 @@
    "phone": "(580)661-3522",
    "enrollment": 94,
    "level": "middle"
+  },
+  {
+   "slug": "thomas-fay-custe-ok",
+   "name": "Thomas-Fay-Custer Unified Hs",
+   "nces": "400001501659",
+   "state": "OK",
+   "city": "Thomas",
+   "district": "Thomas-Fay-Custer Unified Dist",
+   "leaid": "4000015",
+   "zip": "73669",
+   "phone": "(580)661-3522",
+   "enrollment": 105,
+   "level": "high"
   },
   {
    "slug": "thomas-ies",
@@ -9260,7 +9260,7 @@
    "level": "middle"
   },
   {
-   "slug": "thoreau-demonstration-acad",
+   "slug": "thoreau-demonstr-ok",
    "name": "Thoreau Demonstration Academy",
    "nces": "403024002281",
    "state": "OK",
@@ -9390,7 +9390,7 @@
    "level": "middle"
   },
   {
-   "slug": "tulsa-honor-flores-ms",
+   "slug": "tulsa-honor-flor-ok",
    "name": "Tulsa Honor Flores Ms",
    "nces": "400079229862",
    "state": "OK",
@@ -9442,7 +9442,7 @@
    "level": "middle"
   },
   {
-   "slug": "tulsa-schl-arts-sci-hs",
+   "slug": "tulsa-schl-arts-ok",
    "name": "Tulsa Schl of Arts and Science Hs",
    "nces": "400077402862",
    "state": "OK",
@@ -9455,7 +9455,7 @@
    "level": "high"
   },
   {
-   "slug": "tulsa-schl-arts-sci-ms",
+   "slug": "tulsa-schl-tulsa-ok",
    "name": "Tulsa Schl of Arts and Science Ms",
    "nces": "400077402860",
    "state": "OK",
@@ -9572,7 +9572,7 @@
    "level": "high"
   },
   {
-   "slug": "union-6th-7th-grade-ctr",
+   "slug": "union-6th-7th-gr-ok",
    "name": "Union 6th-7th Grade Ctr",
    "nces": "403060001461",
    "state": "OK",
@@ -10274,7 +10274,7 @@
    "level": "high"
   },
   {
-   "slug": "western-heights-ms-ok",
+   "slug": "western-heights-ok",
    "name": "Western Heights Ms",
    "nces": "403237002244",
    "state": "OK",
@@ -10443,20 +10443,7 @@
    "level": "middle"
   },
   {
-   "slug": "will-rogers-college-hs",
-   "name": "Will Rogers College Hs",
-   "nces": "403024001679",
-   "state": "OK",
-   "city": "Tulsa",
-   "district": "Tulsa",
-   "leaid": "4030240",
-   "zip": "74112",
-   "phone": "(918)833-9000",
-   "enrollment": 992,
-   "level": "high"
-  },
-  {
-   "slug": "will-rogers-college-ms",
+   "slug": "will-roger-tulsa-ok",
    "name": "Will Rogers College Ms",
    "nces": "403024002922",
    "state": "OK",
@@ -10467,6 +10454,19 @@
    "phone": "(918)833-9000",
    "enrollment": 646,
    "level": "middle"
+  },
+  {
+   "slug": "will-rogers-coll-ok",
+   "name": "Will Rogers College Hs",
+   "nces": "403024001679",
+   "state": "OK",
+   "city": "Tulsa",
+   "district": "Tulsa",
+   "leaid": "4030240",
+   "zip": "74112",
+   "phone": "(918)833-9000",
+   "enrollment": 992,
+   "level": "high"
   },
   {
    "slug": "will-rogers-jhs",
@@ -10495,7 +10495,7 @@
    "level": "middle"
   },
   {
-   "slug": "wilson-6th-grade-ctr",
+   "slug": "wilson-6th-grade-ok",
    "name": "Wilson 6th Grade Center",
    "nces": "400837002807",
    "state": "OK",
@@ -10508,7 +10508,7 @@
    "level": "middle"
   },
   {
-   "slug": "wilson-hs-henryetta-ok",
+   "slug": "wilson-hs-henrye-ok",
    "name": "Wilson Hs",
    "nces": "403288001814",
    "state": "OK",

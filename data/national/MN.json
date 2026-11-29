@@ -43,7 +43,7 @@
    "level": "high"
   },
   {
-   "slug": "180-degrees-youth-shelter",
+   "slug": "180-degrees-yout-mn",
    "name": "180 Degrees / Youth Shelter",
    "nces": "273351012806",
    "state": "MN",
@@ -108,7 +108,7 @@
    "level": "high"
   },
   {
-   "slug": "270-hopkins-alternative",
+   "slug": "270-hopkins-alte-mn",
    "name": "270 Hopkins Alternative",
    "nces": "270002502875",
    "state": "MN",
@@ -121,7 +121,7 @@
    "level": "high"
   },
   {
-   "slug": "270-hopkins-jr-high-alc-minnetonka-mn-3396",
+   "slug": "270-hopkins-jr-oys",
    "name": "270 Hopkins West Jr High ALC",
    "nces": "270002503396",
    "state": "MN",
@@ -134,7 +134,7 @@
    "level": "middle"
   },
   {
-   "slug": "270-hopkins-jr-high-alc-minnetonka-mn-3397",
+   "slug": "270-hopkins-jr-oyt",
    "name": "270 Hopkins North Jr High ALC",
    "nces": "270002503397",
    "state": "MN",
@@ -147,7 +147,7 @@
    "level": "high"
   },
   {
-   "slug": "277-westonka-area-learning-acad",
+   "slug": "277-westonka-are-mn",
    "name": "277 Westonka Area Learning Academy",
    "nces": "270002503554",
    "state": "MN",
@@ -173,20 +173,7 @@
    "level": "high"
   },
   {
-   "slug": "279online-learning-program-6-8",
-   "name": "279Online Learning Program 6-8",
-   "nces": "272520005370",
-   "state": "MN",
-   "city": "Brooklyn Park",
-   "district": "Osseo Public School District",
-   "leaid": "2725200",
-   "zip": "55428",
-   "phone": "(763)391-8670",
-   "enrollment": 78,
-   "level": "middle"
-  },
-  {
-   "slug": "279online-learning-program-9-12",
+   "slug": "279online-brookl-mn",
    "name": "279Online Learning Program 9-12",
    "nces": "272520005371",
    "state": "MN",
@@ -199,7 +186,20 @@
    "level": "high"
   },
   {
-   "slug": "283-ind-stdy-15-under-s",
+   "slug": "279online-learni-mn",
+   "name": "279Online Learning Program 6-8",
+   "nces": "272520005370",
+   "state": "MN",
+   "city": "Brooklyn Park",
+   "district": "Osseo Public School District",
+   "leaid": "2725200",
+   "zip": "55428",
+   "phone": "(763)391-8670",
+   "enrollment": 78,
+   "level": "middle"
+  },
+  {
+   "slug": "283-ind-stdy-15-mn",
    "name": "283-Ind Stdy 15 and Under - I.S.",
    "nces": "270002504216",
    "state": "MN",
@@ -212,7 +212,7 @@
    "level": "high"
   },
   {
-   "slug": "283-st-louis-park-alc",
+   "slug": "283-st-louis-par-mn",
    "name": "283-St. Louis Park ALC",
    "nces": "270002503561",
    "state": "MN",
@@ -225,7 +225,7 @@
    "level": "high"
   },
   {
-   "slug": "283-st-louis-pk-ind-study",
+   "slug": "283-st-louis-pk-mn",
    "name": "283 St Louis Pk Independent Study",
    "nces": "270002503562",
    "state": "MN",
@@ -238,20 +238,7 @@
    "level": "high"
   },
   {
-   "slug": "4122-eagle-ridge-acad-alc",
-   "name": "4122 - Eagle Ridge Academy - ALC",
-   "nces": "270002512817",
-   "state": "MN",
-   "city": "Minnetonka",
-   "district": "Intermediate School District 287",
-   "leaid": "2700025",
-   "zip": "55343",
-   "phone": "(952)746-7760",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "4122-eagle-ridge-acad-is",
+   "slug": "4122-eagl-minnet-mn",
    "name": "4122 - Eagle Ridge Academy - IS",
    "nces": "270002504823",
    "state": "MN",
@@ -264,7 +251,20 @@
    "level": "high"
   },
   {
-   "slug": "4126-prairie-seeds-acad-is",
+   "slug": "4122-eagle-ridge-mn",
+   "name": "4122 - Eagle Ridge Academy - ALC",
+   "nces": "270002512817",
+   "state": "MN",
+   "city": "Minnetonka",
+   "district": "Intermediate School District 287",
+   "leaid": "2700025",
+   "zip": "55343",
+   "phone": "(952)746-7760",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "4126-prairie-see-mn",
    "name": "4126 - Prairie Seeds Academy - IS",
    "nces": "270002504476",
    "state": "MN",
@@ -277,7 +277,7 @@
    "level": "high"
   },
   {
-   "slug": "5riversonline-secondary",
+   "slug": "5riversonline-se-mn",
    "name": "5RiversOnline Secondary",
    "nces": "279144305447",
    "state": "MN",
@@ -290,7 +290,7 @@
    "level": "high"
   },
   {
-   "slug": "6-12th-grade-building",
+   "slug": "6-12th-grade-bui-mn",
    "name": "6-12th Grade Building",
    "nces": "270015000652",
    "state": "MN",
@@ -381,7 +381,7 @@
    "level": "high"
   },
   {
-   "slug": "917-dcals-extended-day-edop",
+   "slug": "917-dcals-extend-mn",
    "name": "917 DCALS North Extended Day (EDOP)",
    "nces": "270002604256",
    "state": "MN",
@@ -407,7 +407,7 @@
    "level": "high"
   },
   {
-   "slug": "917-dcals-main-extended-day-edop",
+   "slug": "917-dcals-main-e-mn",
    "name": "917 DCALS Main Extended Day EDOP",
    "nces": "270002604253",
    "state": "MN",
@@ -524,7 +524,7 @@
    "level": "high"
   },
   {
-   "slug": "academia-cesar-chavez-ms",
+   "slug": "academia-cesar-c-mn",
    "name": "Academia Cesar Chavez Middle School",
    "nces": "270018512955",
    "state": "MN",
@@ -550,7 +550,7 @@
    "level": "high"
   },
   {
-   "slug": "academic-excellence-online",
+   "slug": "academic-excelle-mn",
    "name": "Academic Excellence Online",
    "nces": "271104004777",
    "state": "MN",
@@ -563,7 +563,7 @@
    "level": "high"
   },
   {
-   "slug": "acgc-elem-grades-5-6",
+   "slug": "acgc-elem-grades-mn",
    "name": "Acgc Elementary Grades 5 and 6",
    "nces": "270010603647",
    "state": "MN",
@@ -589,7 +589,7 @@
    "level": "high"
   },
   {
-   "slug": "adrian-credit-recovery",
+   "slug": "adrian-credit-re-mn",
    "name": "Adrian Credit Recovery",
    "nces": "270008605455",
    "state": "MN",
@@ -667,7 +667,7 @@
    "level": "high"
   },
   {
-   "slug": "aim-acad-sci-technology",
+   "slug": "aim-acad-sci-tec-mn",
    "name": "Aim Academy of Science & Technology",
    "nces": "270046905436",
    "state": "MN",
@@ -680,7 +680,7 @@
    "level": "high"
   },
   {
-   "slug": "aitkin-alternative-learning-program",
+   "slug": "aitkin-alternati-mn",
    "name": "Aitkin Alternative Learning Program",
    "nces": "270276002789",
    "state": "MN",
@@ -732,7 +732,7 @@
    "level": "middle"
   },
   {
-   "slug": "albert-lea-area-learning-ctr",
+   "slug": "albert-lea-area-mn",
    "name": "Albert Lea Area Learning Center",
    "nces": "270297002228",
    "state": "MN",
@@ -745,7 +745,7 @@
    "level": "high"
   },
   {
-   "slug": "albert-lea-secondary-online-acad",
+   "slug": "albert-lea-secon-mn",
    "name": "Albert Lea Secondary Online Academy",
    "nces": "270297012890",
    "state": "MN",
@@ -771,7 +771,7 @@
    "level": "high"
   },
   {
-   "slug": "alc-credit-recovery-brooklyn-park-mn",
+   "slug": "alc-credi-brookl-mn",
    "name": "Alc Credit Recovery",
    "nces": "272520004496",
    "state": "MN",
@@ -784,7 +784,7 @@
    "level": "high"
   },
   {
-   "slug": "alc-credit-recovery-saint-paul-mn",
+   "slug": "alc-credit-saint-mn",
    "name": "ALC Credit Recovery",
    "nces": "273384005422",
    "state": "MN",
@@ -797,9 +797,9 @@
    "level": "high"
   },
   {
-   "slug": "alc-eden-prairie-hs-is",
-   "name": "ALC Eden Prairie HS-IS",
-   "nces": "270002503242",
+   "slug": "alc-eden-eden-p-mn",
+   "name": "ALC - Eden Prairie HS - IS EY",
+   "nces": "270002503594",
    "state": "MN",
    "city": "Eden Prairie",
    "district": "Intermediate School District 287",
@@ -810,9 +810,9 @@
    "level": "high"
   },
   {
-   "slug": "alc-eden-prairie-hs-is-ey",
-   "name": "ALC - Eden Prairie HS - IS EY",
-   "nces": "270002503594",
+   "slug": "alc-eden-prairie-mn",
+   "name": "ALC Eden Prairie HS-IS",
+   "nces": "270002503242",
    "state": "MN",
    "city": "Eden Prairie",
    "district": "Intermediate School District 287",
@@ -849,7 +849,7 @@
    "level": "high"
   },
   {
-   "slug": "alc-extended-day-9-12",
+   "slug": "alc-extended-day-mn",
    "name": "ALC Extended Day 9-12",
    "nces": "273384003163",
    "state": "MN",
@@ -888,7 +888,7 @@
    "level": "high"
   },
   {
-   "slug": "alc-gateway-to-college",
+   "slug": "alc-gateway-to-c-mn",
    "name": "ALC Gateway to College",
    "nces": "273384004792",
    "state": "MN",
@@ -914,7 +914,7 @@
    "level": "high"
   },
   {
-   "slug": "alc-ind-study-brooklyn-park-mn",
+   "slug": "alc-ind-s-brookl-mn",
    "name": "Alc Independent Study",
    "nces": "272520004441",
    "state": "MN",
@@ -927,7 +927,7 @@
    "level": "high"
   },
   {
-   "slug": "alc-ind-study-duluth-mn",
+   "slug": "alc-ind-s-duluth-mn",
    "name": "ALC Independent Study",
    "nces": "271104005459",
    "state": "MN",
@@ -940,7 +940,7 @@
    "level": "high"
   },
   {
-   "slug": "alc-ind-study-prior-lake-mn",
+   "slug": "alc-ind-st-prior-mn",
    "name": "ALC Independent Study",
    "nces": "273006005462",
    "state": "MN",
@@ -1005,7 +1005,7 @@
    "level": "high"
   },
   {
-   "slug": "alc-richefield-success-at-15",
+   "slug": "alc-richefield-s-mn",
    "name": "ALC Richefield - Success at 15",
    "nces": "270002503255",
    "state": "MN",
@@ -1083,7 +1083,7 @@
    "level": "high"
   },
   {
-   "slug": "alc-summer-credit-recovery",
+   "slug": "alc-summer-credi-mn",
    "name": "ALC Summer Credit Recovery",
    "nces": "273180003079",
    "state": "MN",
@@ -1096,7 +1096,7 @@
    "level": "high"
   },
   {
-   "slug": "alc-summer-learning-programs-9-12",
+   "slug": "alc-summer-learn-mn",
    "name": "ALC Summer Learning Programs 9-12",
    "nces": "273384004553",
    "state": "MN",
@@ -1135,7 +1135,7 @@
    "level": "high"
   },
   {
-   "slug": "alc-sws-lincoln-park",
+   "slug": "alc-sws-lincoln-mn",
    "name": "ALC SWS Lincoln Park",
    "nces": "271104012920",
    "state": "MN",
@@ -1187,7 +1187,7 @@
    "level": "high"
   },
   {
-   "slug": "alden-conger-secondary",
+   "slug": "alden-conger-sec-mn",
    "name": "Alden-Conger Secondary",
    "nces": "270303000080",
    "state": "MN",
@@ -1239,20 +1239,7 @@
    "level": "high"
   },
   {
-   "slug": "alternative-program-tap",
-   "name": "The Alternative Program (Tap)",
-   "nces": "274216003521",
-   "state": "MN",
-   "city": "Plymouth",
-   "district": "Wayzata Public School District",
-   "leaid": "2742160",
-   "zip": "55446",
-   "phone": "(763)745-6638",
-   "enrollment": 142,
-   "level": "high"
-  },
-  {
-   "slug": "alternative-programs-summer-session",
+   "slug": "alternati-plymou-mn",
    "name": "Alternative Programs Summer Session",
    "nces": "274216005376",
    "state": "MN",
@@ -1262,6 +1249,19 @@
    "zip": "55446",
    "phone": "(763)745-6638",
    "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "alternative-prog-mn",
+   "name": "The Alternative Program (Tap)",
+   "nces": "274216003521",
+   "state": "MN",
+   "city": "Plymouth",
+   "district": "Wayzata Public School District",
+   "leaid": "2742160",
+   "zip": "55446",
+   "phone": "(763)745-6638",
+   "enrollment": 142,
    "level": "high"
   },
   {
@@ -1330,20 +1330,7 @@
    "level": "high"
   },
   {
-   "slug": "anoka-hennepin-regn-hs-summer-prog",
-   "name": "Anoka-Hennepin Regn HS Summer Prog",
-   "nces": "270318000008",
-   "state": "MN",
-   "city": "Coon Rapids",
-   "district": "Anoka-Hennepin School District",
-   "leaid": "2703180",
-   "zip": "55433",
-   "phone": "(763)506-7400",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "anoka-hennepin-regn-night",
+   "slug": "anoka-hen-coon-r-mn",
    "name": "Anoka-Hennepin Regn Night School",
    "nces": "270318003057",
    "state": "MN",
@@ -1356,7 +1343,20 @@
    "level": "high"
   },
   {
-   "slug": "anoka-hennepin-specialty-program",
+   "slug": "anoka-hennepin-r-mn",
+   "name": "Anoka-Hennepin Regn HS Summer Prog",
+   "nces": "270318000008",
+   "state": "MN",
+   "city": "Coon Rapids",
+   "district": "Anoka-Hennepin School District",
+   "leaid": "2703180",
+   "zip": "55433",
+   "phone": "(763)506-7400",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "anoka-hennepin-s-mn",
    "name": "Anoka-Hennepin Specialty Program",
    "nces": "270318002503",
    "state": "MN",
@@ -1369,7 +1369,7 @@
    "level": "high"
   },
   {
-   "slug": "anoka-hennepin-tech-hs",
+   "slug": "anoka-hennepin-t-mn",
    "name": "Anoka-Hennepin Tech High School",
    "nces": "270318002629",
    "state": "MN",
@@ -1473,7 +1473,7 @@
    "level": "high"
   },
   {
-   "slug": "area-learning-ctr-summer",
+   "slug": "area-learning-ct-mn",
    "name": "Area Learning Center Summer",
    "nces": "274236003528",
    "state": "MN",
@@ -1486,7 +1486,7 @@
    "level": "high"
   },
   {
-   "slug": "armstrong-credit-recovery",
+   "slug": "armstrong-credit-mn",
    "name": "Armstrong Credit Recovery",
    "nces": "273178004628",
    "state": "MN",
@@ -1525,7 +1525,7 @@
    "level": "high"
   },
   {
-   "slug": "aspen-house-education-program",
+   "slug": "aspen-house-educ-mn",
    "name": "Aspen House Education Program",
    "nces": "274227012696",
    "state": "MN",
@@ -1551,7 +1551,7 @@
    "level": "middle"
   },
   {
-   "slug": "augsburg-fairview-acad",
+   "slug": "augsburg-fairvie-mn",
    "name": "Augsburg Fairview Academy",
    "nces": "270035004097",
    "state": "MN",
@@ -1577,20 +1577,7 @@
    "level": "middle"
   },
   {
-   "slug": "austin-area-learning-cntr-summer",
-   "name": "Austin Area Learning Cntr. - Summer",
-   "nces": "270345003190",
-   "state": "MN",
-   "city": "Austin",
-   "district": "Austin Public School District",
-   "leaid": "2703450",
-   "zip": "55912",
-   "phone": "(507)460-1830",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "austin-area-learning-ctr",
+   "slug": "austin-ar-austin-mn",
    "name": "Austin Area Learning Center",
    "nces": "270345002231",
    "state": "MN",
@@ -1600,6 +1587,19 @@
    "zip": "55912",
    "phone": "(507)460-1830",
    "enrollment": 172,
+   "level": "high"
+  },
+  {
+   "slug": "austin-area-lear-mn",
+   "name": "Austin Area Learning Cntr. - Summer",
+   "nces": "270345003190",
+   "state": "MN",
+   "city": "Austin",
+   "district": "Austin Public School District",
+   "leaid": "2703450",
+   "zip": "55912",
+   "phone": "(507)460-1830",
+   "enrollment": null,
    "level": "high"
   },
   {
@@ -1772,7 +1772,7 @@
    "level": "middle"
   },
   {
-   "slug": "battle-lake-secondary",
+   "slug": "battle-lake-seco-mn",
    "name": "Battle Lake Secondary",
    "nces": "270375000176",
    "state": "MN",
@@ -1824,7 +1824,7 @@
    "level": "high"
   },
   {
-   "slug": "becker-alternative-learning-program",
+   "slug": "becker-alternati-mn",
    "name": "Becker Alternative Learning Program",
    "nces": "270387003533",
    "state": "MN",
@@ -1863,7 +1863,7 @@
    "level": "high"
   },
   {
-   "slug": "belgrade-brooten-elrosa-sec",
+   "slug": "belgrade-brooten-mn",
    "name": "Belgrade-Brooten-Elrosa Sec.",
    "nces": "270010502567",
    "state": "MN",
@@ -1876,7 +1876,7 @@
    "level": "high"
   },
   {
-   "slug": "bellaire-education-ctr",
+   "slug": "bellaire-educati-mn",
    "name": "Bellaire Education Center",
    "nces": "270226402064",
    "state": "MN",
@@ -1889,7 +1889,7 @@
    "level": "middle"
   },
   {
-   "slug": "belle-plaine-credit-recovery",
+   "slug": "belle-plaine-cre-mn",
    "name": "Belle Plaine Credit Recovery",
    "nces": "270042012945",
    "state": "MN",
@@ -1928,7 +1928,7 @@
    "level": "high"
   },
   {
-   "slug": "belle-plaine-transitions-work-exper",
+   "slug": "belle-plaine-tra-mn",
    "name": "Belle Plaine Transitions/Work Exper",
    "nces": "270405004955",
    "state": "MN",
@@ -1941,7 +1941,7 @@
    "level": "high"
   },
   {
-   "slug": "bemidji-area-learning-ctr",
+   "slug": "bemidji-area-lea-mn",
    "name": "Bemidji Area Learning Center",
    "nces": "270444002331",
    "state": "MN",
@@ -1993,7 +1993,7 @@
    "level": "high"
   },
   {
-   "slug": "bemidji-sr-lumberjack-alc",
+   "slug": "bemidji-sr-lumbe-mn",
    "name": "Bemidji Senior Lumberjack ALC",
    "nces": "270444004159",
    "state": "MN",
@@ -2006,7 +2006,7 @@
    "level": "high"
   },
   {
-   "slug": "benson-area-learning-ctr",
+   "slug": "benson-area-lear-mn",
    "name": "Benson Area Learning Center",
    "nces": "270447002232",
    "state": "MN",
@@ -2032,20 +2032,7 @@
    "level": "high"
   },
   {
-   "slug": "benton-stearns-education",
-   "name": "Benton-Stearns Education District",
-   "nces": "270007102403",
-   "state": "MN",
-   "city": "Sauk Rapids",
-   "district": "Benton-Stearns Education District",
-   "leaid": "2700071",
-   "zip": "56379",
-   "phone": "(320)252-8427",
-   "enrollment": 24,
-   "level": "high"
-  },
-  {
-   "slug": "benton-stearns-education-1",
+   "slug": "benton-st-sauk-r-mn",
    "name": "Benton Stearns Education District 1",
    "nces": "270007104986",
    "state": "MN",
@@ -2055,6 +2042,19 @@
    "zip": "56379",
    "phone": "(320)253-8940",
    "enrollment": 17,
+   "level": "high"
+  },
+  {
+   "slug": "benton-stearns-e-mn",
+   "name": "Benton-Stearns Education District",
+   "nces": "270007102403",
+   "state": "MN",
+   "city": "Sauk Rapids",
+   "district": "Benton-Stearns Education District",
+   "leaid": "2700071",
+   "zip": "56379",
+   "phone": "(320)252-8427",
+   "enrollment": 24,
    "level": "high"
   },
   {
@@ -2071,7 +2071,7 @@
    "level": "high"
   },
   {
-   "slug": "bes-transition-program",
+   "slug": "bes-transition-p-mn",
    "name": "BES Transition Program",
    "nces": "270729003513",
    "state": "MN",
@@ -2123,7 +2123,7 @@
    "level": "middle"
   },
   {
-   "slug": "big-lake-online-6-12",
+   "slug": "big-lake-online-mn",
    "name": "Big Lake Online 6-12",
    "nces": "270546005465",
    "state": "MN",
@@ -2227,7 +2227,7 @@
    "level": "high"
   },
   {
-   "slug": "blooming-prairie-intermediate-schoo",
+   "slug": "blooming-prairie-mn",
    "name": "Blooming Prairie Intermediate Schoo",
    "nces": "270576012717",
    "state": "MN",
@@ -2240,7 +2240,7 @@
    "level": "middle"
   },
   {
-   "slug": "bloomington-transition-ctr",
+   "slug": "bloomington-tran-mn",
    "name": "Bloomington Transition Center",
    "nces": "270579003706",
    "state": "MN",
@@ -2250,6 +2250,19 @@
    "zip": "55431",
    "phone": "(952)681-6259",
    "enrollment": 80,
+   "level": "high"
+  },
+  {
+   "slug": "blue-earth-area-mn",
+   "name": "Blue Earth Area Secondary",
+   "nces": "270013002498",
+   "state": "MN",
+   "city": "Blue Earth",
+   "district": "Blue Earth Area School District",
+   "leaid": "2700130",
+   "zip": "56013",
+   "phone": "(507)526-3201",
+   "enrollment": 378,
    "level": "high"
   },
   {
@@ -2264,19 +2277,6 @@
    "phone": "(507)526-3115",
    "enrollment": 163,
    "level": "middle"
-  },
-  {
-   "slug": "blue-earth-area-secondary",
-   "name": "Blue Earth Area Secondary",
-   "nces": "270013002498",
-   "state": "MN",
-   "city": "Blue Earth",
-   "district": "Blue Earth Area School District",
-   "leaid": "2700130",
-   "zip": "56013",
-   "phone": "(507)526-3201",
-   "enrollment": 378,
-   "level": "high"
   },
   {
    "slug": "bluesky-charter",
@@ -2331,7 +2331,7 @@
    "level": "high"
   },
   {
-   "slug": "braham-area-secondary",
+   "slug": "braham-area-seco-mn",
    "name": "Braham Area Secondary",
    "nces": "270606000247",
    "state": "MN",
@@ -2370,7 +2370,7 @@
    "level": "high"
   },
   {
-   "slug": "branch-out-transitional-services",
+   "slug": "branch-out-trans-mn",
    "name": "Branch Out Transitional Services",
    "nces": "274227004387",
    "state": "MN",
@@ -2383,20 +2383,7 @@
    "level": "high"
   },
   {
-   "slug": "brandon-evansville-hs",
-   "name": "Brandon-Evansville High School",
-   "nces": "270038204741",
-   "state": "MN",
-   "city": "Brandon",
-   "district": "Brandon-Evansville Public Schools",
-   "leaid": "2700382",
-   "zip": "56315",
-   "phone": "(320)524-2263",
-   "enrollment": 158,
-   "level": "high"
-  },
-  {
-   "slug": "brandon-evansville-ms",
+   "slug": "brandon-e-brando-mn",
    "name": "Brandon-Evansville Middle School",
    "nces": "270038204740",
    "state": "MN",
@@ -2409,7 +2396,20 @@
    "level": "middle"
   },
   {
-   "slug": "breckenridge-area-learning-program",
+   "slug": "brandon-evansvil-mn",
+   "name": "Brandon-Evansville High School",
+   "nces": "270038204741",
+   "state": "MN",
+   "city": "Brandon",
+   "district": "Brandon-Evansville Public Schools",
+   "leaid": "2700382",
+   "zip": "56315",
+   "phone": "(320)524-2263",
+   "enrollment": 158,
+   "level": "high"
+  },
+  {
+   "slug": "breckenridge-are-mn",
    "name": "Breckenridge Area Learning Program",
    "nces": "270615004963",
    "state": "MN",
@@ -2435,7 +2435,7 @@
    "level": "high"
   },
   {
-   "slug": "bridge-transition-program",
+   "slug": "bridge-transitio-mn",
    "name": "Bridge Transition Program",
    "nces": "273819004781",
    "state": "MN",
@@ -2448,7 +2448,7 @@
    "level": "high"
   },
   {
-   "slug": "bridgeway-career-acad",
+   "slug": "bridgeway-career-mn",
    "name": "Bridgeway Career Academy",
    "nces": "270306012889",
    "state": "MN",
@@ -2461,7 +2461,7 @@
    "level": "high"
   },
   {
-   "slug": "brooklyn-ctr-early-college-acad",
+   "slug": "brooklyn-ctr-ear-mn",
    "name": "Brooklyn Center Early College Acad",
    "nces": "270624004824",
    "state": "MN",
@@ -2487,7 +2487,7 @@
    "level": "high"
   },
   {
-   "slug": "brooklyn-ctr-ind-study",
+   "slug": "brooklyn-ctr-ind-mn",
    "name": "Brooklyn Center Independent Study",
    "nces": "270624004806",
    "state": "MN",
@@ -2500,7 +2500,7 @@
    "level": "high"
   },
   {
-   "slug": "brooklyn-ctr-middle-alc",
+   "slug": "brooklyn-ctr-mid-mn",
    "name": "Brooklyn Center Middle School ALC",
    "nces": "270624004780",
    "state": "MN",
@@ -2539,7 +2539,7 @@
    "level": "high"
   },
   {
-   "slug": "brooklyn-middle-steam",
+   "slug": "brooklyn-middle-mn",
    "name": "Brooklyn Middle STEAM School",
    "nces": "272520001208",
    "state": "MN",
@@ -2552,7 +2552,7 @@
    "level": "middle"
   },
   {
-   "slug": "browerville-secondary",
+   "slug": "browerville-seco-mn",
    "name": "Browerville Secondary",
    "nces": "270630000278",
    "state": "MN",
@@ -2591,7 +2591,7 @@
    "level": "middle"
   },
   {
-   "slug": "buffalo-lake-hector-stewart-seconda",
+   "slug": "buffalo-lake-hec-mn",
    "name": "Buffalo Lake-Hector-Stewart Seconda",
    "nces": "270002300704",
    "state": "MN",
@@ -2617,7 +2617,7 @@
    "level": "high"
   },
   {
-   "slug": "burnsville-alternative-hs",
+   "slug": "burnsville-alter-mn",
    "name": "Burnsville Alternative High School",
    "nces": "270729000481",
    "state": "MN",
@@ -2630,7 +2630,7 @@
    "level": "high"
   },
   {
-   "slug": "burnsville-area-learning-ctr",
+   "slug": "burnsville-area-mn",
    "name": "Burnsville Area Learning Center",
    "nces": "270729002640",
    "state": "MN",
@@ -2656,7 +2656,7 @@
    "level": "high"
   },
   {
-   "slug": "burnsville-sr-high-extended-day-pro",
+   "slug": "burnsville-sr-hi-mn",
    "name": "Burnsville Sr High Extended Day Pro",
    "nces": "270729000474",
    "state": "MN",
@@ -2669,7 +2669,7 @@
    "level": "high"
   },
   {
-   "slug": "butterfield-secondary",
+   "slug": "butterfield-seco-mn",
    "name": "Butterfield Secondary",
    "nces": "270732000305",
    "state": "MN",
@@ -2721,7 +2721,7 @@
    "level": "high"
   },
   {
-   "slug": "caaep-extended-day-program",
+   "slug": "caaep-extended-d-mn",
    "name": "Caaep Extended Day Program",
    "nces": "270942003690",
    "state": "MN",
@@ -2773,7 +2773,7 @@
    "level": "high"
   },
   {
-   "slug": "cambridge-isanti-oll-secondary-6-12",
+   "slug": "cambridge-isanti-mn",
    "name": "Cambridge-Isanti OLL Secondary 6-12",
    "nces": "270741005503",
    "state": "MN",
@@ -2812,7 +2812,7 @@
    "level": "high"
   },
   {
-   "slug": "campbell-tintah-secondary",
+   "slug": "campbell-tintah-mn",
    "name": "Campbell-Tintah Secondary",
    "nces": "270745000320",
    "state": "MN",
@@ -2838,7 +2838,7 @@
    "level": "high"
   },
   {
-   "slug": "cannon-falls-hs-credit-recovery",
+   "slug": "cannon-falls-hs-mn",
    "name": "Cannon Falls HS Credit Recovery",
    "nces": "279144304886",
    "state": "MN",
@@ -2851,7 +2851,7 @@
    "level": "high"
   },
   {
-   "slug": "cannon-falls-secondary",
+   "slug": "cannon-falls-sec-mn",
    "name": "Cannon Falls Secondary",
    "nces": "270750000324",
    "state": "MN",
@@ -2864,7 +2864,7 @@
    "level": "high"
   },
   {
-   "slug": "care-treatment-at-esc",
+   "slug": "care-treatment-a-mn",
    "name": "Care & Treatment at ESC",
    "nces": "273180002823",
    "state": "MN",
@@ -2877,7 +2877,7 @@
    "level": "high"
   },
   {
-   "slug": "career-life-transition-program",
+   "slug": "career-life-tran-mn",
    "name": "Career and Life Transition Program",
    "nces": "272295002664",
    "state": "MN",
@@ -2929,7 +2929,7 @@
    "level": "high"
   },
   {
-   "slug": "cass-lake-bena-area-lrng-cntr",
+   "slug": "cass-lake-bena-a-mn",
    "name": "Cass Lake-Bena Area Lrng. Cntr.",
    "nces": "270807002234",
    "state": "MN",
@@ -2955,7 +2955,7 @@
    "level": "middle"
   },
   {
-   "slug": "cass-lake-bena-secondary",
+   "slug": "cass-lake-bena-s-mn",
    "name": "Cass Lake-Bena Secondary",
    "nces": "270807000331",
    "state": "MN",
@@ -2981,7 +2981,7 @@
    "level": "high"
   },
   {
-   "slug": "centennial-area-learning-ctr",
+   "slug": "centennial-area-mn",
    "name": "Centennial Area Learning Center",
    "nces": "270810002753",
    "state": "MN",
@@ -2994,7 +2994,7 @@
    "level": "high"
   },
   {
-   "slug": "centennial-high-online",
+   "slug": "centennial-high-mn",
    "name": "Centennial High School Online",
    "nces": "270810005327",
    "state": "MN",
@@ -3020,7 +3020,7 @@
    "level": "high"
   },
   {
-   "slug": "centennial-middle-online",
+   "slug": "centennial-middl-mn",
    "name": "Centennial Middle School Online",
    "nces": "270810005328",
    "state": "MN",
@@ -3072,7 +3072,7 @@
    "level": "high"
   },
   {
-   "slug": "central-area-learning-ctr",
+   "slug": "central-area-lea-mn",
    "name": "Central Area Learning Center",
    "nces": "274236003161",
    "state": "MN",
@@ -3098,7 +3098,7 @@
    "level": "high"
   },
   {
-   "slug": "central-high-area-learning-ctr",
+   "slug": "central-high-are-mn",
    "name": "Central High Area Learning Center",
    "nces": "271878000337",
    "state": "MN",
@@ -3111,7 +3111,7 @@
    "level": "high"
   },
   {
-   "slug": "central-lakes-adventure",
+   "slug": "central-lakes-ad-mn",
    "name": "Central Lakes Adventure School",
    "nces": "270019103144",
    "state": "MN",
@@ -3122,6 +3122,45 @@
    "phone": "(218)746-3875",
    "enrollment": 36,
    "level": "high"
+  },
+  {
+   "slug": "central-m-east-g-mn",
+   "name": "Central Middle",
+   "nces": "271113000494",
+   "state": "MN",
+   "city": "East Grand Forks",
+   "district": "East Grand Forks Public Schools",
+   "leaid": "2711130",
+   "zip": "56721",
+   "phone": "(218)773-1141",
+   "enrollment": 463,
+   "level": "middle"
+  },
+  {
+   "slug": "central-m-norwoo-mn",
+   "name": "Central Middle",
+   "nces": "272391002507",
+   "state": "MN",
+   "city": "Norwood Young America",
+   "district": "Central Public School District",
+   "leaid": "2723910",
+   "zip": "55368",
+   "phone": "(952)467-7000",
+   "enrollment": 216,
+   "level": "middle"
+  },
+  {
+   "slug": "central-middle-a-mn",
+   "name": "Central Middle Alternative (Cmap)",
+   "nces": "274216003740",
+   "state": "MN",
+   "city": "Plymouth",
+   "district": "Wayzata Public School District",
+   "leaid": "2742160",
+   "zip": "55447",
+   "phone": "(763)745-5000",
+   "enrollment": null,
+   "level": "middle"
   },
   {
    "slug": "central-middle-alc",
@@ -3137,59 +3176,7 @@
    "level": "middle"
   },
   {
-   "slug": "central-middle-alternative-cmap",
-   "name": "Central Middle Alternative (Cmap)",
-   "nces": "274216003740",
-   "state": "MN",
-   "city": "Plymouth",
-   "district": "Wayzata Public School District",
-   "leaid": "2742160",
-   "zip": "55447",
-   "phone": "(763)745-5000",
-   "enrollment": null,
-   "level": "middle"
-  },
-  {
-   "slug": "central-middle-east-grand-forks-mn",
-   "name": "Central Middle",
-   "nces": "271113000494",
-   "state": "MN",
-   "city": "East Grand Forks",
-   "district": "East Grand Forks Public Schools",
-   "leaid": "2711130",
-   "zip": "56721",
-   "phone": "(218)773-1141",
-   "enrollment": 463,
-   "level": "middle"
-  },
-  {
-   "slug": "central-middle-norwood-young-america-mn",
-   "name": "Central Middle",
-   "nces": "272391002507",
-   "state": "MN",
-   "city": "Norwood Young America",
-   "district": "Central Public School District",
-   "leaid": "2723910",
-   "zip": "55368",
-   "phone": "(952)467-7000",
-   "enrollment": 216,
-   "level": "middle"
-  },
-  {
-   "slug": "central-middle-white-bear-lake-mn",
-   "name": "Central Middle",
-   "nces": "274236001787",
-   "state": "MN",
-   "city": "White Bear Lake",
-   "district": "White Bear Lake School District",
-   "leaid": "2742360",
-   "zip": "55110",
-   "phone": "(651)653-2888",
-   "enrollment": 922,
-   "level": "middle"
-  },
-  {
-   "slug": "central-minnesota-virtual-acad",
+   "slug": "central-minnesot-mn",
    "name": "Central Minnesota Virtual Academy",
    "nces": "273351012716",
    "state": "MN",
@@ -3215,7 +3202,20 @@
    "level": "middle"
   },
   {
-   "slug": "central-shs-norwood-young-america-mn",
+   "slug": "central-ms-white-mn",
+   "name": "Central Middle",
+   "nces": "274236001787",
+   "state": "MN",
+   "city": "White Bear Lake",
+   "district": "White Bear Lake School District",
+   "leaid": "2742360",
+   "zip": "55110",
+   "phone": "(651)653-2888",
+   "enrollment": 922,
+   "level": "middle"
+  },
+  {
+   "slug": "central-s-norwoo-mn",
    "name": "Central Senior High",
    "nces": "272391001186",
    "state": "MN",
@@ -3228,7 +3228,7 @@
    "level": "high"
   },
   {
-   "slug": "central-shs-saint-paul-mn",
+   "slug": "central-sh-saint-mn",
    "name": "Central Senior High",
    "nces": "273384001564",
    "state": "MN",
@@ -3254,7 +3254,7 @@
    "level": "high"
   },
   {
-   "slug": "century-middle-within-sch",
+   "slug": "century-middle-w-mn",
    "name": "Century Middle School Within A Sch",
    "nces": "272808004671",
    "state": "MN",
@@ -3371,7 +3371,7 @@
    "level": "high"
   },
   {
-   "slug": "children-mn-lakeville",
+   "slug": "children-mn-lake-mn",
    "name": "Children's MN - Lakeville",
    "nces": "271778005349",
    "state": "MN",
@@ -3397,7 +3397,7 @@
    "level": "middle"
   },
   {
-   "slug": "chisago-co-life-work-c",
+   "slug": "chisago-co-life-mn",
    "name": "Chisago County Schools' Life Work C",
    "nces": "270001505143",
    "state": "MN",
@@ -3410,7 +3410,7 @@
    "level": "high"
   },
   {
-   "slug": "chisago-lakes-hs-alt-learning-prog",
+   "slug": "chisago-lakes-hs-mn",
    "name": "Chisago Lakes HS Alt Learning Prog",
    "nces": "270001703889",
    "state": "MN",
@@ -3462,7 +3462,7 @@
    "level": "middle"
   },
   {
-   "slug": "chisholm-isd-695-credit-recovery",
+   "slug": "chisholm-isd-695-mn",
    "name": "Chisholm ISD 695 Credit Recovery",
    "nces": "270022412983",
    "state": "MN",
@@ -3514,7 +3514,7 @@
    "level": "high"
   },
   {
-   "slug": "chokio-alberta-secondary",
+   "slug": "chokio-alberta-s-mn",
    "name": "Chokio-Alberta Secondary",
    "nces": "270894000361",
    "state": "MN",
@@ -3553,7 +3553,7 @@
    "level": "high"
   },
   {
-   "slug": "clearbrook-gonvick-secondary",
+   "slug": "clearbrook-gonvi-mn",
    "name": "Clearbrook-Gonvick Secondary",
    "nces": "270010303468",
    "state": "MN",
@@ -3566,7 +3566,7 @@
    "level": "high"
   },
   {
-   "slug": "cleveland-credit-recovery",
+   "slug": "cleveland-credit-mn",
    "name": "Cleveland Credit Recovery",
    "nces": "270042012942",
    "state": "MN",
@@ -3605,7 +3605,7 @@
    "level": "high"
   },
   {
-   "slug": "cloquet-area-alt-ed-programs",
+   "slug": "cloquet-area-alt-mn",
    "name": "Cloquet Area Alt. Ed. Programs",
    "nces": "270942002236",
    "state": "MN",
@@ -3644,7 +3644,7 @@
    "level": "high"
   },
   {
-   "slug": "columbia-acad-anchor-program",
+   "slug": "columbia-acad-an-mn",
    "name": "Columbia Academy Anchor Program",
    "nces": "270951005164",
    "state": "MN",
@@ -3670,20 +3670,7 @@
    "level": "middle"
   },
   {
-   "slug": "columbia-heights-shs",
-   "name": "Columbia Heights Senior High",
-   "nces": "270951000396",
-   "state": "MN",
-   "city": "Columbia Heights",
-   "district": "Columbia Heights Public School Dist",
-   "leaid": "2709510",
-   "zip": "55421",
-   "phone": "(763)528-4605",
-   "enrollment": 1141,
-   "level": "high"
-  },
-  {
-   "slug": "columbia-heights-transition-program",
+   "slug": "columbia-columb-mn",
    "name": "Columbia Heights Transition Program",
    "nces": "270951005165",
    "state": "MN",
@@ -3693,6 +3680,19 @@
    "zip": "55421",
    "phone": "(763)528-4600",
    "enrollment": 11,
+   "level": "high"
+  },
+  {
+   "slug": "columbia-heights-mn",
+   "name": "Columbia Heights Senior High",
+   "nces": "270951000396",
+   "state": "MN",
+   "city": "Columbia Heights",
+   "district": "Columbia Heights Public School Dist",
+   "leaid": "2709510",
+   "zip": "55421",
+   "phone": "(763)528-4605",
+   "enrollment": 1141,
    "level": "high"
   },
   {
@@ -3709,7 +3709,7 @@
    "level": "high"
   },
   {
-   "slug": "comm-credit-recovery",
+   "slug": "comm-credit-reco-mn",
    "name": "Community School Credit Recovery",
    "nces": "271227012718",
    "state": "MN",
@@ -3748,7 +3748,7 @@
    "level": "middle"
   },
   {
-   "slug": "comm-peace-acad-high-sch",
+   "slug": "comm-peace-acad-mn",
    "name": "Community of Peace Academy High Sch",
    "nces": "270011504163",
    "state": "MN",
@@ -3800,7 +3800,7 @@
    "level": "high"
   },
   {
-   "slug": "compass-acad-secondary",
+   "slug": "compass-acad-sec-mn",
    "name": "Compass Academy Secondary",
    "nces": "270041012968",
    "state": "MN",
@@ -3826,7 +3826,7 @@
    "level": "high"
   },
   {
-   "slug": "compass-learning-ctr",
+   "slug": "compass-learning-mn",
    "name": "Compass Learning Center",
    "nces": "272343004568",
    "state": "MN",
@@ -3852,9 +3852,9 @@
    "level": "high"
   },
   {
-   "slug": "cook-co-isd-166-alc-program",
-   "name": "Cook County ISD 166 ALC Program",
-   "nces": "270022412971",
+   "slug": "cook-co-is-grand-mn",
+   "name": "Cook County ISD 166 Credit Recovery",
+   "nces": "270022412981",
    "state": "MN",
    "city": "Grand Marais",
    "district": "Northland Learning Center",
@@ -3865,9 +3865,9 @@
    "level": "high"
   },
   {
-   "slug": "cook-co-isd-166-credit-recovery",
-   "name": "Cook County ISD 166 Credit Recovery",
-   "nces": "270022412981",
+   "slug": "cook-co-isd-166-mn",
+   "name": "Cook County ISD 166 ALC Program",
+   "nces": "270022412971",
    "state": "MN",
    "city": "Grand Marais",
    "district": "Northland Learning Center",
@@ -3930,7 +3930,7 @@
    "level": "middle"
   },
   {
-   "slug": "cooper-credit-recovery",
+   "slug": "cooper-credit-re-mn",
    "name": "Cooper Credit Recovery",
    "nces": "273178004569",
    "state": "MN",
@@ -3943,7 +3943,7 @@
    "level": "high"
   },
   {
-   "slug": "cooperative-area-learning-prg",
+   "slug": "cooperative-area-mn",
    "name": "Cooperative Area Learning Prg.",
    "nces": "273239000519",
    "state": "MN",
@@ -3969,7 +3969,7 @@
    "level": "high"
   },
   {
-   "slug": "cornerstones-program",
+   "slug": "cornerstones-pro-mn",
    "name": "Cornerstones Program",
    "nces": "270004502961",
    "state": "MN",
@@ -3995,7 +3995,7 @@
    "level": "middle"
   },
   {
-   "slug": "creative-arts-secondary",
+   "slug": "creative-arts-se-mn",
    "name": "Creative Arts Secondary School",
    "nces": "273384004680",
    "state": "MN",
@@ -4008,7 +4008,7 @@
    "level": "high"
   },
   {
-   "slug": "credit-recovery-princeton-mn",
+   "slug": "credit-re-prince-mn",
    "name": "Credit Recovery",
    "nces": "273003005200",
    "state": "MN",
@@ -4021,7 +4021,7 @@
    "level": "high"
   },
   {
-   "slug": "credit-recovery-rochester-mn",
+   "slug": "credit-re-roches-mn",
    "name": "Credit Recovery",
    "nces": "273180003887",
    "state": "MN",
@@ -4034,7 +4034,7 @@
    "level": "high"
   },
   {
-   "slug": "cromwell-wright-secondary",
+   "slug": "cromwell-wright-mn",
    "name": "Cromwell-Wright Secondary",
    "nces": "270969000409",
    "state": "MN",
@@ -4060,7 +4060,7 @@
    "level": "high"
   },
   {
-   "slug": "crosby-ironton-secondary",
+   "slug": "crosby-ironton-s-mn",
    "name": "Crosby-Ironton Secondary",
    "nces": "270975000417",
    "state": "MN",
@@ -4073,7 +4073,7 @@
    "level": "high"
   },
   {
-   "slug": "crosslake-comm-6-12-online",
+   "slug": "crosslake-comm-6-mn",
    "name": "Crosslake Community 6-12 Online",
    "nces": "270021804782",
    "state": "MN",
@@ -4086,7 +4086,7 @@
    "level": "high"
   },
   {
-   "slug": "crossroads-area-learning-ctr",
+   "slug": "crossroads-area-mn",
    "name": "Crossroads Area Learning Center",
    "nces": "271108500222",
    "state": "MN",
@@ -4112,7 +4112,7 @@
    "level": "high"
   },
   {
-   "slug": "crow-river-area-learning-ctr",
+   "slug": "crow-river-area-mn",
    "name": "Crow River Area Learning Center",
    "nces": "271497000955",
    "state": "MN",
@@ -4164,7 +4164,7 @@
    "level": "high"
   },
   {
-   "slug": "cva-fusion-high-9-12",
+   "slug": "cva-fusion-high-mn",
    "name": "CVA Fusion High School (9-12)",
    "nces": "270013805534",
    "state": "MN",
@@ -4177,7 +4177,7 @@
    "level": "high"
   },
   {
-   "slug": "cva-fusion-middle-6-8",
+   "slug": "cva-fusion-middl-mn",
    "name": "CVA Fusion Middle School (6-8)",
    "nces": "270013805533",
    "state": "MN",
@@ -4190,7 +4190,7 @@
    "level": "middle"
   },
   {
-   "slug": "cva-pascal-middle-hs",
+   "slug": "cva-pascal-middl-mn",
    "name": "CVA PASCAL Middle & High School",
    "nces": "270013802717",
    "state": "MN",
@@ -4255,7 +4255,7 @@
    "level": "middle"
   },
   {
-   "slug": "dakota-prairie-area-learning-ctr",
+   "slug": "dakota-prairie-a-mn",
    "name": "Dakota Prairie Area Learning Center",
    "nces": "271182002803",
    "state": "MN",
@@ -4268,7 +4268,7 @@
    "level": "high"
   },
   {
-   "slug": "dassel-cokato-alternative-ctr",
+   "slug": "dassel-cokato-al-mn",
    "name": "Dassel-Cokato Alternative Ctr.",
    "nces": "271006002658",
    "state": "MN",
@@ -4307,7 +4307,7 @@
    "level": "high"
   },
   {
-   "slug": "dawson-boyd-secondary",
+   "slug": "dawson-boyd-seco-mn",
    "name": "Dawson-Boyd Secondary",
    "nces": "271009000430",
    "state": "MN",
@@ -4333,7 +4333,7 @@
    "level": "high"
   },
   {
-   "slug": "deer-river-secondary",
+   "slug": "deer-river-secon-mn",
    "name": "Deer River Secondary",
    "nces": "271014000433",
    "state": "MN",
@@ -4385,7 +4385,7 @@
    "level": "high"
   },
   {
-   "slug": "detroit-lakes-alternative-program",
+   "slug": "detroit-lakes-al-mn",
    "name": "Detroit Lakes Alternative Program",
    "nces": "271023000294",
    "state": "MN",
@@ -4398,7 +4398,7 @@
    "level": "high"
   },
   {
-   "slug": "detroit-lakes-area-learning-ctr",
+   "slug": "detroit-lakes-ar-mn",
    "name": "Detroit Lakes Area Learning Center",
    "nces": "271023003062",
    "state": "MN",
@@ -4411,7 +4411,7 @@
    "level": "high"
   },
   {
-   "slug": "detroit-lakes-middle-alc",
+   "slug": "detroit-lakes-mi-mn",
    "name": "Detroit Lakes Middle Alc",
    "nces": "271023003061",
    "state": "MN",
@@ -4450,20 +4450,7 @@
    "level": "high"
   },
   {
-   "slug": "dilworth-glyndon-felton-alp",
-   "name": "Dilworth-Glyndon-Felton ALP",
-   "nces": "271026012812",
-   "state": "MN",
-   "city": "Glyndon",
-   "district": "Dilworth-Glyndon-Felton",
-   "leaid": "2710260",
-   "zip": "56547",
-   "phone": "(218)477-6804",
-   "enrollment": 23,
-   "level": "high"
-  },
-  {
-   "slug": "dilworth-glyndon-felton-middle-sch",
+   "slug": "dilworth-glyndo-mn",
    "name": "Dilworth-Glyndon-Felton Middle Sch",
    "nces": "271026000448",
    "state": "MN",
@@ -4476,7 +4463,7 @@
    "level": "middle"
   },
   {
-   "slug": "dilworth-glyndon-felton-shs",
+   "slug": "dilworth-glyndo-shu",
    "name": "Dilworth-Glyndon-Felton Senior High",
    "nces": "271026000642",
    "state": "MN",
@@ -4486,6 +4473,19 @@
    "zip": "56547",
    "phone": "(218)477-6912",
    "enrollment": 449,
+   "level": "high"
+  },
+  {
+   "slug": "dilworth-glyndon-mn",
+   "name": "Dilworth-Glyndon-Felton ALP",
+   "nces": "271026012812",
+   "state": "MN",
+   "city": "Glyndon",
+   "district": "Dilworth-Glyndon-Felton",
+   "leaid": "2710260",
+   "zip": "56547",
+   "phone": "(218)477-6804",
+   "enrollment": 23,
    "level": "high"
   },
   {
@@ -4515,20 +4515,7 @@
    "level": "middle"
   },
   {
-   "slug": "distance-learning-acad-h",
-   "name": "Distance Learning Academy - H",
-   "nces": "274236005416",
-   "state": "MN",
-   "city": "White Bear Lake",
-   "district": "White Bear Lake School District",
-   "leaid": "2742360",
-   "zip": "55110",
-   "phone": "(651)407-7579",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "distance-learning-acad-secondary",
+   "slug": "distance-l-north-mn",
    "name": "Distance Learning Academy Secondary",
    "nces": "272382002633",
    "state": "MN",
@@ -4538,6 +4525,19 @@
    "zip": "55056",
    "phone": "(651)674-1000",
    "enrollment": 52,
+   "level": "high"
+  },
+  {
+   "slug": "distance-learnin-mn",
+   "name": "Distance Learning Academy - H",
+   "nces": "274236005416",
+   "state": "MN",
+   "city": "White Bear Lake",
+   "district": "White Bear Lake School District",
+   "leaid": "2742360",
+   "zip": "55110",
+   "phone": "(651)407-7579",
+   "enrollment": null,
    "level": "high"
   },
   {
@@ -4606,7 +4606,7 @@
    "level": "high"
   },
   {
-   "slug": "duluth-area-learning-ctr",
+   "slug": "duluth-area-lear-mn",
    "name": "Duluth Area Learning Center",
    "nces": "271104002237",
    "state": "MN",
@@ -4619,7 +4619,7 @@
    "level": "high"
   },
   {
-   "slug": "e-central-sr-secondary",
+   "slug": "e-central-sr-sec-mn",
    "name": "East Central Senior Secondary",
    "nces": "271108500189",
    "state": "MN",
@@ -4658,7 +4658,7 @@
    "level": "high"
   },
   {
-   "slug": "e-middle-alternative-emap",
+   "slug": "e-middle-alterna-mn",
    "name": "East Middle Alternative (Emap)",
    "nces": "274216003743",
    "state": "MN",
@@ -4671,7 +4671,7 @@
    "level": "middle"
   },
   {
-   "slug": "e-range-acad-tech-sci",
+   "slug": "e-range-acad-tec-mn",
    "name": "East Range Academy of Tech-Science",
    "nces": "270029103722",
    "state": "MN",
@@ -4788,7 +4788,7 @@
    "level": "high"
   },
   {
-   "slug": "eastern-wright-program",
+   "slug": "eastern-wright-p-mn",
    "name": "Eastern Wright Program",
    "nces": "270004502732",
    "state": "MN",
@@ -4853,7 +4853,7 @@
    "level": "high"
   },
   {
-   "slug": "eden-prairie-online-secondary",
+   "slug": "eden-prairie-onl-mn",
    "name": "Eden Prairie Online Secondary",
    "nces": "271422005194",
    "state": "MN",
@@ -4879,7 +4879,7 @@
    "level": "high"
   },
   {
-   "slug": "eden-valley-secondary",
+   "slug": "eden-valley-seco-mn",
    "name": "Eden Valley Secondary",
    "nces": "271119000502",
    "state": "MN",
@@ -4892,7 +4892,7 @@
    "level": "high"
   },
   {
-   "slug": "eden-valley-watkins-alp",
+   "slug": "eden-valley-watk-mn",
    "name": "Eden Valley-Watkins Alp",
    "nces": "271119004637",
    "state": "MN",
@@ -4944,7 +4944,7 @@
    "level": "high"
   },
   {
-   "slug": "edina-virtual-pathway",
+   "slug": "edina-virtual-pa-mn",
    "name": "Edina Virtual Pathway",
    "nces": "271125012698",
    "state": "MN",
@@ -5035,7 +5035,7 @@
    "level": "high"
   },
   {
-   "slug": "ely-isd-696-credit-recovery",
+   "slug": "ely-isd-696-cred-mn",
    "name": "Ely ISD 696 Credit Recovery",
    "nces": "270022412984",
    "state": "MN",
@@ -5048,7 +5048,7 @@
    "level": "high"
   },
   {
-   "slug": "empower-learning-ctr",
+   "slug": "empower-learning-mn",
    "name": "Empower Learning Center",
    "nces": "271407004489",
    "state": "MN",
@@ -5074,7 +5074,7 @@
    "level": "high"
   },
   {
-   "slug": "f-royalton-credit-recovery",
+   "slug": "f-royalton-credi-mn",
    "name": "F.E.D. Royalton Credit Recovery",
    "nces": "270001413029",
    "state": "MN",
@@ -5084,6 +5084,19 @@
    "zip": "56373",
    "phone": "(218)631-3505",
    "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "face-to-face-aca-mn",
+   "name": "Face to Face Academy Online",
+   "nces": "270015712724",
+   "state": "MN",
+   "city": "Saint Paul",
+   "district": "Face to Face Academy",
+   "leaid": "2700157",
+   "zip": "55106",
+   "phone": "(651)772-5544",
+   "enrollment": 12,
    "level": "high"
   },
   {
@@ -5097,19 +5110,6 @@
    "zip": "55106",
    "phone": "(651)772-5544",
    "enrollment": 83,
-   "level": "high"
-  },
-  {
-   "slug": "face-to-face-acad-online",
-   "name": "Face to Face Academy Online",
-   "nces": "270015712724",
-   "state": "MN",
-   "city": "Saint Paul",
-   "district": "Face to Face Academy",
-   "leaid": "2700157",
-   "zip": "55106",
-   "phone": "(651)772-5544",
-   "enrollment": 12,
    "level": "high"
   },
   {
@@ -5152,7 +5152,7 @@
    "level": "high"
   },
   {
-   "slug": "fairview-alternative-hs",
+   "slug": "fairview-alterna-mn",
    "name": "Fairview Alternative High School",
    "nces": "273243004233",
    "state": "MN",
@@ -5178,20 +5178,7 @@
    "level": "middle"
   },
   {
-   "slug": "falcon-view-online-hs",
-   "name": "Falcon View Online High School",
-   "nces": "274106005263",
-   "state": "MN",
-   "city": "Stillwater",
-   "district": "Wabasha-Kellogg School District",
-   "leaid": "2741060",
-   "zip": "55082",
-   "phone": "(651)565-3559",
-   "enrollment": 187,
-   "level": "high"
-  },
-  {
-   "slug": "falcon-view-online-ms",
+   "slug": "falcon-vi-stillw-mn",
    "name": "Falcon View Online Middle School",
    "nces": "274106005488",
    "state": "MN",
@@ -5204,20 +5191,20 @@
    "level": "middle"
   },
   {
-   "slug": "falcons-online-acad-hs",
-   "name": "Falcons Online Academy-HS",
-   "nces": "271176005425",
+   "slug": "falcon-view-onli-mn",
+   "name": "Falcon View Online High School",
+   "nces": "274106005263",
    "state": "MN",
-   "city": "Faribault",
-   "district": "Faribault Public School District",
-   "leaid": "2711760",
-   "zip": "55021",
-   "phone": "(507)333-6224",
-   "enrollment": 62,
+   "city": "Stillwater",
+   "district": "Wabasha-Kellogg School District",
+   "leaid": "2741060",
+   "zip": "55082",
+   "phone": "(651)565-3559",
+   "enrollment": 187,
    "level": "high"
   },
   {
-   "slug": "falcons-online-acad-ms",
+   "slug": "falcons-o-fariba-mn",
    "name": "Falcons Online Academy-Middle",
    "nces": "271176005424",
    "state": "MN",
@@ -5228,6 +5215,19 @@
    "phone": "(507)333-6000",
    "enrollment": 9,
    "level": "middle"
+  },
+  {
+   "slug": "falcons-online-a-mn",
+   "name": "Falcons Online Academy-HS",
+   "nces": "271176005425",
+   "state": "MN",
+   "city": "Faribault",
+   "district": "Faribault Public School District",
+   "leaid": "2711760",
+   "zip": "55021",
+   "phone": "(507)333-6224",
+   "enrollment": 62,
+   "level": "high"
   },
   {
    "slug": "falls-secondary",
@@ -5243,7 +5243,7 @@
    "level": "high"
   },
   {
-   "slug": "faribault-allina-php",
+   "slug": "faribault-allina-mn",
    "name": "Faribault Allina PHP",
    "nces": "271176012914",
    "state": "MN",
@@ -5256,7 +5256,7 @@
    "level": "high"
   },
   {
-   "slug": "faribault-area-learning-ctr",
+   "slug": "faribault-area-l-mn",
    "name": "Faribault Area Learning Center",
    "nces": "271176001497",
    "state": "MN",
@@ -5308,6 +5308,19 @@
    "level": "high"
   },
   {
+   "slug": "farmingto-farmin-mn",
+   "name": "Farmington Online - Middle",
+   "nces": "271182012693",
+   "state": "MN",
+   "city": "Farmington",
+   "district": "Farmington Public School District",
+   "leaid": "2711820",
+   "zip": "55024",
+   "phone": "(651)463-5013",
+   "enrollment": null,
+   "level": "middle"
+  },
+  {
    "slug": "farmington-hs-mn",
    "name": "Farmington High School",
    "nces": "271182000568",
@@ -5321,7 +5334,7 @@
    "level": "high"
   },
   {
-   "slug": "farmington-online-hs",
+   "slug": "farmington-onlin-mn",
    "name": "Farmington Online - High",
    "nces": "271182012694",
    "state": "MN",
@@ -5334,20 +5347,7 @@
    "level": "high"
   },
   {
-   "slug": "farmington-online-ms",
-   "name": "Farmington Online - Middle",
-   "nces": "271182012693",
-   "state": "MN",
-   "city": "Farmington",
-   "district": "Farmington Public School District",
-   "leaid": "2711820",
-   "zip": "55024",
-   "phone": "(651)463-5013",
-   "enrollment": null,
-   "level": "middle"
-  },
-  {
-   "slug": "farnsworth-aerospace-upper",
+   "slug": "farnsworth-aeros-mn",
    "name": "Farnsworth Aerospace Upper",
    "nces": "273384001567",
    "state": "MN",
@@ -5360,7 +5360,7 @@
    "level": "middle"
   },
   {
-   "slug": "fed-staples-motley-credit-recovery",
+   "slug": "fed-staples-motl-mn",
    "name": "FED Staples-Motley Credit Recovery",
    "nces": "270001413021",
    "state": "MN",
@@ -5373,7 +5373,7 @@
    "level": "high"
   },
   {
-   "slug": "fergus-falls-area-learning-ctr",
+   "slug": "fergus-falls-are-mn",
    "name": "Fergus Falls Area Learning Center",
    "nces": "271188001021",
    "state": "MN",
@@ -5386,7 +5386,7 @@
    "level": "high"
   },
   {
-   "slug": "fertile-beltrami-secondary",
+   "slug": "fertile-beltrami-mn",
    "name": "Fertile-Beltrami Secondary",
    "nces": "271191000583",
    "state": "MN",
@@ -5399,7 +5399,7 @@
    "level": "high"
   },
   {
-   "slug": "fillmore-central-alp",
+   "slug": "fillmore-central-mn",
    "name": "Fillmore Central ALP",
    "nces": "270010005076",
    "state": "MN",
@@ -5412,7 +5412,7 @@
    "level": "high"
   },
   {
-   "slug": "fillmore-central-shs",
+   "slug": "fillmore-harmon-mn",
    "name": "Fillmore Central Senior High",
    "nces": "270010000691",
    "state": "MN",
@@ -5490,7 +5490,7 @@
    "level": "high"
   },
   {
-   "slug": "foley-intermediate-elem",
+   "slug": "foley-intermedia-mn",
    "name": "Foley Intermediate Elementary",
    "nces": "271224002270",
    "state": "MN",
@@ -5516,19 +5516,6 @@
    "level": "high"
   },
   {
-   "slug": "forest-lake-area-comm",
-   "name": "Forest Lake Area Community School",
-   "nces": "271227001725",
-   "state": "MN",
-   "city": "Forest Lake",
-   "district": "Forest Lake Public School District",
-   "leaid": "2712270",
-   "zip": "55025",
-   "phone": "(651)982-3171",
-   "enrollment": 113,
-   "level": "high"
-  },
-  {
    "slug": "forest-lake-area-hs",
    "name": "Forest Lake Area High School",
    "nces": "271227000595",
@@ -5539,6 +5526,19 @@
    "zip": "55025",
    "phone": "(651)982-8401",
    "enrollment": 1805,
+   "level": "high"
+  },
+  {
+   "slug": "forest-lake-area-mn",
+   "name": "Forest Lake Area Community School",
+   "nces": "271227001725",
+   "state": "MN",
+   "city": "Forest Lake",
+   "district": "Forest Lake Public School District",
+   "leaid": "2712270",
+   "zip": "55025",
+   "phone": "(651)982-3171",
+   "enrollment": 113,
    "level": "high"
   },
   {
@@ -5568,7 +5568,7 @@
    "level": "middle"
   },
   {
-   "slug": "forest-lake-therapeutic-education",
+   "slug": "forest-lake-ther-mn",
    "name": "Forest Lake Therapeutic Education",
    "nces": "271227012929",
    "state": "MN",
@@ -5620,20 +5620,7 @@
    "level": "high"
   },
   {
-   "slug": "franklin-middle-minneapolis-mn",
-   "name": "Franklin Middle",
-   "nces": "272124004882",
-   "state": "MN",
-   "city": "Minneapolis",
-   "district": "Minneapolis Public School District",
-   "leaid": "2721240",
-   "zip": "55411",
-   "phone": "(612)668-2600",
-   "enrollment": 254,
-   "level": "middle"
-  },
-  {
-   "slug": "franklin-middle-thief-river-falls-mn",
+   "slug": "franklin-m-thief-mn",
    "name": "Franklin Middle",
    "nces": "273885001674",
    "state": "MN",
@@ -5643,6 +5630,19 @@
    "zip": "56701",
    "phone": "(218)681-8813",
    "enrollment": 454,
+   "level": "middle"
+  },
+  {
+   "slug": "franklin-minnea-mn",
+   "name": "Franklin Middle",
+   "nces": "272124004882",
+   "state": "MN",
+   "city": "Minneapolis",
+   "district": "Minneapolis Public School District",
+   "leaid": "2721240",
+   "zip": "55411",
+   "phone": "(612)668-2600",
+   "enrollment": 254,
    "level": "middle"
   },
   {
@@ -5659,7 +5659,7 @@
    "level": "high"
   },
   {
-   "slug": "freshwater-education-alc",
+   "slug": "freshwater-educa-mn",
    "name": "Freshwater Education District ALC",
    "nces": "270001402222",
    "state": "MN",
@@ -5685,7 +5685,7 @@
    "level": "middle"
   },
   {
-   "slug": "fridley-middle-area-learning-ctr",
+   "slug": "fridley-middle-a-mn",
    "name": "Fridley Middle Area Learning Center",
    "nces": "271242003427",
    "state": "MN",
@@ -5698,7 +5698,7 @@
    "level": "middle"
   },
   {
-   "slug": "fridley-moore-lk-area-learning-ctr",
+   "slug": "fridley-moore-lk-mn",
    "name": "Fridley Moore Lk Area Learning Ctr",
    "nces": "271242002632",
    "state": "MN",
@@ -5750,7 +5750,7 @@
    "level": "middle"
   },
   {
-   "slug": "friendship-acad-arts-interm",
+   "slug": "friendship-acad-mn",
    "name": "Friendship Academy of Arts - Interm",
    "nces": "270019005280",
    "state": "MN",
@@ -5776,7 +5776,7 @@
    "level": "high"
   },
   {
-   "slug": "gateway-to-college-is",
+   "slug": "gateway-to-colle-mn",
    "name": "Gateway to College - IS",
    "nces": "270002505128",
    "state": "MN",
@@ -5789,7 +5789,7 @@
    "level": "high"
   },
   {
-   "slug": "gced-credit-recovery",
+   "slug": "gced-credit-reco-mn",
    "name": "GCED Credit Recovery",
    "nces": "279144312738",
    "state": "MN",
@@ -5854,7 +5854,7 @@
    "level": "middle"
   },
   {
-   "slug": "glacial-ridge-transitional-skills-p",
+   "slug": "glacial-ridge-tr-mn",
    "name": "Glacial Ridge Transitional Skills P",
    "nces": "270004005080",
    "state": "MN",
@@ -5867,7 +5867,7 @@
    "level": "high"
   },
   {
-   "slug": "glencoe-silver-lake-shs",
+   "slug": "glencoe-silver-l-mn",
    "name": "Glencoe-Silver Lake Senior High",
    "nces": "270012800630",
    "state": "MN",
@@ -5880,7 +5880,7 @@
    "level": "high"
   },
   {
-   "slug": "glenville-emmons-secondary",
+   "slug": "glenville-emmons-mn",
    "name": "Glenville-Emmons Secondary",
    "nces": "270014800635",
    "state": "MN",
@@ -5893,7 +5893,7 @@
    "level": "high"
   },
   {
-   "slug": "global-arts-plus-upper",
+   "slug": "global-arts-plus-mn",
    "name": "Global Arts Plus Upper",
    "nces": "273384001612",
    "state": "MN",
@@ -5919,7 +5919,7 @@
    "level": "middle"
   },
   {
-   "slug": "goodhue-high-credit-recovery",
+   "slug": "goodhue-high-cre-mn",
    "name": "Goodhue High School Credit Recovery",
    "nces": "279144304913",
    "state": "MN",
@@ -5971,20 +5971,7 @@
    "level": "high"
   },
   {
-   "slug": "granada-huntley-chain-high-sch",
-   "name": "Granada Huntley East Chain High Sch",
-   "nces": "271304000155",
-   "state": "MN",
-   "city": "Granada",
-   "district": "Granada Huntley East Chain",
-   "leaid": "2713040",
-   "zip": "56039",
-   "phone": "(507)447-2211",
-   "enrollment": 98,
-   "level": "high"
-  },
-  {
-   "slug": "granada-huntley-chain-middle-s",
+   "slug": "granada-h-granad-mn",
    "name": "Granada Huntley East Chain Middle S",
    "nces": "271304005153",
    "state": "MN",
@@ -5995,6 +5982,19 @@
    "phone": "(507)447-2211",
    "enrollment": 81,
    "level": "middle"
+  },
+  {
+   "slug": "granada-huntley-mn",
+   "name": "Granada Huntley East Chain High Sch",
+   "nces": "271304000155",
+   "state": "MN",
+   "city": "Granada",
+   "district": "Granada Huntley East Chain",
+   "leaid": "2713040",
+   "zip": "56039",
+   "phone": "(507)447-2211",
+   "enrollment": 98,
+   "level": "high"
   },
   {
    "slug": "grand-marais-comm",
@@ -6036,7 +6036,7 @@
    "level": "high"
   },
   {
-   "slug": "grand-rapids-area-learning-ctr",
+   "slug": "grand-rapids-are-mn",
    "name": "Grand Rapids Area Learning Center",
    "nces": "271317002332",
    "state": "MN",
@@ -6088,7 +6088,7 @@
    "level": "high"
   },
   {
-   "slug": "great-rivers-adult-education",
+   "slug": "great-rivers-adu-mn",
    "name": "Great Rivers Adult Education",
    "nces": "273381001793",
    "state": "MN",
@@ -6101,7 +6101,7 @@
    "level": "high"
   },
   {
-   "slug": "greenbush-middle-river-secondary",
+   "slug": "greenbush-middle-mn",
    "name": "Greenbush-Middle River Secondary",
    "nces": "270010700921",
    "state": "MN",
@@ -6166,7 +6166,7 @@
    "level": "middle"
   },
   {
-   "slug": "guadalupe-alternative-programs",
+   "slug": "guadalupe-altern-mn",
    "name": "Guadalupe Alternative Programs",
    "nces": "273384001489",
    "state": "MN",
@@ -6218,7 +6218,7 @@
    "level": "high"
   },
   {
-   "slug": "harrison-education-ctr",
+   "slug": "harrison-educati-mn",
    "name": "Harrison Education Center",
    "nces": "272124001915",
    "state": "MN",
@@ -6231,7 +6231,7 @@
    "level": "high"
   },
   {
-   "slug": "hastings-alternative-ctr",
+   "slug": "hastings-alterna-mn",
    "name": "Hastings Alternative Center",
    "nces": "271353002754",
    "state": "MN",
@@ -6283,7 +6283,7 @@
    "level": "high"
   },
   {
-   "slug": "hayfield-secondary-mn",
+   "slug": "hayfield-seconda-mn",
    "name": "Hayfield Secondary",
    "nces": "271359000702",
    "state": "MN",
@@ -6296,7 +6296,7 @@
    "level": "high"
   },
   {
-   "slug": "headwaters-educ-learning-program",
+   "slug": "headwaters-educ-mn",
    "name": "Headwaters Educ Learning Program",
    "nces": "272808000864",
    "state": "MN",
@@ -6322,7 +6322,7 @@
    "level": "high"
   },
   {
-   "slug": "heartland-girls-ranch",
+   "slug": "heartland-girls-mn",
    "name": "Heartland Girls Ranch",
    "nces": "270447004182",
    "state": "MN",
@@ -6348,7 +6348,7 @@
    "level": "high"
   },
   {
-   "slug": "hendricks-learning-ctr-credit",
+   "slug": "hendricks-learni-mn",
    "name": "Hendricks Learning Center - Credit",
    "nces": "270008605457",
    "state": "MN",
@@ -6361,7 +6361,7 @@
    "level": "high"
   },
   {
-   "slug": "hennepin-gateway-to-college",
+   "slug": "hennepin-gateway-mn",
    "name": "Hennepin Gateway to College",
    "nces": "270002504618",
    "state": "MN",
@@ -6413,7 +6413,7 @@
    "level": "high"
   },
   {
-   "slug": "heritage-stem-magnet",
+   "slug": "heritage-stem-ma-mn",
    "name": "Heritage E-Stem Magnet School",
    "nces": "274227001774",
    "state": "MN",
@@ -6439,7 +6439,7 @@
    "level": "high"
   },
   {
-   "slug": "hermantown-alternative-learning-prg",
+   "slug": "hermantown-alter-mn",
    "name": "Hermantown Alternative Learning Prg",
    "nces": "271392004370",
    "state": "MN",
@@ -6478,7 +6478,7 @@
    "level": "high"
   },
   {
-   "slug": "heron-lake-okabena-secondary",
+   "slug": "heron-lake-okabe-mn",
    "name": "Heron Lake-Okabena Secondary",
    "nces": "271393000017",
    "state": "MN",
@@ -6517,7 +6517,7 @@
    "level": "high"
   },
   {
-   "slug": "hiawatha-college-prep-northrop",
+   "slug": "hiawatha-college-mn",
    "name": "Hiawatha College Prep - Northrop",
    "nces": "270028805141",
    "state": "MN",
@@ -6530,7 +6530,7 @@
    "level": "middle"
   },
   {
-   "slug": "hiawatha-collegiate-hs",
+   "slug": "hiawatha-collegi-mn",
    "name": "Hiawatha Collegiate High School",
    "nces": "270028804862",
    "state": "MN",
@@ -6673,7 +6673,7 @@
    "level": "high"
   },
   {
-   "slug": "hills-beaver-creek-secondary",
+   "slug": "hills-beaver-cre-mn",
    "name": "Hills-Beaver Creek Secondary",
    "nces": "271404000727",
    "state": "MN",
@@ -6699,7 +6699,7 @@
    "level": "high"
   },
   {
-   "slug": "hinckley-finlayson-secondary",
+   "slug": "hinckley-finlays-mn",
    "name": "Hinckley-Finlayson Secondary",
    "nces": "271407000729",
    "state": "MN",
@@ -6712,7 +6712,7 @@
    "level": "high"
   },
   {
-   "slug": "hlww-alternative-learning-program",
+   "slug": "hlww-alternative-mn",
    "name": "Hlww Alternative Learning Program",
    "nces": "270012304414",
    "state": "MN",
@@ -6725,20 +6725,7 @@
    "level": "high"
   },
   {
-   "slug": "hmong-college-prep-acad-hs",
-   "name": "Hmong College Prep Academy Hs",
-   "nces": "270034204092",
-   "state": "MN",
-   "city": "Saint Paul",
-   "district": "Hmong College Prep Academy",
-   "leaid": "2700342",
-   "zip": "55108",
-   "phone": "(651)209-8002",
-   "enrollment": 791,
-   "level": "high"
-  },
-  {
-   "slug": "hmong-college-prep-acad-ms",
+   "slug": "hmong-coll-saint-mn",
    "name": "Hmong College Prep Academy MS",
    "nces": "270034203700",
    "state": "MN",
@@ -6749,6 +6736,19 @@
    "phone": "(651)209-8002",
    "enrollment": 724,
    "level": "middle"
+  },
+  {
+   "slug": "hmong-college-pr-mn",
+   "name": "Hmong College Prep Academy Hs",
+   "nces": "270034204092",
+   "state": "MN",
+   "city": "Saint Paul",
+   "district": "Hmong College Prep Academy",
+   "leaid": "2700342",
+   "zip": "55108",
+   "phone": "(651)209-8002",
+   "enrollment": 791,
+   "level": "high"
   },
   {
    "slug": "hoa-high-school",
@@ -6777,7 +6777,7 @@
    "level": "middle"
   },
   {
-   "slug": "hoffman-learning-ctr",
+   "slug": "hoffman-learning-mn",
    "name": "Hoffman Learning Center",
    "nces": "273387000973",
    "state": "MN",
@@ -6790,7 +6790,7 @@
    "level": "high"
   },
   {
-   "slug": "holdingford-secondary",
+   "slug": "holdingford-seco-mn",
    "name": "Holdingford Secondary",
    "nces": "271419000733",
    "state": "MN",
@@ -6894,20 +6894,7 @@
    "level": "high"
   },
   {
-   "slug": "howard-lake-waverly-winsted-ms",
-   "name": "Howard Lake-Waverly-Winsted Middle",
-   "nces": "270012303350",
-   "state": "MN",
-   "city": "Howard Lake",
-   "district": "Howard Lake-Waverly-Winsted",
-   "leaid": "2700123",
-   "zip": "55349",
-   "phone": "(320)543-4660",
-   "enrollment": 393,
-   "level": "middle"
-  },
-  {
-   "slug": "howard-lake-waverly-winsted-sec",
+   "slug": "howard-la-howard-mn",
    "name": "Howard Lake-Waverly-Winsted Sec.",
    "nces": "270012300751",
    "state": "MN",
@@ -6920,7 +6907,20 @@
    "level": "high"
   },
   {
-   "slug": "hs-extended-year-program",
+   "slug": "howard-lake-wave-mn",
+   "name": "Howard Lake-Waverly-Winsted Middle",
+   "nces": "270012303350",
+   "state": "MN",
+   "city": "Howard Lake",
+   "district": "Howard Lake-Waverly-Winsted",
+   "leaid": "2700123",
+   "zip": "55349",
+   "phone": "(320)543-4660",
+   "enrollment": 393,
+   "level": "middle"
+  },
+  {
+   "slug": "hs-extended-year-mn",
    "name": "Hs Extended Year Program",
    "nces": "271023004334",
    "state": "MN",
@@ -6972,7 +6972,7 @@
    "level": "middle"
   },
   {
-   "slug": "hutchinson-night-alt-learning-ctr",
+   "slug": "hutchinson-night-mn",
    "name": "Hutchinson Night Alt Learning Ctr",
    "nces": "271497003632",
    "state": "MN",
@@ -6998,7 +6998,7 @@
    "level": "high"
   },
   {
-   "slug": "hutchinson-transition-assistance-pg",
+   "slug": "hutchinson-trans-mn",
    "name": "Hutchinson Transition Assistance Pg",
    "nces": "271497003524",
    "state": "MN",
@@ -7024,7 +7024,7 @@
    "level": "middle"
   },
   {
-   "slug": "infinity-minnesota-digital-acad",
+   "slug": "infinity-minneso-mn",
    "name": "Infinity: Minnesota Digital Academy",
    "nces": "270031204301",
    "state": "MN",
@@ -7037,7 +7037,7 @@
    "level": "high"
   },
   {
-   "slug": "innovation-sci-tech-ms",
+   "slug": "innovation-sci-t-mn",
    "name": "Innovation Sci & Tech Middle",
    "nces": "270046412839",
    "state": "MN",
@@ -7076,20 +7076,7 @@
    "level": "high"
   },
   {
-   "slug": "int-falls-isd-361-alc-program",
-   "name": "Int'l Falls ISD 361 ALC Program",
-   "nces": "270022404905",
-   "state": "MN",
-   "city": "International Falls",
-   "district": "Northland Learning Center",
-   "leaid": "2700224",
-   "zip": "56649",
-   "phone": "(218)741-9201",
-   "enrollment": 26,
-   "level": "high"
-  },
-  {
-   "slug": "int-falls-isd-361-credit-recovery",
+   "slug": "int-falls-intern-mn",
    "name": "Int'l Falls ISD 361 Credit Recovery",
    "nces": "270022412982",
    "state": "MN",
@@ -7102,7 +7089,20 @@
    "level": "high"
   },
   {
-   "slug": "integrated-arts-acad",
+   "slug": "int-falls-isd-36-mn",
+   "name": "Int'l Falls ISD 361 ALC Program",
+   "nces": "270022404905",
+   "state": "MN",
+   "city": "International Falls",
+   "district": "Northland Learning Center",
+   "leaid": "2700224",
+   "zip": "56649",
+   "phone": "(218)741-9201",
+   "enrollment": 26,
+   "level": "high"
+  },
+  {
+   "slug": "integrated-arts-mn",
    "name": "Integrated Arts Academy",
    "nces": "270819004310",
    "state": "MN",
@@ -7115,7 +7115,7 @@
    "level": "high"
   },
   {
-   "slug": "intensive-interagency-program",
+   "slug": "intensive-intera-mn",
    "name": "Intensive Interagency Program",
    "nces": "270004003643",
    "state": "MN",
@@ -7128,7 +7128,7 @@
    "level": "high"
   },
   {
-   "slug": "inver-grove-heights-ms",
+   "slug": "inver-grove-heig-mn",
    "name": "Inver Grove Heights Middle",
    "nces": "271503000765",
    "state": "MN",
@@ -7180,7 +7180,7 @@
    "level": "high"
   },
   {
-   "slug": "is-alternative-program-tap",
+   "slug": "is-alternative-p-mn",
    "name": "Is the Alternative Program (Tap)",
    "nces": "274216003520",
    "state": "MN",
@@ -7206,7 +7206,7 @@
    "level": "middle"
   },
   {
-   "slug": "isd-181-learning-ctr",
+   "slug": "isd-181-learning-mn",
    "name": "Isd 181 Learning Center",
    "nces": "270609001874",
    "state": "MN",
@@ -7219,7 +7219,7 @@
    "level": "high"
   },
   {
-   "slug": "isle-area-learning-ctr",
+   "slug": "isle-area-learni-mn",
    "name": "Isle Area Learning Center",
    "nces": "271551002819",
    "state": "MN",
@@ -7245,7 +7245,7 @@
    "level": "high"
   },
   {
-   "slug": "ivan-sand-after-credit-recov",
+   "slug": "ivan-sand-after-mn",
    "name": "Ivan Sand After School Credit Recov",
    "nces": "271137003365",
    "state": "MN",
@@ -7284,7 +7284,7 @@
    "level": "high"
   },
   {
-   "slug": "ivan-sand-comm-summer",
+   "slug": "ivan-sand-comm-s-mn",
    "name": "Ivan Sand Community School Summer",
    "nces": "271137003366",
    "state": "MN",
@@ -7297,7 +7297,7 @@
    "level": "high"
   },
   {
-   "slug": "ivan-sand-middle-alc",
+   "slug": "ivan-sand-middle-mn",
    "name": "Ivan Sand Middle School ALC",
    "nces": "271137005158",
    "state": "MN",
@@ -7310,20 +7310,20 @@
    "level": "middle"
   },
   {
-   "slug": "jackson-co-central-credit-recovery",
-   "name": "Jackson Co Central Credit Recovery",
-   "nces": "270008605452",
+   "slug": "jackson-c-jackso-mn",
+   "name": "Jackson County Central Senior High",
+   "nces": "270023100773",
    "state": "MN",
    "city": "Jackson",
-   "district": "Region 6 and 8-SW/WC Service Coop",
-   "leaid": "2700086",
+   "district": "Jackson County Central School Dist.",
+   "leaid": "2700231",
    "zip": "56143",
    "phone": "(507)847-5310",
-   "enrollment": null,
+   "enrollment": 332,
    "level": "high"
   },
   {
-   "slug": "jackson-co-central-ms",
+   "slug": "jackson-c-lakefi-mn",
    "name": "Jackson County Central Middle",
    "nces": "270023102042",
    "state": "MN",
@@ -7336,16 +7336,16 @@
    "level": "middle"
   },
   {
-   "slug": "jackson-co-central-shs",
-   "name": "Jackson County Central Senior High",
-   "nces": "270023100773",
+   "slug": "jackson-co-centr-mn",
+   "name": "Jackson Co Central Credit Recovery",
+   "nces": "270008605452",
    "state": "MN",
    "city": "Jackson",
-   "district": "Jackson County Central School Dist.",
-   "leaid": "2700231",
+   "district": "Region 6 and 8-SW/WC Service Coop",
+   "leaid": "2700086",
    "zip": "56143",
    "phone": "(507)847-5310",
-   "enrollment": 332,
+   "enrollment": null,
    "level": "high"
   },
   {
@@ -7362,7 +7362,7 @@
    "level": "middle"
   },
   {
-   "slug": "janesville-waldorf-pemberton-sec",
+   "slug": "janesville-waldo-mn",
    "name": "Janesville-Waldorf-Pemberton Sec",
    "nces": "279145102330",
    "state": "MN",
@@ -7401,7 +7401,7 @@
    "level": "high"
   },
   {
-   "slug": "jennings-online-program",
+   "slug": "jennings-online-mn",
    "name": "Jennings Online Program",
    "nces": "270015212952",
    "state": "MN",
@@ -7466,7 +7466,7 @@
    "level": "high"
   },
   {
-   "slug": "jordan-credit-recovery",
+   "slug": "jordan-credit-re-mn",
    "name": "Jordan Credit Recovery",
    "nces": "270042012946",
    "state": "MN",
@@ -7609,20 +7609,7 @@
    "level": "high"
   },
   {
-   "slug": "kasson-mantorville-ms",
-   "name": "Kasson-Mantorville Middle School",
-   "nces": "271698002243",
-   "state": "MN",
-   "city": "Kasson",
-   "district": "Kasson-Mantorville School District",
-   "leaid": "2716980",
-   "zip": "55944",
-   "phone": "(507)634-4030",
-   "enrollment": 685,
-   "level": "middle"
-  },
-  {
-   "slug": "kasson-mantorville-shs",
+   "slug": "kasson-ma-kasson-mn",
    "name": "Kasson-Mantorville Senior High",
    "nces": "271698000784",
    "state": "MN",
@@ -7633,6 +7620,19 @@
    "phone": "(507)634-2961",
    "enrollment": 671,
    "level": "high"
+  },
+  {
+   "slug": "kasson-mantorvil-mn",
+   "name": "Kasson-Mantorville Middle School",
+   "nces": "271698002243",
+   "state": "MN",
+   "city": "Kasson",
+   "district": "Kasson-Mantorville School District",
+   "leaid": "2716980",
+   "zip": "55944",
+   "phone": "(507)634-4030",
+   "enrollment": 685,
+   "level": "middle"
   },
   {
    "slug": "kato-public-ch",
@@ -7674,7 +7674,7 @@
    "level": "middle"
   },
   {
-   "slug": "kennedy-hs-bloomington-mn",
+   "slug": "kennedy-h-bloomi-mn",
    "name": "Kennedy High School",
    "nces": "270579000220",
    "state": "MN",
@@ -7687,7 +7687,7 @@
    "level": "high"
   },
   {
-   "slug": "kennedy-hs-fergus-falls-mn",
+   "slug": "kennedy-h-fergus-mn",
    "name": "Kennedy High School",
    "nces": "271188000578",
    "state": "MN",
@@ -7726,7 +7726,20 @@
    "level": "middle"
   },
   {
-   "slug": "kenyon-wanamingo-high-credit",
+   "slug": "kenyon-wa-kenyon-mn",
+   "name": "Kenyon-Wanamingo Senior High",
+   "nces": "271710000793",
+   "state": "MN",
+   "city": "Kenyon",
+   "district": "Kenyon-Wanamingo School District",
+   "leaid": "2717100",
+   "zip": "55946",
+   "phone": "(507)789-6186",
+   "enrollment": 230,
+   "level": "high"
+  },
+  {
+   "slug": "kenyon-wanamingo-mn",
    "name": "Kenyon-Wanamingo High School Credit",
    "nces": "279144305110",
    "state": "MN",
@@ -7750,19 +7763,6 @@
    "phone": "(507)789-6186",
    "enrollment": 216,
    "level": "middle"
-  },
-  {
-   "slug": "kenyon-wanamingo-shs",
-   "name": "Kenyon-Wanamingo Senior High",
-   "nces": "271710000793",
-   "state": "MN",
-   "city": "Kenyon",
-   "district": "Kenyon-Wanamingo School District",
-   "leaid": "2717100",
-   "zip": "55946",
-   "phone": "(507)789-6186",
-   "enrollment": 230,
-   "level": "high"
   },
   {
    "slug": "kerkhoven-secondary",
@@ -7817,7 +7817,7 @@
    "level": "middle"
   },
   {
-   "slug": "kittson-central-secondary",
+   "slug": "kittson-central-mn",
    "name": "Kittson Central Secondary",
    "nces": "279144702316",
    "state": "MN",
@@ -7856,7 +7856,7 @@
    "level": "high"
   },
   {
-   "slug": "kokesh-area-learning-ctr",
+   "slug": "kokesh-area-lear-mn",
    "name": "Kokesh Area Learning Center",
    "nces": "272505000959",
    "state": "MN",
@@ -7869,7 +7869,7 @@
    "level": "high"
   },
   {
-   "slug": "la-crescent-hokah-ms",
+   "slug": "la-crescent-hoka-mn",
    "name": "La Crescent-Hokah Middle School",
    "nces": "271725004238",
    "state": "MN",
@@ -7882,7 +7882,7 @@
    "level": "middle"
   },
   {
-   "slug": "la-crescent-sec-montessori-stem",
+   "slug": "la-crescent-sec-mn",
    "name": "La Crescent Sec Montessori/STEM",
    "nces": "270017804750",
    "state": "MN",
@@ -7908,20 +7908,7 @@
    "level": "high"
   },
   {
-   "slug": "lac-qui-parle-valley-ms",
-   "name": "Lac Qui Parle Valley Middle School",
-   "nces": "270012503893",
-   "state": "MN",
-   "city": "Madison",
-   "district": "Lac qui Parle Valley Schools",
-   "leaid": "2700125",
-   "zip": "56256",
-   "phone": "(320)752-4807",
-   "enrollment": 129,
-   "level": "middle"
-  },
-  {
-   "slug": "lac-qui-parle-valley-secondary",
+   "slug": "lac-qui-p-madiso-mn",
    "name": "Lac Qui Parle Valley Secondary",
    "nces": "270012502260",
    "state": "MN",
@@ -7932,6 +7919,19 @@
    "phone": "(320)752-4480",
    "enrollment": 380,
    "level": "high"
+  },
+  {
+   "slug": "lac-qui-parle-va-mn",
+   "name": "Lac Qui Parle Valley Middle School",
+   "nces": "270012503893",
+   "state": "MN",
+   "city": "Madison",
+   "district": "Lac qui Parle Valley Schools",
+   "leaid": "2700125",
+   "zip": "56256",
+   "phone": "(320)752-4807",
+   "enrollment": 129,
+   "level": "middle"
   },
   {
    "slug": "lacrescent-gr-9-12",
@@ -7960,7 +7960,7 @@
    "level": "high"
   },
   {
-   "slug": "lake-benton-secondary",
+   "slug": "lake-benton-seco-mn",
    "name": "Lake Benton Secondary",
    "nces": "271746000802",
    "state": "MN",
@@ -7973,7 +7973,7 @@
    "level": "high"
   },
   {
-   "slug": "lake-city-credit-recovery",
+   "slug": "lake-city-credit-mn",
    "name": "Lake City Credit Recovery",
    "nces": "279144305058",
    "state": "MN",
@@ -7986,7 +7986,7 @@
    "level": "high"
   },
   {
-   "slug": "lake-crystal-wellcome-mem-sec",
+   "slug": "lake-crystal-wel-mn",
    "name": "Lake Crystal-Wellcome Memorial Sec",
    "nces": "279144502312",
    "state": "MN",
@@ -8012,7 +8012,7 @@
    "level": "middle"
   },
   {
-   "slug": "lake-park-audubon-hs",
+   "slug": "lake-park-audubo-mn",
    "name": "Lake Park Audubon High School",
    "nces": "270016200812",
    "state": "MN",
@@ -8025,7 +8025,7 @@
    "level": "high"
   },
   {
-   "slug": "lake-park-audubon-ms",
+   "slug": "lake-park-lake-p-mn",
    "name": "Lake Park Audubon Middle School",
    "nces": "270016212935",
    "state": "MN",
@@ -8038,7 +8038,7 @@
    "level": "middle"
   },
   {
-   "slug": "lake-woods-secondary",
+   "slug": "lake-woods-secon-mn",
    "name": "Lake of the Woods Secondary",
    "nces": "271757000809",
    "state": "MN",
@@ -8077,7 +8077,7 @@
    "level": "high"
   },
   {
-   "slug": "lakeside-learning-ctr",
+   "slug": "lakeside-learnin-mn",
    "name": "Lakeside Learning Center",
    "nces": "270444004194",
    "state": "MN",
@@ -8103,6 +8103,19 @@
    "level": "high"
   },
   {
+   "slug": "lakeville-lakevi-mn",
+   "name": "Lakeville Online Academy-Middle",
+   "nces": "271778005347",
+   "state": "MN",
+   "city": "Lakeville",
+   "district": "Lakeville Area Schools",
+   "leaid": "2717780",
+   "zip": "55044",
+   "phone": "(952)232-2023",
+   "enrollment": 50,
+   "level": "middle"
+  },
+  {
    "slug": "lakeville-n-hs",
    "name": "Lakeville North High",
    "nces": "271778000817",
@@ -8116,7 +8129,7 @@
    "level": "high"
   },
   {
-   "slug": "lakeville-online-acad-hs",
+   "slug": "lakeville-online-mn",
    "name": "Lakeville Online Academy-High",
    "nces": "271778004309",
    "state": "MN",
@@ -8129,20 +8142,7 @@
    "level": "high"
   },
   {
-   "slug": "lakeville-online-acad-ms",
-   "name": "Lakeville Online Academy-Middle",
-   "nces": "271778005347",
-   "state": "MN",
-   "city": "Lakeville",
-   "district": "Lakeville Area Schools",
-   "leaid": "2717780",
-   "zip": "55044",
-   "phone": "(952)232-2023",
-   "enrollment": 50,
-   "level": "middle"
-  },
-  {
-   "slug": "lakeville-pathways-acad",
+   "slug": "lakeville-pathwa-mn",
    "name": "Lakeville Pathways Academy",
    "nces": "271778002804",
    "state": "MN",
@@ -8220,7 +8220,7 @@
    "level": "high"
   },
   {
-   "slug": "laura-jeffrey-acad-ch",
+   "slug": "laura-jeffrey-ac-mn",
    "name": "Laura Jeffrey Academy Charter",
    "nces": "270029203713",
    "state": "MN",
@@ -8233,7 +8233,7 @@
    "level": "middle"
   },
   {
-   "slug": "laurentian-environmental-ctr",
+   "slug": "laurentian-envir-mn",
    "name": "Laurentian Environmental Center",
    "nces": "272295002828",
    "state": "MN",
@@ -8259,7 +8259,7 @@
    "level": "high"
   },
   {
-   "slug": "le-sueur-henderson-middle-hs",
+   "slug": "le-sueur-henders-mn",
    "name": "Le Sueur-Henderson Middle/High",
    "nces": "271807000047",
    "state": "MN",
@@ -8285,7 +8285,7 @@
    "level": "high"
   },
   {
-   "slug": "leap-launching-emerging-adults-prg",
+   "slug": "leap-launching-e-mn",
    "name": "LEAP Launching Emerging Adults Prg",
    "nces": "273180005197",
    "state": "MN",
@@ -8337,7 +8337,7 @@
    "level": "high"
   },
   {
-   "slug": "lester-prairie-secondary",
+   "slug": "lester-prairie-s-mn",
    "name": "Lester Prairie Secondary",
    "nces": "270264000049",
    "state": "MN",
@@ -8363,7 +8363,7 @@
    "level": "middle"
   },
   {
-   "slug": "level-up-acad-virtual-ms",
+   "slug": "level-up-acad-vi-mn",
    "name": "Level Up Academy Virtual Middle",
    "nces": "270040805553",
    "state": "MN",
@@ -8389,7 +8389,7 @@
    "level": "middle"
   },
   {
-   "slug": "lewiston-altura-secondary",
+   "slug": "lewiston-altura-mn",
    "name": "Lewiston-Altura Secondary",
    "nces": "271809000836",
    "state": "MN",
@@ -8402,7 +8402,7 @@
    "level": "high"
   },
   {
-   "slug": "life-lines-adult-connection",
+   "slug": "life-lines-adult-mn",
    "name": "Life Lines Adult Connection",
    "nces": "271878000347",
    "state": "MN",
@@ -8467,20 +8467,7 @@
    "level": "middle"
   },
   {
-   "slug": "lincoln-secondary-esko-mn",
-   "name": "Lincoln Secondary",
-   "nces": "273888001681",
-   "state": "MN",
-   "city": "Esko",
-   "district": "Esko Public School District",
-   "leaid": "2738880",
-   "zip": "55733",
-   "phone": "(218)879-4673",
-   "enrollment": 603,
-   "level": "high"
-  },
-  {
-   "slug": "lincoln-secondary-lake-city-mn",
+   "slug": "lincoln-s-lake-c-mn",
    "name": "Lincoln Secondary",
    "nces": "271752000804",
    "state": "MN",
@@ -8490,6 +8477,19 @@
    "zip": "55041",
    "phone": "(651)345-4553",
    "enrollment": 597,
+   "level": "high"
+  },
+  {
+   "slug": "lincoln-sec-esko-mn",
+   "name": "Lincoln Secondary",
+   "nces": "273888001681",
+   "state": "MN",
+   "city": "Esko",
+   "district": "Esko Public School District",
+   "leaid": "2738880",
+   "zip": "55733",
+   "phone": "(218)879-4673",
+   "enrollment": 603,
    "level": "high"
   },
   {
@@ -8506,7 +8506,7 @@
    "level": "high"
   },
   {
-   "slug": "lion-program-alternative-education",
+   "slug": "lion-program-alt-mn",
    "name": "LION Program-Alternative Education",
    "nces": "272397005208",
    "state": "MN",
@@ -8532,7 +8532,7 @@
    "level": "high"
   },
   {
-   "slug": "lionsgate-acad-lynx-program",
+   "slug": "lionsgate-acad-l-mn",
    "name": "Lionsgate Academy - Lynx Program",
    "nces": "270031504868",
    "state": "MN",
@@ -8545,7 +8545,7 @@
    "level": "high"
   },
   {
-   "slug": "lionsgate-acad-minnetonka",
+   "slug": "lionsgate-acad-m-mn",
    "name": "Lionsgate Academy - Minnetonka",
    "nces": "270031504325",
    "state": "MN",
@@ -8558,7 +8558,7 @@
    "level": "high"
   },
   {
-   "slug": "lionsgate-acad-shoreview",
+   "slug": "lionsgate-acad-s-mn",
    "name": "Lionsgate Academy - Shoreview",
    "nces": "270031505148",
    "state": "MN",
@@ -8584,7 +8584,7 @@
    "level": "high"
   },
   {
-   "slug": "litchfield-area-learning-program",
+   "slug": "litchfield-area-mn",
    "name": "Litchfield Area Learning Program",
    "nces": "271821003075",
    "state": "MN",
@@ -8623,7 +8623,7 @@
    "level": "high"
   },
   {
-   "slug": "little-falls-continuing-education",
+   "slug": "little-falls-con-mn",
    "name": "Little Falls Continuing Education",
    "nces": "271824002780",
    "state": "MN",
@@ -8662,7 +8662,7 @@
    "level": "high"
   },
   {
-   "slug": "littlefork-big-falls-secondary",
+   "slug": "littlefork-big-f-mn",
    "name": "Littlefork-Big Falls Secondary",
    "nces": "271827000848",
    "state": "MN",
@@ -8675,7 +8675,7 @@
    "level": "high"
   },
   {
-   "slug": "long-prairie-grey-eagle-secondary",
+   "slug": "long-prairie-gre-mn",
    "name": "Long Prairie-Grey Eagle Secondary",
    "nces": "270010900850",
    "state": "MN",
@@ -8688,7 +8688,7 @@
    "level": "high"
   },
   {
-   "slug": "longfellow-alternative-hs",
+   "slug": "longfellow-alter-mn",
    "name": "Longfellow Alternative High",
    "nces": "272124003106",
    "state": "MN",
@@ -8698,19 +8698,6 @@
    "zip": "55406",
    "phone": "(612)668-4700",
    "enrollment": 50,
-   "level": "high"
-  },
-  {
-   "slug": "loring-nicollet-high-extended",
-   "name": "Loring-Nicollet High Extended",
-   "nces": "272124004934",
-   "state": "MN",
-   "city": "Minneapolis",
-   "district": "Minneapolis Public School District",
-   "leaid": "2721240",
-   "zip": "55403",
-   "phone": "(612)872-3626",
-   "enrollment": null,
    "level": "high"
   },
   {
@@ -8727,7 +8714,20 @@
    "level": "high"
   },
   {
-   "slug": "luverne-alternative-program",
+   "slug": "loring-nicollet-mn",
+   "name": "Loring-Nicollet High Extended",
+   "nces": "272124004934",
+   "state": "MN",
+   "city": "Minneapolis",
+   "district": "Minneapolis Public School District",
+   "leaid": "2721240",
+   "zip": "55403",
+   "phone": "(612)872-3626",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "luverne-alternat-mn",
    "name": "Luverne Alternative Program",
    "nces": "271833012683",
    "state": "MN",
@@ -8792,7 +8792,7 @@
    "level": "middle"
   },
   {
-   "slug": "lynd-learning-ctr-credit-recover",
+   "slug": "lynd-learning-ct-mn",
    "name": "Lynd Learning Center Credit Recover",
    "nces": "270008605456",
    "state": "MN",
@@ -8831,7 +8831,7 @@
    "level": "high"
   },
   {
-   "slug": "mabel-canton-secondary",
+   "slug": "mabel-canton-sec-mn",
    "name": "Mabel-Canton Secondary",
    "nces": "271854000858",
    "state": "MN",
@@ -8870,7 +8870,7 @@
    "level": "high"
   },
   {
-   "slug": "mahnomen-area-learning-ctr",
+   "slug": "mahnomen-area-le-mn",
    "name": "Mahnomen Area Learning Center",
    "nces": "271866002333",
    "state": "MN",
@@ -9013,7 +9013,7 @@
    "level": "high"
   },
   {
-   "slug": "maple-lake-secondary",
+   "slug": "maple-lake-secon-mn",
    "name": "Maple Lake Secondary",
    "nces": "271881000886",
    "state": "MN",
@@ -9026,7 +9026,7 @@
    "level": "high"
   },
   {
-   "slug": "maple-river-secondary",
+   "slug": "maple-river-seco-mn",
    "name": "Maple River Secondary",
    "nces": "270000600888",
    "state": "MN",
@@ -9039,7 +9039,7 @@
    "level": "high"
   },
   {
-   "slug": "mariner-area-learning-ctr",
+   "slug": "mariner-area-lea-mn",
    "name": "Mariner Area Learning Center",
    "nces": "274236003162",
    "state": "MN",
@@ -9065,7 +9065,7 @@
    "level": "middle"
   },
   {
-   "slug": "marshall-area-learning-ctr",
+   "slug": "marshall-area-le-mn",
    "name": "Marshall Area Learning Center",
    "nces": "271894002816",
    "state": "MN",
@@ -9078,7 +9078,7 @@
    "level": "high"
   },
   {
-   "slug": "marshall-career-tech-insti",
+   "slug": "marshall-career-mn",
    "name": "Marshall Career and Technical Insti",
    "nces": "271894005392",
    "state": "MN",
@@ -9091,7 +9091,7 @@
    "level": "high"
   },
   {
-   "slug": "marshall-co-central-hs",
+   "slug": "marshall-co-cent-mn",
    "name": "Marshall County Central High",
    "nces": "272355001157",
    "state": "MN",
@@ -9102,19 +9102,6 @@
    "phone": "(218)874-7225",
    "enrollment": 215,
    "level": "high"
-  },
-  {
-   "slug": "marshall-co-central-middle-scho",
-   "name": "Marshall County Central Middle Scho",
-   "nces": "272355012904",
-   "state": "MN",
-   "city": "Newfolden",
-   "district": "Marshall County Central Schools",
-   "leaid": "2723550",
-   "zip": "56738",
-   "phone": "(218)874-7225",
-   "enrollment": 78,
-   "level": "middle"
   },
   {
    "slug": "marshall-hs-mn",
@@ -9140,6 +9127,19 @@
    "zip": "56258",
    "phone": "(507)537-6938",
    "enrollment": 655,
+   "level": "middle"
+  },
+  {
+   "slug": "marshall-newfol-mn",
+   "name": "Marshall County Central Middle Scho",
+   "nces": "272355012904",
+   "state": "MN",
+   "city": "Newfolden",
+   "district": "Marshall County Central Schools",
+   "leaid": "2723550",
+   "zip": "56738",
+   "phone": "(218)874-7225",
+   "enrollment": 78,
    "level": "middle"
   },
   {
@@ -9195,7 +9195,7 @@
    "level": "high"
   },
   {
-   "slug": "mcf-moose-lake-willow-river",
+   "slug": "mcf-moose-lake-w-mn",
    "name": "Mcf-Moose Lake/Willow River",
    "nces": "270027203328",
    "state": "MN",
@@ -9208,7 +9208,7 @@
    "level": "high"
   },
   {
-   "slug": "mcf-oak-park-heights",
+   "slug": "mcf-oak-park-hei-mn",
    "name": "Mcf - Oak Park Heights",
    "nces": "270027203325",
    "state": "MN",
@@ -9221,7 +9221,7 @@
    "level": "high"
   },
   {
-   "slug": "mcf-red-wing-maginnis-hs",
+   "slug": "mcf-red-wing-mag-mn",
    "name": "MCF-Red Wing Maginnis High School",
    "nces": "270027203330",
    "state": "MN",
@@ -9234,7 +9234,7 @@
    "level": "high"
   },
   {
-   "slug": "mcgregor-area-learning-program",
+   "slug": "mcgregor-area-le-mn",
    "name": "McGregor Area Learning Program",
    "nces": "271917003432",
    "state": "MN",
@@ -9364,7 +9364,7 @@
    "level": "high"
   },
   {
-   "slug": "menlo-park-acad-extended",
+   "slug": "menlo-park-acad-mn",
    "name": "Menlo Park Academy Extended",
    "nces": "272124004948",
    "state": "MN",
@@ -9403,7 +9403,7 @@
    "level": "high"
   },
   {
-   "slug": "mesabi-area-learning-ctr",
+   "slug": "mesabi-area-lear-mn",
    "name": "Mesabi Area Learning Center",
    "nces": "271398001547",
    "state": "MN",
@@ -9416,7 +9416,7 @@
    "level": "high"
   },
   {
-   "slug": "mesabi-isd2711-credit-recovery",
+   "slug": "mesabi-isd2711-c-mn",
    "name": "Mesabi East ISD2711 Credit Recovery",
    "nces": "270022412987",
    "state": "MN",
@@ -9494,7 +9494,7 @@
    "level": "high"
   },
   {
-   "slug": "mid-state-ed-dist-steps-trans-prog",
+   "slug": "mid-state-ed-dis-mn",
    "name": "Mid State Ed Dist Steps Trans. Prog",
    "nces": "270007303305",
    "state": "MN",
@@ -9507,7 +9507,7 @@
    "level": "high"
   },
   {
-   "slug": "middle-alc-rochester-mn",
+   "slug": "middle-al-roches-mn",
    "name": "Middle School ALC",
    "nces": "273180012856",
    "state": "MN",
@@ -9520,7 +9520,7 @@
    "level": "middle"
   },
   {
-   "slug": "middle-alc-rosemount-mn",
+   "slug": "middle-al-rosemo-mn",
    "name": "Middle School ALC",
    "nces": "273239005283",
    "state": "MN",
@@ -9533,7 +9533,7 @@
    "level": "middle"
   },
   {
-   "slug": "middle-alc-willmar-mn",
+   "slug": "middle-al-willma-mn",
    "name": "Middle School ALC",
    "nces": "274272005220",
    "state": "MN",
@@ -9546,20 +9546,7 @@
    "level": "middle"
   },
   {
-   "slug": "middle-area-learning-ctr-grand-rapids-mn",
-   "name": "Middle Area Learning Center",
-   "nces": "271317000940",
-   "state": "MN",
-   "city": "Grand Rapids",
-   "district": "Grand Rapids Public School District",
-   "leaid": "2713170",
-   "zip": "55744",
-   "phone": "(218)327-5800",
-   "enrollment": 54,
-   "level": "middle"
-  },
-  {
-   "slug": "middle-area-learning-ctr-little-canada-mn",
+   "slug": "middle-ar-little-mn",
    "name": "Middle School Area Learning Center",
    "nces": "273243002830",
    "state": "MN",
@@ -9572,7 +9559,20 @@
    "level": "middle"
   },
   {
-   "slug": "middle-level-alternative-program",
+   "slug": "middle-are-grand-mn",
+   "name": "Middle Area Learning Center",
+   "nces": "271317000940",
+   "state": "MN",
+   "city": "Grand Rapids",
+   "district": "Grand Rapids Public School District",
+   "leaid": "2713170",
+   "zip": "55744",
+   "phone": "(218)327-5800",
+   "enrollment": 54,
+   "level": "middle"
+  },
+  {
+   "slug": "middle-level-alt-mn",
    "name": "Middle Level Alternative Program",
    "nces": "270609002982",
    "state": "MN",
@@ -9585,7 +9585,7 @@
    "level": "middle"
   },
   {
-   "slug": "middle-level-learning-ctr",
+   "slug": "middle-level-lea-mn",
    "name": "Middle Level Learning Center",
    "nces": "270001602751",
    "state": "MN",
@@ -9611,7 +9611,7 @@
    "level": "high"
   },
   {
-   "slug": "milaca-area-learning-ctr",
+   "slug": "milaca-area-lear-mn",
    "name": "Milaca Area Learning Center",
    "nces": "272067002562",
    "state": "MN",
@@ -9637,20 +9637,7 @@
    "level": "high"
   },
   {
-   "slug": "minneapolis-acad-career-ctr",
-   "name": "Minneapolis Academy & Career Center",
-   "nces": "272124005036",
-   "state": "MN",
-   "city": "Minneapolis",
-   "district": "Minneapolis Public School District",
-   "leaid": "2721240",
-   "zip": "55411",
-   "phone": "(612)668-1450",
-   "enrollment": 76,
-   "level": "high"
-  },
-  {
-   "slug": "minneapolis-acad-career-extend",
+   "slug": "minneapol-minnea-mn",
    "name": "Minneapolis Academy & Career Extend",
    "nces": "272124005000",
    "state": "MN",
@@ -9660,6 +9647,19 @@
    "zip": "55411",
    "phone": "(612)668-1450",
    "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "minneapolis-acad-mn",
+   "name": "Minneapolis Academy & Career Center",
+   "nces": "272124005036",
+   "state": "MN",
+   "city": "Minneapolis",
+   "district": "Minneapolis Public School District",
+   "leaid": "2721240",
+   "zip": "55411",
+   "phone": "(612)668-1450",
+   "enrollment": 76,
    "level": "high"
   },
   {
@@ -9676,7 +9676,7 @@
    "level": "high"
   },
   {
-   "slug": "minnesota-connections-acad-7-12",
+   "slug": "minnesota-connec-mn",
    "name": "Minnesota Connections Academy 7-12",
    "nces": "270011703694",
    "state": "MN",
@@ -9689,7 +9689,20 @@
    "level": "high"
   },
   {
-   "slug": "minnesota-new-country",
+   "slug": "minnesota-housto-mn",
+   "name": "Minnesota Virtual Academy Middle",
+   "nces": "271428005380",
+   "state": "MN",
+   "city": "Houston",
+   "district": "Houston Public School District",
+   "leaid": "2714280",
+   "zip": "55943",
+   "phone": "(507)792-8787",
+   "enrollment": 333,
+   "level": "middle"
+  },
+  {
+   "slug": "minnesota-new-co-mn",
    "name": "Minnesota New Country School",
    "nces": "270009202487",
    "state": "MN",
@@ -9715,7 +9728,7 @@
    "level": "high"
   },
   {
-   "slug": "minnesota-virtual-acad-hs",
+   "slug": "minnesota-virtua-mn",
    "name": "Minnesota Virtual Academy High",
    "nces": "271428003187",
    "state": "MN",
@@ -9726,19 +9739,6 @@
    "phone": "(507)742-9843",
    "enrollment": 706,
    "level": "high"
-  },
-  {
-   "slug": "minnesota-virtual-acad-ms",
-   "name": "Minnesota Virtual Academy Middle",
-   "nces": "271428005380",
-   "state": "MN",
-   "city": "Houston",
-   "district": "Houston Public School District",
-   "leaid": "2714280",
-   "zip": "55943",
-   "phone": "(507)792-8787",
-   "enrollment": 333,
-   "level": "middle"
   },
   {
    "slug": "minnetonka-e-ms",
@@ -9780,6 +9780,19 @@
    "level": "middle"
   },
   {
+   "slug": "minnewask-glenwo-mn",
+   "name": "Minnewaska Secondary Alternative Pg",
+   "nces": "270001903537",
+   "state": "MN",
+   "city": "Glenwood",
+   "district": "Minnewaska School District",
+   "leaid": "2700019",
+   "zip": "56334",
+   "phone": "(320)239-4800",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
    "slug": "minnewaska-area-is",
    "name": "Minnewaska Area Intermediate School",
    "nces": "270001903535",
@@ -9806,7 +9819,7 @@
    "level": "middle"
   },
   {
-   "slug": "minnewaska-secondary",
+   "slug": "minnewaska-secon-mn",
    "name": "Minnewaska Secondary",
    "nces": "270001902298",
    "state": "MN",
@@ -9816,19 +9829,6 @@
    "zip": "56334",
    "phone": "(320)239-1309",
    "enrollment": 424,
-   "level": "high"
-  },
-  {
-   "slug": "minnewaska-secondary-alternative-pg",
-   "name": "Minnewaska Secondary Alternative Pg",
-   "nces": "270001903537",
-   "state": "MN",
-   "city": "Glenwood",
-   "district": "Minnewaska School District",
-   "leaid": "2700019",
-   "zip": "56334",
-   "phone": "(320)239-4800",
-   "enrollment": null,
    "level": "high"
   },
   {
@@ -9845,20 +9845,20 @@
    "level": "high"
   },
   {
-   "slug": "mn-correctional-facility-faribault",
-   "name": "Mn Correctional Facility-Faribault",
-   "nces": "270027203323",
+   "slug": "mn-correc-baypor-mn",
+   "name": "Mn Correctional Facility-Stillwater",
+   "nces": "270027203327",
    "state": "MN",
-   "city": "Faribault",
+   "city": "Bayport",
    "district": "Minnesota Department of Corrections",
    "leaid": "2700272",
-   "zip": "55021",
-   "phone": "(507)334-0878",
-   "enrollment": null,
+   "zip": "55003",
+   "phone": "(651)779-2766",
+   "enrollment": 9,
    "level": "high"
   },
   {
-   "slug": "mn-correctional-facility-lino-lakes",
+   "slug": "mn-correc-lino-l-mn",
    "name": "Mn Correctional Facility-Lino Lakes",
    "nces": "270027203324",
    "state": "MN",
@@ -9871,7 +9871,7 @@
    "level": "high"
   },
   {
-   "slug": "mn-correctional-facility-rush-city",
+   "slug": "mn-correc-rush-c-mn",
    "name": "Mn Correctional Facility-Rush City",
    "nces": "270027203326",
    "state": "MN",
@@ -9884,7 +9884,7 @@
    "level": "high"
   },
   {
-   "slug": "mn-correctional-facility-shakopee",
+   "slug": "mn-correc-shakop-mn",
    "name": "Mn Correctional Facility-Shakopee",
    "nces": "270027203331",
    "state": "MN",
@@ -9897,7 +9897,7 @@
    "level": "high"
   },
   {
-   "slug": "mn-correctional-facility-st-cloud",
+   "slug": "mn-correct-saint-mn",
    "name": "Mn Correctional Facility-St. Cloud",
    "nces": "270027203329",
    "state": "MN",
@@ -9910,16 +9910,16 @@
    "level": "high"
   },
   {
-   "slug": "mn-correctional-facility-stillwater",
-   "name": "Mn Correctional Facility-Stillwater",
-   "nces": "270027203327",
+   "slug": "mn-correctional-mn",
+   "name": "Mn Correctional Facility-Faribault",
+   "nces": "270027203323",
    "state": "MN",
-   "city": "Bayport",
+   "city": "Faribault",
    "district": "Minnesota Department of Corrections",
    "leaid": "2700272",
-   "zip": "55003",
-   "phone": "(651)779-2766",
-   "enrollment": 9,
+   "zip": "55021",
+   "phone": "(507)334-0878",
+   "enrollment": null,
    "level": "high"
   },
   {
@@ -9949,20 +9949,7 @@
    "level": "high"
   },
   {
-   "slug": "mn-river-valley-alc-seatbased",
-   "name": "MN River Valley ALC-Seatbased",
-   "nces": "270005802245",
-   "state": "MN",
-   "city": "Montevideo",
-   "district": "MN River Valley Education District",
-   "leaid": "2700058",
-   "zip": "56265",
-   "phone": "(320)269-7131",
-   "enrollment": 70,
-   "level": "high"
-  },
-  {
-   "slug": "mn-river-valley-ed-online-learning",
+   "slug": "mn-river-montev-mn",
    "name": "MN River Valley Ed-Online Learning",
    "nces": "270005804709",
    "state": "MN",
@@ -9975,7 +9962,20 @@
    "level": "high"
   },
   {
-   "slug": "mn-security-hospital-yaap",
+   "slug": "mn-river-valley-mn",
+   "name": "MN River Valley ALC-Seatbased",
+   "nces": "270005802245",
+   "state": "MN",
+   "city": "Montevideo",
+   "district": "MN River Valley Education District",
+   "leaid": "2700058",
+   "zip": "56265",
+   "phone": "(320)269-7131",
+   "enrollment": 70,
+   "level": "high"
+  },
+  {
+   "slug": "mn-security-hosp-mn",
    "name": "Mn Security Hospital Yaap",
    "nces": "273387003881",
    "state": "MN",
@@ -9988,7 +9988,7 @@
    "level": "high"
   },
   {
-   "slug": "mn-virtual-secondary",
+   "slug": "mn-virtual-secon-mn",
    "name": "MN Virtual Secondary School",
    "nces": "270011703264",
    "state": "MN",
@@ -10014,7 +10014,7 @@
    "level": "high"
   },
   {
-   "slug": "mnsync-online-secondary",
+   "slug": "mnsync-online-se-mn",
    "name": "MNSync Online Secondary",
    "nces": "273180005405",
    "state": "MN",
@@ -10066,7 +10066,7 @@
    "level": "high"
   },
   {
-   "slug": "monticello-alternative-program",
+   "slug": "monticello-alter-mn",
    "name": "Monticello Alternative Program",
    "nces": "272139001834",
    "state": "MN",
@@ -10092,7 +10092,7 @@
    "level": "high"
   },
   {
-   "slug": "monticello-middle-snw",
+   "slug": "monticello-middl-mn",
    "name": "Monticello Middle School - SNW",
    "nces": "270041304909",
    "state": "MN",
@@ -10144,7 +10144,7 @@
    "level": "high"
   },
   {
-   "slug": "moorhead-alc-barnesville",
+   "slug": "moorhead-alc-bar-mn",
    "name": "Moorhead ALC - Barnesville",
    "nces": "272142004915",
    "state": "MN",
@@ -10157,7 +10157,7 @@
    "level": "high"
   },
   {
-   "slug": "moorhead-alc-dgf-secondary",
+   "slug": "moorhead-alc-dgf-mn",
    "name": "Moorhead ALC: DGF Secondary",
    "nces": "272142004921",
    "state": "MN",
@@ -10170,7 +10170,7 @@
    "level": "high"
   },
   {
-   "slug": "moorhead-high-career-acad",
+   "slug": "moorhead-high-ca-mn",
    "name": "Moorhead High School Career Academy",
    "nces": "272142005342",
    "state": "MN",
@@ -10196,7 +10196,7 @@
    "level": "high"
   },
   {
-   "slug": "moorhead-online-secondary-acad",
+   "slug": "moorhead-online-mn",
    "name": "Moorhead Online Secondary Academy",
    "nces": "272142005343",
    "state": "MN",
@@ -10209,7 +10209,7 @@
    "level": "high"
   },
   {
-   "slug": "moose-lake-secondary",
+   "slug": "moose-lake-secon-mn",
    "name": "Moose Lake Secondary",
    "nces": "272145001094",
    "state": "MN",
@@ -10222,7 +10222,7 @@
    "level": "high"
   },
   {
-   "slug": "mora-alternative-learning-ctr",
+   "slug": "mora-alternative-mn",
    "name": "Mora Alternative Learning Center",
    "nces": "272148000946",
    "state": "MN",
@@ -10248,7 +10248,7 @@
    "level": "high"
   },
   {
-   "slug": "mora-middle-level-alc",
+   "slug": "mora-middle-leve-mn",
    "name": "Mora Middle Level Alc",
    "nces": "272148004472",
    "state": "MN",
@@ -10261,7 +10261,7 @@
    "level": "middle"
   },
   {
-   "slug": "morris-area-secondary",
+   "slug": "morris-area-seco-mn",
    "name": "Morris Area Secondary",
    "nces": "270038304728",
    "state": "MN",
@@ -10287,6 +10287,19 @@
    "level": "middle"
   },
   {
+   "slug": "mound-westonka-h-mn",
+   "name": "Mound Westonka HS ALC",
+   "nces": "270002505525",
+   "state": "MN",
+   "city": "Minnetrista",
+   "district": "Intermediate School District 287",
+   "leaid": "2700025",
+   "zip": "55364",
+   "phone": "(952)491-8258",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
    "slug": "mound-westonka-hs",
    "name": "Mound Westonka High School",
    "nces": "272292001112",
@@ -10300,20 +10313,7 @@
    "level": "high"
   },
   {
-   "slug": "mound-westonka-hs-alc",
-   "name": "Mound Westonka HS ALC",
-   "nces": "270002505525",
-   "state": "MN",
-   "city": "Minnetrista",
-   "district": "Intermediate School District 287",
-   "leaid": "2700025",
-   "zip": "55364",
-   "phone": "(952)491-8258",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "mounds-view-adult-education",
+   "slug": "mounds-view-adul-mn",
    "name": "Mounds View Adult Education",
    "nces": "272295001038",
    "state": "MN",
@@ -10339,7 +10339,7 @@
    "level": "high"
   },
   {
-   "slug": "mounds-view-credit-plus",
+   "slug": "mounds-view-cred-mn",
    "name": "Mounds View Credit Plus",
    "nces": "272295012802",
    "state": "MN",
@@ -10365,7 +10365,7 @@
    "level": "high"
   },
   {
-   "slug": "mountain-iron-buhl-isd-712-credit-r",
+   "slug": "mountain-iron-bu-mn",
    "name": "Mountain Iron-Buhl ISD 712 Credit R",
    "nces": "270022412985",
    "state": "MN",
@@ -10378,20 +10378,7 @@
    "level": "high"
   },
   {
-   "slug": "mountain-iron-buhl-secondary",
-   "name": "Mountain Iron-Buhl Secondary",
-   "nces": "270000101613",
-   "state": "MN",
-   "city": "Mountain Iron",
-   "district": "Mountain Iron-Buhl School District",
-   "leaid": "2700001",
-   "zip": "55768",
-   "phone": "(218)735-8271",
-   "enrollment": 283,
-   "level": "high"
-  },
-  {
-   "slug": "mountain-lake-secondary",
+   "slug": "mountain-lake-se-mn",
    "name": "Mountain Lake Secondary",
    "nces": "272301001135",
    "state": "MN",
@@ -10401,6 +10388,19 @@
    "zip": "56159",
    "phone": "(507)427-2325",
    "enrollment": 241,
+   "level": "high"
+  },
+  {
+   "slug": "mountain-mounta-mn",
+   "name": "Mountain Iron-Buhl Secondary",
+   "nces": "270000101613",
+   "state": "MN",
+   "city": "Mountain Iron",
+   "district": "Mountain Iron-Buhl School District",
+   "leaid": "2700001",
+   "zip": "55768",
+   "phone": "(218)735-8271",
+   "enrollment": 283,
    "level": "high"
   },
   {
@@ -10482,7 +10482,7 @@
    "level": "high"
   },
   {
-   "slug": "murray-co-central-hs",
+   "slug": "murray-co-centra-mn",
    "name": "Murray County Central High School",
    "nces": "270009001449",
    "state": "MN",
@@ -10534,7 +10534,7 @@
    "level": "middle"
   },
   {
-   "slug": "n-education-ctr-acad",
+   "slug": "n-education-ctr-mn",
    "name": "North Education Center Academy",
    "nces": "270002503655",
    "state": "MN",
@@ -10573,7 +10573,7 @@
    "level": "middle"
   },
   {
-   "slug": "n-reg-correction-cntr",
+   "slug": "n-reg-correction-mn",
    "name": "N.E. Regional Correction Cntr.",
    "nces": "273009001561",
    "state": "MN",
@@ -10638,7 +10638,7 @@
    "level": "high"
   },
   {
-   "slug": "ne-service-cooperative-oll",
+   "slug": "ne-service-coope-mn",
    "name": "Northeast Service Cooperative Oll",
    "nces": "270008403592",
    "state": "MN",
@@ -10677,7 +10677,7 @@
    "level": "high"
   },
   {
-   "slug": "nevis-area-learning-program",
+   "slug": "nevis-area-learn-mn",
    "name": "Nevis Area Learning Program",
    "nces": "272337003072",
    "state": "MN",
@@ -10716,7 +10716,7 @@
    "level": "high"
   },
   {
-   "slug": "new-century-secondary",
+   "slug": "new-century-seco-mn",
    "name": "New Century School Secondary",
    "nces": "270041012729",
    "state": "MN",
@@ -10768,33 +10768,7 @@
    "level": "high"
   },
   {
-   "slug": "new-london-alternative",
-   "name": "New London Alternative School",
-   "nces": "272340002766",
-   "state": "MN",
-   "city": "New London",
-   "district": "New London-Spicer School District",
-   "leaid": "2723400",
-   "zip": "56273",
-   "phone": "(320)354-2252",
-   "enrollment": 12,
-   "level": "high"
-  },
-  {
-   "slug": "new-london-spicer-ms",
-   "name": "New London-Spicer Middle",
-   "nces": "272340000948",
-   "state": "MN",
-   "city": "New London",
-   "district": "New London-Spicer School District",
-   "leaid": "2723400",
-   "zip": "56273",
-   "phone": "(320)354-2252",
-   "enrollment": 454,
-   "level": "middle"
-  },
-  {
-   "slug": "new-london-spicer-sr",
+   "slug": "new-londo-new-lo-mn",
    "name": "New London-Spicer Sr.",
    "nces": "272340001142",
    "state": "MN",
@@ -10807,7 +10781,33 @@
    "level": "high"
   },
   {
-   "slug": "new-prague-credit-recovery",
+   "slug": "new-london-alter-mn",
+   "name": "New London Alternative School",
+   "nces": "272340002766",
+   "state": "MN",
+   "city": "New London",
+   "district": "New London-Spicer School District",
+   "leaid": "2723400",
+   "zip": "56273",
+   "phone": "(320)354-2252",
+   "enrollment": 12,
+   "level": "high"
+  },
+  {
+   "slug": "new-london-spice-mn",
+   "name": "New London-Spicer Middle",
+   "nces": "272340000948",
+   "state": "MN",
+   "city": "New London",
+   "district": "New London-Spicer School District",
+   "leaid": "2723400",
+   "zip": "56273",
+   "phone": "(320)354-2252",
+   "enrollment": 454,
+   "level": "middle"
+  },
+  {
+   "slug": "new-prague-credi-mn",
    "name": "New Prague Credit Recovery",
    "nces": "272343004610",
    "state": "MN",
@@ -10846,7 +10846,7 @@
    "level": "high"
   },
   {
-   "slug": "new-prague-summer-credit-recovery",
+   "slug": "new-prague-summe-mn",
    "name": "New Prague Summer Credit Recovery",
    "nces": "272343004560",
    "state": "MN",
@@ -10898,7 +10898,7 @@
    "level": "middle"
   },
   {
-   "slug": "new-york-mills-secondary",
+   "slug": "new-york-mills-s-mn",
    "name": "New York Mills Secondary",
    "nces": "272352001156",
    "state": "MN",
@@ -10937,7 +10937,7 @@
    "level": "high"
   },
   {
-   "slug": "next-step-grand-meadow",
+   "slug": "next-step-grand-mn",
    "name": "Next Step East (Grand Meadow)",
    "nces": "270032712735",
    "state": "MN",
@@ -10950,7 +10950,7 @@
    "level": "high"
   },
   {
-   "slug": "next-step-transition-program",
+   "slug": "next-step-transi-mn",
    "name": "Next Step Transition Program",
    "nces": "273381004280",
    "state": "MN",
@@ -10976,7 +10976,7 @@
    "level": "high"
   },
   {
-   "slug": "nlc-6076-alc-program",
+   "slug": "nlc-6076-alc-pro-mn",
    "name": "NLC 6076 ALC Program",
    "nces": "270022403477",
    "state": "MN",
@@ -10989,7 +10989,7 @@
    "level": "high"
   },
   {
-   "slug": "nlc-6076-credit-recovery",
+   "slug": "nlc-6076-credit-mn",
    "name": "NLC 6076 Credit Recovery",
    "nces": "270022403584",
    "state": "MN",
@@ -11002,7 +11002,7 @@
    "level": "high"
   },
   {
-   "slug": "nlc-6076-transition-program",
+   "slug": "nlc-6076-transit-mn",
    "name": "NLC 6076 Transition Program",
    "nces": "270022404892",
    "state": "MN",
@@ -11041,7 +11041,7 @@
    "level": "high"
   },
   {
-   "slug": "norse-area-learning-ctr",
+   "slug": "norse-area-learn-mn",
    "name": "Norse Area Learning Center",
    "nces": "272382000401",
    "state": "MN",
@@ -11132,20 +11132,7 @@
    "level": "middle"
   },
   {
-   "slug": "northern-lights-acad",
-   "name": "Northern Lights Academy",
-   "nces": "270972001030",
-   "state": "MN",
-   "city": "Crookston",
-   "district": "Crookston Public School District",
-   "leaid": "2709720",
-   "zip": "56716",
-   "phone": "(218)470-8325",
-   "enrollment": 5,
-   "level": "high"
-  },
-  {
-   "slug": "northern-lights-comm",
+   "slug": "northern-l-warba-mn",
    "name": "Northern Lights Community School",
    "nces": "270025603314",
    "state": "MN",
@@ -11158,7 +11145,20 @@
    "level": "high"
   },
   {
-   "slug": "northern-star-online",
+   "slug": "northern-lights-mn",
+   "name": "Northern Lights Academy",
+   "nces": "270972001030",
+   "state": "MN",
+   "city": "Crookston",
+   "district": "Crookston Public School District",
+   "leaid": "2709720",
+   "zip": "56716",
+   "phone": "(218)470-8325",
+   "enrollment": 5,
+   "level": "high"
+  },
+  {
+   "slug": "northern-star-on-mn",
    "name": "Northern Star Online",
    "nces": "270002504190",
    "state": "MN",
@@ -11171,7 +11171,7 @@
    "level": "high"
   },
   {
-   "slug": "northfield-area-learning-ctr",
+   "slug": "northfield-area-mn",
    "name": "Northfield Area Learning Center",
    "nces": "272388001501",
    "state": "MN",
@@ -11236,7 +11236,7 @@
    "level": "high"
   },
   {
-   "slug": "nova-classical-acad-upper",
+   "slug": "nova-classical-a-mn",
    "name": "Nova Classical Academy Upper School",
    "nces": "270033704356",
    "state": "MN",
@@ -11262,7 +11262,7 @@
    "level": "high"
   },
   {
-   "slug": "nw-area-learning-ctr",
+   "slug": "nw-area-learning-mn",
    "name": "Northwest Area Learning Center",
    "nces": "273885002290",
    "state": "MN",
@@ -11340,7 +11340,7 @@
    "level": "high"
   },
   {
-   "slug": "olson-middle-bloomington-mn",
+   "slug": "olson-ms-bloomi-mn",
    "name": "Olson Middle",
    "nces": "270579000228",
    "state": "MN",
@@ -11353,7 +11353,7 @@
    "level": "middle"
   },
   {
-   "slug": "olson-middle-minneapolis-mn",
+   "slug": "olson-ms-minnea-mn",
    "name": "Olson Middle",
    "nces": "272124002581",
    "state": "MN",
@@ -11392,7 +11392,7 @@
    "level": "high"
   },
   {
-   "slug": "one91-virtual-acad-secondary",
+   "slug": "one91-virtual-ac-mn",
    "name": "ONE91 Virtual Academy Secondary",
    "nces": "270729005345",
    "state": "MN",
@@ -11444,7 +11444,7 @@
    "level": "high"
   },
   {
-   "slug": "online-learning-program",
+   "slug": "online-learning-mn",
    "name": "Online Learning Program",
    "nces": "270035805545",
    "state": "MN",
@@ -11470,7 +11470,7 @@
    "level": "high"
   },
   {
-   "slug": "onward-transition-program",
+   "slug": "onward-transitio-mn",
    "name": "Onward Transition Program",
    "nces": "273003005229",
    "state": "MN",
@@ -11483,7 +11483,7 @@
    "level": "high"
   },
   {
-   "slug": "open-world-learning-secondary",
+   "slug": "open-world-learn-mn",
    "name": "Open World Learning Secondary",
    "nces": "273384004443",
    "state": "MN",
@@ -11561,7 +11561,7 @@
    "level": "middle"
   },
   {
-   "slug": "orono-online-learning",
+   "slug": "orono-online-lea-mn",
    "name": "Orono Online Learning",
    "nces": "272508012699",
    "state": "MN",
@@ -11587,7 +11587,7 @@
    "level": "high"
   },
   {
-   "slug": "ortonville-secondary",
+   "slug": "ortonville-secon-mn",
    "name": "Ortonville Secondary",
    "nces": "270032804386",
    "state": "MN",
@@ -11626,7 +11626,7 @@
    "level": "high"
   },
   {
-   "slug": "osseo-alc-alternative-programs",
+   "slug": "osseo-alc-altern-mn",
    "name": "Osseo ALC Alternative Programs",
    "nces": "272520004501",
    "state": "MN",
@@ -11730,7 +11730,7 @@
    "level": "middle"
   },
   {
-   "slug": "owatonna-online-9-12",
+   "slug": "owatonna-online-mn",
    "name": "Owatonna Online 9-12",
    "nces": "272805005485",
    "state": "MN",
@@ -11769,7 +11769,7 @@
    "level": "middle"
   },
   {
-   "slug": "owatonna-summer-9-12",
+   "slug": "owatonna-summer-mn",
    "name": "Owatonna Summer School 9-12",
    "nces": "272805003096",
    "state": "MN",
@@ -11808,7 +11808,7 @@
    "level": "high"
   },
   {
-   "slug": "paladin-career-tech-hs",
+   "slug": "paladin-career-t-mn",
    "name": "Paladin Career and Tech High School",
    "nces": "270034304133",
    "state": "MN",
@@ -11847,7 +11847,20 @@
    "level": "high"
   },
   {
-   "slug": "park-rapids-area-century-ms",
+   "slug": "park-rapi-park-r-mn",
+   "name": "Park Rapids Virtual Academy Middle",
+   "nces": "272808005382",
+   "state": "MN",
+   "city": "Park Rapids",
+   "district": "Park Rapids Public School District",
+   "leaid": "2728080",
+   "zip": "56470",
+   "phone": "(218)237-6418",
+   "enrollment": 1,
+   "level": "middle"
+  },
+  {
+   "slug": "park-rapids-area-mn",
    "name": "Park Rapids Area Century Middle",
    "nces": "272808001236",
    "state": "MN",
@@ -11873,7 +11886,7 @@
    "level": "high"
   },
   {
-   "slug": "park-rapids-virtual-acad-hs",
+   "slug": "park-rapids-virt-mn",
    "name": "Park Rapids Virtual Academy High",
    "nces": "272808005381",
    "state": "MN",
@@ -11884,19 +11897,6 @@
    "phone": "(218)237-6418",
    "enrollment": 21,
    "level": "high"
-  },
-  {
-   "slug": "park-rapids-virtual-acad-ms",
-   "name": "Park Rapids Virtual Academy Middle",
-   "nces": "272808005382",
-   "state": "MN",
-   "city": "Park Rapids",
-   "district": "Park Rapids Public School District",
-   "leaid": "2728080",
-   "zip": "56470",
-   "phone": "(218)237-6418",
-   "enrollment": 1,
-   "level": "middle"
   },
   {
    "slug": "park-virtual-hs",
@@ -11925,7 +11925,7 @@
    "level": "middle"
   },
   {
-   "slug": "parkers-prairie-secondary",
+   "slug": "parkers-prairie-mn",
    "name": "Parkers Prairie Secondary",
    "nces": "272811001238",
    "state": "MN",
@@ -11938,7 +11938,7 @@
    "level": "high"
   },
   {
-   "slug": "parnassus-prep-logic",
+   "slug": "parnassus-prep-l-mn",
    "name": "Parnassus Preparatory School-Logic",
    "nces": "270033304837",
    "state": "MN",
@@ -11951,7 +11951,7 @@
    "level": "middle"
   },
   {
-   "slug": "parnassus-prep-rhetoric",
+   "slug": "parnassus-prep-r-mn",
    "name": "Parnassus Prep School-Rhetoric",
    "nces": "270033304817",
    "state": "MN",
@@ -11964,7 +11964,7 @@
    "level": "high"
   },
   {
-   "slug": "passages-transition-program",
+   "slug": "passages-transit-mn",
    "name": "Passages Transition Program",
    "nces": "271875005041",
    "state": "MN",
@@ -11977,7 +11977,7 @@
    "level": "high"
   },
   {
-   "slug": "pathways-program-grades-6-7",
+   "slug": "pathways-program-mn",
    "name": "Pathways Program Grades 6-7",
    "nces": "279144304717",
    "state": "MN",
@@ -11990,7 +11990,7 @@
    "level": "middle"
   },
   {
-   "slug": "pathways-program-grades-8-12",
+   "slug": "pathways-red-wi-mn",
    "name": "Pathways Program Grades 8-12",
    "nces": "279144304796",
    "state": "MN",
@@ -12003,7 +12003,7 @@
    "level": "high"
   },
   {
-   "slug": "paynesville-area-secondary",
+   "slug": "paynesville-area-mn",
    "name": "Paynesville Area Secondary School",
    "nces": "272814001239",
    "state": "MN",
@@ -12016,20 +12016,7 @@
    "level": "high"
   },
   {
-   "slug": "pelican-rapids-alt-ctr-mid-level",
-   "name": "Pelican Rapids Alt Center Mid-Level",
-   "nces": "272817004487",
-   "state": "MN",
-   "city": "Pelican Rapids",
-   "district": "Pelican Rapids Public Schools",
-   "leaid": "2728170",
-   "zip": "56572",
-   "phone": "(218)863-5910",
-   "enrollment": null,
-   "level": "middle"
-  },
-  {
-   "slug": "pelican-rapids-alt-learning-ctr",
+   "slug": "pelican-r-pelica-mn",
    "name": "Pelican Rapids Alt Learning Center",
    "nces": "272817004484",
    "state": "MN",
@@ -12042,7 +12029,20 @@
    "level": "high"
   },
   {
-   "slug": "pelican-rapids-secondary",
+   "slug": "pelican-rapids-a-mn",
+   "name": "Pelican Rapids Alt Center Mid-Level",
+   "nces": "272817004487",
+   "state": "MN",
+   "city": "Pelican Rapids",
+   "district": "Pelican Rapids Public Schools",
+   "leaid": "2728170",
+   "zip": "56572",
+   "phone": "(218)863-5910",
+   "enrollment": null,
+   "level": "middle"
+  },
+  {
+   "slug": "pelican-rapids-s-mn",
    "name": "Pelican Rapids Secondary",
    "nces": "272817001243",
    "state": "MN",
@@ -12081,7 +12081,7 @@
    "level": "high"
   },
   {
-   "slug": "perham-area-learning-ctr",
+   "slug": "perham-area-lear-mn",
    "name": "Perham Area Learning Center",
    "nces": "272823001023",
    "state": "MN",
@@ -12107,7 +12107,7 @@
    "level": "high"
   },
   {
-   "slug": "perpich-ctr-arts-education",
+   "slug": "perpich-ctr-arts-mn",
    "name": "Perpich Center for Arts Education",
    "nces": "279145602410",
    "state": "MN",
@@ -12120,7 +12120,7 @@
    "level": "high"
   },
   {
-   "slug": "phoenix-learning-ctr",
+   "slug": "phoenix-learning-mn",
    "name": "Phoenix Learning Center",
    "nces": "270720002853",
    "state": "MN",
@@ -12146,7 +12146,7 @@
    "level": "high"
   },
   {
-   "slug": "pierz-alternative-program",
+   "slug": "pierz-alternativ-mn",
    "name": "Pierz Alternative Program",
    "nces": "272832002530",
    "state": "MN",
@@ -12198,7 +12198,7 @@
    "level": "high"
   },
   {
-   "slug": "pine-city-area-learning-ctr",
+   "slug": "pine-city-area-l-mn",
    "name": "Pine City Area Learning Center",
    "nces": "272838001025",
    "state": "MN",
@@ -12224,7 +12224,7 @@
    "level": "high"
   },
   {
-   "slug": "pine-co-transition-program-hinckley-mn-5064",
+   "slug": "pine-co-transit-1e0",
    "name": "Pine County Transition Program",
    "nces": "271407005064",
    "state": "MN",
@@ -12237,7 +12237,7 @@
    "level": "high"
   },
   {
-   "slug": "pine-co-transition-program-hinckley-mn-5146",
+   "slug": "pine-co-transit-apm",
    "name": "Pine County Transition Program",
    "nces": "270001505146",
    "state": "MN",
@@ -12250,7 +12250,7 @@
    "level": "high"
   },
   {
-   "slug": "pine-island-high-alp",
+   "slug": "pine-island-high-mn",
    "name": "Pine Island High School ALP",
    "nces": "272895004803",
    "state": "MN",
@@ -12289,20 +12289,7 @@
    "level": "middle"
   },
   {
-   "slug": "pine-river-backus-alp",
-   "name": "Pine River-Backus ALP",
-   "nces": "272897002692",
-   "state": "MN",
-   "city": "Pine River",
-   "district": "Pine River-Backus School District",
-   "leaid": "2728970",
-   "zip": "56474",
-   "phone": "(218)587-3131",
-   "enrollment": 57,
-   "level": "high"
-  },
-  {
-   "slug": "pine-river-backus-hs",
+   "slug": "pine-rive-pine-r-mn",
    "name": "Pine River-Backus High School",
    "nces": "272897000041",
    "state": "MN",
@@ -12315,7 +12302,20 @@
    "level": "high"
   },
   {
-   "slug": "pine-to-prairie-coop-ctr",
+   "slug": "pine-river-backu-mn",
+   "name": "Pine River-Backus ALP",
+   "nces": "272897002692",
+   "state": "MN",
+   "city": "Pine River",
+   "district": "Pine River-Backus School District",
+   "leaid": "2728970",
+   "zip": "56474",
+   "phone": "(218)587-3131",
+   "enrollment": 57,
+   "level": "high"
+  },
+  {
+   "slug": "pine-to-prairie-mn",
    "name": "Pine to Prairie Coop. Ctr.",
    "nces": "270003802353",
    "state": "MN",
@@ -12393,7 +12393,7 @@
    "level": "middle"
   },
   {
-   "slug": "pipestone-learning-ctr",
+   "slug": "pipestone-learni-mn",
    "name": "Pipestone Learning Center",
    "nces": "270008604547",
    "state": "MN",
@@ -12432,7 +12432,20 @@
    "level": "high"
   },
   {
-   "slug": "plainview-elgin-millville-4-6",
+   "slug": "plainview-elgin-99e",
+   "name": "Plainview-Elgin-Millville Junior",
+   "nces": "270028703714",
+   "state": "MN",
+   "city": "Elgin",
+   "district": "Plainview-Elgin-Millville",
+   "leaid": "2700287",
+   "zip": "55932",
+   "phone": "(507)876-2521",
+   "enrollment": 235,
+   "level": "middle"
+  },
+  {
+   "slug": "plainview-elgin-mn",
    "name": "Plainview-Elgin-Millville 4-6",
    "nces": "270028703667",
    "state": "MN",
@@ -12445,7 +12458,7 @@
    "level": "middle"
   },
   {
-   "slug": "plainview-elgin-millville-hs",
+   "slug": "plainview-plainv-mn",
    "name": "Plainview-Elgin-Millville High",
    "nces": "270028703631",
    "state": "MN",
@@ -12456,19 +12469,6 @@
    "phone": "(507)534-3128",
    "enrollment": 414,
    "level": "high"
-  },
-  {
-   "slug": "plainview-elgin-millville-jr",
-   "name": "Plainview-Elgin-Millville Junior",
-   "nces": "270028703714",
-   "state": "MN",
-   "city": "Elgin",
-   "district": "Plainview-Elgin-Millville",
-   "leaid": "2700287",
-   "zip": "55932",
-   "phone": "(507)876-2521",
-   "enrollment": 235,
-   "level": "middle"
   },
   {
    "slug": "plymouth-middle",
@@ -12484,6 +12484,19 @@
    "level": "middle"
   },
   {
+   "slug": "plymouth-youth-c-mn",
+   "name": "Plymouth Youth Center Extended",
+   "nces": "272124004900",
+   "state": "MN",
+   "city": "Minneapolis",
+   "district": "Minneapolis Public School District",
+   "leaid": "2721240",
+   "zip": "55411",
+   "phone": "(612)643-2000",
+   "enrollment": 2,
+   "level": "high"
+  },
+  {
    "slug": "plymouth-youth-ctr",
    "name": "Plymouth Youth Center",
    "nces": "272124001901",
@@ -12497,20 +12510,7 @@
    "level": "high"
   },
   {
-   "slug": "plymouth-youth-ctr-extended",
-   "name": "Plymouth Youth Center Extended",
-   "nces": "272124004900",
-   "state": "MN",
-   "city": "Minneapolis",
-   "district": "Minneapolis Public School District",
-   "leaid": "2721240",
-   "zip": "55411",
-   "phone": "(612)643-2000",
-   "enrollment": 2,
-   "level": "high"
-  },
-  {
-   "slug": "prairie-seeds-high-acad",
+   "slug": "prairie-seeds-hi-mn",
    "name": "Prairie Seeds High School Academy",
    "nces": "270024004810",
    "state": "MN",
@@ -12523,7 +12523,7 @@
    "level": "high"
   },
   {
-   "slug": "prairie-seeds-middle-acad",
+   "slug": "prairie-seeds-mi-mn",
    "name": "Prairie Seeds Middle School Academy",
    "nces": "270024004805",
    "state": "MN",
@@ -12588,7 +12588,7 @@
    "level": "high"
   },
   {
-   "slug": "princeton-area-learning-ctr",
+   "slug": "princeton-area-l-mn",
    "name": "Princeton Area Learning Center",
    "nces": "273003005001",
    "state": "MN",
@@ -12640,7 +12640,7 @@
    "level": "high"
   },
   {
-   "slug": "princeton-online-mn-6-8",
+   "slug": "princeton-prince-mn",
    "name": "Princeton Online MN 6-8",
    "nces": "273003012906",
    "state": "MN",
@@ -12666,20 +12666,7 @@
    "level": "high"
   },
   {
-   "slug": "prior-lake-savage-area-alc",
-   "name": "Prior Lake-Savage Area ALC",
-   "nces": "273006004390",
-   "state": "MN",
-   "city": "Prior Lake",
-   "district": "Prior Lake-Savage Area Schools",
-   "leaid": "2730060",
-   "zip": "55372",
-   "phone": "(952)226-0843",
-   "enrollment": 75,
-   "level": "high"
-  },
-  {
-   "slug": "prior-lake-savage-ms",
+   "slug": "prior-lake-prior-mn",
    "name": "Prior Lake-Savage Middle School",
    "nces": "273006001276",
    "state": "MN",
@@ -12690,6 +12677,19 @@
    "phone": "(952)226-0700",
    "enrollment": 2025,
    "level": "middle"
+  },
+  {
+   "slug": "prior-lake-savag-mn",
+   "name": "Prior Lake-Savage Area ALC",
+   "nces": "273006004390",
+   "state": "MN",
+   "city": "Prior Lake",
+   "district": "Prior Lake-Savage Area Schools",
+   "leaid": "2730060",
+   "zip": "55372",
+   "phone": "(952)226-0843",
+   "enrollment": 75,
+   "level": "high"
   },
   {
    "slug": "proctor-shs",
@@ -12705,7 +12705,7 @@
    "level": "high"
   },
   {
-   "slug": "prodeo-acad-st-paul-ms",
+   "slug": "prodeo-acad-st-p-mn",
    "name": "Prodeo Academy St. Paul Middle",
    "nces": "270038005550",
    "state": "MN",
@@ -12718,7 +12718,7 @@
    "level": "middle"
   },
   {
-   "slug": "prodeo-columbia-heights-ms",
+   "slug": "prodeo-columbia-mn",
    "name": "Prodeo Columbia Heights Middle",
    "nces": "270038005319",
    "state": "MN",
@@ -12744,20 +12744,7 @@
    "level": "high"
   },
   {
-   "slug": "project-search-avera-marshall",
-   "name": "Project Search-Avera Marshall",
-   "nces": "270008604723",
-   "state": "MN",
-   "city": "Marshall",
-   "district": "Region 6 and 8-SW/WC Service Coop",
-   "leaid": "2700086",
-   "zip": "56258",
-   "phone": "(507)537-2244",
-   "enrollment": 9,
-   "level": "high"
-  },
-  {
-   "slug": "project-search-circle-pines-mn",
+   "slug": "project-s-circle-mn",
    "name": "Project Search",
    "nces": "270810004359",
    "state": "MN",
@@ -12770,7 +12757,7 @@
    "level": "high"
   },
   {
-   "slug": "project-search-edina-mn",
+   "slug": "project-se-edina-mn",
    "name": "Project SEARCH",
    "nces": "271125012897",
    "state": "MN",
@@ -12783,7 +12770,20 @@
    "level": "high"
   },
   {
-   "slug": "project-search-mayo-clinic",
+   "slug": "project-search-a-mn",
+   "name": "Project Search-Avera Marshall",
+   "nces": "270008604723",
+   "state": "MN",
+   "city": "Marshall",
+   "district": "Region 6 and 8-SW/WC Service Coop",
+   "leaid": "2700086",
+   "zip": "56258",
+   "phone": "(507)537-2244",
+   "enrollment": 9,
+   "level": "high"
+  },
+  {
+   "slug": "project-search-m-mn",
    "name": "Project Search Mayo Clinic",
    "nces": "273180004899",
    "state": "MN",
@@ -12796,7 +12796,7 @@
    "level": "high"
   },
   {
-   "slug": "quantum-steam-acad-ms",
+   "slug": "quantum-steam-ac-mn",
    "name": "Quantum STEAM Academy Middle School",
    "nces": "270045105430",
    "state": "MN",
@@ -12861,7 +12861,7 @@
    "level": "high"
   },
   {
-   "slug": "red-lake-alternative-learning",
+   "slug": "red-lake-alterna-mn",
    "name": "Red Lake Alternative Learning",
    "nces": "273051000325",
    "state": "MN",
@@ -12874,7 +12874,7 @@
    "level": "high"
   },
   {
-   "slug": "red-lake-co-central-hs",
+   "slug": "red-lake-co-cent-mn",
    "name": "Red Lake County Central High School",
    "nces": "270038504735",
    "state": "MN",
@@ -12887,7 +12887,7 @@
    "level": "high"
   },
   {
-   "slug": "red-lake-juvenile-detention-faclty",
+   "slug": "red-lake-juvenil-mn",
    "name": "Red Lake Juvenile Detention Faclty",
    "nces": "273051004337",
    "state": "MN",
@@ -12900,7 +12900,7 @@
    "level": "high"
   },
   {
-   "slug": "red-lake-middle-level-alc",
+   "slug": "red-lake-middle-mn",
    "name": "Red Lake Middle Level Alc",
    "nces": "273051002793",
    "state": "MN",
@@ -12926,7 +12926,7 @@
    "level": "middle"
   },
   {
-   "slug": "red-lake-online-learning",
+   "slug": "red-lake-online-mn",
    "name": "Red Lake Schools Online Learning",
    "nces": "273051012684",
    "state": "MN",
@@ -12952,7 +12952,7 @@
    "level": "high"
   },
   {
-   "slug": "red-rock-central-secondary",
+   "slug": "red-rock-central-mn",
    "name": "Red Rock Central Secondary",
    "nces": "270013200820",
    "state": "MN",
@@ -12965,7 +12965,7 @@
    "level": "high"
   },
   {
-   "slug": "red-wing-hs-credit-recovery",
+   "slug": "red-wing-hs-cred-mn",
    "name": "Red Wing HS Credit Recovery",
    "nces": "279144304908",
    "state": "MN",
@@ -12991,7 +12991,7 @@
    "level": "high"
   },
   {
-   "slug": "redwood-valley-alternative",
+   "slug": "redwood-valley-a-mn",
    "name": "Redwood Valley Alternative",
    "nces": "270018202576",
    "state": "MN",
@@ -13043,7 +13043,7 @@
    "level": "high"
   },
   {
-   "slug": "richfield-college-experience-prg",
+   "slug": "richfield-colleg-mn",
    "name": "Richfield College Experience Prg",
    "nces": "273175004395",
    "state": "MN",
@@ -13095,7 +13095,7 @@
    "level": "high"
   },
   {
-   "slug": "river-bend-alc-credit-recovery-prog",
+   "slug": "river-bend-alc-c-mn",
    "name": "River Bend ALC Credit Recovery Prog",
    "nces": "279135305268",
    "state": "MN",
@@ -13108,7 +13108,7 @@
    "level": "high"
   },
   {
-   "slug": "river-bend-area-learning-ctr",
+   "slug": "river-bend-area-mn",
    "name": "River Bend Area Learning Center",
    "nces": "279135302494",
    "state": "MN",
@@ -13121,7 +13121,7 @@
    "level": "high"
   },
   {
-   "slug": "river-bend-online-alc",
+   "slug": "river-bend-onlin-mn",
    "name": "River Bend Online ALC",
    "nces": "279135313030",
    "state": "MN",
@@ -13134,7 +13134,7 @@
    "level": "high"
   },
   {
-   "slug": "river-valley-acad-alc",
+   "slug": "river-valley-aca-mn",
    "name": "River Valley Academy Alc",
    "nces": "270005503149",
    "state": "MN",
@@ -13199,7 +13199,7 @@
    "level": "high"
   },
   {
-   "slug": "robbinsdale-armstrong-shs",
+   "slug": "robbinsdale-arms-mn",
    "name": "Robbinsdale Armstrong Senior High",
    "nces": "273178001318",
    "state": "MN",
@@ -13212,7 +13212,7 @@
    "level": "high"
   },
   {
-   "slug": "robbinsdale-cooper-shs",
+   "slug": "robbinsdale-coop-mn",
    "name": "Robbinsdale Cooper Senior High",
    "nces": "273178001319",
    "state": "MN",
@@ -13238,7 +13238,7 @@
    "level": "middle"
   },
   {
-   "slug": "robbinsdale-transition-ctr",
+   "slug": "robbinsdale-tran-mn",
    "name": "Robbinsdale Transition Center",
    "nces": "273178003519",
    "state": "MN",
@@ -13251,7 +13251,7 @@
    "level": "high"
   },
   {
-   "slug": "robbinsdale-virtual-acad",
+   "slug": "robbinsdale-virt-mn",
    "name": "Robbinsdale Virtual Academy",
    "nces": "273178005191",
    "state": "MN",
@@ -13290,7 +13290,7 @@
    "level": "middle"
   },
   {
-   "slug": "rochester-acad-idp-living-rail",
+   "slug": "rochester-acad-i-mn",
    "name": "Rochester Academy-Idp Living(RAIL)",
    "nces": "273180002661",
    "state": "MN",
@@ -13303,7 +13303,7 @@
    "level": "high"
   },
   {
-   "slug": "rochester-alc-recovery-program",
+   "slug": "rochester-alc-re-mn",
    "name": "Rochester ALC Recovery Program",
    "nces": "273180005034",
    "state": "MN",
@@ -13316,7 +13316,7 @@
    "level": "high"
   },
   {
-   "slug": "rochester-alternative-learning-cntr",
+   "slug": "rochester-altern-mn",
    "name": "Rochester Alternative Learning Cntr",
    "nces": "273180003078",
    "state": "MN",
@@ -13329,7 +13329,7 @@
    "level": "high"
   },
   {
-   "slug": "rochester-beacon-acad",
+   "slug": "rochester-beacon-mn",
    "name": "Rochester Beacon Academy",
    "nces": "270041204878",
    "state": "MN",
@@ -13342,7 +13342,7 @@
    "level": "high"
   },
   {
-   "slug": "rochester-math-sci-online",
+   "slug": "rochester-math-s-mn",
    "name": "Rochester Math & Science Online",
    "nces": "270024712959",
    "state": "MN",
@@ -13355,7 +13355,7 @@
    "level": "high"
   },
   {
-   "slug": "rochester-math-sci-secondary",
+   "slug": "rochester-roches-mn",
    "name": "Rochester Math & Science Secondary",
    "nces": "270024712958",
    "state": "MN",
@@ -13407,7 +13407,7 @@
    "level": "high"
   },
   {
-   "slug": "rock-ridge-isd-2909-credit-recovery",
+   "slug": "rock-ridge-isd-2-mn",
    "name": "Rock Ridge ISD 2909 Credit Recovery",
    "nces": "270022412988",
    "state": "MN",
@@ -13472,7 +13472,7 @@
    "level": "middle"
   },
   {
-   "slug": "rocori-online-learning-site",
+   "slug": "rocori-online-le-mn",
    "name": "Rocori Online Learning Site",
    "nces": "270944005483",
    "state": "MN",
@@ -13576,7 +13576,7 @@
    "level": "high"
   },
   {
-   "slug": "roseau-dist-area-learning-program",
+   "slug": "roseau-dist-area-mn",
    "name": "Roseau Dist. Area Learning Program",
    "nces": "273225004520",
    "state": "MN",
@@ -13602,7 +13602,7 @@
    "level": "high"
   },
   {
-   "slug": "rosemount-area-learning-ctr",
+   "slug": "rosemount-area-l-mn",
    "name": "Rosemount Area Learning Center",
    "nces": "273239000500",
    "state": "MN",
@@ -13667,7 +13667,7 @@
    "level": "middle"
   },
   {
-   "slug": "roseville-area-online-hs",
+   "slug": "roseville-area-o-mn",
    "name": "Roseville Area Online High School",
    "nces": "273243012712",
    "state": "MN",
@@ -13706,7 +13706,7 @@
    "level": "high"
   },
   {
-   "slug": "round-lake-brewster-ms",
+   "slug": "round-lake-brews-mn",
    "name": "Round Lake-Brewster Middle School",
    "nces": "270038804737",
    "state": "MN",
@@ -13771,7 +13771,7 @@
    "level": "high"
   },
   {
-   "slug": "rum-river-education-program",
+   "slug": "rum-river-educat-mn",
    "name": "Rum River East Education Program",
    "nces": "270031804708",
    "state": "MN",
@@ -13784,7 +13784,7 @@
    "level": "high"
   },
   {
-   "slug": "runestone-alternative",
+   "slug": "runestone-altern-mn",
    "name": "Runestone Alternative School",
    "nces": "270001602224",
    "state": "MN",
@@ -13810,7 +13810,7 @@
    "level": "high"
   },
   {
-   "slug": "rushford-peterson-ms",
+   "slug": "rushford-peterso-mn",
    "name": "Rushford-Peterson Middle",
    "nces": "272829001249",
    "state": "MN",
@@ -13823,7 +13823,7 @@
    "level": "middle"
   },
   {
-   "slug": "rushford-peterson-shs",
+   "slug": "rushford-rushfo-mn",
    "name": "Rushford-Peterson Senior High",
    "nces": "272829001408",
    "state": "MN",
@@ -13849,7 +13849,7 @@
    "level": "high"
   },
   {
-   "slug": "s-education-ctr-acad",
+   "slug": "s-education-ctr-mn",
    "name": "South Education Center Academy",
    "nces": "270002502871",
    "state": "MN",
@@ -13875,7 +13875,7 @@
    "level": "high"
   },
   {
-   "slug": "s-st-paul-comm-lrng-cntr",
+   "slug": "s-st-paul-comm-l-mn",
    "name": "S St. Paul Community Lrng. Cntr.",
    "nces": "273327002334",
    "state": "MN",
@@ -13888,7 +13888,7 @@
    "level": "high"
   },
   {
-   "slug": "s-washington-alternative-hs",
+   "slug": "s-washington-alt-mn",
    "name": "South Washington Alternative HS",
    "nces": "273381001777",
    "state": "MN",
@@ -13940,7 +13940,7 @@
    "level": "high"
   },
   {
-   "slug": "saints-guided-studies",
+   "slug": "saints-guided-st-mn",
    "name": "Saints Guided Studies",
    "nces": "273354005051",
    "state": "MN",
@@ -14083,20 +14083,20 @@
    "level": "high"
   },
   {
-   "slug": "sauk-rapids-rice-ms",
-   "name": "Sauk Rapids-Rice Middle School",
-   "nces": "273288002246",
+   "slug": "sauk-rapi-sauk-r-mn",
+   "name": "Sauk Rapids-Rice Senior High",
+   "nces": "273288001434",
    "state": "MN",
    "city": "Sauk Rapids",
    "district": "Sauk Rapids-Rice Public Schools",
    "leaid": "2732880",
    "zip": "56379",
-   "phone": "(320)654-9073",
-   "enrollment": 1055,
-   "level": "middle"
+   "phone": "(320)253-4700",
+   "enrollment": 1319,
+   "level": "high"
   },
   {
-   "slug": "sauk-rapids-rice-online-srr",
+   "slug": "sauk-rapids-rice-mn",
    "name": "Sauk Rapids-Rice Online School (SRR",
    "nces": "273288012685",
    "state": "MN",
@@ -14109,17 +14109,17 @@
    "level": "high"
   },
   {
-   "slug": "sauk-rapids-rice-shs",
-   "name": "Sauk Rapids-Rice Senior High",
-   "nces": "273288001434",
+   "slug": "sauk-rapids-rice-ms",
+   "name": "Sauk Rapids-Rice Middle School",
+   "nces": "273288002246",
    "state": "MN",
    "city": "Sauk Rapids",
    "district": "Sauk Rapids-Rice Public Schools",
    "leaid": "2732880",
    "zip": "56379",
-   "phone": "(320)253-4700",
-   "enrollment": 1319,
-   "level": "high"
+   "phone": "(320)654-9073",
+   "enrollment": 1055,
+   "level": "middle"
   },
   {
    "slug": "school-519",
@@ -14174,7 +14174,7 @@
    "level": "high"
   },
   {
-   "slug": "school-environmental-studies",
+   "slug": "school-environme-mn",
    "name": "School of Environmental Studies",
    "nces": "273239002515",
    "state": "MN",
@@ -14239,7 +14239,7 @@
    "level": "high"
   },
   {
-   "slug": "secondary-area-learning-cntr-summer",
+   "slug": "secondary-area-l-mn",
    "name": "Secondary Area Learning Cntr Summer",
    "nces": "271176004206",
    "state": "MN",
@@ -14252,7 +14252,7 @@
    "level": "high"
   },
   {
-   "slug": "secondary-lighthouse",
+   "slug": "secondary-lighth-mn",
    "name": "Secondary Lighthouse",
    "nces": "273333004658",
    "state": "MN",
@@ -14265,7 +14265,7 @@
    "level": "high"
   },
   {
-   "slug": "secondary-special-education",
+   "slug": "secondary-specia-mn",
    "name": "Secondary Special Education",
    "nces": "273175002652",
    "state": "MN",
@@ -14278,7 +14278,7 @@
    "level": "high"
   },
   {
-   "slug": "secondary-tech-ed-prog-p",
+   "slug": "secondary-tech-e-mn",
    "name": "Secondary Technical Ed Prog S.T.E.P",
    "nces": "270318003171",
    "state": "MN",
@@ -14317,7 +14317,7 @@
    "level": "high"
   },
   {
-   "slug": "seven-hills-richfield-ms",
+   "slug": "seven-hills-rich-mn",
    "name": "Seven Hills - Richfield Middle",
    "nces": "270028404804",
    "state": "MN",
@@ -14382,7 +14382,7 @@
    "level": "high"
   },
   {
-   "slug": "shorewood-education-ctr",
+   "slug": "shorewood-educat-mn",
    "name": "Shorewood Education Center",
    "nces": "271167005057",
    "state": "MN",
@@ -14395,7 +14395,7 @@
    "level": "high"
   },
   {
-   "slug": "sibley-arlington-shs",
+   "slug": "sibley-arlington-mn",
    "name": "Sibley East-Arlington Senior High",
    "nces": "270010200134",
    "state": "MN",
@@ -14421,7 +14421,7 @@
    "level": "middle"
   },
   {
-   "slug": "simley-alternative-program",
+   "slug": "simley-alternati-mn",
    "name": "Simley Alternative Program",
    "nces": "271503000538",
    "state": "MN",
@@ -14473,7 +14473,7 @@
    "level": "high"
   },
   {
-   "slug": "slp-online-secondary",
+   "slug": "slp-online-secon-mn",
    "name": "SLP Schools Online Secondary",
    "nces": "273333003451",
    "state": "MN",
@@ -14499,7 +14499,7 @@
    "level": "high"
   },
   {
-   "slug": "smec-credit-recovery",
+   "slug": "smec-credit-reco-mn",
    "name": "SMEC Credit Recovery",
    "nces": "270032712736",
    "state": "MN",
@@ -14512,7 +14512,7 @@
    "level": "high"
   },
   {
-   "slug": "snw-transitions-program",
+   "slug": "snw-transitions-mn",
    "name": "SNW Transitions Program",
    "nces": "270041305213",
    "state": "MN",
@@ -14590,7 +14590,7 @@
    "level": "middle"
   },
   {
-   "slug": "southern-plains-area-learning-cntr",
+   "slug": "southern-plains-mn",
    "name": "Southern Plains Area Learning Cntr.",
    "nces": "270004602369",
    "state": "MN",
@@ -14655,7 +14655,7 @@
    "level": "middle"
   },
   {
-   "slug": "sowashco-online-9-12",
+   "slug": "sowashco-online-mn",
    "name": "SoWashCo Online 9-12",
    "nces": "273381005490",
    "state": "MN",
@@ -14681,6 +14681,19 @@
    "level": "high"
   },
   {
+   "slug": "spectrum-elk-ri-mn",
+   "name": "Spectrum Middle School - Grades 7-8",
+   "nces": "270027605140",
+   "state": "MN",
+   "city": "Elk River",
+   "district": "Spectrum High School",
+   "leaid": "2700276",
+   "zip": "55330",
+   "phone": "(763)241-8703",
+   "enrollment": 291,
+   "level": "middle"
+  },
+  {
    "slug": "spectrum-hs",
    "name": "Spectrum High School",
    "nces": "270027603615",
@@ -14694,7 +14707,7 @@
    "level": "high"
   },
   {
-   "slug": "spectrum-middle-grade-6",
+   "slug": "spectrum-middle-mn",
    "name": "Spectrum Middle School - Grade 6",
    "nces": "270027604835",
    "state": "MN",
@@ -14704,19 +14717,6 @@
    "zip": "55330",
    "phone": "(763)241-8703",
    "enrollment": 147,
-   "level": "middle"
-  },
-  {
-   "slug": "spectrum-middle-grades-7-8",
-   "name": "Spectrum Middle School - Grades 7-8",
-   "nces": "270027605140",
-   "state": "MN",
-   "city": "Elk River",
-   "district": "Spectrum High School",
-   "leaid": "2700276",
-   "zip": "55330",
-   "phone": "(763)241-8703",
-   "enrollment": 291,
    "level": "middle"
   },
   {
@@ -14746,7 +14746,7 @@
    "level": "middle"
   },
   {
-   "slug": "spring-grove-secondary",
+   "slug": "spring-grove-sec-mn",
    "name": "Spring Grove Secondary",
    "nces": "273330001459",
    "state": "MN",
@@ -14759,20 +14759,7 @@
    "level": "high"
   },
   {
-   "slug": "spring-lake-park-high-alp",
-   "name": "Spring Lake Park High School ALP",
-   "nces": "273333012873",
-   "state": "MN",
-   "city": "Spring Lake Park",
-   "district": "Spring Lake Park Public Schools",
-   "leaid": "2733330",
-   "zip": "55432",
-   "phone": "(763)600-5100",
-   "enrollment": 64,
-   "level": "high"
-  },
-  {
-   "slug": "spring-lake-park-shs",
+   "slug": "spring-la-spring-mn",
    "name": "Spring Lake Park Senior High",
    "nces": "273333001464",
    "state": "MN",
@@ -14785,7 +14772,20 @@
    "level": "high"
   },
   {
-   "slug": "springfield-secondary",
+   "slug": "spring-lake-park-mn",
+   "name": "Spring Lake Park High School ALP",
+   "nces": "273333012873",
+   "state": "MN",
+   "city": "Spring Lake Park",
+   "district": "Spring Lake Park Public Schools",
+   "leaid": "2733330",
+   "zip": "55432",
+   "phone": "(763)600-5100",
+   "enrollment": 64,
+   "level": "high"
+  },
+  {
+   "slug": "springfield-seco-mn",
    "name": "Springfield Secondary",
    "nces": "273339001471",
    "state": "MN",
@@ -14824,20 +14824,7 @@
    "level": "middle"
   },
   {
-   "slug": "st-anthony-village-alternative",
-   "name": "St. Anthony Village Alternative",
-   "nces": "273342003497",
-   "state": "MN",
-   "city": "Saint Anthony",
-   "district": "St. Anthony-New Brighton Schools",
-   "leaid": "2733420",
-   "zip": "55418",
-   "phone": "(612)706-1100",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "st-anthony-village-shs",
+   "slug": "st-anthony-saint-mn",
    "name": "St. Anthony Village Senior High",
    "nces": "273342001473",
    "state": "MN",
@@ -14850,7 +14837,20 @@
    "level": "high"
   },
   {
-   "slug": "st-charles-secondary",
+   "slug": "st-anthony-villa-mn",
+   "name": "St. Anthony Village Alternative",
+   "nces": "273342003497",
+   "state": "MN",
+   "city": "Saint Anthony",
+   "district": "St. Anthony-New Brighton Schools",
+   "leaid": "2733420",
+   "zip": "55418",
+   "phone": "(612)706-1100",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "st-charles-secon-mn",
    "name": "St. Charles Secondary",
    "nces": "273345001476",
    "state": "MN",
@@ -14876,7 +14876,7 @@
    "level": "high"
   },
   {
-   "slug": "st-cloud-area-learning-ctr",
+   "slug": "st-cloud-area-le-mn",
    "name": "St. Cloud Area Learning Center",
    "nces": "273351003003",
    "state": "MN",
@@ -14889,7 +14889,7 @@
    "level": "high"
   },
   {
-   "slug": "st-cloud-math-sci-ms",
+   "slug": "st-cloud-math-sc-mn",
    "name": "St. Cloud Math & Science Middle",
    "nces": "270039505551",
    "state": "MN",
@@ -14902,7 +14902,7 @@
    "level": "middle"
   },
   {
-   "slug": "st-croix-prep-acad-ms",
+   "slug": "st-croix-prep-ac-mn",
    "name": "St. Croix Prep Academy Middle",
    "nces": "270036204222",
    "state": "MN",
@@ -14915,7 +14915,7 @@
    "level": "middle"
   },
   {
-   "slug": "st-croix-prep-acad-upper",
+   "slug": "st-croix-stillw-mn",
    "name": "St. Croix Preparatory Academy Upper",
    "nces": "270036204360",
    "state": "MN",
@@ -14928,7 +14928,7 @@
    "level": "high"
   },
   {
-   "slug": "st-croix-valley-area-learning-cntr",
+   "slug": "st-croix-valley-mn",
    "name": "St Croix Valley Area Learning Cntr.",
    "nces": "273819002685",
    "state": "MN",
@@ -14980,7 +14980,7 @@
    "level": "high"
   },
   {
-   "slug": "st-louis-co-isd-2142-credit-re",
+   "slug": "st-louis-co-isd-mn",
    "name": "St. Louis County ISD 2142 Credit Re",
    "nces": "270022412986",
    "state": "MN",
@@ -15019,20 +15019,7 @@
    "level": "high"
   },
   {
-   "slug": "st-michael-albertville-middle-e",
-   "name": "St. Michael-Albertville Middle East",
-   "nces": "273379001536",
-   "state": "MN",
-   "city": "Saint Michael",
-   "district": "St. Michael-Albertville Schools",
-   "leaid": "2733790",
-   "zip": "55376",
-   "phone": "(763)497-2655",
-   "enrollment": 959,
-   "level": "middle"
-  },
-  {
-   "slug": "st-michael-albertville-middle-w",
+   "slug": "st-michae-albert-mn",
    "name": "St. Michael-Albertville Middle West",
    "nces": "273379004346",
    "state": "MN",
@@ -15045,7 +15032,20 @@
    "level": "middle"
   },
   {
-   "slug": "st-michael-albertville-shs",
+   "slug": "st-michael-alber-mn",
+   "name": "St. Michael-Albertville Middle East",
+   "nces": "273379001536",
+   "state": "MN",
+   "city": "Saint Michael",
+   "district": "St. Michael-Albertville Schools",
+   "leaid": "2733790",
+   "zip": "55376",
+   "phone": "(763)497-2655",
+   "enrollment": 959,
+   "level": "middle"
+  },
+  {
+   "slug": "st-michael-saint-mn",
    "name": "St. Michael-Albertville Senior High",
    "nces": "273379001535",
    "state": "MN",
@@ -15084,7 +15084,7 @@
    "level": "middle"
   },
   {
-   "slug": "st-paul-conservatory-performing-art",
+   "slug": "st-paul-conserva-mn",
    "name": "St Paul Conservatory Performing Art",
    "nces": "270035104098",
    "state": "MN",
@@ -15097,7 +15097,7 @@
    "level": "high"
   },
   {
-   "slug": "st-paul-northern-lights-secondary",
+   "slug": "st-paul-northern-mn",
    "name": "St. Paul Northern Lights Secondary",
    "nces": "270045805431",
    "state": "MN",
@@ -15253,7 +15253,7 @@
    "level": "high"
   },
   {
-   "slug": "step-acad-6-12-burnsville",
+   "slug": "step-acad-6-12-b-mn",
    "name": "STEP Academy 6-12 - Burnsville",
    "nces": "270036712833",
    "state": "MN",
@@ -15292,7 +15292,7 @@
    "level": "high"
   },
   {
-   "slug": "stephen-argyle-central-hs",
+   "slug": "stephen-argyle-c-mn",
    "name": "Stephen-Argyle Central High School",
    "nces": "270012701648",
    "state": "MN",
@@ -15305,7 +15305,7 @@
    "level": "high"
   },
   {
-   "slug": "steps-toward-adult-responsibility",
+   "slug": "steps-toward-adu-mn",
    "name": "Steps Toward Adult Responsibility",
    "nces": "270819004380",
    "state": "MN",
@@ -15370,7 +15370,7 @@
    "level": "middle"
   },
   {
-   "slug": "stma-online-secondary",
+   "slug": "stma-online-seco-mn",
    "name": "STMA Online - Secondary",
    "nces": "273379005254",
    "state": "MN",
@@ -15396,7 +15396,7 @@
    "level": "middle"
   },
   {
-   "slug": "success-acad-bloomington-ms",
+   "slug": "success-acad-blo-mn",
    "name": "Success Academy Bloomington Middle",
    "nces": "270040405390",
    "state": "MN",
@@ -15409,7 +15409,7 @@
    "level": "middle"
   },
   {
-   "slug": "success-acad-st-cloud-ms",
+   "slug": "success-acad-st-mn",
    "name": "Success Academy St. Cloud - Middle",
    "nces": "270040412967",
    "state": "MN",
@@ -15422,7 +15422,7 @@
    "level": "middle"
   },
   {
-   "slug": "summer-credit-recovery",
+   "slug": "summer-credit-re-mn",
    "name": "Summer Credit Recovery",
    "nces": "273178004612",
    "state": "MN",
@@ -15435,7 +15435,7 @@
    "level": "high"
   },
   {
-   "slug": "summer-nw-area-learning-ctr",
+   "slug": "summer-nw-area-l-mn",
    "name": "Summer NW Area Learning Center",
    "nces": "273885005178",
    "state": "MN",
@@ -15448,7 +15448,7 @@
    "level": "high"
   },
   {
-   "slug": "summit-learning-program",
+   "slug": "summit-learning-mn",
    "name": "Summit Learning Program",
    "nces": "271428002993",
    "state": "MN",
@@ -15500,7 +15500,7 @@
    "level": "high"
   },
   {
-   "slug": "swmetro-annica-program",
+   "slug": "swmetro-annica-p-mn",
    "name": "SWMetro Annica Program",
    "nces": "270042005190",
    "state": "MN",
@@ -15513,7 +15513,7 @@
    "level": "high"
   },
   {
-   "slug": "swmetro-buffalo-transitions",
+   "slug": "swmetro-buffalo-mn",
    "name": "SWMetro Buffalo-Transitions",
    "nces": "270042005528",
    "state": "MN",
@@ -15539,7 +15539,7 @@
    "level": "high"
   },
   {
-   "slug": "swmetro-chaska-level-4",
+   "slug": "swmetro-chaska-l-mn",
    "name": "SWMetro Chaska Level 4",
    "nces": "270042012819",
    "state": "MN",
@@ -15552,7 +15552,7 @@
    "level": "high"
   },
   {
-   "slug": "swmetro-credit-recovery",
+   "slug": "swmetro-credit-r-mn",
    "name": "SWMetro Credit Recovery",
    "nces": "270042005044",
    "state": "MN",
@@ -15578,7 +15578,7 @@
    "level": "high"
   },
   {
-   "slug": "swmetro-lakeside-acad",
+   "slug": "swmetro-lakeside-mn",
    "name": "SWMetro Lakeside Academy",
    "nces": "270042005091",
    "state": "MN",
@@ -15591,7 +15591,7 @@
    "level": "high"
   },
   {
-   "slug": "swmetro-new-beginnings-alc",
+   "slug": "swmetro-new-begi-mn",
    "name": "SWMetro New Beginnings ALC",
    "nces": "270042012822",
    "state": "MN",
@@ -15617,7 +15617,7 @@
    "level": "high"
   },
   {
-   "slug": "swmetro-shakopee-transitions",
+   "slug": "swmetro-shakopee-mn",
    "name": "SWMetro Shakopee Transitions",
    "nces": "270042005063",
    "state": "MN",
@@ -15630,7 +15630,7 @@
    "level": "high"
   },
   {
-   "slug": "swmetro-waseca-transitions",
+   "slug": "swmetro-waseca-t-mn",
    "name": "SWMetro Waseca-Transitions",
    "nces": "270042005527",
    "state": "MN",
@@ -15643,7 +15643,7 @@
    "level": "high"
   },
   {
-   "slug": "swmetro288-elevate-online",
+   "slug": "swmetro288-eleva-mn",
    "name": "SWMetro288 Elevate Online",
    "nces": "270042004995",
    "state": "MN",
@@ -15656,7 +15656,7 @@
    "level": "high"
   },
   {
-   "slug": "swwc-alc-midlevel-glencoe",
+   "slug": "swwc-alc-midleve-mn",
    "name": "SWWC ALC Midlevel - Glencoe",
    "nces": "270008605560",
    "state": "MN",
@@ -15669,7 +15669,7 @@
    "level": "middle"
   },
   {
-   "slug": "swwc-alc-midlevel-pipestone",
+   "slug": "swwc-alc-pipest-mn",
    "name": "SWWC ALC Midlevel - Pipestone",
    "nces": "270008605325",
    "state": "MN",
@@ -15677,19 +15677,6 @@
    "district": "Region 6 and 8-SW/WC Service Coop",
    "leaid": "2700086",
    "zip": "56164",
-   "phone": "(507)360-1876",
-   "enrollment": null,
-   "level": "middle"
-  },
-  {
-   "slug": "swwc-alc-midlevel-windom",
-   "name": "SWWC ALC Midlevel - Windom",
-   "nces": "270008604895",
-   "state": "MN",
-   "city": "Windom",
-   "district": "Region 6 and 8-SW/WC Service Coop",
-   "leaid": "2700086",
-   "zip": "56101",
    "phone": "(507)360-1876",
    "enrollment": null,
    "level": "middle"
@@ -15721,7 +15708,20 @@
    "level": "high"
   },
   {
-   "slug": "swwc-alternative-learning-ctr",
+   "slug": "swwc-alc-windom-mn",
+   "name": "SWWC ALC Midlevel - Windom",
+   "nces": "270008604895",
+   "state": "MN",
+   "city": "Windom",
+   "district": "Region 6 and 8-SW/WC Service Coop",
+   "leaid": "2700086",
+   "zip": "56101",
+   "phone": "(507)360-1876",
+   "enrollment": null,
+   "level": "middle"
+  },
+  {
+   "slug": "swwc-alternative-mn",
    "name": "SWWC Alternative Learning Center -",
    "nces": "270008605559",
    "state": "MN",
@@ -15760,7 +15760,7 @@
    "level": "high"
   },
   {
-   "slug": "takoda-prep-extended",
+   "slug": "takoda-prep-exte-mn",
    "name": "Takoda Prep Extended",
    "nces": "272124004930",
    "state": "MN",
@@ -15851,7 +15851,7 @@
    "level": "high"
   },
   {
-   "slug": "therapeutic-education-collective-t",
+   "slug": "therapeutic-educ-mn",
    "name": "Therapeutic Education Collective (T",
    "nces": "272385005413",
    "state": "MN",
@@ -15864,7 +15864,7 @@
    "level": "high"
   },
   {
-   "slug": "tokata-alc-ind-study",
+   "slug": "tokata-alc-ind-s-mn",
    "name": "Tokata ALC Independent Study",
    "nces": "273300005463",
    "state": "MN",
@@ -15916,7 +15916,7 @@
    "level": "high"
   },
   {
-   "slug": "tracy-learning-ctr-credit-recove",
+   "slug": "tracy-learning-c-mn",
    "name": "Tracy Learning Center-Credit Recove",
    "nces": "270008612844",
    "state": "MN",
@@ -15942,6 +15942,19 @@
    "level": "high"
   },
   {
+   "slug": "transitio-minnet-mn",
+   "name": "Transition Plus",
+   "nces": "272292005161",
+   "state": "MN",
+   "city": "Minnetrista",
+   "district": "Westonka Public School District",
+   "leaid": "2722920",
+   "zip": "55364",
+   "phone": "(952)491-8415",
+   "enrollment": 10,
+   "level": "high"
+  },
+  {
    "slug": "transition-15",
    "name": "Transition 15",
    "nces": "273354000014",
@@ -15955,7 +15968,7 @@
    "level": "high"
   },
   {
-   "slug": "transition-2-success",
+   "slug": "transition-2-suc-mn",
    "name": "Transition 2 Success",
    "nces": "270005404383",
    "state": "MN",
@@ -15968,7 +15981,7 @@
    "level": "high"
   },
   {
-   "slug": "transition-plus-apple-valley-mn",
+   "slug": "transition-apple-mn",
    "name": "Transition Plus",
    "nces": "273239002513",
    "state": "MN",
@@ -15981,33 +15994,7 @@
    "level": "high"
   },
   {
-   "slug": "transition-plus-minnetrista-mn",
-   "name": "Transition Plus",
-   "nces": "272292005161",
-   "state": "MN",
-   "city": "Minnetrista",
-   "district": "Westonka Public School District",
-   "leaid": "2722920",
-   "zip": "55364",
-   "phone": "(952)491-8415",
-   "enrollment": 10,
-   "level": "high"
-  },
-  {
-   "slug": "transition-plus-saint-louis-park-mn",
-   "name": "Transition Plus",
-   "nces": "271426003606",
-   "state": "MN",
-   "city": "Saint Louis Park",
-   "district": "Hopkins Public School District",
-   "leaid": "2714260",
-   "zip": "55426",
-   "phone": "(952)928-6400",
-   "enrollment": 38,
-   "level": "high"
-  },
-  {
-   "slug": "transition-plus-services",
+   "slug": "transition-plus-mn",
    "name": "Transition Plus Services",
    "nces": "272124001914",
    "state": "MN",
@@ -16017,6 +16004,19 @@
    "zip": "55407",
    "phone": "(612)668-4100",
    "enrollment": 267,
+   "level": "high"
+  },
+  {
+   "slug": "transition-saint-mn",
+   "name": "Transition Plus",
+   "nces": "271426003606",
+   "state": "MN",
+   "city": "Saint Louis Park",
+   "district": "Hopkins Public School District",
+   "leaid": "2714260",
+   "zip": "55426",
+   "phone": "(952)928-6400",
+   "enrollment": 38,
    "level": "high"
   },
   {
@@ -16072,19 +16072,6 @@
    "level": "high"
   },
   {
-   "slug": "tri-city-united-credit-recovery",
-   "name": "Tri-City United Credit Recovery",
-   "nces": "270042012940",
-   "state": "MN",
-   "city": "Montgomery",
-   "district": "Southwest Metro Intermediate 288",
-   "leaid": "2700420",
-   "zip": "56069",
-   "phone": "(952)567-8100",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
    "slug": "tri-city-united-hs",
    "name": "Tri-City United High School",
    "nces": "270037904578",
@@ -16095,6 +16082,19 @@
    "zip": "56069",
    "phone": "(507)364-8111",
    "enrollment": 603,
+   "level": "high"
+  },
+  {
+   "slug": "tri-city-united-mn",
+   "name": "Tri-City United Credit Recovery",
+   "nces": "270042012940",
+   "state": "MN",
+   "city": "Montgomery",
+   "district": "Southwest Metro Intermediate 288",
+   "leaid": "2700420",
+   "zip": "56069",
+   "phone": "(952)567-8100",
+   "enrollment": null,
    "level": "high"
   },
   {
@@ -16124,7 +16124,7 @@
    "level": "high"
   },
   {
-   "slug": "trio-wolf-creek-distance-learning",
+   "slug": "trio-wolf-creek-mn",
    "name": "Trio Wolf Creek Distance Learning",
    "nces": "270023502689",
    "state": "MN",
@@ -16202,7 +16202,7 @@
    "level": "high"
   },
   {
-   "slug": "two-harbors-secondary",
+   "slug": "two-harbors-seco-mn",
    "name": "Two Harbors Secondary",
    "nces": "274074001701",
    "state": "MN",
@@ -16228,7 +16228,7 @@
    "level": "high"
   },
   {
-   "slug": "two-rivers-transition-at-franklin",
+   "slug": "two-rivers-trans-mn",
    "name": "Two Rivers Transition at Franklin",
    "nces": "270318012867",
    "state": "MN",
@@ -16241,7 +16241,7 @@
    "level": "high"
   },
   {
-   "slug": "txuj-ci-hmong-language-culture-u",
+   "slug": "txuj-ci-hmong-la-mn",
    "name": "Txuj Ci HMong Language & Culture U",
    "nces": "273384005541",
    "state": "MN",
@@ -16267,7 +16267,7 @@
    "level": "high"
   },
   {
-   "slug": "ulen-hitterdal-secondary",
+   "slug": "ulen-hitterdal-s-mn",
    "name": "Ulen-Hitterdal Secondary",
    "nces": "274081001705",
    "state": "MN",
@@ -16319,7 +16319,7 @@
    "level": "high"
   },
   {
-   "slug": "unity-program-day-treatment",
+   "slug": "unity-program-da-mn",
    "name": "Unity Program - Day Treatment",
    "nces": "273333012876",
    "state": "MN",
@@ -16345,7 +16345,7 @@
    "level": "high"
   },
   {
-   "slug": "universal-acad-middle-hs",
+   "slug": "universal-acad-m-mn",
    "name": "Universal Academy South Middle/High",
    "nces": "270039312965",
    "state": "MN",
@@ -16384,7 +16384,7 @@
    "level": "middle"
   },
   {
-   "slug": "valley-view-ms-bloomington-mn",
+   "slug": "valley-vi-bloomi-mn",
    "name": "Valley View Middle",
    "nces": "270579000638",
    "state": "MN",
@@ -16397,7 +16397,7 @@
    "level": "middle"
   },
   {
-   "slug": "valley-view-ms-edina-mn",
+   "slug": "valley-vie-edina-mn",
    "name": "Valley View Middle",
    "nces": "271125002035",
    "state": "MN",
@@ -16488,7 +16488,7 @@
    "level": "high"
   },
   {
-   "slug": "village-ranch-alternative-program",
+   "slug": "village-ranch-al-mn",
    "name": "Village Ranch Alternative Program",
    "nces": "270004502964",
    "state": "MN",
@@ -16501,7 +16501,7 @@
    "level": "high"
   },
   {
-   "slug": "virtual-heights-secondary",
+   "slug": "virtual-heights-mn",
    "name": "Virtual Heights Secondary",
    "nces": "270951005331",
    "state": "MN",
@@ -16514,7 +16514,7 @@
    "level": "high"
   },
   {
-   "slug": "virtual-instruction-by-excellence-s",
+   "slug": "virtual-instruct-mn",
    "name": "Virtual Instruction by Excellence S",
    "nces": "274416012797",
    "state": "MN",
@@ -16527,7 +16527,7 @@
    "level": "high"
   },
   {
-   "slug": "virtualedu-secondary",
+   "slug": "virtualedu-secon-mn",
    "name": "VirtualEDU Secondary",
    "nces": "271426005362",
    "state": "MN",
@@ -16566,20 +16566,7 @@
    "level": "high"
   },
   {
-   "slug": "voyageurs-expeditionary",
-   "name": "Voyageurs Expeditionary School",
-   "nces": "270034604167",
-   "state": "MN",
-   "city": "Bemidji",
-   "district": "Voyageurs Expeditionary",
-   "leaid": "2700346",
-   "zip": "56601",
-   "phone": "(218)444-3130",
-   "enrollment": 83,
-   "level": "high"
-  },
-  {
-   "slug": "voyageurs-expeditionary-ms",
+   "slug": "voyageurs-bemidj-mn",
    "name": "Voyageurs Expeditionary MS",
    "nces": "270034604667",
    "state": "MN",
@@ -16590,6 +16577,19 @@
    "phone": "(218)444-3130",
    "enrollment": 44,
    "level": "middle"
+  },
+  {
+   "slug": "voyageurs-expedi-mn",
+   "name": "Voyageurs Expeditionary School",
+   "nces": "270034604167",
+   "state": "MN",
+   "city": "Bemidji",
+   "district": "Voyageurs Expeditionary",
+   "leaid": "2700346",
+   "zip": "56601",
+   "phone": "(218)444-3130",
+   "enrollment": 83,
+   "level": "high"
   },
   {
    "slug": "w-alt-is",
@@ -16618,7 +16618,7 @@
    "level": "high"
   },
   {
-   "slug": "w-central-area-learning-ctr",
+   "slug": "w-central-area-l-mn",
    "name": "West Central Area Learning Center",
    "nces": "279145502388",
    "state": "MN",
@@ -16631,7 +16631,7 @@
    "level": "high"
   },
   {
-   "slug": "w-central-area-secondary",
+   "slug": "w-central-area-s-mn",
    "name": "West Central Area Secondary",
    "nces": "270010402566",
    "state": "MN",
@@ -16644,7 +16644,7 @@
    "level": "high"
   },
   {
-   "slug": "w-education-ctr-alternative",
+   "slug": "w-education-ctr-mn",
    "name": "West Education Center Alternative",
    "nces": "270002504603",
    "state": "MN",
@@ -16670,7 +16670,7 @@
    "level": "high"
   },
   {
-   "slug": "w-st-paul-area-learning-cntr",
+   "slug": "w-st-paul-area-l-mn",
    "name": "W St. Paul Area Learning Cntr.",
    "nces": "274227002805",
    "state": "MN",
@@ -16683,7 +16683,7 @@
    "level": "high"
   },
   {
-   "slug": "wabasha-kellogg-secondary",
+   "slug": "wabasha-kellogg-mn",
    "name": "Wabasha-Kellogg Secondary",
    "nces": "274106001722",
    "state": "MN",
@@ -16696,7 +16696,7 @@
    "level": "high"
   },
   {
-   "slug": "wabasso-learn-ctr-credit-recover",
+   "slug": "wabasso-learn-ct-mn",
    "name": "Wabasso Learn Center Credit Recover",
    "nces": "270008605451",
    "state": "MN",
@@ -16735,20 +16735,7 @@
    "level": "high"
   },
   {
-   "slug": "waconia-learning-ctr",
-   "name": "Waconia Learning Center",
-   "nces": "274146004597",
-   "state": "MN",
-   "city": "Waconia",
-   "district": "Waconia Public School District",
-   "leaid": "2741460",
-   "zip": "55387",
-   "phone": "(952)442-0670",
-   "enrollment": 25,
-   "level": "high"
-  },
-  {
-   "slug": "waconia-learning-ctr-ss-as",
+   "slug": "waconia-l-waconi-mn",
    "name": "Waconia Learning Center SS/AS",
    "nces": "274146004586",
    "state": "MN",
@@ -16758,6 +16745,19 @@
    "zip": "55387",
    "phone": "(952)442-0690",
    "enrollment": 4,
+   "level": "high"
+  },
+  {
+   "slug": "waconia-learning-mn",
+   "name": "Waconia Learning Center",
+   "nces": "274146004597",
+   "state": "MN",
+   "city": "Waconia",
+   "district": "Waconia Public School District",
+   "leaid": "2741460",
+   "zip": "55387",
+   "phone": "(952)442-0670",
+   "enrollment": 25,
    "level": "high"
   },
   {
@@ -16774,20 +16774,7 @@
    "level": "middle"
   },
   {
-   "slug": "wadena-deer-creek-5th-6th-grade",
-   "name": "Wadena-Deer Creek 5th and 6th Grade",
-   "nces": "270002204587",
-   "state": "MN",
-   "city": "Wadena",
-   "district": "Wadena-Deer Creek School District",
-   "leaid": "2700022",
-   "zip": "56482",
-   "phone": "(218)632-2400",
-   "enrollment": 159,
-   "level": "middle"
-  },
-  {
-   "slug": "wadena-deer-creek-shs",
+   "slug": "wadena-de-wadena-mn",
    "name": "Wadena-Deer Creek Senior High",
    "nces": "270002201733",
    "state": "MN",
@@ -16798,6 +16785,19 @@
    "phone": "(218)632-2300",
    "enrollment": 470,
    "level": "high"
+  },
+  {
+   "slug": "wadena-deer-cree-mn",
+   "name": "Wadena-Deer Creek 5th and 6th Grade",
+   "nces": "270002204587",
+   "state": "MN",
+   "city": "Wadena",
+   "district": "Wadena-Deer Creek School District",
+   "leaid": "2700022",
+   "zip": "56482",
+   "phone": "(218)632-2400",
+   "enrollment": 159,
+   "level": "middle"
   },
   {
    "slug": "walc-extended-day",
@@ -16813,7 +16813,7 @@
    "level": "high"
   },
   {
-   "slug": "walker-hackensack-akeley-sec",
+   "slug": "walker-hackensac-mn",
    "name": "Walker-Hackensack-Akeley Sec.",
    "nces": "270291001737",
    "state": "MN",
@@ -16826,7 +16826,7 @@
    "level": "high"
   },
   {
-   "slug": "warren-alvarado-oslo-secondary",
+   "slug": "warren-alvarado-mn",
    "name": "Warren-Alvarado-Oslo Secondary",
    "nces": "270002401743",
    "state": "MN",
@@ -16839,7 +16839,7 @@
    "level": "high"
   },
   {
-   "slug": "warroad-alternative-learning-progra",
+   "slug": "warroad-alternat-mn",
    "name": "Warroad Alternative Learning Progra",
    "nces": "274185005149",
    "state": "MN",
@@ -16865,7 +16865,7 @@
    "level": "high"
   },
   {
-   "slug": "waseca-area-learning-ctr",
+   "slug": "waseca-area-lear-mn",
    "name": "Waseca Area Learning Center",
    "nces": "274188001720",
    "state": "MN",
@@ -16904,7 +16904,7 @@
    "level": "middle"
   },
   {
-   "slug": "waseca-middle-level-alc",
+   "slug": "waseca-middle-le-mn",
    "name": "Waseca Middle Level Alc",
    "nces": "274188004403",
    "state": "MN",
@@ -16943,20 +16943,7 @@
    "level": "high"
   },
   {
-   "slug": "washington-technology-ms",
-   "name": "Washington Technology Middle School",
-   "nces": "273384012713",
-   "state": "MN",
-   "city": "Saint Paul",
-   "district": "Saint Paul Public Schools",
-   "leaid": "2733840",
-   "zip": "55117",
-   "phone": "(651)293-8830",
-   "enrollment": 693,
-   "level": "middle"
-  },
-  {
-   "slug": "washington-technology-shs",
+   "slug": "washington-saint-mn",
    "name": "Washington Technology Senior High",
    "nces": "273384004429",
    "state": "MN",
@@ -16967,6 +16954,19 @@
    "phone": "(651)293-8830",
    "enrollment": 1063,
    "level": "high"
+  },
+  {
+   "slug": "washington-techn-mn",
+   "name": "Washington Technology Middle School",
+   "nces": "273384012713",
+   "state": "MN",
+   "city": "Saint Paul",
+   "district": "Saint Paul Public Schools",
+   "leaid": "2733840",
+   "zip": "55117",
+   "phone": "(651)293-8830",
+   "enrollment": 693,
+   "level": "middle"
   },
   {
    "slug": "watershed-hs",
@@ -17008,20 +17008,7 @@
    "level": "middle"
   },
   {
-   "slug": "waterville-elysian-morristown-jr",
-   "name": "Waterville-Elysian-Morristown Jr.",
-   "nces": "270001301104",
-   "state": "MN",
-   "city": "Morristown",
-   "district": "Waterville-Elysian-Morristown",
-   "leaid": "2700013",
-   "zip": "55052",
-   "phone": "(507)685-4222",
-   "enrollment": 105,
-   "level": "middle"
-  },
-  {
-   "slug": "waterville-elysian-morristown-sr",
+   "slug": "watervill-waterv-mn",
    "name": "Waterville-Elysian-Morristown Sr.",
    "nces": "270001301753",
    "state": "MN",
@@ -17032,6 +17019,19 @@
    "phone": "(507)362-4431",
    "enrollment": 232,
    "level": "high"
+  },
+  {
+   "slug": "waterville-elysi-mn",
+   "name": "Waterville-Elysian-Morristown Jr.",
+   "nces": "270001301104",
+   "state": "MN",
+   "city": "Morristown",
+   "district": "Waterville-Elysian-Morristown",
+   "leaid": "2700013",
+   "zip": "55052",
+   "phone": "(507)685-4222",
+   "enrollment": 105,
+   "level": "middle"
   },
   {
    "slug": "waubun-alc",
@@ -17177,7 +17177,7 @@
    "level": "high"
   },
   {
-   "slug": "wced-credit-recovery",
+   "slug": "wced-credit-reco-mn",
    "name": "WCED Credit Recovery",
    "nces": "279145505250",
    "state": "MN",
@@ -17203,7 +17203,7 @@
    "level": "high"
   },
   {
-   "slug": "wellstone-intl-high-sws",
+   "slug": "wellstone-intl-h-mn",
    "name": "Wellstone International High - SWS",
    "nces": "272124004889",
    "state": "MN",
@@ -17242,7 +17242,7 @@
    "level": "high"
   },
   {
-   "slug": "westbrook-walnut-grove-secondary",
+   "slug": "westbrook-walnut-mn",
    "name": "Westbrook-Walnut Grove Secondary",
    "nces": "270018301782",
    "state": "MN",
@@ -17255,7 +17255,7 @@
    "level": "high"
   },
   {
-   "slug": "westwood-intermediate-middle-sch",
+   "slug": "westwood-interme-mn",
    "name": "Westwood Intermediate & Middle Sch",
    "nces": "273333001466",
    "state": "MN",
@@ -17281,7 +17281,7 @@
    "level": "high"
   },
   {
-   "slug": "white-bear-area-learning-ctr",
+   "slug": "white-bear-area-mn",
    "name": "White Bear Area Learning Center",
    "nces": "274236001051",
    "state": "MN",
@@ -17294,33 +17294,7 @@
    "level": "high"
   },
   {
-   "slug": "white-bear-lake-area-hs",
-   "name": "White Bear Lake Area High School",
-   "nces": "274236012862",
-   "state": "MN",
-   "city": "White Bear Lake",
-   "district": "White Bear Lake School District",
-   "leaid": "2742360",
-   "zip": "55110",
-   "phone": "(651)444-6700",
-   "enrollment": 2572,
-   "level": "high"
-  },
-  {
-   "slug": "white-bear-lake-hs-credit-recovery",
-   "name": "White Bear Lake HS Credit Recovery",
-   "nces": "274236003160",
-   "state": "MN",
-   "city": "White Bear Lake",
-   "district": "White Bear Lake School District",
-   "leaid": "2742360",
-   "zip": "55110",
-   "phone": "(651)653-2920",
-   "enrollment": 1,
-   "level": "high"
-  },
-  {
-   "slug": "white-bear-lake-middle-oll",
+   "slug": "white-bear-lake-c12",
    "name": "White Bear Lake Middle OLL",
    "nces": "274236005414",
    "state": "MN",
@@ -17333,7 +17307,20 @@
    "level": "middle"
   },
   {
-   "slug": "white-bear-transition-plus-program",
+   "slug": "white-bear-lake-mn",
+   "name": "White Bear Lake Area High School",
+   "nces": "274236012862",
+   "state": "MN",
+   "city": "White Bear Lake",
+   "district": "White Bear Lake School District",
+   "leaid": "2742360",
+   "zip": "55110",
+   "phone": "(651)444-6700",
+   "enrollment": 2572,
+   "level": "high"
+  },
+  {
+   "slug": "white-bear-trans-mn",
    "name": "White Bear Transition Plus Program",
    "nces": "274236003377",
    "state": "MN",
@@ -17343,6 +17330,19 @@
    "zip": "55038",
    "phone": "(651)773-6051",
    "enrollment": 51,
+   "level": "high"
+  },
+  {
+   "slug": "white-bear-white-mn",
+   "name": "White Bear Lake HS Credit Recovery",
+   "nces": "274236003160",
+   "state": "MN",
+   "city": "White Bear Lake",
+   "district": "White Bear Lake School District",
+   "leaid": "2742360",
+   "zip": "55110",
+   "phone": "(651)653-2920",
+   "enrollment": 1,
    "level": "high"
   },
   {
@@ -17385,7 +17385,7 @@
    "level": "middle"
   },
   {
-   "slug": "willmar-area-learning-ctr",
+   "slug": "willmar-area-lea-mn",
    "name": "Willmar Area Learning Center",
    "nces": "274272000950",
    "state": "MN",
@@ -17437,7 +17437,7 @@
    "level": "middle"
   },
   {
-   "slug": "willow-river-secondary",
+   "slug": "willow-river-sec-mn",
    "name": "Willow River Secondary",
    "nces": "274275001812",
    "state": "MN",
@@ -17502,7 +17502,7 @@
    "level": "middle"
   },
   {
-   "slug": "windom-learn-ctr-credit-recovery",
+   "slug": "windom-learn-ctr-mn",
    "name": "Windom Learn Center Credit Recovery",
    "nces": "270008605453",
    "state": "MN",
@@ -17541,7 +17541,7 @@
    "level": "high"
   },
   {
-   "slug": "wings-alternative-program",
+   "slug": "wings-alternativ-mn",
    "name": "Wings Alternative Program",
    "nces": "270004503890",
    "state": "MN",
@@ -17554,7 +17554,7 @@
    "level": "high"
   },
   {
-   "slug": "wings-transition-program",
+   "slug": "wings-transition-mn",
    "name": "Wings Transition Program",
    "nces": "273379005501",
    "state": "MN",
@@ -17567,7 +17567,7 @@
    "level": "high"
   },
   {
-   "slug": "winona-area-learning-ctr",
+   "slug": "winona-area-lear-mn",
    "name": "Winona Area Learning Center",
    "nces": "274407002249",
    "state": "MN",
@@ -17645,7 +17645,7 @@
    "level": "high"
   },
   {
-   "slug": "woodbury-leadership-acad-seconda",
+   "slug": "woodbury-leaders-mn",
    "name": "Woodbury Leadership Academy Seconda",
    "nces": "270040112966",
    "state": "MN",
@@ -17736,7 +17736,7 @@
    "level": "high"
   },
   {
-   "slug": "wright-tech-ctr-alc-ms",
+   "slug": "wright-tech-ctr-mn",
    "name": "Wright Technical Center ALC Middle",
    "nces": "270003602956",
    "state": "MN",
@@ -17749,7 +17749,7 @@
    "level": "middle"
   },
   {
-   "slug": "yellow-medicine-secondary",
+   "slug": "yellow-medicine-mn",
    "name": "Yellow Medicine East Secondary",
    "nces": "270009903539",
    "state": "MN",
@@ -17788,7 +17788,7 @@
    "level": "middle"
   },
   {
-   "slug": "zumbro-area-learning-ctr",
+   "slug": "zumbro-area-lear-mn",
    "name": "Zumbro Area Learning Center",
    "nces": "270005402492",
    "state": "MN",
@@ -17801,7 +17801,7 @@
    "level": "high"
   },
   {
-   "slug": "zumbrota-mazeppa-credit-recovery",
+   "slug": "zumbrota-mazeppa-mn",
    "name": "Zumbrota-Mazeppa Credit Recovery",
    "nces": "279144304721",
    "state": "MN",
@@ -17827,7 +17827,7 @@
    "level": "middle"
   },
   {
-   "slug": "zumbrota-mazeppa-shs",
+   "slug": "zumbrota-zumbro-mn",
    "name": "Zumbrota-Mazeppa Senior High",
    "nces": "274573500209",
    "state": "MN",

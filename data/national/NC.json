@@ -4,7 +4,7 @@
  "count": 1089,
  "schools": [
   {
-   "slug": "a-four-middle-college",
+   "slug": "a-four-middle-co-nc",
    "name": "A&T Four Middle College",
    "nces": "370192002669",
    "state": "NC",
@@ -56,7 +56,7 @@
    "level": "middle"
   },
   {
-   "slug": "abss-early-college-at-acc",
+   "slug": "abss-early-colle-nc",
    "name": "ABSS Early College at ACC",
    "nces": "370003002972",
    "state": "NC",
@@ -95,7 +95,7 @@
    "level": "high"
   },
   {
-   "slug": "agriculture-sci-early-college",
+   "slug": "agriculture-sci-nc",
    "name": "Agriculture and Science Early College",
    "nces": "370231003432",
    "state": "NC",
@@ -160,7 +160,7 @@
    "level": "middle"
   },
   {
-   "slug": "alexander-central-hs",
+   "slug": "alexander-centra-nc",
    "name": "Alexander Central High",
    "nces": "370009000028",
    "state": "NC",
@@ -173,7 +173,7 @@
    "level": "high"
   },
   {
-   "slug": "alexander-early-college",
+   "slug": "alexander-early-nc",
    "name": "Alexander Early College",
    "nces": "370009003396",
    "state": "NC",
@@ -225,7 +225,7 @@
    "level": "high"
   },
   {
-   "slug": "allen-jay-middle-prep-acad",
+   "slug": "allen-jay-middle-nc",
    "name": "Allen Jay Middle - A Preparatory Academy",
    "nces": "370192003295",
    "state": "NC",
@@ -303,7 +303,7 @@
    "level": "middle"
   },
   {
-   "slug": "anson-co-early-college-hs",
+   "slug": "anson-co-early-c-nc",
    "name": "Anson Co. Early College High",
    "nces": "370018002748",
    "state": "NC",
@@ -446,20 +446,7 @@
    "level": "high"
   },
   {
-   "slug": "ascend-leadership-acad-lee-co",
-   "name": "Ascend Leadership Academy: Lee County",
-   "nces": "370043803459",
-   "state": "NC",
-   "city": "Sanford",
-   "district": "Ascend Leadership Academy: Lee County",
-   "leaid": "3700438",
-   "zip": "27332",
-   "phone": "(919)842-5411",
-   "enrollment": 628,
-   "level": "high"
-  },
-  {
-   "slug": "ascend-leadership-remote-acad",
+   "slug": "ascend-le-sanfor-nc",
    "name": "Ascend Leadership Remote Academy",
    "nces": "370043803678",
    "state": "NC",
@@ -470,6 +457,19 @@
    "phone": "(919)842-5411",
    "enrollment": 27,
    "level": "middle"
+  },
+  {
+   "slug": "ascend-leadershi-nc",
+   "name": "Ascend Leadership Academy: Lee County",
+   "nces": "370043803459",
+   "state": "NC",
+   "city": "Sanford",
+   "district": "Ascend Leadership Academy: Lee County",
+   "leaid": "3700438",
+   "zip": "27332",
+   "phone": "(919)842-5411",
+   "enrollment": 628,
+   "level": "high"
   },
   {
    "slug": "ashbrook-high",
@@ -485,7 +485,7 @@
    "level": "high"
   },
   {
-   "slug": "ashe-co-early-college-hs",
+   "slug": "ashe-co-early-co-nc",
    "name": "Ashe County Early College High",
    "nces": "370021003474",
    "state": "NC",
@@ -563,7 +563,7 @@
    "level": "middle"
   },
   {
-   "slug": "ashley-chapel-educational-ctr",
+   "slug": "ashley-chapel-ed-nc",
    "name": "Ashley Chapel Educational Center",
    "nces": "370387000788",
    "state": "NC",
@@ -589,7 +589,7 @@
    "level": "high"
   },
   {
-   "slug": "atkins-academic-tech-hs",
+   "slug": "atkins-academic-nc",
    "name": "Atkins Academic & Tech High",
    "nces": "370150003176",
    "state": "NC",
@@ -719,7 +719,7 @@
    "level": "high"
   },
   {
-   "slug": "beaufort-co-early-college-hs",
+   "slug": "beaufort-co-earl-nc",
    "name": "Beaufort Co Early College High",
    "nces": "370033003011",
    "state": "NC",
@@ -797,7 +797,7 @@
    "level": "middle"
   },
   {
-   "slug": "bertie-early-college-hs",
+   "slug": "bertie-early-col-nc",
    "name": "Bertie Early College High",
    "nces": "370036003149",
    "state": "NC",
@@ -888,7 +888,7 @@
    "level": "middle"
   },
   {
-   "slug": "bladen-early-college",
+   "slug": "bladen-early-col-nc",
    "name": "Bladen Early College",
    "nces": "370039003477",
    "state": "NC",
@@ -914,7 +914,7 @@
    "level": "middle"
   },
   {
-   "slug": "blue-ridge-early-college",
+   "slug": "blue-ridge-early-nc",
    "name": "Blue Ridge Early College",
    "nces": "370234003104",
    "state": "NC",
@@ -1018,7 +1018,7 @@
    "level": "middle"
   },
   {
-   "slug": "brogden-middle-dudley-nc",
+   "slug": "brogden-m-dudley-nc",
    "name": "Brogden Middle",
    "nces": "370488001945",
    "state": "NC",
@@ -1031,7 +1031,7 @@
    "level": "middle"
   },
   {
-   "slug": "brogden-middle-durham-nc",
+   "slug": "brogden-m-durham-nc",
    "name": "Brogden Middle",
    "nces": "370126000245",
    "state": "NC",
@@ -1057,7 +1057,7 @@
    "level": "middle"
   },
   {
-   "slug": "brunswick-co-early-college",
+   "slug": "brunswick-co-ear-nc",
    "name": "Brunswick County Early College",
    "nces": "370042002898",
    "state": "NC",
@@ -1122,7 +1122,7 @@
    "level": "middle"
   },
   {
-   "slug": "burke-middle-college",
+   "slug": "burke-middle-col-nc",
    "name": "Burke Middle College",
    "nces": "370048002908",
    "state": "NC",
@@ -1213,7 +1213,7 @@
    "level": "high"
   },
   {
-   "slug": "c-joyner-greene-education-ctr",
+   "slug": "c-joyner-greene-nc",
    "name": "C Joyner Greene Education Center",
    "nces": "370192003314",
    "state": "NC",
@@ -1239,7 +1239,7 @@
    "level": "middle"
   },
   {
-   "slug": "cabarrus-co-opportunity",
+   "slug": "cabarrus-co-oppo-nc",
    "name": "Cabarrus Co Opportunity School",
    "nces": "370053002075",
    "state": "NC",
@@ -1252,7 +1252,7 @@
    "level": "high"
   },
   {
-   "slug": "cabarrus-early-college-technology",
+   "slug": "cabarrus-early-c-nc",
    "name": "Cabarrus Early College of Technology",
    "nces": "370053003407",
    "state": "NC",
@@ -1265,7 +1265,7 @@
    "level": "high"
   },
   {
-   "slug": "cabarrus-kannapolis-early-coll",
+   "slug": "cabarrus-kannapo-nc",
    "name": "Cabarrus-Kannapolis Early Coll",
    "nces": "370053003159",
    "state": "NC",
@@ -1278,7 +1278,7 @@
    "level": "high"
   },
   {
-   "slug": "caldwell-applied-sci-acad",
+   "slug": "caldwell-applied-nc",
    "name": "Caldwell Applied Sciences Academy",
    "nces": "370058002435",
    "state": "NC",
@@ -1291,7 +1291,7 @@
    "level": "high"
   },
   {
-   "slug": "caldwell-early-college",
+   "slug": "caldwell-early-c-nc",
    "name": "Caldwell Early College",
    "nces": "370058002880",
    "state": "NC",
@@ -1317,7 +1317,7 @@
    "level": "high"
   },
   {
-   "slug": "camden-early-college-hs",
+   "slug": "camden-early-col-nc",
    "name": "Camden Early College High",
    "nces": "370060003391",
    "state": "NC",
@@ -1408,7 +1408,7 @@
    "level": "middle"
   },
   {
-   "slug": "cape-hatteras-secondary",
+   "slug": "cape-hatteras-se-nc",
    "name": "Cape Hatteras Secondary School",
    "nces": "370111000454",
    "state": "NC",
@@ -1447,7 +1447,7 @@
    "level": "high"
   },
   {
-   "slug": "career-readiness-acad-at-mosley-plc",
+   "slug": "career-readiness-nc",
    "name": "Career Readiness Academy at Mosley PLC",
    "nces": "370333003138",
    "state": "NC",
@@ -1460,7 +1460,7 @@
    "level": "high"
   },
   {
-   "slug": "career-tech-education-ctr-nc",
+   "slug": "career-tech-educ-nc",
    "name": "Career and Technical Education Center",
    "nces": "370003003171",
    "state": "NC",
@@ -1603,7 +1603,7 @@
    "level": "middle"
   },
   {
-   "slug": "cato-middle-college-hs",
+   "slug": "cato-middle-coll-nc",
    "name": "Cato Middle College High School",
    "nces": "370297003000",
    "state": "NC",
@@ -1668,7 +1668,7 @@
    "level": "middle"
   },
   {
-   "slug": "central-acad-technology-arts",
+   "slug": "central-acad-tec-nc",
    "name": "Central Academy of Technology and Arts",
    "nces": "370462001806",
    "state": "NC",
@@ -1694,7 +1694,7 @@
    "level": "high"
   },
   {
-   "slug": "central-carolina-acad",
+   "slug": "central-carolina-nc",
    "name": "Central Carolina Academy",
    "nces": "370047803616",
    "state": "NC",
@@ -1746,7 +1746,7 @@
    "level": "high"
   },
   {
-   "slug": "central-middle-dobson-nc",
+   "slug": "central-m-dobson-nc",
    "name": "Central Middle",
    "nces": "370441002279",
    "state": "NC",
@@ -1759,7 +1759,7 @@
    "level": "middle"
   },
   {
-   "slug": "central-middle-whiteville-nc",
+   "slug": "central-m-whitev-nc",
    "name": "Central Middle",
    "nces": "370492001967",
    "state": "NC",
@@ -1785,7 +1785,7 @@
    "level": "middle"
   },
   {
-   "slug": "central-piedmont-early-college",
+   "slug": "central-piedmont-nc",
    "name": "Central Piedmont Early College",
    "nces": "370297002842",
    "state": "NC",
@@ -1824,7 +1824,7 @@
    "level": "middle"
   },
   {
-   "slug": "challenger-early-college-hs",
+   "slug": "challenger-early-nc",
    "name": "Challenger Early College High",
    "nces": "370069002753",
    "state": "NC",
@@ -1863,7 +1863,7 @@
    "level": "high"
   },
   {
-   "slug": "char-eng-early-college-uncc",
+   "slug": "char-eng-early-c-nc",
    "name": "Char Eng Early College-UNCC",
    "nces": "370297003315",
    "state": "NC",
@@ -1915,7 +1915,7 @@
    "level": "middle"
   },
   {
-   "slug": "charlotte-mecklenburg-virtual",
+   "slug": "charlotte-meckle-nc",
    "name": "Charlotte-Mecklenburg Virtual School",
    "nces": "370297003405",
    "state": "NC",
@@ -1941,7 +1941,7 @@
    "level": "high"
   },
   {
-   "slug": "charlotte-teacher-early-college",
+   "slug": "charlotte-teache-nc",
    "name": "Charlotte Teacher Early College",
    "nces": "370297003418",
    "state": "NC",
@@ -1993,7 +1993,7 @@
    "level": "high"
   },
   {
-   "slug": "chatham-co-virtual-acad",
+   "slug": "chatham-co-virtu-nc",
    "name": "Chatham County Schools Virtual Academy",
    "nces": "370075003593",
    "state": "NC",
@@ -2006,7 +2006,7 @@
    "level": "high"
   },
   {
-   "slug": "chatham-early-college",
+   "slug": "chatham-early-co-nc",
    "name": "Chatham Early College",
    "nces": "370075003406",
    "state": "NC",
@@ -2253,7 +2253,7 @@
    "level": "middle"
   },
   {
-   "slug": "cochrane-collegiate-acad",
+   "slug": "cochrane-collegi-nc",
    "name": "Cochrane Collegiate Academy",
    "nces": "370297001203",
    "state": "NC",
@@ -2266,7 +2266,7 @@
    "level": "high"
   },
   {
-   "slug": "collaborative-college-technology",
+   "slug": "collaborative-co-nc",
    "name": "Collaborative College for Technology",
    "nces": "370231002776",
    "state": "NC",
@@ -2305,7 +2305,7 @@
    "level": "middle"
   },
   {
-   "slug": "columbus-career-college-acad",
+   "slug": "columbus-career-nc",
    "name": "Columbus Career and College Academy",
    "nces": "370096002902",
    "state": "NC",
@@ -2331,7 +2331,7 @@
    "level": "middle"
   },
   {
-   "slug": "comm-learning-ctr-pinckney",
+   "slug": "comm-learning-ct-nc",
    "name": "The Community Learning Center @ Pinckney",
    "nces": "370309001929",
    "state": "NC",
@@ -2526,7 +2526,7 @@
    "level": "middle"
   },
   {
-   "slug": "craven-early-college-hs",
+   "slug": "craven-early-col-nc",
    "name": "Craven Early College High",
    "nces": "370331002843",
    "state": "NC",
@@ -2591,7 +2591,7 @@
    "level": "high"
   },
   {
-   "slug": "cross-creek-early-college",
+   "slug": "cross-creek-earl-nc",
    "name": "Cross Creek Early College",
    "nces": "370001102756",
    "state": "NC",
@@ -2604,7 +2604,7 @@
    "level": "high"
   },
   {
-   "slug": "crossroads-arts-sci-early-colleg",
+   "slug": "crossroads-arts-nc",
    "name": "Crossroads Arts and Science Early Colleg",
    "nces": "370231003087",
    "state": "NC",
@@ -2630,7 +2630,7 @@
    "level": "high"
   },
   {
-   "slug": "cs-brown-high-stem-program",
+   "slug": "cs-brown-high-st-nc",
    "name": "CS Brown High - STEM Program",
    "nces": "370216003107",
    "state": "NC",
@@ -2643,7 +2643,7 @@
    "level": "high"
   },
   {
-   "slug": "ctr-career-innovation",
+   "slug": "ctr-career-innov-nc",
    "name": "Center for Career Innovation",
    "nces": "370045002974",
    "state": "NC",
@@ -2669,7 +2669,7 @@
    "level": "middle"
   },
   {
-   "slug": "cumberland-intl-early-college",
+   "slug": "cumberland-intl-nc",
    "name": "Cumberland International Early College",
    "nces": "370001103228",
    "state": "NC",
@@ -2682,7 +2682,7 @@
    "level": "high"
   },
   {
-   "slug": "cumberland-polytechnic",
+   "slug": "cumberland-polyt-nc",
    "name": "Cumberland Polytechnic",
    "nces": "370001102757",
    "state": "NC",
@@ -2695,7 +2695,7 @@
    "level": "high"
   },
   {
-   "slug": "cumberland-virtual-acad-6-12",
+   "slug": "cumberland-virtu-nc",
    "name": "Cumberland Virtual Academy 6-12",
    "nces": "370001103539",
    "state": "NC",
@@ -2812,7 +2812,7 @@
    "level": "high"
   },
   {
-   "slug": "davidson-early-college",
+   "slug": "davidson-early-c-nc",
    "name": "Davidson Early College",
    "nces": "370114002759",
    "state": "NC",
@@ -2838,7 +2838,7 @@
    "level": "high"
   },
   {
-   "slug": "davie-co-early-college-hs",
+   "slug": "davie-co-early-c-nc",
    "name": "Davie County Early College High",
    "nces": "370117002827",
    "state": "NC",
@@ -3007,7 +3007,7 @@
    "level": "middle"
   },
   {
-   "slug": "duplin-early-college-hs",
+   "slug": "duplin-early-col-nc",
    "name": "Duplin Early College High",
    "nces": "370120003154",
    "state": "NC",
@@ -3046,7 +3046,7 @@
    "level": "high"
   },
   {
-   "slug": "durham-performance-learning-ctr",
+   "slug": "durham-performan-nc",
    "name": "Durham's Performance Learning Center",
    "nces": "370126003085",
    "state": "NC",
@@ -3241,7 +3241,7 @@
    "level": "high"
   },
   {
-   "slug": "early-college-at-guilford",
+   "slug": "early-college-at-nc",
    "name": "Early College at Guilford",
    "nces": "370192002629",
    "state": "NC",
@@ -3254,7 +3254,7 @@
    "level": "high"
   },
   {
-   "slug": "early-college-forsyth-co",
+   "slug": "early-college-fo-nc",
    "name": "Early College of Forsyth Co",
    "nces": "370150003038",
    "state": "NC",
@@ -3709,7 +3709,7 @@
    "level": "middle"
   },
   {
-   "slug": "edgecombe-early-college-hs",
+   "slug": "edgecombe-early-nc",
    "name": "Edgecombe Early College High",
    "nces": "370132002762",
    "state": "NC",
@@ -3722,7 +3722,7 @@
    "level": "high"
   },
   {
-   "slug": "edgewood-cmty-developmental",
+   "slug": "edgewood-cmty-de-nc",
    "name": "Edgewood Cmty Developmental",
    "nces": "370488000413",
    "state": "NC",
@@ -3735,7 +3735,7 @@
    "level": "high"
   },
   {
-   "slug": "elbert-edwin-waddell-hs",
+   "slug": "elbert-edwin-wad-nc",
    "name": "Elbert Edwin Waddell High School",
    "nces": "370297003651",
    "state": "NC",
@@ -3774,7 +3774,7 @@
    "level": "middle"
   },
   {
-   "slug": "elizabeth-city-pasquotank-early-college",
+   "slug": "elizabeth-city-p-nc",
    "name": "Elizabeth City Pasquotank Early College",
    "nces": "370354003426",
    "state": "NC",
@@ -3956,7 +3956,7 @@
    "level": "high"
   },
   {
-   "slug": "erwin-middle-asheville-nc",
+   "slug": "erwin-ms-ashevi-nc",
    "name": "Erwin Middle",
    "nces": "370045000144",
    "state": "NC",
@@ -3969,7 +3969,7 @@
    "level": "middle"
   },
   {
-   "slug": "erwin-middle-salisbury-nc",
+   "slug": "erwin-ms-salisb-nc",
    "name": "Erwin Middle",
    "nces": "370405001611",
    "state": "NC",
@@ -4021,7 +4021,7 @@
    "level": "middle"
   },
   {
-   "slug": "farmville-central-hs",
+   "slug": "farmville-centra-nc",
    "name": "Farmville Central High",
    "nces": "370001201497",
    "state": "NC",
@@ -4099,7 +4099,7 @@
    "level": "middle"
   },
   {
-   "slug": "flat-rock-middle-east-flat-rock-nc",
+   "slug": "flat-rock-east-f-nc",
    "name": "Flat Rock Middle",
    "nces": "370210000919",
    "state": "NC",
@@ -4112,7 +4112,7 @@
    "level": "middle"
   },
   {
-   "slug": "flat-rock-middle-winston-salem-nc",
+   "slug": "flat-rock-winsto-nc",
    "name": "Flat Rock Middle",
    "nces": "370150003141",
    "state": "NC",
@@ -4138,7 +4138,7 @@
    "level": "middle"
   },
   {
-   "slug": "for-creative-studies",
+   "slug": "for-creative-stu-nc",
    "name": "The School for Creative Studies",
    "nces": "370126000531",
    "state": "NC",
@@ -4242,7 +4242,7 @@
    "level": "middle"
   },
   {
-   "slug": "franklin-co-early-college",
+   "slug": "franklin-co-earl-nc",
    "name": "Franklin County Early College",
    "nces": "370153003101",
    "state": "NC",
@@ -4411,20 +4411,7 @@
    "level": "high"
   },
   {
-   "slug": "gaston-early-college-hs",
-   "name": "Gaston Early College High School",
-   "nces": "370162003217",
-   "state": "NC",
-   "city": "Dallas",
-   "district": "Gaston County Schools",
-   "leaid": "3701620",
-   "zip": "28034",
-   "phone": "(704)922-2405",
-   "enrollment": 235,
-   "level": "high"
-  },
-  {
-   "slug": "gaston-early-college-medical-sci",
+   "slug": "gaston-ea-dallas-nc",
    "name": "Gaston Early College of Medical Sciences",
    "nces": "370162003563",
    "state": "NC",
@@ -4434,6 +4421,19 @@
    "zip": "28034",
    "phone": "(704)923-8480",
    "enrollment": 174,
+   "level": "high"
+  },
+  {
+   "slug": "gaston-early-col-nc",
+   "name": "Gaston Early College High School",
+   "nces": "370162003217",
+   "state": "NC",
+   "city": "Dallas",
+   "district": "Gaston County Schools",
+   "leaid": "3701620",
+   "zip": "28034",
+   "phone": "(704)922-2405",
+   "enrollment": 235,
    "level": "high"
   },
   {
@@ -4463,7 +4463,7 @@
    "level": "high"
   },
   {
-   "slug": "gc-middle-college-hs",
+   "slug": "gc-middle-colleg-nc",
    "name": "GC Middle College High",
    "nces": "370192002584",
    "state": "NC",
@@ -4476,7 +4476,7 @@
    "level": "high"
   },
   {
-   "slug": "george-carrington-ms",
+   "slug": "george-carringto-nc",
    "name": "George L Carrington Middle",
    "nces": "370126000533",
    "state": "NC",
@@ -4502,7 +4502,7 @@
    "level": "middle"
   },
   {
-   "slug": "girls-leadership-acad-wilmington",
+   "slug": "girls-leadership-nc",
    "name": "Girls Leadership Academy of Wilmington",
    "nces": "370040703397",
    "state": "NC",
@@ -4528,7 +4528,7 @@
    "level": "high"
   },
   {
-   "slug": "gov-village-stem-upper",
+   "slug": "gov-village-stem-nc",
    "name": "Gov's Village STEM (Upper)",
    "nces": "370297002396",
    "state": "NC",
@@ -4606,7 +4606,7 @@
    "level": "middle"
   },
   {
-   "slug": "granville-central-hs",
+   "slug": "granville-centra-nc",
    "name": "Granville Central High",
    "nces": "370180002829",
    "state": "NC",
@@ -4619,7 +4619,7 @@
    "level": "high"
   },
   {
-   "slug": "granville-early-college-hs",
+   "slug": "granville-early-nc",
    "name": "Granville Early College High",
    "nces": "370180003142",
    "state": "NC",
@@ -4736,7 +4736,7 @@
    "level": "middle"
   },
   {
-   "slug": "greene-early-college-hs",
+   "slug": "greene-early-col-nc",
    "name": "Greene Early College High",
    "nces": "370183002860",
    "state": "NC",
@@ -4788,7 +4788,7 @@
    "level": "middle"
   },
   {
-   "slug": "gtcc-middle-college-hs",
+   "slug": "gtcc-middle-coll-nc",
    "name": "GTCC Middle College High",
    "nces": "370192002585",
    "state": "NC",
@@ -4827,7 +4827,7 @@
    "level": "high"
   },
   {
-   "slug": "halifax-co-early-college-hs",
+   "slug": "halifax-co-early-nc",
    "name": "Halifax County Early College High",
    "nces": "370195003512",
    "state": "NC",
@@ -4879,7 +4879,7 @@
    "level": "middle"
   },
   {
-   "slug": "harding-university-hs",
+   "slug": "harding-universi-nc",
    "name": "Harding University High School",
    "nces": "370297001221",
    "state": "NC",
@@ -4918,7 +4918,7 @@
    "level": "middle"
   },
   {
-   "slug": "harnett-co-early-college",
+   "slug": "harnett-co-early-nc",
    "name": "Harnett County Early College",
    "nces": "370201003443",
    "state": "NC",
@@ -4944,7 +4944,7 @@
    "level": "middle"
   },
   {
-   "slug": "harper-middle-college-hs",
+   "slug": "harper-middle-co-nc",
    "name": "Harper Middle College High",
    "nces": "370297003313",
    "state": "NC",
@@ -5022,7 +5022,7 @@
    "level": "middle"
   },
   {
-   "slug": "hawthorne-acad-health-sci",
+   "slug": "hawthorne-acad-h-nc",
    "name": "Hawthorne Academy of Health Sciences",
    "nces": "370297002228",
    "state": "NC",
@@ -5061,7 +5061,7 @@
    "level": "middle"
   },
   {
-   "slug": "haywood-early-college",
+   "slug": "haywood-early-co-nc",
    "name": "Haywood Early College",
    "nces": "370204002873",
    "state": "NC",
@@ -5087,7 +5087,7 @@
    "level": "high"
   },
   {
-   "slug": "henderson-co-career-acad",
+   "slug": "henderson-co-car-nc",
    "name": "Henderson County Career Academy",
    "nces": "370210001568",
    "state": "NC",
@@ -5100,7 +5100,7 @@
    "level": "high"
   },
   {
-   "slug": "henderson-co-early-college",
+   "slug": "henderson-co-ear-nc",
    "name": "Henderson County Early College",
    "nces": "370210003139",
    "state": "NC",
@@ -5126,7 +5126,7 @@
    "level": "high"
   },
   {
-   "slug": "hendersonville-hs-nc",
+   "slug": "hendersonville-h-nc",
    "name": "Hendersonville High",
    "nces": "370210000928",
    "state": "NC",
@@ -5152,7 +5152,7 @@
    "level": "middle"
   },
   {
-   "slug": "herbert-akins-road-ms",
+   "slug": "herbert-akins-ro-nc",
    "name": "Herbert Akins Road Middle",
    "nces": "370472003626",
    "state": "NC",
@@ -5178,7 +5178,7 @@
    "level": "high"
   },
   {
-   "slug": "heritage-middle-valdese-nc",
+   "slug": "heritage-valdes-nc",
    "name": "Heritage Middle",
    "nces": "370048000105",
    "state": "NC",
@@ -5191,7 +5191,7 @@
    "level": "middle"
   },
   {
-   "slug": "heritage-middle-wake-forest-nc",
+   "slug": "heritage-wake-f-nc",
    "name": "Heritage Middle",
    "nces": "370472002682",
    "state": "NC",
@@ -5204,7 +5204,7 @@
    "level": "middle"
   },
   {
-   "slug": "hertford-co-early-college",
+   "slug": "hertford-co-earl-nc",
    "name": "Hertford Co Early College",
    "nces": "370216003106",
    "state": "NC",
@@ -5256,7 +5256,7 @@
    "level": "high"
   },
   {
-   "slug": "hickory-career-arts-magnet-hs",
+   "slug": "hickory-career-a-nc",
    "name": "Hickory Career Arts Magnet High School",
    "nces": "370219002108",
    "state": "NC",
@@ -5308,7 +5308,7 @@
    "level": "middle"
   },
   {
-   "slug": "high-point-central-hs",
+   "slug": "high-point-centr-nc",
    "name": "High Point Central High",
    "nces": "370192000956",
    "state": "NC",
@@ -5334,7 +5334,7 @@
    "level": "middle"
   },
   {
-   "slug": "highland-sch-technology",
+   "slug": "highland-sch-tec-nc",
    "name": "Highland Sch of Technology",
    "nces": "370162002521",
    "state": "NC",
@@ -5490,7 +5490,7 @@
    "level": "high"
   },
   {
-   "slug": "holton-career-resource-ctr",
+   "slug": "holton-career-re-nc",
    "name": "Holton Career and Resource Center",
    "nces": "370126003130",
    "state": "NC",
@@ -5542,7 +5542,7 @@
    "level": "high"
   },
   {
-   "slug": "howard-learning-acad",
+   "slug": "howard-learning-nc",
    "name": "Howard Learning Academy",
    "nces": "370001102087",
    "state": "NC",
@@ -5633,7 +5633,7 @@
    "level": "high"
   },
   {
-   "slug": "innovation-acad-at-s",
+   "slug": "innovation-acad-nc",
    "name": "The Innovation Academy at South Campus",
    "nces": "370237003441",
    "state": "NC",
@@ -5646,7 +5646,7 @@
    "level": "middle"
   },
   {
-   "slug": "innovation-early-college-hs",
+   "slug": "innovation-early-nc",
    "name": "Innovation Early College High",
    "nces": "370001203476",
    "state": "NC",
@@ -5659,7 +5659,7 @@
    "level": "high"
   },
   {
-   "slug": "isaac-bear-early-college-hs",
+   "slug": "isaac-bear-early-nc",
    "name": "Isaac M Bear Early College High School",
    "nces": "370333002888",
    "state": "NC",
@@ -5685,7 +5685,7 @@
    "level": "high"
   },
   {
-   "slug": "j-clement-early-college-hs",
+   "slug": "j-clement-early-nc",
    "name": "J D Clement Early College HS",
    "nces": "370126002726",
    "state": "NC",
@@ -5815,7 +5815,7 @@
    "level": "high"
   },
   {
-   "slug": "jackson-co-early-college",
+   "slug": "jackson-co-early-nc",
    "name": "Jackson Co Early College",
    "nces": "370234003111",
    "state": "NC",
@@ -5854,7 +5854,7 @@
    "level": "middle"
   },
   {
-   "slug": "jacksonville-commons-ms",
+   "slug": "jacksonville-com-nc",
    "name": "Jacksonville Commons Middle",
    "nces": "370345002339",
    "state": "NC",
@@ -6062,7 +6062,7 @@
    "level": "high"
   },
   {
-   "slug": "johnston-co-career-tech",
+   "slug": "johnston-co-care-nc",
    "name": "Johnston County Schools Career Technical",
    "nces": "370237003408",
    "state": "NC",
@@ -6075,7 +6075,7 @@
    "level": "high"
   },
   {
-   "slug": "johnston-co-early-college-acad",
+   "slug": "johnston-co-earl-nc",
    "name": "Johnston Co Early College Academy",
    "nces": "370237003116",
    "state": "NC",
@@ -6153,6 +6153,19 @@
    "level": "high"
   },
   {
+   "slug": "kannapolis-middl-nc",
+   "name": "Kannapolis Middle School 7/8",
+   "nces": "370243002161",
+   "state": "NC",
+   "city": "Kannapolis",
+   "district": "Kannapolis City Schools",
+   "leaid": "3702430",
+   "zip": "28081",
+   "phone": "(704)932-4102",
+   "enrollment": 782,
+   "level": "middle"
+  },
+  {
    "slug": "kannapolis-middle-6",
    "name": "Kannapolis Middle School 6",
    "nces": "370243003686",
@@ -6163,19 +6176,6 @@
    "zip": "28081",
    "phone": "(704)932-4102",
    "enrollment": 358,
-   "level": "middle"
-  },
-  {
-   "slug": "kannapolis-middle-7-8",
-   "name": "Kannapolis Middle School 7/8",
-   "nces": "370243002161",
-   "state": "NC",
-   "city": "Kannapolis",
-   "district": "Kannapolis City Schools",
-   "leaid": "3702430",
-   "zip": "28081",
-   "phone": "(704)932-4102",
-   "enrollment": 782,
    "level": "middle"
   },
   {
@@ -6244,7 +6244,7 @@
    "level": "high"
   },
   {
-   "slug": "kings-mountain-intermediate",
+   "slug": "kings-mountain-i-nc",
    "name": "Kings Mountain Intermediate",
    "nces": "370090002715",
    "state": "NC",
@@ -6387,7 +6387,7 @@
    "level": "high"
   },
   {
-   "slug": "lakewood-montessori-ms",
+   "slug": "lakewood-montess-nc",
    "name": "Lakewood Montessori Middle",
    "nces": "370126003195",
    "state": "NC",
@@ -6491,7 +6491,7 @@
    "level": "middle"
   },
   {
-   "slug": "lenoir-co-early-college-hs",
+   "slug": "lenoir-co-early-nc",
    "name": "Lenoir County Early College High",
    "nces": "370261002831",
    "state": "NC",
@@ -6504,7 +6504,7 @@
    "level": "high"
   },
   {
-   "slug": "levine-middle-college-high-sch",
+   "slug": "levine-middle-co-nc",
    "name": "Levine Middle College High Sch",
    "nces": "370297003318",
    "state": "NC",
@@ -6777,7 +6777,7 @@
    "level": "high"
   },
   {
-   "slug": "luther-nick-jeralds-ms",
+   "slug": "luther-nick-jera-nc",
    "name": "Luther Nick Jeralds Middle",
    "nces": "370001102123",
    "state": "NC",
@@ -6816,7 +6816,7 @@
    "level": "middle"
   },
   {
-   "slug": "macon-early-college-hs",
+   "slug": "macon-early-coll-nc",
    "name": "Macon Early College High School",
    "nces": "370276002901",
    "state": "NC",
@@ -6842,7 +6842,7 @@
    "level": "middle"
   },
   {
-   "slug": "madison-early-college-hs",
+   "slug": "madison-early-co-nc",
    "name": "Madison Early College High",
    "nces": "370282003145",
    "state": "NC",
@@ -6881,7 +6881,7 @@
    "level": "middle"
   },
   {
-   "slug": "madison-velocity-learning-ctr",
+   "slug": "madison-velocity-nc",
    "name": "Madison Velocity Learning Center",
    "nces": "370282003500",
    "state": "NC",
@@ -7011,7 +7011,7 @@
    "level": "high"
   },
   {
-   "slug": "martin-luther-king-jr-ms-nc",
+   "slug": "martin-luther-ki-nc",
    "name": "Martin Luther King Jr Middle",
    "nces": "370297002784",
    "state": "NC",
@@ -7063,7 +7063,7 @@
    "level": "middle"
   },
   {
-   "slug": "massey-hill-classical-hs",
+   "slug": "massey-hill-clas-nc",
    "name": "Massey Hill Classical High",
    "nces": "370001100420",
    "state": "NC",
@@ -7076,7 +7076,7 @@
    "level": "high"
   },
   {
-   "slug": "mayland-early-college",
+   "slug": "mayland-early-co-nc",
    "name": "Mayland Early College",
    "nces": "370300003137",
    "state": "NC",
@@ -7115,7 +7115,7 @@
    "level": "middle"
   },
   {
-   "slug": "mcdowell-acad-innovation",
+   "slug": "mcdowell-acad-in-nc",
    "name": "McDowell Academy for Innovation",
    "nces": "370294003487",
    "state": "NC",
@@ -7128,7 +7128,7 @@
    "level": "high"
   },
   {
-   "slug": "mcdowell-early-college",
+   "slug": "mcdowell-early-c-nc",
    "name": "McDowell Early College",
    "nces": "370294002809",
    "state": "NC",
@@ -7180,7 +7180,7 @@
    "level": "middle"
   },
   {
-   "slug": "meadowview-magnet-ms",
+   "slug": "meadowview-magne-nc",
    "name": "Meadowview Magnet Middle",
    "nces": "370441002549",
    "state": "NC",
@@ -7206,7 +7206,7 @@
    "level": "middle"
   },
   {
-   "slug": "merancas-middle-college-cpcc",
+   "slug": "merancas-middle-nc",
    "name": "Merancas Middle College-CPCC",
    "nces": "370297003421",
    "state": "NC",
@@ -7219,20 +7219,7 @@
    "level": "high"
   },
   {
-   "slug": "middle-college-at-gtcc-greensboro",
-   "name": "Middle College at GTCC-Greensboro",
-   "nces": "370192002771",
-   "state": "NC",
-   "city": "Greensboro",
-   "district": "Guilford County Schools",
-   "leaid": "3701920",
-   "zip": "27405",
-   "phone": "(336)375-2466",
-   "enrollment": 162,
-   "level": "high"
-  },
-  {
-   "slug": "middle-college-at-gtcc-high-point",
+   "slug": "middle-co-high-p-nc",
    "name": "Middle College at GTCC-High Point",
    "nces": "370192002772",
    "state": "NC",
@@ -7245,7 +7232,20 @@
    "level": "high"
   },
   {
-   "slug": "middle-college-forsyth-cnty",
+   "slug": "middle-college-a-nc",
+   "name": "Middle College at GTCC-Greensboro",
+   "nces": "370192002771",
+   "state": "NC",
+   "city": "Greensboro",
+   "district": "Guilford County Schools",
+   "leaid": "3701920",
+   "zip": "27405",
+   "phone": "(336)375-2466",
+   "enrollment": 162,
+   "level": "high"
+  },
+  {
+   "slug": "middle-college-f-nc",
    "name": "Middle College of Forsyth Cnty",
    "nces": "370150002666",
    "state": "NC",
@@ -7258,7 +7258,7 @@
    "level": "high"
   },
   {
-   "slug": "middle-college-hs-dtcc",
+   "slug": "middle-college-h-nc",
    "name": "Middle College HS @ DTCC",
    "nces": "370126002761",
    "state": "NC",
@@ -7310,7 +7310,7 @@
    "level": "middle"
   },
   {
-   "slug": "military-global-leadership",
+   "slug": "military-global-nc",
    "name": "Military and Global Leadership",
    "nces": "370297003042",
    "state": "NC",
@@ -7440,7 +7440,7 @@
    "level": "middle"
   },
   {
-   "slug": "montgomery-central-hs-nc",
+   "slug": "montgomery-centr-nc",
    "name": "Montgomery Central High",
    "nces": "370306003515",
    "state": "NC",
@@ -7453,7 +7453,7 @@
    "level": "high"
   },
   {
-   "slug": "montgomery-co-early-college",
+   "slug": "montgomery-co-ea-nc",
    "name": "Montgomery County Early College",
    "nces": "370306003438",
    "state": "NC",
@@ -7466,7 +7466,7 @@
    "level": "high"
   },
   {
-   "slug": "montgomery-learning-acad",
+   "slug": "montgomery-learn-nc",
    "name": "Montgomery Learning Academy",
    "nces": "370306002328",
    "state": "NC",
@@ -7596,7 +7596,7 @@
    "level": "high"
   },
   {
-   "slug": "mountain-heritage-hs",
+   "slug": "mountain-heritag-nc",
    "name": "Mountain Heritage High",
    "nces": "370507002030",
    "state": "NC",
@@ -7609,7 +7609,7 @@
    "level": "high"
   },
   {
-   "slug": "mountain-view-intermediate",
+   "slug": "mountain-view-in-nc",
    "name": "Mountain View Intermediate",
    "nces": "370276003219",
    "state": "NC",
@@ -7895,7 +7895,7 @@
    "level": "high"
   },
   {
-   "slug": "n-wake-college-career-acad",
+   "slug": "n-wake-college-c-nc",
    "name": "North Wake College and Career Academy",
    "nces": "370472003410",
    "state": "NC",
@@ -7921,7 +7921,7 @@
    "level": "high"
   },
   {
-   "slug": "n-windy-ridge-intermediate",
+   "slug": "n-windy-ridge-in-nc",
    "name": "North Windy Ridge Intermediate",
    "nces": "370045002622",
    "state": "NC",
@@ -7986,7 +7986,7 @@
    "level": "high"
   },
   {
-   "slug": "ne-acad-aerospace-advtech",
+   "slug": "ne-acad-aerospac-nc",
    "name": "Northeast Academy of Aerospace & AdvTech",
    "nces": "370039403360",
    "state": "NC",
@@ -7999,7 +7999,7 @@
    "level": "high"
   },
   {
-   "slug": "ne-carolina-prep-remote-acad",
+   "slug": "ne-carolina-prep-nc",
    "name": "NE Carolina Prep School Remote Academy",
    "nces": "370032303677",
    "state": "NC",
@@ -8051,7 +8051,7 @@
    "level": "middle"
   },
   {
-   "slug": "needham-broughton-hs",
+   "slug": "needham-broughto-nc",
    "name": "Needham Broughton High",
    "nces": "370472001839",
    "state": "NC",
@@ -8064,7 +8064,7 @@
    "level": "high"
   },
   {
-   "slug": "nersba-early-college",
+   "slug": "nersba-early-col-nc",
    "name": "NERSBA Early College",
    "nces": "370032103254",
    "state": "NC",
@@ -8077,7 +8077,7 @@
    "level": "high"
   },
   {
-   "slug": "nesbitt-discovery-acad",
+   "slug": "nesbitt-discover-nc",
    "name": "Nesbitt Discovery Academy",
    "nces": "370045003320",
    "state": "NC",
@@ -8467,7 +8467,7 @@
    "level": "high"
   },
   {
-   "slug": "northampton-early-college",
+   "slug": "northampton-earl-nc",
    "name": "Northampton Early College",
    "nces": "370342003388",
    "state": "NC",
@@ -8480,7 +8480,7 @@
    "level": "high"
   },
   {
-   "slug": "northampton-virtual-acad",
+   "slug": "northampton-virt-nc",
    "name": "Northampton Virtual Academy",
    "nces": "370342003600",
    "state": "NC",
@@ -8519,7 +8519,7 @@
    "level": "high"
   },
   {
-   "slug": "northeastern-randolph-ms",
+   "slug": "northeastern-ran-nc",
    "name": "Northeastern Randolph Middle School",
    "nces": "370378002475",
    "state": "NC",
@@ -8532,7 +8532,7 @@
    "level": "middle"
   },
   {
-   "slug": "northern-granville-ms",
+   "slug": "northern-granvil-nc",
    "name": "Northern Granville Middle",
    "nces": "370180002264",
    "state": "NC",
@@ -8545,20 +8545,7 @@
    "level": "middle"
   },
   {
-   "slug": "northern-guilford-hs",
-   "name": "Northern Guilford High",
-   "nces": "370192002991",
-   "state": "NC",
-   "city": "Greensboro",
-   "district": "Guilford County Schools",
-   "leaid": "3701920",
-   "zip": "27455",
-   "phone": "(336)643-8449",
-   "enrollment": 1251,
-   "level": "high"
-  },
-  {
-   "slug": "northern-guilford-ms",
+   "slug": "northern-greens-nc",
    "name": "Northern Guilford Middle",
    "nces": "370192002855",
    "state": "NC",
@@ -8569,6 +8556,19 @@
    "phone": "(336)605-3342",
    "enrollment": 780,
    "level": "middle"
+  },
+  {
+   "slug": "northern-guilfor-nc",
+   "name": "Northern Guilford High",
+   "nces": "370192002991",
+   "state": "NC",
+   "city": "Greensboro",
+   "district": "Guilford County Schools",
+   "leaid": "3701920",
+   "zip": "27455",
+   "phone": "(336)643-8449",
+   "enrollment": 1251,
+   "level": "high"
   },
   {
    "slug": "northern-high-nc",
@@ -8623,7 +8623,7 @@
    "level": "middle"
   },
   {
-   "slug": "northside-high-jacksonville-nc",
+   "slug": "northside-jackso-nc",
    "name": "Northside High",
    "nces": "370345002598",
    "state": "NC",
@@ -8636,7 +8636,7 @@
    "level": "high"
   },
   {
-   "slug": "northside-high-pinetown-nc",
+   "slug": "northside-pineto-nc",
    "name": "Northside High",
    "nces": "370033002224",
    "state": "NC",
@@ -8727,7 +8727,7 @@
    "level": "middle"
   },
   {
-   "slug": "nrm-early-college-hs",
+   "slug": "nrm-early-colleg-nc",
    "name": "NRM Early College High School",
    "nces": "370327002644",
    "state": "NC",
@@ -8792,7 +8792,7 @@
    "level": "middle"
   },
   {
-   "slug": "nw-halifax-collegiate-technic",
+   "slug": "nw-halifax-colle-nc",
    "name": "Northwest Halifax Collegiate and Technic",
    "nces": "370195000866",
    "state": "NC",
@@ -8883,7 +8883,7 @@
    "level": "high"
   },
   {
-   "slug": "onslow-early-college",
+   "slug": "onslow-early-col-nc",
    "name": "Onslow Early College",
    "nces": "370345003425",
    "state": "NC",
@@ -9169,7 +9169,7 @@
    "level": "high"
   },
   {
-   "slug": "paul-brown-leadership-acad",
+   "slug": "paul-brown-leade-nc",
    "name": "Paul R. Brown Leadership Academy",
    "nces": "370035103285",
    "state": "NC",
@@ -9182,7 +9182,7 @@
    "level": "high"
   },
   {
-   "slug": "pcs-early-college-hs",
+   "slug": "pcs-early-colleg-nc",
    "name": "PCS Early College High School",
    "nces": "370001203359",
    "state": "NC",
@@ -9208,7 +9208,7 @@
    "level": "middle"
   },
   {
-   "slug": "pender-early-college-hs",
+   "slug": "pender-early-col-nc",
    "name": "Pender Early College High",
    "nces": "370357002906",
    "state": "NC",
@@ -9247,7 +9247,7 @@
    "level": "high"
   },
   {
-   "slug": "performance-learning-ctr",
+   "slug": "performance-lear-nc",
    "name": "Performance Learning Center",
    "nces": "370053002975",
    "state": "NC",
@@ -9286,7 +9286,7 @@
    "level": "middle"
   },
   {
-   "slug": "person-early-college-innovation-ldrshp",
+   "slug": "person-early-col-nc",
    "name": "Person Early College Innovation & Ldrshp",
    "nces": "370363003394",
    "state": "NC",
@@ -9312,7 +9312,7 @@
    "level": "high"
   },
   {
-   "slug": "philip-weaver-ed-ctr",
+   "slug": "philip-weaver-ed-nc",
    "name": "Philip J Weaver Ed Center",
    "nces": "370192000802",
    "state": "NC",
@@ -9325,7 +9325,7 @@
    "level": "high"
   },
   {
-   "slug": "phillip-berry-acad-technology",
+   "slug": "phillip-berry-ac-nc",
    "name": "Phillip O Berry Academy of Technology",
    "nces": "370297002641",
    "state": "NC",
@@ -9336,6 +9336,32 @@
    "phone": "(980)343-5992",
    "enrollment": 1533,
    "level": "high"
+  },
+  {
+   "slug": "phillips-battle-nc",
+   "name": "Phillips Middle",
+   "nces": "370132000556",
+   "state": "NC",
+   "city": "Battleboro",
+   "district": "Edgecombe County Public Schools",
+   "leaid": "3701320",
+   "zip": "27809",
+   "phone": "(252)446-2031",
+   "enrollment": 118,
+   "level": "middle"
+  },
+  {
+   "slug": "phillips-chapel-nc",
+   "name": "Phillips Middle",
+   "nces": "370072000302",
+   "state": "NC",
+   "city": "Chapel Hill",
+   "district": "Chapel Hill-Carrboro City Schools",
+   "leaid": "3700720",
+   "zip": "27514",
+   "phone": "(919)929-2188",
+   "enrollment": 600,
+   "level": "middle"
   },
   {
    "slug": "phillips-high-nc",
@@ -9351,32 +9377,6 @@
    "level": "high"
   },
   {
-   "slug": "phillips-middle-battleboro-nc",
-   "name": "Phillips Middle",
-   "nces": "370132000556",
-   "state": "NC",
-   "city": "Battleboro",
-   "district": "Edgecombe County Public Schools",
-   "leaid": "3701320",
-   "zip": "27809",
-   "phone": "(252)446-2031",
-   "enrollment": 118,
-   "level": "middle"
-  },
-  {
-   "slug": "phillips-middle-chapel-hill-nc",
-   "name": "Phillips Middle",
-   "nces": "370072000302",
-   "state": "NC",
-   "city": "Chapel Hill",
-   "district": "Chapel Hill-Carrboro City Schools",
-   "leaid": "3700720",
-   "zip": "27514",
-   "phone": "(919)929-2188",
-   "enrollment": 600,
-   "level": "middle"
-  },
-  {
    "slug": "phoenix-acad-hs",
    "name": "Phoenix Academy High",
    "nces": "370072003157",
@@ -9390,7 +9390,7 @@
    "level": "high"
   },
   {
-   "slug": "piedmont-classical-hs",
+   "slug": "piedmont-classic-nc",
    "name": "Piedmont Classical High School",
    "nces": "370038803373",
    "state": "NC",
@@ -9533,7 +9533,7 @@
    "level": "high"
   },
   {
-   "slug": "polk-co-early-college",
+   "slug": "polk-co-early-co-nc",
    "name": "Polk County Early College",
    "nces": "370372003006",
    "state": "NC",
@@ -9650,7 +9650,7 @@
    "level": "high"
   },
   {
-   "slug": "psrc-early-college-at-rcc",
+   "slug": "psrc-early-colle-nc",
    "name": "PSRC Early College at RCC",
    "nces": "370393002791",
    "state": "NC",
@@ -9793,7 +9793,7 @@
    "level": "middle"
   },
   {
-   "slug": "randolph-early-college-hs",
+   "slug": "randolph-early-c-nc",
    "name": "Randolph Early College High School",
    "nces": "370378002883",
    "state": "NC",
@@ -9897,7 +9897,7 @@
    "level": "middle"
   },
   {
-   "slug": "reid-ross-classical-hs",
+   "slug": "reid-ross-classi-nc",
    "name": "Reid Ross Classical High",
    "nces": "370001102132",
    "state": "NC",
@@ -9910,7 +9910,7 @@
    "level": "high"
   },
   {
-   "slug": "reid-ross-classical-ms",
+   "slug": "reid-ross-fayett-nc",
    "name": "Reid Ross Classical Middle",
    "nces": "370001103247",
    "state": "NC",
@@ -9949,7 +9949,7 @@
    "level": "middle"
   },
   {
-   "slug": "research-triangle-hs",
+   "slug": "research-triangl-nc",
    "name": "Research Triangle High School",
    "nces": "370032603261",
    "state": "NC",
@@ -10001,7 +10001,7 @@
    "level": "high"
   },
   {
-   "slug": "richmond-early-college-hs",
+   "slug": "richmond-early-c-nc",
    "name": "Richmond Early College High",
    "nces": "370387002916",
    "state": "NC",
@@ -10040,7 +10040,7 @@
    "level": "middle"
   },
   {
-   "slug": "river-bend-ms-claremont-nc",
+   "slug": "river-ben-clarem-nc",
    "name": "River Bend Middle",
    "nces": "370069002438",
    "state": "NC",
@@ -10053,7 +10053,7 @@
    "level": "middle"
   },
   {
-   "slug": "river-bend-ms-raleigh-nc",
+   "slug": "river-ben-raleig-nc",
    "name": "River Bend Middle",
    "nces": "370472003412",
    "state": "NC",
@@ -10131,7 +10131,7 @@
    "level": "middle"
   },
   {
-   "slug": "roanoke-rapids-early-college-hs",
+   "slug": "roanoke-rapids-e-nc",
    "name": "Roanoke Rapids Early College High",
    "nces": "370390003481",
    "state": "NC",
@@ -10157,7 +10157,7 @@
    "level": "high"
   },
   {
-   "slug": "roanoke-valley-early-college",
+   "slug": "roanoke-valley-e-nc",
    "name": "Roanoke Valley Early College",
    "nces": "370489003079",
    "state": "NC",
@@ -10248,7 +10248,7 @@
    "level": "middle"
   },
   {
-   "slug": "rockingham-co-early-college-hs",
+   "slug": "rockingham-co-ea-nc",
    "name": "Rockingham Co Early College High",
    "nces": "370399003014",
    "state": "NC",
@@ -10404,7 +10404,7 @@
    "level": "high"
   },
   {
-   "slug": "roseboro-salemburg-ms",
+   "slug": "roseboro-salembu-nc",
    "name": "Roseboro-Salemburg Middle",
    "nces": "370414001679",
    "state": "NC",
@@ -10469,7 +10469,7 @@
    "level": "middle"
   },
   {
-   "slug": "rowan-co-early-college",
+   "slug": "rowan-co-early-c-nc",
    "name": "Rowan Co Early College",
    "nces": "370405003035",
    "state": "NC",
@@ -10508,7 +10508,7 @@
    "level": "middle"
   },
   {
-   "slug": "rutherford-early-college-hs",
+   "slug": "rutherford-early-nc",
    "name": "Rutherford Early College High School",
    "nces": "370408002793",
    "state": "NC",
@@ -10521,7 +10521,7 @@
    "level": "high"
   },
   {
-   "slug": "rutherford-opportunity-ctr",
+   "slug": "rutherford-oppor-nc",
    "name": "Rutherford Opportunity Center",
    "nces": "370408002607",
    "state": "NC",
@@ -10612,7 +10612,7 @@
    "level": "high"
   },
   {
-   "slug": "s-davidson-middle-hs",
+   "slug": "s-davidson-middl-nc",
    "name": "South Davidson Middle and High",
    "nces": "370114002216",
    "state": "NC",
@@ -10729,7 +10729,7 @@
    "level": "high"
   },
   {
-   "slug": "sampson-early-college-hs",
+   "slug": "sampson-early-co-nc",
    "name": "Sampson Early College High",
    "nces": "370414003086",
    "state": "NC",
@@ -10768,7 +10768,7 @@
    "level": "high"
   },
   {
-   "slug": "sandhoke-early-college-hs",
+   "slug": "sandhoke-early-c-nc",
    "name": "SandHoke Early College High",
    "nces": "370225002897",
    "state": "NC",
@@ -10833,7 +10833,7 @@
    "level": "high"
   },
   {
-   "slug": "scotland-early-college-hs",
+   "slug": "scotland-early-c-nc",
    "name": "Scotland Early College High",
    "nces": "370420003007",
    "state": "NC",
@@ -10898,7 +10898,7 @@
    "level": "middle"
   },
   {
-   "slug": "se-halifax-collegiate-prep-academ",
+   "slug": "se-halifax-colle-nc",
    "name": "Southeast Halifax Collegiate Prep Academ",
    "nces": "370195002157",
    "state": "NC",
@@ -10909,6 +10909,32 @@
    "phone": "(252)445-2027",
    "enrollment": 204,
    "level": "high"
+  },
+  {
+   "slug": "se-ms-kerner-nc",
+   "name": "Southeast Middle",
+   "nces": "370150002380",
+   "state": "NC",
+   "city": "Kernersville",
+   "district": "Winston Salem / Forsyth County Schools",
+   "leaid": "3701500",
+   "zip": "27284",
+   "phone": "(336)703-4219",
+   "enrollment": 733,
+   "level": "middle"
+  },
+  {
+   "slug": "se-ms-salisb-nc",
+   "name": "Southeast Middle",
+   "nces": "370405002543",
+   "state": "NC",
+   "city": "Salisbury",
+   "district": "Rowan-Salisbury Schools",
+   "leaid": "3704050",
+   "zip": "28146",
+   "phone": "(704)638-5561",
+   "enrollment": 628,
+   "level": "middle"
   },
   {
    "slug": "se-raleigh-hs",
@@ -10989,7 +11015,7 @@
    "level": "middle"
   },
   {
-   "slug": "seventy-first-classical-ms",
+   "slug": "seventy-first-cl-nc",
    "name": "Seventy-First Classical Middle",
    "nces": "370001101833",
    "state": "NC",
@@ -11340,33 +11366,7 @@
    "level": "middle"
   },
   {
-   "slug": "southeast-middle-kernersville-nc",
-   "name": "Southeast Middle",
-   "nces": "370150002380",
-   "state": "NC",
-   "city": "Kernersville",
-   "district": "Winston Salem / Forsyth County Schools",
-   "leaid": "3701500",
-   "zip": "27284",
-   "phone": "(336)703-4219",
-   "enrollment": 733,
-   "level": "middle"
-  },
-  {
-   "slug": "southeast-middle-salisbury-nc",
-   "name": "Southeast Middle",
-   "nces": "370405002543",
-   "state": "NC",
-   "city": "Salisbury",
-   "district": "Rowan-Salisbury Schools",
-   "leaid": "3704050",
-   "zip": "28146",
-   "phone": "(704)638-5561",
-   "enrollment": 628,
-   "level": "middle"
-  },
-  {
-   "slug": "southeastern-randolph-ms",
+   "slug": "southeastern-ran-nc",
    "name": "Southeastern Randolph Middle School",
    "nces": "370378000905",
    "state": "NC",
@@ -11379,7 +11379,7 @@
    "level": "middle"
   },
   {
-   "slug": "southeastern-stokes-ms",
+   "slug": "southeastern-sto-nc",
    "name": "Southeastern Stokes Middle School",
    "nces": "370438001742",
    "state": "NC",
@@ -11392,7 +11392,20 @@
    "level": "middle"
   },
   {
-   "slug": "southern-alamance-hs",
+   "slug": "southern-aberde-nc",
+   "name": "Southern Middle",
+   "nces": "370309002533",
+   "state": "NC",
+   "city": "Aberdeen",
+   "district": "Moore County Schools",
+   "leaid": "3703090",
+   "zip": "28315",
+   "phone": "(910)693-1550",
+   "enrollment": 620,
+   "level": "middle"
+  },
+  {
+   "slug": "southern-alamanc-nc",
    "name": "Southern Alamance High",
    "nces": "370003000016",
    "state": "NC",
@@ -11405,20 +11418,7 @@
    "level": "high"
   },
   {
-   "slug": "southern-alamance-ms",
-   "name": "Southern Alamance Middle",
-   "nces": "370003000017",
-   "state": "NC",
-   "city": "Graham",
-   "district": "Alamance-Burlington Schools",
-   "leaid": "3700030",
-   "zip": "27253",
-   "phone": "(336)570-6500",
-   "enrollment": 822,
-   "level": "middle"
-  },
-  {
-   "slug": "southern-energy-sustainabi",
+   "slug": "southern-energy-nc",
    "name": "Southern School of Energy and Sustainabi",
    "nces": "370126000550",
    "state": "NC",
@@ -11431,20 +11431,20 @@
    "level": "high"
   },
   {
-   "slug": "southern-guilford-hs",
-   "name": "Southern Guilford High",
-   "nces": "370192000849",
+   "slug": "southern-graham-nc",
+   "name": "Southern Alamance Middle",
+   "nces": "370003000017",
    "state": "NC",
-   "city": "Greensboro",
-   "district": "Guilford County Schools",
-   "leaid": "3701920",
-   "zip": "27406",
-   "phone": "(336)674-4250",
-   "enrollment": 934,
-   "level": "high"
+   "city": "Graham",
+   "district": "Alamance-Burlington Schools",
+   "leaid": "3700030",
+   "zip": "27253",
+   "phone": "(336)570-6500",
+   "enrollment": 822,
+   "level": "middle"
   },
   {
-   "slug": "southern-guilford-ms",
+   "slug": "southern-greens-nc",
    "name": "Southern Guilford Middle",
    "nces": "370192000816",
    "state": "NC",
@@ -11455,6 +11455,19 @@
    "phone": "(336)674-4266",
    "enrollment": 620,
    "level": "middle"
+  },
+  {
+   "slug": "southern-guilfor-nc",
+   "name": "Southern Guilford High",
+   "nces": "370192000849",
+   "state": "NC",
+   "city": "Greensboro",
+   "district": "Guilford County Schools",
+   "leaid": "3701920",
+   "zip": "27406",
+   "phone": "(336)674-4250",
+   "enrollment": 934,
+   "level": "high"
   },
   {
    "slug": "southern-lee-hs",
@@ -11468,32 +11481,6 @@
    "phone": "(919)718-2400",
    "enrollment": 1180,
    "level": "high"
-  },
-  {
-   "slug": "southern-middle-aberdeen-nc",
-   "name": "Southern Middle",
-   "nces": "370309002533",
-   "state": "NC",
-   "city": "Aberdeen",
-   "district": "Moore County Schools",
-   "leaid": "3703090",
-   "zip": "28315",
-   "phone": "(910)693-1550",
-   "enrollment": 620,
-   "level": "middle"
-  },
-  {
-   "slug": "southern-middle-roxboro-nc",
-   "name": "Southern Middle",
-   "nces": "370363001486",
-   "state": "NC",
-   "city": "Roxboro",
-   "district": "Person County Schools",
-   "leaid": "3703630",
-   "zip": "27573",
-   "phone": "(336)599-6995",
-   "enrollment": 456,
-   "level": "middle"
   },
   {
    "slug": "southern-nash-hs",
@@ -11519,6 +11506,19 @@
    "zip": "27882",
    "phone": "(252)937-9020",
    "enrollment": 795,
+   "level": "middle"
+  },
+  {
+   "slug": "southern-roxbor-nc",
+   "name": "Southern Middle",
+   "nces": "370363001486",
+   "state": "NC",
+   "city": "Roxboro",
+   "district": "Person County Schools",
+   "leaid": "3703630",
+   "zip": "27573",
+   "phone": "(336)599-6995",
+   "enrollment": 456,
    "level": "middle"
   },
   {
@@ -11561,6 +11561,19 @@
    "level": "high"
   },
   {
+   "slug": "southwest-ashebo-nc",
+   "name": "Southwestern Randolph Middle School",
+   "nces": "370378002276",
+   "state": "NC",
+   "city": "Asheboro",
+   "district": "Randolph County School System",
+   "leaid": "3703780",
+   "zip": "27205",
+   "phone": "(336)628-8344",
+   "enrollment": 467,
+   "level": "middle"
+  },
+  {
    "slug": "southwest-high-nc",
    "name": "Southwest High",
    "nces": "370345001431",
@@ -11572,32 +11585,6 @@
    "phone": "(910)455-4888",
    "enrollment": 803,
    "level": "high"
-  },
-  {
-   "slug": "southwest-middle-gastonia-nc",
-   "name": "Southwest Middle",
-   "nces": "370162000712",
-   "state": "NC",
-   "city": "Gastonia",
-   "district": "Gaston County Schools",
-   "leaid": "3701620",
-   "zip": "28052",
-   "phone": "(704)866-6290",
-   "enrollment": 832,
-   "level": "middle"
-  },
-  {
-   "slug": "southwest-middle-jacksonville-nc",
-   "name": "Southwest Middle",
-   "nces": "370345002273",
-   "state": "NC",
-   "city": "Jacksonville",
-   "district": "Onslow County Schools",
-   "leaid": "3703450",
-   "zip": "28540",
-   "phone": "(910)455-1105",
-   "enrollment": 510,
-   "level": "middle"
   },
   {
    "slug": "southwest-ms-nc",
@@ -11613,7 +11600,7 @@
    "level": "middle"
   },
   {
-   "slug": "southwestern-randolph-hs",
+   "slug": "southwestern-ran-nc",
    "name": "Southwestern Randolph High School",
    "nces": "370378001530",
    "state": "NC",
@@ -11624,19 +11611,6 @@
    "phone": "(336)628-8324",
    "enrollment": 801,
    "level": "high"
-  },
-  {
-   "slug": "southwestern-randolph-ms",
-   "name": "Southwestern Randolph Middle School",
-   "nces": "370378002276",
-   "state": "NC",
-   "city": "Asheboro",
-   "district": "Randolph County School System",
-   "leaid": "3703780",
-   "zip": "27205",
-   "phone": "(336)628-8344",
-   "enrollment": 467,
-   "level": "middle"
   },
   {
    "slug": "speight-middle",
@@ -11743,7 +11717,7 @@
    "level": "middle"
   },
   {
-   "slug": "stanly-acad-learning-ctr",
+   "slug": "stanly-acad-lear-nc",
    "name": "Stanly Academy Learning Center",
    "nces": "370432003008",
    "state": "NC",
@@ -11756,7 +11730,7 @@
    "level": "high"
   },
   {
-   "slug": "stanly-early-college-hs",
+   "slug": "stanly-early-col-nc",
    "name": "Stanly Early College High",
    "nces": "370432002890",
    "state": "NC",
@@ -11769,7 +11743,7 @@
    "level": "high"
   },
   {
-   "slug": "stanly-stem-early-college",
+   "slug": "stanly-stem-earl-nc",
    "name": "Stanly STEM Early College",
    "nces": "370432003513",
    "state": "NC",
@@ -11834,7 +11808,7 @@
    "level": "high"
   },
   {
-   "slug": "stem-early-college-nc-su",
+   "slug": "stem-early-colle-nc",
    "name": "STEM Early College @ NC A&T SU",
    "nces": "370192003242",
    "state": "NC",
@@ -11886,7 +11860,7 @@
    "level": "high"
   },
   {
-   "slug": "stokes-early-college-hs",
+   "slug": "stokes-early-col-nc",
    "name": "Stokes Early College High School",
    "nces": "370438003129",
    "state": "NC",
@@ -12029,6 +12003,32 @@
    "level": "middle"
   },
   {
+   "slug": "sw-ms-gaston-nc",
+   "name": "Southwest Middle",
+   "nces": "370162000712",
+   "state": "NC",
+   "city": "Gastonia",
+   "district": "Gaston County Schools",
+   "leaid": "3701620",
+   "zip": "28052",
+   "phone": "(704)866-6290",
+   "enrollment": 832,
+   "level": "middle"
+  },
+  {
+   "slug": "sw-ms-jackso-nc",
+   "name": "Southwest Middle",
+   "nces": "370345002273",
+   "state": "NC",
+   "city": "Jacksonville",
+   "district": "Onslow County Schools",
+   "leaid": "3703450",
+   "zip": "28540",
+   "phone": "(910)455-1105",
+   "enrollment": 510,
+   "level": "middle"
+  },
+  {
    "slug": "swain-academy",
    "name": "Swain Academy",
    "nces": "370444003685",
@@ -12107,7 +12107,7 @@
    "level": "middle"
   },
   {
-   "slug": "t-wingate-andrews-hs",
+   "slug": "t-wingate-andrew-nc",
    "name": "T Wingate Andrews High",
    "nces": "370192000967",
    "state": "NC",
@@ -12159,7 +12159,7 @@
    "level": "high"
   },
   {
-   "slug": "telra-institute-remote-acad",
+   "slug": "telra-institute-nc",
    "name": "Telra Institute Remote Academy",
    "nces": "370047203679",
    "state": "NC",
@@ -12250,7 +12250,7 @@
    "level": "high"
   },
   {
-   "slug": "thomas-jefferson-ms-nc",
+   "slug": "thomas-jefferson-nc",
    "name": "Thomas Jefferson Middle",
    "nces": "370150002449",
    "state": "NC",
@@ -12341,7 +12341,7 @@
    "level": "middle"
   },
   {
-   "slug": "tri-co-early-college-hs",
+   "slug": "tri-co-early-col-nc",
    "name": "Tri-County Early College High",
    "nces": "370078002892",
    "state": "NC",
@@ -12419,7 +12419,7 @@
    "level": "middle"
   },
   {
-   "slug": "turning-point-acad-charlotte-nc",
+   "slug": "turning-p-charlo-nc",
    "name": "Turning Point Academy",
    "nces": "370297000871",
    "state": "NC",
@@ -12432,7 +12432,7 @@
    "level": "high"
   },
   {
-   "slug": "turning-point-acad-shelby-nc",
+   "slug": "turning-p-shelby-nc",
    "name": "Turning Point Academy",
    "nces": "370090002708",
    "state": "NC",
@@ -12497,7 +12497,7 @@
    "level": "middle"
   },
   {
-   "slug": "uncg-early-middle-college",
+   "slug": "uncg-early-middl-nc",
    "name": "UNCG Early/Middle College",
    "nces": "370192003233",
    "state": "NC",
@@ -12510,7 +12510,7 @@
    "level": "high"
   },
   {
-   "slug": "union-co-early-college",
+   "slug": "union-co-early-c-nc",
    "name": "Union County Early College",
    "nces": "370462002893",
    "state": "NC",
@@ -12562,7 +12562,7 @@
    "level": "high"
   },
   {
-   "slug": "uwharrie-ch-remote-acad",
+   "slug": "uwharrie-ch-remo-nc",
    "name": "Uwharrie Charter Remote Academy",
    "nces": "370033403680",
    "state": "NC",
@@ -12575,7 +12575,7 @@
    "level": "high"
   },
   {
-   "slug": "uwharrie-ridge-six-twelve",
+   "slug": "uwharrie-ridge-s-nc",
    "name": "Uwharrie Ridge Six-Twelve",
    "nces": "370378002647",
    "state": "NC",
@@ -12588,7 +12588,7 @@
    "level": "high"
   },
   {
-   "slug": "valley-springs-ms-nc",
+   "slug": "valley-springs-m-nc",
    "name": "Valley Springs Middle",
    "nces": "370045000165",
    "state": "NC",
@@ -12601,7 +12601,7 @@
    "level": "middle"
   },
   {
-   "slug": "vance-co-early-college",
+   "slug": "vance-co-early-c-nc",
    "name": "Vance Co Early College",
    "nces": "370465003024",
    "state": "NC",
@@ -12640,7 +12640,7 @@
    "level": "middle"
   },
   {
-   "slug": "vance-virtual-village-acad",
+   "slug": "vance-virtual-vi-nc",
    "name": "Vance Virtual Village Academy",
    "nces": "370465003550",
    "state": "NC",
@@ -12653,7 +12653,7 @@
    "level": "high"
   },
   {
-   "slug": "vernon-malone-college-career-acad",
+   "slug": "vernon-malone-co-nc",
    "name": "Vernon Malone College and Career Academy",
    "nces": "370472003345",
    "state": "NC",
@@ -12822,7 +12822,7 @@
    "level": "middle"
   },
   {
-   "slug": "wake-early-college-health-sci",
+   "slug": "wake-early-colle-nc",
    "name": "Wake Early College of Health and Science",
    "nces": "370472002866",
    "state": "NC",
@@ -12835,7 +12835,7 @@
    "level": "high"
   },
   {
-   "slug": "wake-ec-information-biotechnologies",
+   "slug": "wake-ec-informat-nc",
    "name": "Wake EC of Information & Biotechnologies",
    "nces": "370472003637",
    "state": "NC",
@@ -12874,7 +12874,7 @@
    "level": "middle"
   },
   {
-   "slug": "wake-stem-early-college-hs",
+   "slug": "wake-stem-early-nc",
    "name": "Wake STEM Early College High School",
    "nces": "370472003192",
    "state": "NC",
@@ -12887,7 +12887,7 @@
    "level": "high"
   },
   {
-   "slug": "wake-young-men-leadership-acad",
+   "slug": "wake-young-men-l-nc",
    "name": "Wake Young Men's Leadership Academy",
    "nces": "370472003239",
    "state": "NC",
@@ -12900,7 +12900,7 @@
    "level": "high"
   },
   {
-   "slug": "wake-young-women-leadership-acad",
+   "slug": "wake-young-women-nc",
    "name": "Wake Young Women's Leadership Academy",
    "nces": "370472003237",
    "state": "NC",
@@ -12965,7 +12965,7 @@
    "level": "middle"
   },
   {
-   "slug": "wallace-rose-hill-hs",
+   "slug": "wallace-rose-hil-nc",
    "name": "Wallace-Rose Hill High",
    "nces": "370120000505",
    "state": "NC",
@@ -13043,7 +13043,7 @@
    "level": "middle"
   },
   {
-   "slug": "warren-early-college-hs",
+   "slug": "warren-early-col-nc",
    "name": "Warren Early College High",
    "nces": "370474003044",
    "state": "NC",
@@ -13069,7 +13069,7 @@
    "level": "high"
   },
   {
-   "slug": "washington-early-college-hs",
+   "slug": "washington-early-nc",
    "name": "Washington Early College High",
    "nces": "370480003442",
    "state": "NC",
@@ -13108,7 +13108,7 @@
    "level": "high"
   },
   {
-   "slug": "watauga-innovation-acad",
+   "slug": "watauga-innovati-nc",
    "name": "Watauga Innovation Academy",
    "nces": "370483003376",
    "state": "NC",
@@ -13121,7 +13121,7 @@
    "level": "high"
   },
   {
-   "slug": "wayne-early-middle-college-hs",
+   "slug": "wayne-early-midd-nc",
    "name": "Wayne Early / Middle College High",
    "nces": "370488002881",
    "state": "NC",
@@ -13147,7 +13147,7 @@
    "level": "high"
   },
   {
-   "slug": "wayne-middle-high-acad",
+   "slug": "wayne-middle-hig-nc",
    "name": "Wayne Middle / High Academy",
    "nces": "370488003147",
    "state": "NC",
@@ -13238,7 +13238,7 @@
    "level": "middle"
   },
   {
-   "slug": "weldon-stem-high-career-academies",
+   "slug": "weldon-stem-high-nc",
    "name": "Weldon STEM High School Career Academies",
    "nces": "370489003262",
    "state": "NC",
@@ -13732,7 +13732,7 @@
    "level": "middle"
   },
   {
-   "slug": "western-rockingham-ms",
+   "slug": "western-rockingh-nc",
    "name": "Western Rockingham Middle",
    "nces": "370399001150",
    "state": "NC",
@@ -13862,7 +13862,7 @@
    "level": "high"
   },
   {
-   "slug": "wilkes-early-college-hs",
+   "slug": "wilkes-early-col-nc",
    "name": "Wilkes Early College High School",
    "nces": "370495003125",
    "state": "NC",
@@ -13875,7 +13875,7 @@
    "level": "high"
   },
   {
-   "slug": "william-amos-hough-hs",
+   "slug": "william-amos-hou-nc",
    "name": "William Amos Hough High",
    "nces": "370297003175",
    "state": "NC",
@@ -13888,7 +13888,7 @@
    "level": "high"
   },
   {
-   "slug": "william-davie-middle-acad",
+   "slug": "william-davie-mi-nc",
    "name": "William R Davie Middle S.T.E.M. Academy",
    "nces": "370195000872",
    "state": "NC",
@@ -13927,7 +13927,7 @@
    "level": "middle"
   },
   {
-   "slug": "williams-secondary-montessori",
+   "slug": "williams-seconda-nc",
    "name": "Williams Secondary Montessori",
    "nces": "370297003416",
    "state": "NC",
@@ -13966,7 +13966,7 @@
    "level": "high"
   },
   {
-   "slug": "wilmington-early-college-hs",
+   "slug": "wilmington-early-nc",
    "name": "Wilmington Early College High",
    "nces": "370333002915",
    "state": "NC",
@@ -13979,7 +13979,7 @@
    "level": "high"
   },
   {
-   "slug": "wilson-acad-applied-technology",
+   "slug": "wilson-acad-appl-nc",
    "name": "Wilson Academy of Applied Technology",
    "nces": "370502003382",
    "state": "NC",
@@ -13992,7 +13992,7 @@
    "level": "high"
   },
   {
-   "slug": "wilson-acad-virtual-education",
+   "slug": "wilson-acad-virt-nc",
    "name": "Wilson Academy of Virtual Education",
    "nces": "370502003592",
    "state": "NC",
@@ -14005,7 +14005,7 @@
    "level": "high"
   },
   {
-   "slug": "wilson-early-college-acad",
+   "slug": "wilson-early-col-nc",
    "name": "Wilson Early College Academy",
    "nces": "370502003097",
    "state": "NC",
@@ -14031,7 +14031,7 @@
    "level": "middle"
   },
   {
-   "slug": "winston-salem-prep-acad",
+   "slug": "winston-salem-pr-nc",
    "name": "Winston-Salem Preparatory Acad",
    "nces": "370150002729",
    "state": "NC",
@@ -14096,7 +14096,7 @@
    "level": "middle"
   },
   {
-   "slug": "yadkin-early-college",
+   "slug": "yadkin-early-col-nc",
    "name": "Yadkin Early College",
    "nces": "370504002912",
    "state": "NC",
@@ -14122,7 +14122,7 @@
    "level": "high"
   },
   {
-   "slug": "yadkin-valley-reg-career-acad",
+   "slug": "yadkin-valley-re-nc",
    "name": "Yadkin Valley Regional Career Academy",
    "nces": "370114003257",
    "state": "NC",
