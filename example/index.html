@@ -542,19 +542,23 @@
 
         /* QR -- bottom right, the same gap to the card edge, the card bottom
            and the underside of the class band */
+        /* The QR sets the plate's height rather than filling a box sized
+           square by aspect-ratio. Safari sized that box a little taller than
+           wide (211 x 228 on an iPhone 15 Pro), and the library draws its QR
+           pinned top-left, so all the slack showed as white under the code. */
         .card-qr {
             position: absolute;
             right: 3.47%;
             bottom: 5.5%;
             width: 19.53%;
-            aspect-ratio: 1;
             background: #fff;
             border-radius: 0.79cqw;
             padding: 0.74cqw;
             box-sizing: border-box;
+            line-height: 0;
             z-index: 3;
         }
-        .card-qr svg { display: block; width: 100%; height: 100%; }
+        .card-qr svg { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; }
 
         .kiosk-abbreviation {
             display: flex;
@@ -1290,6 +1294,10 @@
                 qr.addData('https://joinmoov.com' + path);
                 qr.make();
                 host.innerHTML = qr.createSvgTag({ cellSize: 4, margin: 0, scalable: true });
+                // Centre the code if its box is ever not square; the library's
+                // default (xMinYMin) pins it to the top-left corner.
+                const svg = host.querySelector('svg');
+                if (svg) svg.setAttribute('preserveAspectRatio', 'xMidYMid meet');
             })();
 
             // Kiosk screen
