@@ -46,8 +46,9 @@ const OUT = val('out', path.join(process.env.TMPDIR || '/tmp', 'conference-cards
 const SLUGS = (val('slugs', '') || '').split(',').filter(Boolean);
 const STATE = (val('state', '') || '').toUpperCase();
 const STUDENT = val('student', 'Bart Simpson');
-const YEAR_L = val('year-left', '2026');
-const YEAR_R = val('year-right', '2027');
+const YEAR_L = val('year-left', '2029');          // graduating class
+const YEAR_R = val('year-right', 'JOINMOOV.COM');
+const YEAR_LABEL = val('year-label', 'Class of');
 const WIDTH = Number(val('width', 1360));
 /**
  * Where the card's QR points. The booth prints a card, the prospect scans it
@@ -78,8 +79,13 @@ function cardJson(rec) {
     studentName: STUDENT,
     yearLeft: YEAR_L,
     yearRight: YEAR_R,
+    yearLabel: YEAR_LABEL,
+    // The footer line gets the contactless mark (drawn by the renderer); the
+    // MOOV logo sits beside JOINMOOV.COM in the year row instead.
+    messageIcon: 'nfc',
+    yearRightLogoPath: path.join(ROOT, 'images', 'moov-logo.png'),
     qrUrl: `${SITE}/example/${rec.slug}`,
-    footerText: 'TAP THIS ID TO YOUR PHONE',
+    footerText: 'TAP THIS ID TO YOUR PHONE!',
     width: WIDTH,
     showColors: Boolean(rec.colors),
     showLogo: Boolean(logo),

@@ -253,6 +253,28 @@ def contain_fit(img, target_w, target_h):
 # Barcode generation (Code 128-style visual; not a real scannable barcode
 # unless a barcode image path is supplied in the JSON)
 # -----------------------------------------------------------------------------
+def make_nfc_mark(size, color=(0, 0, 0, 255)):
+    """
+    The contactless/NFC mark: four arcs radiating to the right.
+
+    Drawn rather than shipped as an asset so it scales to any card width and
+    takes the card's own ink colour. Geometry follows the EMV contactless
+    symbol -- arcs of increasing radius sharing a centre off the left edge,
+    each spanning roughly +/-48 degrees.
+    """
+    ss = size * 4                      # supersample, then downscale for edges
+    img = Image.new("RGBA", (ss, ss), (255, 255, 255, 0))
+    d = ImageDraw.Draw(img)
+    cx = ss * 0.10                     # centre sits off to the left
+    cy = ss / 2
+    stroke = max(2, int(ss * 0.085))
+    for i in range(4):
+        r = ss * (0.20 + 0.22 * i)
+        d.arc([cx - r, cy - r, cx + r, cy + r], start=-48, end=48,
+              fill=color, width=stroke)
+    return img.resize((size, size), Image.LANCZOS)
+
+
 def make_qr(text, size):
     """
     A real, scannable QR carrying `text`, rendered `size` x `size`.
@@ -392,21 +414,27 @@ def height_fit(img, target_h):
     return img.resize(new_size, Image.LANCZOS)
 
 
-def draw_photo_box(card, x, y, size, border_w, photo_path, photo_fit="height"):
+def draw_photo_box(card, x, y, size, border_w, photo_path, photo_fit="height",
+                   box_w=None):
     """Draw the bordered photo box, with the photo (or default Bart) inside.
 
     photo_fit: "height" (default) scales the image to box height, centered
                horizontally, with whitespace on the sides for portrait shots.
                "cover" fills the entire box, cropping overflow.
+    box_w:     width of the box; defaults to `size`, i.e. square. A school ID
+               photo is a portrait crop, so a narrower box both looks right and
+               hands the width back to the title and the year row.
     """
     draw = ImageDraw.Draw(card)
+    box_w = size if box_w is None else box_w
     # White fill + black border
-    draw.rectangle([x, y, x + size, y + size],
+    draw.rectangle([x, y, x + box_w, y + size],
                    fill=(255, 255, 255, 255),
                    outline=(17, 17, 17, 255),
                    width=border_w)
 
-    inner = size - 2 * border_w
+    inner = size - 2 * border_w             # inner height
+    inner_w = box_w - 2 * border_w          # inner width
     inner_x = x + border_w
     inner_y = y + border_w
 
@@ -417,25 +445,21 @@ def draw_photo_box(card, x, y, size, border_w, photo_path, photo_fit="height"):
 
     if photo is not None:
         if photo_fit == "cover":
-            photo = cover_fit(photo, inner, inner)
+            photo = cover_fit(photo, inner_w, inner)
             card.paste(photo, (inner_x, inner_y), photo)
         else:
             # "height" — scale height to inner, center horizontally, then clip
             # to the inner box so wide images don't escape the frame.
             photo = height_fit(photo, inner)
             pw, ph = photo.size
-            px = inner_x + (inner - pw) // 2
 
             # Build a clip the size of the inner box and paste with proper alpha
-            clip = Image.new("RGBA", (inner, inner), (255, 255, 255, 0))
-            paste_x = (inner - pw) // 2
-            clip.paste(photo, (paste_x, 0), photo)
-            # Crop the clip back to the inner box width if the photo overflows
-            clip = clip.crop((0, 0, inner, inner))
+            clip = Image.new("RGBA", (inner_w, inner), (255, 255, 255, 0))
+            clip.paste(photo, ((inner_w - pw) // 2, 0), photo)
             card.paste(clip, (inner_x, inner_y), clip)
     else:
         # Placeholder: gray with "PHOTO" text
-        draw.rectangle((inner_x, inner_y, inner_x + inner, inner_y + inner),
+        draw.rectangle((inner_x, inner_y, inner_x + inner_w, inner_y + inner),
                        fill=(220, 220, 220, 255))
         f = load_font(max(14, size // 8), weight=700)
         tw, th = text_size(draw, "PHOTO", f)
@@ -453,7 +477,8 @@ def draw_stroked_text(draw, xy, text, font, fill, stroke_color, stroke_w, anchor
 def draw_year_strip(card, top, left, right, height, strip_color,
                     year_left, year_right, year_color,
                     logo_img, logo_border_color, font_override,
-                    show_logo_circle=True, safe_inset=0):
+                    show_logo_circle=True, safe_inset=0, year_label="",
+                    right_logo=None):
     """Draw the year strip with an oversized logo circle that overflows it.
 
     `safe_inset` keeps the year text away from the strip's left and right
@@ -483,42 +508,86 @@ def draw_year_strip(card, top, left, right, height, strip_color,
         aspect = lw0 / max(1, lh0)
         if aspect > 2.2:
             # Cap the pill so it cannot crowd out the years.
-            badge_w = min(int(diameter * min(aspect / 1.6, 2.6)), int(width * 0.46))
+            # Capped tighter than it once was: the right slot now carries a
+            # word rather than a four-digit year, and a 0.46 pill left
+            # JOINMOOV.COM jammed against the badge.
+            badge_w = min(int(diameter * min(aspect / 1.9, 2.1)), int(width * 0.30))
 
-    gap = max(10, width // 30)
-    left_slot_right = cx - badge_w // 2 - gap
-    right_slot_left = cx + badge_w // 2 + gap
-
-    # Year text is positioned within an inset rectangle (safe area for print)
+    # ---- layout ----------------------------------------------------------
+    # The slots are measured from their contents rather than split evenly
+    # around a centred badge. Centring the badge worked while both sides held
+    # a four-digit year; the moment the right side carried JOINMOOV.COM plus a
+    # mark, the right slot was ~148px for a 12-character word and the text ran
+    # off the card. So: size both blocks first, then put the badge in whatever
+    # space is left between them.
+    gap = max(14, width // 22)
+    stroke_w = max(1, height // 120)
     text_left = left + safe_inset
     text_right = right - safe_inset
-    left_slot_w = max(40, left_slot_right - text_left)
-    right_slot_w = max(40, text_right - right_slot_left)
+    span = text_right - text_left
 
-    # Auto-fit year font to slot width — sized to ~55% of strip height,
-    # capped at what fits in the slot
-    stroke_w = max(1, height // 120)  # subtle stroke for legibility only
-    available_slot = min(left_slot_w, right_slot_w) - stroke_w * 4
+    # Left block: optional caption stacked over the year.
     year_font = fit_font_size(
-        draw,
-        year_left if len(year_left) >= len(year_right) else year_right,
-        max_w=max(20, available_slot),
-        start_size=int(height * 0.55),
-        weight=900,
-        font_override=font_override,
-        min_size=int(height * 0.22),
+        draw, year_left, max_w=int(span * 0.26),
+        start_size=int(height * 0.55), weight=900,
+        font_override=font_override, min_size=int(height * 0.22),
     )
+    yw, yh = text_size(draw, year_left, year_font)
+    label_font = lw_ = lh_ = None
+    if year_label:
+        label_font = fit_font_size(
+            draw, year_label, max_w=int(span * 0.26),
+            start_size=int(height * 0.20), weight=700,
+            font_override=font_override, min_size=int(height * 0.10),
+        )
+        lw_, lh_ = text_size(draw, year_label, label_font)
+    left_w = max(yw, lw_ or 0)
 
-    # Left year — centered in the inset left slot
-    left_slot_cx = (text_left + left_slot_right) // 2
-    draw_stroked_text(draw, (left_slot_cx, cy),
-                      year_left, year_font, year_color, (0, 0, 0, 255),
-                      stroke_w, anchor="mm")
-    # Right year — centered in the inset right slot
-    right_slot_cx = (right_slot_left + text_right) // 2
-    draw_stroked_text(draw, (right_slot_cx, cy),
-                      year_right, year_font, year_color, (0, 0, 0, 255),
-                      stroke_w, anchor="mm")
+    # Right block: optional mark, then its text.
+    right_mark = None
+    if right_logo is not None:
+        mh_target = int(height * 0.42)
+        right_mark = contain_fit(trim_transparent(right_logo), mh_target, mh_target)
+    mark_w = right_mark.size[0] if right_mark is not None else 0
+    gap_r = max(6, height // 14) if right_mark is not None else 0
+    right_font = fit_font_size(
+        draw, year_right,
+        max_w=max(20, int(span * 0.34) - mark_w - gap_r),
+        start_size=int(height * 0.42), weight=900,
+        font_override=font_override, min_size=int(height * 0.13),
+    )
+    rtw, rth = text_size(draw, year_right, right_font)
+    right_w = mark_w + gap_r + rtw
+
+    # The badge takes the middle, clamped to what is actually free.
+    free = span - left_w - right_w - 2 * gap
+    badge_w = max(int(height * 0.6), min(badge_w, free))
+    badge_cx = text_left + left_w + gap + badge_w // 2
+
+    # ---- draw ------------------------------------------------------------
+    left_cx = text_left + left_w // 2
+    if year_label:
+        gap_lbl = max(2, height // 40)
+        block_h = lh_ + gap_lbl + yh
+        top_y = cy - block_h // 2
+        draw_stroked_text(draw, (left_cx, top_y), year_label, label_font,
+                          year_color, (0, 0, 0, 255), max(1, stroke_w // 2),
+                          anchor="ma")
+        draw_stroked_text(draw, (left_cx, top_y + lh_ + gap_lbl), year_left,
+                          year_font, year_color, (0, 0, 0, 255), stroke_w,
+                          anchor="ma")
+    else:
+        draw_stroked_text(draw, (left_cx, cy), year_left, year_font,
+                          year_color, (0, 0, 0, 255), stroke_w, anchor="mm")
+
+    rx = text_right - right_w
+    if right_mark is not None:
+        mw, mh = right_mark.size
+        card.paste(right_mark, (rx, cy - mh // 2), right_mark)
+    draw_stroked_text(draw, (text_right, cy), year_right, right_font,
+                      year_color, (0, 0, 0, 255), stroke_w, anchor="rm")
+
+    cx = badge_cx
 
     if show_logo_circle:
         badge_box = [cx - badge_w // 2, cy - diameter // 2,
@@ -638,15 +707,19 @@ def render_card(data, output_path):
     photo_x = int(width * 0.04)
     photo_y = int(height * 0.05)
     photo_size = int(width * 0.36)
+    photo_w = int(photo_size * 0.78)        # portrait, not square
     photo_border = max(3, width // 170)
     draw_photo_box(card, photo_x, photo_y, photo_size, photo_border,
                    _pick(data, "photoPath", "photoUrl", "photo"),
-                   photo_fit=data.get("photoFit", "height"))
+                   photo_fit=data.get("photoFit", "height"),
+                   box_w=photo_w)
+    # Everything to the right of the photo starts just past it.
+    content_left = photo_x + photo_w
 
     # ---------- School title (top right) — adaptive ----------
     title_color = rgba(primary) if show_colors else (17, 17, 17, 255)
     # Padded in from the card edge on both sides, and held clear of the strip.
-    title_left = int(width * 0.44)
+    title_left = content_left + int(width * 0.025)
     title_right = int(width * 0.945)
     title_top = int(height * 0.055)
     title_max_w = title_right - title_left
@@ -681,7 +754,7 @@ def render_card(data, output_path):
 
     # ---------- Year strip ----------
     strip_top = int(height * 0.34)
-    strip_left = int(width * 0.40)
+    strip_left = content_left + int(width * 0.01)
     strip_right = width
     strip_height = int(height * 0.24)
     if show_colors:
@@ -701,7 +774,11 @@ def render_card(data, output_path):
                     strip_bg, year_left, year_right, year_color,
                     logo_img, circle_border, font_override,
                     show_logo_circle=show_logo,
-                    safe_inset=safe_inset)
+                    safe_inset=safe_inset,
+                    year_label=str(data.get("yearLabel", "")),
+                    right_logo=load_image_safe(
+                        _pick(data, "yearRightLogoPath", "yearRightLogoUrl",
+                              "yearRightLogo")))
 
     # ---------- Student name (bottom left) ----------
     name_color = rgba(primary) if show_colors else (17, 17, 17, 255)
@@ -729,8 +806,29 @@ def render_card(data, output_path):
         msg_color = (0, 0, 0, 255)
         msg_cx = (name_left_px + name_right_px) // 2
         msg_y = name_visual_bottom + max(16, int(height * 0.05))
-        draw.text((msg_cx, msg_y), footer_text, font=msg_font,
-                  fill=msg_color, anchor="mt")
+
+        # A mark sits to the left of the line, and the pair is centred as one
+        # block so the text does not drift off-centre when the mark is added.
+        # The contactless mark, not a brand logo: the line is an instruction
+        # about tapping the card, so the icon should say "tap", not "MOOV".
+        mark = load_image_safe(_pick(data, "messageLogoPath", "messageLogoUrl",
+                                     "messageLogo"))
+        if mark is None and data.get("messageIcon", "nfc") == "nfc":
+            mark = make_nfc_mark(max(16, int(msg_size * 1.25)), msg_color)
+        tw, th = text_size(draw, footer_text, msg_font)
+        if mark is not None:
+            mark_h = int(msg_size * 1.25)
+            mark = contain_fit(trim_transparent(mark), mark_h, mark_h)
+            mw, mh = mark.size
+            gap_mark = max(6, msg_size // 3)
+            total = mw + gap_mark + tw
+            x0 = msg_cx - total // 2
+            card.paste(mark, (x0, msg_y + (th - mh) // 2), mark)
+            draw.text((x0 + mw + gap_mark, msg_y), footer_text, font=msg_font,
+                      fill=msg_color, anchor="lt")
+        else:
+            draw.text((msg_cx, msg_y), footer_text, font=msg_font,
+                      fill=msg_color, anchor="mt")
 
     # ---------- Barcode (bottom right) — on a white pad ----------
     barcode = load_image_safe(_pick(data, "barcodePath", "barcodeUrl", "barcode"))
