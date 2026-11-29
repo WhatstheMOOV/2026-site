@@ -83,4 +83,40 @@ async function fetchStateLevel(st, fips, level) {
   return rows;
 }
 
-module.exports = { YEAR, LEVELS, LIVE_STATUS, STATES, CACHE_DIR, fetchStateLevel, fetchJson };
+/**
+ * Every LEA in a state, including the elementary-only ones.
+ *
+ * Tier 0 covers middle and high schools, so its district list misses districts
+ * that run no middle or high school at all. That blind spot let
+ * hebron.k12.ct.us be accepted for Regional School District 08: Hebron School
+ * District is elementary-only, so it was invisible to the rule that rejects a
+ * page titled with another district's name. CT has 210 LEAs against Tier 0's
+ * 145. One free request per state, cached.
+ */
+async function fetchDistricts(st, fips) {
+  fs.mkdirSync(CACHE_DIR, { recursive: true });
+  const file = path.join(CACHE_DIR, `${st}-leas.json`);
+  if (fs.existsSync(file)) return JSON.parse(fs.readFileSync(file, 'utf8'));
+
+  const rows = [];
+  let url = `https://educationdata.urban.org/api/v1/school-districts/ccd/directory/${YEAR}/?fips=${fips}`;
+  while (url) {
+    const page = await fetchJson(url);
+    rows.push(...(page.results || []));
+    url = page.next || null;
+  }
+  const out = rows
+    .filter((r) => r.leaid && r.lea_name)
+    .map((r) => ({
+      leaid: String(r.leaid),
+      name: String(r.lea_name),
+      towns: [r.city_location || r.city_mailing].filter(Boolean).map(String),
+    }));
+  fs.writeFileSync(file, JSON.stringify(out));
+  return out;
+}
+
+module.exports = {
+  YEAR, LEVELS, LIVE_STATUS, STATES, CACHE_DIR,
+  fetchStateLevel, fetchDistricts, fetchJson,
+};

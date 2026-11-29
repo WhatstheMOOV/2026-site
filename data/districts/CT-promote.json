@@ -1,0 +1,1664 @@
+{
+ "state": "CT",
+ "note": "high-confidence only; merge into data/schools.json after review",
+ "districts": {
+  "0904830": {
+   "district": "Waterbury School District",
+   "state": "CT",
+   "domain": "waterbury.k12.ct.us",
+   "url": "https://www.waterbury.k12.ct.us/",
+   "colors": {
+    "primary": "#a51c45",
+    "secondary": "#2b4e7e"
+   },
+   "logo": "https://media.brand.dev/48e49e02-4280-4cff-81bf-952c080b50ec.svg",
+   "schools": 8,
+   "evidence": [
+    "k12-state-domain",
+    "own-zip:06706",
+    "own-area-code:203",
+    "town+postal:Waterbury"
+   ],
+   "source": "pattern"
+  },
+  "0904320": {
+   "district": "Stamford School District",
+   "state": "CT",
+   "domain": "stamfordpublicschools.org",
+   "url": "https://www.stamfordpublicschools.org/",
+   "colors": {
+    "primary": "#588125",
+    "secondary": "#91c745"
+   },
+   "logo": "https://media.brand.dev/5962f009-ef0e-41a9-8850-3790c235e611.svg",
+   "schools": 8,
+   "evidence": [
+    "own-zip:06902",
+    "own-area-code:203",
+    "town+postal:Stamford"
+   ],
+   "source": "pattern"
+  },
+  "0901020": {
+   "district": "Danbury School District",
+   "state": "CT",
+   "domain": "danburydhs.ss9.sharpschool.com",
+   "url": "https://danburydhs.ss9.sharpschool.com/",
+   "colors": {
+    "primary": "#0000ff",
+    "secondary": "#225d58"
+   },
+   "logo": "https://media.brand.dev/3795acac-ce8c-42e3-a936-f79f977f94dc.png",
+   "schools": 4,
+   "evidence": [
+    "own-zip:06811",
+    "own-area-code:203",
+    "town+postal:Danbury"
+   ],
+   "source": "search"
+  },
+  "0903090": {
+   "district": "Norwalk School District",
+   "state": "CT",
+   "domain": "norwalkps.org",
+   "url": "https://www.norwalkps.org/",
+   "colors": {
+    "primary": "#0057b8",
+    "secondary": "#108bca"
+   },
+   "logo": "https://media.brand.dev/4e471b24-8719-4d62-80ae-8bc2077f27fb.svg",
+   "schools": 8,
+   "evidence": [
+    "own-zip:06854",
+    "own-area-code:203",
+    "town+postal:Norwalk"
+   ],
+   "source": "pattern"
+  },
+  "0904920": {
+   "district": "West Hartford School District",
+   "state": "CT",
+   "domain": "whps.org",
+   "url": "https://www.whps.org/",
+   "colors": {
+    "primary": "#b32230",
+    "secondary": "#4482ba"
+   },
+   "logo": "https://media.brand.dev/10e749e6-01a6-4ae7-a418-0bc6d783deed.png",
+   "schools": 5,
+   "evidence": [
+    "own-zip:06107",
+    "own-area-code:860",
+    "town+postal:West Hartford"
+   ],
+   "source": "pattern"
+  },
+  "0902400": {
+   "district": "Meriden School District",
+   "state": "CT",
+   "domain": "meridenk12.org",
+   "url": "https://www.meridenk12.org/",
+   "colors": {
+    "primary": "#444444",
+    "secondary": null
+   },
+   "logo": "https://media.brand.dev/f2e1035e-a5ff-4746-bb32-380e29cfddcc.svg",
+   "schools": 5,
+   "evidence": [
+    "own-zip:06450",
+    "own-area-code:203",
+    "town+postal:Meriden"
+   ],
+   "source": "pattern"
+  },
+  "0901710": {
+   "district": "Greenwich School District",
+   "state": "CT",
+   "domain": "greenwichschools.org",
+   "url": "https://www.greenwichschools.org/",
+   "colors": {
+    "primary": "#b23d35",
+    "secondary": "#091740"
+   },
+   "logo": "https://media.brand.dev/34129b89-83e8-42ec-a3be-25ae0b0d513a.png",
+   "schools": 4,
+   "evidence": [
+    "own-zip:06830",
+    "own-area-code:203"
+   ],
+   "source": "pattern"
+  },
+  "0904620": {
+   "district": "Trumbull School District",
+   "state": "CT",
+   "domain": "trumbullps.org",
+   "url": "https://www.trumbullps.org/",
+   "colors": {
+    "primary": "#395578",
+    "secondary": "#c2c5c5"
+   },
+   "logo": "https://media.brand.dev/14e1a9f6-117a-4151-84db-b4553c87f0a1.png",
+   "schools": 3,
+   "evidence": [
+    "own-zip:06611",
+    "own-area-code:203",
+    "town+postal:Trumbull"
+   ],
+   "source": "pattern"
+  },
+  "0904950": {
+   "district": "West Haven School District",
+   "state": "CT",
+   "domain": "whschools.org",
+   "url": "https://www.whschools.org/",
+   "colors": {
+    "primary": "#353782",
+    "secondary": "#5f5659"
+   },
+   "logo": "https://media.brand.dev/e7081f35-48d0-48a0-ac15-3c10de448c5d.png",
+   "schools": 3,
+   "evidence": [
+    "own-zip:06516",
+    "own-area-code:203",
+    "town+postal:West Haven"
+   ],
+   "source": "pattern"
+  },
+  "0900510": {
+   "district": "Bristol School District",
+   "state": "CT",
+   "domain": "bristol.k12.ct.us",
+   "url": "https://bristol.k12.ct.us/",
+   "colors": {
+    "primary": "#6494c2",
+    "secondary": "#28405f"
+   },
+   "logo": "https://media.brand.dev/e65e6dd5-184d-495b-b026-e2e5dccefb9d.png",
+   "schools": 5,
+   "evidence": [
+    "k12-state-domain",
+    "own-zip:06010",
+    "own-area-code:860",
+    "town+postal:Bristol"
+   ],
+   "source": "pattern"
+  },
+  "0901260": {
+   "district": "East Hartford School District",
+   "state": "CT",
+   "domain": "easthartford.org",
+   "url": "https://www.easthartford.org/",
+   "colors": {
+    "primary": "#d22a2e",
+    "secondary": "#ffffff"
+   },
+   "logo": "https://media.brand.dev/d891ab2b-5cf6-43fd-a3cf-69dc9bc44329.png",
+   "schools": 4,
+   "evidence": [
+    "own-zip:06108",
+    "own-area-code:860",
+    "town+postal:East Hartford"
+   ],
+   "source": "pattern"
+  },
+  "0901620": {
+   "district": "Glastonbury School District",
+   "state": "CT",
+   "domain": "glastonburyus.org",
+   "url": "https://www.glastonburyus.org/",
+   "colors": {
+    "primary": "#0b5cb4",
+    "secondary": "#1d5181"
+   },
+   "logo": "https://media.brand.dev/4d5bc0af-ec3b-4ad1-bd57-5a0dcd5b86c2.png",
+   "schools": 3,
+   "evidence": [
+    "own-zip:06033",
+    "own-area-code:860",
+    "town+postal:Glastonbury"
+   ],
+   "source": "search"
+  },
+  "0905040": {
+   "district": "Westport School District",
+   "state": "CT",
+   "domain": "westportps.org",
+   "url": "https://www.westportps.org/",
+   "colors": {
+    "primary": "#546473",
+    "secondary": "#b3bcc2"
+   },
+   "logo": "https://media.brand.dev/cca26be1-9cf7-4724-8135-b1346753293d.svg",
+   "schools": 3,
+   "evidence": [
+    "own-zip:06880",
+    "own-area-code:203",
+    "town+postal:Westport"
+   ],
+   "source": "pattern"
+  },
+  "0904740": {
+   "district": "Wallingford School District",
+   "state": "CT",
+   "domain": "wallingford.k12.ct.us",
+   "url": "https://www.wallingford.k12.ct.us/",
+   "colors": {
+    "primary": "#1e5f7c",
+    "secondary": "#88acbc"
+   },
+   "logo": "https://media.brand.dev/4c45eca3-85e8-40f4-9f25-d18a5ab764c7.png",
+   "schools": 4,
+   "evidence": [
+    "k12-state-domain",
+    "own-zip:06492",
+    "own-area-code:203"
+   ],
+   "source": "pattern"
+  },
+  "0904050": {
+   "district": "Shelton School District",
+   "state": "CT",
+   "domain": "sheltonpublicschools.org",
+   "url": "https://www.sheltonpublicschools.org/",
+   "colors": {
+    "primary": "#ffffff",
+    "secondary": "#dc762e"
+   },
+   "logo": "https://media.brand.dev/db64f7c4-01bc-459f-9ec7-081323e63db5.png",
+   "schools": 3,
+   "evidence": [
+    "own-zip:06484",
+    "own-area-code:203",
+    "town+postal:Shelton"
+   ],
+   "source": "pattern"
+  },
+  "0904170": {
+   "district": "South Windsor School District",
+   "state": "CT",
+   "domain": "southwindsorschools.org",
+   "url": "https://southwindsorschools.org/",
+   "colors": {
+    "primary": "#00527a",
+    "secondary": "#674829"
+   },
+   "logo": "https://media.brand.dev/e88e3b49-0aec-4483-b093-6a16f291377f.png",
+   "schools": 2,
+   "evidence": [
+    "own-zip:06074",
+    "own-area-code:860",
+    "town+postal:South Windsor"
+   ],
+   "source": "pattern"
+  },
+  "0901560": {
+   "district": "Farmington School District",
+   "state": "CT",
+   "domain": "fpsct.org",
+   "url": "https://fpsct.org/",
+   "colors": {
+    "primary": "#981c1e",
+    "secondary": "#9c2355"
+   },
+   "logo": "https://media.brand.dev/8b8d6850-b2b5-45e8-8595-48e68f04be1f.png",
+   "schools": 3,
+   "evidence": [
+    "own-zip:06032",
+    "own-area-code:860"
+   ],
+   "source": "pattern"
+  },
+  "0901860": {
+   "district": "Hamden School District",
+   "state": "CT",
+   "domain": "hamden.org",
+   "url": "https://hamden.org/",
+   "colors": {
+    "primary": "#f2a424",
+    "secondary": "#f0ce3e"
+   },
+   "logo": "https://media.brand.dev/695990d2-7424-4231-8fb8-c3579e5b4f7a.png",
+   "schools": 2,
+   "evidence": [
+    "own-area-code:203",
+    "town+postal:Hamden"
+   ],
+   "source": "pattern"
+  },
+  "0903810": {
+   "district": "Ridgefield School District",
+   "state": "CT",
+   "domain": "ridgefieldschools.org",
+   "url": "https://ridgefieldschools.org/",
+   "colors": {
+    "primary": "#0000ee",
+    "secondary": null
+   },
+   "logo": null,
+   "schools": 3,
+   "evidence": [
+    "own-zip:06877",
+    "own-area-code:203",
+    "town+postal:Ridgefield"
+   ],
+   "source": "pattern"
+  },
+  "0902880": {
+   "district": "Newington School District",
+   "state": "CT",
+   "domain": "npsct.ss18.sharpschool.com",
+   "url": "https://npsct.ss18.sharpschool.com/",
+   "colors": {
+    "primary": "#d7251c",
+    "secondary": "#ffffff"
+   },
+   "logo": "https://media.brand.dev/93307e43-485e-42e9-9a6f-4d9f397ffb41.png",
+   "schools": 3,
+   "evidence": [
+    "own-zip:06111",
+    "own-area-code:860",
+    "town+postal:Newington"
+   ],
+   "source": "search"
+  },
+  "0902910": {
+   "district": "Newtown School District",
+   "state": "CT",
+   "domain": "newtown.k12.ct.us",
+   "url": "https://newtown.k12.ct.us/",
+   "colors": {
+    "primary": "#0f4ab8",
+    "secondary": "#040474"
+   },
+   "logo": "https://media.brand.dev/87aa2c91-9c93-49a6-acc3-3f1e4c6ab14b.png",
+   "schools": 3,
+   "evidence": [
+    "k12-state-domain",
+    "own-zip:06470",
+    "own-area-code:203",
+    "town+postal:Sandy Hook"
+   ],
+   "source": "pattern"
+  },
+  "0901470": {
+   "district": "Enfield School District",
+   "state": "CT",
+   "domain": "enfieldschools.org",
+   "url": "https://www.enfieldschools.org/",
+   "colors": {
+    "primary": "#006600",
+    "secondary": "#eebb58"
+   },
+   "logo": "https://media.brand.dev/c4c89977-8cb7-4f7b-bbac-a801a506f071.png",
+   "schools": 2,
+   "evidence": [
+    "own-zip:06082",
+    "own-area-code:860",
+    "town+postal:Enfield"
+   ],
+   "source": "pattern"
+  },
+  "0901050": {
+   "district": "Darien School District",
+   "state": "CT",
+   "domain": "darienps.org",
+   "url": "https://www.darienps.org/",
+   "colors": {
+    "primary": "#476a93",
+    "secondary": "#043454"
+   },
+   "logo": "https://media.brand.dev/9fca4dac-aee3-4d4b-9f94-c4557479a646.png",
+   "schools": 2,
+   "evidence": [
+    "own-zip:06820",
+    "own-area-code:203"
+   ],
+   "source": "pattern"
+  },
+  "0902640": {
+   "district": "Naugatuck School District",
+   "state": "CT",
+   "domain": "naugatuck.k12.ct.us",
+   "url": "https://www.naugatuck.k12.ct.us/",
+   "colors": {
+    "primary": "#741c1c",
+    "secondary": "#ffffff"
+   },
+   "logo": "https://media.brand.dev/56f45845-a14b-4cec-8e7e-6246f83f3def.png",
+   "schools": 4,
+   "evidence": [
+    "k12-state-domain",
+    "own-zip:06770",
+    "own-area-code:203",
+    "town+postal:Naugatuck"
+   ],
+   "source": "pattern"
+  },
+  "0902490": {
+   "district": "Middletown School District",
+   "state": "CT",
+   "domain": "middletownschools.org",
+   "url": "https://middletownschools.org/",
+   "colors": {
+    "primary": "#3dace3",
+    "secondary": "#353d8a"
+   },
+   "logo": "https://media.brand.dev/b04a3298-8dcd-4dd9-9aee-4f02aaf3cb0c.png",
+   "schools": 2,
+   "evidence": [
+    "own-zip:06457",
+    "own-area-code:860",
+    "town+postal:Middletown"
+   ],
+   "source": "pattern"
+  },
+  "0903660": {
+   "district": "Regional School District 05",
+   "state": "CT",
+   "domain": "amityregion5.org",
+   "url": "https://www.amityregion5.org/",
+   "colors": {
+    "primary": "#f7b814",
+    "secondary": "#9c740c"
+   },
+   "logo": "https://media.brand.dev/7f4d8bf9-e446-458d-a634-61a492aee6cc.png",
+   "schools": 3,
+   "evidence": [
+    "own-zip:06525",
+    "own-area-code:203"
+   ],
+   "source": "search"
+  },
+  "0905130": {
+   "district": "Wilton School District",
+   "state": "CT",
+   "domain": "wiltonps.org",
+   "url": "https://www.wiltonps.org/",
+   "colors": {
+    "primary": "#262854",
+    "secondary": "#8c94a4"
+   },
+   "logo": "https://media.brand.dev/6308bac3-92ee-4a4b-aa9d-9eefcbaa6506.png",
+   "schools": 2,
+   "evidence": [
+    "own-zip:06897",
+    "own-area-code:203",
+    "town+postal:Wilton"
+   ],
+   "source": "pattern"
+  },
+  "0904590": {
+   "district": "Torrington School District",
+   "state": "CT",
+   "domain": "torrington.org",
+   "url": "https://www.torrington.org/",
+   "colors": {
+    "primary": "#8b0f0f",
+    "secondary": "#631515"
+   },
+   "logo": "https://media.brand.dev/a0675d89-ff63-4536-b614-b49714f30795.png",
+   "schools": 2,
+   "evidence": [
+    "own-zip:06790",
+    "own-area-code:860",
+    "town+postal:Torrington"
+   ],
+   "source": "pattern"
+  },
+  "0901800": {
+   "district": "Guilford School District",
+   "state": "CT",
+   "domain": "guilfordps.org",
+   "url": "https://www.guilfordps.org/",
+   "colors": null,
+   "logo": null,
+   "schools": 3,
+   "evidence": [
+    "own-zip:06437",
+    "own-area-code:203",
+    "town+postal:Guilford"
+   ],
+   "source": "pattern"
+  },
+  "0902850": {
+   "district": "New Milford School District",
+   "state": "CT",
+   "domain": "newmilfordps.org",
+   "url": "https://www.newmilfordps.org/",
+   "colors": {
+    "primary": "#0d6efd",
+    "secondary": "#2c4c3c"
+   },
+   "logo": "https://media.brand.dev/ba655db7-3f2a-4c84-b433-046be759b6e7.svg",
+   "schools": 2,
+   "evidence": [
+    "own-zip:06776",
+    "own-area-code:860",
+    "town+postal:New Milford"
+   ],
+   "source": "pattern"
+  },
+  "0900120": {
+   "district": "Avon School District",
+   "state": "CT",
+   "domain": "avon.k12.ct.us",
+   "url": "https://www.avon.k12.ct.us/",
+   "colors": {
+    "primary": "#b6d8f9",
+    "secondary": "#9fa45b"
+   },
+   "logo": "https://media.brand.dev/7588559e-219c-4b3d-8a9b-382d39d305ce.png",
+   "schools": 3,
+   "evidence": [
+    "k12-state-domain",
+    "own-zip:06001",
+    "own-area-code:860",
+    "town+postal:Avon"
+   ],
+   "source": "pattern"
+  },
+  "0904110": {
+   "district": "Simsbury School District",
+   "state": "CT",
+   "domain": "simsbury.k12.ct.us",
+   "url": "https://simsbury.k12.ct.us/",
+   "colors": {
+    "primary": "#f0bc21",
+    "secondary": "#203465"
+   },
+   "logo": "https://media.brand.dev/682fd4cb-9dbe-429c-841d-8d295d78f49f.png",
+   "schools": 2,
+   "evidence": [
+    "k12-state-domain",
+    "own-zip:06070",
+    "own-area-code:860",
+    "town+postal:Simsbury"
+   ],
+   "source": "pattern"
+  },
+  "0900750": {
+   "district": "Cheshire School District",
+   "state": "CT",
+   "domain": "cheshire.k12.ct.us",
+   "url": "https://www.cheshire.k12.ct.us/",
+   "colors": {
+    "primary": "#883a3f",
+    "secondary": "#60191d"
+   },
+   "logo": "https://media.brand.dev/79895e80-eea7-4638-bd2d-64f2630fc00d.jpg",
+   "schools": 2,
+   "evidence": [
+    "k12-state-domain",
+    "own-zip:06410",
+    "own-area-code:203",
+    "town+postal:Cheshire"
+   ],
+   "source": "pattern"
+  },
+  "0900270": {
+   "district": "Bethel School District",
+   "state": "CT",
+   "domain": "bethel.k12.ct.us",
+   "url": "https://www.bethel.k12.ct.us/",
+   "colors": {
+    "primary": "#c6d9f0",
+    "secondary": "#eebb58"
+   },
+   "logo": "https://media.brand.dev/074f4682-27ad-4ca5-bfce-2c7bcf282706.png",
+   "schools": 2,
+   "evidence": [
+    "k12-state-domain",
+    "own-zip:06801",
+    "own-area-code:203",
+    "town+postal:Bethel"
+   ],
+   "source": "pattern"
+  },
+  "0901770": {
+   "district": "Groton School District",
+   "state": "CT",
+   "domain": "gms.grotonschools.org",
+   "url": "https://gms.grotonschools.org/",
+   "colors": {
+    "primary": "#000000",
+    "secondary": "#d92020"
+   },
+   "logo": "https://media.brand.dev/b94cb195-8cdb-4abc-a887-0d659c7b61d6.png",
+   "schools": 2,
+   "evidence": [
+    "own-zip:06340",
+    "own-area-code:860"
+   ],
+   "source": "search"
+  },
+  "0902550": {
+   "district": "Monroe School District",
+   "state": "CT",
+   "domain": "monroeps.org",
+   "url": "https://monroeps.org/",
+   "colors": {
+    "primary": "#fcfcfc",
+    "secondary": null
+   },
+   "logo": "https://media.brand.dev/c934a425-c1e4-4bfa-b1a3-c792309c871f.png",
+   "schools": 2,
+   "evidence": [
+    "own-zip:06468",
+    "own-area-code:203",
+    "town+postal:Monroe"
+   ],
+   "source": "pattern"
+  },
+  "0903537": {
+   "district": "Regional School District 15",
+   "state": "CT",
+   "domain": "mms.region15.org",
+   "url": "https://mms.region15.org/",
+   "colors": {
+    "primary": "#3366cc",
+    "secondary": "#c8918f"
+   },
+   "logo": "https://media.brand.dev/38102b32-cd3f-49b5-a98f-14bda9f2f92c.png",
+   "schools": 3,
+   "evidence": [
+    "own-zip:06762",
+    "own-area-code:203",
+    "town+postal:Middlebury"
+   ],
+   "source": "search"
+  },
+  "0903030": {
+   "district": "North Haven School District",
+   "state": "CT",
+   "domain": "northhavenschools.org",
+   "url": "https://www.northhavenschools.org/",
+   "colors": {
+    "primary": "#783739",
+    "secondary": "#bd9e9f"
+   },
+   "logo": null,
+   "schools": 2,
+   "evidence": [
+    "own-zip:06473",
+    "own-area-code:203",
+    "town+postal:North Haven"
+   ],
+   "source": "pattern"
+  },
+  "0905070": {
+   "district": "Wethersfield School District",
+   "state": "CT",
+   "domain": "wps.wethersfield.me",
+   "url": "https://wps.wethersfield.me/",
+   "colors": {
+    "primary": "#253d61",
+    "secondary": "#99a5b0"
+   },
+   "logo": "https://media.brand.dev/15f2fdff-ca2e-4680-acf8-d4405c7f7ed0.jpg",
+   "schools": 2,
+   "evidence": [
+    "own-zip:06109",
+    "own-area-code:860",
+    "town+postal:Wethersfield"
+   ],
+   "source": "search"
+  },
+  "0901320": {
+   "district": "East Lyme School District",
+   "state": "CT",
+   "domain": "eastlymeschools.community.highbond.com",
+   "url": "https://eastlymeschools.community.highbond.com/portal/",
+   "colors": {
+    "primary": "#007bff",
+    "secondary": "#d3242c"
+   },
+   "logo": "https://media.brand.dev/1cb74481-e0da-495f-b089-701fed1d2ae5.png",
+   "schools": 2,
+   "evidence": [
+    "own-zip:06333",
+    "town+postal:East Lyme"
+   ],
+   "source": "search"
+  },
+  "0902820": {
+   "district": "New London School District",
+   "state": "CT",
+   "domain": "newlondon.org",
+   "url": "https://www.newlondon.org/",
+   "colors": {
+    "primary": "#fcbc14",
+    "secondary": "#04644c"
+   },
+   "logo": "https://media.brand.dev/4f8ee993-19bb-499a-875e-c94482e874a5.svg",
+   "schools": 5,
+   "evidence": [
+    "own-zip:06320",
+    "own-area-code:860"
+   ],
+   "source": "pattern"
+  },
+  "0900420": {
+   "district": "Branford School District",
+   "state": "CT",
+   "domain": "branfordschools.org",
+   "url": "https://branfordschools.org/",
+   "colors": {
+    "primary": "#eb1c24",
+    "secondary": null
+   },
+   "logo": "https://media.brand.dev/2b05a279-3b8c-4dde-adf7-d20e845e2635.png",
+   "schools": 2,
+   "evidence": [
+    "own-zip:06405",
+    "own-area-code:203",
+    "town+postal:Branford"
+   ],
+   "source": "pattern"
+  },
+  "0900540": {
+   "district": "Brookfield School District",
+   "state": "CT",
+   "domain": "brookfield.k12.ct.us",
+   "url": "https://www.brookfield.k12.ct.us/",
+   "colors": {
+    "primary": "#4072b9",
+    "secondary": "#e4b030"
+   },
+   "logo": "https://media.brand.dev/4fde6373-4d7c-4025-a2a1-711c83d0c8fd.png",
+   "schools": 2,
+   "evidence": [
+    "k12-state-domain",
+    "own-zip:06804",
+    "own-area-code:203",
+    "town+postal:Brookfield"
+   ],
+   "source": "pattern"
+  },
+  "0902070": {
+   "district": "Killingly School District",
+   "state": "CT",
+   "domain": "killinglyschools.org",
+   "url": "https://www.killinglyschools.org/",
+   "colors": {
+    "primary": "#3b5998",
+    "secondary": "#7d070f"
+   },
+   "logo": "https://media.brand.dev/18095ded-ac34-4f38-a5e7-b02cb9b31556.png",
+   "schools": 2,
+   "evidence": [
+    "own-area-code:860",
+    "name:killingly"
+   ],
+   "source": "pattern"
+  },
+  "0900210": {
+   "district": "Berlin School District",
+   "state": "CT",
+   "domain": "berlinschools.org",
+   "url": "https://berlinschools.org/",
+   "colors": {
+    "primary": "#38567d",
+    "secondary": "#e7c1c5"
+   },
+   "logo": "https://media.brand.dev/551c3aee-1b5d-4250-b883-1a28f52ac128.png",
+   "schools": 2,
+   "evidence": [
+    "own-zip:06037",
+    "own-area-code:860",
+    "town+postal:Berlin"
+   ],
+   "source": "pattern"
+  },
+  "0901290": {
+   "district": "East Haven School District",
+   "state": "CT",
+   "domain": "easthavenschools.org",
+   "url": "https://easthavenschools.org/",
+   "colors": {
+    "primary": "#ffdd00",
+    "secondary": "#fbb82b"
+   },
+   "logo": "https://media.brand.dev/fd53ad73-6d99-4ab3-9526-657dfb330812.png",
+   "schools": 2,
+   "evidence": [
+    "own-zip:06513",
+    "own-area-code:203",
+    "town+postal:East Haven"
+   ],
+   "source": "pattern"
+  },
+  "0902280": {
+   "district": "Madison School District",
+   "state": "CT",
+   "domain": "madison.k12.ct.us",
+   "url": "https://www.madison.k12.ct.us/",
+   "colors": {
+    "primary": "#ffc629",
+    "secondary": "#b9ac58"
+   },
+   "logo": "https://media.brand.dev/6f93d4f2-d4e5-40b2-9e23-631fb5770be9.png",
+   "schools": 2,
+   "evidence": [
+    "k12-state-domain",
+    "own-zip:06443",
+    "own-area-code:203",
+    "town+postal:Madison"
+   ],
+   "source": "pattern"
+  },
+  "0904890": {
+   "district": "Watertown School District",
+   "state": "CT",
+   "domain": "watertownps.org",
+   "url": "https://watertownps.org/",
+   "colors": {
+    "primary": "#8c8c8c",
+    "secondary": "#221f1f"
+   },
+   "logo": "https://media.brand.dev/58f65f4f-e4b0-4a84-8f51-3694e820f02e.png",
+   "schools": 2,
+   "evidence": [
+    "own-zip:06795",
+    "own-area-code:860",
+    "town+postal:Watertown"
+   ],
+   "source": "pattern"
+  },
+  "0903520": {
+   "district": "Regional School District 10",
+   "state": "CT",
+   "domain": "region10ct.org",
+   "url": "https://www.region10ct.org/",
+   "colors": {
+    "primary": "#000000",
+    "secondary": "#afafaf"
+   },
+   "logo": "https://media.brand.dev/92d9c02f-a8bf-494a-94c2-dd1feff98c3d.png",
+   "schools": 2,
+   "evidence": [
+    "own-zip:06013",
+    "own-area-code:860",
+    "town+postal:Burlington"
+   ],
+   "source": "search"
+  },
+  "0903300": {
+   "district": "Plainville School District",
+   "state": "CT",
+   "domain": "linden.plainvilleschools.org",
+   "url": "https://linden.plainvilleschools.org/",
+   "colors": {
+    "primary": "#047c9e",
+    "secondary": "#2e4ea2"
+   },
+   "logo": "https://media.brand.dev/76fd7b8f-8fc3-4a4c-bb83-1c268ba3090f.png",
+   "schools": 2,
+   "evidence": [
+    "own-zip:06062",
+    "own-area-code:860",
+    "town+postal:Plainville"
+   ],
+   "source": "search"
+  },
+  "0900060": {
+   "district": "Ansonia School District",
+   "state": "CT",
+   "domain": "ansonia.org",
+   "url": "https://www.ansonia.org/",
+   "colors": {
+    "primary": "#000000",
+    "secondary": "#1c345d"
+   },
+   "logo": "https://media.brand.dev/b1f695d0-02f5-48fc-87ea-e5274e9578da.png",
+   "schools": 2,
+   "evidence": [
+    "own-zip:06401",
+    "own-area-code:203"
+   ],
+   "source": "pattern"
+  },
+  "0905010": {
+   "district": "Weston School District",
+   "state": "CT",
+   "domain": "westonps.org",
+   "url": "https://www.westonps.org/",
+   "colors": {
+    "primary": "#edb84c",
+    "secondary": "#a4a4a9"
+   },
+   "logo": "https://media.brand.dev/c5247db4-0099-4419-a97a-dbfc55905270.png",
+   "schools": 2,
+   "evidence": [
+    "own-zip:06883",
+    "own-area-code:203",
+    "town+postal:Weston"
+   ],
+   "source": "pattern"
+  },
+  "0901740": {
+   "district": "Griswold School District",
+   "state": "CT",
+   "domain": "griswoldpublicschools.org",
+   "url": "https://www.griswoldpublicschools.org/",
+   "colors": {
+    "primary": "#8d9a8f",
+    "secondary": "#1f2921"
+   },
+   "logo": "https://media.brand.dev/ab54eca7-05ed-4aca-8838-963b9664f96d.png",
+   "schools": 3,
+   "evidence": [
+    "own-zip:06351",
+    "own-area-code:860",
+    "town+postal:Griswold"
+   ],
+   "source": "pattern"
+  },
+  "0905280": {
+   "district": "Wolcott School District",
+   "state": "CT",
+   "domain": "wolcottps.org",
+   "url": "https://www.wolcottps.org/",
+   "colors": {
+    "primary": "#cf2814",
+    "secondary": "#4b4b4b"
+   },
+   "logo": "https://media.brand.dev/66b16ad7-e7e6-4d61-bfef-a089b7a93f1b.png",
+   "schools": 2,
+   "evidence": [
+    "own-zip:06716",
+    "own-area-code:203",
+    "town+postal:Wolcott"
+   ],
+   "source": "pattern"
+  },
+  "0904560": {
+   "district": "Tolland School District",
+   "state": "CT",
+   "domain": "tolland.k12.ct.us",
+   "url": "https://www.tolland.k12.ct.us/",
+   "colors": {
+    "primary": "#ecf4f4",
+    "secondary": null
+   },
+   "logo": "https://media.brand.dev/db8a0c88-923e-417d-bcff-344401e353af.png",
+   "schools": 2,
+   "evidence": [
+    "k12-state-domain",
+    "own-zip:06084",
+    "own-area-code:860",
+    "town+postal:Tolland"
+   ],
+   "source": "pattern"
+  },
+  "0903990": {
+   "district": "Seymour School District",
+   "state": "CT",
+   "domain": "seymourschools.org",
+   "url": "https://www.seymourschools.org/",
+   "colors": {
+    "primary": "#000000",
+    "secondary": "#2d76a5"
+   },
+   "logo": "https://media.brand.dev/c0b3b4cb-ff78-4364-a5e8-203b2d3d48dd.png",
+   "schools": 2,
+   "evidence": [
+    "own-zip:06483",
+    "own-area-code:203"
+   ],
+   "source": "pattern"
+  },
+  "0901440": {
+   "district": "Ellington School District",
+   "state": "CT",
+   "domain": "ellingtonpublicschools.org",
+   "url": "https://ellingtonpublicschools.org/",
+   "colors": {
+    "primary": "#532482",
+    "secondary": "#abada6"
+   },
+   "logo": "https://media.brand.dev/d16b8e05-adbb-4232-be15-1bcad04d0d88.png",
+   "schools": 2,
+   "evidence": [
+    "own-zip:06029",
+    "own-area-code:860",
+    "town+postal:Ellington"
+   ],
+   "source": "pattern"
+  },
+  "0904470": {
+   "district": "Suffield School District",
+   "state": "CT",
+   "domain": "suffield.org",
+   "url": "https://www.suffield.org/",
+   "colors": {
+    "primary": "#0b4c90",
+    "secondary": "#acc9e5"
+   },
+   "logo": "https://media.brand.dev/9ae3701f-4def-4c1a-9cc1-acb223622498.png",
+   "schools": 2,
+   "evidence": [
+    "own-zip:06078",
+    "own-area-code:860",
+    "town+postal:Suffield"
+   ],
+   "source": "pattern"
+  },
+  "0903750": {
+   "district": "Regional School District 08",
+   "state": "CT",
+   "domain": "reg8.ss19.sharpschool.com",
+   "url": "https://reg8.ss19.sharpschool.com/",
+   "colors": {
+    "primary": "#000080",
+    "secondary": "#1717d7"
+   },
+   "logo": "https://media.brand.dev/a36cc22e-db0a-45d2-b31a-e3abe4c3517a.png",
+   "schools": 2,
+   "evidence": [
+    "own-zip:06248",
+    "own-area-code:860",
+    "town+postal:Hebron"
+   ],
+   "source": "search"
+  },
+  "0900840": {
+   "district": "Colchester School District",
+   "state": "CT",
+   "domain": "colchesterct.org",
+   "url": "https://colchesterct.org/",
+   "colors": {
+    "primary": "#333f77",
+    "secondary": "#5d5991"
+   },
+   "logo": "https://media.brand.dev/cab130ba-1af3-47ae-a6c8-f3958a047a9f.jpg",
+   "schools": 2,
+   "evidence": [
+    "own-zip:06415",
+    "own-area-code:860",
+    "town+postal:Colchester"
+   ],
+   "source": "search"
+  },
+  "0905373": {
+   "district": "The Woodstock Academy District",
+   "state": "CT",
+   "domain": "woodstockacademy.org",
+   "url": "https://www.woodstockacademy.org/",
+   "colors": {
+    "primary": "#002664",
+    "secondary": "#2e3861"
+   },
+   "logo": "https://media.brand.dev/97db917a-8c45-4bd3-83dc-a29d78087fa1.jpg",
+   "schools": 1,
+   "evidence": [
+    "own-zip:06281",
+    "own-area-code:860",
+    "town+postal:Woodstock"
+   ],
+   "source": "search"
+  },
+  "0902580": {
+   "district": "Montville School District",
+   "state": "CT",
+   "domain": "montvilleschools.org",
+   "url": "https://www.montvilleschools.org/",
+   "colors": {
+    "primary": "#e77500",
+    "secondary": "#d27348"
+   },
+   "logo": "https://media.brand.dev/27365cb9-3f6c-4c2a-92fe-7fabd6cc08dc.png",
+   "schools": 2,
+   "evidence": [
+    "own-zip:06370",
+    "own-area-code:860",
+    "town+postal:Oakdale",
+    "name:montville"
+   ],
+   "source": "pattern"
+  },
+  "0900690": {
+   "district": "Canton School District",
+   "state": "CT",
+   "domain": "cantonschools.org",
+   "url": "https://cantonschools.org/",
+   "colors": {
+    "primary": "#661a33",
+    "secondary": "#5c5c5c"
+   },
+   "logo": "https://media.brand.dev/16929ff4-6d15-48a4-a037-140dd15e85eb.png",
+   "schools": 3,
+   "evidence": [
+    "own-zip:06019",
+    "own-area-code:860",
+    "town+postal:Canton"
+   ],
+   "source": "pattern"
+  },
+  "0900990": {
+   "district": "Cromwell School District",
+   "state": "CT",
+   "domain": "cromwell.k12.ct.us",
+   "url": "https://www.cromwell.k12.ct.us/",
+   "colors": {
+    "primary": "#943d3c",
+    "secondary": "#0e0e0e"
+   },
+   "logo": "https://media.brand.dev/8f815a91-b287-4955-b45b-8d9b91cb5687.png",
+   "schools": 2,
+   "evidence": [
+    "k12-state-domain",
+    "own-zip:06416",
+    "own-area-code:860",
+    "town+postal:Cromwell"
+   ],
+   "source": "pattern"
+  },
+  "0903536": {
+   "district": "Regional School District 14",
+   "state": "CT",
+   "domain": "ctreg14.org",
+   "url": "https://www.ctreg14.org/",
+   "colors": {
+    "primary": "#000000",
+    "secondary": "#a33755"
+   },
+   "logo": "https://media.brand.dev/ecb07f41-e89e-434e-af86-1fe8ecd8f527.png",
+   "schools": 2,
+   "evidence": [
+    "own-zip:06798",
+    "own-area-code:203",
+    "town+postal:Woodbury"
+   ],
+   "source": "search"
+  },
+  "0903270": {
+   "district": "Plainfield School District",
+   "state": "CT",
+   "domain": "plainfieldschools.org",
+   "url": "https://www.plainfieldschools.org/",
+   "colors": {
+    "primary": "#ffffff",
+    "secondary": "#a72836"
+   },
+   "logo": "https://media.brand.dev/f3dd519e-cdfa-4403-8ceb-4a6a88b20b95.png",
+   "schools": 2,
+   "evidence": [
+    "own-zip:06374",
+    "own-area-code:860",
+    "town+postal:Plainfield"
+   ],
+   "source": "pattern"
+  },
+  "0904380": {
+   "district": "Stonington School District",
+   "state": "CT",
+   "domain": "stoningtonschools.org",
+   "url": "https://stoningtonschools.org/",
+   "colors": {
+    "primary": "#456191",
+    "secondary": "#6d9d45"
+   },
+   "logo": "https://media.brand.dev/a0b17987-b71e-459b-b631-f1be1a550a83.png",
+   "schools": 2,
+   "evidence": [
+    "own-area-code:860",
+    "town+postal:Pawcatuck",
+    "name:stonington"
+   ],
+   "source": "pattern"
+  },
+  "0900810": {
+   "district": "Clinton School District",
+   "state": "CT",
+   "domain": "clintonpublic.net",
+   "url": "https://clintonpublic.net/",
+   "colors": {
+    "primary": "#1b4667",
+    "secondary": "#84a4b4"
+   },
+   "logo": "https://media.brand.dev/f2e57b95-97f9-4bc7-ac0f-4602e7531e36.png",
+   "schools": 2,
+   "evidence": [
+    "own-zip:06413",
+    "own-area-code:860",
+    "town+postal:Clinton"
+   ],
+   "source": "search"
+  },
+  "0903539": {
+   "district": "Regional School District 17",
+   "state": "CT",
+   "domain": "rsd.smartsiteshost.com",
+   "url": "https://rsd.smartsiteshost.com/",
+   "colors": {
+    "primary": "#fed141",
+    "secondary": "#222d71"
+   },
+   "logo": "https://media.brand.dev/5fe9eb63-acbb-4a7b-b1a3-7334dccd563b.jpg",
+   "schools": 2,
+   "evidence": [
+    "own-zip:06441",
+    "own-area-code:860",
+    "town+postal:Higganum"
+   ],
+   "source": "search"
+  },
+  "0902970": {
+   "district": "North Branford School District",
+   "state": "CT",
+   "domain": "northbranfordschools.org",
+   "url": "https://northbranfordschools.org/en-US",
+   "colors": {
+    "primary": "#6735a5",
+    "secondary": "#551546"
+   },
+   "logo": "https://media.brand.dev/0c8836c8-5af3-4b57-ac20-f43781cdd095.png",
+   "schools": 2,
+   "evidence": [
+    "own-area-code:203",
+    "town+postal:North Branford"
+   ],
+   "source": "pattern"
+  },
+  "0903390": {
+   "district": "Portland School District",
+   "state": "CT",
+   "domain": "portlandctschools.org",
+   "url": "https://portlandctschools.org/",
+   "colors": {
+    "primary": "#a15344",
+    "secondary": "#c3e1ef"
+   },
+   "logo": "https://media.brand.dev/75c2f690-cbc2-4029-937e-c66f0606d149.png",
+   "schools": 3,
+   "evidence": [
+    "own-zip:06480",
+    "own-area-code:860",
+    "town+postal:Portland"
+   ],
+   "source": "search"
+  },
+  "0903720": {
+   "district": "Regional School District 07",
+   "state": "CT",
+   "domain": "nwr7.com",
+   "url": "https://www.nwr7.com/",
+   "colors": {
+    "primary": "#fb2d2d",
+    "secondary": "#fb9797"
+   },
+   "logo": "https://media.brand.dev/d5fd9969-7f12-44bb-9112-167f85b227c3.png",
+   "schools": 2,
+   "evidence": [
+    "own-zip:06098",
+    "own-area-code:860"
+   ],
+   "source": "search"
+  },
+  "0905250": {
+   "district": "Windsor Locks School District",
+   "state": "CT",
+   "domain": "wlps.org",
+   "url": "https://www.wlps.org/",
+   "colors": {
+    "primary": "#e8b035",
+    "secondary": "#7b112a"
+   },
+   "logo": "https://media.brand.dev/9c70529d-76a9-41fa-a42b-e40437c27b5d.jpg",
+   "schools": 2,
+   "evidence": [
+    "own-zip:06096",
+    "own-area-code:860",
+    "town+postal:Windsor Locks"
+   ],
+   "source": "pattern"
+  },
+  "0903535": {
+   "district": "Regional School District 13",
+   "state": "CT",
+   "domain": "rsd13ct.org",
+   "url": "https://www.rsd13ct.org/",
+   "colors": {
+    "primary": "#212e5b",
+    "secondary": "#8494b4"
+   },
+   "logo": "https://media.brand.dev/b44587c3-2605-49d9-9bab-b9f6b47bb050.png",
+   "schools": 2,
+   "evidence": [
+    "own-zip:06422",
+    "own-area-code:860",
+    "town+postal:Durham"
+   ],
+   "source": "search"
+  },
+  "0901110": {
+   "district": "Derby School District",
+   "state": "CT",
+   "domain": "derbypride.org",
+   "url": "https://www.derbypride.org/",
+   "colors": {
+    "primary": "#d52a0f",
+    "secondary": "#9d263e"
+   },
+   "logo": "https://media.brand.dev/368b11b7-3b5b-49b4-9d07-f0fd60d613d5.png",
+   "schools": 2,
+   "evidence": [
+    "own-zip:06418",
+    "own-area-code:203",
+    "town+postal:Derby"
+   ],
+   "source": "pattern"
+  },
+  "0904290": {
+   "district": "Stafford School District",
+   "state": "CT",
+   "domain": "stafford.k12.ct.us",
+   "url": "https://stafford.k12.ct.us/",
+   "colors": {
+    "primary": "#003466",
+    "secondary": "#244981"
+   },
+   "logo": "https://media.brand.dev/c6bcda48-6eb4-4ab1-a9bc-6ac456120c0e.png",
+   "schools": 2,
+   "evidence": [
+    "k12-state-domain",
+    "own-zip:06076",
+    "own-area-code:860",
+    "town+postal:Stafford Springs"
+   ],
+   "source": "pattern"
+  },
+  "0903330": {
+   "district": "Plymouth School District",
+   "state": "CT",
+   "domain": "plymouth.k12.ct.us",
+   "url": "https://www.plymouth.k12.ct.us/",
+   "colors": {
+    "primary": "#2773a6",
+    "secondary": "#4c331a"
+   },
+   "logo": "https://media.brand.dev/c182abaa-538c-4a80-819a-2365283c22e6.jpg",
+   "schools": 2,
+   "evidence": [
+    "k12-state-domain",
+    "own-zip:06786",
+    "own-area-code:860",
+    "town+postal:Terryville",
+    "name:plymouth"
+   ],
+   "source": "pattern"
+  },
+  "0901200": {
+   "district": "East Haddam School District",
+   "state": "CT",
+   "domain": "easthaddamschools.org",
+   "url": "https://www.easthaddamschools.org/",
+   "colors": {
+    "primary": "#0c2e95",
+    "secondary": "#31bde4"
+   },
+   "logo": "https://media.brand.dev/849808f5-87e4-4729-acb1-3cf80a7be5d0.png",
+   "schools": 2,
+   "evidence": [
+    "own-zip:06469",
+    "own-area-code:860",
+    "name:east+haddam"
+   ],
+   "source": "pattern"
+  },
+  "0903480": {
+   "district": "Putnam School District",
+   "state": "CT",
+   "domain": "putnamschoolsct.org",
+   "url": "https://www.putnamschoolsct.org/",
+   "colors": {
+    "primary": "#b22d32",
+    "secondary": "#533a09"
+   },
+   "logo": "https://media.brand.dev/b0e71750-ce69-4303-b228-68f96b6351be.png",
+   "schools": 2,
+   "evidence": [
+    "own-zip:06260",
+    "own-area-code:860",
+    "town+postal:Putnam"
+   ],
+   "source": "pattern"
+  },
+  "0901350": {
+   "district": "East Windsor School District",
+   "state": "CT",
+   "domain": "eastwindsorschools.org",
+   "url": "https://www.eastwindsorschools.org/",
+   "colors": {
+    "primary": "#003366",
+    "secondary": null
+   },
+   "logo": null,
+   "schools": 2,
+   "evidence": [
+    "own-zip:06088",
+    "own-area-code:860",
+    "town+postal:East Windsor"
+   ],
+   "source": "pattern"
+  },
+  "0904500": {
+   "district": "Thomaston School District",
+   "state": "CT",
+   "domain": "thomastonschools.org",
+   "url": "https://thomastonschools.org/",
+   "colors": {
+    "primary": "#686769",
+    "secondary": "#2f2e30"
+   },
+   "logo": "https://media.brand.dev/20962bd8-86a0-4715-9141-1f632bc4fa4d.png",
+   "schools": 2,
+   "evidence": [
+    "own-zip:06787",
+    "own-area-code:860",
+    "town+postal:Thomaston"
+   ],
+   "source": "pattern"
+  },
+  "0903530": {
+   "district": "Regional School District 12",
+   "state": "CT",
+   "domain": "region-12.org",
+   "url": "https://www.region-12.org/",
+   "colors": {
+    "primary": "#235a85",
+    "secondary": "#94accc"
+   },
+   "logo": "https://media.brand.dev/6713bac8-6469-4d74-92f3-fbc5cd4d4b06.png",
+   "schools": 1,
+   "evidence": [
+    "own-zip:06793",
+    "own-area-code:860",
+    "town+postal:Washington"
+   ],
+   "source": "search"
+  },
+  "0905372": {
+   "district": "The Gilbert School District",
+   "state": "CT",
+   "domain": "gilbertschool.org",
+   "url": "https://www.gilbertschool.org/",
+   "colors": {
+    "primary": "#8c710f",
+    "secondary": "#fcfcfc"
+   },
+   "logo": "https://media.brand.dev/3c6dad6d-8499-4dac-8f4a-d7eb388fb7a4.png",
+   "schools": 1,
+   "evidence": [
+    "own-zip:06098",
+    "own-area-code:860",
+    "town+postal:Winsted",
+    "name:gilbert"
+   ],
+   "source": "search"
+  },
+  "0904530": {
+   "district": "Thompson School District",
+   "state": "CT",
+   "domain": "thompsonk12.org",
+   "url": "https://www.thompsonk12.org/",
+   "colors": {
+    "primary": "#000000",
+    "secondary": "#782528"
+   },
+   "logo": "https://media.brand.dev/b0d5ceec-2905-4aed-a589-3847de8007de.svg",
+   "schools": 2,
+   "evidence": [
+    "own-zip:06255",
+    "own-area-code:860",
+    "town+postal:North Grosvenordale",
+    "name:thompson"
+   ],
+   "source": "search"
+  },
+  "0900570": {
+   "district": "Brooklyn School District",
+   "state": "CT",
+   "domain": "brooklynschools.org",
+   "url": "https://www.brooklynschools.org/",
+   "colors": {
+    "primary": "#692b25",
+    "secondary": "#d4944c"
+   },
+   "logo": "https://media.brand.dev/c2f649a8-cf20-4969-98c0-bb42d76b30b3.svg",
+   "schools": 1,
+   "evidence": [
+    "own-zip:06234",
+    "own-area-code:860",
+    "town+postal:Brooklyn"
+   ],
+   "source": "pattern"
+  },
+  "0903060": {
+   "district": "North Stonington School District",
+   "state": "CT",
+   "domain": "northstonington.k12.ct.us",
+   "url": "https://www.northstonington.k12.ct.us/",
+   "colors": {
+    "primary": "#390f10",
+    "secondary": "#9f9fa1"
+   },
+   "logo": "https://media.brand.dev/cb5f7a57-eade-4abc-9fed-7ff822eea340.png",
+   "schools": 1,
+   "evidence": [
+    "k12-state-domain",
+    "own-zip:06359",
+    "own-area-code:860",
+    "town+postal:North Stonington"
+   ],
+   "source": "pattern"
+  },
+  "0900011": {
+   "district": "Interdistrict School for Arts and Comm District",
+   "state": "CT",
+   "domain": "isaacschool.org",
+   "url": "https://www.isaacschool.org/",
+   "colors": {
+    "primary": "#cb333b",
+    "secondary": "#0f78c1"
+   },
+   "logo": "https://media.brand.dev/b8516226-e642-49ae-925b-cc3d7991f5d1.svg",
+   "schools": 1,
+   "evidence": [
+    "own-zip:06320",
+    "own-area-code:860",
+    "name:interdistrict+arts"
+   ],
+   "source": "search"
+  },
+  "0900660": {
+   "district": "Canterbury School District",
+   "state": "CT",
+   "domain": "canterburypublicschools.org",
+   "url": "https://www.canterburypublicschools.org/",
+   "colors": {
+    "primary": "#990000",
+    "secondary": "#c4c4c4"
+   },
+   "logo": "https://media.brand.dev/0af5a63b-2229-4f03-9bcc-1865a70c55db.webp",
+   "schools": 1,
+   "evidence": [
+    "own-zip:06331",
+    "own-area-code:860",
+    "town+postal:Canterbury"
+   ],
+   "source": "pattern"
+  },
+  "0900360": {
+   "district": "Bolton School District",
+   "state": "CT",
+   "domain": "bolton.ss5.sharpschool.com",
+   "url": "https://bolton.ss5.sharpschool.com/",
+   "colors": {
+    "primary": "#1e2b52",
+    "secondary": "#eebb58"
+   },
+   "logo": "https://media.brand.dev/b4e78421-5623-404f-83ab-8ce45479d8a7.png",
+   "schools": 1,
+   "evidence": [
+    "own-zip:06043",
+    "own-area-code:860",
+    "town+postal:Bolton"
+   ],
+   "source": "search"
+  },
+  "0905100": {
+   "district": "Willington School District",
+   "state": "CT",
+   "domain": "willingtonpublicschools.org",
+   "url": "https://www.willingtonpublicschools.org/",
+   "colors": {
+    "primary": "#0d114a",
+    "secondary": "#eebb58"
+   },
+   "logo": "https://media.brand.dev/d0356c41-7765-4b63-81ac-a7773d725d68.png",
+   "schools": 1,
+   "evidence": [
+    "own-zip:06279",
+    "own-area-code:860"
+   ],
+   "source": "pattern"
+  },
+  "0903420": {
+   "district": "Preston School District",
+   "state": "CT",
+   "domain": "prestonschools.org",
+   "url": "https://www.prestonschools.org/",
+   "colors": {
+    "primary": "#58799c",
+    "secondary": "#b89844"
+   },
+   "logo": "https://media.brand.dev/a26af823-fccf-401c-add1-d434922346cc.png",
+   "schools": 1,
+   "evidence": [
+    "own-zip:06365",
+    "own-area-code:860"
+   ],
+   "source": "pattern"
+  },
+  "0900018": {
+   "district": "Explorations District",
+   "state": "CT",
+   "domain": "explorationscs.com",
+   "url": "https://www.explorationscs.com/en-US",
+   "colors": {
+    "primary": "#07145d",
+    "secondary": "#263692"
+   },
+   "logo": "https://media.brand.dev/9d4697e8-f66b-4c6e-ab4f-073577d041e5.png",
+   "schools": 1,
+   "evidence": [
+    "own-zip:06098",
+    "own-area-code:860",
+    "town+postal:Winsted",
+    "name:explorations"
+   ],
+   "source": "search"
+  }
+ }
+}

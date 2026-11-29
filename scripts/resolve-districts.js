@@ -25,6 +25,7 @@
 
 const fs = require('fs');
 const path = require('path');
+const { STATES, fetchDistricts } = require('./ccd');
 const {
   verifyPage, candidateDomains, isBlocked, hostOf, textOf, isChallenge,
   SIGNAL_PATHS, SCHOOL_WORD, titleOf, STATE_NAMES,
@@ -212,6 +213,10 @@ async function resolveOne(d) {
   const ctx = {
     state: d.state, towns: d.towns, zips: d.zips,
     areaCodes: d.areaCodes, districtName: d.name,
+    // Every other town in the state, for the aggregator check.
+    otherTowns: STATE_TOWNS.filter((t) => !d.towns.includes(t)),
+    // Every other district, so a page titled with somebody else's name is caught.
+    otherDistricts: STATE_DISTRICTS.filter((x) => x.leaid !== d.leaid),
   };
   const tried = [];
   let best = null;
@@ -325,8 +330,25 @@ async function resolveOne(d) {
   };
 }
 
+let STATE_TOWNS = [];
+let STATE_DISTRICTS = [];
+
 async function main() {
   let districts = districtsOf(ST);
+  // The full LEA list, not just the Tier 0 districts: an elementary-only
+  // district's website still has to be recognisable as somebody else's.
+  const fips = (STATES.find(([s]) => s === ST) || [])[1];
+  try {
+    STATE_DISTRICTS = await fetchDistricts(ST, fips);
+    console.error(`  ${STATE_DISTRICTS.length} LEAs in ${ST} (Tier 0 has ${districtsOf(ST).length} with a middle/high school)`);
+  } catch (err) {
+    console.error('  LEA directory unavailable, falling back to Tier 0 districts:', err.message);
+    STATE_DISTRICTS = districtsOf(ST).map((x) => ({ leaid: x.leaid, name: x.name, towns: x.towns }));
+  }
+  STATE_TOWNS = [...new Set(
+    JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'national', `${ST}.json`), 'utf8'))
+      .schools.map((s) => s.city).filter(Boolean),
+  )];
   if (LIMIT) districts = districts.slice(0, LIMIT);
   console.error(`${ST}: ${districts.length} districts, budget ${MAX_CREDITS} credits, brand=${DO_BRAND}`);
 
@@ -336,6 +358,39 @@ async function main() {
     out.push(r);
     console.error(`  ${r.confidence.padEnd(10)} ${(r.domain || '-').padEnd(34)} ${r.district} [${r.source || '-'}] credits=${spend.credits}`);
   }
+
+  // --- one domain, many districts ------------------------------------------
+  // A domain claimed by more than one district in the same state is almost
+  // never a district's own site. In Connecticut, connecticutschools.us was
+  // confidently handed to six different districts (New Haven, Stratford,
+  // Vernon, Ledyard, New Fairfield, East Hampton) because it is a state-level
+  // portal that carries every district's address, so every in-state signal
+  // fires on it. windsorct.org was handed to two.
+  //
+  // It is demoted, not rejected: a regional district legitimately shares a site
+  // with a member town's leaid now and then, and that is a judgement call for a
+  // human rather than something to throw away silently.
+  const claims = new Map();
+  for (const r of out) {
+    if (!r.domain) continue;
+    if (!claims.has(r.domain)) claims.set(r.domain, []);
+    claims.get(r.domain).push(r);
+  }
+  let demoted = 0;
+  for (const [domain, rows] of claims) {
+    if (rows.length < 2) continue;
+    for (const r of rows) {
+      if (r.confidence === 'high') demoted++;
+      if (r.confidence === 'high' || r.confidence === 'low') {
+        r.confidence = 'low';
+        r.reason = `${domain} was matched to ${rows.length} different districts `
+          + `(${rows.map((x) => x.district).slice(0, 4).join('; ')}${rows.length > 4 ? '; …' : ''}) `
+          + '— probably a state portal or town site, not this district\'s';
+        r.sharedWith = rows.filter((x) => x !== r).map((x) => x.district);
+      }
+    }
+  }
+  if (demoted) console.error(`  demoted ${demoted} district(s) whose domain was claimed by several`);
 
   const dir = path.join(ROOT, 'data', 'districts');
   fs.mkdirSync(dir, { recursive: true });
