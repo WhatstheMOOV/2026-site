@@ -34,7 +34,7 @@ const satoriFn = typeof satori === 'function' ? satori : satori.default;
 /* ---------- geometry, as fractions of the card ---------- */
 const G = {
   photo:   { x: 0.039, y: 0.153, h: 0.528, aspect: 0.837, border: 0.016 },
-  title:   { centerY: 0.187, font: 0.0873, lineHeight: 1.25, maxW: 0.77 },
+  title:   { centerY: 0.187, font: 0.0873, lineHeight: 1.25, maxW: 0.97, gutter: 0.033 },
   band:    { y: 0.357, h: 0.227 },
   classOf: { center: 0.165, font: 0.0637 },
   year:    { center: 0.761, font: 0.0929 },
@@ -333,10 +333,13 @@ function card({ name, accent, logo, background, studentId, now }) {
     alignItems: 'center', justifyContent: 'center', overflow: 'hidden',
   }, art.student ? [img(art.student, { width: '100%', height: '100%', objectFit: 'contain' })] : []));
 
-  // School name, outlined so it holds up over any photo, centred on the seal.
-  const titleW = (circleCX - bandX) * 2;
+  // School name, outlined so it holds up over any photo. Centred in the gap
+  // between the photo's outer edge and the card edge -- not on the seal, which
+  // sits off-centre in the band and pulled the name left with it.
+  const titleGutter = px(G.title.gutter, CW);
+  const titleW = CW - bandX - titleGutter * 2;
   inner.push(box({
-    position: 'absolute', left: bandX, top: 0, width: titleW,
+    position: 'absolute', left: bandX + titleGutter, top: 0, width: titleW,
     height: px(G.title.centerY, CH) * 2,
     alignItems: 'center', justifyContent: 'center',
   }, [
