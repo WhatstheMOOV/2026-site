@@ -495,18 +495,18 @@ def draw_year_strip(card, top, left, right, height, strip_color,
 
     # Logo badge slightly overlaps the strip top/bottom.
     #
-    # A circle assumes a roughly square mark. Plenty of districts have a wide
-    # wordmark instead -- Orange County's OCPS logo is 321x70, 4.6:1 -- and
-    # fitting that inside a circle leaves it occupying a fifth of the height,
-    # marooned in white space. For those, the badge becomes a pill wide enough
-    # to carry the wordmark at a sensible size.
+    # A circle is the preferred shape and the logo chooser picks a near-square
+    # mark where the brand offers one. The pill is the fallback for brands that
+    # only publish a wide wordmark -- Orange County's OCPS logo is 321x70,
+    # 4.6:1, and inside a circle it occupies a fifth of the height. The
+    # threshold is deliberately high so the circle wins wherever it can.
     diameter = int(height * 1.10) if show_logo_circle else 0
     badge_w = diameter
     logo_trimmed = trim_transparent(logo_img) if logo_img is not None else None
     if show_logo_circle and logo_trimmed is not None:
         lw0, lh0 = logo_trimmed.size
         aspect = lw0 / max(1, lh0)
-        if aspect > 2.2:
+        if aspect > 3.2:          # only a genuinely wide wordmark
             # Cap the pill so it cannot crowd out the years.
             # Capped tighter than it once was: the right slot now carries a
             # word rather than a four-digit year, and a 0.46 pill left
@@ -549,8 +549,8 @@ def draw_year_strip(card, top, left, right, height, strip_color,
     # the text can only be fitted once that width is reserved.
     gap_r = max(6, height // 14) if right_logo is not None else 0
     right_font = fit_font_size(
-        draw, year_right, max_w=max(20, int(span * 0.34)),
-        start_size=int(height * 0.42), weight=900,
+        draw, year_right, max_w=max(20, int(span * 0.40)),
+        start_size=int(height * 0.52), weight=900,
         font_override=font_override, min_size=int(height * 0.13),
     )
     right_mark = None

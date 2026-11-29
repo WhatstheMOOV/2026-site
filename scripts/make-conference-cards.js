@@ -82,8 +82,9 @@ function cardJson(rec) {
     yearLabel: YEAR_LABEL,
     // The footer line gets the contactless mark (drawn by the renderer); the
     // MOOV logo sits beside JOINMOOV.COM in the year row instead.
-    messageIcon: 'nfc',
-    yearRightLogoPath: path.join(ROOT, 'images', 'moov-logo.png'),
+    // The contactless mark sits on the tap line. Nothing sits beside
+    // JOINMOOV.COM -- the wordmark carries itself.
+    messageLogoPath: path.join(ROOT, 'images', 'nfc-icon.png'),
     qrUrl: `${SITE}/example/${rec.slug}`,
     footerText: 'TAP THIS ID TO YOUR PHONE!',
     width: WIDTH,

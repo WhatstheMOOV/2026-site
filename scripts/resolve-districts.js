@@ -192,20 +192,49 @@ function readBrand(brand) {
     else if (typeof v === 'object') Object.values(v).forEach(walkColors);
   };
   walkColors(b.colors || b.colours || b.palette || b.theme);
-  // Collect every logo, then prefer a raster one. An SVG renders fine in the
-  // browser but neither the OG card (satori + resvg) nor the printed card
-  // (Pillow) can rasterise a remote SVG, so taking whichever came first left
-  // Broward's card with an empty logo circle. Most districts offer both.
-  const logos = [];
+  // Pick the logo that suits a circular badge.
+  //
+  // Two things decide it. Raster over SVG: neither the OG card (satori +
+  // resvg) nor the printed card (Pillow) can rasterise a remote SVG, and
+  // taking whichever came first once left Broward's card with an empty circle.
+  // Then squareness: brands usually publish both a wide wordmark and a square
+  // icon, and the wordmark forces the badge into a stretched pill. Broward
+  // offers 256x74 and 132x152, Seminole 1869x512 and 166x166 -- in both cases
+  // the second is the one that belongs in a circle.
+  //
+  // brand.dev gives resolution.aspect_ratio and a type of "icon" or "logo"
+  // in the payload, so this needs no downloads.
+  const entries = [];
   const walkLogo = (v) => {
     if (!v) return;
-    if (typeof v === 'string' && /^https?:\/\/.+\.(png|svg|jpg|jpeg|webp)/i.test(v)) logos.push(v);
-    else if (Array.isArray(v)) v.forEach(walkLogo);
-    else if (typeof v === 'object') Object.values(v).forEach(walkLogo);
+    if (Array.isArray(v)) { v.forEach(walkLogo); return; }
+    if (typeof v === 'string') {
+      if (/^https?:\/\/.+\.(png|svg|jpg|jpeg|webp)/i.test(v)) entries.push({ url: v });
+      return;
+    }
+    if (typeof v === 'object') {
+      if (typeof v.url === 'string' && /^https?:\/\/.+\.(png|svg|jpg|jpeg|webp)/i.test(v.url)) {
+        entries.push({
+          url: v.url,
+          aspect: (v.resolution && v.resolution.aspect_ratio) || null,
+          type: v.type || null,
+        });
+      }
+      Object.values(v).forEach(walkLogo);
+    }
   };
   walkLogo(b.logos || b.logo || b.images || b.icon);
-  const raster = logos.find((u) => /\.(png|jpg|jpeg|webp)(\?|$)/i.test(u));
-  const logo = raster || logos[0] || null;
+
+  const seen = new Set();
+  const cands = entries.filter((e) => !seen.has(e.url) && seen.add(e.url));
+  const score = (e) => {
+    const raster = /\.(png|jpg|jpeg|webp)(\?|$)/i.test(e.url);
+    const a = e.aspect && e.aspect > 0 ? e.aspect : 1;
+    // Distance from square, in log space so 2:1 and 1:2 cost the same.
+    return (raster ? 0 : 100) + Math.abs(Math.log(a)) - (e.type === 'icon' ? 0.15 : 0);
+  };
+  cands.sort((x, y) => score(x) - score(y));
+  const logo = cands.length ? cands[0].url : null;
   const uniq = [...new Set(colors)];
   return {
     colors: uniq.length ? { primary: uniq[0], secondary: uniq[1] || null } : null,
