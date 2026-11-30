@@ -56,11 +56,25 @@ def trim(im):
 
 
 def content_mask(im):
-    flat = Image.new("RGBA", im.size, (255, 255, 255, 255))
-    flat.alpha_composite(im)
-    lum = flat.convert("L").point(lambda v: 255 if v < 235 else 0)
-    alpha = im.getchannel("A").point(lambda a: 255 if a > 40 else 0)
-    return Image.composite(lum, Image.new("L", im.size, 0), alpha)
+    """What is mark, as opposed to background. A transparent logo: its opaque
+    pixels (white artwork included, as Hingham's). An opaque one: pixels unlike
+    its corner colour (Littleton's mark sits on a navy panel)."""
+    alpha = im.getchannel("A")
+    if alpha.getextrema()[0] < 200:
+        return alpha.point(lambda a: 255 if a > 40 else 0)
+    rgb = im.convert("RGB")
+    w, h = im.size
+    corners = [rgb.getpixel(p) for p in ((0, 0), (w - 1, 0), (0, h - 1), (w - 1, h - 1))]
+    bg = tuple(sorted(c[i] for c in corners)[1] for i in range(3))
+    px = rgb.load()
+    m = Image.new("L", im.size, 0)
+    mp = m.load()
+    for y in range(h):
+        for x in range(w):
+            p = px[x, y]
+            if abs(p[0] - bg[0]) + abs(p[1] - bg[1]) + abs(p[2] - bg[2]) > 90:
+                mp[x, y] = 255
+    return m
 
 
 def first_block(im, axis):
@@ -71,7 +85,7 @@ def first_block(im, axis):
     px = m.load()
     length, other = (w, h) if axis == 0 else (h, w)
     gap, started = 0, False
-    need = max(6, length // 60)
+    need = max(3, length // 200)   # Boston and Hingham leave narrow gaps between mark and wordmark
     for i in range(length):
         filled = any(px[(i, j) if axis == 0 else (j, i)] for j in range(0, other, 2))
         if filled:
@@ -105,7 +119,14 @@ def process(url, kind, work):
     else:
         im = Image.open(src).convert("RGBA")
     im = trim(im)
-    if kind == "crop-left":
+    if kind and ":" in kind:
+        # An explicit cut, as a fraction of the trimmed width/height, for lockups
+        # whose mark touches its wordmark (Boston's runner, Triton's Viking).
+        side, frac = kind.split(":", 1)
+        f = float(frac)
+        box = (0, 0, int(im.width * f), im.height) if side == "crop-left" else (0, 0, im.width, int(im.height * f))
+        im = trim(im.crop(box))
+    elif kind == "crop-left":
         im = first_block(im, 0)
     elif kind == "crop-top":
         im = first_block(im, 1)

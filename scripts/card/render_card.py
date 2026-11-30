@@ -669,7 +669,20 @@ def draw_year_strip(card, top, left, right, height, strip_color,
             inner_h = int(diameter * 0.72)
             logo = contain_fit(logo_trimmed, inner_w, inner_h)
             lw, lh = logo.size
-            card.paste(logo, (cx - lw // 2, cy - lh // 2), logo)
+            # Clip to the inside of the badge: a square logo sized to the
+            # circle's width has corners outside it (Colchester's white square
+            # with a grey edge poked out of Bacon Academy's badge).
+            inner_d = diameter - 2 * border_w
+            clip = Image.new("L", (inner_d * 4, inner_d * 4), 0)
+            ImageDraw.Draw(clip).ellipse((0, 0, inner_d * 4 - 1, inner_d * 4 - 1), fill=255)
+            clip = clip.resize((inner_d, inner_d), Image.LANCZOS)
+            ox, oy = cx - lw // 2, cy - lh // 2
+            layer = Image.new("RGBA", card.size, (0, 0, 0, 0))
+            layer.paste(logo, (ox, oy), logo)
+            full = Image.new("L", card.size, 0)
+            full.paste(clip, (cx - inner_d // 2, cy - inner_d // 2))
+            layer.putalpha(Image.composite(layer.getchannel("A"), Image.new("L", card.size, 0), full))
+            card.alpha_composite(layer)
 
 
 def draw_footer(card, x, y, w, h, footer_logo, date_text, font_override):
