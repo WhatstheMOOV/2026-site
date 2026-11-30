@@ -420,7 +420,20 @@ async function main() {
 
   if (LIVE) {
     const f = path.join(dir, `${ST}.json`);
-    const photos = { ...(readJson(f, {}).photos || {}), ...out };
+    const prev = readJson(f, {}).photos || {};
+    // A run that reused the cached image (no --refetch) must not wipe what other
+    // steps recorded about it: the published firebaseUrl, the source URL a
+    // reviewer or chooser vouched for, the chooser's note. A rebuild once dropped
+    // all 598 NJ firebaseUrls this way.
+    if (!REFETCH) {
+      for (const [slug, rec] of Object.entries(out)) {
+        const p = prev[slug];
+        if (!p) continue;
+        for (const k of ['firebaseUrl', 'sourceUrl', 'chosenNote']) if (p[k] && !rec[k]) rec[k] = p[k];
+        if (p.sourceUrl) rec.sourceUrl = p.sourceUrl;
+      }
+    }
+    const photos = { ...prev, ...out };
     fs.writeFileSync(f, JSON.stringify({ state: ST, count: Object.keys(photos).length, photos }, null, 1) + '\n');
   }
   const rf = path.join(dir, `${ST}-no-photo.json`);
