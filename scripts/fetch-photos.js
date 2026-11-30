@@ -129,6 +129,9 @@ function ownDomain(slug) {
   return d.toLowerCase().replace(/^www\./, '');
 }
 
+const STATE_NAMES = { CT: 'Connecticut', NJ: 'New Jersey', MA: 'Massachusetts', NY: 'New York', FL: 'Florida',
+  RI: 'Rhode Island', PA: 'Pennsylvania', NH: 'New Hampshire', VT: 'Vermont', ME: 'Maine' };
+
 const CACHE = process.env.PHOTO_CACHE
   || path.join(process.env.TMPDIR || '/tmp', 'school-photos');
 fs.mkdirSync(path.join(CACHE, 'meta'), { recursive: true });
@@ -241,8 +244,15 @@ async function serpImage(school) {
 
   // Samera's template, scoped with the town and state: "Lincoln High School
   // building exterior" has no idea which of several hundred Lincolns is meant.
-  const q = `${school.name} ${school.city} ${school.state} building exterior`;
-  const sdir = path.join(CACHE, 'serp'); fs.mkdirSync(sdir, { recursive: true });
+  // --variant 2: a second, differently worded search for schools whose first
+  // results never showed their building. "building exterior" pulls architects'
+  // renderings and aerials; the plain quoted name and town pulls the school's
+  // own and local-news photos. Cached separately (serp2/), so both pools exist.
+  const VARIANT = Number(val('variant', 1));
+  const q = VARIANT === 2
+    ? `"${school.name}" ${school.city} ${STATE_NAMES[school.state] || school.state} school`
+    : `${school.name} ${school.city} ${school.state} building exterior`;
+  const sdir = path.join(CACHE, VARIANT === 2 ? 'serp2' : 'serp'); fs.mkdirSync(sdir, { recursive: true });
   const sfile = path.join(sdir, key(school.slug) + '.json');
   let j;
   if (fs.existsSync(sfile)) {
