@@ -1,7 +1,23 @@
 {
  "state": "MA",
- "count": 2,
+ "count": 5,
  "schools": [
+  {
+   "slug": "leominster-ctr-e-ma",
+   "name": "Leominster Center for Excellence",
+   "city": "Leominster",
+   "state": "MA",
+   "why": "no usable image search result",
+   "needsEyes": true
+  },
+  {
+   "slug": "silver-lake-reg-ms",
+   "name": "Silver Lake Regional Middle School",
+   "city": "Kingston",
+   "state": "MA",
+   "why": "no usable image search result",
+   "needsEyes": true
+  },
   {
    "slug": "silver-lake-reg-hs",
    "name": "Silver Lake Regional High",
@@ -11,9 +27,17 @@
    "needsEyes": true
   },
   {
-   "slug": "amherst-reg-hs",
-   "name": "Amherst Regional High",
-   "city": "Amherst",
+   "slug": "barnstable-high",
+   "name": "Barnstable High",
+   "city": "Hyannis",
+   "state": "MA",
+   "why": "no usable image search result",
+   "needsEyes": true
+  },
+  {
+   "slug": "randolph-comm-ms",
+   "name": "Randolph Community Middle",
+   "city": "Randolph",
    "state": "MA",
    "why": "no usable image search result",
    "needsEyes": true
