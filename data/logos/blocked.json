@@ -1,9 +1,4 @@
 {
- "note": "Logos never to print, by image URL, with why. Read by scripts/card/logo_qa.py (issue \"blocked\"). From the final card checks.",
- "blocked": {
-  "https://cdn.schoolblocks.com/organizations/28c10b26-ebc1-458f-91e0-54d5eb890194/28c10b26-ebc1-458f-91e0-54d5eb890194_favicon_17093202696800346.png": "Arizona Cardinals NFL logo (Pompton Lakes uses it as its own mark)",
-  "https://cmsv2-assets.apptegy.net/uploads/3138/logo/6164/westwood.png": "Arizona Cardinals NFL logo",
-  "https://cmsv2-assets.apptegy.net/uploads/2517/logo/18/Ringwood_School_District_Logo.png": "stock green-apple icon, not a Ringwood mark",
-  "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fct-greenwich-high-school.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd": "Arizona Cardinals NFL logo"
- }
+ "note": "Logos never to print, by image URL, with why. Read by scripts/card/logo_qa.py (issue \"blocked\"). From the final card checks. Kevin, 2026-11-29: keep the NFL logos schools use as their own mascot (Arizona Cardinals for Pompton Lakes, Westwood, Greenwich). Ringwood's apple is its own district logo (Ringwood_School_District_Logo.png), not stock art.",
+ "blocked": {}
 }

@@ -1,6 +1,6 @@
 {
  "school": "quahog",
- "snapshotAt": "2026-11-30 01:03 UTC",
+ "snapshotAt": "2026-11-30 01:11 UTC",
  "records": [
   {
    "slug": "a-prince-tech-hs",
@@ -3952,6 +3952,17 @@
    "sis": null
   },
   {
+   "slug": "lakeside-school-nj",
+   "name": "Lakeside School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Pompton Lakes School District",
+   "districtId": "3413350",
+   "state": "NJ",
+   "sis": "OnCourse"
+  },
+  {
    "slug": "lakeview-hs-ct",
    "name": "Lakeview High School",
    "conferenceCard": true,
@@ -4489,6 +4500,17 @@
    "districtId": "3409720",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "martin-j-ryerson",
+   "name": "Martin J. Ryerson School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Ringwood School District",
+   "districtId": "3413860",
+   "state": "NJ",
+   "sis": "RealTime"
   },
   {
    "slug": "martin-kellogg-ms",
@@ -5886,6 +5908,17 @@
    "districtId": "0903537",
    "state": "CT",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "pompton-lakes-hs",
+   "name": "Pompton Lakes High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Pompton Lakes School District",
+   "districtId": "3413350",
+   "state": "NJ",
+   "sis": "OnCourse"
   },
   {
    "slug": "ponus-ridge-stea-ct",
@@ -7690,6 +7723,28 @@
    "districtId": "0905010",
    "state": "CT",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "westwood-reg-hs",
+   "name": "Westwood Regional High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Westwood Regional School District",
+   "districtId": "3417820",
+   "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "westwood-reg-ms",
+   "name": "Westwood Regional Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Westwood Regional School District",
+   "districtId": "3417820",
+   "state": "NJ",
+   "sis": null
   },
   {
    "slug": "wethersfield-hs",
