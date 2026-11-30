@@ -1,0 +1,148 @@
+"""Apply a logo-gap pass: logos agents found for districts the logo gate blocked.
+
+Each agent returns, per district (LEA id), a district logo and/or per-school logos,
+each with a kind:
+  raster      use as is
+  svg         rasterise with rsvg-convert (neither card can draw a remote SVG)
+  crop-left   a lockup with the mark on the left: cut the mark out
+  crop-top    a lockup with the mark on top: cut the mark out
+Anything not plain raster is processed here, published to
+public/school-logos/<st>/<key>.png, and referenced by that URL.
+
+District logos are written into data/districts/<ST>-promote.json; school logos into
+data/districts/<ST>-logo-overrides.json (keyed by page slug). Run the logo gate and
+promote-districts.js afterwards.
+
+    ~/Desktop/moov-print/.venv/bin/python scripts/card/apply_logo_picks.py NJ logos-1.json [...]
+"""
+import hashlib
+import json
+import subprocess
+import sys
+import tempfile
+import urllib.request
+from pathlib import Path
+
+from PIL import Image
+
+ROOT = Path(__file__).resolve().parents[2]
+BUCKET = "whatsthemoov-app.appspot.com"
+TOKEN = "f7150f52-3c80-4bc1-9e66-551b7409a7cd"
+UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 "
+      "(KHTML, like Gecko) Version/17.0 Safari/605.1.15")
+
+
+def fetch(url, dest):
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    dest.write_bytes(urllib.request.urlopen(req, timeout=30).read())
+
+
+def trim(im):
+    bb = im.getchannel("A").getbbox()
+    im = im.crop(bb) if bb else im
+    flat = Image.new("RGBA", im.size, (255, 255, 255, 255))
+    flat.alpha_composite(im)
+    bb = flat.convert("L").point(lambda v: 255 if v < 235 else 0).getbbox()
+    return im.crop(bb) if bb else im
+
+
+def content_mask(im):
+    flat = Image.new("RGBA", im.size, (255, 255, 255, 255))
+    flat.alpha_composite(im)
+    lum = flat.convert("L").point(lambda v: 255 if v < 235 else 0)
+    alpha = im.getchannel("A").point(lambda a: 255 if a > 40 else 0)
+    return Image.composite(lum, Image.new("L", im.size, 0), alpha)
+
+
+def first_block(im, axis):
+    """Cut the first block of content along x (axis 0) or y (axis 1), ending at the
+    first clear gap wide enough to separate a mark from its wordmark."""
+    m = content_mask(im)
+    w, h = im.size
+    px = m.load()
+    length, other = (w, h) if axis == 0 else (h, w)
+    gap, started = 0, False
+    need = max(6, length // 60)
+    for i in range(length):
+        filled = any(px[(i, j) if axis == 0 else (j, i)] for j in range(0, other, 2))
+        if filled:
+            if started and gap >= need and i > other * 0.3:
+                end = i - gap
+                box = (0, 0, end, h) if axis == 0 else (0, 0, w, end)
+                return trim(im.crop(box))
+            started, gap = True, 0
+        elif started:
+            gap += 1
+    return im
+
+
+def process(url, kind, work):
+    """Return a published URL for a processed logo, or the original URL for raster."""
+    if kind in (None, "", "raster"):
+        return url
+    key = hashlib.md5(f"{url}|{kind}".encode()).hexdigest()[:16]
+    src = work / f"{key}.src"
+    fetch(url, src)
+    if kind == "svg":
+        png = work / f"{key}.svg.png"
+        subprocess.run(["rsvg-convert", "-h", "600", str(src), "-o", str(png)], check=True)
+        im = Image.open(png).convert("RGBA")
+    else:
+        im = Image.open(src).convert("RGBA")
+    im = trim(im)
+    if kind == "crop-left":
+        im = first_block(im, 0)
+    elif kind == "crop-top":
+        im = first_block(im, 1)
+    out = work / f"{key}.png"
+    im.save(out)
+    return out
+
+
+def main():
+    st = sys.argv[1].upper()
+    files = sys.argv[2:]
+    work = Path(tempfile.mkdtemp(prefix="logo-picks-"))
+    promote_f = ROOT / f"data/districts/{st}-promote.json"
+    promote = json.loads(promote_f.read_text())
+    ov_f = ROOT / f"data/districts/{st}-logo-overrides.json"
+    ov = json.loads(ov_f.read_text()) if ov_f.exists() else {"note": "", "overrides": {}}
+    staged, refs, nd, ns = [], [], 0, 0
+
+    def publish(url, kind):
+        r = process(url, kind, work)
+        if isinstance(r, Path):
+            staged.append(r)
+            return (f"https://firebasestorage.googleapis.com/v0/b/{BUCKET}/o/"
+                    f"public%2Fschool-logos%2F{st.lower()}%2F{r.name}?alt=media&token={TOKEN}")
+        return r
+
+    for f in files:
+        for leaid, pick in json.loads(Path(f).read_text()).items():
+            if not isinstance(pick, dict):
+                continue
+            d = promote["districts"].get(leaid)
+            try:
+                if d and pick.get("logo"):
+                    d["logo"] = publish(pick["logo"], pick.get("kind"))
+                    d["logoNote"] = f"gap pass: {pick.get('note', '')}"
+                    nd += 1
+                for slug, sp in (pick.get("schoolLogos") or {}).items():
+                    if sp and sp.get("logo"):
+                        ov["overrides"][slug] = publish(sp["logo"], sp.get("kind"))
+                        ns += 1
+            except Exception as e:  # noqa: BLE001 -- one bad pick shouldn't stop the rest
+                print(f"skip {leaid}: {e}", file=sys.stderr)
+
+    if staged:
+        subprocess.run(["gcloud", "storage", "cp", *map(str, staged),
+                        f"gs://{BUCKET}/public/school-logos/{st.lower()}/",
+                        "--content-type=image/png"], check=True, capture_output=True)
+    promote_f.write_text(json.dumps(promote, indent=1) + "\n")
+    ov["overrides"] = dict(sorted(ov["overrides"].items()))
+    ov_f.write_text(json.dumps(ov, indent=1) + "\n")
+    print(json.dumps({"districtLogos": nd, "schoolLogos": ns, "processedAndPublished": len(staged)}))
+
+
+if __name__ == "__main__":
+    main()

@@ -1,7 +1,18 @@
 {
  "note": "Per-school logo overrides for NJ; null = no usable logo for this school. Maplewood MS and South Orange MS had Columbia High School's seal, which is not theirs.",
  "overrides": {
-  "maplewood-ms-nj": null,
-  "south-orange-ms": null
+  "bayonne-hs": "https://image.maxpreps.io/school-mascot/2/1/3/21357be6-e4c9-4b64-b596-a3c169abe5fc.gif?version=636082470600000000&format=png",
+  "bloomfield-hs-nj": "https://bhs.bloomfield.k12.nj.us/pics/footer_logo.png",
+  "bloomfield-ms-nj": "https://bms.bloomfield.k12.nj.us/pics/footer_logo.png",
+  "burlington-city-hs": "https://image.maxpreps.io/school-mascot/b/7/0/b7067a1f-4c5f-47b3-8345-008fd65cea6a.gif?version=639275702273409750&format=png",
+  "cinnaminson-hs": "https://image.maxpreps.io/school-mascot/0/6/a/06a1301b-f18c-452b-885c-9f8d0ac25470.gif?format=png",
+  "delran-hs": "https://image.maxpreps.io/school-mascot/3/7/7/3774ec98-501f-49f2-84a7-a0ae757f5cf4.gif?version=639258419778871510&format=png",
+  "maplewood-ms-nj": "https://resources.finalsite.net/images/v1736275330/somsdk12njus/ogmqy02gfump8shjhqfk/SOMSD-MMS-Submark.png",
+  "new-brunswick-hs": "https://image.maxpreps.io/school-mascot/b/1/b/b1bf3592-82b3-4b81-a22f-9521011f5e8f.gif?version=639258419752224750&format=png",
+  "north-bergen-hs": "https://image.maxpreps.io/school-mascot/a/8/6/a86a5dd3-c59b-48c1-977d-0d11b3622f0f.gif?format=png",
+  "overbrook-shs": "https://image.maxpreps.io/school-mascot/0/1/9/0191ea12-2f1b-4871-957b-c2a707006775.gif?format=png",
+  "rumson-fair-have-nj": "https://image.maxpreps.io/school-mascot/8/3/5/8355cf0a-14ee-415e-8e23-1bc63cf67e64.gif?version=638283773400000000&format=png",
+  "south-orange-ms": "https://resources.finalsite.net/images/v1736275455/somsdk12njus/onzdxh3a1oyryvircdnr/SOMSD-SOMS-Submark.png",
+  "watchung-hills-r-nj": "https://image.maxpreps.io/school-mascot/b/6/6/b66a2687-6c1c-4da7-b157-200f0e57a608.gif?format=png"
  }
 }
