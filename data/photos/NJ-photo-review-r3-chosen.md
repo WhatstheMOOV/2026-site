@@ -5,8 +5,8 @@ contact sheet of its cached search results and chose the one image that shows th
 school's building, with evidence (usually the building's own sign), or none.
 
 ## Counts
-- Chosen and downloaded: 216
-- Chosen but the original would not download: 45
+- Chosen and downloaded: 226
+- Chosen but the original would not download: 35
 - Nothing usable among the candidates: 240
 
 ## Flagged: chosen but not downloadable
@@ -19,13 +19,8 @@ school's building, with evidence (usually the building's own sign), or none.
 | cumberland-reg-hs | HTTP 402 | https://www.thedailyjournal.com/gcdn/-mm-/cbdf71fc073017f843f414ae0a108a215bafe383/c=633-827-2567-1920/local/-/media/2018/03/06/SNJGroup/Vineland/636559362503616746-Cumberland.jpg |
 | delran-ms | too small | https://lookaside.fbsbx.com/lookaside/crawler/threads/DFqMEu7Orxk/0/image.jpg |
 | edward-johnstone-ms | HTTP 402 | https://www.thedailyjournal.com/gcdn/-mm-/2457fdf9e4ae72b4f2035cd775fac464696b4315/c=0-316-6016-3700/local/-/media/Vineland/2015/02/16/B9316279282Z.1_20150216193318_000_G6F9VSVFV.1-0.jpg?width=3200&height=1800&fit=crop&format=pjpg&auto=webp |
-| glen-ridge-hs | HTTP 429 | https://upload.wikimedia.org/wikipedia/commons/0/0c/Glen_Ridge_School.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original |
-| haddon-township-hs | HTTP 429 | https://upload.wikimedia.org/wikipedia/commons/c/c8/Haddon_Township_High_School.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original |
 | irvington-hs-nj | HTTP 429 | https://upload.wikimedia.org/wikipedia/commons/7/7e/Irvington_High_School_entrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original |
 | jefferson-oak-ri-nj | HTTP 402 | https://www.oakridger.com/gcdn/presto/2020/08/05/PKNS/888b5706-e664-41f1-ab91-8f73dde1a251-KNS-oak_ridge_schools_BP_6.jpg |
-| kittatinny-reg-hs | HTTP 402 | https://www.njherald.com/gcdn/authoring/2019/06/11/NNJH/ghows-TH-e5e83b3a-196c-4e6e-8239-1190e729a7a9-e50ffc60.jpeg?crop=3135,1771,x0,y202&width=3135&height=1771&format=pjpg&auto=webp |
-| leonia-hs | HTTP 429 | https://upload.wikimedia.org/wikipedia/commons/6/66/LeoniaHS.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original |
-| lindenwold-hs | HTTP 429 | https://upload.wikimedia.org/wikipedia/commons/d/d8/Lindenwold_High_School%2C_NJ%2C_Feb._2025.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original |
 | little-falls-tow-nj | HTTP 402 | https://www.northjersey.com/gcdn/presto/2021/11/24/PNJM/e4bcdedc-c938-4e59-a7af-0450adcc0f64-112421LittleFallsReferendum01.JPG?crop=2599,1462,x0,y259 |
 | lower-cape-may-r-nj | HTTP 429 | https://upload.wikimedia.org/wikipedia/commons/3/3b/Lower_Cape_May_Regional_High_School.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original |
 | macopin-ms | HTTP 402 | https://www.northjersey.com/gcdn/-mm-/72d7a379e79c1e2d3c2cb6f4c6c56235a664d809/c=0-373-4032-2651/local/-/media/2017/05/23/Bergen/NorthJersey/636311405634797669-IMG-0114.JPG |
@@ -36,20 +31,15 @@ school's building, with evidence (usually the building's own sign), or none.
 | monmouth-reg-hs | HTTP 402 | https://www.app.com/gcdn/-mm-/9ec197d6fb446b3b1265d34d5f6d123501f3ecf5/c=448-0-4760-2436/local/-/media/2018/06/08/NJGroup/AsburyPark/636640531296722306-Monmouth-Regional.jpg |
 | monroe-township-hs | HTTP 429 | https://upload.wikimedia.org/wikipedia/commons/c/ce/Monroe_Township_High_School_Front_View.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original |
 | monroe-township-ms | HTTP 402 | https://www.mycentraljersey.com/gcdn/-mm-/a6560cc2b5fba5a9364a9e31d413fa4044ae9f2a/c=0-0-3261-1842/local/-/media/2017/03/20/NJGroup/Bridgewater/636256214527770115-Monroe-schools.jpg |
-| n-plainfield-hs | HTTP 429 | https://upload.wikimedia.org/wikipedia/commons/1/1b/North_Plainfield_High_School%2C_NJ%2C_Nov._2025.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original |
 | north-bergen-hs | HTTP 429 | https://upload.wikimedia.org/wikipedia/commons/5/58/2.28.12NorthBergenHighSchoolByLuigiNovi1.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original |
 | northern-valley-nj | HTTP 429 | https://upload.wikimedia.org/wikipedia/commons/e/e0/Northern_Valley_Regional_High_School_at_Demarest.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original |
 | old-bridge-hs | HTTP 402 | https://www.mycentraljersey.com/gcdn/-mm-/b6740e9e5cf5752bb720cc52c200bcf7d0c48eab/c=0-9-2750-1563/local/-/media/2016/10/31/NJGroup/Bridgewater/636135230751418875-Old-Bridge-High-School.jpg?width=1200&disable=upscale&format=pjpg&auto=webp |
 | orange-hs-nj | HTTP 429 | https://upload.wikimedia.org/wikipedia/commons/f/fc/Orange_High_School%2C_NJ%2C_Nov._2025.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original |
-| palisades-park-j-nj | HTTP 402 | https://www.northjersey.com/gcdn/presto/2019/03/21/PNJM/050fc239-b6ce-4088-b605-05470abab5c9-Pal_Park_hs.jpg?crop=4031,3023,x0,y0 |
 | ramsey-hs-nj | HTTP 403 | https://livingnewdeal.org/wp-content/uploads/2018/10/Ramsey-NJ-HS2.jpg |
 | ridgewood-hs-nj | HTTP 429 | https://upload.wikimedia.org/wikipedia/commons/d/d9/Ridgewood_High_School_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original |
 | riverside-hs-nj | HTTP 402 | https://www.burlingtoncountytimes.com/gcdn/presto/2023/01/25/PCHH/c4a64ab7-1f72-4b56-81bf-00f1bb0bbd68-riverside_high_school.jpg?width=1200&disable=upscale&format=pjpg&auto=webp |
 | secaucus-ms | fetch failed | https://www.secaucusnj.net/_images/schools/secaucus-middle-school.jpg |
 | shawnee-hs-nj | HTTP 429 | https://upload.wikimedia.org/wikipedia/commons/2/2f/Shawnee_High_School.jpeg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original |
-| somerville-hs | HTTP 402 | https://www.mycentraljersey.com/gcdn/presto/2022/04/14/PCNJ/bd0e11a6-0274-4dc9-8966-531efa33d029-STOCK_Somerville_High_School_1.jpg?crop=4188,2356,x1528,y0&width=3200&height=1801&format=pjpg&auto=webp |
-| thomas-jefferson-nj | HTTP 429 | https://upload.wikimedia.org/wikipedia/commons/f/f3/Jefferson_Arts_HS_Elizabeth_1_jeh.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original |
-| thorne-ms | HTTP 402 | https://www.app.com/gcdn/presto/2021/08/06/PAPP/f63cd175-8274-4342-980c-d0d98033b064-Thorne01.jpg?crop=4021,3016,x5,y0 |
 | university-acad-nj | HTTP 429 | https://upload.wikimedia.org/wikipedia/commons/2/2a/UACHS_West_jeh.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original |
 | valleyview-ms | HTTP 402 | https://www.dailyrecord.com/gcdn/-mm-/a1a23332d10caf6c7ee268b1660a827fa7e9096d/c=0-252-2421-1620/local/-/media/2017/04/07/Bergen/NorthJersey/636271834039826919-DenvilleValleyview-15129811.jpg?width=1600&height=800&fit=crop&format=pjpg&auto=webp |
 | vernon-township-hs | HTTP 402 | https://www.njherald.com/gcdn/authoring/2018/04/27/NNJH/ghows-TH-2e4f7cb5-c4ac-4732-b8ec-09f17114199a-a1cc79ae.jpeg?crop=3947,2231,x0,y144&width=3200&height=1809&format=pjpg&auto=webp |
@@ -61,7 +51,7 @@ school's building, with evidence (usually the building's own sign), or none.
 
 ## OK
 
-acad-career-tech-nj, alfred-faust-ms, arthur-schalick-hs, asbury-park-hs, atlantic-co-inst-nj, barnegat-hs, bayonne-hs, bell-oaks-upper-es, bergen-co-tech-p54, bergenfield-hs, berkeley-townshi-nj, bernards-hs, bernardsville-ms, biotechnology-hs, brick-township-m-nj, bridgewat-bridge-nj, camden-hs, cape-may-co-tech-hs, central-hs-nj, central-m-parsip-nj, clifton-hs, columbia-hs-nj, conackamack-ms, cranford-hs, creative-arts-hs, cresskill-hs, cresskill-ms, delsea-reg-hs, dover-hs-nj, dunellen-hs, e-brunswick-hs, e-brunswick-magnet, east-brook-ms, east-orange-hs, eastside-paters-nj, edgar-ms, edison-hs-nj, elizabeth-high-f-nj, emily-reynolds-ms, esc-academy, essex-co-caldwel-nj, essex-co-newark-nj, explore-ms, fernwood-avenue-ms, franklin-hs-nj, frelinghuysen-ms, gilmore-fisher-ms, governor-livings-nj, hackensack-ms, haddon-heights-j-nj, hammonton-ms, hawthorne-hs, high-tech-hs, highland-reg-hs, hopatcong-hs, hopatcong-ms, indian-mills-mem, james-caldwell-hs, john-f-kennedy, john-kennedy-hs-nj, john-kennedy-mem-hs, john-stevens-hs, jonathan-dayton-hs, jose-marti-stem-nj, kenneth-olson-ms, kingsway-reg-hs, lacey-township-hs, lakewood-hs-nj, lakewood-ms-nj, lawrence-hs-nj, lawrence-ms, leonard-moore-ms, lodi-high-school, lodi-ms-hs, lopatcong-townsh-nj, lyndhurst-hs, lyndhurst-ms, mainland-reg-hs, malcolm-nettingh-nj, maple-shade-hs, maplewood-ms-nj, marlboro-ms-nj, martin-j-ryerson, mary-e-volz-es, mem-ms-cedar-nj, mem-ms-fair-l-nj, memorial-shs, mercer-co-tech-s-nj, middletown-high-s, midland-park-jr-nj, millburn-hs, millville-hs, moorestown-hs, morristown-hs, mount-olive-ms-nj, mt-pleasant-ms-nj, n-brunswick-town-nj, n-brunswick-twp-ms, neptune-hs, new-providence-hs, new-providence-m-nj, new-roberto-clem-nj, newark-fashion-d-nj, newark-global-st-nj, newark-voc-hs, northern-burling-nj, northern-highlan-nj, northern-old-ta-nj, nutley-hs, oakcrest-hs, ocean-city-is, ocean-township-hs, palmyra-ms-nj, paramus-hs, park-ridge-hs, parsippany-hills-hs, parsippany-hs, pascack-valley-hs, passaic-co-wayne-nj, patrick-villano, pemberton-townsh-nj, pennsauken-hs, pinelands-reg-jr-hs, piscataway-towns-nj, plainfield-hs-nj, pleasant-valley, point-pleasant-b-nj, pompton-lakes-hs, quibbletown-ms, ramapo-hs-nj, randolph-hs-nj, red-bank-ms-nj, red-bank-reg-hs, reg-achievement-nj, ridgefield-park-nj, roosevelt-is, roosevelt-ms-nj, rosa-intl-ms, rosa-parks-comm, rosa-parks-fine-nj, roselle-park-hs, roselle-park-ms, roxbury-hs, rumson-fair-have-nj, s-brunswick-hs-nj, s-plainfield-hs, samuel-shull-ms, sayreville-war-m-nj, schuyler-colfax-ms, science-park-hs, scotch-plains-fa-nj, secaucus-hs, sgt-dominick-pil-nj, slocum-skewes, smalley-es, somerset-co-voc-nj, south-amboy-mhs, south-orange-ms, south-river-ms, southern-reg-hs, sparta-hs-nj, sparta-ms-nj, stafford-is, summit-hs-nj, t-harrington-ms, technology-hs, tenafly-hs, tenafly-ms, terence-reilly-no-7, terrill-ms, thomas-edison-is, thomas-grover-ms, thomas-je-edison-nj, thomas-je-teanec-nj, thomas-jeff-lodi-nj, timber-creek-reg-hs, timberlane-ms, toms-rive-beachw-nj, toms-rive-toms-r-nj, toms-river-high-n, toms-river-high-s, toms-river-inter-nj, triton-reg-hs-nj, union-school, valley-view, veterans-vinela-nj, von-e-mauger-ms, voorhees-hs, w-morris-central-hs, w-morris-mendham-hs, w-windsor-west-w-nj, wall-high-school, wall-is, wallkill-valley-nj, walter-hill, washington-park, washington-towns-nj, watchung-hills-r-nj, wayne-hills-hs, wayne-valley-hs, weequahic-hs, west-essex-hs, west-orange-hs, westfield-shs, westwood-reg-hs, westwood-reg-ms, william-dickinso-nj, william-r-satz, willingboro-mem-ms, winslow-township-hs, winslow-township-ms, woodbridge-acad-nj, woodbridge-hs-nj, woodcliff-ms, woodrow-w-edison-nj, woodstown-ms
+acad-career-tech-nj, alfred-faust-ms, arthur-schalick-hs, asbury-park-hs, atlantic-co-inst-nj, barnegat-hs, bayonne-hs, bell-oaks-upper-es, bergen-co-tech-p54, bergenfield-hs, berkeley-townshi-nj, bernards-hs, bernardsville-ms, biotechnology-hs, brick-township-m-nj, bridgewat-bridge-nj, camden-hs, cape-may-co-tech-hs, central-hs-nj, central-m-parsip-nj, clifton-hs, columbia-hs-nj, conackamack-ms, cranford-hs, creative-arts-hs, cresskill-hs, cresskill-ms, delsea-reg-hs, dover-hs-nj, dunellen-hs, e-brunswick-hs, e-brunswick-magnet, east-brook-ms, east-orange-hs, eastside-paters-nj, edgar-ms, edison-hs-nj, elizabeth-high-f-nj, emily-reynolds-ms, esc-academy, essex-co-caldwel-nj, essex-co-newark-nj, explore-ms, fernwood-avenue-ms, franklin-hs-nj, frelinghuysen-ms, gilmore-fisher-ms, glen-ridge-hs, governor-livings-nj, hackensack-ms, haddon-heights-j-nj, haddon-township-hs, hammonton-ms, hawthorne-hs, high-tech-hs, highland-reg-hs, hopatcong-hs, hopatcong-ms, indian-mills-mem, james-caldwell-hs, john-f-kennedy, john-kennedy-hs-nj, john-kennedy-mem-hs, john-stevens-hs, jonathan-dayton-hs, jose-marti-stem-nj, kenneth-olson-ms, kingsway-reg-hs, kittatinny-reg-hs, lacey-township-hs, lakewood-hs-nj, lakewood-ms-nj, lawrence-hs-nj, lawrence-ms, leonard-moore-ms, leonia-hs, lindenwold-hs, lodi-high-school, lodi-ms-hs, lopatcong-townsh-nj, lyndhurst-hs, lyndhurst-ms, mainland-reg-hs, malcolm-nettingh-nj, maple-shade-hs, maplewood-ms-nj, marlboro-ms-nj, martin-j-ryerson, mary-e-volz-es, mem-ms-cedar-nj, mem-ms-fair-l-nj, memorial-shs, mercer-co-tech-s-nj, middletown-high-s, midland-park-jr-nj, millburn-hs, millville-hs, moorestown-hs, morristown-hs, mount-olive-ms-nj, mt-pleasant-ms-nj, n-brunswick-town-nj, n-brunswick-twp-ms, n-plainfield-hs, neptune-hs, new-providence-hs, new-providence-m-nj, new-roberto-clem-nj, newark-fashion-d-nj, newark-global-st-nj, newark-voc-hs, northern-burling-nj, northern-highlan-nj, northern-old-ta-nj, nutley-hs, oakcrest-hs, ocean-city-is, ocean-township-hs, palisades-park-j-nj, palmyra-ms-nj, paramus-hs, park-ridge-hs, parsippany-hills-hs, parsippany-hs, pascack-valley-hs, passaic-co-wayne-nj, patrick-villano, pemberton-townsh-nj, pennsauken-hs, pinelands-reg-jr-hs, piscataway-towns-nj, plainfield-hs-nj, pleasant-valley, point-pleasant-b-nj, pompton-lakes-hs, quibbletown-ms, ramapo-hs-nj, randolph-hs-nj, red-bank-ms-nj, red-bank-reg-hs, reg-achievement-nj, ridgefield-park-nj, roosevelt-is, roosevelt-ms-nj, rosa-intl-ms, rosa-parks-comm, rosa-parks-fine-nj, roselle-park-hs, roselle-park-ms, roxbury-hs, rumson-fair-have-nj, s-brunswick-hs-nj, s-plainfield-hs, samuel-shull-ms, sayreville-war-m-nj, schuyler-colfax-ms, science-park-hs, scotch-plains-fa-nj, secaucus-hs, sgt-dominick-pil-nj, slocum-skewes, smalley-es, somerset-co-voc-nj, somerville-hs, south-amboy-mhs, south-orange-ms, south-river-ms, southern-reg-hs, sparta-hs-nj, sparta-ms-nj, stafford-is, summit-hs-nj, t-harrington-ms, technology-hs, tenafly-hs, tenafly-ms, terence-reilly-no-7, terrill-ms, thomas-edison-is, thomas-grover-ms, thomas-je-edison-nj, thomas-je-teanec-nj, thomas-jeff-lodi-nj, thomas-jefferson-nj, thorne-ms, timber-creek-reg-hs, timberlane-ms, toms-rive-beachw-nj, toms-rive-toms-r-nj, toms-river-high-n, toms-river-high-s, toms-river-inter-nj, triton-reg-hs-nj, union-school, valley-view, veterans-vinela-nj, von-e-mauger-ms, voorhees-hs, w-morris-central-hs, w-morris-mendham-hs, w-windsor-west-w-nj, wall-high-school, wall-is, wallkill-valley-nj, walter-hill, washington-park, washington-towns-nj, watchung-hills-r-nj, wayne-hills-hs, wayne-valley-hs, weequahic-hs, west-essex-hs, west-orange-hs, westfield-shs, westwood-reg-hs, westwood-reg-ms, william-dickinso-nj, william-r-satz, willingboro-mem-ms, winslow-township-hs, winslow-township-ms, woodbridge-acad-nj, woodbridge-hs-nj, woodcliff-ms, woodrow-w-edison-nj, woodstown-ms
 
 ## Evidence
 
@@ -112,9 +102,11 @@ acad-career-tech-nj, alfred-faust-ms, arthur-schalick-hs, asbury-park-hs, atlant
 - franklin-hs-nj: Franklin High School, Somerset NJ front entrance; Epic Management (NJ builder) project page, matches i3 lettering Franklin High School
 - frelinghuysen-ms: lettering on wall reads The Frelinghuysen School; entrance colonnade
 - gilmore-fisher-ms: Flickr photo titled Fisher Middle School in Ewing NJ; front of the brick building
+- glen-ridge-hs: Wikimedia Commons Glen Ridge School; same arcaded building as Montclair Local Glen Ridge High School photo i=4
 - governor-livings-nj: Governor Livingston sign in front of the building (MyCentralJersey)
 - hackensack-ms: northjersey.com article on Hackensack Middle School; tan-brick building matches the lettered HMS wall in other candidates
 - haddon-heights-j-nj: NJ PEN Haddon Heights article; same towered brick building as Courier-Post Haddon Heights open-house photo i=0 (whose original 402s)
+- haddon-township-hs: Wikipedia photo of Haddon Township High School
 - hammonton-ms: entrance canopy reads Hammonton Middle School; WFPG (Atlantic County station). Original is low resolution
 - hawthorne-hs: Wikimedia photo from the Hawthorne High School (New Jersey) Wikipedia article; clock-tower building, lots of sky
 - high-tech-hs: Frank J. Gargiulo Campus lettering, Secaucus; HCST campus shared with other county academies
@@ -131,12 +123,15 @@ acad-career-tech-nj, alfred-faust-ms, arthur-schalick-hs, asbury-park-hs, atlant
 - jose-marti-stem-nj: canopy reads Jose Marti STEM Academy, Union City (nj.com)
 - kenneth-olson-ms: lettering reads Kenneth R. Olson Middle School (Sun Newspapers)
 - kingsway-reg-hs: Sign reads Kingsway Regional High School Main Entrance South; Marathon Consultants Kingsway project
+- kittatinny-reg-hs: entrance canopy reads Kittatinny Regional; NJ Herald article on Kittatinny
 - lacey-township-hs: Lettering on building reads LACEY TOWNSHIP HIGH SCHOOL; Patch Lacey
 - lakewood-hs-nj: Lakewood (Piners) High School sign in front of the building, NJ.com Lakewood article; sign prominent but building fills the frame - judgement call
 - lakewood-ms-nj: facade lettered Lakewood Middle School; Lakewood NJ Patch (street-view style photo)
 - lawrence-hs-nj: lettering reads Lawrence High School (Trentonian, Mercer County)
 - lawrence-ms: Lawrence Middle School's own site, 'Middle School Main Entrance'; colour heavily saturated
 - leonard-moore-ms: Lettering reads LEONARD V. MOORE; NJ.com Roselle principal story (street-view style photo)
+- leonia-hs: Wikipedia photo of Leonia High School
+- lindenwold-hs: Wikipedia photo of Lindenwold High School
 - lodi-high-school: white facade lettered LODI HIGH SCHOOL; northjersey.com Lodi gallery. Parked cars in foreground - judgement call. Original may return HTTP 402 (Gannett)
 - lodi-ms-hs: facade lettered Lodi High School; northjersey.com Lodi NJ article; students crowd the lower edge (judgement call); shared MS/HS; original returned 402 to a script fetch
 - lopatcong-townsh-nj: lettering reads Lopatcong Township Middle School (district site)
@@ -163,6 +158,7 @@ acad-career-tech-nj, alfred-faust-ms, arthur-schalick-hs, asbury-park-hs, atlant
 - mt-pleasant-ms-nj: Lettering reads MT. PLEASANT MIDDLE SCHOOL; Patch Livingston
 - n-brunswick-town-nj: Sign reads North Brunswick Township High School; school's own site (nbths.nbtschools.org)
 - n-brunswick-twp-ms: Terminal Construction N.-Brunswick-Exterior image; sign reads North Brunswick Township Middle School; slightly elevated view
+- n-plainfield-hs: Wikipedia North Plainfield High School photo; NP banner on lamppost
 - neptune-hs: facade lettering reads Neptune High School; Asbury Park Press. Original returned HTTP 402 to a plain fetch
 - new-providence-hs: lettering reads New Providence High School; building shared with the middle school
 - new-providence-m-nj: Sign reads New Providence High School / Middle School; shared middle/high building
@@ -177,6 +173,7 @@ acad-career-tech-nj, alfred-faust-ms, arthur-schalick-hs, asbury-park-hs, atlant
 - oakcrest-hs: entrance canopy reads Oakcrest High School (real photo, not the renderings); FVHD Architects project page
 - ocean-city-is: Ocean City Education Foundation photo; canopy sign reads Intermediate School
 - ocean-township-hs: facade lettering reads Ocean Township High School; Asbury Park Press. Original returned HTTP 402; fallback i1 (Spartans Fitness Center addition to the HS, Architizer)
+- palisades-park-j-nj: facade lettered Palisades Park Junior Senior High School (with a hung banner); northjersey.com; original returned 402 to a script fetch
 - palmyra-ms-nj: Banner reads PALMYRA HS & MS MAIN ENTRANCE (shared middle/high school building); palmyraschools.com
 - paramus-hs: lettering reads Paramus High School (WMBC)
 - park-ridge-hs: northjersey Park Ridge HS; columned brick front of Park Ridge High School
@@ -221,6 +218,7 @@ acad-career-tech-nj, alfred-faust-ms, arthur-schalick-hs, asbury-park-hs, atlant
 - slocum-skewes: Lettering reads SLOCUM SKEWES SCHOOL; northjersey.com Ridgefield (original 402s)
 - smalley-es: lettering reads Smalley Elementary School (KBA Architects project page)
 - somerset-co-voc-nj: lettering reads Somerset County Technical High School
+- somerville-hs: tan-brick Somerville HS with marquee sign; MyCentralJersey Somerville NJ referendum article. Original returned HTTP 402
 - south-amboy-mhs: Lettering reads SOUTH AMBOY HIGH SCHOOL (combined middle/high building); MyCentralJersey (original 402s)
 - south-orange-ms: Patch South Orange Middle School article; building with South Orange apple lamppost
 - south-river-ms: Lettering reads South River Middle School; mycentraljersey (original URL returned 402 to a script)
@@ -240,6 +238,8 @@ acad-career-tech-nj, alfred-faust-ms, arthur-schalick-hs, asbury-park-hs, atlant
 - thomas-je-edison-nj: canopy reads Thomas Jefferson Middle School (DMR, Edison BOE)
 - thomas-je-teanec-nj: Lettering reads Thomas Jefferson Middle School; Patch Teaneck
 - thomas-jeff-lodi-nj: Lodi Thomas Jefferson MS facade with orange sign reading Thomas Jefferson Middle School; students walking in front - judgement call; northjersey.com. Original returned HTTP 402
+- thomas-jefferson-nj: Wikimedia Commons Jefferson Arts HS Elizabeth; academy banners on building
+- thorne-ms: sign reads Thorne Middle School, building behind (APP Middletown)
 - timber-creek-reg-hs: Patch Gloucester Twp 'Timber Creek High School Class of 2011' exterior; no sign in frame but title and town match
 - timberlane-ms: entrance tower lettered Timberlane Middle School; Hopewell Valley Educational Foundation
 - toms-rive-beachw-nj: Toms River Patch 'Schools Referendum: Intermediate South' photo of the building; no readable sign

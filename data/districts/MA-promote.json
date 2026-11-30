@@ -1,0 +1,5119 @@
+{
+ "state": "MA",
+ "note": "Branded by research agents from the districts' own sites (scripts/merge-agent-districts.js); every logo still goes through scripts/card/logo_qa.py.",
+ "districts": {
+  "2500001": {
+   "district": "Quabbin",
+   "state": "MA",
+   "domain": "qrsd.org",
+   "url": "https://www.qrsd.org/",
+   "colors": {
+    "primary": "#01223f",
+    "secondary": "#5a7aa0"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F43e8406b7e32b53f.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: mark (Q arch with graduation cap), apple-touch-icon 180x180 (trimmed 155x131); SVG version at Image/logo.svg",
+   "evidence": [
+    "own-zip:01005",
+    "\"Barre, MA\" on homepage"
+   ],
+   "source": "agent"
+  },
+  "2500002": {
+   "district": "Spencer-E Brookfield",
+   "state": "MA",
+   "domain": "sebrsd.org",
+   "url": "https://www.sebrsd.org/",
+   "colors": {
+    "primary": "#f04800",
+    "secondary": "#000000"
+   },
+   "logo": null,
+   "logoNote": "site behind bot challenge, no district app; Prouty Panthers mascot given for the high school",
+   "evidence": [
+    "own-zip:01562 (306 Main St, Spencer MA 01562)",
+    "site behind Finalsite/Apptegy bot challenge; verified from search-indexed pages of the domain"
+   ],
+   "source": "agent"
+  },
+  "2500013": {
+   "district": "Southwick-Tolland-Granville Regional School District",
+   "state": "MA",
+   "domain": "stgrsd.org",
+   "url": "https://www.stgrsd.org/",
+   "colors": {
+    "primary": "#005a2e",
+    "secondary": "#edde10"
+   },
+   "logo": "https://image.maxpreps.io/school-mascot/7/2/a/72a4cc95-0ac9-42e0-9321-1850465065b7.gif?version=637256537400000000&format=png",
+   "logoNote": "green/gold ram head (MaxPreps, Southwick Regional), 800x800; district seal logo.png is 150x150 but only 145px after trim",
+   "evidence": [
+    "own-zip:01077 with MA",
+    "own-phone:(413)569-6171"
+   ],
+   "source": "agent"
+  },
+  "2500021": {
+   "district": "Academy of the Pacific Rim Charter Public",
+   "state": "MA",
+   "domain": "pacrim.org",
+   "url": "https://www.pacrim.org/",
+   "colors": {
+    "primary": "#650000",
+    "secondary": "#191513"
+   },
+   "logo": null,
+   "logoNote": "only logo is the header lockup https://www.pacrim.org/pics/header_logo.png: APR letters + red dragon, 277x105 (ar 2.63); the dragon alone would be about 105px, below 150",
+   "evidence": [
+    "own-zip:02136 with MA",
+    "own-phone:(617)361-0050",
+    "Hyde Park in page"
+   ],
+   "source": "agent"
+  },
+  "2500024": {
+   "district": "Cape Cod Lighthouse Charter",
+   "state": "MA",
+   "domain": "cclighthouseschool.org",
+   "url": "https://www.cclighthouseschool.org/",
+   "colors": {
+    "primary": "#1a1a1a",
+    "secondary": "#6c6c6c"
+   },
+   "logo": "https://www.cclighthouseschool.org/pics/logo.png",
+   "logoNote": "lighthouse line drawing (black), 133x167 trimmed; colours read from logo, site CSS has none",
+   "evidence": [
+    "own-zip:02645",
+    "phone:(774)408-7994",
+    "East Harwich, MA in footer"
+   ],
+   "source": "agent"
+  },
+  "2500025": {
+   "district": "Innovation Academy Charter",
+   "state": "MA",
+   "domain": "innovationcharter.org",
+   "url": "https://www.innovationcharter.org/",
+   "colors": {
+    "primary": "#19468d",
+    "secondary": "#c6093b"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F1ffbab4015aae674.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: svg: header logo lockup (715x338 viewBox, aspect 2.1, partly white fills - check on light bg); raster favicon is only a cropped fragment",
+   "evidence": [
+    "own-zip:01879",
+    "own-phone:(978)649-0432"
+   ],
+   "source": "agent"
+  },
+  "2500033": {
+   "district": "Lowell Middlesex Academy Charter",
+   "state": "MA",
+   "domain": "lmacs.org",
+   "url": "https://www.lmacs.org/",
+   "colors": {
+    "primary": "#0c2d4a",
+    "secondary": "#2f7d3a"
+   },
+   "logo": "https://www.lmacs.org/wp-content/uploads/2026/08/cropped-cropped-Logo-Your-Path-Your-Future-PNG.png",
+   "logoNote": "tree mark over LMACS wordmark, square site icon original (270px variant is 239x250 trimmed)",
+   "evidence": [
+    "own-zip:01852",
+    "phone:(978)656-3165",
+    "Lowell, MA in footer"
+   ],
+   "source": "agent"
+  },
+  "2500034": {
+   "district": "Marblehead Community Charter Public",
+   "state": "MA",
+   "domain": "marbleheadcharter.org",
+   "url": "https://marbleheadcharter.org/",
+   "colors": {
+    "primary": "#1b4489",
+    "secondary": "#fec745"
+   },
+   "logo": "https://files.smartsites.parentsquare.com/10262/social_media_preview_img_ejfrt253q9uf6ecidbd.png",
+   "logoNote": "seal: compass rose \"Navigators\" circle, 768x769",
+   "evidence": [
+    "own-zip:01945",
+    "own-phone:(781)631-0777"
+   ],
+   "source": "agent"
+  },
+  "2500036": {
+   "district": "Ma Academy for Math and Science",
+   "state": "MA",
+   "domain": "massacademy.org",
+   "url": "https://www.massacademy.org/",
+   "colors": {
+    "primary": "#7d2029",
+    "secondary": "#c8a2a2"
+   },
+   "logo": "https://wp.wpi.edu/massacademy/files/2017/07/logo.png",
+   "logoNote": "circular seal (Mass Academy at WPI), 288x288",
+   "evidence": [
+    "own-zip:01605",
+    "phone:(508)831-5859",
+    "Worcester, MA in footer"
+   ],
+   "source": "agent"
+  },
+  "2500038": {
+   "district": "Francis W. Parker Charter Essential",
+   "state": "MA",
+   "domain": "theparkerschool.org",
+   "url": "https://www.theparkerschool.org/",
+   "colors": {
+    "primary": "#0c543c",
+    "secondary": "#222222"
+   },
+   "logo": "https://irp.cdn-website.com/2b1a709a/dms3rep/multi/Page+3.jpg",
+   "logoNote": "mark (mountain peaks over PARKER wordmark, \"THIRD DECADE\" bar), 488x354 JPG site icon; anniversary-styled, review. Header logo is white-only text",
+   "evidence": [
+    "own-zip:01434",
+    "own-phone:(978)772-3293",
+    "\"Devens, MA\" on homepage"
+   ],
+   "source": "agent"
+  },
+  "2500044": {
+   "district": "Pioneer Valley Performing Arts Charter Public",
+   "state": "MA",
+   "domain": "pvpa.org",
+   "url": "https://pvpa.org/",
+   "colors": {
+    "primary": "#5b2d82",
+    "secondary": "#f05123"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F123825050be54b55.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: lockup 271x140 (aspect 2.08): circular PVPA text ring with orange/blue x mark + pvpa wordmark; crop: mark is on the left",
+   "evidence": [
+    "own-zip:01075",
+    "own-phone:(413)552-1580"
+   ],
+   "source": "agent"
+  },
+  "2500049": {
+   "district": "Boston Day and Evening Academy Charter",
+   "state": "MA",
+   "domain": "bdea.org",
+   "url": "https://bdea.org/",
+   "colors": {
+    "primary": "#2b5b9a",
+    "secondary": "#c66631"
+   },
+   "logo": "https://bdea.org/wp-content/uploads/2023/08/BDEA_300.jpg",
+   "logoNote": "square B-D-E-A four-tile mark, 300x304 JPEG (header uses the 75px copy)",
+   "evidence": [
+    "own-zip:02119 with MA",
+    "own-phone:(617)635-6789",
+    "bdea.com redirects here"
+   ],
+   "source": "agent"
+  },
+  "2500053": {
+   "district": "Boston Collegiate Charter",
+   "state": "MA",
+   "domain": "bostoncollegiate.org",
+   "url": "https://www.bostoncollegiate.org/",
+   "colors": {
+    "primary": "#0c2340",
+    "secondary": "#99cc00"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F63c79f2ff9ce874d.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: svg: navy/green geometric B monogram (site icon); only an SVG exists, rasterise",
+   "evidence": [
+    "own-zip:02125",
+    "own-phone:(617)265-1172"
+   ],
+   "source": "agent"
+  },
+  "2500054": {
+   "district": "Edward M. Kennedy Academy for Health Careers: A Horace Mann",
+   "state": "MA",
+   "domain": "kennedyacademy.org",
+   "url": "https://www.kennedyacademy.org/",
+   "colors": {
+    "primary": "#c00018",
+    "secondary": "#000000"
+   },
+   "logo": "https://www.kennedyacademy.org/pics/header_logo.png",
+   "logoNote": "monogram: red/black \"EMK\" with small name text, 196x126 (ar 1.71)",
+   "evidence": [
+    "own-zip:02115",
+    "own-phone:(617)635-8450",
+    "Boston, MA on homepage"
+   ],
+   "source": "agent"
+  },
+  "2500057": {
+   "district": "Rising Tide Charter Public",
+   "state": "MA",
+   "domain": "risingtide.org",
+   "url": "https://risingtide.org/",
+   "colors": {
+    "primary": "#154d86",
+    "secondary": "#458bca"
+   },
+   "logo": "https://risingtide.org/wp-content/uploads/2019/10/RTLOGO19-1024x1024.png",
+   "logoNote": "seal: heron in circle, Rising Tide Charter Public School, 1024x1024",
+   "evidence": [
+    "own-zip:02360",
+    "own-phone:(508)747-2620"
+   ],
+   "source": "agent"
+  },
+  "2500058": {
+   "district": "Sturgis Charter Public",
+   "state": "MA",
+   "domain": "sturgischarterschool.com",
+   "url": "https://www.sturgischarterschool.com/",
+   "colors": {
+    "primary": "#033476",
+    "secondary": "#1b98e0"
+   },
+   "logo": "https://www.sturgischarterschool.com/wp-content/uploads/2018/10/Sturgis-Logo-transparent-outside-opaque-inside.png",
+   "logoNote": "round seal with sextant, 720x720",
+   "evidence": [
+    "own-zip:02601 with MA",
+    "own-phone:(508)778-1782",
+    "sturgischarterschool.org redirects here"
+   ],
+   "source": "agent"
+  },
+  "2500063": {
+   "district": "Roxbury Preparatory Charter",
+   "state": "MA",
+   "domain": "roxburyprep.uncommonschools.org",
+   "url": "https://roxburyprep.uncommonschools.org/",
+   "colors": {
+    "primary": "#022c66",
+    "secondary": "#4a4a6a"
+   },
+   "logo": null,
+   "logoNote": "header logo Region_Roxbury.png returns 403 to curl; Roxbury Prep wolf from MaxPreps in schoolLogos (455x416, has wordmark under mark); colours from MaxPreps",
+   "evidence": [
+    "roxburyprep.org redirects here",
+    "WebFetch: page is Roxbury Prep (Boston, MA), 71 Proctor Street campus",
+    "Uncommon Schools network subsite - judgement call"
+   ],
+   "source": "agent"
+  },
+  "2500067": {
+   "district": "Manchester Essex Regional",
+   "state": "MA",
+   "domain": "mersd.org",
+   "url": "https://www.mersd.org/",
+   "colors": {
+    "primary": "#054637",
+    "secondary": "#508b7d"
+   },
+   "logo": "https://resources.finalsite.net/images/v1741370944/mersdorg/jnlasl4cpmms8pvvhdlg/HeaderLogo.png",
+   "logoNote": "round seal, 423x424",
+   "evidence": [
+    "own-zip:01944",
+    "Manchester + MA in page"
+   ],
+   "source": "agent"
+  },
+  "2500068": {
+   "district": "Christa McAuliffe Charter School",
+   "state": "MA",
+   "domain": "mcauliffecharter.org",
+   "url": "https://mcauliffecharter.org/",
+   "colors": {
+    "primary": "#065573",
+    "secondary": "#ce0000"
+   },
+   "logo": "https://mcauliffecharter.org/wp-content/themes/mcauliffe/assets/img/logo-seal-256.png",
+   "logoNote": "round seal, 256x256",
+   "evidence": [
+    "own-zip:01701",
+    "own-phone:(508)879-9000",
+    "Framingham in page"
+   ],
+   "source": "agent"
+  },
+  "2500073": {
+   "district": "Sizer School: A North Central Charter Essential",
+   "state": "MA",
+   "domain": "sizerschool.org",
+   "url": "https://www.sizerschool.org/",
+   "colors": {
+    "primary": "#5a1a8c",
+    "secondary": "#0c54b4"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F9280bc455d113554.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: leaf mark + SIZER wordmark lockup, 241x127 (1.9:1); crop: mark is on the left",
+   "evidence": [
+    "own-zip:01420",
+    "phone:(978)345-2701",
+    "Fitchburg, MA in footer"
+   ],
+   "source": "agent"
+  },
+  "2500075": {
+   "district": "Excel Academy Charter",
+   "state": "MA",
+   "domain": "excelacademy.org",
+   "url": "https://www.excelacademy.org/",
+   "colors": {
+    "primary": "#1e2f5a",
+    "secondary": "#ffc91b"
+   },
+   "logo": "https://www.excelacademy.org/wp-content/uploads/cropped-excel-shield.png",
+   "logoNote": "crest: navy/gold shield (site icon), 512x512",
+   "evidence": [
+    "own-zip:02128",
+    "own-phone:(617)874-4080"
+   ],
+   "source": "agent"
+  },
+  "2500076": {
+   "district": "Four Rivers Charter Public",
+   "state": "MA",
+   "domain": "fourriverscharter.org",
+   "url": "https://fourriverscharter.org/",
+   "colors": {
+    "primary": "#34326f",
+    "secondary": "#312e6f"
+   },
+   "logo": "https://fourriverscharter.org/wp-content/uploads/2024/08/FRLogo.png",
+   "logoNote": "monogram/wordmark block: Four Rivers Charter Public School stacked with waves, 439x593",
+   "evidence": [
+    "own-zip:01301",
+    "own-phone:(413)775-4577"
+   ],
+   "source": "agent"
+  },
+  "2500079": {
+   "district": "Berkshire Arts and Technology Charter Public",
+   "state": "MA",
+   "domain": "bartcharter.org",
+   "url": "https://www.bartcharter.org/",
+   "colors": {
+    "primary": "#fdd503",
+    "secondary": "#1a1a1a"
+   },
+   "logo": null,
+   "logoNote": "no usable mark: site header is text-only; BART star-burst mark appears only inside a flyer (small); colours from that flyer",
+   "evidence": [
+    "own-zip:01220 with MA",
+    "own-phone:(413)743-7311"
+   ],
+   "source": "agent"
+  },
+  "2500080": {
+   "district": "Boston Preparatory Charter Public",
+   "state": "MA",
+   "domain": "bostonprep.org",
+   "url": "https://www.bostonprep.org/",
+   "colors": {
+    "primary": "#b32227",
+    "secondary": "#b28e7a"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F7ae67da91649db74.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: mark (red columns/building), apple-touch-icon 180x180, trimmed 155x93; full horizontal logo is SVG at /images/template/boston-prep-primary-logo-horizontal.svg",
+   "evidence": [
+    "own-zip:02136",
+    "own-phone:(617)333-6688",
+    "\"Hyde Park, MA\" on homepage"
+   ],
+   "source": "agent"
+  },
+  "2500084": {
+   "district": "Salem Academy Charter",
+   "state": "MA",
+   "domain": "salemacademycs.org",
+   "url": "https://www.salemacademycs.org/",
+   "colors": {
+    "primary": "#6f9e40",
+    "secondary": "#000000"
+   },
+   "logo": null,
+   "logoNote": "no usable mark: header logo is a 400x100 wordmark (aspect 7.4) with a tiny SA tile; favicon SA is 50x50",
+   "evidence": [
+    "own-zip:01970",
+    "own-phone:(978)744-2105",
+    "salemacademy.org is Salem OR, rejected"
+   ],
+   "source": "agent"
+  },
+  "2500085": {
+   "district": "Advanced Math and Science Academy Charter",
+   "state": "MA",
+   "domain": "amsacs.org",
+   "url": "https://www.amsacs.org/",
+   "colors": {
+    "primary": "#0c6cb4",
+    "secondary": "#f26b3a"
+   },
+   "logo": "https://resources.finalsite.net/images/v1614740203/amsacsorg/imizyiiwwmsj8hjcy3jx/AMSA_RGB_transparent_Logo_Color_AcademyandValues_crop.png",
+   "logoNote": "wordmark lockup 2902x889 (3.3:1), no separate square mark found; crop: AMSA letters block on the left/top",
+   "evidence": [
+    "own-zip:01752",
+    "phone:(508)597-2400",
+    "Marlborough, MA in footer"
+   ],
+   "source": "agent"
+  },
+  "2500086": {
+   "district": "Community Charter School of Cambridge",
+   "state": "MA",
+   "domain": "ccscambridge.org",
+   "url": "https://www.ccscambridge.org/",
+   "colors": {
+    "primary": "#e52833",
+    "secondary": "#3d3d3d"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fa60ada6112c3c614.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: lockup 982x426 (aspect 2.17): stacked red C-C-S-C tile column on the left + wordmark; crop: mark is on the left but it is a tall 1:4 strip, so whole lockup may read better",
+   "evidence": [
+    "own-zip:02141",
+    "own-phone:(617)354-0047"
+   ],
+   "source": "agent"
+  },
+  "2500090": {
+   "district": "Phoenix Academy Charter Public High School Chelsea",
+   "state": "MA",
+   "domain": "phoenixcharteracademy.org",
+   "url": "https://phoenixcharteracademy.org/",
+   "colors": {
+    "primary": "#5d1f82",
+    "secondary": "#ff9800"
+   },
+   "logo": null,
+   "logoNote": "only logo is the \"Phoenix\" wordmark with flame, SVG 232x78 (ar 3.0): https://phoenixcharteracademy.org/wp-content/uploads/2023/08/logoColor.svg",
+   "evidence": [
+    "own-zip:02150 with MA",
+    "own-phone:(617)889-3100",
+    "Chelsea in page"
+   ],
+   "source": "agent"
+  },
+  "2500519": {
+   "district": "Global Learning Charter Public",
+   "state": "MA",
+   "domain": "glcps.org",
+   "url": "https://www.glcps.org/",
+   "colors": {
+    "primary": "#903048",
+    "secondary": "#907848"
+   },
+   "logo": "https://www.glcps.org/apple-touch-icon.png",
+   "logoNote": "mark: figure over globe (apple-touch-icon), 180x180, trimmed 83x158",
+   "evidence": [
+    "own-zip:02746",
+    "own-phone:(508)991-4105",
+    "New Bedford, MA on homepage"
+   ],
+   "source": "agent"
+  },
+  "2500522": {
+   "district": "Hampden Charter School of Science",
+   "state": "MA",
+   "domain": "hampdencharter.org",
+   "url": "https://www.hampdencharter.org/",
+   "colors": {
+    "primary": "#131e5c",
+    "secondary": "#d61f30"
+   },
+   "logo": "https://cdn.prod.website-files.com/689abe9d275f95e492002312/69163935e60ce0fc6d77a740_hampdenlogo.jpg",
+   "logoNote": "crest with H and banner, 256x215",
+   "evidence": [
+    "own-zip:01022",
+    "phone:(413)593-9090",
+    "Chicopee, MA in footer"
+   ],
+   "source": "agent"
+  },
+  "2500526": {
+   "district": "Boston Green Academy Horace Mann Charter School",
+   "state": "MA",
+   "domain": "bostongreenacademy.org",
+   "url": "https://www.bostongreenacademy.org/",
+   "colors": {
+    "primary": "#5bbf21",
+    "secondary": "#0078c0"
+   },
+   "logo": null,
+   "logoNote": "only mark is the green/blue ring site icon at 144x144 (129px trimmed), below 150px",
+   "evidence": [
+    "own-zip:02135",
+    "own-phone:(617)635-9860",
+    "Brighton, MA on homepage"
+   ],
+   "source": "agent"
+  },
+  "2500536": {
+   "district": "Veritas Preparatory Charter School",
+   "state": "MA",
+   "domain": "veritasprepma.org",
+   "url": "https://veritasprepma.org/",
+   "colors": {
+    "primary": "#743988",
+    "secondary": "#6b8f9c"
+   },
+   "logo": "https://veritasprepma.org/wp-content/uploads/2022/12/cropped-veritas-logo-icon.png",
+   "logoNote": "mark: Veritas V with exclamation (site icon), 512x512",
+   "evidence": [
+    "own-zip:01105",
+    "own-phone:(413)539-0055"
+   ],
+   "source": "agent"
+  },
+  "2500541": {
+   "district": "Somerset Berkley Regional School District",
+   "state": "MA",
+   "domain": "somersetberkley.org",
+   "url": "https://www.somersetberkley.org/",
+   "colors": {
+    "primary": "#192652",
+    "secondary": "#38393e"
+   },
+   "logo": "https://schoolmanager.s3.amazonaws.com/uploads/pictures/06067b2263ff46dba4d5ebee101c0d21.png",
+   "logoNote": "Raider knight shield mascot, 182x199",
+   "evidence": [
+    "own-zip:02726 with MA",
+    "own-phone:(508)324-3115",
+    "note: sbrsd.org is Southern Berkshire, not this district"
+   ],
+   "source": "agent"
+  },
+  "2500542": {
+   "district": "Ayer Shirley School District",
+   "state": "MA",
+   "domain": "asrsd.org",
+   "url": "https://www.asrsd.org/",
+   "colors": {
+    "primary": "#630c0d",
+    "secondary": "#999999"
+   },
+   "logo": "https://resources.finalsite.net/images/v1732624465/asrsdorg/emagf7sxl9wwylzzy29w/ASRSDLogo.png",
+   "logoNote": "seal (AS monogram in ring), 384x384",
+   "evidence": [
+    "own-zip:01432",
+    "own-zip:01464",
+    "own-phone:(978)772-8600",
+    "\"Ayer, MA\" on homepage"
+   ],
+   "source": "agent"
+  },
+  "2500544": {
+   "district": "Monomoy Regional School District",
+   "state": "MA",
+   "domain": "monomoy.edu",
+   "url": "https://www.monomoy.edu/",
+   "colors": {
+    "primary": "#00053e",
+    "secondary": "#0065a3"
+   },
+   "logo": "https://resources.finalsite.net/images/v1685359131/monomoyedu/z2rybdbpp4tlgvgxnpep/MonomoySD-noBkg-lighthouse.png",
+   "logoNote": "round seal with lighthouse, 365x343",
+   "evidence": [
+    "own-zip:02633",
+    "Chatham + Harwich + MA in page"
+   ],
+   "source": "agent"
+  },
+  "2500550": {
+   "district": "Baystate Academy Charter Public School",
+   "state": "MA",
+   "domain": "bacps.net",
+   "url": "https://bacps.net/",
+   "colors": {
+    "primary": "#d21f41",
+    "secondary": "#05141d"
+   },
+   "logo": "https://bacps.net/wp-content/uploads/2025/06/LOGOTP.png",
+   "logoNote": "mark: red/grey pentagon star mark (no text), 572x572",
+   "evidence": [
+    "own-zip:01104",
+    "own-phone:(413)366-5100"
+   ],
+   "source": "agent"
+  },
+  "2500554": {
+   "district": "Essex North Shore Agricultural and Technical School District",
+   "state": "MA",
+   "domain": "essexnorthshore.org",
+   "url": "https://essexnorthshore.org/",
+   "colors": {
+    "primary": "#022c66",
+    "secondary": "#005b34"
+   },
+   "logo": null,
+   "logoNote": "site returns 403 (Cloudflare) to curl and WebFetch, logo not retrievable; Essex Tech hawk from MaxPreps in schoolLogos (416x306)",
+   "evidence": [
+    "search: essexnorthshore.org article about the Hathorne campus",
+    "search: 562/565 Maple Street, Hathorne, MA 01937 (own zip)"
+   ],
+   "source": "agent"
+  },
+  "2500555": {
+   "district": "Phoenix Academy Public Charter High School Springfield",
+   "state": "MA",
+   "domain": "phoenixcharteracademy.org",
+   "url": "https://phoenixcharteracademy.org/",
+   "colors": {
+    "primary": "#5d1f82",
+    "secondary": "#ff9800"
+   },
+   "logo": null,
+   "logoNote": "only logo is a \"Phoenix\" wordmark with flame (SVG, ~3:1) - fails; site is the Phoenix Charter Academy Network site (Chelsea, Lawrence, Springfield) which lists this school's own address - judgement call",
+   "evidence": [
+    "own-zip:01105",
+    "own-phone:(413)273-1236",
+    "\"Springfield, MA\" on homepage",
+    "network site, not a standalone district site"
+   ],
+   "source": "agent"
+  },
+  "2500559": {
+   "district": "New Heights Charter School of Brockton",
+   "state": "MA",
+   "domain": "newheightscharterschool.com",
+   "url": "https://www.newheightscharterschool.com/",
+   "colors": {
+    "primary": "#d34f25",
+    "secondary": "#9c243c"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F63f21924882d763a.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: mark (orange/red flame-like emblem), apple-touch-icon 180x180 (trimmed 147x178); horizontal logo is SVG",
+   "evidence": [
+    "own-zip:02301",
+    "\"Brockton, MA\" on homepage",
+    "nhcsb.org redirects here"
+   ],
+   "source": "agent"
+  },
+  "2500586": {
+   "district": "Libertas Academy Charter School",
+   "state": "MA",
+   "domain": "libertasacademy.org",
+   "url": "https://libertasacademy.org/",
+   "colors": {
+    "primary": "#b42424",
+    "secondary": "#6c849c"
+   },
+   "logo": "https://libertasacademy.org/wp-content/uploads/2021/11/Large-Logo-Footer.jpg",
+   "logoNote": "LA shield crest, 464x572",
+   "evidence": [
+    "phone:(413)342-5510",
+    "Springfield, MA in footer"
+   ],
+   "source": "agent"
+  },
+  "2500589": {
+   "district": "Map Academy Charter School",
+   "state": "MA",
+   "domain": "themapacademy.org",
+   "url": "https://themapacademy.org/",
+   "colors": {
+    "primary": "#00add9",
+    "secondary": "#00739a"
+   },
+   "logo": "https://themapacademy.org/wp-content/uploads/2016/07/favicon.png",
+   "logoNote": "monogram (MAP in cyan circle), 500x500 site icon / og:image",
+   "evidence": [
+    "own-zip:02360",
+    "own-phone:(508)830-9500",
+    "\"Plymouth, MA\" on homepage"
+   ],
+   "source": "agent"
+  },
+  "2500590": {
+   "district": "Phoenix Academy Public Charter High School Lawrence",
+   "state": "MA",
+   "domain": "phoenixcharteracademy.org",
+   "url": "https://phoenixcharteracademy.org/",
+   "colors": {
+    "primary": "#5d1f82",
+    "secondary": "#ff9800"
+   },
+   "logo": null,
+   "logoNote": "only logo is the \"Phoenix\" wordmark SVG (ar ~3:1, flame over the x), no square mark. Note: the site is the Phoenix network (Chelsea/Lawrence/Springfield); it has a Lawrence campus page",
+   "evidence": [
+    "own-zip:01840",
+    "footer: Phoenix Charter Academy Lawrence, 15 Union St, Lawrence MA 01840"
+   ],
+   "source": "agent"
+  },
+  "2501650": {
+   "district": "Abington",
+   "state": "MA",
+   "domain": "abingtonps.org",
+   "url": "https://www.abingtonps.org/",
+   "colors": {
+    "primary": "#1a552a",
+    "secondary": "#005835"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/22812/logo/25625/Abington_Public_Schools_MA_logo.png",
+   "logoNote": "mascot: green script A, 1200x1200",
+   "evidence": [
+    "own-zip:02351",
+    "title Abington Public Schools; phone 781-982-2150"
+   ],
+   "source": "agent"
+  },
+  "2501710": {
+   "district": "Acton-Boxborough",
+   "state": "MA",
+   "domain": "abschools.org",
+   "url": "https://abschools.org/",
+   "colors": {
+    "primary": "#0d3255",
+    "secondary": "#f1c40f"
+   },
+   "logo": "https://image.maxpreps.io/school-mascot/9/4/e/94e70474-400f-4334-ba22-62c983d11bcc.gif?version=636826203000000000&format=png",
+   "logoNote": "AB monogram in gold ring (district mark, same as site footer), 400x400 via MaxPreps",
+   "evidence": [
+    "own-zip:01720",
+    "own-phone:(978)264-4700",
+    "Acton, MA in footer"
+   ],
+   "source": "agent"
+  },
+  "2501740": {
+   "district": "Acushnet",
+   "state": "MA",
+   "domain": "acushnetschools.us",
+   "url": "https://www.acushnetschools.us/",
+   "colors": {
+    "primary": "#141438",
+    "secondary": "#5a5a78"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/14559/logo/15947/Acushnet_Public_Schools_v2_logo_template_300.png",
+   "logoNote": "mascot (bobcat head), navy, 1200x1200 (Apptegy header logo); secondary is a lighter tint, logo is one-colour",
+   "evidence": [
+    "WebFetch: Apptegy header logo \"Acushnet Public Schools\"",
+    "Acushnet is a MA-only town name",
+    "site behind JS challenge; verified via WebFetch/WebSearch"
+   ],
+   "source": "agent"
+  },
+  "2501780": {
+   "district": "Hoosac Valley Regional",
+   "state": "MA",
+   "domain": "hoosacvalley.org",
+   "url": "https://www.hoosacvalley.org/",
+   "colors": {
+    "primary": "#d91b28",
+    "secondary": "#000000"
+   },
+   "logo": "https://resources.finalsite.net/images/v1646076002/hoosacvalleyorg/sksxywbxyplrblwpmg4e/HV-logo-0222.jpg",
+   "logoNote": "monogram: red H with lightning chevrons, 2084x2084 JPG",
+   "evidence": [
+    "own-zip:01225",
+    "own-phone:(413)743-5200"
+   ],
+   "source": "agent"
+  },
+  "2501800": {
+   "district": "Agawam",
+   "state": "MA",
+   "domain": "agawamed.org",
+   "url": "https://www.agawamed.org/",
+   "colors": {
+    "primary": "#ee7622",
+    "secondary": "#53372b"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/5233/logo/1251/Agawam_Logo.png",
+   "logoNote": "monogram: orange/brown block A, 315x414",
+   "evidence": [
+    "own-zip:01030 (Feeding Hills)",
+    "title Agawam Public Schools"
+   ],
+   "source": "agent"
+  },
+  "2501860": {
+   "district": "Amesbury",
+   "state": "MA",
+   "domain": "schools.amesburyma.gov",
+   "url": "https://schools.amesburyma.gov/",
+   "colors": {
+    "primary": "#e60000",
+    "secondary": "#000000"
+   },
+   "logo": "https://resources.finalsite.net/images/v1720712994/schoolsamesburymagov/kyjzl4qhnrdxqjr0ibqu/AmesburyPublicSchools.png",
+   "logoNote": "round mascot badge (Redhawks), 272x273",
+   "evidence": [
+    "own-zip:01913",
+    "Amesbury + MA in page",
+    "district site is a subdomain of the city domain amesburyma.gov (Finalsite, school-only content)"
+   ],
+   "source": "agent"
+  },
+  "2501920": {
+   "district": "Amherst-Pelham",
+   "state": "MA",
+   "domain": "arps.org",
+   "url": "https://www.arps.org/",
+   "colors": {
+    "primary": "#7d1123",
+    "secondary": "#d4af37"
+   },
+   "logo": "https://resources.finalsite.net/images/v1755879582/arpsorg/y3lqprjeocadwwgjulhe/ARPSLogo.png",
+   "logoNote": "seal (maroon ring, gold book), 3375x3375",
+   "evidence": [
+    "own-zip:01002",
+    "Amherst, MA on homepage"
+   ],
+   "source": "agent"
+  },
+  "2501950": {
+   "district": "Andover",
+   "state": "MA",
+   "domain": "aps1.net",
+   "url": "https://www.aps1.net/",
+   "colors": {
+    "primary": "#022c66",
+    "secondary": "#c8880a"
+   },
+   "logo": null,
+   "logoNote": "district site behind Apptegy JS challenge, header logo not retrievable; Andover High mascot from MaxPreps in schoolLogos (269x149)",
+   "evidence": [
+    "search: aps1.net/o/ahs lists 80 Shawsheen Road, Andover, MA 01810, (978)247-5500 (own phone)",
+    "title \"Home | Andover Public Schools\"",
+    "site behind JS challenge; verified via WebFetch/WebSearch"
+   ],
+   "source": "agent"
+  },
+  "2501980": {
+   "district": "Arlington",
+   "state": "MA",
+   "domain": "arlington.k12.ma.us",
+   "url": "https://www.arlington.k12.ma.us/",
+   "colors": {
+    "primary": "#660000",
+    "secondary": "#414141"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F8689564213389f01.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: seal: circular tree/landscape mark, apple-touch-icon 180x180 (trim 163); header logo is a wide SVG wordmark",
+   "evidence": [
+    "own-zip:02476",
+    "k12.ma.us domain"
+   ],
+   "source": "agent"
+  },
+  "2502040": {
+   "district": "Ashburnham-Westminster",
+   "state": "MA",
+   "domain": "awrsd.org",
+   "url": "https://www.awrsd.org/",
+   "colors": {
+    "primary": "#5f7d3f",
+    "secondary": "#ce0101"
+   },
+   "logo": "https://files.smartsites.parentsquare.com/6739/_variants/contain-1440w/header_logo_img_nemglf.png",
+   "logoNote": "apple mark with AWRSD text, 316x196",
+   "evidence": [
+    "own-zip:01430 with MA",
+    "Ashburnham in page"
+   ],
+   "source": "agent"
+  },
+  "2502100": {
+   "district": "Ashland",
+   "state": "MA",
+   "domain": "ashland.k12.ma.us",
+   "url": "https://www.ashland.k12.ma.us/",
+   "colors": {
+    "primary": "#003da5",
+    "secondary": "#e10600"
+   },
+   "logo": "https://resources.finalsite.net/images/v1732540238/ashlandk12maus/wvs0bzrex886b4ohzx9i/APSWebsiteFavicon.png",
+   "logoNote": "monogram: blue/red \"A\" mark (site icon master, not a vendor favicon), 3000x3000",
+   "evidence": [
+    "own-zip:01721",
+    "Ashland, MA on homepage"
+   ],
+   "source": "agent"
+  },
+  "2502110": {
+   "district": "Assabet Valley Regional Vocational Technical",
+   "state": "MA",
+   "domain": "assabet.org",
+   "url": "https://www.assabet.org/",
+   "colors": {
+    "primary": "#0e4c90",
+    "secondary": "#ffce02"
+   },
+   "logo": "https://www.assabet.org/images/logo.png",
+   "logoNote": "crest/badge (A with spear, \"Do. More.\"), 315x315",
+   "evidence": [
+    "own-zip:01752",
+    "own-phone:(508)485-9430",
+    "\"Marlborough, MA\" on homepage"
+   ],
+   "source": "agent"
+  },
+  "2502160": {
+   "district": "Athol-Royalston",
+   "state": "MA",
+   "domain": "arrsd.org",
+   "url": "https://www.arrsd.org/",
+   "colors": {
+    "primary": "#cc0022",
+    "secondary": "#1a1a1a"
+   },
+   "logo": null,
+   "logoNote": "no district logo: site body behind a JS bot challenge; only the title could be read (WebFetch); schoolLogos: Athol Bears wordmark+bear on black square, 1024x1024",
+   "evidence": [
+    "WebFetch title: Home | Athol-Royalston Regional School District",
+    "MaxPreps Athol HS: 2363 Main St, Athol MA 01331"
+   ],
+   "source": "agent"
+  },
+  "2502190": {
+   "district": "Attleboro",
+   "state": "MA",
+   "domain": "attleboroschools.com",
+   "url": "https://www.attleboroschools.com/",
+   "colors": {
+    "primary": "#1138a7",
+    "secondary": "#3333cc"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/11134/logo/12545/APS_Seal_3333cc_white.png",
+   "logoNote": "seal: Attleboro Public Schools circular seal, 1354x1353",
+   "evidence": [
+    "own-zip:02703",
+    "own-phone:(508)222-0012"
+   ],
+   "source": "agent"
+  },
+  "2502220": {
+   "district": "Auburn",
+   "state": "MA",
+   "domain": "auburn.k12.ma.us",
+   "url": "https://www.auburn.k12.ma.us/",
+   "colors": {
+    "primary": "#235093",
+    "secondary": "#000000"
+   },
+   "logo": "https://image.maxpreps.io/school-mascot/2/8/c/28cfdd22-3b5e-4e76-80e9-207e3e1174c1.gif?version=635978697000000000&format=png",
+   "logoNote": "Auburn Rockets block A mascot (MaxPreps, Auburn High), 1556x1024; district header lockup (A + wordmark, 461x100) too small to crop",
+   "evidence": [
+    "own-zip:01501 with MA",
+    "Auburn in page"
+   ],
+   "source": "agent"
+  },
+  "2502250": {
+   "district": "Avon",
+   "state": "MA",
+   "domain": "avon.k12.ma.us",
+   "url": "https://www.avon.k12.ma.us/",
+   "colors": {
+    "primary": "#f07800",
+    "secondary": "#134fb9"
+   },
+   "logo": "https://resources.finalsite.net/images/v1790253595/avonk12maus/rp7iyymxa5d3xbefinuj/AVONPUBLICSCHOOLLOGO_1.png",
+   "logoNote": "badge: orange \"A\" in black ring \"Avon Public Schools\", 1024x1024",
+   "evidence": [
+    "own-zip:02322",
+    "Avon, MA on homepage"
+   ],
+   "source": "agent"
+  },
+  "2502310": {
+   "district": "Barnstable",
+   "state": "MA",
+   "domain": "barnstable.k12.ma.us",
+   "url": "https://www.barnstable.k12.ma.us/",
+   "colors": {
+    "primary": "#203277",
+    "secondary": "#bf281a"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F8b06dfea4c30e3d4.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: figure mark + BARNSTABLE PUBLIC SCHOOLS lockup, 2844x1237 (2.3:1); crop: mark is on the left",
+   "evidence": [
+    "own-zip:02601"
+   ],
+   "source": "agent"
+  },
+  "2502400": {
+   "district": "Bedford",
+   "state": "MA",
+   "domain": "bedfordps.org",
+   "url": "https://www.bedfordps.org/",
+   "colors": {
+    "primary": "#0000b1",
+    "secondary": "#222222"
+   },
+   "logo": "https://image.maxpreps.io/school-mascot/9/d/e/9de39ca5-c60b-41f6-8dcf-1517e3cf6950.gif?version=637066515600000000&format=png",
+   "logoNote": "Buccaneer mascot (MaxPreps, Bedford High), 417x416; site returns Cloudflare 403 to scripts",
+   "evidence": [
+    "search: district at 97 McMahon Road, Bedford MA 01730 with bedfordps.org (job postings, Google Sites under bedfordps.org)"
+   ],
+   "source": "agent"
+  },
+  "2502430": {
+   "district": "Belchertown",
+   "state": "MA",
+   "domain": "belchertownps.org",
+   "url": "https://www.belchertownps.org/",
+   "colors": {
+    "primary": "#1d0d6f",
+    "secondary": "#f6aa49"
+   },
+   "logo": "https://www.belchertownps.org/wp-content/uploads/2023/01/bps_logo_seal.png",
+   "logoNote": "seal: Belchertown town seal (full colour), 376x376",
+   "evidence": [
+    "own-zip:01007",
+    "Belchertown, MA on homepage"
+   ],
+   "source": "agent"
+  },
+  "2502460": {
+   "district": "Bellingham",
+   "state": "MA",
+   "domain": "bellinghamk12.org",
+   "url": "https://www.bellinghamk12.org/",
+   "colors": {
+    "primary": "#00498c",
+    "secondary": "#18288d"
+   },
+   "logo": "https://files.smartsites.parentsquare.com/11719/footer_logo_img_vv7ppeciiq68clnfhkm.png",
+   "logoNote": "monogram (B in compass rose), 160x160 footer logo (header version is only 93x100)",
+   "evidence": [
+    "own-zip:02019",
+    "\"Bellingham, MA\" on homepage",
+    "bellinghamschools.org is Bellingham WA - rejected"
+   ],
+   "source": "agent"
+  },
+  "2502490": {
+   "district": "Belmont",
+   "state": "MA",
+   "domain": "belmont.k12.ma.us",
+   "url": "https://www.belmont.k12.ma.us/",
+   "colors": {
+    "primary": "#8f0018",
+    "secondary": "#034cb2"
+   },
+   "logo": null,
+   "logoNote": "no district logo: site body behind a JS bot challenge; only the title could be read (WebFetch); schoolLogos: Marauder (pirate) head with B, 500x426",
+   "evidence": [
+    "WebFetch title: Home | Belmont",
+    "k12.ma.us domain",
+    "Wikipedia + DESE: 644 Pleasant St, Belmont MA 02478"
+   ],
+   "source": "agent"
+  },
+  "2502520": {
+   "district": "Berkley",
+   "state": "MA",
+   "domain": "berkleypublicschools.org",
+   "url": "https://www.berkleypublicschools.org/",
+   "colors": {
+    "primary": "#001b64",
+    "secondary": "#e7af52"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/10943/logo/12361/logo_berkley-web.png",
+   "logoNote": "mascot: hawk head, 1200x960",
+   "evidence": [
+    "own-zip:02779",
+    "Berkley MA (berkleyschools.org is Michigan, rejected)"
+   ],
+   "source": "agent"
+  },
+  "2502530": {
+   "district": "Berkshire Hills",
+   "state": "MA",
+   "domain": "bhrsd.org",
+   "url": "https://bhrsd.org/",
+   "colors": {
+    "primary": "#13362f",
+    "secondary": "#650b1f"
+   },
+   "logo": null,
+   "logoNote": "no usable mark: header is a white wordmark lockup (398x110) and footer a white tree/mountain mark only 158px, both invisible on white; Monument Mountain has no MaxPreps mascot",
+   "evidence": [
+    "homepage: \"regional K-12 district for Great Barrington, Stockbridge and West Stockbridge\"",
+    "Great Barrington is MA-only town name"
+   ],
+   "source": "agent"
+  },
+  "2502580": {
+   "district": "Berlin-Boylston",
+   "state": "MA",
+   "domain": "bbrsd.org",
+   "url": "https://www.bbrsd.org/",
+   "colors": {
+    "primary": "#056839",
+    "secondary": "#6e9a6e"
+   },
+   "logo": "https://resources.finalsite.net/images/v1696507843/bbrsdorg/a1n6ka3znjmdpeebfund/BerlinBoylstonRegionalSchoolDistrictSeal.png",
+   "logoNote": "seal, 351x265 (trimmed 240x240)",
+   "evidence": [
+    "own-zip:01505",
+    "title \"Berlin-Boylston Regional School District\""
+   ],
+   "source": "agent"
+  },
+  "2502640": {
+   "district": "Beverly",
+   "state": "MA",
+   "domain": "beverlyschools.org",
+   "url": "https://www.beverlyschools.org/",
+   "colors": {
+    "primary": "#cc6c24",
+    "secondary": "#1a1a1a"
+   },
+   "logo": "https://3.files.edl.io/6c35/25/07/08/220220-723c95cd-17b7-406b-b796-053ec12099ea.png",
+   "logoNote": "circular seal with sailing ship, 271x270 (header image)",
+   "evidence": [
+    "own-zip:01915",
+    "Beverly, MA in footer"
+   ],
+   "source": "agent"
+  },
+  "2502670": {
+   "district": "Billerica",
+   "state": "MA",
+   "domain": "billericak12.com",
+   "url": "https://billericak12.com/",
+   "colors": {
+    "primary": "#134434",
+    "secondary": "#1f843c"
+   },
+   "logo": "https://imagedelivery.net/Y8_7K1-lbfv2_Boh-DDyAg/0617cc7d-b743-45cd-136c-d1ba18a7f000/w=1024",
+   "logoNote": "seal: Billerica Public Schools green seal, 1024x1008 (Cloudflare Images, w=1024 is native-size request)",
+   "evidence": [
+    "own-zip:01821",
+    "Billerica phones 978-528-xxxx"
+   ],
+   "source": "agent"
+  },
+  "2502710": {
+   "district": "Blackstone Valley Regional Vocational Technical",
+   "state": "MA",
+   "domain": "valleytech.k12.ma.us",
+   "url": "https://www.valleytech.k12.ma.us/",
+   "colors": {
+    "primary": "#3c1763",
+    "secondary": "#373737"
+   },
+   "logo": null,
+   "logoNote": "site logo is white-only BVT wordmark (mainlogo.png, 356x163) and purple BVT favicon 199x67 (ar 3.0); MaxPreps image is a lacrosse banner",
+   "evidence": [
+    "own-zip:01568 with MA",
+    "own-phone:(508)529-7758"
+   ],
+   "source": "agent"
+  },
+  "2502715": {
+   "district": "Blackstone-Millville",
+   "state": "MA",
+   "domain": "bmrsd.net",
+   "url": "https://www.bmrsd.net/",
+   "colors": {
+    "primary": "#4b2e83",
+    "secondary": "#f0a830"
+   },
+   "logo": null,
+   "logoNote": "no usable mark found: site behind bot challenge, no district app; MaxPreps Chargers image says \"BASEBALL\" (rejected)",
+   "evidence": [
+    "own-zip:01504 (search snippet of site footer: 200 Lincoln St, Blackstone, MA 01504)",
+    "site behind Finalsite/Apptegy bot challenge; verified from search-indexed pages of the domain",
+    "colors purple & gold per school listings"
+   ],
+   "source": "agent"
+  },
+  "2502740": {
+   "district": "Blue Hills Regional Vocational Technical",
+   "state": "MA",
+   "domain": "bluehills.org",
+   "url": "https://www.bluehills.org/",
+   "colors": {
+    "primary": "#0060af",
+    "secondary": "#0ba14b"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F264cba2bb654b273.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: lockup 1057x196: crop: mark is on the left (blue/green mountains); mark is small after crop, MaxPreps HS mark in schoolLogos as backup",
+   "evidence": [
+    "own-phone:(781)828-5800 on /about/contact-us"
+   ],
+   "source": "agent"
+  },
+  "2502790": {
+   "district": "Boston",
+   "state": "MA",
+   "domain": "bostonpublicschools.org",
+   "url": "https://www.bostonpublicschools.org/",
+   "colors": {
+    "primary": "#1d3557",
+    "secondary": "#286eb7"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F75373c9e5fbd4263.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: svg; long wordmark with small running-figure mark; crop: mark is on the left (small). Raster Logo1.png is white-only 183x76",
+   "evidence": [
+    "own-zip:02119"
+   ],
+   "source": "agent"
+  },
+  "2502820": {
+   "district": "Bourne",
+   "state": "MA",
+   "domain": "bourneps.org",
+   "url": "https://www.bourneps.org/",
+   "colors": {
+    "primary": "#5424b4",
+    "secondary": "#a138ce"
+   },
+   "logo": "https://resources.finalsite.net/images/v1749519099/bournepsorg/azec0v1p3mmysoi4gsql/Helm_Final.png",
+   "logoNote": "ship wheel with B and arched wordmark, 1366x1368",
+   "evidence": [
+    "own-zip:02532"
+   ],
+   "source": "agent"
+  },
+  "2502940": {
+   "district": "Braintree",
+   "state": "MA",
+   "domain": "braintreeschools.org",
+   "url": "https://www.braintreeschools.org/",
+   "colors": {
+    "primary": "#21409a",
+    "secondary": "#1e2b99"
+   },
+   "logo": null,
+   "logoNote": "no square district mark: Google Sites header is a wide BPS wordmark banner (800x150); Braintree High B from MaxPreps in schoolLogos",
+   "evidence": [
+    "own-zip:02184",
+    "title Braintree Public Schools"
+   ],
+   "source": "agent"
+  },
+  "2503030": {
+   "district": "Bridgewater-Raynham",
+   "state": "MA",
+   "domain": "bridge-rayn.org",
+   "url": "https://www.bridge-rayn.org/",
+   "colors": {
+    "primary": "#90160f",
+    "secondary": "#062489"
+   },
+   "logo": "https://image.maxpreps.io/school-mascot/e/0/0/e0076a82-51b4-4bd3-a330-ff3a4716f43b.gif?version=635796343800000000&format=png",
+   "logoNote": "Trojan head mascot (MaxPreps, Bridgewater-Raynham Regional HS), 500x500; district header is a light seal+wordmark lockup for dark backgrounds",
+   "evidence": [
+    "own-zip:02324 with MA",
+    "own-phone:(508)279-2140",
+    "Bridgewater + Raynham in page"
+   ],
+   "source": "agent"
+  },
+  "2503070": {
+   "district": "Bristol County Agricultural",
+   "state": "MA",
+   "domain": "bristolaggie.org",
+   "url": "https://www.bristolaggie.org/",
+   "colors": {
+    "primary": "#7a1a32",
+    "secondary": "#e8b923"
+   },
+   "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/77/de/f4/77def4d3-c623-0523-a668-2943eec5b280/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.jpeg/512x512bb.png",
+   "logoNote": "seal: maroon \"B 1912 Cultivating Excellence\" circle, 512x512 from the school's own App Store app (site is behind a bot challenge)",
+   "evidence": [
+    "directory: 135 Center St, Dighton MA 02715, phone (508)669-6744, site bristolaggie.org",
+    "own-zip:02715 (via search snippets; site behind Finalsite challenge)"
+   ],
+   "source": "agent"
+  },
+  "2503080": {
+   "district": "Bristol-Plymouth Regional Vocational Technical",
+   "state": "MA",
+   "domain": "bptech.org",
+   "url": "https://www.bptech.org/",
+   "colors": {
+    "primary": "#03406e",
+    "secondary": "#7ad3f6"
+   },
+   "logo": "https://resources.finalsite.net/images/v1716323358/bptechorg/wku28prhkdv4ze6viai6/bplogo21.png",
+   "logoNote": "seal, 200x200",
+   "evidence": [
+    "own-zip:02780",
+    "own-phone:(508)823-5151"
+   ],
+   "source": "agent"
+  },
+  "2503090": {
+   "district": "Brockton",
+   "state": "MA",
+   "domain": "bpsma.org",
+   "url": "https://www.bpsma.org/",
+   "colors": {
+    "primary": "#b40c24",
+    "secondary": "#3c3c3c"
+   },
+   "logo": "https://www.bpsma.org/pics/school_logo.png",
+   "logoNote": "circular seal with B, 236x236",
+   "evidence": [
+    "own-zip:02301",
+    "Brockton, MA in footer"
+   ],
+   "source": "agent"
+  },
+  "2503150": {
+   "district": "Brookline",
+   "state": "MA",
+   "domain": "psbma.org",
+   "url": "https://www.psbma.org/",
+   "colors": {
+    "primary": "#0a446b",
+    "secondary": "#000000"
+   },
+   "logo": "https://image.maxpreps.io/school-mascot/8/e/4/8e40ddf2-ef8e-4fb9-9b27-fe179ecaa0c4.gif?format=png",
+   "logoNote": "mascot: Brookline Warriors helmet (MaxPreps, 400x400; Brookline High is the only school in input). District mark is a long wordmark (5395x1428) and a 50px favicon seal",
+   "evidence": [
+    "own-zip:02445",
+    "title \"Brookline, MA School District\"; brookline.k12.ma.us redirects here"
+   ],
+   "source": "agent"
+  },
+  "2503240": {
+   "district": "Burlington",
+   "state": "MA",
+   "domain": "bpsk12.org",
+   "url": "https://www.bpsk12.org/",
+   "colors": {
+    "primary": "#9b1c25",
+    "secondary": "#3a2850"
+   },
+   "logo": "https://image.maxpreps.io/school-mascot/1/f/6/1f6b93c5-739d-4612-a4bf-bee21631ba07.gif?version=637066515600000000&format=png",
+   "logoNote": "Red Devils B mascot (MaxPreps, Burlington High), 412x410; district site logo is a long wordmark only",
+   "evidence": [
+    "own-zip:01803 with MA",
+    "Burlington in page"
+   ],
+   "source": "agent"
+  },
+  "2503270": {
+   "district": "Cambridge",
+   "state": "MA",
+   "domain": "cpsd.us",
+   "url": "https://www.cpsd.us/",
+   "colors": {
+    "primary": "#df3226",
+    "secondary": "#ffb81c"
+   },
+   "logo": "https://resources.finalsite.net/images/v1767645472/cpsdus/cpsdus/ibg099ehtpnqzbspqxfj/cps_logo.png",
+   "logoNote": "mark: multicolour dot cluster on pale-cyan square, 343x266 (abstract; check it reads in a circle)",
+   "evidence": [
+    "own-zip:02141",
+    "Cambridge, MA on homepage"
+   ],
+   "source": "agent"
+  },
+  "2503300": {
+   "district": "Canton",
+   "state": "MA",
+   "domain": "cantonma.org",
+   "url": "https://www.cantonma.org/",
+   "colors": {
+    "primary": "#194737",
+    "secondary": "#1b1b1b"
+   },
+   "logo": "https://image.maxpreps.io/school-mascot/b/4/d/b4d6bbe8-fffe-49d1-acf4-fab1c1c8a32d.gif?format=png",
+   "logoNote": "monogram (green block C with CANTON), 1024x883 MaxPreps copy of the same C mark used in the district header lockup (header logo.png 566x125 has the C at only ~122px)",
+   "evidence": [
+    "own-zip:02021",
+    "own-phone:(781)821-5050",
+    "\"Canton, MA\" on homepage"
+   ],
+   "source": "agent"
+  },
+  "2503310": {
+   "district": "Cape Cod Regional Vocational Technical",
+   "state": "MA",
+   "domain": "capetech.us",
+   "url": "https://www.capetech.us/",
+   "colors": {
+    "primary": "#690c0d",
+    "secondary": "#1b1b1b"
+   },
+   "logo": "https://cdn.prod.website-files.com/5d014347ec964660d52eb302/5fda3df7da693a24302a1525_Untitled-1.png",
+   "logoNote": "mascot/monogram: maroon C shield, 415x477",
+   "evidence": [
+    "own-zip:02645",
+    "own-phone:(508)432-4500"
+   ],
+   "source": "agent"
+  },
+  "2503360": {
+   "district": "Carver",
+   "state": "MA",
+   "domain": "carver.org",
+   "url": "https://carver.org/",
+   "colors": {
+    "primary": "#59000d",
+    "secondary": "#b5b0b2"
+   },
+   "logo": "https://carver.org/wp-content/uploads/2026/09/cropped-CARVER-MIDDLE-HIGH-SCHOOL-LOGOS-500-x-500-px-3.png",
+   "logoNote": "Town of Carver seal in maroon, used as the district site icon and footer mark, 512x512 (Crusaders mascot on site is only 150x130)",
+   "evidence": [
+    "phone exchange (508) 866-6100 (Carver) in footer",
+    "Carver Public Schools footer; seal reads Town of Carver Massachusetts",
+    "page title: Home of the Crusaders and Coyotes"
+   ],
+   "source": "agent"
+  },
+  "2503390": {
+   "district": "Central Berkshire",
+   "state": "MA",
+   "domain": "cbrsd.org",
+   "url": "https://www.cbrsd.org/",
+   "colors": {
+    "primary": "#0057a7",
+    "secondary": "#1c1c1c"
+   },
+   "logo": null,
+   "logoNote": "no district mark: theme logo is a vendor \"Your School\" placeholder; using Wahconah mascot for the high school",
+   "evidence": [
+    "own-zip:01226",
+    "Dalton, MA on homepage",
+    "nav colour #0057a7 in theme CSS"
+   ],
+   "source": "agent"
+  },
+  "2503510": {
+   "district": "Chelmsford",
+   "state": "MA",
+   "domain": "chelmsfordschools.org",
+   "url": "https://chelmsfordschools.org/",
+   "colors": {
+    "primary": "#7b2e3d",
+    "secondary": "#572932"
+   },
+   "logo": "https://chelmsfordschools.org/wp-content/themes/chelmsforddistrict/apple-touch-icon.png",
+   "logoNote": "mascot (lion head in shield), apple-touch-icon 180x180",
+   "evidence": [
+    "own-zip:01824",
+    "own-zip:01863",
+    "\"Chelmsford, MA\" on homepage"
+   ],
+   "source": "agent"
+  },
+  "2503540": {
+   "district": "Chelsea",
+   "state": "MA",
+   "domain": "chelseaschools.com",
+   "url": "https://www.chelseaschools.com/",
+   "colors": {
+    "primary": "#be1c2d",
+    "secondary": "#1f1f1f"
+   },
+   "logo": "https://resources.finalsite.net/images/v1687528880/chelseaschoolscom/bahx3uux5uuhm2mgs4wi/CPSlogo_jpg_150ppi_medium_Final_Final.jpg",
+   "logoNote": "Bridge to Success lockup 1138x452 (2.5:1); crop: bridge mark is on the left",
+   "evidence": [
+    "own-zip:02150",
+    "Chelsea, MA in footer"
+   ],
+   "source": "agent"
+  },
+  "2503660": {
+   "district": "Chicopee",
+   "state": "MA",
+   "domain": "chicopeeps.org",
+   "url": "https://www.chicopeeps.org/",
+   "colors": {
+    "primary": "#1f3656",
+    "secondary": "#ad141f"
+   },
+   "logo": "https://cdn.schoolblocks.com/organizations/35311abf-6efa-4d70-9f69-ef12d19796ca/terraces/24379/Copy%20of%20CPS%20Logo_8wopyK4.png",
+   "logoNote": "mark: navy/green tree mark (from CPS logo lockup), 290x290 (trim 199x198)",
+   "evidence": [
+    "own-zip:01013",
+    "title Chicopee Public Schools"
+   ],
+   "source": "agent"
+  },
+  "2503750": {
+   "district": "Clinton",
+   "state": "MA",
+   "domain": "clinton.k12.ma.us",
+   "url": "https://www.clinton.k12.ma.us/",
+   "colors": {
+    "primary": "#118b1c",
+    "secondary": "#f1ee00"
+   },
+   "logo": "https://files.smartsites.parentsquare.com/11841/header_logo_img_ooua68o9paqq8ndjfei.png",
+   "logoNote": "mascot (Gael with CLINTON pennant), 300x300 (trimmed 216x292)",
+   "evidence": [
+    "own-zip:01510",
+    "\"Clinton, MA\" on homepage"
+   ],
+   "source": "agent"
+  },
+  "2503780": {
+   "district": "Cohasset",
+   "state": "MA",
+   "domain": "cohassetk12.org",
+   "url": "https://www.cohassetk12.org/",
+   "colors": {
+    "primary": "#223fab",
+    "secondary": "#989898"
+   },
+   "logo": "https://resources.finalsite.net/images/v1710527226/cohassetk12org/jmnv0r1dz7z2wtfo84fb/Cohasset_School_Wheel1.png",
+   "logoNote": "ship wheel seal, 1800x1800",
+   "evidence": [
+    "own-zip:02025"
+   ],
+   "source": "agent"
+  },
+  "2503840": {
+   "district": "Concord",
+   "state": "MA",
+   "domain": "concordps.org",
+   "url": "https://www.concordps.org/",
+   "colors": {
+    "primary": "#7b2026",
+    "secondary": "#d2c7b3"
+   },
+   "logo": "https://resources.finalsite.net/images/v1728543766/concordpsorg/t5rfvdyalnh8iyd5qu9u/31742_ConcordPublicSchools_UP-011.jpg",
+   "logoNote": "round seal (Old North Bridge), Concord Public Schools / Concord-Carlisle RSD, 2166x2166 JPEG",
+   "evidence": [
+    "own-zip:01742",
+    "Concord + MA in page",
+    "footer 120 Meriam Rd, Concord MA (shared Concord / Concord-Carlisle site)"
+   ],
+   "source": "agent"
+  },
+  "2503870": {
+   "district": "Concord-Carlisle",
+   "state": "MA",
+   "domain": "concordcarlisle.org",
+   "url": "https://www.concordcarlisle.org/",
+   "colors": {
+    "primary": "#7b2026",
+    "secondary": "#f0c030"
+   },
+   "logo": "https://resources.finalsite.net/images/v1713367330/concordpsorg/matlbhaa4v2ip0e8rf1b/Favicon.png",
+   "logoNote": "monogram: maroon interlocked diamond mark of Concord PS / Concord-Carlisle RSD (shared site), 512x512; CCHS seal exists only at 122px",
+   "evidence": [
+    "own-zip:01742",
+    "own-phone:(978)318-1400",
+    "Concord, MA on homepage"
+   ],
+   "source": "agent"
+  },
+  "2503990": {
+   "district": "Danvers",
+   "state": "MA",
+   "domain": "danverspublicschools.org",
+   "url": "https://danverspublicschools.org/",
+   "colors": {
+    "primary": "#0051ba",
+    "secondary": "#6092d4"
+   },
+   "logo": "https://wpdanversps.s3.amazonaws.com/danversps/wp-content/uploads/2023/12/18211225/Danvers-logo1white-txt-1.png",
+   "logoNote": "monogram (blue block D with Danvers banner), 150x135 - just at the size floor",
+   "evidence": [
+    "WebFetch: 64 Cabot Road, Danvers, MA 01923, 978-777-4539",
+    "search: danverspublicschools.org official site (danvers.k12.ma.us did not respond)"
+   ],
+   "source": "agent"
+  },
+  "2504020": {
+   "district": "Dartmouth",
+   "state": "MA",
+   "domain": "dartmouth.school",
+   "url": "https://www.dartmouth.school/",
+   "colors": {
+    "primary": "#005f2f",
+    "secondary": "#1a1a1a"
+   },
+   "logo": null,
+   "logoNote": "only logo is D1 block mark at 75x97 (below 150): https://resources.finalsite.net/images/v1730386422/dartmouthschool/e6hpj3ggsd9g2ezvujrh/D1-110pxnb.png",
+   "evidence": [
+    "own-zip:02748"
+   ],
+   "source": "agent"
+  },
+  "2504050": {
+   "district": "Dedham",
+   "state": "MA",
+   "domain": "dedham.k12.ma.us",
+   "url": "https://dedham.k12.ma.us/",
+   "colors": {
+    "primary": "#640924",
+    "secondary": "#262021"
+   },
+   "logo": "https://files.smartsites.parentsquare.com/12630/seal%20about%20history_1777995583.png",
+   "logoNote": "mascot: maroon block D with Dedham script, 526x457 canvas (trim 273x280); header copy is only 99x100",
+   "evidence": [
+    "own-zip:02026",
+    "k12.ma.us domain"
+   ],
+   "source": "agent"
+  },
+  "2504140": {
+   "district": "Dennis-Yarmouth",
+   "state": "MA",
+   "domain": "dy-regional.k12.ma.us",
+   "url": "https://www.dy-regional.k12.ma.us/",
+   "colors": {
+    "primary": "#153724",
+    "secondary": "#505155"
+   },
+   "logo": "https://posts.parentsquare.com/inline_images_b0b5b1d69f7c1067_1792591799950-DY+Dolphin+Logo+Full+Color+%281%29.png",
+   "logoNote": "DY monogram with dolphin, 1680x1438 (same mark as site header logo)",
+   "evidence": [
+    "own-zip:02664 with MA",
+    "South Yarmouth in page"
+   ],
+   "source": "agent"
+  },
+  "2504200": {
+   "district": "Dighton-Rehoboth",
+   "state": "MA",
+   "domain": "drregional.org",
+   "url": "https://www.drregional.org/",
+   "colors": {
+    "primary": "#1f5c2e",
+    "secondary": "#f2c400"
+   },
+   "logo": "https://image.maxpreps.io/school-mascot/c/6/0/c60f76b7-85c7-4707-8f28-d905722bb077.gif?version=636917890800000000&format=png",
+   "logoNote": "monogram: green/gold \"DR\" with falcon (Dighton-Rehoboth Falcons), 400x400 via MaxPreps; pale yellow gradient background",
+   "evidence": [
+    "own-zip:02764 (2700 Regional Rd, North Dighton)",
+    "site behind Finalsite/Apptegy bot challenge; verified from search-indexed pages of the domain",
+    "colors green & gold per MIAA"
+   ],
+   "source": "agent"
+  },
+  "2504230": {
+   "district": "Douglas",
+   "state": "MA",
+   "domain": "douglasps.net",
+   "url": "https://www.douglasps.net/",
+   "colors": {
+    "primary": "#081a79",
+    "secondary": "#d98c1f"
+   },
+   "logo": null,
+   "logoNote": "district site behind Apptegy JS challenge, header logo not retrievable; Douglas High tiger from MaxPreps in schoolLogos (221x211)",
+   "evidence": [
+    "douglas.k12.ma.us 301-redirects to www.douglasps.net",
+    "search: hs.douglasps.net lists 33 Davis Street, Douglas, MA 01516",
+    "site behind JS challenge; verified via WebFetch/WebSearch"
+   ],
+   "source": "agent"
+  },
+  "2504290": {
+   "district": "Dover-Sherborn",
+   "state": "MA",
+   "domain": "doversherborn.org",
+   "url": "https://www.doversherborn.org/",
+   "colors": {
+    "primary": "#0c0c84",
+    "secondary": "#ffd200"
+   },
+   "logo": "https://resources.finalsite.net/images/v1673464639/doversherborn/mza6nvjzfmmlqcwph55o/DS_websitelogo1.png",
+   "logoNote": "DS monogram, 1864x1886",
+   "evidence": [
+    "own-zip:02030"
+   ],
+   "source": "agent"
+  },
+  "2504320": {
+   "district": "Dracut",
+   "state": "MA",
+   "domain": "dracutps.org",
+   "url": "https://www.dracutps.org/",
+   "colors": {
+    "primary": "#042a57",
+    "secondary": "#0e74bc"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/4731/logo/6710/Dracut.png",
+   "logoNote": "seal: Town of Dracut Public Schools, 595x595",
+   "evidence": [
+    "own-zip:01826",
+    "title Dracut Public Schools"
+   ],
+   "source": "agent"
+  },
+  "2504360": {
+   "district": "Dudley-Charlton Reg",
+   "state": "MA",
+   "domain": "dcrsd.org",
+   "url": "https://www.dcrsd.org/",
+   "colors": {
+    "primary": "#660000",
+    "secondary": "#c5b358"
+   },
+   "logo": "https://resources.finalsite.net/images/v1687463842/dudley/y9fylrfxcfminmn0daut/DC-Logo_2.png",
+   "logoNote": "crest with D C and torch, 235x334",
+   "evidence": [
+    "own-zip:01571",
+    "Dudley + Charlton + MA in page"
+   ],
+   "source": "agent"
+  },
+  "2504410": {
+   "district": "Duxbury",
+   "state": "MA",
+   "domain": "duxbury.k12.ma.us",
+   "url": "https://www.duxbury.k12.ma.us/",
+   "colors": {
+    "primary": "#00573f",
+    "secondary": "#000000"
+   },
+   "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/13/64/4f/13644fdb-471b-3f70-3c71-7687a04a9883/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.jpeg/512x512bb.png",
+   "logoNote": "monogram: green/black block \"D\" (district's own App Store app icon), 512x512",
+   "evidence": [
+    "own-zip:02332 (93 Chandler St, Duxbury MA 02332 on site)",
+    "site behind Finalsite/Apptegy bot challenge; verified from search-indexed pages of the domain"
+   ],
+   "source": "agent"
+  },
+  "2504440": {
+   "district": "East Bridgewater",
+   "state": "MA",
+   "domain": "ebps.net",
+   "url": "https://www.ebps.net/",
+   "colors": {
+    "primary": "#0c2454",
+    "secondary": "#cdb96c"
+   },
+   "logo": "https://www.ebps.net/pics/school_logo.png",
+   "logoNote": "mascot (Viking head), 142x196",
+   "evidence": [
+    "own-zip:02333",
+    "\"East Bridgewater, MA\" on homepage"
+   ],
+   "source": "agent"
+  },
+  "2504560": {
+   "district": "Nauset",
+   "state": "MA",
+   "domain": "nausetschools.org",
+   "url": "https://www.nausetschools.org/",
+   "colors": {
+    "primary": "#181617",
+    "secondary": "#f9b129"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/21918/logo/24732/logo_Nauset-web.png",
+   "logoNote": "monogram: black/gold N, 1200x1200",
+   "evidence": [
+    "own-zip:02653",
+    "title Nauset Public Schools"
+   ],
+   "source": "agent"
+  },
+  "2504590": {
+   "district": "Easthampton",
+   "state": "MA",
+   "domain": "epsd.us",
+   "url": "https://www.epsd.us/",
+   "colors": {
+    "primary": "#891633",
+    "secondary": "#b18189"
+   },
+   "logo": "https://irp.cdn-website.com/f1f160f2/dms3rep/multi/9766a07dc84b6630714e2bb95dd3a28f.png",
+   "logoNote": "mascot: maroon eagle, 275x275 (trim 250x206)",
+   "evidence": [
+    "own-zip:01027",
+    "own-phone:(413)529-1585",
+    "easthamptonschools.org is NY, rejected"
+   ],
+   "source": "agent"
+  },
+  "2504620": {
+   "district": "Easton",
+   "state": "MA",
+   "domain": "eastonmaschools.org",
+   "url": "https://eastonmaschools.org/",
+   "colors": {
+    "primary": "#835b2b",
+    "secondary": "#4e4e4e"
+   },
+   "logo": "https://imagedelivery.net/Y8_7K1-lbfv2_Boh-DDyAg/4154fe73-5a5d-4a34-d44b-da6f54283d00/public",
+   "logoNote": "stacked logo: arch + oak tree over EASTON PUBLIC SCHOOLS, 400x400 (trim 342x252)",
+   "evidence": [
+    "footer 48 Spooner St, North Easton MA 02356 (via WebFetch; curl gets 403)",
+    "own-phone:(508)230-3222 on homepage (search snippet)",
+    "easton.k12.ma.us is the older domain"
+   ],
+   "source": "agent"
+  },
+  "2504770": {
+   "district": "Everett",
+   "state": "MA",
+   "domain": "everettpublicschools.org",
+   "url": "https://www.everettpublicschools.org/",
+   "colors": {
+    "primary": "#cc0022",
+    "secondary": "#034cb2"
+   },
+   "logo": null,
+   "logoNote": "header image is an EPS banner with the superintendent name, not a logo; no square mark found; schoolLogos: E in crimson oval, 397x251",
+   "evidence": [
+    "own-zip:02149",
+    "Everett, MA in footer"
+   ],
+   "source": "agent"
+  },
+  "2504800": {
+   "district": "Fairhaven",
+   "state": "MA",
+   "domain": "fairhavenps.org",
+   "url": "https://www.fairhavenps.org/",
+   "colors": {
+    "primary": "#011379",
+    "secondary": "#010b46"
+   },
+   "logo": "https://cdnsm5-ss16.sharpschool.com/UserFiles/Servers/Server_106444/Image/FPS_logo_FINAL.png",
+   "logoNote": "round district seal, 150x150 (exactly at minimum)",
+   "evidence": [
+    "own-zip:02719 with MA",
+    "Fairhaven in page"
+   ],
+   "source": "agent"
+  },
+  "2504830": {
+   "district": "Fall River",
+   "state": "MA",
+   "domain": "fallriverschools.org",
+   "url": "https://www.fallriverschools.org/",
+   "colors": {
+    "primary": "#003e7e",
+    "secondary": "#000000"
+   },
+   "logo": "https://resources.finalsite.net/images/v1528734764/fallriverschoolsorg/aja5u60zgtdvz46t0jpn/transparent_frps_logo.png",
+   "logoNote": "seal: Fall River Public Schools clock-tower seal, 521x353 (ar 1.48)",
+   "evidence": [
+    "own-zip:02720",
+    "Fall River, MA on homepage"
+   ],
+   "source": "agent"
+  },
+  "2504860": {
+   "district": "Falmouth",
+   "state": "MA",
+   "domain": "falmouth.k12.ma.us",
+   "url": "https://www.falmouth.k12.ma.us/",
+   "colors": {
+    "primary": "#800000",
+    "secondary": "#0f0f0f"
+   },
+   "logo": "https://cdnsm5-ss20.sharpschool.com/UserFiles/Servers/Server_6135882/Image/logo/logo.png",
+   "logoNote": "seal (clipper ship, \"Falmouth Public Schools\"), 509x510, black line art; maroon F apple-touch-icon is 180px alternative",
+   "evidence": [
+    "\"Falmouth, MA\" on homepage"
+   ],
+   "source": "agent"
+  },
+  "2504890": {
+   "district": "Fitchburg",
+   "state": "MA",
+   "domain": "fitchburg.k12.ma.us",
+   "url": "https://www.fitchburg.k12.ma.us/",
+   "colors": {
+    "primary": "#cc0022",
+    "secondary": "#1a1a1a"
+   },
+   "logo": null,
+   "logoNote": "Google Sites: logo images are served from googleusercontent and return 403 to direct fetch; schoolLogos: F with Red Raider helmet, 400x400",
+   "evidence": [
+    "own-zip:01420",
+    "Fitchburg, MA on page"
+   ],
+   "source": "agent"
+  },
+  "2504950": {
+   "district": "Foxborough",
+   "state": "MA",
+   "domain": "foxborough.k12.ma.us",
+   "url": "https://www.foxborough.k12.ma.us/",
+   "colors": {
+    "primary": "#022c66",
+    "secondary": "#c8880a"
+   },
+   "logo": null,
+   "logoNote": "only logo is the FPS monogram at 109x114 (logo--blue.png / logo--gold.png), below 150px; MaxPreps has no Foxborough mascot",
+   "evidence": [
+    "Foxborough + MA in page",
+    "contact page lists central office lines 508-543-16xx (district exchange)",
+    "60 South St, Foxborough 02035 per search"
+   ],
+   "source": "agent"
+  },
+  "2504980": {
+   "district": "Framingham",
+   "state": "MA",
+   "domain": "framingham.k12.ma.us",
+   "url": "https://framingham.k12.ma.us/",
+   "colors": {
+    "primary": "#2f2a95",
+    "secondary": "#f7941d"
+   },
+   "logo": null,
+   "logoNote": "district mark is a lockup (371x100) whose \"F\" squares are under 100px: crop: mark is on the left, too small; Flyers mascot given for the high school",
+   "evidence": [
+    "Framingham, MA on homepage",
+    "own-zip not on homepage"
+   ],
+   "source": "agent"
+  },
+  "2505010": {
+   "district": "Franklin",
+   "state": "MA",
+   "domain": "franklinps.net",
+   "url": "https://www.franklinps.net/",
+   "colors": {
+    "primary": "#0c3060",
+    "secondary": "#046dff"
+   },
+   "logo": null,
+   "logoNote": "no district logo: site body behind a JS bot challenge; only the title could be read (WebFetch); schoolLogos: F with panther, 400x400",
+   "evidence": [
+    "WebFetch title: Home | Franklin Public School District",
+    "MaxPreps Franklin HS zip 02038"
+   ],
+   "source": "agent"
+  },
+  "2505020": {
+   "district": "Franklin County Regional Vocational Technical",
+   "state": "MA",
+   "domain": "fcts.us",
+   "url": "https://www.fcts.us/",
+   "colors": {
+    "primary": "#3b5998",
+    "secondary": "#201f20"
+   },
+   "logo": "https://www.fcts.us/pics/school_logo.jpg",
+   "logoNote": "mascot: blue eagle over FT monogram, 333x272 JPG",
+   "evidence": [
+    "own-zip:01376",
+    "own-phone:(413)863-9561"
+   ],
+   "source": "agent"
+  },
+  "2505070": {
+   "district": "Freetown-Lakeville",
+   "state": "MA",
+   "domain": "freelake.org",
+   "url": "https://www.freelake.org/",
+   "colors": {
+    "primary": "#08004d",
+    "secondary": "#a3160b"
+   },
+   "logo": "https://files.smartsites.parentsquare.com/12418/_variants/contain-1440w/header_logo_img_9r680j4grmaibdkbcka.png",
+   "logoNote": "round seal with FL monogram, 300x300",
+   "evidence": [
+    "own-zip:02347 with MA",
+    "Lakeville in page"
+   ],
+   "source": "agent"
+  },
+  "2505100": {
+   "district": "Frontier",
+   "state": "MA",
+   "domain": "frsu38.org",
+   "url": "https://www.frsu38.org/",
+   "colors": {
+    "primary": "#d81818",
+    "secondary": "#051729"
+   },
+   "logo": "https://www.frsu38.org/wp-content/uploads/2022/01/21_FRS_F_WHawk.png",
+   "logoNote": "mascot: red \"F\" with hawk head (Frontier Regional seal image on site), 2100x1661",
+   "evidence": [
+    "own-zip:01373",
+    "South Deerfield, MA on homepage"
+   ],
+   "source": "agent"
+  },
+  "2505130": {
+   "district": "Gardner",
+   "state": "MA",
+   "domain": "gardnerk12.org",
+   "url": "https://www.gardnerk12.org/",
+   "colors": {
+    "primary": "#c24a12",
+    "secondary": "#260101"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fc47dbf9a4fc6c8d3.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: lockup 558x180: crop: mark is on the left (orange/black emblem ~175px); MaxPreps Gardner High wildcat in schoolLogos",
+   "evidence": [
+    "own-zip:01440",
+    "own-phone:(978)632-1600",
+    "\"Gardner, MA\" on homepage"
+   ],
+   "source": "agent"
+  },
+  "2505160": {
+   "district": "Gateway",
+   "state": "MA",
+   "domain": "grsd.org",
+   "url": "https://www.grsd.org/",
+   "colors": {
+    "primary": "#1a1a1a",
+    "secondary": "#2a55d5"
+   },
+   "logo": "https://resources.finalsite.net/images/v1753843210/grsdorg/o0cxcrzm7c4yfd8yy8g7/GatewayLogo.webp",
+   "logoNote": "circular seal (gate, lamp), black line art, 484x483",
+   "evidence": [
+    "own-zip:01050",
+    "Huntington, MA in footer"
+   ],
+   "source": "agent"
+  },
+  "2505220": {
+   "district": "Georgetown",
+   "state": "MA",
+   "domain": "georgetown.k12.ma.us",
+   "url": "https://georgetown.k12.ma.us/",
+   "colors": {
+    "primary": "#19337a",
+    "secondary": "#a7d200"
+   },
+   "logo": "https://imagedelivery.net/Y8_7K1-lbfv2_Boh-DDyAg/28cefc77-91e8-41fc-151d-dee6ca917000/w=512",
+   "logoNote": "crest: blue G shield (site icon), 512x512 (trim 412x512)",
+   "evidence": [
+    "own-zip:01833",
+    "phone 978-352-5777"
+   ],
+   "source": "agent"
+  },
+  "2505270": {
+   "district": "Gill-Montague",
+   "state": "MA",
+   "domain": "gmrsd.org",
+   "url": "https://www.gmrsd.org/",
+   "colors": {
+    "primary": "#1b405a",
+    "secondary": "#7ebec5"
+   },
+   "logo": "https://www.gmrsd.org/wp-content/uploads/2025/04/cropped-district_logo.jpg",
+   "logoNote": "square mark (blue swoosh/river) from the district lockup, used as site icon, 512x512 JPEG",
+   "evidence": [
+    "Montague + MA in page",
+    "Gill-Montague Regional School District title"
+   ],
+   "source": "agent"
+  },
+  "2505280": {
+   "district": "Gloucester",
+   "state": "MA",
+   "domain": "gloucesterschools.com",
+   "url": "https://www.gloucesterschools.com/",
+   "colors": {
+    "primary": "#8f0018",
+    "secondary": "#c8880a"
+   },
+   "logo": null,
+   "logoNote": "Google Sites page with no district logo; Gloucester High fisherman mark from MaxPreps in schoolLogos (430x430); colours from MaxPreps, unverified",
+   "evidence": [
+    "own-zip:01930",
+    "\"Gloucester, MA\" on homepage"
+   ],
+   "source": "agent"
+  },
+  "2505370": {
+   "district": "Grafton",
+   "state": "MA",
+   "domain": "graftonps.org",
+   "url": "https://www.graftonps.org/",
+   "colors": {
+    "primary": "#00321f",
+    "secondary": "#005b34"
+   },
+   "logo": null,
+   "logoNote": "district apple-touch-icon is a GRAFTON PUBLIC SCHOOLS text block only; schoolLogos: G oval (Packers-style), 622x404; school uses it",
+   "evidence": [
+    "own-zip:01519",
+    "Grafton, MA in footer"
+   ],
+   "source": "agent"
+  },
+  "2505400": {
+   "district": "Granby",
+   "state": "MA",
+   "domain": "granbyschoolsma.org",
+   "url": "https://www.granbyschoolsma.org/",
+   "colors": {
+    "primary": "#004496",
+    "secondary": "#595959"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/3849/logo/6396/granby_ram_logo-.png",
+   "logoNote": "mascot: blue ram head, 2444x1807",
+   "evidence": [
+    "own-zip:01033",
+    "title Granby Public Schools"
+   ],
+   "source": "agent"
+  },
+  "2505470": {
+   "district": "Greater Lawrence Regional Vocational Technical",
+   "state": "MA",
+   "domain": "glts.net",
+   "url": "https://www.glts.net/",
+   "colors": {
+    "primary": "#f5831f",
+    "secondary": "#000000"
+   },
+   "logo": "https://resources.finalsite.net/images/v1726086214/gltsnet/pt3kkvfbgkshhivdpuut/GL-Logo1.png",
+   "logoNote": "seal: black/white GLRVTHS seal, 200x202",
+   "evidence": [
+    "own-zip:01810",
+    "own-phone:(978)686-0194",
+    "Andover, MA on homepage"
+   ],
+   "source": "agent"
+  },
+  "2505480": {
+   "district": "Greater Lowell Regional Vocational Technical",
+   "state": "MA",
+   "domain": "gltech.org",
+   "url": "https://www.gltech.org/",
+   "colors": {
+    "primary": "#263c84",
+    "secondary": "#ffca38"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fa07581bdd4719bec.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: lockup 1345x444: crop: mark is on the left (gryphon crest); MaxPreps gryphon in schoolLogos",
+   "evidence": [
+    "own-zip:01879",
+    "\"Tyngsborough, MA\" on homepage"
+   ],
+   "source": "agent"
+  },
+  "2505485": {
+   "district": "Greater Fall River Regional Vocational Technical",
+   "state": "MA",
+   "domain": "dimanregional.org",
+   "url": "https://www.dimanregional.org/",
+   "colors": {
+    "primary": "#f78e1d",
+    "secondary": "#221e1f"
+   },
+   "logo": "https://resources.finalsite.net/images/v1708974589/dimanregionalorg/afhwuoebq2apce4l9uza/DimanLogoWhiteOrange.png",
+   "logoNote": "round seal (Diman Regional Vocational Technical High School), 2988x2988",
+   "evidence": [
+    "own-zip:02723",
+    "own-phone:(508)678-2891",
+    "Fall River in page"
+   ],
+   "source": "agent"
+  },
+  "2505490": {
+   "district": "Greenfield",
+   "state": "MA",
+   "domain": "gpsk12.org",
+   "url": "https://gpsk12.org/",
+   "colors": {
+    "primary": "#1b4b23",
+    "secondary": "#598b66"
+   },
+   "logo": null,
+   "logoNote": "district seal is only 119x119 (https://gpsk12.org/wp-content/uploads/2021/12/logo_1.png); Greenfield High Green Wave from MaxPreps in schoolLogos",
+   "evidence": [
+    "own-zip:01301",
+    "title Greenfield Public Schools"
+   ],
+   "source": "agent"
+  },
+  "2505500": {
+   "district": "Groton-Dunstable",
+   "state": "MA",
+   "domain": "gdrsd.org",
+   "url": "https://www.gdrsd.org/",
+   "colors": {
+    "primary": "#7f0000",
+    "secondary": "#454444"
+   },
+   "logo": "https://image.maxpreps.io/school-mascot/3/0/9/3099d74c-dd1f-44e0-b113-b5279a130dd5.gif?version=637066568400000000&format=png",
+   "logoNote": "Crusader shield mascot (MaxPreps, Groton-Dunstable Regional HS), 411x402; site is behind a bot \"Client Challenge\" (Apptegy) so it could not be read directly",
+   "evidence": [
+    "search: gdrsd.org pages give high school at 703 Chicopee Row, Groton 01450",
+    "Groton-Dunstable Regional School District title (via WebFetch)"
+   ],
+   "source": "agent"
+  },
+  "2505580": {
+   "district": "Hadley",
+   "state": "MA",
+   "domain": "hadleyschools.org",
+   "url": "https://www.hadleyschools.org/",
+   "colors": {
+    "primary": "#033a85",
+    "secondary": "#d0bb71"
+   },
+   "logo": null,
+   "logoNote": "only mark is a lockup 382x122 (crest + \"Hadley Public Schools\"); crop: mark is on the left but crest is ~100px; WP site-icon crop is cut off",
+   "evidence": [
+    "own-zip:01035",
+    "own-phone:(413)584-1106",
+    "Hadley, MA on homepage"
+   ],
+   "source": "agent"
+  },
+  "2505670": {
+   "district": "Hamilton-Wenham",
+   "state": "MA",
+   "domain": "hwschools.net",
+   "url": "https://www.hwschools.net/",
+   "colors": {
+    "primary": "#3c5484",
+    "secondary": "#849cb4"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F9134d430e0badb0c.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: lockup 1024x206, white text: crop: mark is on the left (small HW star mark, likely under 150px); HS Generals mascot from MaxPreps in schoolLogos",
+   "evidence": [
+    "title \"Hamilton Wenham\"; Hamilton+Wenham pairing is MA-only",
+    "hwrsd.org is Hampden-Wilbraham - rejected"
+   ],
+   "source": "agent"
+  },
+  "2505730": {
+   "district": "Hampden-Wilbraham",
+   "state": "MA",
+   "domain": "hwrsd.org",
+   "url": "https://www.hwrsd.org/",
+   "colors": {
+    "primary": "#188f20",
+    "secondary": "#1b5e20"
+   },
+   "logo": "https://irp.cdn-website.com/9f6d812e/dms3rep/multi/opt/header_logo-1920w.png",
+   "logoNote": "seal: Hampden-Wilbraham Regional School District, 210x210",
+   "evidence": [
+    "own-zip:01095",
+    "title HWRSD"
+   ],
+   "source": "agent"
+  },
+  "2505740": {
+   "district": "Hampshire",
+   "state": "MA",
+   "domain": "hr-k12.org",
+   "url": "https://www.hr-k12.org/",
+   "colors": {
+    "primary": "#6c0026",
+    "secondary": "#231e20"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fc8362429a5580cdb.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: lockup 1450x310; crop: mark is on the left",
+   "evidence": [
+    "own-zip:01027 with MA",
+    "Westhampton in page"
+   ],
+   "source": "agent"
+  },
+  "2505790": {
+   "district": "Hanover",
+   "state": "MA",
+   "domain": "hanoverschools.org",
+   "url": "https://www.hanoverschools.org/",
+   "colors": {
+    "primary": "#1c2f5f",
+    "secondary": "#f0b323"
+   },
+   "logo": null,
+   "logoNote": "site behind Cloudflare challenge, no district app found; Hawks mascot (on black rectangle) given for the high school",
+   "evidence": [
+    "site pages indexed: Hanover High 287 Cedar St, Hanover MA 02339",
+    "colors blue & gold per MIAA/Wikipedia"
+   ],
+   "source": "agent"
+  },
+  "2505880": {
+   "district": "Harvard",
+   "state": "MA",
+   "domain": "psharvard.org",
+   "url": "https://www.psharvard.org/",
+   "colors": {
+    "primary": "#003f98",
+    "secondary": "#18243b"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Ff7f4c8d9caff1d30.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: lockup 1237x300: crop: mark is on the left (small icon cluster, weak); Bromfield Trojan from MaxPreps in schoolLogos",
+   "evidence": [
+    "own-zip:01451",
+    "own-phone:(978)456-4140",
+    "\"Harvard, MA\" on homepage"
+   ],
+   "source": "agent"
+  },
+  "2505940": {
+   "district": "Hatfield",
+   "state": "MA",
+   "domain": "hatfieldps.net",
+   "url": "https://www.hatfieldps.net/",
+   "colors": {
+    "primary": "#84249c",
+    "secondary": "#b484cc"
+   },
+   "logo": "https://www.hatfieldps.net/shared/logo.png",
+   "logoNote": "purple eagle mascot, 171x209",
+   "evidence": [
+    "own-zip:01038",
+    "phone:(413)247-5641",
+    "Hatfield, MA in footer"
+   ],
+   "source": "agent"
+  },
+  "2505970": {
+   "district": "Haverhill",
+   "state": "MA",
+   "domain": "haverhill-ps.org",
+   "url": "https://haverhill-ps.org/",
+   "colors": {
+    "primary": "#4b3516",
+    "secondary": "#d8a928"
+   },
+   "logo": "https://image.maxpreps.io/school-mascot/9/3/9/93998949-b23a-4cca-8de5-90799fb0fabf.gif?format=png",
+   "logoNote": "monogram: brown/gold H, MaxPreps copy 1024x1024 of the same H the district site uses in its header (site copy only 96x100)",
+   "evidence": [
+    "own-zip:01830",
+    "title Haverhill Public Schools"
+   ],
+   "source": "agent"
+  },
+  "2506090": {
+   "district": "Hingham",
+   "state": "MA",
+   "domain": "hinghamschools.org",
+   "url": "https://www.hinghamschools.org/",
+   "colors": {
+    "primary": "#cc0022",
+    "secondary": "#000000"
+   },
+   "logo": null,
+   "logoNote": "site is behind a bot \"Client Challenge\" (Apptegy) so it could not be read directly; MaxPreps mascot is a small ship-wheel H inside a red/black flag (170x120), rejected",
+   "evidence": [
+    "search: hinghamschools.org contact block 220 Central Street, Hingham MA 02043, 781-741-1500",
+    "Hingham Public Schools title (via WebFetch)"
+   ],
+   "source": "agent"
+  },
+  "2506150": {
+   "district": "Holbrook",
+   "state": "MA",
+   "domain": "holbrook.k12.ma.us",
+   "url": "https://www.holbrook.k12.ma.us/",
+   "colors": {
+    "primary": "#0060c0",
+    "secondary": "#000000"
+   },
+   "logo": "https://resources.finalsite.net/images/v1675505871/holbrookk12maus/zexubtpd1azq7zuqg2dz/USETHISLOGO.png",
+   "logoNote": "seal: black/white Town of Holbrook seal (district CDN file named USETHISLOGO), 177x167; school mascot also given",
+   "evidence": [
+    "own-zip:02343",
+    "Holbrook, MA on homepage",
+    "colors blue & white per MaxPreps"
+   ],
+   "source": "agent"
+  },
+  "2506240": {
+   "district": "Holliston",
+   "state": "MA",
+   "domain": "holliston.k12.ma.us",
+   "url": "https://www.holliston.k12.ma.us/",
+   "colors": {
+    "primary": "#b42325",
+    "secondary": "#000000"
+   },
+   "logo": "https://resources.finalsite.net/images/v1598277235/hollistonk12maus/x6msntdeahcwu1wrdlil/logo-no-words.png",
+   "logoNote": "monogram (red block H), 244x180",
+   "evidence": [
+    "own-zip:01746",
+    "\"Holliston, MA\" on homepage"
+   ],
+   "source": "agent"
+  },
+  "2506270": {
+   "district": "Holyoke",
+   "state": "MA",
+   "domain": "hps.holyoke.ma.us",
+   "url": "https://www.hps.holyoke.ma.us/",
+   "colors": {
+    "primary": "#4b2e83",
+    "secondary": "#754acc"
+   },
+   "logo": null,
+   "logoNote": "no district logo: site body behind a JS bot challenge; only the title could be read (WebFetch); schoolLogos: H with knight on horse, purple, 400x400",
+   "evidence": [
+    "WebFetch title: Holyoke Public Schools | Home",
+    "holyoke.ma.us domain"
+   ],
+   "source": "agent"
+  },
+  "2506300": {
+   "district": "Hopedale",
+   "state": "MA",
+   "domain": "hopedaleschools.org",
+   "url": "https://www.hopedaleschools.org/",
+   "colors": {
+    "primary": "#000055",
+    "secondary": "#e1aa0d"
+   },
+   "logo": "https://image.maxpreps.io/school-mascot/4/8/d/48d2060f-d71b-4091-a05d-abbf748ae5ad.gif?version=635136595800000000&format=png",
+   "logoNote": "Blue Raiders eagle head (MaxPreps, Hopedale Jr/Sr High), 284x228; site is behind a bot \"Client Challenge\" (Apptegy) so it could not be read directly",
+   "evidence": [
+    "search: hopedaleschools.org/page/contact lists 25 Adin Street, Hopedale MA 01747",
+    "own-phone:(508)634-2217 for the Jr/Sr High on that page"
+   ],
+   "source": "agent"
+  },
+  "2506330": {
+   "district": "Hopkinton",
+   "state": "MA",
+   "domain": "hopkintonschools.org",
+   "url": "https://hopkintonschools.org/",
+   "colors": {
+    "primary": "#104d36",
+    "secondary": "#000000"
+   },
+   "logo": "https://cdn.schoolblocks.com/organizations/6a412efe-e16a-4e30-9a8c-c503c6b4dcdd/6a412efe-e16a-4e30-9a8c-c503c6b4dcdd_logo_17256453235412645.png",
+   "logoNote": "mascot: green \"H\" with hawk + HOPKINTON HAWKS, 301x387",
+   "evidence": [
+    "Hopkinton School District header logo",
+    "theme-color #104d36"
+   ],
+   "source": "agent"
+  },
+  "2506390": {
+   "district": "Hudson",
+   "state": "MA",
+   "domain": "hudson.k12.ma.us",
+   "url": "https://www.hudson.k12.ma.us/",
+   "colors": {
+    "primary": "#7c2629",
+    "secondary": "#b0231c"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F1cd141d363645471.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: lockup 2650x1589: crop: mark is on the left (red H monogram, large); aspect 1.76 also usable whole",
+   "evidence": [
+    "own-zip:01749",
+    "\"Hudson, MA\" on homepage"
+   ],
+   "source": "agent"
+  },
+  "2506420": {
+   "district": "Hull",
+   "state": "MA",
+   "domain": "hullpublicschools.org",
+   "url": "https://www.hullpublicschools.org/",
+   "colors": {
+    "primary": "#242454",
+    "secondary": "#e4cc6c"
+   },
+   "logo": "https://www.hullpublicschools.org/apple-touch-icon.png",
+   "logoNote": "pirate mascot head, 155x122 trimmed (apple-touch-icon; small)",
+   "evidence": [
+    "own-zip:02045",
+    "Hull, MA in footer"
+   ],
+   "source": "agent"
+  },
+  "2506480": {
+   "district": "Ipswich",
+   "state": "MA",
+   "domain": "ipsk12.net",
+   "url": "https://www.ipsk12.net/",
+   "colors": {
+    "primary": "#bb5400",
+    "secondary": "#272727"
+   },
+   "logo": "https://resources.finalsite.net/images/v1715787523/ipsk12net/uwtftugca99rowut6hra/tigerlogo.png",
+   "logoNote": "tiger head mascot, 361x300",
+   "evidence": [
+    "own-zip:01938",
+    "Ipswich + MA in page",
+    "note: ipswichschools.org now redirects to a spam site"
+   ],
+   "source": "agent"
+  },
+  "2506510": {
+   "district": "King Philip",
+   "state": "MA",
+   "domain": "kingphilip.org",
+   "url": "https://www.kingphilip.org/",
+   "colors": {
+    "primary": "#0b3d2c",
+    "secondary": "#f0a830"
+   },
+   "logo": null,
+   "logoNote": "site returns 403 to scripts, no district app; KP football-style mascot given for the high school",
+   "evidence": [
+    "own-zip:02056 (site contact block: 18 King St, Norfolk, MA 02056)",
+    "search-indexed site"
+   ],
+   "source": "agent"
+  },
+  "2506660": {
+   "district": "Lawrence",
+   "state": "MA",
+   "domain": "lawrence.k12.ma.us",
+   "url": "https://www.lawrence.k12.ma.us/",
+   "colors": {
+    "primary": "#034cb2",
+    "secondary": "#6d6e71"
+   },
+   "logo": null,
+   "logoNote": "site returns 403 (Cloudflare) to curl and WebFetch; MaxPreps Lawrence High mascot only 100x88 (too small); colours from MaxPreps, unverified",
+   "evidence": [
+    "state directory lists www.lawrence.k12.ma.us; 237 Essex Street, Lawrence, MA 01840",
+    "k12.ma.us namespace"
+   ],
+   "source": "agent"
+  },
+  "2506690": {
+   "district": "Lee",
+   "state": "MA",
+   "domain": "leepublicschools.net",
+   "url": "https://www.leepublicschools.net/",
+   "colors": {
+    "primary": "#f86c08",
+    "secondary": "#333c4e"
+   },
+   "logo": "https://cdn.schoolblocks.com/organizations/eafeaefa-04f0-4e82-9d6d-957647941559/top_nav_logo_n3ldq3-lps-district-topleftlogo.png",
+   "logoNote": "town seal + LEE PUBLIC SCHOOLS lockup 843x240 (3.5:1); crop: seal is on the left",
+   "evidence": [
+    "own-zip:01238",
+    "Lee, MA in footer"
+   ],
+   "source": "agent"
+  },
+  "2506720": {
+   "district": "Leicester",
+   "state": "MA",
+   "domain": "leicester.k12.ma.us",
+   "url": "https://leicester.k12.ma.us/",
+   "colors": {
+    "primary": "#630000",
+    "secondary": "#3e0909"
+   },
+   "logo": "https://cdnsm5-ss13.sharpschool.com/UserFiles/Servers/Server_340945/Image/4-LPS-Seal.png",
+   "logoNote": "seal: Leicester Public Schools lion crest seal, 225x231",
+   "evidence": [
+    "own-zip:01524",
+    "k12.ma.us domain"
+   ],
+   "source": "agent"
+  },
+  "2506750": {
+   "district": "Lenox",
+   "state": "MA",
+   "domain": "lenoxps.org",
+   "url": "https://www.lenoxps.org/",
+   "colors": {
+    "primary": "#4c0e0e",
+    "secondary": "#c8880a"
+   },
+   "logo": "https://image.maxpreps.io/school-mascot/7/c/2/7c250d71-d984-4c86-8d1c-c5120ce4c60d.gif?version=636409708200000000&format=png",
+   "logoNote": "block L with Millionaires script (MaxPreps, Lenox Memorial), 410x287 canvas, mark 160x169 after trim; site is behind a bot \"Client Challenge\" (Apptegy) so it could not be read directly",
+   "evidence": [
+    "search: lenoxps.org/page/contact-us lists 6 Walker Street, Lenox MA 01240",
+    "own-phone:413-637-5560 for Lenox Memorial on that site"
+   ],
+   "source": "agent"
+  },
+  "2506780": {
+   "district": "Leominster",
+   "state": "MA",
+   "domain": "leominsterps.org",
+   "url": "https://www.leominsterps.org/",
+   "colors": {
+    "primary": "#1f3c88",
+    "secondary": "#000000"
+   },
+   "logo": "https://image.maxpreps.io/school-mascot/8/5/4/854ba0e4-cd23-448c-b9fe-71c90086cbb5.gif?version=633924342600000000&format=png",
+   "logoNote": "monogram: blue \"L\" with devil (same mark as the district site footer, which is only 79px), 800x783 via MaxPreps",
+   "evidence": [
+    "own-zip:01453",
+    "Leominster, MA on homepage",
+    "leominsterschools.org redirects here"
+   ],
+   "source": "agent"
+  },
+  "2506840": {
+   "district": "Lexington",
+   "state": "MA",
+   "domain": "lexingtonma.org",
+   "url": "https://www.lexingtonma.org/",
+   "colors": {
+    "primary": "#002b5c",
+    "secondary": "#c8aa66"
+   },
+   "logo": null,
+   "logoNote": "district logo exists only as an all-white landscape lockup (2500x355), unusable on a white card; the other header image \"PS Logo\" is the ParentSquare icon - rejected. Lexington High Minuteman from MaxPreps in schoolLogos (900x900)",
+   "evidence": [
+    "own-zip:02420",
+    "\"Lexington, MA\" on homepage"
+   ],
+   "source": "agent"
+  },
+  "2506930": {
+   "district": "Lincoln-Sudbury",
+   "state": "MA",
+   "domain": "lsrhs.net",
+   "url": "https://lsrhs.net/",
+   "colors": {
+    "primary": "#bf2448",
+    "secondary": "#000080"
+   },
+   "logo": "https://image.maxpreps.io/school-mascot/a/1/c/a1c6249e-556b-4654-b8d8-c747e1591fb8.gif?format=png",
+   "logoNote": "monogram: L-S on navy (MaxPreps 465x388; single-school district). District seal exists but only 147x146: https://files.smartsites.parentsquare.com/11575/footer_logo_img_cklk39m75rc6bbanhhe.png",
+   "evidence": [
+    "own-zip:01776",
+    "own-phone:(978)443-9961"
+   ],
+   "source": "agent"
+  },
+  "2506960": {
+   "district": "Littleton",
+   "state": "MA",
+   "domain": "littletonps.org",
+   "url": "https://www.littletonps.org/",
+   "colors": {
+    "primary": "#1e2339",
+    "secondary": "#e9c553"
+   },
+   "logo": "https://www.littletonps.org/files/Images/LPS%20Logo%20-%20large%20text.jpg",
+   "logoNote": "lockup JPEG 2500x592; crop: mark (gold paw) is on the left",
+   "evidence": [
+    "own-zip:01460 with MA",
+    "Littleton in page"
+   ],
+   "source": "agent"
+  },
+  "2506990": {
+   "district": "Longmeadow",
+   "state": "MA",
+   "domain": "longmeadow.k12.ma.us",
+   "url": "https://www.longmeadow.k12.ma.us/",
+   "colors": {
+    "primary": "#1b1b1b",
+    "secondary": "#9a9a9a"
+   },
+   "logo": null,
+   "logoNote": "district site is Google Sites; its header image is blocked (403) to scripts; Lancers mascot given for the high school (school colours black & white)",
+   "evidence": [
+    "own-zip:01106",
+    "footer: 535 Bliss Road, Longmeadow, MA 01106, 413-565-4200"
+   ],
+   "source": "agent"
+  },
+  "2507020": {
+   "district": "Lowell",
+   "state": "MA",
+   "domain": "lowell.k12.ma.us",
+   "url": "https://www.lowell.k12.ma.us/",
+   "colors": {
+    "primary": "#761913",
+    "secondary": "#6e6f72"
+   },
+   "logo": "https://resources.finalsite.net/images/v1739195708/lowellpublicsd/ff8or66joeiyhwxlefjz/LowellPublicSchoolsPrimaryLogoImage.png",
+   "logoNote": "wordmark with book mark, 256x128 (aspect ~2.2, borderline); Lowell High LHS mark from MaxPreps in schoolLogos",
+   "evidence": [
+    "own-zip:01852",
+    "title \"Lowell Public Schools\""
+   ],
+   "source": "agent"
+  },
+  "2507050": {
+   "district": "Ludlow",
+   "state": "MA",
+   "domain": "ludlowps.org",
+   "url": "https://ludlowps.org/",
+   "colors": {
+    "primary": "#732323",
+    "secondary": "#591b1b"
+   },
+   "logo": "https://files.smartsites.parentsquare.com/5339/rmea89a5o6qb9jaiebm.png",
+   "logoNote": "seal-style ring: \"Ludlow Public Schools\" in circle of words, 300x300 (header GIF is blank)",
+   "evidence": [
+    "own-zip:01056",
+    "title Ludlow Public Schools"
+   ],
+   "source": "agent"
+  },
+  "2507080": {
+   "district": "Lunenburg",
+   "state": "MA",
+   "domain": "lunenburgschools.net",
+   "url": "https://www.lunenburgschools.net/",
+   "colors": {
+    "primary": "#141595",
+    "secondary": "#1f1f21"
+   },
+   "logo": "https://image.maxpreps.io/school-mascot/9/7/d/97ddd3c0-16cb-4b16-86c8-639c6112cb38.gif?version=636615393600000000&format=png",
+   "logoNote": "Blue Knights round badge (MaxPreps, Lunenburg High), 400x338; Google Sites district page has no usable logo",
+   "evidence": [
+    "own-zip:01462 with MA",
+    "own-phone:(978)582-4115",
+    "lunenburgonline.com is the retired old site"
+   ],
+   "source": "agent"
+  },
+  "2507110": {
+   "district": "Lynn",
+   "state": "MA",
+   "domain": "lynnschools.org",
+   "url": "https://www.lynnschools.org/",
+   "colors": {
+    "primary": "#292f60",
+    "secondary": "#d89018"
+   },
+   "logo": null,
+   "logoNote": "district lighthouse mark is only 160x160 (105x127 trimmed); high-school mascots given instead",
+   "evidence": [
+    "Lynn, MA on homepage"
+   ],
+   "source": "agent"
+  },
+  "2507140": {
+   "district": "Lynnfield",
+   "state": "MA",
+   "domain": "lynnfield.k12.ma.us",
+   "url": "https://www.lynnfield.k12.ma.us/",
+   "colors": {
+    "primary": "#02244e",
+    "secondary": "#bfa46f"
+   },
+   "logo": "https://files.smartsites.parentsquare.com/12898/footer_logo_img_6f4sqv2tjp2k6kmjpod.png",
+   "logoNote": "circular badge (L, LYNNFIELD PUBLIC SCHOOLS, EST. 1782), 160x160 footer logo (header L is 97x144)",
+   "evidence": [
+    "own-zip:01940",
+    "\"Lynnfield, MA\" on homepage"
+   ],
+   "source": "agent"
+  },
+  "2507170": {
+   "district": "Malden",
+   "state": "MA",
+   "domain": "maldenps.org",
+   "url": "https://www.maldenps.org/",
+   "colors": {
+    "primary": "#0b2061",
+    "secondary": "#99ced9"
+   },
+   "logo": "https://resources.finalsite.net/images/v1745587705/maldenpsorg/qqoeydxpt4yr9lq8firh/DraftLogo2025500x500px.png",
+   "logoNote": "seal: Malden Public Schools circular, 500x500",
+   "evidence": [
+    "own-zip:02148",
+    "title Malden Public Schools"
+   ],
+   "source": "agent"
+  },
+  "2507230": {
+   "district": "Mansfield",
+   "state": "MA",
+   "domain": "mansfieldschools.com",
+   "url": "https://www.mansfieldschools.com/",
+   "colors": {
+    "primary": "#00693e",
+    "secondary": "#000000"
+   },
+   "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8e/5a/bb/8e5abbf0-5364-8840-ca0e-a282d0f45f7d/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.jpeg/512x512bb.png",
+   "logoNote": "monogram: green \"M\" with MANSFIELD arch (district App Store app icon), 512x512",
+   "evidence": [
+    "own-zip:02048 (2 Park Row, Mansfield MA 02048 on site)",
+    "site behind Finalsite/Apptegy bot challenge; verified from search-indexed pages of the domain"
+   ],
+   "source": "agent"
+  },
+  "2507260": {
+   "district": "Marblehead",
+   "state": "MA",
+   "domain": "marbleheadschools.org",
+   "url": "https://www.marbleheadschools.org/",
+   "colors": {
+    "primary": "#a60012",
+    "secondary": "#000000"
+   },
+   "logo": "https://resources.finalsite.net/images/v1739290957/marbleheadschoolsorg/hg2svhym4qzgtzck2lfp/M.png",
+   "logoNote": "block M red/black, 848x851",
+   "evidence": [
+    "own-zip:01945"
+   ],
+   "source": "agent"
+  },
+  "2507320": {
+   "district": "Marlborough",
+   "state": "MA",
+   "domain": "mps-edu.org",
+   "url": "https://www.mps-edu.org/",
+   "colors": {
+    "primary": "#222222",
+    "secondary": "#d5350b"
+   },
+   "logo": "https://image.maxpreps.io/school-mascot/0/b/4/0b401c01-2945-4c42-955a-ed52d7d8f7a1.gif?version=636724284000000000&format=png",
+   "logoNote": "black panther mascot (MaxPreps, Marlborough High), 474x474; site is behind a bot \"Client Challenge\" (Apptegy) so it could not be read directly",
+   "evidence": [
+    "search: mps-edu.org pages (about-marlboroughma, /o/mhs) for Marlborough Public Schools, MA"
+   ],
+   "source": "agent"
+  },
+  "2507350": {
+   "district": "Marshfield",
+   "state": "MA",
+   "domain": "mpsd.org",
+   "url": "https://www.mpsd.org/",
+   "colors": {
+    "primary": "#006a3a",
+    "secondary": "#000000"
+   },
+   "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d5/ed/5a/d5ed5a03-294e-d0c8-85af-9fffb63c0d20/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.jpeg/512x512bb.png",
+   "logoNote": "monogram: green \"M\" with \"Rams\" script (district App Store app icon), 512x512",
+   "evidence": [
+    "own-zip:02050 (76 South River St, Marshfield MA 02050)",
+    "site behind Finalsite/Apptegy bot challenge; verified from search-indexed pages of the domain"
+   ],
+   "source": "agent"
+  },
+  "2507380": {
+   "district": "Martha's Vineyard",
+   "state": "MA",
+   "domain": "mvyps.org",
+   "url": "https://mvyps.org/",
+   "colors": {
+    "primary": "#46a1f8",
+    "secondary": "#1f5f9e"
+   },
+   "logo": "https://mvyps.org/wp-content/uploads/2019/08/cropped-mvicon-270x270.png",
+   "logoNote": "monogram (white MV on blue square), 270x270 site icon; plain but district-made",
+   "evidence": [
+    "\"Vineyard Haven, MA 02568\" in school listing on homepage",
+    "title \"Martha's Vineyard Public Schools\""
+   ],
+   "source": "agent"
+  },
+  "2507410": {
+   "district": "Masconomet",
+   "state": "MA",
+   "domain": "masconomet.org",
+   "url": "https://www.masconomet.org/",
+   "colors": {
+    "primary": "#990000",
+    "secondary": "#000000"
+   },
+   "logo": "https://resources.finalsite.net/images/v1726749554/masconometorg/rxj031ir0gtbgqgv5mcv/OfficialLogolarge.png",
+   "logoNote": "triangular regional seal, 774x777",
+   "evidence": [
+    "own-zip:01921",
+    "phone:(978)887-2323"
+   ],
+   "source": "agent"
+  },
+  "2507440": {
+   "district": "Mashpee",
+   "state": "MA",
+   "domain": "mpspk12.org",
+   "url": "https://www.mpspk12.org/",
+   "colors": {
+    "primary": "#001489",
+    "secondary": "#233aef"
+   },
+   "logo": "https://www.mpspk12.org/shared/assets/logos/Websitelogo.png",
+   "logoNote": "monogram: blue M Falcons, 1750x1292",
+   "evidence": [
+    "own-zip:02649",
+    "title Mashpee Public School District"
+   ],
+   "source": "agent"
+  },
+  "2507470": {
+   "district": "Mattapoisett",
+   "state": "MA",
+   "domain": "oldrochester.org",
+   "url": "https://www.oldrochester.org/",
+   "colors": {
+    "primary": "#070707",
+    "secondary": "#848484"
+   },
+   "logo": "https://resources.finalsite.net/images/v1679584749/oldrochesterorg/pxdbkzitohdnvzu4djns/District_logo_Tri-town_Shield800x818.png",
+   "logoNote": "tri-town shield (Rochester/Mattapoisett/Marion), 800x818, black & grey",
+   "evidence": [
+    "own-zip:02739",
+    "Mattapoisett + MA in page",
+    "Mattapoisett is in the Old Rochester superintendency union; its schools are run from this site"
+   ],
+   "source": "agent"
+  },
+  "2507500": {
+   "district": "Maynard",
+   "state": "MA",
+   "domain": "maynard.k12.ma.us",
+   "url": "https://www.maynard.k12.ma.us/",
+   "colors": {
+    "primary": "#f04e00",
+    "secondary": "#000000"
+   },
+   "logo": null,
+   "logoNote": "site behind bot challenge, no district app; Tiger mascot given for the high school",
+   "evidence": [
+    "own-zip:01754 (3R Tiger Drive, Maynard MA 01754)",
+    "site behind Finalsite/Apptegy bot challenge; verified from search-indexed pages of the domain"
+   ],
+   "source": "agent"
+  },
+  "2507530": {
+   "district": "Medfield",
+   "state": "MA",
+   "domain": "medfield.net",
+   "url": "https://www.medfield.net/",
+   "colors": {
+    "primary": "#0079bd",
+    "secondary": "#001454"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/2279/logo/3135/Medfield_Public_Schools_Logo.png",
+   "logoNote": "monogram (blue block M), 302x234",
+   "evidence": [
+    "WebFetch /o/medfield-high-school: 88R South Street, Medfield, MA 02052",
+    "site behind JS challenge; verified via WebFetch/WebSearch"
+   ],
+   "source": "agent"
+  },
+  "2507560": {
+   "district": "Medford",
+   "state": "MA",
+   "domain": "mps02155.org",
+   "url": "https://www.mps02155.org/",
+   "colors": {
+    "primary": "#243c84",
+    "secondary": "#9c9c9c"
+   },
+   "logo": "https://resources.finalsite.net/images/v1634896032/mps02155org/fxnctonlamjxv0zrrqm6/MedfordMustangsHorseHeadLogojs.png",
+   "logoNote": "M with mustang head, 1201x1112",
+   "evidence": [
+    "own-zip:02155",
+    "Medford, MA in footer"
+   ],
+   "source": "agent"
+  },
+  "2507590": {
+   "district": "Medway",
+   "state": "MA",
+   "domain": "medwayschools.org",
+   "url": "https://www.medwayschools.org/",
+   "colors": {
+    "primary": "#191a56",
+    "secondary": "#b2b2d8"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/8888/logo/10339/MEDWAY_PUBLIC_SCHOOLS__logo_template_300.png",
+   "logoNote": "monogram: navy M with mustang head and Medway, 1200x1200 (trim aspect 1.53)",
+   "evidence": [
+    "own-zip:02053",
+    "title Medway Public Schools"
+   ],
+   "source": "agent"
+  },
+  "2507620": {
+   "district": "Melrose",
+   "state": "MA",
+   "domain": "melroseschools.com",
+   "url": "https://www.melroseschools.com/",
+   "colors": {
+    "primary": "#b7111e",
+    "secondary": "#000000"
+   },
+   "logo": "https://image.maxpreps.io/school-mascot/5/9/f/59f88996-4098-48a1-84b5-eee8e5e833b9.gif?version=636274152000000000&format=png",
+   "logoNote": "red M in circle (MaxPreps, Melrose High), 800x600; site is behind a bot \"Client Challenge\" (Apptegy) so it could not be read directly",
+   "evidence": [
+    "search: melroseschools.com lists 360 Lynn Fells Parkway, Melrose MA 02176",
+    "own-phone:781-979-2200 (Melrose High) on that site"
+   ],
+   "source": "agent"
+  },
+  "2507680": {
+   "district": "Mendon-Upton",
+   "state": "MA",
+   "domain": "mursd.org",
+   "url": "https://www.mursd.org/",
+   "colors": {
+    "primary": "#004860",
+    "secondary": "#a7a9ac"
+   },
+   "logo": null,
+   "logoNote": "site behind bot challenge, no district app; knight mascot given for Nipmuc (colours read from that mascot, unconfirmed)",
+   "evidence": [
+    "own-zip:01756 (150 North Ave, Mendon MA 01756)",
+    "site behind Finalsite/Apptegy bot challenge; verified from search-indexed pages of the domain"
+   ],
+   "source": "agent"
+  },
+  "2507740": {
+   "district": "Methuen",
+   "state": "MA",
+   "domain": "methuen.k12.ma.us",
+   "url": "https://www.methuen.k12.ma.us/",
+   "colors": {
+    "primary": "#00006f",
+    "secondary": "#6a6ab0"
+   },
+   "logo": "https://resources.finalsite.net/images/v1614253914/methuenk12maus/x8ry99dwtkfsmyl1pii3/mps_logojpeg.jpg",
+   "logoNote": "seal (Methuen Public Schools, 1726), 225x225, navy line art",
+   "evidence": [
+    "own-zip:01844",
+    "title \"Methuen Public School District\""
+   ],
+   "source": "agent"
+  },
+  "2507770": {
+   "district": "Middleborough",
+   "state": "MA",
+   "domain": "middleboro.k12.ma.us",
+   "url": "https://www.middleboro.k12.ma.us/",
+   "colors": {
+    "primary": "#e46c24",
+    "secondary": "#0c0c0c"
+   },
+   "logo": "https://resources.finalsite.net/images/v1681208846/middleborok12maus/paouksl53v3co6tmzyqa/DistrictAltLogo_FavIcon.png",
+   "logoNote": "block M orange, 474x463 (district alt logo)",
+   "evidence": [
+    "own-zip:02346",
+    "Middleborough, MA in footer"
+   ],
+   "source": "agent"
+  },
+  "2507860": {
+   "district": "Milford",
+   "state": "MA",
+   "domain": "milfordpublicschools.com",
+   "url": "https://www.milfordpublicschools.com/",
+   "colors": {
+    "primary": "#c21f16",
+    "secondary": "#000000"
+   },
+   "logo": "https://resources.finalsite.net/images/v1704999267/milfordpublicschoolscom/f7pnpxh1hqrrhbj883qr/District_Logo.png",
+   "logoNote": "monogram: red M with Milford banner, 3957x2671",
+   "evidence": [
+    "own-zip:01757",
+    "phone 508-478-1100"
+   ],
+   "source": "agent"
+  },
+  "2507890": {
+   "district": "Millbury",
+   "state": "MA",
+   "domain": "millburyschools.org",
+   "url": "https://www.millburyschools.org/",
+   "colors": {
+    "primary": "#630000",
+    "secondary": "#e1c890"
+   },
+   "logo": "https://image.maxpreps.io/school-mascot/0/b/7/0b76fdd4-9433-4557-b234-1a5e12e75416.gif?version=636723539400000000&format=png",
+   "logoNote": "Woolies block M (MaxPreps, Millbury Jr/Sr High), 1024x627 on maroon field; same mark as site header logo, which is only 150x100",
+   "evidence": [
+    "own-zip:01527 with MA",
+    "Millbury in page"
+   ],
+   "source": "agent"
+  },
+  "2507920": {
+   "district": "Millis",
+   "state": "MA",
+   "domain": "millisps.org",
+   "url": "https://www.millisps.org/",
+   "colors": {
+    "primary": "#8b2332",
+    "secondary": "#a7a9ac"
+   },
+   "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5a/3f/9c/5a3f9c13-ae48-de8e-9ab4-70e316b6577d/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.jpeg/512x512bb.png",
+   "logoNote": "monogram: maroon serif \"M\" (district App Store app icon), 512x512",
+   "evidence": [
+    "own-zip:02054 (Millis Middle, 245 Plain St, Millis MA 02054)",
+    "site behind Finalsite/Apptegy bot challenge; verified from search-indexed pages of the domain",
+    "millis.k12.ma.us redirects here"
+   ],
+   "source": "agent"
+  },
+  "2507980": {
+   "district": "Milton",
+   "state": "MA",
+   "domain": "miltonps.org",
+   "url": "https://www.miltonps.org/",
+   "colors": {
+    "primary": "#cc2b33",
+    "secondary": "#8a1c22"
+   },
+   "logo": null,
+   "logoNote": "district site behind Apptegy JS challenge, header logo not retrievable; Milton High wildcat from MaxPreps in schoolLogos (217x129)",
+   "evidence": [
+    "search: miltonps.org/o/mhs: 25 Gile Road, Milton, MA 02186, (617)696-4470 (own phone)",
+    "site behind JS challenge; verified via WebFetch/WebSearch"
+   ],
+   "source": "agent"
+  },
+  "2507985": {
+   "district": "Minuteman Regional Vocational Technical",
+   "state": "MA",
+   "domain": "minuteman.org",
+   "url": "https://www.minuteman.org/",
+   "colors": {
+    "primary": "#0a3255",
+    "secondary": "#ffca2e"
+   },
+   "logo": "https://files.smartsites.parentsquare.com/12006/footer_logo_img_c3be8vthfuf8balhail.png",
+   "logoNote": "WHITE-ONLY minuteman head silhouette, 160x160: needs recolouring or navy badge; no coloured version found",
+   "evidence": [
+    "own-zip:02421",
+    "phone:(781)861-6500",
+    "Lexington, MA in footer"
+   ],
+   "source": "agent"
+  },
+  "2507990": {
+   "district": "Mohawk Trail",
+   "state": "MA",
+   "domain": "mtrsd.org",
+   "url": "https://www.mtrsd.org/",
+   "colors": {
+    "primary": "#2b4ea2",
+    "secondary": "#998c52"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F4ddf39b9436cfcba.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: lockup 302x123 (aspect 2.76): crop: mark is on the left (blue/gold MT monogram); tree on right. Site is the shared Mohawk Trail/Hawlemont superintendency site",
+   "evidence": [
+    "own-zip:01370",
+    "title Mohawk Trail/Hawlemont Regional School Districts"
+   ],
+   "source": "agent"
+  },
+  "2508040": {
+   "district": "Monson",
+   "state": "MA",
+   "domain": "monsonschools.com",
+   "url": "https://www.monsonschools.com/",
+   "colors": {
+    "primary": "#2b3990",
+    "secondary": "#000000"
+   },
+   "logo": "https://static.wixstatic.com/media/272498_f20a25ac64c24157aded2b94cbcf2394~mv2.png",
+   "logoNote": "monogram: blue \"MPS\" over \"Monson Public Schools\", 2000x1416 (ar 1.51)",
+   "evidence": [
+    "own-zip:01057",
+    "own-phone:(413)267-4589",
+    "Monson, MA on homepage"
+   ],
+   "source": "agent"
+  },
+  "2508050": {
+   "district": "Montachusett Regional Vocational Technical",
+   "state": "MA",
+   "domain": "montytech.net",
+   "url": "https://montytech.net/",
+   "colors": {
+    "primary": "#5b2974",
+    "secondary": "#c8880a"
+   },
+   "logo": null,
+   "logoNote": "header logo https://montytech.net/wp-content/uploads/2025/11/logoDark.png could not be downloaded (server drops curl), not inspected; Monty Tech M-TECH mark from MaxPreps in schoolLogos (500x333)",
+   "evidence": [
+    "WebFetch: 1050 Westminster Street, Fitchburg, MA 01420, 978-345-9200 (own phone)"
+   ],
+   "source": "agent"
+  },
+  "2508160": {
+   "district": "Mount Greylock",
+   "state": "MA",
+   "domain": "mgrsd.org",
+   "url": "https://www.mgrsd.org/",
+   "colors": {
+    "primary": "#cc0022",
+    "secondary": "#1a1a1a"
+   },
+   "logo": null,
+   "logoNote": "no logo image in page or theme CSS; schoolLogos: Mt. G oval, 585x375",
+   "evidence": [
+    "own-zip:01267",
+    "phone:(413)458-9582",
+    "Williamstown, MA in footer"
+   ],
+   "source": "agent"
+  },
+  "2508250": {
+   "district": "Nantucket",
+   "state": "MA",
+   "domain": "npsk.org",
+   "url": "https://www.npsk.org/",
+   "colors": {
+    "primary": "#00092f",
+    "secondary": "#c3c5cc"
+   },
+   "logo": "https://resources.finalsite.net/images/v1732223794/npskorg/pl4rz4jtwjk2hkoxrony/NPSlogo_edited_whitecircle-bluebackinprogress.png",
+   "logoNote": "seal: Nantucket Public Schools island/lamp seal, 672x672",
+   "evidence": [
+    "own-zip:02554",
+    "title Nantucket Public Schools"
+   ],
+   "source": "agent"
+  },
+  "2508280": {
+   "district": "Narragansett",
+   "state": "MA",
+   "domain": "nrsd.org",
+   "url": "https://www.nrsd.org/",
+   "colors": {
+    "primary": "#0166b1",
+    "secondary": "#211e1f"
+   },
+   "logo": "https://image.maxpreps.io/school-mascot/7/8/6/78674043-b61d-44f9-bb97-37c21bc21c54.gif?version=636724284000000000&format=png",
+   "logoNote": "N with Warriors spear (MaxPreps, Narragansett Regional High), 500x500; site is behind a bot \"Client Challenge\" (Apptegy) so it could not be read directly",
+   "evidence": [
+    "search: directories list nrsd.org for the Baldwinville 01436 schools",
+    "note: nrsd.net is Nashoba Regional, a different district"
+   ],
+   "source": "agent"
+  },
+  "2508310": {
+   "district": "Nashoba",
+   "state": "MA",
+   "domain": "nrsd.net",
+   "url": "https://www.nrsd.net/",
+   "colors": {
+    "primary": "#1e4d2b",
+    "secondary": "#a89060"
+   },
+   "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/95/c8/f8/95c8f850-c3d7-bbb0-84a6-ffc6647e6fe7/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.jpeg/512x512bb.png",
+   "logoNote": "badge: green/gold \"N\" in circular \"Pave your path / Impact the world\" text (district App Store app icon), 512x512",
+   "evidence": [
+    "own-zip:01740 (50 Mechanic St, Bolton MA 01740)",
+    "site behind Finalsite/Apptegy bot challenge; verified from search-indexed pages of the domain"
+   ],
+   "source": "agent"
+  },
+  "2508320": {
+   "district": "Nashoba Valley Regional Vocational Technical",
+   "state": "MA",
+   "domain": "nashobatech.net",
+   "url": "https://www.nashobatech.net/",
+   "colors": {
+    "primary": "#243c6c",
+    "secondary": "#9a9a9a"
+   },
+   "logo": null,
+   "logoNote": "district site behind Apptegy JS challenge, header logo not retrievable; Nashoba Tech Viking from MaxPreps in schoolLogos (412x410)",
+   "evidence": [
+    "search: nashobatech.net pages for Nashoba Valley Technical High School, Westford MA",
+    "site behind JS challenge; verified via WebFetch/WebSearch"
+   ],
+   "source": "agent"
+  },
+  "2508340": {
+   "district": "Natick",
+   "state": "MA",
+   "domain": "natickps.org",
+   "url": "https://www.natickps.org/",
+   "colors": {
+    "primary": "#034cb2",
+    "secondary": "#cc0022"
+   },
+   "logo": null,
+   "logoNote": "no district logo: site body behind a JS bot challenge; only the title could be read (WebFetch); schoolLogos: N on blue square with NATICK, 706x706",
+   "evidence": [
+    "WebFetch title: Natick Public Schools | Home",
+    "MaxPreps Natick HS zip 01760"
+   ],
+   "source": "agent"
+  },
+  "2508370": {
+   "district": "Needham",
+   "state": "MA",
+   "domain": "needham.k12.ma.us",
+   "url": "https://www.needham.k12.ma.us/",
+   "colors": {
+    "primary": "#12005b",
+    "secondary": "#dcb439"
+   },
+   "logo": "https://image.maxpreps.io/school-mascot/b/2/d/b2de80b3-8b2f-4e53-b55c-a8d8cbee7614.gif?version=636251679600000000&format=png",
+   "logoNote": "rocket mascot (MaxPreps, Needham High), 400x296; district header N is white-only and 88x140",
+   "evidence": [
+    "own-zip:02492 with MA",
+    "own-phone:(781)455-0400"
+   ],
+   "source": "agent"
+  },
+  "2508430": {
+   "district": "New Bedford",
+   "state": "MA",
+   "domain": "newbedfordschools.org",
+   "url": "https://newbedfordschools.org/",
+   "colors": {
+    "primary": "#b30400",
+    "secondary": "#051120"
+   },
+   "logo": null,
+   "logoNote": "district seal only 160x160 (142 trimmed, pale grey) / 100px red; NB Whalers mascot given for the high school",
+   "evidence": [
+    "own-zip:02740",
+    "New Bedford, MA on homepage"
+   ],
+   "source": "agent"
+  },
+  "2508440": {
+   "district": "Greater New Bedford Regional Vocational Technical",
+   "state": "MA",
+   "domain": "gnbvt.edu",
+   "url": "https://www.gnbvt.edu/",
+   "colors": {
+    "primary": "#0a4a2d",
+    "secondary": "#c0b460"
+   },
+   "logo": "https://files.smartsites.parentsquare.com/12443/footer_logo_img_afhvh74lu1pp3miidcn.png",
+   "logoNote": "circular seal with lighthouse, 135x135 (below 150)",
+   "evidence": [
+    "own-zip:02745",
+    "phone:(508)998-3321",
+    "New Bedford, MA in footer"
+   ],
+   "source": "agent"
+  },
+  "2508580": {
+   "district": "Newburyport",
+   "state": "MA",
+   "domain": "newburyport.k12.ma.us",
+   "url": "https://www.newburyport.k12.ma.us/",
+   "colors": {
+    "primary": "#7a303f",
+    "secondary": "#ccb484"
+   },
+   "logo": "https://resources.finalsite.net/images/v1681927133/newburyportk12maus/m9uz6u10yar4vdatxq1m/clippershiplogolarge.png",
+   "logoNote": "clipper ship mark, 2751x1761 (1.6:1)",
+   "evidence": [
+    "own-zip:01950",
+    "Newburyport, MA in footer"
+   ],
+   "source": "agent"
+  },
+  "2508610": {
+   "district": "Newton",
+   "state": "MA",
+   "domain": "newton.k12.ma.us",
+   "url": "https://www.newton.k12.ma.us/",
+   "colors": {
+    "primary": "#606787",
+    "secondary": "#739f2e"
+   },
+   "logo": "https://resources.finalsite.net/images/v1741366802/newtonk12maus/huqie65bhohzoblimzbg/thrive_nowords.png",
+   "logoNote": "mark: green leaf/hands circle (logo without words), 1575x1575",
+   "evidence": [
+    "own-zip:02460",
+    "k12.ma.us domain, title Newton Public Schools"
+   ],
+   "source": "agent"
+  },
+  "2508650": {
+   "district": "Norfolk County Agricultural",
+   "state": "MA",
+   "domain": "norfolkaggie.org",
+   "url": "https://www.norfolkaggie.org/",
+   "colors": {
+    "primary": "#073763",
+    "secondary": "#d5b75b"
+   },
+   "logo": null,
+   "logoNote": "Google Sites page; header image not fetchable; MaxPreps ram is a blurry photo of a screen, rejected",
+   "evidence": [
+    "own-zip:02081 with MA",
+    "own-phone:(508)668-0268"
+   ],
+   "source": "agent"
+  },
+  "2508670": {
+   "district": "North Adams",
+   "state": "MA",
+   "domain": "napsk12.org",
+   "url": "https://www.napsk12.org/",
+   "colors": {
+    "primary": "#00467f",
+    "secondary": "#7ab648"
+   },
+   "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/62/f5/cb/62f5cb73-b66a-a76f-2d69-be5d62156990/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.jpeg/512x512bb.png",
+   "logoNote": "mark: hexagon with historic building and hills (district App Store app icon), 512x512; Drury Blue Devils mascot also given",
+   "evidence": [
+    "own-zip:01247 (site footer: 10 Main St, North Adams MA 01247)",
+    "site behind Finalsite/Apptegy bot challenge; verified from search-indexed pages of the domain"
+   ],
+   "source": "agent"
+  },
+  "2508700": {
+   "district": "North Andover",
+   "state": "MA",
+   "domain": "northandoverpublicschools.com",
+   "url": "https://www.northandoverpublicschools.com/",
+   "colors": {
+    "primary": "#cc0022",
+    "secondary": "#222222"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fa604fd6c5b9bc779.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: lockup 1200x244 PNG (Finalsite converts the EPS): crop: mark is on the left (RAISE tree circle ~240px); Scarlet Knights mascot from MaxPreps in schoolLogos",
+   "evidence": [
+    "own-zip:01845",
+    "\"North Andover, MA\" on homepage"
+   ],
+   "source": "agent"
+  },
+  "2508730": {
+   "district": "North Attleborough",
+   "state": "MA",
+   "domain": "naschools.net",
+   "url": "https://www.naschools.net/",
+   "colors": {
+    "primary": "#cc0022",
+    "secondary": "#1a1a1a"
+   },
+   "logo": null,
+   "logoNote": "no district logo: site body behind a JS bot challenge; only the title could be read (WebFetch); schoolLogos: N with rocket, 443x264 (1.7:1)",
+   "evidence": [
+    "WebFetch title: Home | North Attleborough Public Schools",
+    "search snippet of footer: 6 Morse Street, North Attleborough, MA 02760"
+   ],
+   "source": "agent"
+  },
+  "2508760": {
+   "district": "North Brookfield",
+   "state": "MA",
+   "domain": "nbschools.org",
+   "url": "https://nbschools.org/",
+   "colors": {
+    "primary": "#550685",
+    "secondary": "#930ae7"
+   },
+   "logo": "https://nbschools.org/wp-content/uploads/2026/05/school_logo.png",
+   "logoNote": "seal: Town of North Brookfield Public Schools 1812, black line seal 225x224",
+   "evidence": [
+    "own-zip:01535",
+    "title North Brookfield Public Schools"
+   ],
+   "source": "agent"
+  },
+  "2508790": {
+   "district": "North Middlesex",
+   "state": "MA",
+   "domain": "nmrsd.org",
+   "url": "https://www.nmrsd.org/",
+   "colors": {
+    "primary": "#012169",
+    "secondary": "#a6192e"
+   },
+   "logo": "https://resources.finalsite.net/images/v1705605724/nmrsdorg/olzdogpgkhx2peu9yypi/NMRSD_Logo_NEW.jpg",
+   "logoNote": "round seal, 1008x1008 JPEG",
+   "evidence": [
+    "own-zip:01469 with MA",
+    "Pepperell + Townsend in page"
+   ],
+   "source": "agent"
+  },
+  "2508820": {
+   "district": "North Reading",
+   "state": "MA",
+   "domain": "north-reading.k12.ma.us",
+   "url": "https://www.north-reading.k12.ma.us/",
+   "colors": {
+    "primary": "#2f562f",
+    "secondary": "#e5cd68"
+   },
+   "logo": "https://resources.finalsite.net/images/v1754397112/northreadingk12maus/llhzdj3svaqjyekftcmo/NorthReadingPublicSchoolsfavicon_1.png",
+   "logoNote": "seal: green North Reading Public Schools seal (site icon master), 298x300",
+   "evidence": [
+    "own-zip:01864",
+    "North Reading, MA on homepage"
+   ],
+   "source": "agent"
+  },
+  "2508850": {
+   "district": "Northampton",
+   "state": "MA",
+   "domain": "northamptonschools.org",
+   "url": "https://www.northamptonschools.org/",
+   "colors": {
+    "primary": "#0f2447",
+    "secondary": "#ffc930"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fdda26c373f4d6366.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: lockup 1067x330: crop: mark is on the left (navy/gold N ~200px); Northampton High N from MaxPreps in schoolLogos",
+   "evidence": [
+    "own-zip:01060",
+    "\"Northampton, MA\" on homepage"
+   ],
+   "source": "agent"
+  },
+  "2508860": {
+   "district": "Northampton-Smith Vocational Agricultural",
+   "state": "MA",
+   "domain": "smithtec.org",
+   "url": "https://www.smithtec.org/",
+   "colors": {
+    "primary": "#f0b400",
+    "secondary": "#242424"
+   },
+   "logo": "https://static.wixstatic.com/media/e01f32_39f1d27e0d3f476f945eae20ee6d6789~mv2.png",
+   "logoNote": "SV monogram with cupola, 2008x2934 (1.46:1), Wix original",
+   "evidence": [
+    "own-zip:01060",
+    "phone:(413)587-1414",
+    "Northampton, MA in footer"
+   ],
+   "source": "agent"
+  },
+  "2508880": {
+   "district": "Northborough",
+   "state": "MA",
+   "domain": "nsboro.k12.ma.us",
+   "url": "https://www.nsboro.k12.ma.us/",
+   "colors": {
+    "primary": "#572932",
+    "secondary": "#c8b273"
+   },
+   "logo": "https://files.smartsites.parentsquare.com/7326/_variants/contain-1440w/header_logo_img_lcbkfl.png",
+   "logoNote": "round district emblem ringed by school mascots, 715x670 (busy at small size)",
+   "evidence": [
+    "Northborough + MA in page",
+    "shared Northborough-Southborough superintendency site",
+    "own-zip of Southborough 01772 with MA in page"
+   ],
+   "source": "agent"
+  },
+  "2508910": {
+   "district": "Northboro-Southboro",
+   "state": "MA",
+   "domain": "nsboro.k12.ma.us",
+   "url": "https://nsboro.k12.ma.us/",
+   "colors": {
+    "primary": "#572932",
+    "secondary": "#c8b273"
+   },
+   "logo": "https://files.smartsites.parentsquare.com/7326/header_logo_img_lcbkfl.png",
+   "logoNote": "seal: Public Schools of Northborough-Southborough ring of school mascots, 715x670",
+   "evidence": [
+    "zip 01772 (Southborough MA) on site",
+    "title Public Schools of Northborough and Southborough",
+    "phone 508-486-5115"
+   ],
+   "source": "agent"
+  },
+  "2508940": {
+   "district": "Northbridge",
+   "state": "MA",
+   "domain": "nps.org",
+   "url": "https://www.nps.org/",
+   "colors": {
+    "primary": "#7a0019",
+    "secondary": "#000000"
+   },
+   "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/64/d4/d7/64d4d764-aa21-b595-79f9-2f465990e5f3/AppIcon-0-0-1x_U007emarketing-0-5-0-85-220.jpeg/512x512bb.png",
+   "logoNote": "monogram: maroon \"N\" with ram head (district App Store app icon), 512x512",
+   "evidence": [
+    "own-zip:01588 (homepage: 87 Linwood Ave, Whitinsville MA 01588)",
+    "site behind Finalsite/Apptegy bot challenge; verified from search-indexed pages of the domain"
+   ],
+   "source": "agent"
+  },
+  "2508950": {
+   "district": "Northern Berkshire Regional Vocational Technical",
+   "state": "MA",
+   "domain": "mccanntech.org",
+   "url": "https://www.mccanntech.org/",
+   "colors": {
+    "primary": "#0c3c24",
+    "secondary": "#7a7a7a"
+   },
+   "logo": "https://resources.finalsite.net/images/v1699389560/mccanntechorg/bq14z5r1titwkmbpdias/MTECH-GW_800.png",
+   "logoNote": "M TECH block mark, 788x552 (1.4:1)",
+   "evidence": [
+    "own-zip:01247",
+    "phone:(413)663-5383"
+   ],
+   "source": "agent"
+  },
+  "2508960": {
+   "district": "Northeast Metropolitan Regional Vocational Technical",
+   "state": "MA",
+   "domain": "northeastmetrotech.com",
+   "url": "https://www.northeastmetrotech.com/",
+   "colors": {
+    "primary": "#231f20",
+    "secondary": "#bc9d62"
+   },
+   "logo": "https://files.smartsites.parentsquare.com/5162/footer_logo_img_x9of42.png",
+   "logoNote": "monogram (N with knight shield), 160x160 footer logo",
+   "evidence": [
+    "own-zip:01880",
+    "own-phone:(781)246-0810",
+    "\"Wakefield, MA\" on homepage"
+   ],
+   "source": "agent"
+  },
+  "2509000": {
+   "district": "Norton",
+   "state": "MA",
+   "domain": "norton.k12.ma.us",
+   "url": "https://www.norton.k12.ma.us/",
+   "colors": {
+    "primary": "#470a68",
+    "secondary": "#7e5c95"
+   },
+   "logo": "https://files.smartsites.parentsquare.com/3416/header_logo_img_etqssbvvojfbbmkfhbm.png",
+   "logoNote": "monogram: purple N, 493x423",
+   "evidence": [
+    "own-zip:02766",
+    "k12.ma.us domain"
+   ],
+   "source": "agent"
+  },
+  "2509030": {
+   "district": "Norwell",
+   "state": "MA",
+   "domain": "norwellschools.org",
+   "url": "https://www.norwellschools.org/",
+   "colors": {
+    "primary": "#203d9a",
+    "secondary": "#c1af62"
+   },
+   "logo": "https://resources.finalsite.net/images/v1715723838/norwellschoolsorg/m2r4thdh2dbsqq4r9fwl/N.jpg",
+   "logoNote": "block N, blue with gold outline, 1295x1303 JPEG (district site header)",
+   "evidence": [
+    "own-zip:02061",
+    "Norwell + MA in page"
+   ],
+   "source": "agent"
+  },
+  "2509060": {
+   "district": "Norwood",
+   "state": "MA",
+   "domain": "norwood.k12.ma.us",
+   "url": "https://www.norwood.k12.ma.us/",
+   "colors": {
+    "primary": "#003da5",
+    "secondary": "#ffd100"
+   },
+   "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/29/12/97/2912977b-f738-b244-96c7-c5fa05dd8539/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.jpeg/512x512bb.png",
+   "logoNote": "monogram: gold/navy \"N\" with NORWOOD PRIDE banner (district App Store app icon), 512x512",
+   "evidence": [
+    "own-zip:02062",
+    "Norwood, MA on homepage"
+   ],
+   "source": "agent"
+  },
+  "2509140": {
+   "district": "Old Colony Regional Vocational Technical",
+   "state": "MA",
+   "domain": "oldcolony.us",
+   "url": "https://oldcolony.us/",
+   "colors": {
+    "primary": "#6f1f2b",
+    "secondary": "#c8880a"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F0de722e774ace136.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: svg: district seal (maroon); og:image \"Cougar's Den\" is a restaurant logo - rejected. MaxPreps cougar in schoolLogos",
+   "evidence": [
+    "own-zip:02770",
+    "own-phone:(508)763-8011",
+    "\"Rochester, MA\" on homepage"
+   ],
+   "source": "agent"
+  },
+  "2509150": {
+   "district": "Old Rochester",
+   "state": "MA",
+   "domain": "oldrochester.org",
+   "url": "https://www.oldrochester.org/",
+   "colors": {
+    "primary": "#1a1a1a",
+    "secondary": "#848484"
+   },
+   "logo": "https://resources.finalsite.net/images/v1679584749/oldrochesterorg/pxdbkzitohdnvzu4djns/District_logo_Tri-town_Shield800x818.png",
+   "logoNote": "tri-town shield seal (grayscale), 800x817",
+   "evidence": [
+    "own-zip:02739"
+   ],
+   "source": "agent"
+  },
+  "2509270": {
+   "district": "Oxford",
+   "state": "MA",
+   "domain": "oxps.org",
+   "url": "https://oxps.org/",
+   "colors": {
+    "primary": "#e45305",
+    "secondary": "#000000"
+   },
+   "logo": "https://image.maxpreps.io/school-mascot/f/9/6/f9678336-2e3e-4fe9-8dca-42509a008756.gif?format=png",
+   "logoNote": "monogram: orange O with PIRATES, MaxPreps 378x378 copy of the same mark the district uses in its header/footer (site copies 344x98 lockup and 160x100)",
+   "evidence": [
+    "own-zip:01540",
+    "title Oxford Public Schools"
+   ],
+   "source": "agent"
+  },
+  "2509300": {
+   "district": "Palmer",
+   "state": "MA",
+   "domain": "palmerschools.org",
+   "url": "https://www.palmerschools.org/",
+   "colors": {
+    "primary": "#3467fd",
+    "secondary": "#030305"
+   },
+   "logo": "https://www.palmerschools.org/pics/footer_logo.png",
+   "logoNote": "round seal with panther, 234x234",
+   "evidence": [
+    "own-zip:01069 with MA",
+    "own-phone:(413)283-6511"
+   ],
+   "source": "agent"
+  },
+  "2509310": {
+   "district": "Pathfinder Regional Vocational Technical",
+   "state": "MA",
+   "domain": "pathfindertech.org",
+   "url": "https://pathfindertech.org/",
+   "colors": {
+    "primary": "#002240",
+    "secondary": "#ffb720"
+   },
+   "logo": "https://pathfindertech.org/wp-content/uploads/2021/02/pathfinder-tech-logo-full-color-rgb.png",
+   "logoNote": "monogram: gold/blue \"PT\", 2259x2284",
+   "evidence": [
+    "own-zip:01069",
+    "own-phone:(413)283-9701",
+    "Palmer, MA on homepage"
+   ],
+   "source": "agent"
+  },
+  "2509360": {
+   "district": "Peabody",
+   "state": "MA",
+   "domain": "peabody.k12.ma.us",
+   "url": "https://peabody.k12.ma.us/",
+   "colors": {
+    "primary": "#073656",
+    "secondary": "#4f7aa0"
+   },
+   "logo": "https://peabody.k12.ma.us/wp-content/uploads/2019/01/cropped-peabody-p.png",
+   "logoNote": "monogram (navy block P), 512x512 site icon",
+   "evidence": [
+    "own-zip:01960",
+    "\"Peabody, MA\" on homepage"
+   ],
+   "source": "agent"
+  },
+  "2509420": {
+   "district": "Pembroke",
+   "state": "MA",
+   "domain": "pembrokek12.org",
+   "url": "https://www.pembrokek12.org/",
+   "colors": {
+    "primary": "#0c2454",
+    "secondary": "#9c2424"
+   },
+   "logo": "https://resources.finalsite.net/images/v1682335073/pembrokek12org/mlbs8cl4fyuosfxzb4zv/logoforwebsite.png",
+   "logoNote": "P with Titan helmet and stars, 400x400 trimmed",
+   "evidence": [
+    "own-zip:02359"
+   ],
+   "source": "agent"
+  },
+  "2509450": {
+   "district": "Pentucket",
+   "state": "MA",
+   "domain": "prsd.org",
+   "url": "https://www.prsd.org/",
+   "colors": {
+    "primary": "#0b5b49",
+    "secondary": "#000000"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Ffb5d01b64fce2c54.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: svg: district coin (circular) logo; 805KB SVG with embedded raster layers, rasterise",
+   "evidence": [
+    "own-zip:01985",
+    "title Pentucket Regional School District"
+   ],
+   "source": "agent"
+  },
+  "2509600": {
+   "district": "Pioneer Valley",
+   "state": "MA",
+   "domain": "pvrsdk12.org",
+   "url": "https://www.pvrsdk12.org/",
+   "colors": {
+    "primary": "#222222",
+    "secondary": "#c8880a"
+   },
+   "logo": null,
+   "logoNote": "Google Sites: logo images return 403 to direct fetch; schoolLogos: PV with panther, 296x312",
+   "evidence": [
+    "own-zip:01360",
+    "phone:(413)498-2931",
+    "Northfield, MA on page"
+   ],
+   "source": "agent"
+  },
+  "2509630": {
+   "district": "Pittsfield",
+   "state": "MA",
+   "domain": "pittsfield.net",
+   "url": "https://www.pittsfield.net/",
+   "colors": {
+    "primary": "#5f0c1f",
+    "secondary": "#9b9b9b"
+   },
+   "logo": "https://cdn.schoolblocks.com/organizations/54429169-c5c2-408c-ae8c-fe923a848821/54429169-c5c2-408c-ae8c-fe923a848821_logo_16845148290337582.png",
+   "logoNote": "lockup 1215x279; crop: mark (round seal) is on the left",
+   "evidence": [
+    "own-zip:01201 with MA",
+    "own-phone:(413)448-9600"
+   ],
+   "source": "agent"
+  },
+  "2509720": {
+   "district": "Plymouth",
+   "state": "MA",
+   "domain": "plymouth.k12.ma.us",
+   "url": "https://www.plymouth.k12.ma.us/",
+   "colors": {
+    "primary": "#1c3f94",
+    "secondary": "#f5d000"
+   },
+   "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7d/ef/dc/7defdcdc-f877-0dda-26f6-cf7e794d96e6/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.jpeg/512x512bb.png",
+   "logoNote": "mark: ship over open book with sun, text \"Plymouth Public Schools\" below (district App Store app icon), 512x512, art 462x304 (ar 1.52)",
+   "evidence": [
+    "own-zip:02360 (11 Lincoln St, Plymouth MA 02360)",
+    "site behind Finalsite/Apptegy bot challenge; verified from search-indexed pages of the domain",
+    "plymouthschools.com is a parked domain"
+   ],
+   "source": "agent"
+  },
+  "2509870": {
+   "district": "Quincy",
+   "state": "MA",
+   "domain": "quincypublicschools.com",
+   "url": "https://www.quincypublicschools.com/",
+   "colors": {
+    "primary": "#236ab9",
+    "secondary": "#8b3746"
+   },
+   "logo": "https://cdnsm5-ss19.sharpschool.com/UserFiles/Servers/Server_22782318/Templates/favicon/apple-touch-icon.png",
+   "logoNote": "seal: Quincy Public Schools lamp/book seal, apple-touch-icon 180x180 (header copy 120)",
+   "evidence": [
+    "own-zip:02169",
+    "title Quincy Public Schools"
+   ],
+   "source": "agent"
+  },
+  "2509900": {
+   "district": "Ralph C Mahar",
+   "state": "MA",
+   "domain": "rcmahar.org",
+   "url": "https://www.rcmahar.org/",
+   "colors": {
+    "primary": "#013366",
+    "secondary": "#990032"
+   },
+   "logo": "https://ecs-cluster-bucket-wsos-prod-two.s3.us-west-2.amazonaws.com/uploads/sites/112/logo-RegionalSchool.png",
+   "logoNote": "Senator mascot (helmeted head), 190x230",
+   "evidence": [
+    "own-zip:01364 with MA",
+    "own-phone:(978)544-2542"
+   ],
+   "source": "agent"
+  },
+  "2509930": {
+   "district": "Randolph",
+   "state": "MA",
+   "domain": "randolph.k12.ma.us",
+   "url": "https://www.randolph.k12.ma.us/",
+   "colors": {
+    "primary": "#1d4f91",
+    "secondary": "#d81800"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F21f1ff81ce0f8cb5.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: lockup 1500x500: red apple mark on the left with \"Randolph Public Schools\" wordmark; crop: mark is on the left (~300px)",
+   "evidence": [
+    "own-zip:02368",
+    "Randolph, MA on homepage"
+   ],
+   "source": "agent"
+  },
+  "2509990": {
+   "district": "Reading",
+   "state": "MA",
+   "domain": "reading.k12.ma.us",
+   "url": "https://www.reading.k12.ma.us/",
+   "colors": {
+    "primary": "#b72025",
+    "secondary": "#222222"
+   },
+   "logo": "https://cdn.schoolblocks.com/organizations/8b8712bc-fe87-4de0-b45d-71fe77e8e97d/8b8712bc-fe87-4de0-b45d-71fe77e8e97d_icon_16587753322294567.png",
+   "logoNote": "mark (red oak tree in arc), 512x512 site icon (original of the SchoolBlocks favicon; header version is the white tree+wordmark)",
+   "evidence": [
+    "own-zip:01867",
+    "\"Reading, MA\" on homepage"
+   ],
+   "source": "agent"
+  },
+  "2510050": {
+   "district": "Revere",
+   "state": "MA",
+   "domain": "reverek12.org",
+   "url": "https://www.reverek12.org/",
+   "colors": {
+    "primary": "#0c24cc",
+    "secondary": "#fccc24"
+   },
+   "logo": "https://www.reverek12.org/apple-touch-icon.png",
+   "logoNote": "circular sun/sea mark, 158x158 (apple-touch-icon)",
+   "evidence": [
+    "own-zip:02151",
+    "Revere, MA in footer"
+   ],
+   "source": "agent"
+  },
+  "2510170": {
+   "district": "Rockland",
+   "state": "MA",
+   "domain": "rocklandschools.org",
+   "url": "https://www.rocklandschools.org/",
+   "colors": {
+    "primary": "#1f1053",
+    "secondary": "#ce2520"
+   },
+   "logo": "https://image.maxpreps.io/school-mascot/c/6/a/c6afb7bf-b011-4fc7-9bf0-44f064aa1fbc.gif?version=636723561600000000&format=png",
+   "logoNote": "Bulldogs mascot with arched wordmark (MaxPreps, Rockland High), 400x400; site is behind a bot \"Client Challenge\" (Apptegy) so it could not be read directly",
+   "evidence": [
+    "search: rocklandschools.org footer 34 MacKinlay Way, Rockland MA 02370",
+    "district app identified by the Bulldog logo"
+   ],
+   "source": "agent"
+  },
+  "2510200": {
+   "district": "Rockport",
+   "state": "MA",
+   "domain": "rpk12.org",
+   "url": "https://rpk12.org/",
+   "colors": {
+    "primary": "#7f0200",
+    "secondary": "#f0c030"
+   },
+   "logo": "https://files.smartsites.parentsquare.com/12981/header_logo_img_l6lmerb7u85l8imjlhp.png",
+   "logoNote": "mascot: Viking head (Vikings-style), 400x600 (ar 1.50)",
+   "evidence": [
+    "own-zip:01966",
+    "Rockport, MA on homepage"
+   ],
+   "source": "agent"
+  },
+  "2510380": {
+   "district": "Salem",
+   "state": "MA",
+   "domain": "salemk12.org",
+   "url": "https://salemk12.org/",
+   "colors": {
+    "primary": "#c52026",
+    "secondary": "#1f1f1f"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fe7b0b87e124a8024.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: SPS monogram square (district site icon, not CMS favicon), black; full logo is white-only svg",
+   "evidence": [
+    "own-zip:01970",
+    "Salem, MA in footer"
+   ],
+   "source": "agent"
+  },
+  "2510470": {
+   "district": "Sandwich",
+   "state": "MA",
+   "domain": "sandwichk12.org",
+   "url": "https://www.sandwichk12.org/",
+   "colors": {
+    "primary": "#03396b",
+    "secondary": "#70a3ce"
+   },
+   "logo": "https://files.smartsites.parentsquare.com/10358/_variants/contain-1440w/header_logo_img_nvpcer8tb158fmlkbni.png",
+   "logoNote": "round knight mascot badge, 500x500",
+   "evidence": [
+    "own-zip:02537 with MA",
+    "East Sandwich in page"
+   ],
+   "source": "agent"
+  },
+  "2510500": {
+   "district": "Saugus",
+   "state": "MA",
+   "domain": "saugus.k12.ma.us",
+   "url": "https://saugus.k12.ma.us/",
+   "colors": {
+    "primary": "#d80000",
+    "secondary": "#000000"
+   },
+   "logo": "https://saugus.k12.ma.us/pics/header_logo.png",
+   "logoNote": "mascot: red Native American (Sachem) head, the district header logo, 164x148",
+   "evidence": [
+    "own-zip:01906",
+    "Saugus, MA on homepage"
+   ],
+   "source": "agent"
+  },
+  "2510560": {
+   "district": "Scituate",
+   "state": "MA",
+   "domain": "scit.org",
+   "url": "https://www.scit.org/",
+   "colors": {
+    "primary": "#0f1e50",
+    "secondary": "#6c96c7"
+   },
+   "logo": "https://files.smartsites.parentsquare.com/10045/footer_logo_img_1gdc3lp59ti7apblnmf.png",
+   "logoNote": "mark (lighthouse in navy circle), 1884x1890",
+   "evidence": [
+    "own-zip:02066",
+    "\"Scituate, MA\" on homepage",
+    "scituate.k12.ma.us retired"
+   ],
+   "source": "agent"
+  },
+  "2510590": {
+   "district": "Seekonk",
+   "state": "MA",
+   "domain": "seekonkschools.org",
+   "url": "https://www.seekonkschools.org/",
+   "colors": {
+    "primary": "#034cb2",
+    "secondary": "#1580a5"
+   },
+   "logo": null,
+   "logoNote": "Google Sites: logo images return 403 to direct fetch; schoolLogos: S with spear, 788x593",
+   "evidence": [
+    "own-zip:02771",
+    "Seekonk, MA on page"
+   ],
+   "source": "agent"
+  },
+  "2510615": {
+   "district": "Shawsheen Valley Regional Vocational Technical",
+   "state": "MA",
+   "domain": "shawsheentech.org",
+   "url": "https://www.shawsheentech.org/",
+   "colors": {
+    "primary": "#5a3797",
+    "secondary": "#9da0a2"
+   },
+   "logo": "https://image.maxpreps.io/school-mascot/6/c/a/6ca04ff0-d43d-46f6-836e-16e7845ca67d.gif?version=635985646800000000&format=png",
+   "logoNote": "purple ram head (MaxPreps, Shawsheen Valley Tech), 600x600; site is behind a bot \"Client Challenge\" (Apptegy) so it could not be read directly",
+   "evidence": [
+    "search: shawsheentech.org school profile lists 100 Cook Street, Billerica MA 01821, 978-667-2111 (own phone)",
+    "note: shawsheen.org is a parked domain for sale"
+   ],
+   "source": "agent"
+  },
+  "2510620": {
+   "district": "Sharon",
+   "state": "MA",
+   "domain": "sharonschools.net",
+   "url": "https://www.sharonschools.net/",
+   "colors": {
+    "primary": "#7a1c20",
+    "secondary": "#ad141f"
+   },
+   "logo": "https://cdn.schoolblocks.com/organizations/9078b65d-f98b-4476-8d47-0e67f302d28a/9078b65d-f98b-4476-8d47-0e67f302d28a_icon_16440202186143289.png",
+   "logoNote": "seal: Sharon Public Schools 1740/1765 seal (site icon original), 512x512",
+   "evidence": [
+    "own-zip:02067",
+    "own-phone:(781)784-1554"
+   ],
+   "source": "agent"
+  },
+  "2510770": {
+   "district": "Shrewsbury",
+   "state": "MA",
+   "domain": "schools.shrewsburyma.gov",
+   "url": "https://schools.shrewsburyma.gov/",
+   "colors": {
+    "primary": "#1f3a6e",
+    "secondary": "#b8a04a"
+   },
+   "logo": null,
+   "logoNote": "district mark is a lockup (386x130) whose seal is ~126px: crop: mark is on the left, too small; Colonial mascot given for the high school",
+   "evidence": [
+    "Shrewsbury, MA on homepage",
+    "shrewsbury.k12.ma.us redirects here (subdomain of the town domain, but this is the schools site)"
+   ],
+   "source": "agent"
+  },
+  "2510830": {
+   "district": "Silver Lake",
+   "state": "MA",
+   "domain": "slrsd.org",
+   "url": "https://www.slrsd.org/",
+   "colors": {
+    "primary": "#d1002d",
+    "secondary": "#82878b"
+   },
+   "logo": null,
+   "logoNote": "header logo is a 303x87 lockup whose seal is only ~87px - fails; Silver Lake SL mark from MaxPreps (1024x1024, grey square background) in schoolLogos",
+   "evidence": [
+    "own-zip:02364",
+    "own-phone:(781)582-3555",
+    "\"Kingston, MA\" on homepage"
+   ],
+   "source": "agent"
+  },
+  "2510860": {
+   "district": "Somerset",
+   "state": "MA",
+   "domain": "somersetschools.org",
+   "url": "https://www.somersetschools.org/",
+   "colors": {
+    "primary": "#203f72",
+    "secondary": "#23143c"
+   },
+   "logo": null,
+   "logoNote": "only small marks: header crest 130x140, apple-touch crest 152x152 (trim 113x138) - below 150px",
+   "evidence": [
+    "own-zip:02726 (curl)",
+    "title Somerset Public Schools"
+   ],
+   "source": "agent"
+  },
+  "2510890": {
+   "district": "Somerville",
+   "state": "MA",
+   "domain": "somerville.k12.ma.us",
+   "url": "https://www.somerville.k12.ma.us/",
+   "colors": {
+    "primary": "#006078",
+    "secondary": "#699f39"
+   },
+   "logo": "https://www.somerville.k12.ma.us/wp-content/uploads/2026/05/sps-icon-1024x1024.png",
+   "logoNote": "monogram: \"SPS\" with raised hands, 1024x1024",
+   "evidence": [
+    "Somerville, MA on homepage"
+   ],
+   "source": "agent"
+  },
+  "2510920": {
+   "district": "South Hadley",
+   "state": "MA",
+   "domain": "southhadleyschools.org",
+   "url": "https://www.southhadleyschools.org/",
+   "colors": {
+    "primary": "#d5350b",
+    "secondary": "#222222"
+   },
+   "logo": null,
+   "logoNote": "district paw logo is 150x150 but only 122px after trimming - fails; South Hadley High paw from MaxPreps (600x450, black background) in schoolLogos",
+   "evidence": [
+    "own-zip:01075",
+    "title \"South Hadley Public Schools\""
+   ],
+   "source": "agent"
+  },
+  "2510930": {
+   "district": "South Shore Regional Vocational Technical",
+   "state": "MA",
+   "domain": "southshore.tech",
+   "url": "https://southshore.tech/",
+   "colors": {
+    "primary": "#006747",
+    "secondary": "#f9d228"
+   },
+   "logo": "https://southshore.tech/wp-content/uploads/2021/01/ss-logo-512-512-green.png",
+   "logoNote": "monogram: green/gold SS, 512x512",
+   "evidence": [
+    "own-zip:02339",
+    "own-phone:(781)878-8822"
+   ],
+   "source": "agent"
+  },
+  "2510980": {
+   "district": "Southborough",
+   "state": "MA",
+   "domain": "nsboro.k12.ma.us",
+   "url": "https://www.nsboro.k12.ma.us/",
+   "colors": {
+    "primary": "#572932",
+    "secondary": "#c8b273"
+   },
+   "logo": "https://files.smartsites.parentsquare.com/7326/_variants/contain-1440w/header_logo_img_lcbkfl.png",
+   "logoNote": "round district emblem ringed by school mascots, 715x670 (busy at small size)",
+   "evidence": [
+    "own-zip:01772 with MA",
+    "Southborough in page",
+    "shared Northborough-Southborough superintendency site"
+   ],
+   "source": "agent"
+  },
+  "2511010": {
+   "district": "Southbridge",
+   "state": "MA",
+   "domain": "southbridgepublic.org",
+   "url": "https://www.southbridgepublic.org/",
+   "colors": {
+    "primary": "#e00211",
+    "secondary": "#000000"
+   },
+   "logo": "https://files.smartsites.parentsquare.com/13547/header_logo_img_spjonf0nq58l7kncbmh.png",
+   "logoNote": "mascot: black Pioneer figure with musket, 1280x1229",
+   "evidence": [
+    "own-zip:01550",
+    "Southbridge, MA on homepage"
+   ],
+   "source": "agent"
+  },
+  "2511020": {
+   "district": "Southeastern Regional Vocational Technical",
+   "state": "MA",
+   "domain": "sersd.org",
+   "url": "https://www.sersd.org/",
+   "colors": {
+    "primary": "#0056b8",
+    "secondary": "#090a0f"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/19212/logo/21197/SE_Regional_logo.png",
+   "logoNote": "mascot (hawk head on compass star), 2188x2179",
+   "evidence": [
+    "WebFetch: Apptegy header logo SE_Regional_logo; Southeastern Regional (South Easton MA)",
+    "site behind JS challenge; verified via WebFetch/WebSearch"
+   ],
+   "source": "agent"
+  },
+  "2511040": {
+   "district": "Southern Berkshire",
+   "state": "MA",
+   "domain": "sbrsd.org",
+   "url": "https://www.sbrsd.org/",
+   "colors": {
+    "primary": "#243c78",
+    "secondary": "#7ab0b0"
+   },
+   "logo": "https://files.smartsites.parentsquare.com/11963/header_logo_img_5qqr0qg995dj4cmlkcb.png",
+   "logoNote": "circular seal with tree, 148x147 (just under 150)",
+   "evidence": [
+    "own-zip:01257",
+    "Sheffield, MA in footer"
+   ],
+   "source": "agent"
+  },
+  "2511050": {
+   "district": "Southern Worcester County Regional Vocational School Distric",
+   "state": "MA",
+   "domain": "baypath.net",
+   "url": "https://baypath.net/",
+   "colors": {
+    "primary": "#58489e",
+    "secondary": "#47267c"
+   },
+   "logo": "https://image.maxpreps.io/school-mascot/5/5/f/55fb7783-d91f-4784-a3ca-bbc4bb953bae.gif?format=png",
+   "logoNote": "crest: purple/gold BP shield (MaxPreps 900x900; single-school district, matches site BP favicon). Site header is a 343x72 wordmark",
+   "evidence": [
+    "own-phone:(508)248-5971",
+    "title Bay Path Regional Vocational Technical High School, Charlton"
+   ],
+   "source": "agent"
+  },
+  "2511060": {
+   "district": "South Middlesex Regional Vocational Technical",
+   "state": "MA",
+   "domain": "keefetech.org",
+   "url": "https://www.keefetech.org/",
+   "colors": {
+    "primary": "#002d72",
+    "secondary": "#ff6b00"
+   },
+   "logo": "https://resources.finalsite.net/images/v1725371376/keefetechorg/kpqdnfm8ybbq6psrqph8/JosephPKeefeTechnicalHighSchoolfavicon.png",
+   "logoNote": "Keefe Regional Technical School circular seal, 248x248 (district-made icon file, not CMS favicon)",
+   "evidence": [
+    "own-zip:01702"
+   ],
+   "source": "agent"
+  },
+  "2511130": {
+   "district": "Springfield",
+   "state": "MA",
+   "domain": "springfieldpublicschools.com",
+   "url": "https://www.springfieldpublicschools.com/",
+   "colors": {
+    "primary": "#245d94",
+    "secondary": "#8c9bb0"
+   },
+   "logo": "https://cdnsm5-ss18.sharpschool.com/UserFiles/Servers/Server_494605/Image/Departments/Communications/2025%20Summer%20Uploads/SPS%20Color%20Logo%20No%20White%20Field%202025.png",
+   "logoNote": "seal (Puritan figure, \"First School House Erected 1679\"), 2000x2000",
+   "evidence": [
+    "\"Springfield, MA\" on homepage",
+    "title \"Springfield Public Schools\""
+   ],
+   "source": "agent"
+  },
+  "2511220": {
+   "district": "Stoneham",
+   "state": "MA",
+   "domain": "stonehamschools.org",
+   "url": "https://www.stonehamschools.org/",
+   "colors": {
+    "primary": "#24549c",
+    "secondary": "#0c0c0c"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fca8403fdcd166e4b.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: Spartan head + wordmark lockup 300x89 (3.4:1); crop: mark is on the left (small, ~89px)",
+   "evidence": [
+    "own-zip:02180",
+    "phone:(781)279-3810",
+    "Stoneham, MA in footer"
+   ],
+   "source": "agent"
+  },
+  "2511250": {
+   "district": "Stoughton",
+   "state": "MA",
+   "domain": "stoughtonschools.org",
+   "url": "https://www.stoughtonschools.org/",
+   "colors": {
+    "primary": "#fa5921",
+    "secondary": "#18191c"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/7053/logo/8308/Stoughton_Public_Schools_Logo.png",
+   "logoNote": "mascot: Black Knight on horse, 288x288",
+   "evidence": [
+    "own-zip:02072",
+    "title Stoughton Public Schools"
+   ],
+   "source": "agent"
+  },
+  "2511340": {
+   "district": "Sudbury",
+   "state": "MA",
+   "domain": "sudbury.k12.ma.us",
+   "url": "https://www.sudbury.k12.ma.us/",
+   "colors": {
+    "primary": "#052353",
+    "secondary": "#d81818"
+   },
+   "logo": null,
+   "logoNote": "district seal (navy/red \"SPS\") exists only at 124px; nothing larger found",
+   "evidence": [
+    "own-zip:01776",
+    "Sudbury, MA on homepage"
+   ],
+   "source": "agent"
+  },
+  "2511400": {
+   "district": "Sutton",
+   "state": "MA",
+   "domain": "suttonschools.net",
+   "url": "https://www.suttonschools.net/",
+   "colors": {
+    "primary": "#00824b",
+    "secondary": "#1a1a1a"
+   },
+   "logo": null,
+   "logoNote": "district site behind Apptegy JS challenge and MaxPreps has no Sutton mascot - no logo; colours from MaxPreps, unverified",
+   "evidence": [
+    "search: suttonschools.net/o/shs lists 383 Boston Road, Sutton, MA",
+    "site behind JS challenge; verified via WebFetch/WebSearch"
+   ],
+   "source": "agent"
+  },
+  "2511430": {
+   "district": "Swampscott",
+   "state": "MA",
+   "domain": "swampscottps.org",
+   "url": "https://www.swampscottps.org/",
+   "colors": {
+    "primary": "#002366",
+    "secondary": "#2484cc"
+   },
+   "logo": "https://www.swampscottps.org/wp-content/uploads/2024/08/swampscott-public-schools-main-logo-logo-mark-full-color-rgb-900px-w-72ppi.png",
+   "logoNote": "wave/figure logo mark, 186x134",
+   "evidence": [
+    "own-zip:01907",
+    "phone:(781)596-8820",
+    "Swampscott, MA in footer"
+   ],
+   "source": "agent"
+  },
+  "2511460": {
+   "district": "Swansea",
+   "state": "MA",
+   "domain": "swanseaschools.org",
+   "url": "https://www.swanseaschools.org/",
+   "colors": {
+    "primary": "#780d23",
+    "secondary": "#000000"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/16432/logo/17645/logo_template_300.png",
+   "logoNote": "seal: Swansea Public Schools town seal, 1200x1200",
+   "evidence": [
+    "own-zip:02777",
+    "title Swansea Public Schools"
+   ],
+   "source": "agent"
+  },
+  "2511490": {
+   "district": "Tantasqua",
+   "state": "MA",
+   "domain": "tantasqua.org",
+   "url": "https://www.tantasqua.org/",
+   "colors": {
+    "primary": "#186d38",
+    "secondary": "#f5c500"
+   },
+   "logo": "https://www.tantasqua.org/pics/school_logo.png",
+   "logoNote": "block T monogram with \"and U61\" text (Tantasqua + Union 61 superintendency) overprinted lower right, 199x228; crop the T if the U61 text reads badly",
+   "evidence": [
+    "own-zip:01518 with MA",
+    "Fiskdale in page"
+   ],
+   "source": "agent"
+  },
+  "2511520": {
+   "district": "Taunton",
+   "state": "MA",
+   "domain": "tauntonschools.org",
+   "url": "https://tauntonschools.org/",
+   "colors": {
+    "primary": "#150958",
+    "secondary": "#f16b35"
+   },
+   "logo": "https://files.smartsites.parentsquare.com/11325/header_logo_img_g3rkgdjeto0o3oanihc.png",
+   "logoNote": "badge: orange torch over \"TAUNTON PUBLIC SCHOOLS 2025-2030\", 242x300",
+   "evidence": [
+    "own-zip:02780",
+    "Taunton, MA on homepage"
+   ],
+   "source": "agent"
+  },
+  "2511580": {
+   "district": "Tewksbury",
+   "state": "MA",
+   "domain": "tewksbury.k12.ma.us",
+   "url": "https://www.tewksbury.k12.ma.us/",
+   "colors": {
+    "primary": "#a31e23",
+    "secondary": "#034cb2"
+   },
+   "logo": null,
+   "logoNote": "header logo is a long wordmark (1739x569) - fails; site icon is the Town of Tewksbury seal (municipal) - rejected; Tewksbury Memorial \"Redmen\" mascot from MaxPreps in schoolLogos (722x721, Native American head - review)",
+   "evidence": [
+    "own-zip:01876",
+    "\"Tewksbury, MA\" on homepage"
+   ],
+   "source": "agent"
+  },
+  "2511670": {
+   "district": "Topsfield",
+   "state": "MA",
+   "domain": "tritownschoolunion.com",
+   "url": "https://www.tritownschoolunion.com/",
+   "colors": {
+    "primary": "#2e6134",
+    "secondary": "#f5c542"
+   },
+   "logo": "https://files.smartsites.parentsquare.com/6048/header_logo_img_xhjkov.png",
+   "logoNote": "Tri-Town School Union circular seal, 275x278 (union of Boxford/Middleton/Topsfield)",
+   "evidence": [
+    "Topsfield, MA on site",
+    "Tri-Town School Union is the Topsfield superintendency"
+   ],
+   "source": "agent"
+  },
+  "2511735": {
+   "district": "Tri-County Regional Vocational Technical",
+   "state": "MA",
+   "domain": "tri-county.us",
+   "url": "https://www.tri-county.us/",
+   "colors": {
+    "primary": "#192f59",
+    "secondary": "#daa520"
+   },
+   "logo": "https://image.maxpreps.io/school-mascot/1/f/6/1f645eca-8a15-42dc-a9aa-2dead373cb8c.gif?format=png",
+   "logoNote": "mascot: Tri-County cougar (MaxPreps 432x432; single-school district). District seal on site is only 140x141",
+   "evidence": [
+    "own-zip:02038",
+    "own-phone:(508)528-5400"
+   ],
+   "source": "agent"
+  },
+  "2511740": {
+   "district": "Triton",
+   "state": "MA",
+   "domain": "tritonschools.org",
+   "url": "https://tritonschools.org/",
+   "colors": {
+    "primary": "#01294e",
+    "secondary": "#68aae2"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F40549fed0b0d7ee2.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: lockup 1315x310; crop: mark is on the left",
+   "evidence": [
+    "own-zip:01922 with MA (via tritonschools.schoolblocks.com, same site)",
+    "own-phone:(978)462-8171"
+   ],
+   "source": "agent"
+  },
+  "2511760": {
+   "district": "Tyngsborough",
+   "state": "MA",
+   "domain": "tyngsboroughps.org",
+   "url": "https://tyngsboroughps.org/",
+   "colors": {
+    "primary": "#ac1a12",
+    "secondary": "#393939"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F60f0df8912d037cc.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: lockup 1160x248: red \"T\" globe mark on left, white wordmark on right; crop: mark is on the left (~233px square)",
+   "evidence": [
+    "own-zip:01879",
+    "Tyngsborough, MA on homepage"
+   ],
+   "source": "agent"
+  },
+  "2511800": {
+   "district": "Upper Cape Cod Regional Vocational Technical",
+   "state": "MA",
+   "domain": "uppercapetech.com",
+   "url": "https://www.uppercapetech.com/",
+   "colors": {
+    "primary": "#0044aa",
+    "secondary": "#5b8fd6"
+   },
+   "logo": "https://images.squarespace-cdn.com/content/v1/66293a3bdced474c38c9f80b/9a9c89e6-815c-4c9a-9021-5ec4e1bc7da8/Bridge+Blue.png",
+   "logoNote": "mark (Bourne Bridge over \"UPPER CAPE TECH\"), 1650x750, trimmed aspect ~2.6: crop: mark is on top; UCT mark from MaxPreps in schoolLogos",
+   "evidence": [
+    "own-zip:02532",
+    "own-phone:(508)759-7711",
+    "\"Bourne, MA\" on homepage"
+   ],
+   "source": "agent"
+  },
+  "2511850": {
+   "district": "Uxbridge",
+   "state": "MA",
+   "domain": "uxbridgeschools.com",
+   "url": "https://www.uxbridgeschools.com/",
+   "colors": {
+    "primary": "#ff8e00",
+    "secondary": "#000000"
+   },
+   "logo": "https://files.smartsites.parentsquare.com/11185/social_media_preview_img_4mfeaoh4smt2dnldlfb.png",
+   "logoNote": "block U orange/black, 195x219 (social preview image)",
+   "evidence": [
+    "own-zip:01569",
+    "Uxbridge, MA in footer"
+   ],
+   "source": "agent"
+  },
+  "2511880": {
+   "district": "Wachusett",
+   "state": "MA",
+   "domain": "wrsd.net",
+   "url": "https://www.wrsd.net/",
+   "colors": {
+    "primary": "#21566c",
+    "secondary": "#678332"
+   },
+   "logo": "https://resources.finalsite.net/images/v1738964519/wrsdnet/sxe6jmawg14u2wuwgnwb/WRSDLogo.png",
+   "logoNote": "square tile: mountain + WRSD on grey, 600x600",
+   "evidence": [
+    "own-zip:01520 with MA",
+    "Holden + Rutland + Sterling in page"
+   ],
+   "source": "agent"
+  },
+  "2511910": {
+   "district": "Wakefield",
+   "state": "MA",
+   "domain": "wakefieldpublicschools.org",
+   "url": "https://www.wakefieldpublicschools.org/",
+   "colors": {
+    "primary": "#c00000",
+    "secondary": "#000000"
+   },
+   "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7c/ae/18/7cae18a1-4bcf-f2d8-3a83-1b419767d394/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.png",
+   "logoNote": "badge: red \"W\" in circle \"Wakefield Warriors\" (district athletics App Store app, seller Wakefield Public Schools), 512x512; avoids the headdress mascot",
+   "evidence": [
+    "own-zip:01880",
+    "Wakefield, MA on homepage"
+   ],
+   "source": "agent"
+  },
+  "2511970": {
+   "district": "Walpole",
+   "state": "MA",
+   "domain": "walpole.k12.ma.us",
+   "url": "https://www.walpole.k12.ma.us/",
+   "colors": {
+    "primary": "#0c2454",
+    "secondary": "#f15a22"
+   },
+   "logo": null,
+   "logoNote": "district site behind Apptegy JS challenge, header logo not retrievable; Walpole High Timberwolf from MaxPreps in schoolLogos (640x570)",
+   "evidence": [
+    "search: walpole.k12.ma.us/o/whs: 275 Common Street, Walpole, MA",
+    "site behind JS challenge; verified via WebFetch/WebSearch"
+   ],
+   "source": "agent"
+  },
+  "2512000": {
+   "district": "Waltham",
+   "state": "MA",
+   "domain": "walthampublicschools.org",
+   "url": "https://www.walthampublicschools.org/",
+   "colors": {
+    "primary": "#ba0c2f",
+    "secondary": "#9c0c0c"
+   },
+   "logo": "https://files.smartsites.parentsquare.com/13149/header_logo_img_m507ok3iamea8aacdaf.png",
+   "logoNote": "circular seal with school building, 174x174",
+   "evidence": [
+    "own-zip:02452",
+    "Waltham, MA in footer"
+   ],
+   "source": "agent"
+  },
+  "2512030": {
+   "district": "Ware",
+   "state": "MA",
+   "domain": "wareps.org",
+   "url": "https://www.wareps.org/",
+   "colors": {
+    "primary": "#0a9f3d",
+    "secondary": "#07310d"
+   },
+   "logo": null,
+   "logoNote": "no district logo found (template logo.png 404s; homepage Thunderbirds image is the Springfield Thunderbirds AHL event flyer, rejected). Ware Indians mascot from MaxPreps in schoolLogos - verify still in use",
+   "evidence": [
+    "own-zip:01082",
+    "title Ware Public Schools; warepublicschools.com is a casino spam site, rejected"
+   ],
+   "source": "agent"
+  },
+  "2512060": {
+   "district": "Wareham",
+   "state": "MA",
+   "domain": "warehamps.org",
+   "url": "https://www.warehamps.org/",
+   "colors": {
+    "primary": "#090d61",
+    "secondary": "#fcaa12"
+   },
+   "logo": "https://image.maxpreps.io/school-mascot/5/f/3/5f3bf59c-2026-458b-bbcc-abd75d50a91a.gif?version=638941239912123810&format=png",
+   "logoNote": "Viking head mascot (MaxPreps, Wareham High), 455x328 (trim 212x318); district header is a long lockup",
+   "evidence": [
+    "own-zip:02571 with MA",
+    "own-phone:(508)291-3500"
+   ],
+   "source": "agent"
+  },
+  "2512100": {
+   "district": "Quaboag Regional",
+   "state": "MA",
+   "domain": "quaboagrsd.org",
+   "url": "https://www.quaboagrsd.org/",
+   "colors": {
+    "primary": "#660001",
+    "secondary": "#242424"
+   },
+   "logo": "https://resources.finalsite.net/images/v1731520137/quaboagrsdorg/dvieb1bqbzd1xry3me7h/cougar.png",
+   "logoNote": "Q with cougar, 443x285 (1.55:1)",
+   "evidence": [
+    "own-zip:01083"
+   ],
+   "source": "agent"
+  },
+  "2512180": {
+   "district": "Watertown",
+   "state": "MA",
+   "domain": "watertown.k12.ma.us",
+   "url": "https://watertown.k12.ma.us/",
+   "colors": {
+    "primary": "#bc1130",
+    "secondary": "#000000"
+   },
+   "logo": "https://files.smartsites.parentsquare.com/5171/img_lnk__9fk8tva64nnc7bpjhfb.png",
+   "logoNote": "seal: red \"W\" shield in black ring \"Watertown Public Schools\", 344x338",
+   "evidence": [
+    "own-zip:02472",
+    "Watertown, MA on homepage"
+   ],
+   "source": "agent"
+  },
+  "2512210": {
+   "district": "Wayland",
+   "state": "MA",
+   "domain": "waylandps.org",
+   "url": "https://www.waylandps.org/",
+   "colors": {
+    "primary": "#e8640e",
+    "secondary": "#000000"
+   },
+   "logo": "https://files.smartsites.parentsquare.com/10819/footer_logo_img_ssd258dpmdg95fbmmic.png",
+   "logoNote": "seal-style badge (orange W, \"Empowering Minds, Inspiring Futures\"), 6650x6651",
+   "evidence": [
+    "own-zip:01778",
+    "\"Wayland, MA\" on homepage",
+    "wayland.k12.ma.us redirects to waylandps.org"
+   ],
+   "source": "agent"
+  },
+  "2512240": {
+   "district": "Webster",
+   "state": "MA",
+   "domain": "webster-schools.org",
+   "url": "https://www.webster-schools.org/",
+   "colors": {
+    "primary": "#00824b",
+    "secondary": "#1a1a1a"
+   },
+   "logo": "https://resources.finalsite.net/images/v1675360903/websterschoolsorg/to6svybrzuizuk6bomsn/WebsterW_white_1.png",
+   "logoNote": "WHITE-ONLY script W, 2900x1600 (1.8:1): needs recolouring or a dark badge; MaxPreps Bartlett image is a text banner, rejected",
+   "evidence": [
+    "own-zip:01570",
+    "Webster, MA in footer"
+   ],
+   "source": "agent"
+  },
+  "2512270": {
+   "district": "Wellesley",
+   "state": "MA",
+   "domain": "wellesleyps.org",
+   "url": "https://www.wellesleyps.org/",
+   "colors": {
+    "primary": "#9b1318",
+    "secondary": "#000000"
+   },
+   "logo": "https://resources.finalsite.net/images/v1781626855/wellesleypsorg4/v7rk1qwtwlwsaoiiibrw/wps-compass-red-transparent-512_1.png",
+   "logoNote": "mark: red compass rose, 512x512",
+   "evidence": [
+    "own-zip:02481 (curl)",
+    "title Wellesley Public Schools"
+   ],
+   "source": "agent"
+  },
+  "2512390": {
+   "district": "West Boylston",
+   "state": "MA",
+   "domain": "wbschools.com",
+   "url": "https://www.wbschools.com/",
+   "colors": {
+    "primary": "#2b3e85",
+    "secondary": "#1f7bc8"
+   },
+   "logo": null,
+   "logoNote": "site logo.gif is 66x66 and apple-touch-icon 60x60, both below 150px; MaxPreps has no Lions mascot",
+   "evidence": [
+    "own-zip:01583",
+    "West Boylston + MA in page"
+   ],
+   "source": "agent"
+  },
+  "2512420": {
+   "district": "West Bridgewater",
+   "state": "MA",
+   "domain": "wbridgewaterschools.org",
+   "url": "https://www.wbridgewaterschools.org/",
+   "colors": {
+    "primary": "#7a1f2b",
+    "secondary": "#000000"
+   },
+   "logo": null,
+   "logoNote": "site behind bot challenge, no district app; Wildcats mascot on MaxPreps is only 100x100",
+   "evidence": [
+    "own-zip:02379 (2 Spring St, West Bridgewater MA 02379)",
+    "site behind Finalsite/Apptegy bot challenge; verified from search-indexed pages of the domain",
+    "colors maroon & white per MIAA"
+   ],
+   "source": "agent"
+  },
+  "2512510": {
+   "district": "West Springfield",
+   "state": "MA",
+   "domain": "wsps.org",
+   "url": "https://www.wsps.org/",
+   "colors": {
+    "primary": "#003366",
+    "secondary": "#6a8fb0"
+   },
+   "logo": null,
+   "logoNote": "site returns 403 to curl; WebFetch found no header logo image; West Springfield High terrier from MaxPreps in schoolLogos (400x400)",
+   "evidence": [
+    "WebFetch: 11 Central Street, West Springfield, MA 01089 (own zip)"
+   ],
+   "source": "agent"
+  },
+  "2512600": {
+   "district": "Westborough",
+   "state": "MA",
+   "domain": "westboroughk12.org",
+   "url": "https://www.westboroughk12.org/",
+   "colors": {
+    "primary": "#770021",
+    "secondary": "#0a1658"
+   },
+   "logo": "https://resources.finalsite.net/images/v1705652734/westboroughk12org/xnlrwcpgatesglmptirg/WestboroughPublicSchoolsPrimaryLogoImage.png",
+   "logoNote": "block W, 239x202",
+   "evidence": [
+    "own-zip:01581"
+   ],
+   "source": "agent"
+  },
+  "2512630": {
+   "district": "Westfield",
+   "state": "MA",
+   "domain": "schoolsofwestfield.org",
+   "url": "https://www.schoolsofwestfield.org/",
+   "colors": {
+    "primary": "#ae0003",
+    "secondary": "#290008"
+   },
+   "logo": null,
+   "logoNote": "district seal is 145x145 (just under 150): https://cmsv2-assets.apptegy.net/uploads/6470/logo/7558/wos_logo2.png; Westfield High W from MaxPreps in schoolLogos",
+   "evidence": [
+    "own-zip:01085",
+    "title Westfield Public Schools"
+   ],
+   "source": "agent"
+  },
+  "2512660": {
+   "district": "Westford",
+   "state": "MA",
+   "domain": "westfordk12.us",
+   "url": "https://www.westfordk12.us/",
+   "colors": {
+    "primary": "#7a1c2d",
+    "secondary": "#adaaa4"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fa6711f64b6938c9c.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: W mark + wordmark lockup, 869x402 (ar 2.24); crop: mark is on the left",
+   "evidence": [
+    "own-zip:01886",
+    "Westford + MA in page"
+   ],
+   "source": "agent"
+  },
+  "2512750": {
+   "district": "Weston",
+   "state": "MA",
+   "domain": "westonschools.org",
+   "url": "https://www.westonschools.org/",
+   "colors": {
+    "primary": "#780018",
+    "secondary": "#606060"
+   },
+   "logo": "https://www.westonschools.org/wp-content/uploads/2017/09/cropped-W-browser-Icon-with-maroon-background-270x270.png",
+   "logoNote": "monogram: white \"W\" on maroon square (district site icon), 270x270",
+   "evidence": [
+    "own-zip:02493",
+    "Weston, MA on homepage"
+   ],
+   "source": "agent"
+  },
+  "2512780": {
+   "district": "Westport",
+   "state": "MA",
+   "domain": "westportschools.org",
+   "url": "https://www.westportschools.org/",
+   "colors": {
+    "primary": "#663300",
+    "secondary": "#c8a26a"
+   },
+   "logo": null,
+   "logoNote": "district wildcat logo is only 62x67 (390x92 lockup) - fails; the same Westport wildcat at 1024x1024 from MaxPreps in schoolLogos",
+   "evidence": [
+    "own-zip:02790",
+    "\"Westport, MA\" on homepage"
+   ],
+   "source": "agent"
+  },
+  "2512810": {
+   "district": "Westwood",
+   "state": "MA",
+   "domain": "westwood.k12.ma.us",
+   "url": "https://www.westwood.k12.ma.us/",
+   "colors": {
+    "primary": "#005b34",
+    "secondary": "#222222"
+   },
+   "logo": null,
+   "logoNote": "no district logo: site body behind a JS bot challenge; only the title could be read (WebFetch); schoolLogos: block W green/black, 360x360",
+   "evidence": [
+    "WebFetch title: Home | Westwood Public Schools",
+    "k12.ma.us domain"
+   ],
+   "source": "agent"
+  },
+  "2512840": {
+   "district": "Weymouth",
+   "state": "MA",
+   "domain": "weymouthschools.org",
+   "url": "https://www.weymouthschools.org/",
+   "colors": {
+    "primary": "#561838",
+    "secondary": "#ebc067"
+   },
+   "logo": "https://resources.finalsite.net/images/v1705396914/weymouthschoolsorg/mogjsryv2wabyxfvtdtl/logo-weimouth-public-schools.png",
+   "logoNote": "seal: Weymouth Public Schools circle with wildcat W, 801x801",
+   "evidence": [
+    "own-zip:02189",
+    "own-zip:02190",
+    "title Weymouth Public Schools"
+   ],
+   "source": "agent"
+  },
+  "2512930": {
+   "district": "Whitman-Hanson",
+   "state": "MA",
+   "domain": "whrsd.org",
+   "url": "https://www.whrsd.org/",
+   "colors": {
+    "primary": "#cc0022",
+    "secondary": "#222222"
+   },
+   "logo": null,
+   "logoNote": "no square mark found: district site has no logo image; athletics only has long PANTHERS wordmarks (3.3-3.6:1); MaxPreps has no mascot",
+   "evidence": [
+    "own-zip:02382 with MA",
+    "footer 610 Franklin Street, Whitman MA"
+   ],
+   "source": "agent"
+  },
+  "2512950": {
+   "district": "Whittier Regional Vocational Technical",
+   "state": "MA",
+   "domain": "whittiertech.org",
+   "url": "https://www.whittiertech.org/",
+   "colors": {
+    "primary": "#a80030",
+    "secondary": "#f0c078"
+   },
+   "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a9/9f/5a/a99f5aed-267e-4c6b-0c52-e72765ce4ce6/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.jpeg/512x512bb.png",
+   "logoNote": "monogram: maroon \"WT\" with gold swoosh (district App Store app icon), 512x512, art 371x206 (ar 1.80); wildcat mascot also given",
+   "evidence": [
+    "115 Amesbury Line Rd, Haverhill (district page)",
+    "site behind Finalsite/Apptegy bot challenge; verified from search-indexed pages of the domain"
+   ],
+   "source": "agent"
+  },
+  "2513050": {
+   "district": "Wilmington",
+   "state": "MA",
+   "domain": "wpsk12.com",
+   "url": "https://www.wpsk12.com/",
+   "colors": {
+    "primary": "#1876ac",
+    "secondary": "#0e3e66"
+   },
+   "logo": "https://resources.finalsite.net/images/v1775675710/wpsk12com4/pbah0a2rjgfquwjauyfb/WilmingtonW.jpg",
+   "logoNote": "monogram (blue W over seal, WILMINGTON PUBLIC SCHOOLS), 444x268 JPG",
+   "evidence": [
+    "own-zip:01887",
+    "\"Wilmington, MA\" on homepage"
+   ],
+   "source": "agent"
+  },
+  "2513080": {
+   "district": "Winchendon",
+   "state": "MA",
+   "domain": "winchendonk12.org",
+   "url": "https://www.winchendonk12.org/",
+   "colors": {
+    "primary": "#034cb2",
+    "secondary": "#0c1f5c"
+   },
+   "logo": null,
+   "logoNote": "no district logo: site body behind a JS bot challenge; only the title could be read (WebFetch); schoolLogos: blue trident, 353x217; tiny watermark-like text at lower left, check",
+   "evidence": [
+    "WebFetch title: Home | Winchendon Public Schools",
+    "search snippet of site business-office page: 175 Grove Street, Winchendon, MA 01475"
+   ],
+   "source": "agent"
+  },
+  "2513110": {
+   "district": "Winchester",
+   "state": "MA",
+   "domain": "winchesterps.org",
+   "url": "https://winchesterps.org/",
+   "colors": {
+    "primary": "#221d23",
+    "secondary": "#000000"
+   },
+   "logo": "https://files.smartsites.parentsquare.com/6621/header_logo_img_geoalj.png",
+   "logoNote": "monogram: black W in ring, 300x300",
+   "evidence": [
+    "own-zip:01890",
+    "title Winchester Public Schools"
+   ],
+   "source": "agent"
+  },
+  "2513170": {
+   "district": "Winthrop",
+   "state": "MA",
+   "domain": "winthrop.k12.ma.us",
+   "url": "https://www.winthrop.k12.ma.us/",
+   "colors": {
+    "primary": "#0e2340",
+    "secondary": "#d7ca8f"
+   },
+   "logo": "https://resources.finalsite.net/images/v1746604086/winthropk12maus/rsmpxbuu2um4lyig3c9f/Logo.png",
+   "logoNote": "Viking head mascot, 216x300",
+   "evidence": [
+    "own-zip:02152 with MA",
+    "Winthrop in page"
+   ],
+   "source": "agent"
+  },
+  "2513200": {
+   "district": "Woburn",
+   "state": "MA",
+   "domain": "woburnps.com",
+   "url": "https://www.woburnps.com/",
+   "colors": {
+    "primary": "#000000",
+    "secondary": "#d04901"
+   },
+   "logo": "https://www.woburnps.com/wp-content/uploads/2022/04/cropped-Screen-Shot-2022-04-25-at-8.23.00-AM.png",
+   "logoNote": "mark: black tanner swoosh \"Woburn Public Schools Pride\" circle, 512x512",
+   "evidence": [
+    "own-zip:01801",
+    "own-phone:(781)937-8233",
+    "Woburn, MA on homepage"
+   ],
+   "source": "agent"
+  },
+  "2513230": {
+   "district": "Worcester",
+   "state": "MA",
+   "domain": "worcesterschools.org",
+   "url": "https://www.worcesterschools.org/",
+   "colors": {
+    "primary": "#0055a0",
+    "secondary": "#454444"
+   },
+   "logo": null,
+   "logoNote": "district site behind Apptegy JS challenge, header logo not retrievable; only Worcester Technical High has a MaxPreps mascot (eagle, 411x402); colours partly from MaxPreps, unverified",
+   "evidence": [
+    "search: worcesterschools.org/o/dmhs pages for Doherty Memorial High, 299 Highland Street (Worcester MA)",
+    "site behind JS challenge; verified via WebFetch/WebSearch"
+   ],
+   "source": "agent"
+  },
+  "2513290": {
+   "district": "Wrentham",
+   "state": "MA",
+   "domain": "wrentham.k12.ma.us",
+   "url": "https://www.wrentham.k12.ma.us/",
+   "colors": {
+    "primary": "#244a2a",
+    "secondary": "#b46c0c"
+   },
+   "logo": "https://schoolmanager.s3.amazonaws.com/uploads/pictures/922531091f334ad287a8d7a99e73ab9b/touch-icon-iphone-retina.png",
+   "logoNote": "wildcat mascot, 151x152 (touch icon)",
+   "evidence": [
+    "own-zip:02093",
+    "Wrentham, MA in footer"
+   ],
+   "source": "agent"
+  }
+ },
+ "unresolved": {
+  "2500026": "cityonahill.org (listed by state directory) returns an empty 20-byte page behind Cloudflare to curl and WebFetch; could not verify the domain or find a logo",
+  "2500552": "argosycollegiate.org confirmed by search (handbook, Fall River MA 02724) but the site returns Cloudflare 403 to curl and WebFetch; no logo or colours readable",
+  "2504500": "no district domain: East Longmeadow Public Schools pages live on the town site (eastlongmeadowma.gov/377), which the brief rejects. If accepted anyway: colours #cc0022/#454444, East Longmeadow High MaxPreps Spartan https://image.maxpreps.io/school-mascot/5/4/f/54fd00d3-d7f8-46ca-b4de-a736af631f5b.gif?version=636264594000000000&format=png"
+ }
+}

@@ -20,6 +20,7 @@ import json
 import subprocess
 import sys
 import tempfile
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -34,7 +35,14 @@ UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 "
 
 def fetch(url, dest):
     req = urllib.request.Request(url, headers={"User-Agent": UA})
-    dest.write_bytes(urllib.request.urlopen(req, timeout=30).read())
+    try:
+        dest.write_bytes(urllib.request.urlopen(req, timeout=30).read())
+    except urllib.error.URLError as e:
+        # Python's bundled CA list misses some school sites' issuers; curl uses
+        # the system store and still verifies the certificate.
+        if "CERTIFICATE_VERIFY_FAILED" not in str(e):
+            raise
+        subprocess.run(["curl", "-sSfL", "-A", UA, "-o", str(dest), url], check=True, timeout=60)
 
 
 def trim(im):
@@ -83,7 +91,10 @@ def process(url, kind, work):
     key = hashlib.md5(f"{url}|{kind}".encode()).hexdigest()[:16]
     src = work / f"{key}.src"
     fetch(url, src)
-    is_svg = kind == "svg" or url.lower().split("?")[0].endswith(".svg") or src.read_bytes()[:400].lstrip().startswith((b"<svg", b"<?xml"))
+    head = src.read_bytes()[:400].lstrip()
+    # Decide by what the file is, not what the note says: an agent's "svg" note
+    # sometimes sits on a PNG.
+    is_svg = head.startswith((b"<svg", b"<?xml")) or (b"<svg" in head)
     if is_svg:
         # An SVG (or a crop whose source is an SVG): rasterise first, wide enough
         # that a cropped mark keeps plenty of pixels.

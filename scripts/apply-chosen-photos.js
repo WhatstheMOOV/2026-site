@@ -108,7 +108,9 @@ async function main() {
     ...ok.map(([s, n]) => `- ${s}: ${n.replace(/\n/g, ' ')}`),
     '',
   ].join('\n');
-  fs.writeFileSync(path.join(ROOT, 'data', 'photos', `${ST}-photo-review-r3-chosen.md`), md);
+  // REVIEW_TAG names the round, so a later round doesn't overwrite an earlier one
+  // (review files are read in name order; later rounds win).
+  fs.writeFileSync(path.join(ROOT, 'data', 'photos', `${ST}-photo-review-${process.env.REVIEW_TAG || 'r3-chosen'}.md`), md);
   console.log(JSON.stringify({ chosen: ok.length, notDownloadable: failed.length, none: none.length }, null, 1));
 }
 

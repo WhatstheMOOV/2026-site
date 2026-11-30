@@ -1,0 +1,924 @@
+{
+ "2500001": {
+  "logo": "https://cdnsm5-ss20.sharpschool.com/UserFiles/Servers/Server_1223699/Templates/img/favicon/apple-touch-icon.png",
+  "kind": "svg",
+  "note": "mark (Q arch with graduation cap), apple-touch-icon 180x180 (trimmed 155x131); SVG version at Image/logo.svg",
+  "schoolLogos": {}
+ },
+ "2500002": {
+  "schoolLogos": {
+   "david-prouty-hs": {
+    "logo": "https://image.maxpreps.io/school-mascot/6/5/4/6547dafa-8746-41cf-b860-df6d68e7dbc7.gif?version=636721768200000000&format=png",
+    "kind": "raster",
+    "note": "school logo: David Prouty High"
+   }
+  }
+ },
+ "2500013": {
+  "schoolLogos": {
+   "southwick-reg": {
+    "logo": "https://image.maxpreps.io/school-mascot/7/2/a/72a4cc95-0ac9-42e0-9321-1850465065b7.gif?version=637256537400000000&format=png",
+    "kind": "raster",
+    "note": "school logo: Southwick Regional School (high, Southwick)"
+   }
+  }
+ },
+ "2500025": {
+  "logo": "https://www.innovationcharter.org/wp-content/themes/iacs_website/images/logo.svg",
+  "kind": "svg",
+  "note": "svg: header logo lockup (715x338 viewBox, aspect 2.1, partly white fills - check on light bg); raster favicon is only a cropped fragment",
+  "schoolLogos": {}
+ },
+ "2500044": {
+  "logo": "https://pvpa.org/pics/header_logo.png",
+  "kind": "crop-left",
+  "note": "lockup 271x140 (aspect 2.08): circular PVPA text ring with orange/blue x mark + pvpa wordmark; crop: mark is on the left",
+  "schoolLogos": {}
+ },
+ "2500053": {
+  "logo": "https://www.bostoncollegiate.org/wp-content/uploads/B_NavyGreen_Spot.svg",
+  "kind": "svg",
+  "note": "svg: navy/green geometric B monogram (site icon); only an SVG exists, rasterise",
+  "schoolLogos": {}
+ },
+ "2500063": {
+  "schoolLogos": {
+   "roxbury-prep-ch": {
+    "logo": "https://image.maxpreps.io/school-mascot/5/c/5/5c53f017-2cd1-4548-b64e-410ef11e769c.gif?format=png",
+    "kind": "raster",
+    "note": "school logo: Roxbury Preparatory Charter School (high, Roxbury)"
+   }
+  }
+ },
+ "2500073": {
+  "logo": "https://www.sizerschool.org/pics/header_logo.jpg",
+  "kind": "crop-left",
+  "note": "leaf mark + SIZER wordmark lockup, 241x127 (1.9:1); crop: mark is on the left",
+  "schoolLogos": {}
+ },
+ "2500080": {
+  "logo": "https://www.bostonprep.org/favicon/apple-touch-icon.png",
+  "kind": "svg",
+  "note": "mark (red columns/building), apple-touch-icon 180x180, trimmed 155x93; full horizontal logo is SVG at /images/template/boston-prep-primary-logo-horizontal.svg",
+  "schoolLogos": {}
+ },
+ "2500086": {
+  "logo": "https://www.ccscambridge.org/wp-content/themes/ccsc-theme/assets/images/logo-mobile.png",
+  "kind": "crop-left",
+  "note": "lockup 982x426 (aspect 2.17): stacked red C-C-S-C tile column on the left + wordmark; crop: mark is on the left but it is a tall 1:4 strip, so whole lockup may read better",
+  "schoolLogos": {}
+ },
+ "2500554": {
+  "schoolLogos": {
+   "essex-shore-ag-tech": {
+    "logo": "https://image.maxpreps.io/school-mascot/c/f/d/cfd20016-433c-42f0-8029-9352ee73a4d2.gif?format=png",
+    "kind": "raster",
+    "note": "school logo: Essex North Shore Agricultural and Technical School (high, Hathorne)"
+   }
+  }
+ },
+ "2500559": {
+  "logo": "https://www.newheightscharterschool.com/wp-content/uploads/apple.png",
+  "kind": "svg",
+  "note": "mark (orange/red flame-like emblem), apple-touch-icon 180x180 (trimmed 147x178); horizontal logo is SVG",
+  "schoolLogos": {}
+ },
+ "2501950": {
+  "schoolLogos": {
+   "andover-high-ma": {
+    "logo": "https://image.maxpreps.io/school-mascot/e/3/1/e31865bd-cf41-4646-83e8-651317937ece.gif?format=png",
+    "kind": "raster",
+    "note": "school logo: Andover High (high, Andover)"
+   }
+  }
+ },
+ "2501980": {
+  "logo": "https://www.arlington.k12.ma.us/apple-touch-icon.png",
+  "kind": "svg",
+  "note": "seal: circular tree/landscape mark, apple-touch-icon 180x180 (trim 163); header logo is a wide SVG wordmark",
+  "schoolLogos": {}
+ },
+ "2502160": {
+  "schoolLogos": {
+   "athol-high": {
+    "logo": "https://image.maxpreps.io/school-mascot/8/d/9/8d9e0c8d-f337-4133-96ee-67ec41b68836.gif?version=637545400800000000&format=png",
+    "kind": "raster",
+    "note": "school logo: Athol High (high, Athol)"
+   }
+  }
+ },
+ "2502220": {
+  "schoolLogos": {
+   "auburn-shs-ma": {
+    "logo": "https://image.maxpreps.io/school-mascot/2/8/c/28cfdd22-3b5e-4e76-80e9-207e3e1174c1.gif?version=635978697000000000&format=png",
+    "kind": "raster",
+    "note": "school logo: Auburn Senior High (high, Auburn)"
+   }
+  }
+ },
+ "2502310": {
+  "logo": "https://resources.finalsite.net/images/v1722376220/barnstablek12maus/k8pp0aftu7zmfet9g4lr/JR_BarnstableSchoolsLogo19_RGB.png",
+  "kind": "crop-left",
+  "note": "figure mark + BARNSTABLE PUBLIC SCHOOLS lockup, 2844x1237 (2.3:1); crop: mark is on the left",
+  "schoolLogos": {}
+ },
+ "2502400": {
+  "schoolLogos": {
+   "bedford-high": {
+    "logo": "https://image.maxpreps.io/school-mascot/9/d/e/9de39ca5-c60b-41f6-8dcf-1517e3cf6950.gif?version=637066515600000000&format=png",
+    "kind": "raster",
+    "note": "school logo: Bedford High (high, Bedford)"
+   }
+  }
+ },
+ "2502490": {
+  "schoolLogos": {
+   "belmont-high-ma": {
+    "logo": "https://image.maxpreps.io/school-mascot/5/a/0/5a03515f-34b3-474d-b9b3-a1de7d447ad2.gif?version=636407144400000000&format=png",
+    "kind": "raster",
+    "note": "school logo: Belmont High (high, Belmont)"
+   }
+  }
+ },
+ "2502740": {
+  "logo": "https://www.bluehills.org/assets/img/logos/widelogo.png",
+  "kind": "crop-left",
+  "note": "lockup 1057x196: crop: mark is on the left (blue/green mountains); mark is small after crop, MaxPreps HS mark in schoolLogos as backup",
+  "schoolLogos": {
+   "blue-hills-reg-v-ma": {
+    "logo": "https://image.maxpreps.io/school-mascot/e/6/2/e62a7df4-9855-4bc3-893e-da2a15ae789b.gif?format=png",
+    "kind": "raster",
+    "note": "school logo: Blue Hills Regional Vocational Technical (high, Canton)"
+   }
+  }
+ },
+ "2502790": {
+  "logo": "https://resources.finalsite.net/images/v1728550966/bostonpublicschoolsorg/zazga46gdmxu8f3cctat/BostonPublicSchools.svg",
+  "kind": "crop-left",
+  "note": "svg; long wordmark with small running-figure mark; crop: mark is on the left (small). Raster Logo1.png is white-only 183x76",
+  "schoolLogos": {}
+ },
+ "2502940": {
+  "schoolLogos": {
+   "braintree-high": {
+    "logo": "https://image.maxpreps.io/school-mascot/2/6/1/261188f7-e38e-4ff7-8257-dcf10db472ba.gif?format=png",
+    "kind": "raster",
+    "note": "school logo: Braintree High"
+   }
+  }
+ },
+ "2503030": {
+  "schoolLogos": {
+   "bridgewater-rayn-ma": {
+    "logo": "https://image.maxpreps.io/school-mascot/e/0/0/e0076a82-51b4-4bd3-a330-ff3a4716f43b.gif?version=635796343800000000&format=png",
+    "kind": "raster",
+    "note": "school logo: Bridgewater-Raynham Regional (high, Bridgewater)"
+   }
+  }
+ },
+ "2503150": {
+  "schoolLogos": {
+   "brookline-high": {
+    "logo": "https://image.maxpreps.io/school-mascot/8/e/4/8e40ddf2-ef8e-4fb9-9b27-fe179ecaa0c4.gif?format=png",
+    "kind": "raster",
+    "note": "school logo: Brookline High"
+   }
+  }
+ },
+ "2503240": {
+  "schoolLogos": {
+   "burlington-high-ma": {
+    "logo": "https://image.maxpreps.io/school-mascot/1/f/6/1f6b93c5-739d-4612-a4bf-bee21631ba07.gif?version=637066515600000000&format=png",
+    "kind": "raster",
+    "note": "school logo: Burlington High (high, Burlington)"
+   }
+  }
+ },
+ "2503270": {
+  "schoolLogos": {
+   "cambridge-rindge-ma": {
+    "logo": "https://image.maxpreps.io/school-mascot/9/8/8/988d155b-dcf4-4ace-ba94-1abe443b91af.gif?version=636318432600000000&format=png",
+    "kind": "raster",
+    "note": "school logo: Cambridge Rindge and Latin"
+   }
+  }
+ },
+ "2503390": {
+  "schoolLogos": {
+   "wahconah-reg-hs": {
+    "logo": "https://image.maxpreps.io/school-mascot/d/7/c/d7cc09e1-f624-45bf-8b3f-3a870ba0002e.gif?version=636153321000000000&format=png",
+    "kind": "raster",
+    "note": "school logo: Wahconah Regional High"
+   }
+  }
+ },
+ "2504230": {
+  "schoolLogos": {
+   "douglas-hs-ma": {
+    "logo": "https://image.maxpreps.io/school-mascot/d/1/3/d13c0505-42c6-4ba2-a3f5-7f35b0914226.gif?format=png",
+    "kind": "raster",
+    "note": "school logo: Douglas High School (high, Douglas)"
+   }
+  }
+ },
+ "2504410": {
+  "schoolLogos": {
+   "duxbury-high": {
+    "logo": "https://image.maxpreps.io/school-mascot/f/e/7/fe7725fa-5c50-4154-993e-902e8b15ddfe.gif?version=636897133800000000&format=png",
+    "kind": "raster",
+    "note": "school logo: Duxbury High"
+   }
+  }
+ },
+ "2504620": {
+  "schoolLogos": {
+   "oliver-ames-high": {
+    "logo": "https://image.maxpreps.io/school-mascot/9/9/5/99595987-80d7-4f44-a079-87ce93ddeffa.gif?version=636469461600000000&format=png",
+    "kind": "raster",
+    "note": "school logo: Oliver Ames High (high, North Easton)"
+   }
+  }
+ },
+ "2504770": {
+  "schoolLogos": {
+   "everett-high": {
+    "logo": "https://image.maxpreps.io/school-mascot/3/2/d/32d8aaf5-36df-4130-a652-ae99a2ff9a55.gif?version=637066568400000000&format=png",
+    "kind": "raster",
+    "note": "school logo: Everett High (high, Everett)"
+   }
+  }
+ },
+ "2504890": {
+  "schoolLogos": {
+   "fitchburg-high": {
+    "logo": "https://image.maxpreps.io/school-mascot/5/4/9/549c0a50-b61b-46ad-b976-2906d285b898.gif?version=636443401800000000&format=png",
+    "kind": "raster",
+    "note": "school logo: Fitchburg High (high, Fitchburg)"
+   }
+  }
+ },
+ "2504980": {
+  "schoolLogos": {
+   "framingham-hs": {
+    "logo": "https://image.maxpreps.io/school-mascot/8/3/a/83a27269-1308-4976-a5e1-9fdf38a647ac.gif?version=635801467800000000&format=png",
+    "kind": "raster",
+    "note": "school logo: Framingham High School"
+   }
+  }
+ },
+ "2505010": {
+  "schoolLogos": {
+   "franklin-high-ma": {
+    "logo": "https://image.maxpreps.io/school-mascot/d/d/0/dd0db75a-5369-4508-831b-274d2919527d.gif?version=635984019000000000&format=png",
+    "kind": "raster",
+    "note": "school logo: Franklin High (high, Franklin)"
+   }
+  }
+ },
+ "2505130": {
+  "logo": "https://www.gardnerk12.org/ImageRepository/Document?documentID=11778",
+  "kind": "crop-left",
+  "note": "lockup 558x180: crop: mark is on the left (orange/black emblem ~175px); MaxPreps Gardner High wildcat in schoolLogos",
+  "schoolLogos": {
+   "gardner-high": {
+    "logo": "https://image.maxpreps.io/school-mascot/f/e/a/feae134a-c3a6-4590-9725-736c82ffb46b.gif?format=png",
+    "kind": "raster",
+    "note": "school logo: Gardner High (high, Gardner)"
+   }
+  }
+ },
+ "2505280": {
+  "schoolLogos": {
+   "gloucester-high-ma": {
+    "logo": "https://image.maxpreps.io/school-mascot/9/a/1/9a100240-2d26-4915-88b3-932dadd4a8b5.gif?format=png",
+    "kind": "raster",
+    "note": "school logo: Gloucester High (high, Gloucester)"
+   }
+  }
+ },
+ "2505370": {
+  "schoolLogos": {
+   "grafton-hs-ma": {
+    "logo": "https://image.maxpreps.io/school-mascot/5/f/8/5f8fe584-0b75-475d-ad1c-e8fc10e02e13.gif?version=638023728600000000&format=png",
+    "kind": "raster",
+    "note": "school logo: Grafton High School (high, Grafton)"
+   }
+  }
+ },
+ "2505480": {
+  "logo": "https://resources.finalsite.net/images/v1718989856/gltechorg/smjkgrhbb5xhe6zkzmov/GLTHSHEADERLOGO.png",
+  "kind": "crop-left",
+  "note": "lockup 1345x444: crop: mark is on the left (gryphon crest); MaxPreps gryphon in schoolLogos",
+  "schoolLogos": {
+   "gr-lowell-reg-vo-ma": {
+    "logo": "https://image.maxpreps.io/school-mascot/5/9/f/59f27a14-209e-458b-aac4-dfa9c6521cbc.gif?format=png",
+    "kind": "raster",
+    "note": "school logo: Gr Lowell Regional Vocational Technical (high, Tyngsborough)"
+   }
+  }
+ },
+ "2505490": {
+  "schoolLogos": {
+   "greenfield-high-ma": {
+    "logo": "https://image.maxpreps.io/school-mascot/d/3/e/d3e1c202-529f-460c-ab34-c9ae2d142bda.gif?format=png",
+    "kind": "raster",
+    "note": "school logo: Greenfield High"
+   }
+  }
+ },
+ "2505500": {
+  "schoolLogos": {
+   "groton-dunstable-ma": {
+    "logo": "https://image.maxpreps.io/school-mascot/3/0/9/3099d74c-dd1f-44e0-b113-b5279a130dd5.gif?version=637066568400000000&format=png",
+    "kind": "raster",
+    "note": "school logo: Groton Dunstable Regional (high, Groton)"
+   }
+  }
+ },
+ "2505670": {
+  "logo": "https://resources.finalsite.net/images/v1649251834/hamilton/ztlu1ivjz2aygjh8jonw/HW_DIS_Banner_Logo.png",
+  "kind": "crop-left",
+  "note": "lockup 1024x206, white text: crop: mark is on the left (small HW star mark, likely under 150px); HS Generals mascot from MaxPreps in schoolLogos",
+  "schoolLogos": {
+   "hamilton-wenham-ma": {
+    "logo": "https://image.maxpreps.io/school-mascot/1/2/0/120737ca-6206-474c-836d-ed1b486d7ee9.gif?format=png",
+    "kind": "raster",
+    "note": "school logo: Hamilton-Wenham Regional High (high, South Hamilton)"
+   }
+  }
+ },
+ "2505740": {
+  "logo": "https://cdn.schoolblocks.com/organizations/6c6480a0-40d2-48c9-898e-d7ccfdb94125/6c6480a0-40d2-48c9-898e-d7ccfdb94125_top_nav_logo_17222753391434345.png",
+  "kind": "crop-left",
+  "note": "lockup 1450x310; crop: mark is on the left",
+  "schoolLogos": {}
+ },
+ "2505790": {
+  "schoolLogos": {
+   "hanover-high-ma": {
+    "logo": "https://image.maxpreps.io/school-mascot/f/4/1/f416bd0e-12cc-46c6-8fa6-878420dec449.gif?version=637641955200000000&format=png",
+    "kind": "raster",
+    "note": "school logo: Hanover High"
+   }
+  }
+ },
+ "2505880": {
+  "logo": "https://files.smartsites.parentsquare.com/5190/design_img__a35tbr.png",
+  "kind": "crop-left",
+  "note": "lockup 1237x300: crop: mark is on the left (small icon cluster, weak); Bromfield Trojan from MaxPreps in schoolLogos",
+  "schoolLogos": {
+   "the-bromfield-hs": {
+    "logo": "https://image.maxpreps.io/school-mascot/e/a/e/eae02204-ac50-400d-9e67-c4f5cd4f91f2.gif?format=png",
+    "kind": "raster",
+    "note": "school logo: The Bromfield High School (high, Harvard)"
+   }
+  }
+ },
+ "2506150": {
+  "schoolLogos": {
+   "holbrook-mhs": {
+    "logo": "https://image.maxpreps.io/school-mascot/0/b/c/0bcf5339-b9b2-4a41-9ffd-6f51e13c4639.gif?version=633749815800000000&format=png",
+    "kind": "raster",
+    "note": "school logo: Holbrook Middle High School"
+   }
+  }
+ },
+ "2506270": {
+  "schoolLogos": {
+   "holyoke-high": {
+    "logo": "https://image.maxpreps.io/school-mascot/6/9/b/69b11130-cdc4-409e-a92e-a75685515504.gif?version=637066541400000000&format=png",
+    "kind": "raster",
+    "note": "school logo: Holyoke High (high, Holyoke)"
+   }
+  }
+ },
+ "2506300": {
+  "schoolLogos": {
+   "hopedale-jr-sr-hs": {
+    "logo": "https://image.maxpreps.io/school-mascot/4/8/d/48d2060f-d71b-4091-a05d-abbf748ae5ad.gif?version=635136595800000000&format=png",
+    "kind": "raster",
+    "note": "school logo: Hopedale Jr Sr High (high, Hopedale)"
+   }
+  }
+ },
+ "2506390": {
+  "logo": "https://cdnsm5-ss10.sharpschool.com/UserFiles/Servers/Server_19988324/Image/Logo/HPS_Primary-Logo-FullColor-Tagline.jpg",
+  "kind": "crop-left",
+  "note": "lockup 2650x1589: crop: mark is on the left (red H monogram, large); aspect 1.76 also usable whole",
+  "schoolLogos": {}
+ },
+ "2506510": {
+  "schoolLogos": {
+   "king-philip-reg-hs": {
+    "logo": "https://image.maxpreps.io/school-mascot/3/e/9/3e9b873f-1a31-48f9-919c-29ccf622b46b.gif?version=639171470133877390&format=png",
+    "kind": "raster",
+    "note": "school logo: King Philip Regional High"
+   }
+  }
+ },
+ "2506750": {
+  "schoolLogos": {
+   "lenox-mem-hs": {
+    "logo": "https://image.maxpreps.io/school-mascot/7/c/2/7c250d71-d984-4c86-8d1c-c5120ce4c60d.gif?version=636409708200000000&format=png",
+    "kind": "raster",
+    "note": "school logo: Lenox Memorial High (high, Lenox)"
+   }
+  }
+ },
+ "2506840": {
+  "schoolLogos": {
+   "lexington-high-ma": {
+    "logo": "https://image.maxpreps.io/school-mascot/6/9/6/696b9404-637a-43cd-b68d-b2ae2cf1a447.gif?format=png",
+    "kind": "raster",
+    "note": "school logo: Lexington High (high, Lexington)"
+   }
+  }
+ },
+ "2506930": {
+  "schoolLogos": {
+   "lincoln-sudbury-ma": {
+    "logo": "https://image.maxpreps.io/school-mascot/a/1/c/a1c6249e-556b-4654-b8d8-c747e1591fb8.gif?format=png",
+    "kind": "raster",
+    "note": "school logo: Lincoln-Sudbury Regional High"
+   }
+  }
+ },
+ "2506990": {
+  "schoolLogos": {
+   "longmeadow-high": {
+    "logo": "https://image.maxpreps.io/school-mascot/b/c/9/bc943526-b447-4398-bce1-dac3f4fd98c1.gif?version=637658604600000000&format=png",
+    "kind": "raster",
+    "note": "school logo: Longmeadow High"
+   }
+  }
+ },
+ "2507020": {
+  "schoolLogos": {
+   "lowell-high-ma": {
+    "logo": "https://image.maxpreps.io/school-mascot/8/e/8/8e864cbd-754c-4c06-b06a-b3d1ddd590fa.gif?format=png",
+    "kind": "raster",
+    "note": "school logo: Lowell High (high, Lowell)"
+   }
+  }
+ },
+ "2507080": {
+  "schoolLogos": {
+   "lunenburg-high": {
+    "logo": "https://image.maxpreps.io/school-mascot/9/7/d/97ddd3c0-16cb-4b16-86c8-639c6112cb38.gif?version=636615393600000000&format=png",
+    "kind": "raster",
+    "note": "school logo: Lunenburg High (high, Lunenburg)"
+   }
+  }
+ },
+ "2507110": {
+  "schoolLogos": {
+   "classical-high": {
+    "logo": "https://image.maxpreps.io/school-mascot/e/4/b/e4b237ef-6cf2-4270-af65-61040deab25d.gif?version=636446163000000000&format=png",
+    "kind": "raster",
+    "note": "school logo: Classical High"
+   },
+   "lynn-english-hs": {
+    "logo": "https://image.maxpreps.io/school-mascot/4/1/e/41e99509-5562-4eec-9db4-487584f78e45.gif?version=637066515600000000&format=png",
+    "kind": "raster",
+    "note": "school logo: Lynn English High"
+   }
+  }
+ },
+ "2507230": {
+  "schoolLogos": {
+   "mansfield-high-ma": {
+    "logo": "https://image.maxpreps.io/school-mascot/0/4/e/04e829d5-70e8-49c1-b60a-0c8bc79704b5.gif?version=636723561600000000&format=png",
+    "kind": "raster",
+    "note": "school logo: Mansfield High"
+   }
+  }
+ },
+ "2507320": {
+  "schoolLogos": {
+   "marlborough-high": {
+    "logo": "https://image.maxpreps.io/school-mascot/0/b/4/0b401c01-2945-4c42-955a-ed52d7d8f7a1.gif?version=636724284000000000&format=png",
+    "kind": "raster",
+    "note": "school logo: Marlborough High (high, Marlborough)"
+   }
+  }
+ },
+ "2507500": {
+  "schoolLogos": {
+   "maynard-high": {
+    "logo": "https://image.maxpreps.io/school-mascot/e/2/c/e2c3bcd0-4fd5-44c8-9924-390256bc177e.gif?version=637066515600000000&format=png",
+    "kind": "raster",
+    "note": "school logo: Maynard High"
+   }
+  }
+ },
+ "2507620": {
+  "schoolLogos": {
+   "melrose-high-ma": {
+    "logo": "https://image.maxpreps.io/school-mascot/5/9/f/59f88996-4098-48a1-84b5-eee8e5e833b9.gif?version=636274152000000000&format=png",
+    "kind": "raster",
+    "note": "school logo: Melrose High (high, Melrose)"
+   }
+  }
+ },
+ "2507680": {
+  "schoolLogos": {
+   "nipmuc-reg-hs": {
+    "logo": "https://image.maxpreps.io/school-mascot/f/a/0/fa0a0ce0-d202-42ca-848f-256cffee17ba.gif?version=636462484200000000&format=png",
+    "kind": "raster",
+    "note": "school logo: Nipmuc Regional High"
+   }
+  }
+ },
+ "2507890": {
+  "schoolLogos": {
+   "millbury-jr-shs": {
+    "logo": "https://image.maxpreps.io/school-mascot/0/b/7/0b76fdd4-9433-4557-b234-1a5e12e75416.gif?version=636723539400000000&format=png",
+    "kind": "raster",
+    "note": "school logo: Millbury Junior/Senior High (high, Millbury)"
+   }
+  }
+ },
+ "2507980": {
+  "schoolLogos": {
+   "milton-high-ma": {
+    "logo": "https://image.maxpreps.io/school-mascot/e/a/0/ea00a4c6-3088-4039-86d6-f1eb95683240.gif?format=png",
+    "kind": "raster",
+    "note": "school logo: Milton High (high, Milton)"
+   }
+  }
+ },
+ "2507990": {
+  "logo": "https://wsos-cdn.s3.us-west-2.amazonaws.com/uploads/sites/223/graphic-logo-MohawkTrailHawlemontDistrict.png",
+  "kind": "crop-left",
+  "note": "lockup 302x123 (aspect 2.76): crop: mark is on the left (blue/gold MT monogram); tree on right. Site is the shared Mohawk Trail/Hawlemont superintendency site",
+  "schoolLogos": {}
+ },
+ "2508050": {
+  "schoolLogos": {
+   "montachusett-reg-ma": {
+    "logo": "https://image.maxpreps.io/school-mascot/0/b/0/0b04c5d3-fd48-4f7e-8ce7-906bb1bf6073.gif?format=png",
+    "kind": "raster",
+    "note": "school logo: Montachusett Regional Vocational Technical (high, Fitchburg)"
+   }
+  }
+ },
+ "2508160": {
+  "schoolLogos": {
+   "mt-greylock-reg-hs": {
+    "logo": "https://image.maxpreps.io/school-mascot/e/2/b/e2bd9fed-cbd7-4743-b6de-0961f021197b.gif?version=636893608200000000&format=png",
+    "kind": "raster",
+    "note": "school logo: Mt Greylock Regional High (high, Williamstown)"
+   }
+  }
+ },
+ "2508280": {
+  "schoolLogos": {
+   "narragansett-reg-hs": {
+    "logo": "https://image.maxpreps.io/school-mascot/7/8/6/78674043-b61d-44f9-bb97-37c21bc21c54.gif?version=636724284000000000&format=png",
+    "kind": "raster",
+    "note": "school logo: Narragansett Regional High (high, Baldwinville)"
+   }
+  }
+ },
+ "2508310": {
+  "schoolLogos": {
+   "nashoba-regional": {
+    "logo": "https://image.maxpreps.io/school-mascot/1/2/6/12642c55-90ac-4912-9841-08a810376166.gif?version=635852601600000000&format=png",
+    "kind": "raster",
+    "note": "school logo: Nashoba Regional"
+   }
+  }
+ },
+ "2508320": {
+  "schoolLogos": {
+   "nashoba-valley-t-ma": {
+    "logo": "https://image.maxpreps.io/school-mascot/c/d/4/cd48b95b-171b-4ec6-98b9-c1ba1fd26f89.gif?format=png",
+    "kind": "raster",
+    "note": "school logo: Nashoba Valley Technical High School (high, Westford)"
+   }
+  }
+ },
+ "2508340": {
+  "schoolLogos": {
+   "natick-high": {
+    "logo": "https://image.maxpreps.io/school-mascot/a/9/c/a9c2ecc5-5b44-4655-a804-8cc300deb120.gif?version=639134785835205540&format=png",
+    "kind": "raster",
+    "note": "school logo: Natick High (high, Natick)"
+   }
+  }
+ },
+ "2508370": {
+  "schoolLogos": {
+   "needham-high": {
+    "logo": "https://image.maxpreps.io/school-mascot/b/2/d/b2de80b3-8b2f-4e53-b55c-a8d8cbee7614.gif?version=636251679600000000&format=png",
+    "kind": "raster",
+    "note": "school logo: Needham High (high, Needham)"
+   }
+  }
+ },
+ "2508430": {
+  "schoolLogos": {
+   "new-bedford-high": {
+    "logo": "https://image.maxpreps.io/school-mascot/a/7/7/a779127c-9f4b-4538-af94-9b943d71515e.gif?version=637066515600000000&format=png",
+    "kind": "raster",
+    "note": "school logo: New Bedford High"
+   }
+  }
+ },
+ "2508670": {
+  "schoolLogos": {
+   "drury-high": {
+    "logo": "https://image.maxpreps.io/school-mascot/b/9/e/b9e27ef3-8ca6-4875-8322-f4d7ef76d5e3.gif?version=637690243800000000&format=png",
+    "kind": "raster",
+    "note": "school logo: Drury High"
+   }
+  }
+ },
+ "2508700": {
+  "logo": "https://resources.finalsite.net/images/f_auto,q_auto/v1622789378/northandoverpublicschoolscom/bml2sxdwiue1r4byuatb/NorthAndoverPublicSchools.eps",
+  "kind": "crop-left",
+  "note": "lockup 1200x244 PNG (Finalsite converts the EPS): crop: mark is on the left (RAISE tree circle ~240px); Scarlet Knights mascot from MaxPreps in schoolLogos",
+  "schoolLogos": {
+   "north-andover-hs": {
+    "logo": "https://image.maxpreps.io/school-mascot/a/f/e/afe2bdc1-cc42-4191-98cc-bf95fdac6f36.gif?format=png",
+    "kind": "raster",
+    "note": "school logo: North Andover High (high, North Andover)"
+   }
+  }
+ },
+ "2508730": {
+  "schoolLogos": {
+   "n-attleboro-hs": {
+    "logo": "https://image.maxpreps.io/school-mascot/a/1/0/a10f9bc9-4df3-4226-bc6d-54104dd7f2d2.gif?version=636724284000000000&format=png",
+    "kind": "raster",
+    "note": "school logo: North Attleboro High (high, North Attleborough)"
+   }
+  }
+ },
+ "2508850": {
+  "logo": "https://files.smartsites.parentsquare.com/4431/design_img__ccekjr.png",
+  "kind": "crop-left",
+  "note": "lockup 1067x330: crop: mark is on the left (navy/gold N ~200px); Northampton High N from MaxPreps in schoolLogos",
+  "schoolLogos": {
+   "northampton-high-ma": {
+    "logo": "https://image.maxpreps.io/school-mascot/0/0/a/00abbf14-4255-4ab3-8764-19b5521005e3.gif?format=png",
+    "kind": "raster",
+    "note": "school logo: Northampton High (high, Northampton)"
+   }
+  }
+ },
+ "2509140": {
+  "logo": "https://oldcolony.us/wp-content/uploads/2022/11/old-colony-seal.svg",
+  "kind": "svg",
+  "note": "svg: district seal (maroon); og:image \"Cougar's Den\" is a restaurant logo - rejected. MaxPreps cougar in schoolLogos",
+  "schoolLogos": {
+   "old-colony-reg-v-ma": {
+    "logo": "https://image.maxpreps.io/school-mascot/4/1/a/41a905fb-fc5c-4ffb-a614-9f912f0701b2.gif?format=png",
+    "kind": "raster",
+    "note": "school logo: Old Colony Regional Vocational Technical (high, Rochester)"
+   }
+  }
+ },
+ "2509450": {
+  "logo": "https://resources.finalsite.net/images/v1680119940/prsdorg/uibxwynnvhrxfyoxmhhc/districtcoinlogosvg.svg",
+  "kind": "svg",
+  "note": "svg: district coin (circular) logo; 805KB SVG with embedded raster layers, rasterise",
+  "schoolLogos": {}
+ },
+ "2509600": {
+  "schoolLogos": {
+   "pioneer-valley-reg": {
+    "logo": "https://image.maxpreps.io/school-mascot/2/6/5/265df388-4bde-4ded-9d72-a2d3df2302c4.gif?version=636723561600000000&format=png",
+    "kind": "raster",
+    "note": "school logo: Pioneer Valley Regional (high, Northfield)"
+   }
+  }
+ },
+ "2509720": {
+  "schoolLogos": {
+   "plymouth-n-hs": {
+    "logo": "https://image.maxpreps.io/school-mascot/3/4/e/34e8b2ba-c236-4beb-a0f5-973a701cc8bc.gif?version=636721877400000000&format=png",
+    "kind": "raster",
+    "note": "school logo: Plymouth North High"
+   },
+   "plymouth-s-hs": {
+    "logo": "https://image.maxpreps.io/school-mascot/1/1/e/11edfe6d-c52c-437a-8189-4af60eba7721.gif?version=636906022200000000&format=png",
+    "kind": "raster",
+    "note": "school logo: Plymouth South High"
+   }
+  }
+ },
+ "2509930": {
+  "logo": "https://www.randolph.k12.ma.us/files/images/4.png",
+  "kind": "crop-left",
+  "note": "lockup 1500x500: red apple mark on the left with \"Randolph Public Schools\" wordmark; crop: mark is on the left (~300px)",
+  "schoolLogos": {
+   "randolph-high-ma": {
+    "logo": "https://image.maxpreps.io/school-mascot/a/f/a/afa48f9e-6682-4852-ac26-3b9fb22f4bcf.gif?version=637066518000000000&format=png",
+    "kind": "raster",
+    "note": "school logo: Randolph High"
+   }
+  }
+ },
+ "2510170": {
+  "schoolLogos": {
+   "rockland-shs": {
+    "logo": "https://image.maxpreps.io/school-mascot/c/6/a/c6afb7bf-b011-4fc7-9bf0-44f064aa1fbc.gif?version=636723561600000000&format=png",
+    "kind": "raster",
+    "note": "school logo: Rockland Senior High (high, Rockland)"
+   }
+  }
+ },
+ "2510380": {
+  "logo": "https://salemk12.org/wp-content/uploads/2021/12/cropped-sps-fav.jpg",
+  "kind": "svg",
+  "note": "SPS monogram square (district site icon, not CMS favicon), black; full logo is white-only svg",
+  "schoolLogos": {}
+ },
+ "2510590": {
+  "schoolLogos": {
+   "seekonk-high": {
+    "logo": "https://image.maxpreps.io/school-mascot/c/3/b/c3ba5a04-fc54-4755-9d12-1975005a7105.gif?version=636723561000000000&format=png",
+    "kind": "raster",
+    "note": "school logo: Seekonk High (high, Seekonk)"
+   }
+  }
+ },
+ "2510615": {
+  "schoolLogos": {
+   "shawsheen-valley-ma": {
+    "logo": "https://image.maxpreps.io/school-mascot/6/c/a/6ca04ff0-d43d-46f6-836e-16e7845ca67d.gif?version=635985646800000000&format=png",
+    "kind": "raster",
+    "note": "school logo: Shawsheen Valley Vocational Technical High School (high, Billerica)"
+   }
+  }
+ },
+ "2510770": {
+  "schoolLogos": {
+   "shrewsbury-hs": {
+    "logo": "https://image.maxpreps.io/school-mascot/7/5/3/7531b4a5-573a-4746-a9c1-d206498be85c.gif?version=636148870800000000&format=png",
+    "kind": "raster",
+    "note": "school logo: Shrewsbury High School"
+   }
+  }
+ },
+ "2510830": {
+  "schoolLogos": {
+   "silver-lake-reg-hs": {
+    "logo": "https://image.maxpreps.io/school-mascot/a/3/d/a3d4d72f-2659-4933-9947-94149c2a5b0b.gif?format=png",
+    "kind": "raster",
+    "note": "school logo: Silver Lake Regional High (high, Kingston)"
+   }
+  }
+ },
+ "2510920": {
+  "schoolLogos": {
+   "south-hadley-hs": {
+    "logo": "https://image.maxpreps.io/school-mascot/a/e/d/aedc19fa-a15b-4c7d-9c5b-ffe5d7439768.gif?format=png",
+    "kind": "raster",
+    "note": "school logo: South Hadley High (high, South Hadley)"
+   }
+  }
+ },
+ "2511220": {
+  "logo": "https://www.stonehamschools.org/files/images/logo-2022.png",
+  "kind": "crop-left",
+  "note": "Spartan head + wordmark lockup 300x89 (3.4:1); crop: mark is on the left (small, ~89px)",
+  "schoolLogos": {}
+ },
+ "2511520": {
+  "schoolLogos": {
+   "taunton-high": {
+    "logo": "https://image.maxpreps.io/school-mascot/9/d/6/9d6be8bd-763b-4cba-a575-4163678d0e83.gif?version=635707348200000000&format=png",
+    "kind": "raster",
+    "note": "school logo: Taunton High"
+   }
+  }
+ },
+ "2511580": {
+  "schoolLogos": {
+   "tewksbury-mem-hs": {
+    "logo": "https://image.maxpreps.io/school-mascot/d/8/a/d8afbd39-3af2-4669-8ab3-d1bcfa18677f.gif?format=png",
+    "kind": "raster",
+    "note": "school logo: Tewksbury Memorial High (high, Tewksbury)"
+   }
+  }
+ },
+ "2511740": {
+  "logo": "https://cdn.schoolblocks.com/organizations/36654644-3c1d-4e1e-a0b3-ba48f1d565ef/36654644-3c1d-4e1e-a0b3-ba48f1d565ef_logo_176533735726002.png",
+  "kind": "crop-left",
+  "note": "lockup 1315x310; crop: mark is on the left",
+  "schoolLogos": {}
+ },
+ "2511760": {
+  "logo": "https://cdn.schoolblocks.com/organizations/aad611cb-4307-4860-aa73-6b99187dc462/top_nav_logo_ob8656-tyngsboro-topleft-logo.png",
+  "kind": "crop-left",
+  "note": "lockup 1160x248: red \"T\" globe mark on left, white wordmark on right; crop: mark is on the left (~233px square)",
+  "schoolLogos": {}
+ },
+ "2511800": {
+  "schoolLogos": {
+   "upper-cape-cod-v-ma": {
+    "logo": "https://image.maxpreps.io/school-mascot/3/8/a/38a320d3-176c-4d08-ba32-fbafc7471714.gif?format=png",
+    "kind": "raster",
+    "note": "school logo: Upper Cape Cod Vocational Technical (high, Bourne)"
+   }
+  }
+ },
+ "2511970": {
+  "schoolLogos": {
+   "walpole-high": {
+    "logo": "https://image.maxpreps.io/school-mascot/e/0/b/e0b12a8a-0e2c-4c55-8cee-d0aab9e61e3d.gif?format=png",
+    "kind": "raster",
+    "note": "school logo: Walpole High (high, Walpole)"
+   }
+  }
+ },
+ "2512030": {
+  "schoolLogos": {
+   "ware-junior-shs": {
+    "logo": "https://image.maxpreps.io/school-mascot/2/3/a/23a0f111-54a8-46a5-89bb-ce00193de7fd.gif?format=png",
+    "kind": "raster",
+    "note": "school logo: Ware Junior/Senior High School"
+   }
+  }
+ },
+ "2512060": {
+  "schoolLogos": {
+   "wareham-shs": {
+    "logo": "https://image.maxpreps.io/school-mascot/5/f/3/5f3bf59c-2026-458b-bbcc-abd75d50a91a.gif?version=638941239912123810&format=png",
+    "kind": "raster",
+    "note": "school logo: Wareham Senior High (high, Wareham)"
+   }
+  }
+ },
+ "2512510": {
+  "schoolLogos": {
+   "w-springfield-hs-ma": {
+    "logo": "https://image.maxpreps.io/school-mascot/5/f/7/5f7bfb4f-4997-4f39-a1cf-58fe10887431.gif?format=png",
+    "kind": "raster",
+    "note": "school logo: West Springfield High (high, West Springfield)"
+   }
+  }
+ },
+ "2512630": {
+  "schoolLogos": {
+   "westfield-high-ma": {
+    "logo": "https://image.maxpreps.io/school-mascot/f/4/2/f4215f1f-dcaa-4cea-8789-2174173c4d80.gif?format=png",
+    "kind": "raster",
+    "note": "school logo: Westfield High"
+   }
+  }
+ },
+ "2512660": {
+  "logo": "https://resources.finalsite.net/images/v1761228153/westfordk12us/pz4qfahbcvxcu9nqpkke/WPSWebsiteLogo-twotone_2.png",
+  "kind": "crop-left",
+  "note": "W mark + wordmark lockup, 869x402 (ar 2.24); crop: mark is on the left",
+  "schoolLogos": {}
+ },
+ "2512780": {
+  "schoolLogos": {
+   "westport-mhs": {
+    "logo": "https://image.maxpreps.io/school-mascot/2/a/6/2a637a1e-f985-4789-9d3e-b44b7df9695d.gif?format=png",
+    "kind": "raster",
+    "note": "school logo: Westport Middle-High School (high, Westport)"
+   }
+  }
+ },
+ "2512810": {
+  "schoolLogos": {
+   "westwood-high-ma": {
+    "logo": "https://image.maxpreps.io/school-mascot/6/f/0/6f0b1d58-47b4-452e-bd39-9a0fa2d89f4a.gif?version=636274914000000000&format=png",
+    "kind": "raster",
+    "note": "school logo: Westwood High (high, Westwood)"
+   }
+  }
+ },
+ "2512950": {
+  "schoolLogos": {
+   "whittier-reg-voc": {
+    "logo": "https://image.maxpreps.io/school-mascot/a/f/2/af2fa843-3fe4-41da-97fc-4c44ac96fa5c.gif?version=636723561000000000&format=png",
+    "kind": "raster",
+    "note": "school logo: Whittier Regional Vocational"
+   }
+  }
+ },
+ "2513080": {
+  "schoolLogos": {
+   "murdock-hs": {
+    "logo": "https://image.maxpreps.io/school-mascot/0/a/7/0a7099af-7574-4b49-b131-2b22ea37fca1.gif?version=636465496800000000&format=png",
+    "kind": "raster",
+    "note": "school logo: Murdock High School (high, Winchendon)"
+   }
+  }
+ },
+ "2513230": {
+  "schoolLogos": {
+   "worcester-tech-h-ma": {
+    "logo": "https://image.maxpreps.io/school-mascot/1/b/0/1b0af59d-862a-45ab-b45b-4f4d6c981915.gif?format=png",
+    "kind": "raster",
+    "note": "school logo: Worcester Technical High (high, Worcester)"
+   }
+  }
+ }
+}
