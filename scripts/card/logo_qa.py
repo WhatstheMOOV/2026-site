@@ -235,6 +235,10 @@ def main():
         accept = json.loads((ROOT / "data/logos/accept.json").read_text())
     except FileNotFoundError:
         accept = {}
+    try:
+        blocked = json.loads((ROOT / "data/logos/blocked.json").read_text())["blocked"]
+    except FileNotFoundError:
+        blocked = {}
 
     rows = {}
     for s in nat:
@@ -255,6 +259,8 @@ def main():
     out, fills = {}, {}
     for slug, r in sorted(rows.items()):
         res = dict(results[r["logo"]])
+        if r["logo"] in blocked:      # a logo a person rejected: NFL marks, other schools' seals, clipart
+            res["issues"] = list(res.get("issues", [])) + ["blocked"]
         issues = [i for i in res.get("issues", []) if not (slug in accept or (r["hand"] and r["hand"] in accept))]
         out[slug] = {"logo": r["logo"], "issues": issues,
                      **{k: res[k] for k in ("w", "h", "aspect", "fill") if k in res}}

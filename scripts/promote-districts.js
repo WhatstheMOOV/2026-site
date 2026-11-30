@@ -65,6 +65,8 @@ for (const ST of states) {
     logoOverrides = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'districts', `${ST}-logo-overrides.json`), 'utf8')).overrides || {};
   } catch (_) { /* none */ }
 
+  const review = require('./review-status').reviewStatus(ROOT, ST);
+
   // The logo gate (scripts/card/logo_qa.py): tile logos come back as discs.
   let logoQa = {};
   try {
@@ -100,8 +102,10 @@ for (const ST of states) {
       // will not load a remote SVG, and a broken logo there is worse than none.
       logo: logoUrl && /\.(png|jpg|jpeg|webp)(\?|$)/i.test(logoUrl) ? logoUrl : null,
       logoAny: logoUrl || null,          // kept for the HTML page, which can use SVG
-      backgroundImage: (published[s.slug] && published[s.slug].firebaseUrl) || null,
-      backgroundImageSource: (published[s.slug] && published[s.slug].sourceUrl) || null,
+      // Only a photo whose latest review approves it: a photo rejected after it
+      // was published (say at the final card check) comes off the card.
+      backgroundImage: (published[s.slug] && review.get(s.slug) === 'ok' && published[s.slug].firebaseUrl) || null,
+      backgroundImageSource: (published[s.slug] && review.get(s.slug) === 'ok' && published[s.slug].sourceUrl) || null,
       showColors: Boolean(d.colors),
       showLogo: Boolean(logoUrl),
       ...(logoQa[s.slug] && logoQa[s.slug].fill && logoQa[s.slug].logo === logoUrl

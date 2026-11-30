@@ -955,7 +955,9 @@
   },
   "greenwich-hs": {
    "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fct-greenwich-high-school.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
-   "issues": [],
+   "issues": [
+    "blocked"
+   ],
    "w": 183,
    "h": 162,
    "aspect": 1.13,

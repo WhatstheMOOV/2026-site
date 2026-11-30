@@ -124,8 +124,12 @@ const previewPhoto = (slug) => {
 };
 
 /** Why this card should not be made, or [] when it is clean. */
+let cardHolds = {};
+try { cardHolds = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'cards', 'holds.json'), 'utf8')).holds || {}; } catch (_) {}
+
 function blockers(slug, rec) {
   const why = [];
+  if (cardHolds[slug]) why.push('held: ' + cardHolds[slug]);
   if (!rec.colors || !rec.colors.primary) why.push('no colours');
   if (!rec.backgroundImage && !previewPhoto(slug)) why.push('no approved photo');
   const qa = logoQa(rec.state || STATE);

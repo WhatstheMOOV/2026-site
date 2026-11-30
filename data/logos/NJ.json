@@ -2749,7 +2749,9 @@
   },
   "lakeside-school-nj": {
    "logo": "https://cdn.schoolblocks.com/organizations/28c10b26-ebc1-458f-91e0-54d5eb890194/28c10b26-ebc1-458f-91e0-54d5eb890194_favicon_17093202696800346.png",
-   "issues": [],
+   "issues": [
+    "blocked"
+   ],
    "w": 2002,
    "h": 1550,
    "aspect": 1.29
@@ -3141,11 +3143,10 @@
    ]
   },
   "maplewood-ms-nj": {
-   "logo": "https://resources.finalsite.net/images/v1737014506/somsdk12njus/pbsuwoucpiiygrqkoufb/SOMSD-ColumbiaHighSchool-PrimarySeal.png",
-   "issues": [],
-   "w": 874,
-   "h": 874,
-   "aspect": 1.0
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
   },
   "marcus-newcomb-ms": {
    "logo": "https://resources.finalsite.net/images/v1723645752/pembertonk12njus/hyqjg7zfdwsje4mkfup9/DistrictSite.png",
@@ -3213,7 +3214,9 @@
   },
   "martin-j-ryerson": {
    "logo": "https://cmsv2-assets.apptegy.net/uploads/2517/logo/18/Ringwood_School_District_Logo.png",
-   "issues": [],
+   "issues": [
+    "blocked"
+   ],
    "w": 239,
    "h": 270,
    "aspect": 0.89
@@ -4374,7 +4377,9 @@
   },
   "pompton-lakes-hs": {
    "logo": "https://cdn.schoolblocks.com/organizations/28c10b26-ebc1-458f-91e0-54d5eb890194/28c10b26-ebc1-458f-91e0-54d5eb890194_favicon_17093202696800346.png",
-   "issues": [],
+   "issues": [
+    "blocked"
+   ],
    "w": 2002,
    "h": 1550,
    "aspect": 1.29
@@ -4955,11 +4960,10 @@
    "aspect": 1.21
   },
   "south-orange-ms": {
-   "logo": "https://resources.finalsite.net/images/v1737014506/somsdk12njus/pbsuwoucpiiygrqkoufb/SOMSD-ColumbiaHighSchool-PrimarySeal.png",
-   "issues": [],
-   "w": 874,
-   "h": 874,
-   "aspect": 1.0
+   "logo": null,
+   "issues": [
+    "missing"
+   ]
   },
   "south-river-hs": {
    "logo": "https://resources.finalsite.net/images/v1686133725/srivernjorg/gva2fpgbtttfl5nskdes/SR_rams_logo.jpg",
@@ -5758,14 +5762,18 @@
   },
   "westwood-reg-hs": {
    "logo": "https://cmsv2-assets.apptegy.net/uploads/3138/logo/6164/westwood.png",
-   "issues": [],
+   "issues": [
+    "blocked"
+   ],
    "w": 1041,
    "h": 908,
    "aspect": 1.15
   },
   "westwood-reg-ms": {
    "logo": "https://cmsv2-assets.apptegy.net/uploads/3138/logo/6164/westwood.png",
-   "issues": [],
+   "issues": [
+    "blocked"
+   ],
    "w": 1041,
    "h": 908,
    "aspect": 1.15
