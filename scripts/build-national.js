@@ -43,6 +43,8 @@ const OUT = path.join(ROOT, 'data', 'national');
 const INDEX_OUT = path.join(OUT, 'index');
 
 const enriched = require('../data/schools.json');
+let NAME_FIXES = {};
+try { NAME_FIXES = require('../data/national/name-fixes.json').fixes; } catch (_) { /* none */ }
 
 /** Tidy the CCD's shouty-but-inconsistent casing without mangling real names. */
 function cleanName(raw) {
@@ -214,7 +216,9 @@ async function main() {
       .sort((a, b) => a.slug.localeCompare(b.slug))
       .map((r) => ({
         slug: r.slug,
-        name: r.name,
+        // The CCD cuts names at 60 characters; data/national/name-fixes.json
+        // has the full ones ("...High School Campu" -> "...Campus").
+        name: NAME_FIXES[r.slug] || r.name,
         nces: r.nces,
         state: r.state,
         city: r.city,
