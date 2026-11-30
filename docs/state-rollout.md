@@ -46,6 +46,10 @@ Then `node scripts/promote-districts.js <ST>` (twice around the gate, so discs l
 **Logo gap pass:** every district the gate still blocks goes to a second, focused
 logo agent pass (SVG, crop, per-school mascots). Don't stop at the first pass.
 
+Initials badges (`initials_logo.py`) go LAST: any later `apply_logo_picks.py` run
+rewrites `<ST>-logo-overrides.json` and drops them. Re-run initials after it, then the
+gate with `--upload` (without it the tile discs are never published and cards fail).
+
 ## 3. Photos
 1. `PHOTO_CACHE=$SP/cache node scripts/fetch-photos.js <ST> --live --source serpapi --min-width 800`
    (split `--slugs` across workers for speed; afterwards run one pass over all slugs to
