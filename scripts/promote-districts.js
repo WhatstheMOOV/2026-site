@@ -100,7 +100,8 @@ for (const ST of states) {
       colors: d.colors || null,
       // Only raster logos: the OG image is rendered by satori + resvg, which
       // will not load a remote SVG, and a broken logo there is worse than none.
-      logo: logoUrl && /\.(png|jpg|jpeg|webp)(\?|$)/i.test(logoUrl) ? logoUrl : null,
+      // MaxPreps serves PNGs as ...mascot.gif?...&format=png: the format param counts.
+      logo: logoUrl && (/\.(png|jpg|jpeg|webp)(\?|$)/i.test(logoUrl) || /[?&]format=(png|jpe?g|webp)\b/i.test(logoUrl)) ? logoUrl : null,
       logoAny: logoUrl || null,          // kept for the HTML page, which can use SVG
       // Only a photo whose latest review approves it: a photo rejected after it
       // was published (say at the final card check) comes off the card.
