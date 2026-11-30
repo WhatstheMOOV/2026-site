@@ -83,9 +83,12 @@ def process(url, kind, work):
     key = hashlib.md5(f"{url}|{kind}".encode()).hexdigest()[:16]
     src = work / f"{key}.src"
     fetch(url, src)
-    if kind == "svg":
+    is_svg = kind == "svg" or url.lower().split("?")[0].endswith(".svg") or src.read_bytes()[:400].lstrip().startswith((b"<svg", b"<?xml"))
+    if is_svg:
+        # An SVG (or a crop whose source is an SVG): rasterise first, wide enough
+        # that a cropped mark keeps plenty of pixels.
         png = work / f"{key}.svg.png"
-        subprocess.run(["rsvg-convert", "-h", "600", str(src), "-o", str(png)], check=True)
+        subprocess.run(["rsvg-convert", "-w", "1600", "--keep-aspect-ratio", str(src), "-o", str(png)], check=True)
         im = Image.open(png).convert("RGBA")
     else:
         im = Image.open(src).convert("RGBA")
