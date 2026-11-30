@@ -1,6 +1,6 @@
 {
  "school": "quahog",
- "snapshotAt": "2026-11-30 01:11 UTC",
+ "snapshotAt": "2026-11-30 02:52 UTC",
  "records": [
   {
    "slug": "a-prince-tech-hs",
@@ -44,6 +44,17 @@
    "district": "Capitol Region Education Council",
    "districtId": "0900700",
    "state": "CT",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "acad-allied-heal-nj",
+   "name": "Academy for Allied Health Sciences",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Union County Vocational-Technical School District",
+   "districtId": "3418040",
+   "state": "NJ",
    "sis": "PowerSchool"
   },
   {
@@ -113,6 +124,28 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "acad-law-public-nj",
+   "name": "Academy of Law & Public Safety",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Monmouth County Vocational School District",
+   "districtId": "3417500",
+   "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "acad-perf-rockaw-nj",
+   "name": "Academy for Performing Arts",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Morris County Vocational School District",
+   "districtId": "3410720",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
    "slug": "acad-perf-scotch-nj",
    "name": "Academy for Performing Arts",
    "conferenceCard": true,
@@ -132,6 +165,39 @@
    "district": "Capitol Region Education Council",
    "districtId": "0900700",
    "state": "CT",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "acad-urban-leade-nj",
+   "name": "Academy for Urban Leadership Charter School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Academy for Urban Leadership Charter School",
+   "districtId": "3400741",
+   "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "academy-i",
+   "name": "Academy I",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Jersey City Public Schools",
+   "districtId": "3407830",
+   "state": "NJ",
+   "sis": "Infinite Campus"
+  },
+  {
+   "slug": "admiral-william-nj",
+   "name": "Admiral William F. Halsey Jr. Health & Public Safety Academy",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Elizabeth Public Schools",
+   "districtId": "3404590",
+   "state": "NJ",
    "sis": "PowerSchool"
   },
   {
@@ -201,6 +267,39 @@
    "sis": "RealTime"
   },
   {
+   "slug": "allamuchy-township",
+   "name": "Allamuchy Township School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Allamuchy Township School District",
+   "districtId": "3400720",
+   "state": "NJ",
+   "sis": "RealTime"
+  },
+  {
+   "slug": "alternative-hs",
+   "name": "Alternative High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Paterson Public School District",
+   "districtId": "3412690",
+   "state": "NJ",
+   "sis": "Infinite Campus"
+  },
+  {
+   "slug": "american-history-hs",
+   "name": "American History High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Newark Public School District",
+   "districtId": "3411340",
+   "state": "NJ",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "amity-middle-bet-ct",
    "name": "Amity Middle School: Bethany",
    "conferenceCard": true,
@@ -267,6 +366,39 @@
    "sis": null
   },
   {
+   "slug": "anthony-wayne-ms",
+   "name": "Anthony Wayne Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Wayne Township Public School District",
+   "districtId": "3417280",
+   "state": "NJ",
+   "sis": "OnCourse"
+  },
+  {
+   "slug": "applied-technolo-nj",
+   "name": "Applied Technology High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Bergen County Vocational Technical School District",
+   "districtId": "3401470",
+   "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "arthur-holland-ms",
+   "name": "Arthur J. Holland Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Trenton Public School District",
+   "districtId": "3416290",
+   "state": "NJ",
+   "sis": null
+  },
+  {
    "slug": "arthur-johnson-hs",
    "name": "Arthur L. Johnson High School",
    "conferenceCard": true,
@@ -276,6 +408,17 @@
    "districtId": "3403150",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "arthur-schalick-hs",
+   "name": "Arthur P. Schalick High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Pittsgrove Township School District",
+   "districtId": "3413110",
+   "state": "NJ",
+   "sis": null
   },
   {
    "slug": "arts-at-capitol-ct",
@@ -289,6 +432,17 @@
    "sis": null
   },
   {
+   "slug": "arts-high-school",
+   "name": "Arts High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Newark Public School District",
+   "districtId": "3411340",
+   "state": "NJ",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "asbury-park-hs",
    "name": "Asbury Park High School",
    "conferenceCard": true,
@@ -296,6 +450,17 @@
    "printedAt": null,
    "district": "Asbury Park School District",
    "districtId": "3400930",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
+   "slug": "athletic-trainin-nj",
+   "name": "Athletic Training and Physical Therapy",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Morris County Vocational School District",
+   "districtId": "3410720",
    "state": "NJ",
    "sis": "Genesis"
   },
@@ -309,6 +474,17 @@
    "districtId": "3400960",
    "state": "NJ",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "atlantic-co-hs",
+   "name": "Atlantic County High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Atlantic County Special Services School District",
+   "districtId": "3400006",
+   "state": "NJ",
+   "sis": null
   },
   {
    "slug": "atlantic-co-inst-nj",
@@ -340,6 +516,17 @@
    "printedAt": null,
    "district": "Hillsborough Township Public School District",
    "districtId": "3407230",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
+   "slug": "avalon-es",
+   "name": "Avalon Elementary School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Avalon School District",
+   "districtId": "3401110",
    "state": "NJ",
    "sis": "Genesis"
   },
@@ -388,6 +575,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "barack-obama-gre-nj",
+   "name": "The Barack Obama Green Charter School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "The Barack Obama Green Charter High School District",
+   "districtId": "3400740",
+   "state": "NJ",
+   "sis": null
+  },
+  {
    "slug": "barnegat-hs",
    "name": "Barnegat High School",
    "conferenceCard": true,
@@ -399,6 +597,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "barringer-hs",
+   "name": "Barringer High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Newark Public School District",
+   "districtId": "3411340",
+   "state": "NJ",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "bassick-hs",
    "name": "Bassick High School",
    "conferenceCard": true,
@@ -408,6 +617,50 @@
    "districtId": "0900450",
    "state": "CT",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "bayonne-academy",
+   "name": "Bayonne Academy",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Hudson County Schools of Technology School District",
+   "districtId": "3407570",
+   "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "bayonne-alternat-nj",
+   "name": "Bayonne Alternative High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Bayonne School District",
+   "districtId": "3401260",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
+   "slug": "bayonne-hs",
+   "name": "Bayonne High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Bayonne School District",
+   "districtId": "3401260",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
+   "slug": "bayshore-ms",
+   "name": "Bayshore Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Middletown Township Public School District",
+   "districtId": "3410110",
+   "state": "NJ",
+   "sis": "Genesis"
   },
   {
    "slug": "bedford-ms-ct",
@@ -529,6 +782,61 @@
    "districtId": "0902820",
    "state": "CT",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "bergen-co-academies",
+   "name": "Bergen County Academies",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Bergen County Vocational Technical School District",
+   "districtId": "3401470",
+   "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "bergen-co-instit-nj",
+   "name": "Bergen County Institute for Science and Technology",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Bergen County Vocational Technical School District",
+   "districtId": "3401470",
+   "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "bergen-co-tech-h-nj",
+   "name": "Bergen County Technical High School - Teterboro",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Bergen County Vocational Technical School District",
+   "districtId": "3401470",
+   "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "bergen-co-tech-p4s",
+   "name": "Bergen County Technical High School - Paramus",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Bergen County Vocational Technical School District",
+   "districtId": "3401470",
+   "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "bergen-co-tech-p54",
+   "name": "Bergen County Technical High School - Paramus",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Bergen County Vocational Technical School District",
+   "districtId": "3401470",
+   "state": "NJ",
+   "sis": null
   },
   {
    "slug": "bergenfield-hs",
@@ -663,6 +971,39 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "bloomfield-hs-nj",
+   "name": "Bloomfield High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Bloomfield Township School District",
+   "districtId": "3401830",
+   "state": "NJ",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "bloomfield-ms-nj",
+   "name": "Bloomfield Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Bloomfield Township School District",
+   "districtId": "3401830",
+   "state": "NJ",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "bogota-ms",
+   "name": "Bogota Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Bogota Public School District",
+   "districtId": "3401920",
+   "state": "NJ",
+   "sis": "RealTime"
+  },
+  {
    "slug": "boonton-hs",
    "name": "Boonton High School",
    "conferenceCard": true,
@@ -674,6 +1015,50 @@
    "sis": null
   },
   {
+   "slug": "bordentown-reg-hs",
+   "name": "Bordentown Regional High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Bordentown Regional School District",
+   "districtId": "3402030",
+   "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "bordentown-reg-ms",
+   "name": "Bordentown Regional Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Bordentown Regional School District",
+   "districtId": "3402030",
+   "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "bound-brook-hs",
+   "name": "Bound Brook High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Bound Brook School District",
+   "districtId": "3402100",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
+   "slug": "branchburg-centr-nj",
+   "name": "Branchburg Central Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Branchburg Township School District",
+   "districtId": "3402160",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
    "slug": "branford-hs-ct",
    "name": "Branford High School",
    "conferenceCard": true,
@@ -683,6 +1068,17 @@
    "districtId": "0900420",
    "state": "CT",
    "sis": "Infinite Campus"
+  },
+  {
+   "slug": "briarcliff-ms-nj",
+   "name": "Briarcliff Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Mountain Lakes Public School District",
+   "districtId": "3411010",
+   "state": "NJ",
+   "sis": "Genesis"
   },
   {
    "slug": "brick-township-hs",
@@ -727,6 +1123,17 @@
    "districtId": "0900450",
    "state": "CT",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "bridgeton-hs",
+   "name": "Bridgeton High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Bridgeton City School District",
+   "districtId": "3402250",
+   "state": "NJ",
+   "sis": "Genesis"
   },
   {
    "slug": "bridgewat-bridge-nj",
@@ -828,6 +1235,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "brookside-school",
+   "name": "Brookside School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Allendale Public School District",
+   "districtId": "3400750",
+   "state": "NJ",
+   "sis": null
+  },
+  {
    "slug": "brownstone-is",
    "name": "Brownstone Intermediate School",
    "conferenceCard": true,
@@ -872,6 +1290,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "bunker-hill-ms",
+   "name": "Bunker Hill Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Washington Township School District",
+   "districtId": "3417070",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
    "slug": "bunnell-hs",
    "name": "Bunnell High School",
    "conferenceCard": true,
@@ -892,6 +1321,50 @@
    "districtId": "3402460",
    "state": "NJ",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "burlingto-westam-nj",
+   "name": "Burlington County Institute of Technology - Westampton",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Burlington County Institute of Technology School District",
+   "districtId": "3402490",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
+   "slug": "burlington-city-hs",
+   "name": "Burlington City High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Burlington City Public School District",
+   "districtId": "3402430",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
+   "slug": "burlington-co-al-nj",
+   "name": "Burlington County Alternative High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Burlington County Special Services School District",
+   "districtId": "3402440",
+   "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "burlington-co-in-nj",
+   "name": "Burlington County Institute of Technology - Medford",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Burlington County Institute of Technology School District",
+   "districtId": "3402490",
+   "state": "NJ",
+   "sis": "Genesis"
   },
   {
    "slug": "burlington-towns-nj",
@@ -925,6 +1398,39 @@
    "districtId": "3410560",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "byram-is",
+   "name": "Byram Intermediate School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Byram Township School District",
+   "districtId": "3402550",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
+   "slug": "camden-big-pictu-nj",
+   "name": "Camden Big Picture Learning Academy",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Camden City School District",
+   "districtId": "3402640",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
+   "slug": "camden-co-tech-gtc",
+   "name": "Camden County Technical School-GTC",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Camden County Technical School District",
+   "districtId": "3402670",
+   "state": "NJ",
+   "sis": null
   },
   {
    "slug": "camden-co-tech-p-nj",
@@ -971,6 +1477,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "cape-may-co-tech-hs",
+   "name": "Cape May County Technical High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Cape May County Technical High School District",
+   "districtId": "3402730",
+   "state": "NJ",
+   "sis": null
+  },
+  {
    "slug": "capital-city-hs-nj",
    "name": "Capital City High School",
    "conferenceCard": true,
@@ -991,6 +1508,17 @@
    "districtId": "0900960",
    "state": "CT",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "career-ctr-scesc",
+   "name": "The Career Center of the SCESC",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Somerset County Educational Services Commission School Distr",
+   "districtId": "3480280",
+   "state": "NJ",
+   "sis": null
   },
   {
    "slug": "carl-h-kumpf",
@@ -1015,6 +1543,17 @@
    "sis": "RealTime"
   },
   {
+   "slug": "carl-w-goetz-ms",
+   "name": "Carl W. Goetz Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Jackson Township School District",
+   "districtId": "3407740",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
    "slug": "carmen-arace-is",
    "name": "Carmen Arace Intermediate School",
    "conferenceCard": true,
@@ -1035,6 +1574,39 @@
    "districtId": "0904950",
    "state": "CT",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "carteret-hs",
+   "name": "Carteret High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Carteret Public School District",
+   "districtId": "3402820",
+   "state": "NJ",
+   "sis": "RealTime"
+  },
+  {
+   "slug": "carteret-jhs",
+   "name": "Carteret Junior High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Carteret Public School District",
+   "districtId": "3402820",
+   "state": "NJ",
+   "sis": "RealTime"
+  },
+  {
+   "slug": "carteret-ms",
+   "name": "Carteret Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Carteret Public School District",
+   "districtId": "3402820",
+   "state": "NJ",
+   "sis": "RealTime"
   },
   {
    "slug": "catherine-mcgee-ms",
@@ -1092,6 +1664,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "central-hs-nj",
+   "name": "Central High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Newark Public School District",
+   "districtId": "3411340",
+   "state": "NJ",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "central-m-parsip-nj",
    "name": "Central Middle School",
    "conferenceCard": true,
@@ -1103,6 +1686,28 @@
    "sis": "Genesis"
   },
   {
+   "slug": "central-reg-hs",
+   "name": "Central Regional High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Central Regional School District",
+   "districtId": "3402910",
+   "state": "NJ",
+   "sis": "RealTime"
+  },
+  {
+   "slug": "central-reg-ms",
+   "name": "Central Regional Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Central Regional School District",
+   "districtId": "3402910",
+   "state": "NJ",
+   "sis": "RealTime"
+  },
+  {
    "slug": "charles-dewolf-ms",
    "name": "Charles DeWolf Middle School",
    "conferenceCard": true,
@@ -1112,6 +1717,28 @@
    "districtId": "3412180",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "charles-lewis-ms",
+   "name": "Charles W. Lewis Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Gloucester Township Public Schools",
+   "districtId": "3406030",
+   "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "chartertech-high-nj",
+   "name": "Chartertech High School for the Performing Arts",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Chartertech High School for the Performing Arts",
+   "districtId": "3400019",
+   "state": "NJ",
+   "sis": null
   },
   {
    "slug": "chatham-hs-nj",
@@ -1158,6 +1785,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "cherry-hill-high-w",
+   "name": "Cherry Hill High School West",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Cherry Hill School District",
+   "districtId": "3403000",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
    "slug": "cheshire-hs",
    "name": "Cheshire High School",
    "conferenceCard": true,
@@ -1167,6 +1805,17 @@
    "districtId": "0900750",
    "state": "CT",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "chestnut-ridge-m-nj",
+   "name": "Chestnut Ridge Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Washington Township School District",
+   "districtId": "3417070",
+   "state": "NJ",
+   "sis": "Genesis"
   },
   {
    "slug": "chippens-hill-ms",
@@ -1211,6 +1860,39 @@
    "districtId": "3404110",
    "state": "NJ",
    "sis": null
+  },
+  {
+   "slug": "cicely-tyson-com-nj",
+   "name": "Cicely L. Tyson Community Middle/High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "East Orange School District",
+   "districtId": "3404230",
+   "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "cinnaminson-hs",
+   "name": "Cinnaminson High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Cinnaminson Township School District",
+   "districtId": "3403120",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
+   "slug": "cinnaminson-ms",
+   "name": "Cinnaminson Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Cinnaminson Township School District",
+   "districtId": "3403120",
+   "state": "NJ",
+   "sis": "Genesis"
   },
   {
    "slug": "city-hill-ms",
@@ -1288,6 +1970,17 @@
    "districtId": "3403270",
    "state": "NJ",
    "sis": null
+  },
+  {
+   "slug": "clifton-barkalow",
+   "name": "Clifton T. Barkalow School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Freehold Township School District",
+   "districtId": "3405640",
+   "state": "NJ",
+   "sis": "Genesis"
   },
   {
    "slug": "clifton-hs",
@@ -1488,6 +2181,17 @@
    "sis": null
   },
   {
+   "slug": "cove-road-school",
+   "name": "Cove Road School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Hazlet Township Public School District",
+   "districtId": "3413680",
+   "state": "NJ",
+   "sis": "RealTime"
+  },
+  {
    "slug": "coventry-hs-ct",
    "name": "Coventry High School",
    "conferenceCard": true,
@@ -1496,6 +2200,17 @@
    "district": "Coventry School District",
    "districtId": "0900960",
    "state": "CT",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "cranford-hs",
+   "name": "Cranford High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Cranford Public School District",
+   "districtId": "3403570",
+   "state": "NJ",
    "sis": "PowerSchool"
   },
   {
@@ -1587,6 +2302,28 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "cumberland-co-te-nj",
+   "name": "Cumberland County Technical Education Center",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Cumberland County Board of Vocational Education",
+   "districtId": "3403610",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
+   "slug": "cumberland-reg-hs",
+   "name": "Cumberland Regional High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Cumberland Regional School District",
+   "districtId": "3403620",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
    "slug": "danbury-hs-ct",
    "name": "Danbury High School",
    "conferenceCard": true,
@@ -1618,6 +2355,17 @@
    "districtId": "0901050",
    "state": "CT",
    "sis": "Aspen/X2"
+  },
+  {
+   "slug": "david-brearley-mhs",
+   "name": "David Brearley Middle/High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Kenilworth School District",
+   "districtId": "3407920",
+   "state": "NJ",
+   "sis": "Genesis"
   },
   {
    "slug": "david-e-owens-ms",
@@ -1664,6 +2412,83 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "delran-hs",
+   "name": "Delran High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Delran Township School District",
+   "districtId": "3403780",
+   "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "delran-ms",
+   "name": "Delran Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Delran Township School District",
+   "districtId": "3403780",
+   "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "delsea-reg-hs",
+   "name": "Delsea Regional High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Delsea Regional High School District",
+   "districtId": "3415450",
+   "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "demarest-ms",
+   "name": "Demarest Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Demarest School District",
+   "districtId": "3403810",
+   "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "dennis-township-nj",
+   "name": "Dennis Township Elementary/Middle Schools",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Dennis Township School District",
+   "districtId": "3403840",
+   "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "deptford-sewell-nj",
+   "name": "Deptford Township Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Deptford Township Public School District",
+   "districtId": "3403900",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
+   "slug": "deptford-townshi-nj",
+   "name": "Deptford Township High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Deptford Township Public School District",
+   "districtId": "3403900",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
    "slug": "derby-hs-ct",
    "name": "Derby High School",
    "conferenceCard": true,
@@ -1708,6 +2533,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "dover-ms-nj",
+   "name": "Dover Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Dover Public School District",
+   "districtId": "3403930",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
    "slug": "dr-charles-brimm-nj",
    "name": "Dr. Charles E. Brimm Medical Arts High School",
    "conferenceCard": true,
@@ -1730,6 +2566,28 @@
    "sis": "Genesis"
   },
   {
+   "slug": "dr-martin-luther-nj",
+   "name": "Dr. Martin Luther King Jr. Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Asbury Park School District",
+   "districtId": "3400930",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
+   "slug": "dr-martin-trento-nj",
+   "name": "Dr. Martin Luther King Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Trenton Public School District",
+   "districtId": "3416290",
+   "state": "NJ",
+   "sis": null
+  },
+  {
    "slug": "dr-ronald-mcnair-hs",
    "name": "Dr Ronald McNair High School",
    "conferenceCard": true,
@@ -1737,6 +2595,17 @@
    "printedAt": null,
    "district": "Jersey City Public Schools",
    "districtId": "3407830",
+   "state": "NJ",
+   "sis": "Infinite Campus"
+  },
+  {
+   "slug": "dual-language",
+   "name": "Dual Language School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Perth Amboy Public School District",
+   "districtId": "3412930",
    "state": "NJ",
    "sis": "Infinite Campus"
   },
@@ -1781,6 +2650,17 @@
    "printedAt": null,
    "district": "Wyckoff Township Public School District",
    "districtId": "3418360",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
+   "slug": "dwight-eisenhower",
+   "name": "Dwight D. Eisenhower School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Freehold Township School District",
+   "districtId": "3405640",
    "state": "NJ",
    "sis": "Genesis"
   },
@@ -1851,6 +2731,17 @@
    "sis": null
   },
   {
+   "slug": "eagle-acad-young-nj",
+   "name": "Eagle Academy for Young Men of Newark",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Newark Public School District",
+   "districtId": "3411340",
+   "state": "NJ",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "east-brook-ms",
    "name": "East Brook Middle School",
    "conferenceCard": true,
@@ -1903,6 +2794,17 @@
    "district": "East Hampton School District",
    "districtId": "0901230",
    "state": "CT",
+   "sis": null
+  },
+  {
+   "slug": "east-hanover-ms",
+   "name": "East Hanover Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "East Hanover Township School District",
+   "districtId": "3404170",
+   "state": "NJ",
    "sis": null
   },
   {
@@ -2038,6 +2940,28 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "edward-johnstone-ms",
+   "name": "Edward Johnstone Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Vineland Public School District",
+   "districtId": "3416800",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
+   "slug": "egg-harbor-city-nj",
+   "name": "Egg Harbor City Community School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Egg Harbor City School District",
+   "districtId": "3404530",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
    "slug": "egg-harbor-towns-nj",
    "name": "Egg Harbor Township High School",
    "conferenceCard": true,
@@ -2058,6 +2982,17 @@
    "districtId": "3402280",
    "state": "NJ",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "eisenhower-ms-nj",
+   "name": "Eisenhower Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Roxbury Township School District",
+   "districtId": "3414340",
+   "state": "NJ",
+   "sis": "Genesis"
   },
   {
    "slug": "eli-terry-jr-ms",
@@ -2090,6 +3025,17 @@
    "district": "Manchester School District",
    "districtId": "0902310",
    "state": "CT",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "elizabeth-high-f-nj",
+   "name": "Elizabeth High School - Frank J Cicarell Academy",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Elizabeth Public Schools",
+   "districtId": "3404590",
+   "state": "NJ",
    "sis": "PowerSchool"
   },
   {
@@ -2135,6 +3081,17 @@
    "districtId": "0901440",
    "state": "CT",
    "sis": "Infinite Campus"
+  },
+  {
+   "slug": "emerson-ms-nj",
+   "name": "Emerson Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Union City School District",
+   "districtId": "3416380",
+   "state": "NJ",
+   "sis": "PowerSchool"
   },
   {
    "slug": "emily-reynolds-ms",
@@ -2214,6 +3171,17 @@
    "sis": null
   },
   {
+   "slug": "essex-academy",
+   "name": "Essex Campus Academy",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Essex Regional Educational Services Commission",
+   "districtId": "3480300",
+   "state": "NJ",
+   "sis": null
+  },
+  {
    "slug": "essex-co-caldwel-nj",
    "name": "Essex County West Caldwell Tech",
    "conferenceCard": true,
@@ -2247,6 +3215,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "essex-hs-nj",
+   "name": "Essex High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Essex Regional Educational Services Commission",
+   "districtId": "3480300",
+   "state": "NJ",
+   "sis": null
+  },
+  {
    "slug": "ethel-hoppock-ms",
    "name": "Ethel Hoppock Middle School",
    "conferenceCard": true,
@@ -2254,6 +3233,17 @@
    "printedAt": null,
    "district": "Bethlehem Township School District",
    "districtId": "3401710",
+   "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "eugene-tighe-ms",
+   "name": "Eugene A. Tighe Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Margate City School District",
+   "districtId": "3409690",
    "state": "NJ",
    "sis": null
   },
@@ -2368,6 +3358,28 @@
    "sis": "Infinite Campus"
   },
   {
+   "slug": "fieldstone-ms-nj",
+   "name": "Fieldstone Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Montvale Board of Education School District",
+   "districtId": "3410620",
+   "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "florence-gaudine-nj",
+   "name": "Florence M. Gaudineer Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Springfield Public School District",
+   "districtId": "3415630",
+   "state": "NJ",
+   "sis": null
+  },
+  {
    "slug": "florence-townshi-nj",
    "name": "Florence Township Memorial High School",
    "conferenceCard": true,
@@ -2390,6 +3402,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "forrestdale",
+   "name": "Forrestdale School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rumson Borough School District",
+   "districtId": "3414370",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
    "slug": "fort-lee-hs",
    "name": "Fort Lee High School",
    "conferenceCard": true,
@@ -2397,6 +3420,17 @@
    "printedAt": null,
    "district": "Fort Lee School District",
    "districtId": "3405310",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
+   "slug": "frances-demasi-ms",
+   "name": "Frances DeMasi Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Evesham Township School District",
+   "districtId": "3404890",
    "state": "NJ",
    "sis": "Genesis"
   },
@@ -2423,6 +3457,17 @@
    "sis": "Infinite Campus"
   },
   {
+   "slug": "frank-antonides",
+   "name": "Frank Antonides School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "West Long Branch School District",
+   "districtId": "3417490",
+   "state": "NJ",
+   "sis": "RealTime"
+  },
+  {
    "slug": "frank-ward-strong",
    "name": "Frank Ward Strong School",
    "conferenceCard": true,
@@ -2447,6 +3492,28 @@
   {
    "slug": "franklin-hs-nj",
    "name": "Franklin High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Franklin Township Public School District",
+   "districtId": "3405490",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
+   "slug": "franklin-middle-nj",
+   "name": "Franklin Middle School at Hamilton Street Campus",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Franklin Township Public School District",
+   "districtId": "3405490",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
+   "slug": "franklin-somers-nj",
+   "name": "Franklin Middle School at Sampson G. Smith Campus",
    "conferenceCard": true,
    "hasTapUrl": true,
    "printedAt": null,
@@ -2522,6 +3589,28 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "garfield-ms-nj",
+   "name": "Garfield Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Garfield Public School District",
+   "districtId": "3405760",
+   "state": "NJ",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "gateway-reg-hs",
+   "name": "Gateway Regional High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Gateway Regional High School District",
+   "districtId": "3405820",
+   "state": "NJ",
+   "sis": null
+  },
+  {
    "slug": "george-g-white",
    "name": "George G White",
    "conferenceCard": true,
@@ -2542,6 +3631,17 @@
    "districtId": "3413830",
    "state": "NJ",
    "sis": "Skyward"
+  },
+  {
+   "slug": "george-was-wayne-nj",
+   "name": "George Washington Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Wayne Township Public School District",
+   "districtId": "3417280",
+   "state": "NJ",
+   "sis": "OnCourse"
   },
   {
    "slug": "gideon-welles",
@@ -2608,6 +3708,17 @@
    "districtId": "3416710",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "glen-ridge-hs",
+   "name": "Glen Ridge High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Glen Ridge Public School District",
+   "districtId": "3405940",
+   "state": "NJ",
+   "sis": "Skyward"
   },
   {
    "slug": "glen-rock-hs",
@@ -2718,6 +3829,17 @@
    "districtId": "3416290",
    "state": "NJ",
    "sis": null
+  },
+  {
+   "slug": "grace-breckwedel-ms",
+   "name": "Grace M. Breckwedel Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Jamesburg Public School District",
+   "districtId": "3407770",
+   "state": "NJ",
+   "sis": "Genesis"
   },
   {
    "slug": "granby-mem-hs",
@@ -2885,8 +4007,41 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "hackensack-hs",
+   "name": "Hackensack High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Hackensack School District",
+   "districtId": "3406270",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
+   "slug": "hackensack-ms",
+   "name": "Hackensack Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Hackensack School District",
+   "districtId": "3406270",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
    "slug": "hackettstown-hs",
    "name": "Hackettstown High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Hackettstown Public School District",
+   "districtId": "3406300",
+   "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "hackettstown-ms",
+   "name": "Hackettstown Middle School",
    "conferenceCard": true,
    "hasTapUrl": true,
    "printedAt": null,
@@ -2927,6 +4082,39 @@
    "districtId": "3406330",
    "state": "NJ",
    "sis": null
+  },
+  {
+   "slug": "haddon-township-hs",
+   "name": "Haddon Township High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Haddon Township School District",
+   "districtId": "3406360",
+   "state": "NJ",
+   "sis": "RealTime"
+  },
+  {
+   "slug": "haddonfield-mem-hs",
+   "name": "Haddonfield Memorial High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Haddonfield School District",
+   "districtId": "3406390",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
+   "slug": "haddonfield-ms",
+   "name": "Haddonfield Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Haddonfield School District",
+   "districtId": "3406390",
+   "state": "NJ",
+   "sis": "Genesis"
   },
   {
    "slug": "haines-sixth-gra-nj",
@@ -3006,6 +4194,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "hamilton-watson",
+   "name": "Hamilton West-Watson",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Hamilton Township Public School District",
+   "districtId": "3406540",
+   "state": "NJ",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "hammarskjold-upp-nj",
    "name": "Hammarskjold Upper Elementary School",
    "conferenceCard": true,
@@ -3017,6 +4216,17 @@
    "sis": null
   },
   {
+   "slug": "hammonton-hs",
+   "name": "Hammonton High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Hammonton School District",
+   "districtId": "3406570",
+   "state": "NJ",
+   "sis": "RealTime"
+  },
+  {
    "slug": "hammonton-ms",
    "name": "Hammonton Middle School",
    "conferenceCard": true,
@@ -3026,6 +4236,17 @@
    "districtId": "3406570",
    "state": "NJ",
    "sis": "RealTime"
+  },
+  {
+   "slug": "hanover-park-hs",
+   "name": "Hanover Park High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Hanover Park Regional High School District",
+   "districtId": "3406660",
+   "state": "NJ",
+   "sis": null
   },
   {
    "slug": "har-bur-ms",
@@ -3048,6 +4269,17 @@
    "districtId": "0902520",
    "state": "CT",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "hardyston-townsh-nj",
+   "name": "Hardyston Township Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Hardyston Township School District",
+   "districtId": "3406780",
+   "state": "NJ",
+   "sis": "RealTime"
   },
   {
    "slug": "harrison-hs-nj",
@@ -3105,6 +4337,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "hartford-upper-es",
+   "name": "Hartford Upper Elementary School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Mount Laurel Township School District",
+   "districtId": "3410950",
+   "state": "NJ",
+   "sis": null
+  },
+  {
    "slug": "hasbrouck-hasbro-nj",
    "name": "Hasbrouck Heights Middle School",
    "conferenceCard": true,
@@ -3136,6 +4379,17 @@
    "districtId": "3406990",
    "state": "NJ",
    "sis": null
+  },
+  {
+   "slug": "hazlet-ms",
+   "name": "Hazlet Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Hazlet Township Public School District",
+   "districtId": "3413680",
+   "state": "NJ",
+   "sis": "RealTime"
   },
   {
    "slug": "hedgepeth-willia-nj",
@@ -3215,6 +4469,28 @@
    "sis": "Genesis"
   },
   {
+   "slug": "herbert-hoover-m-nj",
+   "name": "Herbert Hoover Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Edison Township School District",
+   "districtId": "3404500",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
+   "slug": "heritage-ms-nj",
+   "name": "Heritage Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Livingston Board of Education School District",
+   "districtId": "3408820",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
    "slug": "high-bridge-ms",
    "name": "High Bridge Middle School",
    "conferenceCard": true,
@@ -3235,6 +4511,17 @@
    "districtId": "0902790",
    "state": "CT",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "high-mountain",
+   "name": "High Mountain School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "North Haledon School District",
+   "districtId": "3411550",
+   "state": "NJ",
+   "sis": null
   },
   {
    "slug": "high-tech-hs",
@@ -3281,6 +4568,28 @@
    "sis": "Genesis"
   },
   {
+   "slug": "highland-reg-hs",
+   "name": "Highland Regional High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Black Horse Pike Regional School District",
+   "districtId": "3401770",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
+   "slug": "hightstown-hs",
+   "name": "Hightstown High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "East Windsor Regional School District",
+   "districtId": "3404320",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
    "slug": "hill-reg-career-hs",
    "name": "Hill Regional Career High School",
    "conferenceCard": true,
@@ -3290,6 +4599,28 @@
    "districtId": "0902790",
    "state": "CT",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "hillcrest-acad-n",
+   "name": "Hillcrest Academy-North",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Union County Educational Services Commission",
+   "districtId": "3416400",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
+   "slug": "hillcrest-acad-s",
+   "name": "Hillcrest Academy-South",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Union County Educational Services Commission",
+   "districtId": "3416400",
+   "state": "NJ",
+   "sis": "Genesis"
   },
   {
    "slug": "hillcrest-ms-ct",
@@ -3325,6 +4656,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "hillside-hs",
+   "name": "Hillside High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Hillside Public School District",
+   "districtId": "3407290",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
    "slug": "hillside-is-nj",
    "name": "Hillside Intermediate School",
    "conferenceCard": true,
@@ -3334,6 +4676,17 @@
    "districtId": "3402280",
    "state": "NJ",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "hoboken-hs",
+   "name": "Hoboken High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Hoboken Public School District",
+   "districtId": "3407350",
+   "state": "NJ",
+   "sis": null
   },
   {
    "slug": "holdrum-ms",
@@ -3356,6 +4709,28 @@
    "districtId": "3407410",
    "state": "NJ",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "hopatcong-hs",
+   "name": "Hopatcong High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Hopatcong Borough School District",
+   "districtId": "3407440",
+   "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "hopatcong-ms",
+   "name": "Hopatcong Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Hopatcong Borough School District",
+   "districtId": "3407440",
+   "state": "NJ",
+   "sis": null
   },
   {
    "slug": "hopewell-valley-nj",
@@ -3402,6 +4777,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "howell-to-howell-nj",
+   "name": "Howell Township Middle School South",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Howell Township Public School District",
+   "districtId": "3407560",
+   "state": "NJ",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "howell-township-nj",
    "name": "Howell Township Middle School North",
    "conferenceCard": true,
@@ -3411,6 +4797,50 @@
    "districtId": "3407560",
    "state": "NJ",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "hubbard-ms-nj",
+   "name": "Hubbard Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Plainfield Public School District",
+   "districtId": "3413140",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
+   "slug": "hunterdon-co-aca-nj",
+   "name": "Hunterdon County Academies",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Hunterdon County Vocational School District",
+   "districtId": "3400050",
+   "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "hunterdon-co-voc-nj",
+   "name": "Hunterdon County Vocational School District Central Campus",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Hunterdon County Vocational School District",
+   "districtId": "3400050",
+   "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "hunterdon-polyte-nj",
+   "name": "Hunterdon Polytech Bartles Corner Campus",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Hunterdon County Vocational School District",
+   "districtId": "3400050",
+   "state": "NJ",
+   "sis": null
   },
   {
    "slug": "illing-ms",
@@ -3501,6 +4931,17 @@
    "sis": "Infinite Campus"
   },
   {
+   "slug": "international-hs",
+   "name": "International High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Paterson Public School District",
+   "districtId": "3412690",
+   "state": "NJ",
+   "sis": "Infinite Campus"
+  },
+  {
    "slug": "irving-robbins-ms",
    "name": "Irving A. Robbins Middle School",
    "conferenceCard": true,
@@ -3509,6 +4950,17 @@
    "district": "Farmington School District",
    "districtId": "0901560",
    "state": "CT",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "irvington-hs-nj",
+   "name": "Irvington High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Irvington Public School District",
+   "districtId": "3407680",
+   "state": "NJ",
    "sis": "PowerSchool"
   },
   {
@@ -3521,6 +4973,28 @@
    "districtId": "3418120",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "j-christian-boll-nj",
+   "name": "J. Christian Bollwage Finance Academy",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Elizabeth Public Schools",
+   "districtId": "3404590",
+   "state": "NJ",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "j-mason-tomlin-es",
+   "name": "J. Mason Tomlin Elementary School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Mantua Township School District",
+   "districtId": "3409600",
+   "state": "NJ",
+   "sis": "PowerSchool"
   },
   {
    "slug": "j-p-case-ms",
@@ -3574,6 +5048,17 @@
    "printedAt": null,
    "district": "Caldwell-West School District",
    "districtId": "3402580",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
+   "slug": "james-cotten-is",
+   "name": "James A Cotten Intermediate School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Willingboro Public School District",
+   "districtId": "3418000",
    "state": "NJ",
    "sis": "Genesis"
   },
@@ -3655,6 +5140,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "john-adams-ms-nj",
+   "name": "John Adams Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Edison Township School District",
+   "districtId": "3404500",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
    "slug": "john-costley-ms",
    "name": "John L. Costley Middle School",
    "conferenceCard": true,
@@ -3662,6 +5158,39 @@
    "printedAt": null,
    "district": "East Orange School District",
    "districtId": "3404230",
+   "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "john-f-kennedy",
+   "name": "John F. Kennedy School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Newark Public School District",
+   "districtId": "3411340",
+   "state": "NJ",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "john-h-walker-ms",
+   "name": "John H. Walker Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Nutley Public School District",
+   "districtId": "3411880",
+   "state": "NJ",
+   "sis": "RealTime"
+  },
+  {
+   "slug": "john-hill-school",
+   "name": "John Hill School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Boonton Town Public School District",
+   "districtId": "3401950",
    "state": "NJ",
    "sis": null
   },
@@ -3732,6 +5261,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "jonas-salk-ms",
+   "name": "Jonas Salk Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Old Bridge Township School District",
+   "districtId": "3409270",
+   "state": "NJ",
+   "sis": "RealTime"
+  },
+  {
    "slug": "jonathan-dayton-hs",
    "name": "Jonathan Dayton High School",
    "conferenceCard": true,
@@ -3774,6 +5314,28 @@
    "districtId": "3416380",
    "state": "NJ",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "joseph-a-taub",
+   "name": "Joseph A. Taub School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Paterson Public School District",
+   "districtId": "3412690",
+   "state": "NJ",
+   "sis": "Infinite Campus"
+  },
+  {
+   "slug": "joseph-bolger-ms",
+   "name": "Joseph R. Bolger Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Keansburg School District",
+   "districtId": "3407860",
+   "state": "NJ",
+   "sis": "Genesis"
   },
   {
    "slug": "joseph-depaolo-ms",
@@ -3827,6 +5389,17 @@
    "printedAt": null,
    "district": "Keansburg School District",
    "districtId": "3407860",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
+   "slug": "kearny-hs",
+   "name": "Kearny High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Kearny",
+   "districtId": "3407890",
    "state": "NJ",
    "sis": "Genesis"
   },
@@ -3897,6 +5470,17 @@
    "sis": null
   },
   {
+   "slug": "kingsway-reg-ms",
+   "name": "Kingsway Regional Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Kingsway Regional School District",
+   "districtId": "3407980",
+   "state": "NJ",
+   "sis": null
+  },
+  {
    "slug": "kinnelon-hs",
    "name": "Kinnelon High School",
    "conferenceCard": true,
@@ -3917,6 +5501,17 @@
    "districtId": "0901920",
    "state": "CT",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "kittatinny-reg-hs",
+   "name": "Kittatinny Regional High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Kittatinny Regional School District",
+   "districtId": "3408060",
+   "state": "NJ",
+   "sis": null
   },
   {
    "slug": "knollwood-school",
@@ -3950,6 +5545,39 @@
    "districtId": "3408100",
    "state": "NJ",
    "sis": null
+  },
+  {
+   "slug": "lake-riviera-ms",
+   "name": "Lake Riviera Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Brick Township Public School District",
+   "districtId": "3402220",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
+   "slug": "lakeland-reg-hs",
+   "name": "Lakeland Regional High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Lakeland Regional High School District",
+   "districtId": "3408190",
+   "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "lakeside-ms-nj",
+   "name": "Lakeside Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Millville School District",
+   "districtId": "3410320",
+   "state": "NJ",
+   "sis": "Infinite Campus"
   },
   {
    "slug": "lakeside-school-nj",
@@ -3996,8 +5624,30 @@
    "sis": "RealTime"
   },
   {
+   "slug": "lamberts-mill-acad",
+   "name": "Lamberts Mill Academy",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Union County Educational Services Commission",
+   "districtId": "3416400",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
    "slug": "lawrence-hs-nj",
    "name": "Lawrence High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Lawrence Township Public School District",
+   "districtId": "3408400",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
+   "slug": "lawrence-is",
+   "name": "Lawrence Intermediate School",
    "conferenceCard": true,
    "hasTapUrl": true,
    "printedAt": null,
@@ -4027,6 +5677,17 @@
    "districtId": "3415900",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "lead-charter",
+   "name": "LEAD Charter School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "LEAD Charter School",
+   "districtId": "3400788",
+   "state": "NJ",
+   "sis": null
   },
   {
    "slug": "lebanon-ms-ct",
@@ -4073,6 +5734,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "lenape-valley-re-nj",
+   "name": "Lenape Valley Regional High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Lenape Valley Regional High School District",
+   "districtId": "3408500",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
    "slug": "leonard-j-tyl-ms",
    "name": "Leonard J. Tyl Middle School",
    "conferenceCard": true,
@@ -4091,6 +5763,28 @@
    "printedAt": null,
    "district": "Roselle Public School District",
    "districtId": "3414280",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
+   "slug": "leonia-hs",
+   "name": "Leonia High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Leonia Public School District",
+   "districtId": "3408520",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
+   "slug": "leonia-ms",
+   "name": "Leonia Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Leonia Public School District",
+   "districtId": "3408520",
    "state": "NJ",
    "sis": "Genesis"
   },
@@ -4139,6 +5833,39 @@
    "sis": "Infinite Campus"
   },
   {
+   "slug": "lincoln-m-dunell-nj",
+   "name": "Lincoln Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Dunellen Public School District",
+   "districtId": "3404020",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
+   "slug": "lincoln-m-hawtho-nj",
+   "name": "Lincoln Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Hawthorne Public School District",
+   "districtId": "3406990",
+   "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "lincoln-m-kearny-nj",
+   "name": "Lincoln Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Kearny",
+   "districtId": "3407890",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
    "slug": "lincoln-ms-ct",
    "name": "Lincoln Middle School",
    "conferenceCard": true,
@@ -4172,6 +5899,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "lindenwold-ms",
+   "name": "Lindenwold Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Lindenwold Public School District",
+   "districtId": "3408640",
+   "state": "NJ",
+   "sis": null
+  },
+  {
    "slug": "linwood-school",
    "name": "Linwood School",
    "conferenceCard": true,
@@ -4183,6 +5921,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "little-falls-tow-nj",
+   "name": "Little Falls Township Public School # 1",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Little Falls Township Public School District",
+   "districtId": "3408730",
+   "state": "NJ",
+   "sis": null
+  },
+  {
    "slug": "livingston-hs",
    "name": "Livingston High School",
    "conferenceCard": true,
@@ -4192,6 +5941,28 @@
    "districtId": "3408820",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "lodi-high-school",
+   "name": "Lodi High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Lodi School District",
+   "districtId": "3408850",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
+   "slug": "logan-ms-nj",
+   "name": "Logan Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Logan Township School District",
+   "districtId": "3408880",
+   "state": "NJ",
+   "sis": null
   },
   {
    "slug": "long-branch-hs",
@@ -4216,6 +5987,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "long-pond-school",
+   "name": "Long Pond School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Andover Regional School District",
+   "districtId": "3400900",
+   "state": "NJ",
+   "sis": null
+  },
+  {
    "slug": "long-valley-ms",
    "name": "Long Valley Middle School",
    "conferenceCard": true,
@@ -4234,6 +6016,17 @@
    "printedAt": null,
    "district": "Lopatcong Township School District",
    "districtId": "3409000",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
+   "slug": "lumberton-ms",
+   "name": "Lumberton Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Lumberton Township Board of Education",
+   "districtId": "3409180",
    "state": "NJ",
    "sis": "Genesis"
   },
@@ -4271,6 +6064,28 @@
    "sis": null
   },
   {
+   "slug": "lyndhurst-hs",
+   "name": "Lyndhurst High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Lyndhurst Public School District",
+   "districtId": "3409210",
+   "state": "NJ",
+   "sis": "RealTime"
+  },
+  {
+   "slug": "lyndhurst-ms",
+   "name": "Lyndhurst Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Lyndhurst Public School District",
+   "districtId": "3409210",
+   "state": "NJ",
+   "sis": "RealTime"
+  },
+  {
    "slug": "m-l-king-jr-ms",
    "name": "M. L. King Jr. Middle School",
    "conferenceCard": true,
@@ -4291,6 +6106,17 @@
    "districtId": "0904140",
    "state": "CT",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "macopin-ms",
+   "name": "Macopin Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "West Milford Township Public School District",
+   "districtId": "3417520",
+   "state": "NJ",
+   "sis": null
   },
   {
    "slug": "madison-hs-nj",
@@ -4344,6 +6170,17 @@
    "printedAt": null,
    "district": "Scotch Plains-Fanwood School District",
    "districtId": "3414670",
+   "state": "NJ",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "malcolm-shabazz-hs",
+   "name": "Malcolm X Shabazz High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Newark Public School District",
+   "districtId": "3411340",
    "state": "NJ",
    "sis": "PowerSchool"
   },
@@ -4414,6 +6251,17 @@
    "sis": null
   },
   {
+   "slug": "manville-hs",
+   "name": "Manville High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Manville School District",
+   "districtId": "3409630",
+   "state": "NJ",
+   "sis": null
+  },
+  {
    "slug": "maple-place-ms",
    "name": "Maple Place Middle School",
    "conferenceCard": true,
@@ -4425,6 +6273,28 @@
    "sis": "Genesis"
   },
   {
+   "slug": "maple-shade-hs",
+   "name": "Maple Shade High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Maple Shade School District",
+   "districtId": "3409660",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
+   "slug": "maplewood-ms-nj",
+   "name": "Maplewood Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "South Orange-Maplewood School District",
+   "districtId": "3415330",
+   "state": "NJ",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "marcus-newcomb-ms",
    "name": "Marcus W. Newcomb Middle School",
    "conferenceCard": true,
@@ -4434,6 +6304,17 @@
    "districtId": "3412810",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "marie-katzenbach-nj",
+   "name": "Marie H Katzenbach Middle/High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Marie H. Katzenbach School for the Deaf",
+   "districtId": "3400778",
+   "state": "NJ",
+   "sis": null
   },
   {
    "slug": "marine-acad-tech-nj",
@@ -4502,6 +6383,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "marlton-middle",
+   "name": "Marlton Middle",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Evesham Township School District",
+   "districtId": "3404890",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
    "slug": "martin-j-ryerson",
    "name": "Martin J. Ryerson School",
    "conferenceCard": true,
@@ -4557,6 +6449,17 @@
    "sis": null
   },
   {
+   "slug": "maxson-ms",
+   "name": "Maxson Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Plainfield Public School District",
+   "districtId": "3413140",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
    "slug": "mcdonough-ms-ct",
    "name": "McDonough Middle School",
    "conferenceCard": true,
@@ -4601,6 +6504,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "melvin-kreps-ms",
+   "name": "Melvin H. Kreps Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "East Windsor Regional School District",
+   "districtId": "3404320",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
    "slug": "mem-ms-cedar-nj",
    "name": "Memorial Middle School",
    "conferenceCard": true,
@@ -4608,6 +6522,17 @@
    "printedAt": null,
    "district": "Cedar Grove Township School District",
    "districtId": "3402850",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
+   "slug": "mem-ms-eatont-nj",
+   "name": "Memorial Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Eatontown Public School District",
+   "districtId": "3404410",
    "state": "NJ",
    "sis": "Genesis"
   },
@@ -4645,6 +6570,50 @@
    "sis": "Genesis"
   },
   {
+   "slug": "mem-ms-point-nj",
+   "name": "Memorial Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Point Pleasant Borough School District",
+   "districtId": "3413290",
+   "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "mem-ms-woodla-nj",
+   "name": "Memorial Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Woodland Park School District",
+   "districtId": "3417640",
+   "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "memorial-hs-nj",
+   "name": "Memorial High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "West New York School District",
+   "districtId": "3417580",
+   "state": "NJ",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "memorial-junior",
+   "name": "Memorial Junior School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Hanover Township School District",
+   "districtId": "3406690",
+   "state": "NJ",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "memorial-ms-ct",
    "name": "Memorial Middle School",
    "conferenceCard": true,
@@ -4667,6 +6636,28 @@
    "sis": null
   },
   {
+   "slug": "mendham-township-ms",
+   "name": "Mendham Township Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Mendham Township School District",
+   "districtId": "3409930",
+   "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "mercer-co-tech-c-nj",
+   "name": "Mercer County Technical School Culinary Arts Academy",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Area Vocational Technical School District of Mercer County",
+   "districtId": "3409950",
+   "state": "NJ",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "mercer-co-tech-s-nj",
    "name": "Mercer County Technical School STEM Academy",
    "conferenceCard": true,
@@ -4687,6 +6678,17 @@
    "districtId": "0902790",
    "state": "CT",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "metuchen-hs",
+   "name": "Metuchen High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Metuchen Public School District",
+   "districtId": "3409990",
+   "state": "NJ",
+   "sis": "Genesis"
   },
   {
    "slug": "middle-school-4",
@@ -4731,6 +6733,17 @@
    "districtId": "0901050",
    "state": "CT",
    "sis": "Aspen/X2"
+  },
+  {
+   "slug": "middletown-high-n",
+   "name": "Middletown High School North",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Middletown Township Public School District",
+   "districtId": "3410110",
+   "state": "NJ",
+   "sis": "Genesis"
   },
   {
    "slug": "middletown-high-s",
@@ -4788,6 +6801,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "millstone-townsh-nj",
+   "name": "Millstone Township Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Millstone Township School District",
+   "districtId": "3410230",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
    "slug": "millville-hs",
    "name": "Millville High School",
    "conferenceCard": true,
@@ -4810,6 +6834,72 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "monmouth-co-acad-nj",
+   "name": "Monmouth County Academy of Allied Health and Science",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Monmouth County Vocational School District",
+   "districtId": "3417500",
+   "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "monmouth-co-care-nj",
+   "name": "Monmouth County Career Center",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Monmouth County Vocational School District",
+   "districtId": "3417500",
+   "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "monmouth-co-voc-nj",
+   "name": "Monmouth County Vocational Technical High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Monmouth County Vocational School District",
+   "districtId": "3417500",
+   "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "monmouth-reg-hs",
+   "name": "Monmouth Regional High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Monmouth Regional High School",
+   "districtId": "3410440",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
+   "slug": "monroe-township-hs",
+   "name": "Monroe Township High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Monroe Township School District",
+   "districtId": "3410500",
+   "state": "NJ",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "monroe-township-ms",
+   "name": "Monroe Township Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Monroe Township School District",
+   "districtId": "3410500",
+   "state": "NJ",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "montclair-hs",
    "name": "Montclair High School",
    "conferenceCard": true,
@@ -4821,8 +6911,30 @@
    "sis": "Genesis"
   },
   {
+   "slug": "montgomery-hs-nj",
+   "name": "Montgomery High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Montgomery Township School District",
+   "districtId": "3410590",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
    "slug": "montgomery-lower-ms",
    "name": "Montgomery Lower Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Montgomery Township School District",
+   "districtId": "3410590",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
+   "slug": "montgomery-upper-ms",
+   "name": "Montgomery Upper Middle School",
    "conferenceCard": true,
    "hasTapUrl": true,
    "printedAt": null,
@@ -4841,6 +6953,17 @@
    "districtId": "0902580",
    "state": "CT",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "montville-townsh-nj",
+   "name": "Montville Township High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Montville Township School District",
+   "districtId": "3410650",
+   "state": "NJ",
+   "sis": null
   },
   {
    "slug": "moorestown-hs",
@@ -4876,6 +6999,39 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "morgan-village-ms",
+   "name": "Morgan Village Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Camden City School District",
+   "districtId": "3402640",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
+   "slug": "morris-co-techno-nj",
+   "name": "Morris County School of Technology",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Morris County Vocational School District",
+   "districtId": "3410720",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
+   "slug": "morris-hills-hs",
+   "name": "Morris Hills High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Morris Hills Regional School District",
+   "districtId": "3410740",
+   "state": "NJ",
+   "sis": null
+  },
+  {
    "slug": "morris-knolls-hs",
    "name": "Morris Knolls High School",
    "conferenceCard": true,
@@ -4887,6 +7043,17 @@
    "sis": null
   },
   {
+   "slug": "morris-plains-bo-nj",
+   "name": "Morris Plains Borough School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Morris Plains School District",
+   "districtId": "3410770",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
    "slug": "morristown-hs",
    "name": "Morristown High School",
    "conferenceCard": true,
@@ -4894,6 +7061,17 @@
    "printedAt": null,
    "district": "Morris School District",
    "districtId": "3410810",
+   "state": "NJ",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "mount-arlington",
+   "name": "Mount Arlington Public School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Mount Arlington Public School District",
+   "districtId": "3410860",
    "state": "NJ",
    "sis": "PowerSchool"
   },
@@ -4953,6 +7131,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "mullica-township-ms",
+   "name": "Mullica Township Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Mullica Township School District",
+   "districtId": "3411070",
+   "state": "NJ",
+   "sis": "OnCourse"
+  },
+  {
    "slug": "myles-mcmanus-ms",
    "name": "Myles J. McManus MIddle School",
    "conferenceCard": true,
@@ -4962,6 +7151,17 @@
    "districtId": "3408610",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "n-arlington-hs",
+   "name": "North Arlington High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "North Arlington School District",
+   "districtId": "3411430",
+   "state": "NJ",
+   "sis": "RealTime"
   },
   {
    "slug": "n-branford-hs",
@@ -5008,6 +7208,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "n-hanover-townsh-nj",
+   "name": "North Hanover Township Upper Elementary School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "North Hanover Township School District",
+   "districtId": "3411580",
+   "state": "NJ",
+   "sis": null
+  },
+  {
    "slug": "n-hunterdon-hs",
    "name": "North Hunterdon High School",
    "conferenceCard": true,
@@ -5015,6 +7226,28 @@
    "printedAt": null,
    "district": "North Hunterdon-Voorhees Regional High School District",
    "districtId": "3411610",
+   "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "n-plainfield-hs",
+   "name": "North Plainfield High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "North Plainfield School District",
+   "districtId": "3411640",
+   "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "n-plainfield-ms",
+   "name": "North Plainfield Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "North Plainfield School District",
+   "districtId": "3411640",
    "state": "NJ",
    "sis": null
   },
@@ -5063,8 +7296,30 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "nehaunsey-ms",
+   "name": "Nehaunsey Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Greenwich Township School District",
+   "districtId": "3406180",
+   "state": "NJ",
+   "sis": "OnCourse"
+  },
+  {
    "slug": "neptune-hs",
    "name": "Neptune High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Neptune Township School District",
+   "districtId": "3411160",
+   "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "neptune-ms-nj",
+   "name": "Neptune Middle School",
    "conferenceCard": true,
    "hasTapUrl": true,
    "printedAt": null,
@@ -5085,6 +7340,39 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "new-brunswick-ad-nj",
+   "name": "New Brunswick Adult High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "New Brunswick School District",
+   "districtId": "3411220",
+   "state": "NJ",
+   "sis": "OnCourse"
+  },
+  {
+   "slug": "new-brunswick-hs",
+   "name": "New Brunswick High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "New Brunswick School District",
+   "districtId": "3411220",
+   "state": "NJ",
+   "sis": "OnCourse"
+  },
+  {
+   "slug": "new-brunswick-ms",
+   "name": "New Brunswick Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "New Brunswick School District",
+   "districtId": "3411220",
+   "state": "NJ",
+   "sis": "OnCourse"
+  },
+  {
    "slug": "new-canaan-hs",
    "name": "New Canaan High School",
    "conferenceCard": true,
@@ -5094,6 +7382,17 @@
    "districtId": "0902700",
    "state": "CT",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "new-egypt-hs",
+   "name": "New Egypt High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Plumsted Township School District",
+   "districtId": "3413230",
+   "state": "NJ",
+   "sis": null
   },
   {
    "slug": "new-fairfield-hs",
@@ -5193,6 +7492,39 @@
    "districtId": "3412690",
    "state": "NJ",
    "sis": "Infinite Campus"
+  },
+  {
+   "slug": "newark-fashion-d-nj",
+   "name": "Newark School of Fashion & Design",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Newark Public School District",
+   "districtId": "3411340",
+   "state": "NJ",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "newark-global-st-nj",
+   "name": "Newark School of Global Studies",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Newark Public School District",
+   "districtId": "3411340",
+   "state": "NJ",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "newark-voc-hs",
+   "name": "Newark Vocational High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Newark Public School District",
+   "districtId": "3411340",
+   "state": "NJ",
+   "sis": "PowerSchool"
   },
   {
    "slug": "newcomers-hs",
@@ -5338,6 +7670,17 @@
    "sis": null
   },
   {
+   "slug": "northern-valley-nj",
+   "name": "Northern Valley Regional High School at Demarest",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Northern Valley Regional High School District",
+   "districtId": "3411760",
+   "state": "NJ",
+   "sis": null
+  },
+  {
    "slug": "northwestern-reg-hs",
    "name": "Northwestern Regional High School",
    "conferenceCard": true,
@@ -5393,6 +7736,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "nutley-hs",
+   "name": "Nutley High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Nutley Public School District",
+   "districtId": "3411880",
+   "state": "NJ",
+   "sis": "RealTime"
+  },
+  {
    "slug": "oakcrest-hs",
    "name": "Oakcrest High School",
    "conferenceCard": true,
@@ -5426,6 +7780,50 @@
    "sis": null
   },
   {
+   "slug": "ocean-co-jackso-nj",
+   "name": "Ocean County Vocational Technical School Jackson Center",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Ocean County Vocational Technical School District",
+   "districtId": "3411980",
+   "state": "NJ",
+   "sis": "RealTime"
+  },
+  {
+   "slug": "ocean-co-toms-r-nj",
+   "name": "Ocean County Vocational Technical School Toms River Center",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Ocean County Vocational Technical School District",
+   "districtId": "3411980",
+   "state": "NJ",
+   "sis": "RealTime"
+  },
+  {
+   "slug": "ocean-co-voc-tec-nj",
+   "name": "Ocean County Vocational Technical School Brick Center",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Ocean County Vocational Technical School District",
+   "districtId": "3411980",
+   "state": "NJ",
+   "sis": "RealTime"
+  },
+  {
+   "slug": "ocean-co-wareto-nj",
+   "name": "Ocean County Vocational Technical School Waretown Center",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Ocean County Vocational Technical School District",
+   "districtId": "3411980",
+   "state": "NJ",
+   "sis": "RealTime"
+  },
+  {
    "slug": "ocean-township-hs",
    "name": "Ocean Township High School",
    "conferenceCard": true,
@@ -5435,6 +7833,28 @@
    "districtId": "3412060",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "ocvts-grunin-per-nj",
+   "name": "OCVTS Grunin Performing Arts Academy",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Ocean County Vocational Technical School District",
+   "districtId": "3411980",
+   "state": "NJ",
+   "sis": "RealTime"
+  },
+  {
+   "slug": "old-bridge-hs",
+   "name": "Old Bridge High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Old Bridge Township School District",
+   "districtId": "3409270",
+   "state": "NJ",
+   "sis": "RealTime"
   },
   {
    "slug": "old-saybrook-ms",
@@ -5470,6 +7890,39 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "orange-avenue",
+   "name": "Orange Avenue School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Cranford Public School District",
+   "districtId": "3403570",
+   "state": "NJ",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "orange-hs-nj",
+   "name": "Orange High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "ORANGE BOARD OF EDUCATION School District",
+   "districtId": "3412270",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
+   "slug": "orchard-valley-ms",
+   "name": "Orchard Valley Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Washington Township School District",
+   "districtId": "3417070",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
    "slug": "orville-platt-hs",
    "name": "Orville H. Platt High School",
    "conferenceCard": true,
@@ -5481,6 +7934,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "overbrook-shs",
+   "name": "Overbrook Senior High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Pine Hill School District",
+   "districtId": "3412990",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
    "slug": "p-tech-norwalk",
    "name": "P-TECH Norwalk",
    "conferenceCard": true,
@@ -5490,6 +7954,39 @@
    "districtId": "0903090",
    "state": "CT",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "palisades-park-j-nj",
+   "name": "Palisades Park Jr-Sr High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Palisades Park School District",
+   "districtId": "3412360",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
+   "slug": "palmyra-hs",
+   "name": "Palmyra High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Palmyra Public School District",
+   "districtId": "3412390",
+   "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "palmyra-ms-nj",
+   "name": "Palmyra Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Palmyra Public School District",
+   "districtId": "3412390",
+   "state": "NJ",
+   "sis": null
   },
   {
    "slug": "paramus-hs",
@@ -5580,6 +8077,17 @@
    "sis": null
   },
   {
+   "slug": "passaic-prep-acad",
+   "name": "Passaic Preparatory Academy",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Passaic City School District",
+   "districtId": "3412540",
+   "state": "NJ",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "passaic-valley-r-nj",
    "name": "Passaic Valley Regional High School",
    "conferenceCard": true,
@@ -5591,6 +8099,28 @@
    "sis": null
   },
   {
+   "slug": "paterson-steam-hs",
+   "name": "Paterson STEAM High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Paterson Public School District",
+   "districtId": "3412690",
+   "state": "NJ",
+   "sis": "Infinite Campus"
+  },
+  {
+   "slug": "paterson-tech-hs",
+   "name": "Paterson P-TECH High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Paterson Public School District",
+   "districtId": "3412690",
+   "state": "NJ",
+   "sis": "Infinite Campus"
+  },
+  {
    "slug": "pathways-acad-te-ct",
    "name": "Pathways Academy of Technology and Design",
    "conferenceCard": true,
@@ -5600,6 +8130,28 @@
    "districtId": "0901920",
    "state": "CT",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "pathways-ms-nj",
+   "name": "Pathways Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "New Brunswick School District",
+   "districtId": "3411220",
+   "state": "NJ",
+   "sis": "OnCourse"
+  },
+  {
+   "slug": "patrick-healy-ms",
+   "name": "Patrick F. Healy Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "East Orange School District",
+   "districtId": "3404230",
+   "state": "NJ",
+   "sis": null
   },
   {
    "slug": "patrick-villano",
@@ -5633,6 +8185,17 @@
    "districtId": "3412720",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "pearl-miller-ms",
+   "name": "Pearl R. Miller Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Kinnelon School District",
+   "districtId": "3408040",
+   "state": "NJ",
+   "sis": "RealTime"
   },
   {
    "slug": "pemberton-townsh-nj",
@@ -5701,6 +8264,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "pequannock-towns-nj",
+   "name": "Pequannock Township High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Pequannock Township School District",
+   "districtId": "3412900",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
    "slug": "pequannock-valley",
    "name": "Pequannock Valley School",
    "conferenceCard": true,
@@ -5721,6 +8295,28 @@
    "districtId": "0904050",
    "state": "CT",
    "sis": "Infinite Campus"
+  },
+  {
+   "slug": "perth-amboy-hs",
+   "name": "Perth Amboy High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Perth Amboy Public School District",
+   "districtId": "3412930",
+   "state": "NJ",
+   "sis": "Infinite Campus"
+  },
+  {
+   "slug": "perth-amboy-magnet",
+   "name": "Perth Amboy Magnet School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Middlesex County Vocational and Technical School District",
+   "districtId": "3410080",
+   "state": "NJ",
+   "sis": "Genesis"
   },
   {
    "slug": "phillipsburg-hs-nj",
@@ -5767,6 +8363,17 @@
    "sis": null
   },
   {
+   "slug": "pine-hill-ms-nj",
+   "name": "Pine Hill Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Pine Hill School District",
+   "districtId": "3412990",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
    "slug": "pinelands-reg-hs",
    "name": "Pinelands Regional High School",
    "conferenceCard": true,
@@ -5787,6 +8394,28 @@
    "districtId": "3413000",
    "state": "NJ",
    "sis": "OnCourse"
+  },
+  {
+   "slug": "pinnacle-acad-hs",
+   "name": "Pinnacle Academy High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Plainfield Public School District",
+   "districtId": "3413140",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
+   "slug": "piscataway-magnet",
+   "name": "Piscataway Magnet School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Middlesex County Vocational and Technical School District",
+   "districtId": "3410080",
+   "state": "NJ",
+   "sis": "Genesis"
   },
   {
    "slug": "piscataway-towns-nj",
@@ -5811,6 +8440,17 @@
    "sis": null
   },
   {
+   "slug": "plainfield-acad-nj",
+   "name": "Plainfield Academy for the Arts & Advanced Studies",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Plainfield Public School District",
+   "districtId": "3413140",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
    "slug": "plainfield-central",
    "name": "Plainfield Central School",
    "conferenceCard": true,
@@ -5831,6 +8471,17 @@
    "districtId": "0903270",
    "state": "CT",
    "sis": "Infinite Campus"
+  },
+  {
+   "slug": "plainfield-hs-nj",
+   "name": "Plainfield High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Plainfield Public School District",
+   "districtId": "3413140",
+   "state": "NJ",
+   "sis": "Genesis"
   },
   {
    "slug": "plainville-hs",
@@ -5888,6 +8539,17 @@
    "sis": "OnCourse"
   },
   {
+   "slug": "point-plea-point-nj",
+   "name": "Point Pleasant Borough High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Point Pleasant Borough School District",
+   "districtId": "3413290",
+   "state": "NJ",
+   "sis": null
+  },
+  {
    "slug": "point-pleasant-b-nj",
    "name": "Point Pleasant Beach High School",
    "conferenceCard": true,
@@ -5919,6 +8581,17 @@
    "districtId": "3413350",
    "state": "NJ",
    "sis": "OnCourse"
+  },
+  {
+   "slug": "pond-road-ms",
+   "name": "Pond Road Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Robbinsville Public School District",
+   "districtId": "3417100",
+   "state": "NJ",
+   "sis": "Genesis"
   },
   {
    "slug": "ponus-ridge-stea-ct",
@@ -5965,6 +8638,28 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "princeton-ms-nj",
+   "name": "Princeton Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Princeton Public School District",
+   "districtId": "3413410",
+   "state": "NJ",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "prospect-park-ms",
+   "name": "Prospect Park Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Prospect Park Public School District",
+   "districtId": "3413470",
+   "state": "NJ",
+   "sis": null
+  },
+  {
    "slug": "quinebaug-middle-ct",
    "name": "Quinebaug Middle College",
    "conferenceCard": true,
@@ -5998,6 +8693,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "ralph-steinhauer-es",
+   "name": "Ralph J. Steinhauer Elementary School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Maple Shade School District",
+   "districtId": "3409660",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
    "slug": "ramapo-hs-nj",
    "name": "Ramapo High School",
    "conferenceCard": true,
@@ -6020,6 +8726,50 @@
    "sis": "RealTime"
   },
   {
+   "slug": "ramsey-hs-nj",
+   "name": "Ramsey High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Ramsey School District",
+   "districtId": "3413590",
+   "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "rancocas-valley-nj",
+   "name": "Rancocas Valley Regional High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rancocas Valley Regional High School District",
+   "districtId": "3413620",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
+   "slug": "randolph-hs-nj",
+   "name": "Randolph High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Randolph Township School District",
+   "districtId": "3413650",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
+   "slug": "randolph-ms-nj",
+   "name": "Randolph Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Randolph Township School District",
+   "districtId": "3413650",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
    "slug": "raritan-hs",
    "name": "Raritan High School",
    "conferenceCard": true,
@@ -6027,6 +8777,17 @@
    "printedAt": null,
    "district": "Hazlet Township Public School District",
    "districtId": "3413680",
+   "state": "NJ",
+   "sis": "RealTime"
+  },
+  {
+   "slug": "raymond-kershaw",
+   "name": "Raymond W. Kershaw School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Mt. Ephraim School District",
+   "districtId": "3410890",
    "state": "NJ",
    "sis": "RealTime"
   },
@@ -6042,6 +8803,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "readington-ms",
+   "name": "Readington Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Readington Township School District",
+   "districtId": "3413710",
+   "state": "NJ",
+   "sis": null
+  },
+  {
    "slug": "red-bank-ms-nj",
    "name": "Red Bank Middle School",
    "conferenceCard": true,
@@ -6049,6 +8821,17 @@
    "printedAt": null,
    "district": "Red Bank Borough Public School District",
    "districtId": "3413740",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
+   "slug": "red-bank-reg-hs",
+   "name": "Red Bank Regional High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Red Bank Regional School District",
+   "districtId": "3413750",
    "state": "NJ",
    "sis": "Genesis"
   },
@@ -6073,6 +8856,17 @@
    "districtId": "3480240",
    "state": "NJ",
    "sis": "RealTime"
+  },
+  {
+   "slug": "renaissance-midd-nj",
+   "name": "Renaissance Middle School at the Rand Building",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Montclair Public School District",
+   "districtId": "3410560",
+   "state": "NJ",
+   "sis": "Genesis"
   },
   {
    "slug": "rham-high-school",
@@ -6108,6 +8902,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "ridgedale-ms",
+   "name": "Ridgedale Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Florham Park School District",
+   "districtId": "3405250",
+   "state": "NJ",
+   "sis": null
+  },
+  {
    "slug": "ridgefield-hs-ct",
    "name": "Ridgefield High School",
    "conferenceCard": true,
@@ -6141,6 +8946,17 @@
    "sis": null
   },
   {
+   "slug": "ridgewood-hs-nj",
+   "name": "Ridgewood High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Ridgewood Public School District",
+   "districtId": "3413830",
+   "state": "NJ",
+   "sis": "Skyward"
+  },
+  {
    "slug": "rippowam-ms",
    "name": "Rippowam Middle School",
    "conferenceCard": true,
@@ -6152,6 +8968,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "river-dell-ms",
+   "name": "River Dell Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "River Dell Regional School District",
+   "districtId": "3412260",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
    "slug": "river-dell-reg-hs",
    "name": "River Dell Regional High School",
    "conferenceCard": true,
@@ -6159,6 +8986,28 @@
    "printedAt": null,
    "district": "River Dell Regional School District",
    "districtId": "3412260",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
+   "slug": "riverside-ms-nj",
+   "name": "Riverside Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Riverside Township School District",
+   "districtId": "3414010",
+   "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "robbinsville-hs-nj",
+   "name": "Robbinsville High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Robbinsville Public School District",
+   "districtId": "3417100",
    "state": "NJ",
    "sis": "Genesis"
   },
@@ -6183,6 +9032,17 @@
    "districtId": "3416470",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "robert-lazar-ms",
+   "name": "Robert R Lazar Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Montville Township School District",
+   "districtId": "3410650",
+   "state": "NJ",
+   "sis": null
   },
   {
    "slug": "rochambeau-ms",
@@ -6273,6 +9133,28 @@
    "sis": "Infinite Campus"
   },
   {
+   "slug": "roselle-park-hs",
+   "name": "Roselle Park High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Roselle Park Public School District",
+   "districtId": "3414310",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
+   "slug": "roselle-park-ms",
+   "name": "Roselle Park Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Roselle Park Public School District",
+   "districtId": "3414310",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
    "slug": "roton-ms",
    "name": "Roton Middle School",
    "conferenceCard": true,
@@ -6304,6 +9186,17 @@
    "districtId": "3401500",
    "state": "NJ",
    "sis": null
+  },
+  {
+   "slug": "rumson-fair-have-nj",
+   "name": "Rumson-Fair Haven Regional High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rumson-Fair Haven Regional High School District",
+   "districtId": "3414400",
+   "state": "NJ",
+   "sis": "Genesis"
   },
   {
    "slug": "russell-brackman-ms",
@@ -6339,6 +9232,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "s-hunterdon-reg-hs",
+   "name": "South Hunterdon Regional High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "South Hunterdon Regional School District",
+   "districtId": "3400769",
+   "state": "NJ",
+   "sis": null
+  },
+  {
    "slug": "s-plainfield-hs",
    "name": "South Plainfield High School",
    "conferenceCard": true,
@@ -6350,6 +9254,83 @@
    "sis": null
   },
   {
+   "slug": "s-plainfield-ms",
+   "name": "South Plainfield Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "South Plainfield School District",
+   "districtId": "3415360",
+   "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "salem-co-career-nj",
+   "name": "Salem County Career and Technical High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Salem County Vocational Technical School District",
+   "districtId": "3414580",
+   "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "salem-hs-nj",
+   "name": "Salem High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Salem City School District",
+   "districtId": "3414550",
+   "state": "NJ",
+   "sis": "OnCourse"
+  },
+  {
+   "slug": "salem-ms-nj",
+   "name": "Salem Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Salem City School District",
+   "districtId": "3414550",
+   "state": "NJ",
+   "sis": "OnCourse"
+  },
+  {
+   "slug": "samuel-shull-ms",
+   "name": "Samuel E. Shull Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Perth Amboy Public School District",
+   "districtId": "3412930",
+   "state": "NJ",
+   "sis": "Infinite Campus"
+  },
+  {
+   "slug": "samuel-yellin-es",
+   "name": "Samuel S. Yellin Elementary School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Stratford School District",
+   "districtId": "3415870",
+   "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "sandman-cons",
+   "name": "Sandman Consolidated School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Lower Township Elementary School District",
+   "districtId": "3409150",
+   "state": "NJ",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "saxe-ms",
    "name": "Saxe Middle School",
    "conferenceCard": true,
@@ -6359,6 +9340,28 @@
    "districtId": "0902700",
    "state": "CT",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "sayreville-ms",
+   "name": "Sayreville Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Sayreville School District",
+   "districtId": "3414640",
+   "state": "NJ",
+   "sis": "OnCourse"
+  },
+  {
+   "slug": "sayreville-war-m-nj",
+   "name": "Sayreville War Memorial High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Sayreville School District",
+   "districtId": "3414640",
+   "state": "NJ",
+   "sis": "OnCourse"
   },
   {
    "slug": "schaghticoke-ms",
@@ -6383,6 +9386,17 @@
    "sis": null
   },
   {
+   "slug": "schuyler-colfax-ms",
+   "name": "Schuyler Colfax Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Wayne Township Public School District",
+   "districtId": "3417280",
+   "state": "NJ",
+   "sis": "OnCourse"
+  },
+  {
    "slug": "sci-techn-new-lo-ct",
    "name": "Science and Technology Magnet Pathway for Middle Grades",
    "conferenceCard": true,
@@ -6402,6 +9416,17 @@
    "district": "New London School District",
    "districtId": "0902820",
    "state": "CT",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "science-park-hs",
+   "name": "Science Park High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Newark Public School District",
+   "districtId": "3411340",
+   "state": "NJ",
    "sis": "PowerSchool"
   },
   {
@@ -6469,6 +9494,17 @@
    "districtId": "0903990",
    "state": "CT",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "sgt-dominick-pil-nj",
+   "name": "Sgt. Dominick Pilla Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Vineland Public School District",
+   "districtId": "3416800",
+   "state": "NJ",
+   "sis": "Genesis"
   },
   {
    "slug": "shelton-hs-ct",
@@ -6603,6 +9639,50 @@
    "sis": "Genesis"
   },
   {
+   "slug": "somerset-school",
+   "name": "Somerset School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "North Plainfield School District",
+   "districtId": "3411640",
+   "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "somerset-seconda-nj",
+   "name": "Somerset Secondary Academy",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Somerset County Educational Services Commission School Distr",
+   "districtId": "3480280",
+   "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "somerville-hs",
+   "name": "Somerville High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Somerville Public School District",
+   "districtId": "3415090",
+   "state": "NJ",
+   "sis": "RealTime"
+  },
+  {
+   "slug": "somerville-ms",
+   "name": "Somerville Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Somerville Public School District",
+   "districtId": "3415090",
+   "state": "NJ",
+   "sis": "RealTime"
+  },
+  {
    "slug": "sound-school",
    "name": "Sound School",
    "conferenceCard": true,
@@ -6625,6 +9705,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "south-orange-ms",
+   "name": "South Orange Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "South Orange-Maplewood School District",
+   "districtId": "3415330",
+   "state": "NJ",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "south-river-ms",
    "name": "South River Middle School",
    "conferenceCard": true,
@@ -6645,6 +9736,17 @@
    "districtId": "0904170",
    "state": "CT",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "southern-reg-ms",
+   "name": "Southern Regional Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Southern Regional School District",
+   "districtId": "3415480",
+   "state": "NJ",
+   "sis": "Genesis"
   },
   {
    "slug": "southington-hs",
@@ -6691,6 +9793,28 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "spotswood-hs",
+   "name": "Spotswood High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Spotswood Public School District",
+   "districtId": "3415540",
+   "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "spotswood-mem-ms",
+   "name": "Spotswood Memorial Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Spotswood Public School District",
+   "districtId": "3415540",
+   "state": "NJ",
+   "sis": null
+  },
+  {
    "slug": "stafford-is",
    "name": "Stafford Intermediate School",
    "conferenceCard": true,
@@ -6733,6 +9857,28 @@
    "districtId": "0905040",
    "state": "CT",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "stem-innovation-nj",
+   "name": "STEM Innovation Academy of the Oranges",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "ORANGE BOARD OF EDUCATION School District",
+   "districtId": "3412270",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
+   "slug": "sterling-hs-nj",
+   "name": "Sterling High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Sterling Regional School District",
+   "districtId": "3402880",
+   "state": "NJ",
+   "sis": null
   },
   {
    "slug": "stewartsville-ms",
@@ -6788,6 +9934,17 @@
    "districtId": "0904440",
    "state": "CT",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "students-transit-nj",
+   "name": "Students Transitioning and Achieving Real Success",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Paterson Public School District",
+   "districtId": "3412690",
+   "state": "NJ",
+   "sis": "Infinite Campus"
   },
   {
    "slug": "suffield-hs",
@@ -6878,6 +10035,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "t-harrington-ms",
+   "name": "T. E. Harrington Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Mount Laurel Township School District",
+   "districtId": "3410950",
+   "state": "NJ",
+   "sis": null
+  },
+  {
    "slug": "teachers-mem-glo-ct",
    "name": "Teachers' Memorial Global Studies Magnet Middle School",
    "conferenceCard": true,
@@ -6900,6 +10068,39 @@
    "sis": "Skyward"
   },
   {
+   "slug": "technology-hs",
+   "name": "Technology High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Newark Public School District",
+   "districtId": "3411340",
+   "state": "NJ",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "tenafly-hs",
+   "name": "Tenafly High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Tenafly Public School District",
+   "districtId": "3416110",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
+   "slug": "tenafly-ms",
+   "name": "Tenafly Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Tenafly Public School District",
+   "districtId": "3416110",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
    "slug": "tenakill-ms",
    "name": "Tenakill Middle School",
    "conferenceCard": true,
@@ -6909,6 +10110,17 @@
    "districtId": "3403390",
    "state": "NJ",
    "sis": null
+  },
+  {
+   "slug": "terence-reilly-no-7",
+   "name": "Terence C. Reilly School No 7",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Elizabeth Public Schools",
+   "districtId": "3404590",
+   "state": "NJ",
+   "sis": "PowerSchool"
   },
   {
    "slug": "terrill-ms",
@@ -6930,6 +10142,28 @@
    "district": "Plymouth School District",
    "districtId": "0903330",
    "state": "CT",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "theodore-schor-ms",
+   "name": "Theodore Schor Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Piscataway Township School District",
+   "districtId": "3413050",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
+   "slug": "thomas-e-bowe-ms",
+   "name": "Thomas E. Bowe Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Glassboro School District",
+   "districtId": "3405880",
+   "state": "NJ",
    "sis": "PowerSchool"
   },
   {
@@ -7010,6 +10244,39 @@
    "sis": "Genesis"
   },
   {
+   "slug": "thomas-jefferson-is",
+   "name": "Thomas Jefferson Intermediate School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Trenton Public School District",
+   "districtId": "3416290",
+   "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "thomas-jefferson-nj",
+   "name": "Thomas Jefferson Arts Academy",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Elizabeth Public Schools",
+   "districtId": "3404590",
+   "state": "NJ",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "thomas-wallace-j-nj",
+   "name": "Thomas W. Wallace Jr. Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Vineland Public School District",
+   "districtId": "3416800",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
    "slug": "thomaston-center",
    "name": "Thomaston Center School",
    "conferenceCard": true,
@@ -7021,6 +10288,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "thorne-ms",
+   "name": "Thorne Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Middletown Township Public School District",
+   "districtId": "3410110",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
    "slug": "three-rivers-mid-ct",
    "name": "Three Rivers Middle College Magnet School",
    "conferenceCard": true,
@@ -7030,6 +10308,17 @@
    "districtId": "0903450",
    "state": "CT",
    "sis": null
+  },
+  {
+   "slug": "timber-creek-reg-hs",
+   "name": "Timber Creek Regional High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Black Horse Pike Regional School District",
+   "districtId": "3401770",
+   "state": "NJ",
+   "sis": "Genesis"
   },
   {
    "slug": "timberlane-ms",
@@ -7186,6 +10475,17 @@
    "sis": null
   },
   {
+   "slug": "triton-reg-hs-nj",
+   "name": "Triton Regional High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Black Horse Pike Regional School District",
+   "districtId": "3401770",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
    "slug": "trumbull-hs",
    "name": "Trumbull High School",
    "conferenceCard": true,
@@ -7219,6 +10519,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "union-avenue-ms",
+   "name": "Union Avenue Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Irvington Public School District",
+   "districtId": "3407680",
+   "state": "NJ",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "union-city-hs-nj",
    "name": "Union City High School",
    "conferenceCard": true,
@@ -7232,6 +10543,17 @@
   {
    "slug": "union-co-career-nj",
    "name": "Union County Career & Technical Institute",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Union County Vocational-Technical School District",
+   "districtId": "3418040",
+   "state": "NJ",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "union-co-magnet-hs",
+   "name": "Union County Magnet High School",
    "conferenceCard": true,
    "hasTapUrl": true,
    "printedAt": null,
@@ -7274,6 +10596,17 @@
    "sis": null
   },
   {
+   "slug": "university-acad-nj",
+   "name": "University Academy Charter High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "University Academy Charter High School",
+   "districtId": "3400073",
+   "state": "NJ",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "university-high-ct",
    "name": "University High School of Science and Engineering",
    "conferenceCard": true,
@@ -7282,6 +10615,17 @@
    "district": "Hartford School District",
    "districtId": "0901920",
    "state": "CT",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "university-hs-nj",
+   "name": "University High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Newark Public School District",
+   "districtId": "3411340",
+   "state": "NJ",
    "sis": "PowerSchool"
   },
   {
@@ -7307,6 +10651,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "valley-ms-nj",
+   "name": "Valley Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Oakland Public School District",
+   "districtId": "3411910",
+   "state": "NJ",
+   "sis": null
+  },
+  {
    "slug": "valley-reg-hs",
    "name": "Valley Regional High School",
    "conferenceCard": true,
@@ -7329,6 +10684,39 @@
    "sis": null
   },
   {
+   "slug": "valleyview-ms",
+   "name": "Valleyview Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Denville Township K-8 School District",
+   "districtId": "3403870",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
+   "slug": "ventnor-ms",
+   "name": "Ventnor Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Ventnor City School District",
+   "districtId": "3416680",
+   "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "vernon-township-hs",
+   "name": "Vernon Township High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Vernon Township School District",
+   "districtId": "3416710",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
    "slug": "verona-hs",
    "name": "Verona High School",
    "conferenceCard": true,
@@ -7336,6 +10724,28 @@
    "printedAt": null,
    "district": "Verona Public School District",
    "districtId": "3416740",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
+   "slug": "veterans-m-brick-nj",
+   "name": "Veterans Memorial Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Brick Township Public School District",
+   "districtId": "3402220",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
+   "slug": "veterans-vinela-nj",
+   "name": "Veterans Memorial Middle",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Vineland Public School District",
+   "districtId": "3416800",
    "state": "NJ",
    "sis": "Genesis"
   },
@@ -7351,6 +10761,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "vineland-shs",
+   "name": "Vineland Senior High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Vineland Public School District",
+   "districtId": "3416800",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
    "slug": "von-e-mauger-ms",
    "name": "Von E. Mauger Middle School",
    "conferenceCard": true,
@@ -7358,6 +10779,17 @@
    "printedAt": null,
    "district": "Middlesex Borough School District",
    "districtId": "3410050",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
+   "slug": "voorhees-ms",
+   "name": "Voorhees Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Voorhees Township School District",
+   "districtId": "3416830",
    "state": "NJ",
    "sis": "Genesis"
   },
@@ -7384,6 +10816,17 @@
    "sis": null
   },
   {
+   "slug": "w-windsor-plains-nj",
+   "name": "West Windsor-Plainsboro High School North",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "West Windsor-Plainsboro Regional School District",
+   "districtId": "3417700",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
    "slug": "w-windsor-west-w-nj",
    "name": "West Windsor-Plainsboro High School South",
    "conferenceCard": true,
@@ -7393,6 +10836,28 @@
    "districtId": "3417700",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "waldwick-hs",
+   "name": "Waldwick High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Waldwick School District",
+   "districtId": "3416860",
+   "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "waldwick-ms",
+   "name": "Waldwick Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Waldwick School District",
+   "districtId": "3416860",
+   "state": "NJ",
+   "sis": null
   },
   {
    "slug": "wall-high-school",
@@ -7461,6 +10926,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "warren-co-voc-tech",
+   "name": "Warren County Vocational Technical School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Warren County Vocational Technical School",
+   "districtId": "3417920",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
    "slug": "warren-harding-h-ct",
    "name": "Warren Harding High School",
    "conferenceCard": true,
@@ -7470,6 +10946,17 @@
    "districtId": "0900450",
    "state": "CT",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "warren-hills-reg-hs",
+   "name": "Warren Hills Regional High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Warren Hills Regional School District",
+   "districtId": "3416970",
+   "state": "NJ",
+   "sis": "Genesis"
   },
   {
    "slug": "warren-ms-nj",
@@ -7491,6 +10978,17 @@
    "district": "Meriden School District",
    "districtId": "0902400",
    "state": "CT",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "washington-ms-nj",
+   "name": "Washington Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Harrison Public Schools",
+   "districtId": "3406870",
+   "state": "NJ",
    "sis": "PowerSchool"
   },
   {
@@ -7527,6 +11025,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "watchung-hills-r-nj",
+   "name": "Watchung Hills Regional High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Watchung Hills Regional High School District",
+   "districtId": "3417220",
+   "state": "NJ",
+   "sis": null
+  },
+  {
    "slug": "waterbury-arts-m-ct",
    "name": "Waterbury Arts Magnet School",
    "conferenceCard": true,
@@ -7560,6 +11069,28 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "wayne-hills-hs",
+   "name": "Wayne Hills High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Wayne Township Public School District",
+   "districtId": "3417280",
+   "state": "NJ",
+   "sis": "OnCourse"
+  },
+  {
+   "slug": "wayne-valley-hs",
+   "name": "Wayne Valley High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Wayne Township Public School District",
+   "districtId": "3417280",
+   "state": "NJ",
+   "sis": "OnCourse"
+  },
+  {
    "slug": "weaver-hs-ct",
    "name": "Weaver High School",
    "conferenceCard": true,
@@ -7571,8 +11102,52 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "weequahic-hs",
+   "name": "Weequahic High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Newark Public School District",
+   "districtId": "3411340",
+   "state": "NJ",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "west-amwell",
+   "name": "West Amwell School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "South Hunterdon Regional School District",
+   "districtId": "3400769",
+   "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "west-brook-ms",
+   "name": "West Brook Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Paramus Public School District",
+   "districtId": "3412420",
+   "state": "NJ",
+   "sis": "Genesis"
+  },
+  {
    "slug": "west-deptford-hs",
    "name": "West Deptford High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "West Deptford Township School District",
+   "districtId": "3417430",
+   "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "west-deptford-ms",
+   "name": "West Deptford Middle School",
    "conferenceCard": true,
    "hasTapUrl": true,
    "printedAt": null,
@@ -7615,6 +11190,17 @@
    "sis": null
   },
   {
+   "slug": "west-new-york-ms",
+   "name": "West New York Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "West New York School District",
+   "districtId": "3417580",
+   "state": "NJ",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "west-orange-hs",
    "name": "West Orange High School",
    "conferenceCard": true,
@@ -7645,6 +11231,17 @@
    "district": "Milford School District",
    "districtId": "0902520",
    "state": "CT",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "west-side-hs-nj",
+   "name": "West Side High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Newark Public School District",
+   "districtId": "3411340",
+   "state": "NJ",
    "sis": "PowerSchool"
   },
   {
@@ -7769,6 +11366,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "whippany-park-hs",
+   "name": "Whippany Park High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Hanover Park Regional High School District",
+   "districtId": "3406660",
+   "state": "NJ",
+   "sis": null
+  },
+  {
    "slug": "wilbur-cross-hs",
    "name": "Wilbur Cross High School",
    "conferenceCard": true,
@@ -7778,6 +11386,28 @@
    "districtId": "0902790",
    "state": "CT",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "wildwood-hs",
+   "name": "Wildwood High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Wildwood City School District",
+   "districtId": "3417940",
+   "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "wildwood-ms-nj",
+   "name": "Wildwood Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Wildwood City School District",
+   "districtId": "3417940",
+   "state": "NJ",
+   "sis": null
   },
   {
    "slug": "william-allen-ms",
@@ -7802,6 +11432,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "william-davies-ms",
+   "name": "William Davies Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Hamilton Township School District",
+   "districtId": "3406510",
+   "state": "NJ",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "william-dickinso-nj",
    "name": "William L Dickinson High School",
    "conferenceCard": true,
@@ -7813,6 +11454,17 @@
    "sis": "Infinite Campus"
   },
   {
+   "slug": "william-halloran-nj",
+   "name": "William F. Halloran School No.22",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Elizabeth Public Schools",
+   "districtId": "3404590",
+   "state": "NJ",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "william-johnston-ms",
    "name": "William J. Johnston Middle School",
    "conferenceCard": true,
@@ -7822,6 +11474,17 @@
    "districtId": "0900840",
    "state": "CT",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "william-mcginnis-ms",
+   "name": "William C. McGinnis Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Perth Amboy Public School District",
+   "districtId": "3412930",
+   "state": "NJ",
+   "sis": "Infinite Campus"
   },
   {
    "slug": "william-r-satz",
@@ -7844,6 +11507,28 @@
    "districtId": "3406360",
    "state": "NJ",
    "sis": "RealTime"
+  },
+  {
+   "slug": "williamstown-hs-nj",
+   "name": "Williamstown High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Monroe Township Public School District",
+   "districtId": "3410470",
+   "state": "NJ",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "williamstown-ms",
+   "name": "Williamstown Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Monroe Township Public School District",
+   "districtId": "3410470",
+   "state": "NJ",
+   "sis": "PowerSchool"
   },
   {
    "slug": "willingboro-hs",
@@ -8053,6 +11738,39 @@
    "districtId": "0905373",
    "state": "CT",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "woodstown-hs",
+   "name": "Woodstown High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Woodstown-Pilesgrove Regional School District",
+   "districtId": "3418330",
+   "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "woodstown-ms",
+   "name": "Woodstown Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Woodstown-Pilesgrove Regional School District",
+   "districtId": "3418330",
+   "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "young-men-s-acad",
+   "name": "Young Men's Academy",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Paterson Public School District",
+   "districtId": "3412690",
+   "state": "NJ",
+   "sis": "Infinite Campus"
   }
  ]
 }

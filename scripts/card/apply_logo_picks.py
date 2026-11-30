@@ -6,7 +6,8 @@ each with a kind:
   svg         rasterise with rsvg-convert (neither card can draw a remote SVG)
   crop-left   a lockup with the mark on the left: cut the mark out
   crop-top    a lockup with the mark on top: cut the mark out
-Anything not plain raster is processed here, published to
+Every logo (raster too, since signed and CMS URLs expire) is fetched, trimmed,
+processed as needed, published to
 public/school-logos/<st>/<key>.png, and referenced by that URL.
 
 District logos are written into data/districts/<ST>-promote.json; school logos into
@@ -86,8 +87,8 @@ def first_block(im, axis):
 
 def process(url, kind, work):
     """Return a published URL for a processed logo, or the original URL for raster."""
-    if kind in (None, "", "raster"):
-        return url
+    # Raster logos are mirrored too: signed Google Sites links and CMS URLs
+    # expire, and a card whose logo won't load now fails instead of printing.
     key = hashlib.md5(f"{url}|{kind}".encode()).hexdigest()[:16]
     src = work / f"{key}.src"
     fetch(url, src)
