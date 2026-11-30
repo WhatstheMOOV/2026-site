@@ -1,15 +1,6 @@
 {
  "note": "Schools given a generated initials badge as a last resort (scripts/card/initials_logo.py).",
  "schools": {
-  "albert-holland-t-ma": {
-   "initials": "ADH",
-   "name": "Albert D Holland School of Technology",
-   "primary": "#1d3557",
-   "secondary": "#286eb7",
-   "why": [
-    "wide"
-   ]
-  },
   "alexander-bruce": {
    "initials": "ABB",
    "name": "Alexander B Bruce",
@@ -17,15 +8,6 @@
    "secondary": "#6d6e71",
    "why": [
     "missing"
-   ]
-  },
-  "another-course-t-ma": {
-   "initials": "ACT",
-   "name": "Another Course to College",
-   "primary": "#1d3557",
-   "secondary": "#286eb7",
-   "why": [
-    "wide"
    ]
   },
   "arlington-ms-ma": {
@@ -64,60 +46,6 @@
     "missing"
    ]
   },
-  "boston-adult-tec-ma": {
-   "initials": "BAT",
-   "name": "Boston Adult Tech Academy",
-   "primary": "#1d3557",
-   "secondary": "#286eb7",
-   "why": [
-    "wide"
-   ]
-  },
-  "boston-arts-acad": {
-   "initials": "BAA",
-   "name": "Boston Arts Academy",
-   "primary": "#1d3557",
-   "secondary": "#286eb7",
-   "why": [
-    "wide"
-   ]
-  },
-  "boston-collabora-ma": {
-   "initials": "BC",
-   "name": "Boston Collaborative High School",
-   "primary": "#1d3557",
-   "secondary": "#286eb7",
-   "why": [
-    "wide"
-   ]
-  },
-  "boston-intl-high-ma": {
-   "initials": "BIN",
-   "name": "Boston International High School & Newcomers Academy",
-   "primary": "#1d3557",
-   "secondary": "#286eb7",
-   "why": [
-    "wide"
-   ]
-  },
-  "boston-latin": {
-   "initials": "BL",
-   "name": "Boston Latin School",
-   "primary": "#1d3557",
-   "secondary": "#286eb7",
-   "why": [
-    "wide"
-   ]
-  },
-  "boston-latin-acad": {
-   "initials": "BLA",
-   "name": "Boston Latin Academy",
-   "primary": "#1d3557",
-   "secondary": "#286eb7",
-   "why": [
-    "wide"
-   ]
-  },
   "breed-ms": {
    "initials": "B",
    "name": "Breed Middle School",
@@ -127,85 +55,13 @@
     "missing"
    ]
   },
-  "brighton-hs-ma": {
-   "initials": "B",
-   "name": "Brighton High School",
-   "primary": "#1d3557",
-   "secondary": "#286eb7",
+  "charles-roderick": {
+   "initials": "CER",
+   "name": "Charles E Roderick",
+   "primary": "#244a2a",
+   "secondary": "#b46c0c",
    "why": [
-    "wide"
-   ]
-  },
-  "carter-school": {
-   "initials": "C",
-   "name": "Carter School",
-   "primary": "#1d3557",
-   "secondary": "#286eb7",
-   "why": [
-    "wide"
-   ]
-  },
-  "charlestown-hs": {
-   "initials": "C",
-   "name": "Charlestown High School",
-   "primary": "#1d3557",
-   "secondary": "#286eb7",
-   "why": [
-    "wide"
-   ]
-  },
-  "chelsea-high": {
-   "initials": "C",
-   "name": "Chelsea High",
-   "primary": "#be1c2d",
-   "secondary": "#1f1f1f",
-   "why": [
-    "wide"
-   ]
-  },
-  "chelsea-opportun-ma": {
-   "initials": "COA",
-   "name": "Chelsea Opportunity Academy",
-   "primary": "#be1c2d",
-   "secondary": "#1f1f1f",
-   "why": [
-    "wide"
-   ]
-  },
-  "chelsea-virtual-ma": {
-   "initials": "CVL",
-   "name": "Chelsea Virtual Learning Academy",
-   "primary": "#be1c2d",
-   "secondary": "#1f1f1f",
-   "why": [
-    "wide"
-   ]
-  },
-  "clark-avenue": {
-   "initials": "CA",
-   "name": "Clark Avenue School",
-   "primary": "#be1c2d",
-   "secondary": "#1f1f1f",
-   "why": [
-    "wide"
-   ]
-  },
-  "comm-acad": {
-   "initials": "CA",
-   "name": "Community Academy",
-   "primary": "#1d3557",
-   "secondary": "#286eb7",
-   "why": [
-    "wide"
-   ]
-  },
-  "comm-acad-sci-he-ma": {
-   "initials": "CAS",
-   "name": "Community Academy of Science and Health",
-   "primary": "#1d3557",
-   "secondary": "#286eb7",
-   "why": [
-    "wide"
+    "unreadable"
    ]
   },
   "comm-ch-cambridge": {
@@ -217,6 +73,15 @@
     "wide"
    ]
   },
+  "danvers-high": {
+   "initials": "D",
+   "name": "Danvers High",
+   "primary": "#0051ba",
+   "secondary": "#6092d4",
+   "why": [
+    "unreadable"
+   ]
+  },
   "dartmouth-middle-ma": {
    "initials": "D",
    "name": "Dartmouth Middle",
@@ -224,15 +89,6 @@
    "secondary": "#1a1a1a",
    "why": [
     "missing"
-   ]
-  },
-  "dearborn-6-12-st-ma": {
-   "initials": "DSA",
-   "name": "Dearborn 6-12 STEM Academy",
-   "primary": "#1d3557",
-   "secondary": "#286eb7",
-   "why": [
-    "wide"
    ]
   },
   "dr-kevin-hurley-ms": {
@@ -244,15 +100,6 @@
     "missing"
    ]
   },
-  "east-boston-hs": {
-   "initials": "EB",
-   "name": "East Boston High School",
-   "primary": "#1d3557",
-   "secondary": "#286eb7",
-   "why": [
-    "wide"
-   ]
-  },
   "east-ms-braint-ma": {
    "initials": "E",
    "name": "East Middle School",
@@ -260,15 +107,6 @@
    "secondary": "#1e2b99",
    "why": [
     "missing"
-   ]
-  },
-  "english-hs": {
-   "initials": "E",
-   "name": "English High School",
-   "primary": "#1d3557",
-   "secondary": "#286eb7",
-   "why": [
-    "wide"
    ]
   },
   "ephraim-curtis-ms": {
@@ -280,24 +118,6 @@
     "missing"
    ]
   },
-  "eugene-wright-sc-ma": {
-   "initials": "EWS",
-   "name": "Eugene Wright Science and Technology Academy",
-   "primary": "#be1c2d",
-   "secondary": "#1f1f1f",
-   "why": [
-    "wide"
-   ]
-  },
-  "excel-hs": {
-   "initials": "E",
-   "name": "Excel High School",
-   "primary": "#1d3557",
-   "secondary": "#286eb7",
-   "why": [
-    "wide"
-   ]
-  },
   "fecteau-leary-jr-ma": {
    "initials": "FL",
    "name": "Fecteau-Leary Junior/Senior High School",
@@ -305,15 +125,6 @@
    "secondary": "#d89018",
    "why": [
     "missing"
-   ]
-  },
-  "fenway-hs": {
-   "initials": "F",
-   "name": "Fenway High School",
-   "primary": "#1d3557",
-   "secondary": "#286eb7",
-   "why": [
-    "wide"
    ]
   },
   "foxborough-high": {
@@ -332,15 +143,6 @@
    "secondary": "#f0a830",
    "why": [
     "missing"
-   ]
-  },
-  "frederick-pilot-ms": {
-   "initials": "FP",
-   "name": "Frederick Pilot Middle School",
-   "primary": "#1d3557",
-   "secondary": "#286eb7",
-   "why": [
-    "wide"
    ]
   },
   "frost-ms-ma": {
@@ -379,15 +181,6 @@
     "missing"
    ]
   },
-  "greater-egleston-hs": {
-   "initials": "GE",
-   "name": "Greater Egleston High School",
-   "primary": "#1d3557",
-   "secondary": "#286eb7",
-   "why": [
-    "wide"
-   ]
-  },
   "guilmette-ms": {
    "initials": "G",
    "name": "Guilmette Middle School",
@@ -395,15 +188,6 @@
    "secondary": "#6d6e71",
    "why": [
     "missing"
-   ]
-  },
-  "hampshire-reg-hs": {
-   "initials": "HR",
-   "name": "Hampshire Regional High",
-   "primary": "#6c0026",
-   "secondary": "#231e20",
-   "why": [
-    "wide"
    ]
   },
   "hanover-middle": {
@@ -424,15 +208,6 @@
     "missing"
    ]
   },
-  "higginson-lewis-8": {
-   "initials": "HLK",
-   "name": "Higginson-Lewis K-8 School",
-   "primary": "#1d3557",
-   "secondary": "#286eb7",
-   "why": [
-    "wide"
-   ]
-  },
   "high-learning-ctr": {
    "initials": "L",
    "name": "High School Learning Center",
@@ -442,22 +217,13 @@
     "missing"
    ]
   },
-  "hingham-high": {
-   "initials": "H",
-   "name": "Hingham High",
-   "primary": "#cc0022",
-   "secondary": "#000000",
+  "holten-richmond-ms": {
+   "initials": "HR",
+   "name": "Holten Richmond Middle School",
+   "primary": "#0051ba",
+   "secondary": "#6092d4",
    "why": [
-    "wide"
-   ]
-  },
-  "hingham-ms": {
-   "initials": "H",
-   "name": "Hingham Middle School",
-   "primary": "#cc0022",
-   "secondary": "#000000",
-   "why": [
-    "wide"
+    "unreadable"
    ]
   },
   "john-j-ahern": {
@@ -467,15 +233,6 @@
    "secondary": "#c8880a",
    "why": [
     "missing"
-   ]
-  },
-  "joseph-a-browne": {
-   "initials": "JB",
-   "name": "Joseph A. Browne School",
-   "primary": "#be1c2d",
-   "secondary": "#1f1f1f",
-   "why": [
-    "wide"
    ]
   },
   "king-philip-ms-ma": {
@@ -494,51 +251,6 @@
    "secondary": "#6d6e71",
    "why": [
     "missing"
-   ]
-  },
-  "littleton-hs-ma": {
-   "initials": "L",
-   "name": "Littleton High School",
-   "primary": "#1e2339",
-   "secondary": "#e9c553",
-   "why": [
-    "wide"
-   ]
-  },
-  "littleton-ms": {
-   "initials": "L",
-   "name": "Littleton Middle School",
-   "primary": "#1e2339",
-   "secondary": "#e9c553",
-   "why": [
-    "wide"
-   ]
-  },
-  "lyon-high-school": {
-   "initials": "L",
-   "name": "Lyon High School",
-   "primary": "#1d3557",
-   "secondary": "#286eb7",
-   "why": [
-    "wide"
-   ]
-  },
-  "madison-park-tec-ma": {
-   "initials": "MPT",
-   "name": "Madison Park Technical Vocational High School",
-   "primary": "#1d3557",
-   "secondary": "#286eb7",
-   "why": [
-    "wide"
-   ]
-  },
-  "margarita-muniz-ma": {
-   "initials": "MMA",
-   "name": "Margarita Muniz Academy",
-   "primary": "#1d3557",
-   "secondary": "#286eb7",
-   "why": [
-    "wide"
    ]
   },
   "memorial-ms-ma": {
@@ -586,15 +298,6 @@
     "missing"
    ]
   },
-  "new-mission-hs": {
-   "initials": "NM",
-   "name": "New Mission High School",
-   "primary": "#1d3557",
-   "secondary": "#286eb7",
-   "why": [
-    "wide"
-   ]
-  },
   "norfolk-co-ag": {
    "initials": "NCA",
    "name": "Norfolk County Agricultural",
@@ -604,15 +307,6 @@
     "missing"
    ]
   },
-  "o-bryant-math-sci": {
-   "initials": "OBM",
-   "name": "O'Bryant School of Math & Science",
-   "primary": "#1d3557",
-   "secondary": "#286eb7",
-   "why": [
-    "wide"
-   ]
-  },
   "oak-ms": {
    "initials": "O",
    "name": "Oak Middle School",
@@ -620,15 +314,6 @@
    "secondary": "#b8a04a",
    "why": [
     "missing"
-   ]
-  },
-  "ohrenberger": {
-   "initials": "O",
-   "name": "Ohrenberger School",
-   "primary": "#1d3557",
-   "secondary": "#286eb7",
-   "why": [
-    "wide"
    ]
   },
   "oliver-ms-ma": {
@@ -685,15 +370,6 @@
     "missing"
    ]
   },
-  "quincy-upper": {
-   "initials": "Q",
-   "name": "Quincy Upper School",
-   "primary": "#1d3557",
-   "secondary": "#286eb7",
-   "why": [
-    "wide"
-   ]
-  },
   "ralph-maley-ms": {
    "initials": "RBO",
    "name": "Ralph B O'Maley Middle",
@@ -701,15 +377,6 @@
    "secondary": "#c8880a",
    "why": [
     "missing"
-   ]
-  },
-  "ruth-batson-acad": {
-   "initials": "RBA",
-   "name": "Ruth Batson Academy",
-   "primary": "#1d3557",
-   "secondary": "#286eb7",
-   "why": [
-    "wide"
    ]
   },
   "sherwood-ms-ma": {
@@ -721,13 +388,13 @@
     "missing"
    ]
   },
-  "snowden-intl-hs": {
-   "initials": "SI",
-   "name": "Snowden International High School",
-   "primary": "#1d3557",
-   "secondary": "#286eb7",
+  "somerset-berkley-ma": {
+   "initials": "SBR",
+   "name": "Somerset Berkley Regional High School",
+   "primary": "#192652",
+   "secondary": "#38393e",
    "why": [
-    "wide"
+    "unreadable"
    ]
   },
   "south-ms-braint-ma": {
@@ -746,33 +413,6 @@
    "secondary": "#6d6e71",
    "why": [
     "missing"
-   ]
-  },
-  "techboston-acad": {
-   "initials": "TA",
-   "name": "TechBoston Academy",
-   "primary": "#1d3557",
-   "secondary": "#286eb7",
-   "why": [
-    "wide"
-   ]
-  },
-  "triton-reg-hs-ma": {
-   "initials": "TR",
-   "name": "Triton Regional High School",
-   "primary": "#01294e",
-   "secondary": "#68aae2",
-   "why": [
-    "wide"
-   ]
-  },
-  "triton-reg-ms": {
-   "initials": "TR",
-   "name": "Triton Regional Middle School",
-   "primary": "#01294e",
-   "secondary": "#68aae2",
-   "why": [
-    "wide"
    ]
   },
   "w-boylston-jr-shs": {
