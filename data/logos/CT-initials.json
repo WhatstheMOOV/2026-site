@@ -1,0 +1,131 @@
+{
+ "note": "Schools given a generated initials badge as a last resort (scripts/card/initials_logo.py).",
+ "schools": {
+  "brooklyn-ms": {
+   "initials": "B",
+   "name": "Brooklyn Middle School",
+   "primary": "#692b25",
+   "secondary": "#d4944c",
+   "why": [
+    "missing"
+   ]
+  },
+  "clark-lane-ms": {
+   "initials": "CL",
+   "name": "Clark Lane Middle School",
+   "primary": "#073763",
+   "secondary": "#eebb58",
+   "why": [
+    "missing"
+   ]
+  },
+  "connecticut-rive-ct": {
+   "initials": "CRA",
+   "name": "Connecticut River Academy at Goodwin University",
+   "primary": "#3366cc",
+   "secondary": "#0494c4",
+   "why": [
+    "wide"
+   ]
+  },
+  "east-haven-hs": {
+   "initials": "EH",
+   "name": "East Haven High School",
+   "primary": "#ffdd00",
+   "secondary": "#fbb82b",
+   "why": [
+    "small"
+   ]
+  },
+  "joel-barlow-hs": {
+   "initials": "JB",
+   "name": "Joel Barlow High School",
+   "primary": "#580804",
+   "secondary": "#eebb58",
+   "why": [
+    "missing"
+   ]
+  },
+  "long-river-ms": {
+   "initials": "LR",
+   "name": "Long River Middle School",
+   "primary": "#0075bf",
+   "secondary": "#cc9b13",
+   "why": [
+    "wide"
+   ]
+  },
+  "park-city-prep-ch": {
+   "initials": "PCP",
+   "name": "Park City Prep Charter School",
+   "primary": "#f9b327",
+   "secondary": "#fcd483",
+   "why": [
+    "small"
+   ]
+  },
+  "putnam-ms": {
+   "initials": "P",
+   "name": "Putnam Middle School",
+   "primary": "#b22d32",
+   "secondary": "#533a09",
+   "why": [
+    "missing"
+   ]
+  },
+  "rocky-hill-hs": {
+   "initials": "RH",
+   "name": "Rocky Hill High School",
+   "primary": "#900404",
+   "secondary": null,
+   "why": [
+    "missing"
+   ]
+  },
+  "thompson-ms-ct": {
+   "initials": "T",
+   "name": "Thompson Middle School",
+   "primary": "#000000",
+   "secondary": "#782528",
+   "why": [
+    "missing"
+   ]
+  },
+  "w-kaynor-tech-hs": {
+   "initials": "WFK",
+   "name": "W. F. Kaynor Technical High School",
+   "primary": "#c6c6c6",
+   "secondary": "#1f83c0",
+   "why": [
+    "wide"
+   ]
+  },
+  "waterford-hs-ct": {
+   "initials": "W",
+   "name": "Waterford High School",
+   "primary": "#073763",
+   "secondary": "#eebb58",
+   "why": [
+    "missing"
+   ]
+  },
+  "windsor-hs-ct": {
+   "initials": "W",
+   "name": "Windsor High School",
+   "primary": "#9c1c1c",
+   "secondary": "#bcbcbc",
+   "why": [
+    "wide"
+   ]
+  },
+  "woodland-reg-hs": {
+   "initials": "WR",
+   "name": "Woodland Regional High School",
+   "primary": "#0075bf",
+   "secondary": "#cc9b13",
+   "why": [
+    "wide"
+   ]
+  }
+ }
+}

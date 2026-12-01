@@ -51,7 +51,7 @@ async function main() {
         for (let attempt = 0; attempt < 4; attempt++) {
           res = await fetch(c.original, {
             headers: { 'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15' },
-            signal: AbortSignal.timeout(25000),
+            signal: AbortSignal.timeout(Number(process.env.FETCH_TIMEOUT_MS) || 25000),
           });
           if (res.status !== 429 && res.status !== 503) break;
           await new Promise((r) => setTimeout(r, 4000 * (attempt + 1)));

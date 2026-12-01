@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-11-30",
+ "builtAt": "2026-12-01",
  "ccdYear": 2024,
  "creditsPerDistrict": 8.1,
  "chip": {
@@ -22,13 +22,13 @@
   "creditsSpent": 1975,
   "tier05Schools": 2452,
   "brandedSchools": 2626,
-  "onQuahog": 1685,
+  "onQuahog": 1757,
   "printed": 1,
-  "quahogWithTapUrl": 1685,
-  "quahogWithSis": 1233,
+  "quahogWithTapUrl": 1757,
+  "quahogWithSis": 1283,
   "quahogOther": 0,
   "printedOther": 0,
-  "quahogSnapshotAt": "2026-11-30 21:27 UTC",
+  "quahogSnapshotAt": "2026-12-01 18:54 UTC",
   "slugs": 39715,
   "slugsOverChipBudget": 0,
   "sisSchools": 19236,
@@ -67,8 +67,8 @@
    "Web2School": 2,
    "Wengage": 2
   },
-  "completeSchools": 1988,
-  "awaitingPhoto": 638,
+  "completeSchools": 2095,
+  "awaitingPhoto": 531,
   "estCreditsRemaining": 105870
  },
  "spendLog": [
@@ -890,7 +890,7 @@
    "districts": 145,
    "tier1Schools": 100,
    "tier05Schools": 364,
-   "onQuahog": 280,
+   "onQuahog": 352,
    "printed": 1,
    "resolved": 145,
    "accepted": 140,

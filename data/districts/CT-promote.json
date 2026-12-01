@@ -48,14 +48,15 @@
     "primary": "#0000ff",
     "secondary": "#225d58"
    },
-   "logo": null,
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fct%2Fb4e7efcbe959121f.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
    "schools": 4,
    "evidence": [
     "own-zip:06811",
     "own-area-code:203",
     "town+postal:Danbury"
    ],
-   "source": "search"
+   "source": "search",
+   "logoNote": "gap pass: Danbury Public Schools round seal 'A Community of Learners' (tree), Wikipedia file, 316x316. District site danbury.k12.ct.us is behind a bot challenge; input domain is the high school's site (Academies of DHS seal there is the HS's, not used)"
   },
   "0903090": {
    "district": "Norwalk School District",
@@ -334,14 +335,15 @@
     "primary": "#0000ee",
     "secondary": null
    },
-   "logo": null,
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fct%2F90813ec6435dc936.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
    "schools": 3,
    "evidence": [
     "own-zip:06877",
     "own-area-code:203",
     "town+postal:Ridgefield"
    ],
-   "source": "pattern"
+   "source": "pattern",
+   "logoNote": "gap pass: Ridgefield Public Schools round seal (tree, 1721), from real district site ridgefield.org (input domain ridgefieldschools.org is the continuing-ed page), 159x159"
   },
   "0902880": {
    "district": "Newington School District",
@@ -389,14 +391,15 @@
     "primary": "#006600",
     "secondary": "#eebb58"
    },
-   "logo": null,
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fct%2F8e3a72e352e542e2.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
    "schools": 2,
    "evidence": [
     "own-zip:06082",
     "own-area-code:860",
     "town+postal:Enfield"
    ],
-   "source": "pattern"
+   "source": "pattern",
+   "logoNote": "gap pass: Enfield PS lockup 1043x516; green winged-E eagle-wing mark at left (~400x420), wordmark right"
   },
   "0901050": {
    "district": "Darien School District",
@@ -604,7 +607,7 @@
     "primary": "#c6d9f0",
     "secondary": "#eebb58"
    },
-   "logo": null,
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fct%2Fa9e70188b68deecd.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
    "schools": 2,
    "evidence": [
     "k12-state-domain",
@@ -612,7 +615,8 @@
     "own-area-code:203",
     "town+postal:Bethel"
    ],
-   "source": "pattern"
+   "source": "pattern",
+   "logoNote": "gap pass: Bethel Public Schools round seal (schoolhouse), from district homepage, 180x180"
   },
   "0901770": {
    "district": "Groton School District",
@@ -676,14 +680,15 @@
     "primary": "#783739",
     "secondary": "#bd9e9f"
    },
-   "logo": null,
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fct%2F538a5641eb117d16.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
    "schools": 2,
    "evidence": [
     "own-zip:06473",
     "own-area-code:203",
     "town+postal:North Haven"
    ],
-   "source": "pattern"
+   "source": "pattern",
+   "logoNote": "gap pass: North Haven maroon block 'NH' monogram, 403x389, from district homepage"
   },
   "0905070": {
    "district": "Wethersfield School District",
@@ -747,7 +752,7 @@
     "primary": "#4072b9",
     "secondary": "#e4b030"
    },
-   "logo": "https://media.brand.dev/4fde6373-4d7c-4025-a2a1-711c83d0c8fd.png",
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fct%2Fb73ab7ad4d548800.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
    "schools": 2,
    "evidence": [
     "k12-state-domain",
@@ -755,7 +760,8 @@
     "own-area-code:203",
     "town+postal:Brookfield"
    ],
-   "source": "pattern"
+   "source": "pattern",
+   "logoNote": "gap pass: Bobcat-over-'B' (blue/gold), the same mark the district site header uses (118x100 there); MaxPreps copy 320x320"
   },
   "0902070": {
    "district": "Killingly School District",
@@ -801,14 +807,15 @@
     "primary": "#ffdd00",
     "secondary": "#fbb82b"
    },
-   "logo": null,
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fct%2F3efa90786067771c.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
    "schools": 2,
    "evidence": [
     "own-zip:06513",
     "own-area-code:203",
     "town+postal:East Haven"
    ],
-   "source": "pattern"
+   "source": "pattern",
+   "logoNote": "gap pass: East Haven PS header lockup 1803x350; yellow/navy 'EH Committed to Excellence' seal at left (~345px), white text right (transparent)"
   },
   "0902280": {
    "district": "Madison School District",
@@ -1035,14 +1042,15 @@
     "primary": "#000080",
     "secondary": "#1717d7"
    },
-   "logo": "https://media.brand.dev/a36cc22e-db0a-45d2-b31a-e3abe4c3517a.png",
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fct%2Fe9050dcff3b86563.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
    "schools": 2,
    "evidence": [
     "own-zip:06248",
     "own-area-code:860",
     "town+postal:Hebron"
    ],
-   "source": "search"
+   "source": "search",
+   "logoNote": "gap pass: RHAM Raptors navy/gold talon 'R', 190x190 (MaxPreps RHAM HS); same mark as RHAM district & RHAM MS site headers (only 90x100 there)"
   },
   "0900840": {
    "district": "Colchester School District",
@@ -1416,14 +1424,15 @@
     "primary": "#003366",
     "secondary": null
    },
-   "logo": null,
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fct%2F8d2a49b0ba459d51.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
    "schools": 2,
    "evidence": [
     "own-zip:06088",
     "own-area-code:860",
     "town+postal:East Windsor"
    ],
-   "source": "pattern"
+   "source": "pattern",
+   "logoNote": "gap pass: EWPS mortarboard + 'EWPS East Windsor Public Schools', 1429x971 transparent; from district's current site eastwindsork12.org"
   },
   "0904500": {
    "district": "Thomaston School District",
@@ -1489,7 +1498,7 @@
     "primary": "#000000",
     "secondary": "#782528"
    },
-   "logo": "https://media.brand.dev/b0d5ceec-2905-4aed-a589-3847de8007de.svg",
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fct%2Ff0713c99148a7bae.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
    "schools": 2,
    "evidence": [
     "own-zip:06255",
@@ -1497,7 +1506,8 @@
     "town+postal:North Grosvenordale",
     "name:thompson"
    ],
-   "source": "search"
+   "source": "search",
+   "logoNote": "gap pass: Thompson Public Schools round seal (building, Est. 1731), 180x180 white bg"
   },
   "0900570": {
    "district": "Brooklyn School District",
@@ -1508,14 +1518,15 @@
     "primary": "#692b25",
     "secondary": "#d4944c"
    },
-   "logo": "https://media.brand.dev/c2f649a8-cf20-4969-98c0-bb42d76b30b3.svg",
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fct%2F7eafa7bb44a741cd.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
    "schools": 1,
    "evidence": [
     "own-zip:06234",
     "own-area-code:860",
     "town+postal:Brooklyn"
    ],
-   "source": "pattern"
+   "source": "pattern",
+   "logoNote": "gap pass: Brooklyn PS maroon/gold 'B' shield, 184x200"
   },
   "0903060": {
    "district": "North Stonington School District",
@@ -1563,14 +1574,15 @@
     "primary": "#990000",
     "secondary": "#c4c4c4"
    },
-   "logo": "https://media.brand.dev/0af5a63b-2229-4f03-9bcc-1865a70c55db.webp",
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fct%2Fc10aeb537e4b4026.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
    "schools": 1,
    "evidence": [
     "own-zip:06331",
     "own-area-code:860",
     "town+postal:Canterbury"
    ],
-   "source": "pattern"
+   "source": "pattern",
+   "logoNote": "gap pass: Canterbury PS red apple + 'Canterbury Public Schools' text logo, 344x234, white bg"
   },
   "0900360": {
    "district": "Bolton School District",
@@ -1581,14 +1593,15 @@
     "primary": "#1e2b52",
     "secondary": "#eebb58"
    },
-   "logo": null,
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fct%2F25f1b3ff7933f343.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
    "schools": 1,
    "evidence": [
     "own-zip:06043",
     "own-area-code:860",
     "town+postal:Bolton"
    ],
-   "source": "search"
+   "source": "search",
+   "logoNote": "gap pass: Bolton Bulldogs bulldog head (navy/red), header logo of district's new site boltonpublicschools.com, 450x385"
   },
   "0905100": {
    "district": "Willington School District",
@@ -1599,13 +1612,14 @@
     "primary": "#0d114a",
     "secondary": "#eebb58"
    },
-   "logo": null,
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fct%2F3eda9b428797ae59.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
    "schools": 1,
    "evidence": [
     "own-zip:06279",
     "own-area-code:860"
    ],
-   "source": "pattern"
+   "source": "pattern",
+   "logoNote": "gap pass: Navy falcon head used in the district site header template (also Hall Memorial School's mascot), 212x134"
   },
   "0903420": {
    "district": "Preston School District",
@@ -1909,13 +1923,14 @@
     "primary": "#900404",
     "secondary": null
    },
-   "logo": "https://media.brand.dev/76f82a99-4bfe-48a0-9e86-686015433d17.png",
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fct%2F7172b4d3c4b28295.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
    "schools": 2,
    "evidence": [
     "CSDE state district-website list (archived 2017) lists rockyhillps.com for ROCKY HILL",
     "page: \"Rocky Hill Public Schools\", 761 Old Main St, Rocky Hill, CT 06067 (own ZIP), 860.258.7701"
    ],
-   "source": "followup-agent"
+   "source": "followup-agent",
+   "logoNote": "gap pass: Rocky Hill PS lockup 622x160; round 'Nurturing the Future' red-schoolhouse seal at left (~135px tall, a bit under 150)"
   },
   "0902160": {
    "district": "Ledyard School District",
@@ -2033,14 +2048,15 @@
     "primary": "#0075bf",
     "secondary": "#cc9b13"
    },
-   "logo": "https://media.brand.dev/b7d6c771-6464-4dba-b3ee-d43a38560289.png",
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fct%2Fafbfe71f449feb8c.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
    "schools": 2,
    "evidence": [
     "CSDE state district-website list (archived 2017) lists region16ct.org for REGIONAL SCHOOL DISTRICT 16",
     "live title \"Regional School District 16\"",
     "own ZIP 06712, 203, Prospect"
    ],
-   "source": "followup-agent"
+   "source": "followup-agent",
+   "logoNote": "gap pass: Region 16 lockup, 304x91; four-ring knot mark on left is only ~85px tall (small). Largest copy found"
   },
   "0901680": {
    "district": "Granby School District",
@@ -2108,14 +2124,15 @@
     "primary": "#0b0b6b",
     "secondary": "#94756b"
    },
-   "logo": null,
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fct%2Fc53242235ccaa894.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
    "schools": 2,
    "evidence": [
     "CSDE state district-website list (archived 2017) lists oxfordpublicschools.org for OXFORD",
     "page: \"Oxford Public Schools\", 50 Great Oak Road, Oxford, CT 06478 (own ZIP), 203-888-7754",
     "earlier guess oxfordschools.org is \"Oxford Community Schools\" (not Connecticut)"
    ],
-   "source": "followup-agent"
+   "source": "followup-agent",
+   "logoNote": "gap pass: Oxford Public Schools round seal (tree, 'Since 1932'), district homepage, 615x630"
   },
   "0900960": {
    "district": "Coventry School District",
@@ -2324,14 +2341,15 @@
     "primary": "#580804",
     "secondary": "#eebb58"
    },
-   "logo": null,
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fct%2F18d831992250bbe7.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
    "schools": 1,
    "evidence": [
     "ER9 = shared central office for Easton, Redding and Region 9; CSDE state list gives er9.org for all three",
     "er9.org title \"Easton, Redding, Region 9 - District\", 203 area code, Easton CT 06612 address",
     "brand taken from the earlier run's cache for er9.ss18.sharpschool.com (same organisation, its SharpSchool host)"
    ],
-   "source": "followup-agent"
+   "source": "followup-agent",
+   "logoNote": "gap pass: Easton Redding Region 9 round 'ER9' seal (maroon/black), district site header, 247x246"
   },
   "0903450": {
    "district": "Learn",
@@ -2377,14 +2395,15 @@
     "primary": "#3c5ceb",
     "secondary": "#9aacf4"
    },
-   "logo": "https://media.brand.dev/998d918d-ec54-4b7f-af17-541602e1bd4e.png",
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fct%2Fa52945c07bd5dc21.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
    "schools": 1,
    "evidence": [
     "CSDE state district-website list (archived 2017) lists region1schools.org for REGIONAL SCHOOL DISTRICT 01",
     "live title \"Region 1 Website | For the towns of Falls Village, Canaan, Cornwall, Kent, Salisbury & Sharon\"",
     "own ZIP 06031, 860"
    ],
-   "source": "followup-agent"
+   "source": "followup-agent",
+   "logoNote": "gap pass: Seal reading 'Regional High School District Number One, Litchfield County Connecticut' (black/white, building), from hvrhs.org, 1156x1127"
   },
   "0904980": {
    "district": "Westbrook School District",
@@ -2414,14 +2433,15 @@
     "primary": "#580804",
     "secondary": "#eebb58"
    },
-   "logo": null,
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fct%2F18d831992250bbe7.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
    "schools": 1,
    "evidence": [
     "ER9 = shared central office for Easton, Redding and Region 9; CSDE state list gives er9.org for all three",
     "er9.org title \"Easton, Redding, Region 9 - District\", 203 area code, Easton CT 06612 address",
     "brand taken from the earlier run's cache for er9.ss18.sharpschool.com (same organisation, its SharpSchool host)"
    ],
-   "source": "followup-agent"
+   "source": "followup-agent",
+   "logoNote": "gap pass: Easton-Redding Region 9 'ER9' round seal, 247x246"
   },
   "0900015": {
    "district": "The Bridge Academy District",

@@ -1,6 +1,6 @@
 {
  "school": "quahog",
- "snapshotAt": "2026-11-30 21:27 UTC",
+ "snapshotAt": "2026-12-01 18:54 UTC",
  "records": [
   {
    "slug": "1-lt-charles-whi-ma",
@@ -232,6 +232,17 @@
    "districtId": "3407830",
    "state": "NJ",
    "sis": "Infinite Campus"
+  },
+  {
+   "slug": "aces-at-chase",
+   "name": "ACES at Chase",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Area Cooperative Educational Services",
+   "districtId": "0900070",
+   "state": "CT",
+   "sis": null
   },
   {
    "slug": "acton-boxborough-ma",
@@ -1444,6 +1455,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "bethel-ms-ct",
+   "name": "Bethel Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Bethel School District",
+   "districtId": "0900270",
+   "state": "CT",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "betsy-ross-arts-ct",
    "name": "Betsy Ross Arts Magnet School",
    "conferenceCard": true,
@@ -1607,6 +1629,17 @@
    "districtId": "3401920",
    "state": "NJ",
    "sis": "RealTime"
+  },
+  {
+   "slug": "bolton-hs",
+   "name": "Bolton High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Bolton School District",
+   "districtId": "0900360",
+   "state": "CT",
+   "sis": null
   },
   {
    "slug": "boonton-hs",
@@ -1862,6 +1895,17 @@
    "sis": null
   },
   {
+   "slug": "bridge-at-aces",
+   "name": "The Bridge at ACES",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Area Cooperative Educational Services",
+   "districtId": "0900070",
+   "state": "CT",
+   "sis": null
+  },
+  {
    "slug": "bridgeport-milit-ct",
    "name": "Bridgeport Military Academy",
    "conferenceCard": true,
@@ -2027,6 +2071,17 @@
    "sis": "Aspen/X2"
   },
   {
+   "slug": "broadview-ms",
+   "name": "Broadview Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Danbury School District",
+   "districtId": "0901020",
+   "state": "CT",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "brockton-high",
    "name": "Brockton High",
    "conferenceCard": true,
@@ -2093,6 +2148,17 @@
    "sis": "Aspen/X2"
   },
   {
+   "slug": "brooklyn-ms",
+   "name": "Brooklyn Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Brooklyn School District",
+   "districtId": "0900570",
+   "state": "CT",
+   "sis": null
+  },
+  {
    "slug": "brookside-school",
    "name": "Brookside School",
    "conferenceCard": true,
@@ -2135,6 +2201,17 @@
    "districtId": "3402400",
    "state": "NJ",
    "sis": null
+  },
+  {
+   "slug": "bulkeley-hs",
+   "name": "Bulkeley High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Hartford School District",
+   "districtId": "0901920",
+   "state": "CT",
+   "sis": "PowerSchool"
   },
   {
    "slug": "bullard-havens-t-ct",
@@ -2267,6 +2344,17 @@
    "districtId": "2513230",
    "state": "MA",
    "sis": "Infinite Campus"
+  },
+  {
+   "slug": "burr-ms",
+   "name": "Burr Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Hartford School District",
+   "districtId": "0901920",
+   "state": "CT",
+   "sis": "PowerSchool"
   },
   {
    "slug": "butler-hs-nj",
@@ -2522,6 +2610,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "carmen-arace-ms",
+   "name": "Carmen Arace Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Bloomfield School District",
+   "districtId": "0900330",
+   "state": "CT",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "carrigan-5-6-is",
    "name": "Carrigan 5/6 Intermediate School",
    "conferenceCard": true,
@@ -2673,6 +2772,17 @@
    "district": "Quincy",
    "districtId": "2509870",
    "state": "MA",
+   "sis": "Aspen/X2"
+  },
+  {
+   "slug": "central-ms-ct",
+   "name": "Central Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Greenwich School District",
+   "districtId": "0901710",
+   "state": "CT",
    "sis": "Aspen/X2"
   },
   {
@@ -3116,6 +3226,17 @@
    "sis": "Aspen/X2"
   },
   {
+   "slug": "clark-lane-ms",
+   "name": "Clark Lane Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Waterford School District",
+   "districtId": "0904860",
+   "state": "CT",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "classical-high",
    "name": "Classical High",
    "conferenceCard": true,
@@ -3257,6 +3378,17 @@
    "districtId": "0904320",
    "state": "CT",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "coginchaug-reg-hs",
+   "name": "Coginchaug Regional High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Regional School District 13",
+   "districtId": "0903535",
+   "state": "CT",
+   "sis": null
   },
   {
    "slug": "cohasset-hs",
@@ -3490,6 +3622,17 @@
    "sis": null
   },
   {
+   "slug": "connecticut-ib-acad",
+   "name": "Connecticut IB Academy",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "East Hartford School District",
+   "districtId": "0901260",
+   "state": "CT",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "consentino-ms",
    "name": "Consentino Middle School",
    "conferenceCard": true,
@@ -3556,6 +3699,17 @@
    "sis": "RealTime"
   },
   {
+   "slug": "coventry-academy",
+   "name": "Coventry Academy",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Coventry School District",
+   "districtId": "0900960",
+   "state": "CT",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "coventry-hs-ct",
    "name": "Coventry High School",
    "conferenceCard": true,
@@ -3609,6 +3763,28 @@
    "districtId": "3403600",
    "state": "NJ",
    "sis": null
+  },
+  {
+   "slug": "cromwell-hs",
+   "name": "Cromwell High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Cromwell School District",
+   "districtId": "0900990",
+   "state": "CT",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "cromwell-ms",
+   "name": "Cromwell Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Cromwell School District",
+   "districtId": "0900990",
+   "state": "CT",
+   "sis": "PowerSchool"
   },
   {
    "slug": "crosby-hs",
@@ -3730,6 +3906,17 @@
    "districtId": "2508250",
    "state": "MA",
    "sis": null
+  },
+  {
+   "slug": "dag-hammarskjold-ms",
+   "name": "Dag Hammarskjold Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Wallingford School District",
+   "districtId": "0904740",
+   "state": "CT",
+   "sis": "PowerSchool"
   },
   {
    "slug": "danbury-hs-ct",
@@ -4009,6 +4196,17 @@
   {
    "slug": "derby-hs-ct",
    "name": "Derby High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Derby School District",
+   "districtId": "0901110",
+   "state": "CT",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "derby-ms-ct",
+   "name": "Derby Middle School",
    "conferenceCard": true,
    "hasTapUrl": true,
    "printedAt": null,
@@ -4645,6 +4843,50 @@
    "sis": null
   },
   {
+   "slug": "east-ridge-ms-ct",
+   "name": "East Ridge Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Ridgefield School District",
+   "districtId": "0903810",
+   "state": "CT",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "east-shore-ms",
+   "name": "East Shore Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Milford School District",
+   "districtId": "0902520",
+   "state": "CT",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "east-windsor-hs",
+   "name": "East Windsor High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "East Windsor School District",
+   "districtId": "0901350",
+   "state": "CT",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "east-windsor-ms",
+   "name": "East Windsor Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "East Windsor School District",
+   "districtId": "0901350",
+   "state": "CT",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "eastern-camden-c-nj",
    "name": "Eastern Camden County Regional High School",
    "conferenceCard": true,
@@ -5171,6 +5413,17 @@
    "districtId": "2502790",
    "state": "MA",
    "sis": "Aspen/X2"
+  },
+  {
+   "slug": "explorations",
+   "name": "Explorations",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Explorations District",
+   "districtId": "0900018",
+   "state": "CT",
+   "sis": null
   },
   {
    "slug": "explore-ms",
@@ -5921,6 +6174,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "gilbert",
+   "name": "The Gilbert School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "The Gilbert School District",
+   "districtId": "0905372",
+   "state": "CT",
+   "sis": null
+  },
+  {
    "slug": "gilmore-fisher-ms",
    "name": "Gilmore J Fisher Middle School",
    "conferenceCard": true,
@@ -6350,6 +6614,17 @@
    "sis": "Aspen/X2"
   },
   {
+   "slug": "griswold-hs",
+   "name": "Griswold High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Griswold School District",
+   "districtId": "0901740",
+   "state": "CT",
+   "sis": "Infinite Campus"
+  },
+  {
    "slug": "griswold-ms",
    "name": "Griswold Middle School",
    "conferenceCard": true,
@@ -6588,6 +6863,17 @@
    "printedAt": null,
    "district": "West Hartford School District",
    "districtId": "0904920",
+   "state": "CT",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "hall-memorial",
+   "name": "Hall Memorial School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Willington School District",
+   "districtId": "0905100",
    "state": "CT",
    "sis": "PowerSchool"
   },
@@ -6933,6 +7219,17 @@
    "sis": null
   },
   {
+   "slug": "helen-keller-ms-ct",
+   "name": "Helen Keller Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Easton School District",
+   "districtId": "0901410",
+   "state": "CT",
+   "sis": null
+  },
+  {
    "slug": "henry-abbott-tec-ct",
    "name": "Henry Abbott Technical High School",
    "conferenceCard": true,
@@ -7252,6 +7549,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "hillside-is-ct",
+   "name": "Hillside Intermediate School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Naugatuck School District",
+   "districtId": "0902640",
+   "state": "CT",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "hillside-is-nj",
    "name": "Hillside Intermediate School",
    "conferenceCard": true,
@@ -7469,6 +7777,17 @@
    "district": "Franklin",
    "districtId": "2505010",
    "state": "MA",
+   "sis": null
+  },
+  {
+   "slug": "housatonic-valle-ct",
+   "name": "Housatonic Valley Regional High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Regional School District 01",
+   "districtId": "0903600",
+   "state": "CT",
    "sis": null
   },
   {
@@ -8099,6 +8418,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "john-kenn-enfiel-ct",
+   "name": "John F. Kennedy Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Enfield School District",
+   "districtId": "0901470",
+   "state": "CT",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "john-kenn-floren-ma",
    "name": "John F Kennedy Middle School",
    "conferenceCard": true,
@@ -8209,6 +8539,17 @@
    "sis": "Aspen/X2"
   },
   {
+   "slug": "john-read-ms",
+   "name": "John Read Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Redding School District",
+   "districtId": "0903510",
+   "state": "CT",
+   "sis": null
+  },
+  {
    "slug": "john-stevens-hs",
    "name": "John P. Stevens High School",
    "conferenceCard": true,
@@ -8262,6 +8603,17 @@
    "districtId": "0902880",
    "state": "CT",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "john-winthrop-ms",
+   "name": "John Winthrop Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Regional School District 04",
+   "districtId": "0903630",
+   "state": "CT",
+   "sis": null
   },
   {
    "slug": "jonas-clarke-ms",
@@ -8418,6 +8770,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "joseph-melillo-ms",
+   "name": "Joseph Melillo Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "East Haven School District",
+   "districtId": "0901290",
+   "state": "CT",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "joseph-metcalf",
    "name": "Joseph Metcalf School",
    "conferenceCard": true,
@@ -8493,6 +8856,17 @@
    "districtId": "2508430",
    "state": "MA",
    "sis": "Aspen/X2"
+  },
+  {
+   "slug": "kelly-steam-magn-ct",
+   "name": "Kelly STEAM Magnet Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Norwich School District",
+   "districtId": "0903120",
+   "state": "CT",
+   "sis": "PowerSchool"
   },
   {
    "slug": "kenneth-olson-ms",
@@ -9056,6 +9430,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "lewis-s-mills-hs",
+   "name": "Lewis S. Mills High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Regional School District 10",
+   "districtId": "0903520",
+   "state": "CT",
+   "sis": null
+  },
+  {
    "slug": "lexington-high-ma",
    "name": "Lexington High",
    "conferenceCard": true,
@@ -9485,6 +9870,17 @@
    "sis": null
   },
   {
+   "slug": "lyme-old-lyme-ms",
+   "name": "Lyme-Old Lyme Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Regional School District 18",
+   "districtId": "0903540",
+   "state": "CT",
+   "sis": null
+  },
+  {
    "slug": "lyndhurst-hs",
    "name": "Lyndhurst High School",
    "conferenceCard": true,
@@ -9626,6 +10022,17 @@
    "districtId": "3409240",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "madison-ms-ct",
+   "name": "Madison Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Trumbull School District",
+   "districtId": "0904620",
+   "state": "CT",
+   "sis": "Infinite Campus"
   },
   {
    "slug": "madison-park-tec-ma",
@@ -9945,6 +10352,17 @@
    "districtId": "0903450",
    "state": "CT",
    "sis": null
+  },
+  {
+   "slug": "mark-sheehan-hs",
+   "name": "Mark T. Sheehan High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Wallingford School District",
+   "districtId": "0904740",
+   "state": "CT",
+   "sis": "PowerSchool"
   },
   {
    "slug": "markham-place",
@@ -10527,6 +10945,28 @@
    "district": "South Hadley",
    "districtId": "2510920",
    "state": "MA",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "michael-wallace-ms",
+   "name": "Michael F. Wallace Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Waterbury School District",
+   "districtId": "0904830",
+   "state": "CT",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "middle-plainville",
+   "name": "Middle School of Plainville",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Plainville School District",
+   "districtId": "0903300",
+   "state": "CT",
    "sis": "PowerSchool"
   },
   {
@@ -11960,6 +12400,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "north-haven-ms",
+   "name": "North Haven Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "North Haven School District",
+   "districtId": "0903030",
+   "state": "CT",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "north-high-ma",
    "name": "North High",
    "conferenceCard": true,
@@ -12057,6 +12508,17 @@
    "districtId": "2508940",
    "state": "MA",
    "sis": null
+  },
+  {
+   "slug": "northeast-ms-ct",
+   "name": "Northeast Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Bristol School District",
+   "districtId": "0900510",
+   "state": "CT",
+   "sis": "PowerSchool"
   },
   {
    "slug": "northern-burling-nj",
@@ -12576,6 +13038,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "oxford-hs-ct",
+   "name": "Oxford High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Oxford School District",
+   "districtId": "0903240",
+   "state": "CT",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "oxford-middle-ma",
    "name": "Oxford Middle",
    "conferenceCard": true,
@@ -12584,6 +13057,17 @@
    "district": "Oxford",
    "districtId": "2509270",
    "state": "MA",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "oxford-ms-ct",
+   "name": "Oxford Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Oxford School District",
+   "districtId": "0903240",
+   "state": "CT",
    "sis": "PowerSchool"
   },
   {
@@ -12651,6 +13135,17 @@
    "districtId": "3412420",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "park-city-prep-ch",
+   "name": "Park City Prep Charter School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Park City Prep Charter School District",
+   "districtId": "0900033",
+   "state": "CT",
+   "sis": null
   },
   {
    "slug": "park-ridge-hs",
@@ -13346,6 +13841,17 @@
    "sis": "Infinite Campus"
   },
   {
+   "slug": "plumb-hill-ms",
+   "name": "Plumb Hill Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Regional School District 20",
+   "districtId": "0905374",
+   "state": "CT",
+   "sis": null
+  },
+  {
    "slug": "plymouth-commun-ma",
    "name": "Plymouth Commun Intermediate",
    "conferenceCard": true,
@@ -13500,6 +14006,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "preston-plains",
+   "name": "Preston Plains School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Preston School District",
+   "districtId": "0903420",
+   "state": "CT",
+   "sis": null
+  },
+  {
    "slug": "princeton-hs-nj",
    "name": "Princeton High School",
    "conferenceCard": true,
@@ -13553,6 +14070,28 @@
    "districtId": "2503270",
    "state": "MA",
    "sis": "Aspen/X2"
+  },
+  {
+   "slug": "putnam-hs-ct",
+   "name": "Putnam High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Putnam School District",
+   "districtId": "0903480",
+   "state": "CT",
+   "sis": null
+  },
+  {
+   "slug": "putnam-ms",
+   "name": "Putnam Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Putnam School District",
+   "districtId": "0903480",
+   "state": "CT",
+   "sis": null
   },
   {
    "slug": "quabbin-reg-hs",
@@ -13874,6 +14413,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "renzulli-gifted-ct",
+   "name": "Renzulli Gifted and Talented Academy",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Hartford School District",
+   "districtId": "0901920",
+   "state": "CT",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "resiliency-prep-ma",
    "name": "Resiliency Preparatory Academy",
    "conferenceCard": true,
@@ -13898,6 +14448,17 @@
   {
    "slug": "rham-high-school",
    "name": "RHAM High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Regional School District 08",
+   "districtId": "0903750",
+   "state": "CT",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "rham-ms",
+   "name": "RHAM Middle School",
    "conferenceCard": true,
    "hasTapUrl": true,
    "printedAt": null,
@@ -14193,6 +14754,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "rogers-park-ms",
+   "name": "Rogers Park Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Danbury School District",
+   "districtId": "0901020",
+   "state": "CT",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "roosevelt-is",
    "name": "Roosevelt Intermediate School",
    "conferenceCard": true,
@@ -14443,6 +15015,17 @@
    "district": "South Shore Regional Vocational Technical",
    "districtId": "2510930",
    "state": "MA",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "sage-park-ms",
+   "name": "Sage Park Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Windsor School District",
+   "districtId": "0905220",
+   "state": "CT",
    "sis": "PowerSchool"
   },
   {
@@ -14732,6 +15315,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "scotts-ridge-ms",
+   "name": "Scotts Ridge Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Ridgefield School District",
+   "districtId": "0903810",
+   "state": "CT",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "secaucus-hs",
    "name": "Secaucus High School",
    "conferenceCard": true,
@@ -14774,6 +15368,17 @@
    "districtId": "3408490",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "seymour-hs-ct",
+   "name": "Seymour High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Seymour School District",
+   "districtId": "0903990",
+   "state": "CT",
+   "sis": "PowerSchool"
   },
   {
    "slug": "seymour-ms-ct",
@@ -15511,6 +16116,17 @@
    "districtId": "2507860",
    "state": "MA",
    "sis": "Aspen/X2"
+  },
+  {
+   "slug": "stafford-hs",
+   "name": "Stafford High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Stafford School District",
+   "districtId": "0904290",
+   "state": "CT",
+   "sis": "PowerSchool"
   },
   {
    "slug": "stafford-is",
@@ -16283,6 +16899,28 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "thompson-brook",
+   "name": "Thompson Brook School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Avon School District",
+   "districtId": "0900120",
+   "state": "CT",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "thompson-ms-ct",
+   "name": "Thompson Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Thompson School District",
+   "districtId": "0904530",
+   "state": "CT",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "thorne-ms",
    "name": "Thorne Middle School",
    "conferenceCard": true,
@@ -16358,6 +16996,17 @@
    "districtId": "3416200",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "tolland-hs",
+   "name": "Tolland High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Tolland School District",
+   "districtId": "0904560",
+   "state": "CT",
+   "sis": "PowerSchool"
   },
   {
    "slug": "tolland-ms",
@@ -16455,6 +17104,28 @@
    "printedAt": null,
    "district": "Torrington School District",
    "districtId": "0904590",
+   "state": "CT",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "torrington-ms-ct",
+   "name": "Torrington Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Torrington School District",
+   "districtId": "0904590",
+   "state": "CT",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "tourtellotte-mem-hs",
+   "name": "Tourtellotte Memorial High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Thompson School District",
+   "districtId": "0904530",
    "state": "CT",
    "sis": "PowerSchool"
   },
@@ -16855,6 +17526,17 @@
    "sis": null
   },
   {
+   "slug": "vernon-center-ms",
+   "name": "Vernon Center Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Vernon School District",
+   "districtId": "0904680",
+   "state": "CT",
+   "sis": "Aspen/X2"
+  },
+  {
    "slug": "vernon-township-hs",
    "name": "Vernon Township High School",
    "conferenceCard": true,
@@ -17053,6 +17735,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "w-woods-upper-es",
+   "name": "West Woods Upper Elementary School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Farmington School District",
+   "districtId": "0901560",
+   "state": "CT",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "wachusett-reg-hs",
    "name": "Wachusett Regional High",
    "conferenceCard": true,
@@ -17205,6 +17898,17 @@
    "districtId": "2509990",
    "state": "MA",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "walter-polson-ms",
+   "name": "Walter C. Polson Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Madison School District",
+   "districtId": "0902280",
+   "state": "CT",
+   "sis": "Infinite Campus"
   },
   {
    "slug": "waltham-sr-high",
@@ -17691,6 +18395,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "west-side-ms-ct",
+   "name": "West Side Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Waterbury School District",
+   "districtId": "0904830",
+   "state": "CT",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "westampton-towns-nj",
    "name": "Westampton Township Middle School",
    "conferenceCard": true,
@@ -17711,6 +18426,17 @@
    "districtId": "2512600",
    "state": "MA",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "westbrook-hs-ct",
+   "name": "Westbrook High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Westbrook School District",
+   "districtId": "0904980",
+   "state": "CT",
+   "sis": null
   },
   {
    "slug": "westbrook-ms-ct",
@@ -17867,6 +18593,17 @@
    "sis": null
   },
   {
+   "slug": "westside-middle-ct",
+   "name": "Westside Middle School Academy",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Danbury School District",
+   "districtId": "0901020",
+   "state": "CT",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "westwood-high-ma",
    "name": "Westwood High",
    "conferenceCard": true,
@@ -17953,6 +18690,17 @@
    "districtId": "3406660",
    "state": "NJ",
    "sis": null
+  },
+  {
+   "slug": "whisconier-ms",
+   "name": "Whisconier Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Brookfield School District",
+   "districtId": "0900540",
+   "state": "CT",
+   "sis": "PowerSchool"
   },
   {
    "slug": "whitin-intermediate",
@@ -18252,6 +19000,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "windham-ms-ct",
+   "name": "Windham Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Windham School District",
+   "districtId": "0905190",
+   "state": "CT",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "windham-tech-hs",
    "name": "Windham Technical High School",
    "conferenceCard": true,
@@ -18261,6 +19020,17 @@
    "districtId": "0900002",
    "state": "CT",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "windsor-locks-hs",
+   "name": "Windsor Locks High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Windsor Locks School District",
+   "districtId": "0905250",
+   "state": "CT",
+   "sis": null
   },
   {
    "slug": "windsor-locks-ms",
@@ -18428,6 +19198,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "woodbury-ms-ct",
+   "name": "Woodbury Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Regional School District 14",
+   "districtId": "0903536",
+   "state": "CT",
+   "sis": null
+  },
+  {
    "slug": "woodcliff-ms",
    "name": "Woodcliff Middle School",
    "conferenceCard": true,
@@ -18436,6 +19217,17 @@
    "district": "Woodcliff Lake School District",
    "districtId": "3418210",
    "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "woodland-reg-hs",
+   "name": "Woodland Regional High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Regional School District 16",
+   "districtId": "0903538",
+   "state": "CT",
    "sis": null
   },
   {
