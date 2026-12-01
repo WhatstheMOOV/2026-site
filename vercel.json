@@ -12,6 +12,14 @@
   ],
   "rewrites": [
     {
+      "source": "/e/:id",
+      "destination": "/api/example?slug=:id"
+    },
+    {
+      "source": "/e/:id/og.png",
+      "destination": "/api/og?slug=:id"
+    },
+    {
       "source": "/example/:slug/og.png",
       "destination": "/api/og?slug=:slug"
     },
@@ -26,10 +34,10 @@
   ],
   "functions": {
     "api/example.js": {
-      "includeFiles": "{example/index.html,data/national/index/*.json}"
+      "includeFiles": "{example/index.html,data/national/index/*.json,data/national/by-nces/*.json,data/national/legacy/*.json,data/national/sis-by-leaid.json}"
     },
     "api/og.js": {
-      "includeFiles": "{assets/fonts/*.woff,public/logos/bart.png,images/moov-logo.png,data/national/index/*.json}"
+      "includeFiles": "{assets/fonts/*.woff,public/logos/bart.png,images/moov-logo.png,data/national/index/*.json,data/national/by-nces/*.json,data/national/legacy/*.json,data/national/sis-by-leaid.json}"
     }
   }
 }

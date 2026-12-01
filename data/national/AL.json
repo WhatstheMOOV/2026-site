@@ -4,7 +4,7 @@
  "count": 681,
  "schools": [
   {
-   "slug": "abbeville-high-school-al",
+   "slug": "abbeville-hs-al",
    "name": "Abbeville High School",
    "nces": "010174000600",
    "state": "AL",
@@ -17,7 +17,7 @@
    "level": "high"
   },
   {
-   "slug": "academy-for-academics-and-arts-middle-school",
+   "slug": "acad-academics-a-al",
    "name": "Academy for Academics and Arts Middle School",
    "nces": "010180002478",
    "state": "AL",
@@ -30,7 +30,7 @@
    "level": "middle"
   },
   {
-   "slug": "academy-for-science-foreign-language-middle-school",
+   "slug": "acad-sci-foreign-al",
    "name": "Academy for Science Foreign Language Middle School",
    "nces": "010180002486",
    "state": "AL",
@@ -43,7 +43,7 @@
    "level": "middle"
   },
   {
-   "slug": "acceleration-day-and-evening-academy",
+   "slug": "acceleration-day-al",
    "name": "Acceleration Day and Evening Academy",
    "nces": "010019702432",
    "state": "AL",
@@ -56,7 +56,7 @@
    "level": "high"
   },
   {
-   "slug": "acceleration-preparatory-academy",
+   "slug": "acceleration-pre-al",
    "name": "Acceleration Preparatory Academy",
    "nces": "010019702527",
    "state": "AL",
@@ -69,7 +69,7 @@
    "level": "middle"
   },
   {
-   "slug": "addison-high-school-al",
+   "slug": "addison-hs-al",
    "name": "Addison High School",
    "nces": "010358001356",
    "state": "AL",
@@ -82,7 +82,7 @@
    "level": "high"
   },
   {
-   "slug": "alabama-aerospace-and-aviation-high-school",
+   "slug": "alabama-aerospac-al",
    "name": "Alabama Aerospace and Aviation High School",
    "nces": "010021302528",
    "state": "AL",
@@ -95,7 +95,7 @@
    "level": "high"
   },
   {
-   "slug": "albert-p-brewer-high-school",
+   "slug": "albert-brewer-hs",
    "name": "Albert P Brewer High School",
    "nces": "010248001696",
    "state": "AL",
@@ -108,7 +108,7 @@
    "level": "high"
   },
   {
-   "slug": "albertville-high-school",
+   "slug": "albertville-hs",
    "name": "Albertville High School",
    "nces": "010000500871",
    "state": "AL",
@@ -121,7 +121,7 @@
    "level": "high"
   },
   {
-   "slug": "albertville-innovation-academy",
+   "slug": "albertville-inno-al",
    "name": "Albertville Innovation Academy",
    "nces": "010000502699",
    "state": "AL",
@@ -134,7 +134,7 @@
    "level": "high"
   },
   {
-   "slug": "albertville-intermediate-school",
+   "slug": "albertville-is",
    "name": "Albertville Intermediate School",
    "nces": "010000500879",
    "state": "AL",
@@ -147,7 +147,7 @@
    "level": "middle"
   },
   {
-   "slug": "albertville-middle-school",
+   "slug": "albertville-ms",
    "name": "Albertville Middle School",
    "nces": "010000500870",
    "state": "AL",
@@ -160,7 +160,7 @@
    "level": "middle"
   },
   {
-   "slug": "alexander-city-middle-school",
+   "slug": "alexander-city-ms",
    "name": "Alexander City Middle School",
    "nces": "010003000001",
    "state": "AL",
@@ -173,7 +173,7 @@
    "level": "middle"
   },
   {
-   "slug": "alexandria-high-school",
+   "slug": "alexandria-hs",
    "name": "Alexandria High School",
    "nces": "010054000232",
    "state": "AL",
@@ -186,7 +186,7 @@
    "level": "high"
   },
   {
-   "slug": "alexandria-middle-school",
+   "slug": "alexandria-ms",
    "name": "Alexandria Middle School",
    "nces": "010054002429",
    "state": "AL",
@@ -199,7 +199,7 @@
    "level": "middle"
   },
   {
-   "slug": "aliceville-high-school",
+   "slug": "aliceville-hs",
    "name": "Aliceville High School",
    "nces": "010273001098",
    "state": "AL",
@@ -212,7 +212,7 @@
    "level": "high"
   },
   {
-   "slug": "allen-thornton-career-technical-center",
+   "slug": "allen-thornton-c-al",
    "name": "Allen Thornton Career Technical Center",
    "nces": "010201000762",
    "state": "AL",
@@ -225,7 +225,7 @@
    "level": "high"
   },
   {
-   "slug": "alma-bryant-high-school",
+   "slug": "alma-bryant-hs",
    "name": "Alma Bryant High School",
    "nces": "010237000989",
    "state": "AL",
@@ -238,7 +238,7 @@
    "level": "high"
   },
   {
-   "slug": "alternative-learning-center-seale-al",
+   "slug": "alternativ-seale-al",
    "name": "Alternative Learning Center",
    "nces": "010288001155",
    "state": "AL",
@@ -251,20 +251,7 @@
    "level": "high"
   },
   {
-   "slug": "alternative-learning-center-troy-al",
-   "name": "Alternative Learning Center",
-   "nces": "010333001395",
-   "state": "AL",
-   "city": "Troy",
-   "district": "Troy City",
-   "leaid": "0103330",
-   "zip": "36081",
-   "phone": "(334)566-7134",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "alternative-school-al",
+   "slug": "alternative-al",
    "name": "Alternative School",
    "nces": "010114000819",
    "state": "AL",
@@ -277,7 +264,20 @@
    "level": "high"
   },
   {
-   "slug": "andalusia-high-school",
+   "slug": "alternative-troy-al",
+   "name": "Alternative Learning Center",
+   "nces": "010333001395",
+   "state": "AL",
+   "city": "Troy",
+   "district": "Troy City",
+   "leaid": "0103330",
+   "zip": "36081",
+   "phone": "(334)566-7134",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "andalusia-hs",
    "name": "Andalusia High School",
    "nces": "010006000007",
    "state": "AL",
@@ -290,7 +290,7 @@
    "level": "high"
   },
   {
-   "slug": "andalusia-junior-high",
+   "slug": "andalusia-jhs",
    "name": "Andalusia Junior High",
    "nces": "010006000008",
    "state": "AL",
@@ -303,7 +303,7 @@
    "level": "middle"
   },
   {
-   "slug": "anniston-city-boot-camp-school",
+   "slug": "anniston-city-bo-al",
    "name": "Anniston City Boot Camp School",
    "nces": "010009001246",
    "state": "AL",
@@ -316,7 +316,7 @@
    "level": "high"
   },
   {
-   "slug": "anniston-high-school",
+   "slug": "anniston-hs",
    "name": "Anniston High School",
    "nces": "010009000011",
    "state": "AL",
@@ -329,7 +329,7 @@
    "level": "high"
   },
   {
-   "slug": "anniston-middle-school",
+   "slug": "anniston-ms",
    "name": "Anniston Middle School",
    "nces": "010009001725",
    "state": "AL",
@@ -355,7 +355,7 @@
    "level": "high"
   },
   {
-   "slug": "arab-junior-high-school",
+   "slug": "arab-jhs",
    "name": "Arab Junior High School",
    "nces": "010010000027",
    "state": "AL",
@@ -368,7 +368,7 @@
    "level": "middle"
   },
   {
-   "slug": "ardmore-high-school",
+   "slug": "ardmore-hs-al",
    "name": "Ardmore High School",
    "nces": "010210000797",
    "state": "AL",
@@ -381,7 +381,7 @@
    "level": "high"
   },
   {
-   "slug": "asbury-high-school",
+   "slug": "asbury-hs",
    "name": "Asbury High School",
    "nces": "010000600872",
    "state": "AL",
@@ -394,7 +394,7 @@
    "level": "high"
   },
   {
-   "slug": "ashford-high-school",
+   "slug": "ashford-hs",
    "name": "Ashford High School",
    "nces": "010177000611",
    "state": "AL",
@@ -407,7 +407,7 @@
    "level": "high"
   },
   {
-   "slug": "ashford-middle-school",
+   "slug": "ashford-ms",
    "name": "Ashford Middle School",
    "nces": "010177002511",
    "state": "AL",
@@ -420,7 +420,7 @@
    "level": "middle"
   },
   {
-   "slug": "ashville-high-school",
+   "slug": "ashville-hs",
    "name": "Ashville High School",
    "nces": "010306201362",
    "state": "AL",
@@ -433,7 +433,7 @@
    "level": "high"
   },
   {
-   "slug": "ashville-middle-school",
+   "slug": "ashville-ms",
    "name": "Ashville Middle School",
    "nces": "010306200322",
    "state": "AL",
@@ -446,7 +446,7 @@
    "level": "middle"
   },
   {
-   "slug": "athens-high-school-al",
+   "slug": "athens-hs-al",
    "name": "Athens High School",
    "nces": "010012001472",
    "state": "AL",
@@ -459,7 +459,7 @@
    "level": "high"
   },
   {
-   "slug": "athens-middle-school-al",
+   "slug": "athens-ms-al",
    "name": "Athens Middle School",
    "nces": "010012001473",
    "state": "AL",
@@ -472,7 +472,7 @@
    "level": "middle"
   },
   {
-   "slug": "auburn-high-school-al",
+   "slug": "auburn-hs-al",
    "name": "Auburn High School",
    "nces": "010021000036",
    "state": "AL",
@@ -485,7 +485,7 @@
    "level": "high"
   },
   {
-   "slug": "austin-high-school-al",
+   "slug": "austin-hs-al",
    "name": "Austin High School",
    "nces": "010117000426",
    "state": "AL",
@@ -498,7 +498,7 @@
    "level": "high"
   },
   {
-   "slug": "austin-middle-school-al",
+   "slug": "austin-ms-al",
    "name": "Austin Middle School",
    "nces": "010117000081",
    "state": "AL",
@@ -511,7 +511,7 @@
    "level": "middle"
   },
   {
-   "slug": "autauga-county-technology-center",
+   "slug": "autauga-co-techn-al",
    "name": "Autauga County Technology Center",
    "nces": "010024000590",
    "state": "AL",
@@ -524,7 +524,7 @@
    "level": "high"
   },
   {
-   "slug": "baker-high-school-al",
+   "slug": "baker-hs-al",
    "name": "Baker High School",
    "nces": "010237000899",
    "state": "AL",
@@ -537,7 +537,7 @@
    "level": "high"
   },
   {
-   "slug": "baldwin-art-and-academics-magnet",
+   "slug": "baldwin-art-acad-al",
    "name": "Baldwin Art and Academics Magnet",
    "nces": "010243001776",
    "state": "AL",
@@ -550,7 +550,7 @@
    "level": "middle"
   },
   {
-   "slug": "baldwin-county-high-school",
+   "slug": "baldwin-co-hs",
    "name": "Baldwin County High School",
    "nces": "010027001810",
    "state": "AL",
@@ -563,7 +563,7 @@
    "level": "high"
   },
   {
-   "slug": "baldwin-county-virtual-school",
+   "slug": "baldwin-co-virtual",
    "name": "Baldwin County Virtual School",
    "nces": "010027002443",
    "state": "AL",
@@ -576,7 +576,7 @@
    "level": "high"
   },
   {
-   "slug": "bankhead-middle-school",
+   "slug": "bankhead-ms",
    "name": "Bankhead Middle School",
    "nces": "010345001305",
    "state": "AL",
@@ -589,7 +589,7 @@
    "level": "middle"
   },
   {
-   "slug": "barbour-county-high-school",
+   "slug": "barbour-co-hs",
    "name": "Barbour County High School",
    "nces": "010030000074",
    "state": "AL",
@@ -602,7 +602,7 @@
    "level": "high"
   },
   {
-   "slug": "barton-academy-for-advanced-world-studies",
+   "slug": "barton-acad-adva-al",
    "name": "Barton Academy for Advanced World Studies",
    "nces": "010237002509",
    "state": "AL",
@@ -615,7 +615,7 @@
    "level": "middle"
   },
   {
-   "slug": "bay-minette-middle-school",
+   "slug": "bay-minette-ms",
    "name": "Bay Minette Middle School",
    "nces": "010027001859",
    "state": "AL",
@@ -628,7 +628,7 @@
    "level": "middle"
   },
   {
-   "slug": "bb-comer-memorial-high-school",
+   "slug": "bb-comer-mem-hs",
    "name": "BB Comer Memorial High School",
    "nces": "010318001210",
    "state": "AL",
@@ -641,7 +641,7 @@
    "level": "high"
   },
   {
-   "slug": "beauregard-high-school",
+   "slug": "beauregard-hs",
    "name": "Beauregard High School",
    "nces": "010207000790",
    "state": "AL",
@@ -654,7 +654,7 @@
    "level": "high"
   },
   {
-   "slug": "bellbrown-career-technical-center",
+   "slug": "bellbrown-career-al",
    "name": "BellBrown Career Technical Center",
    "nces": "010309001194",
    "state": "AL",
@@ -667,7 +667,7 @@
    "level": "high"
   },
   {
-   "slug": "bellingrath-middle-school",
+   "slug": "bellingrath-ms",
    "name": "Bellingrath Middle School",
    "nces": "010243000993",
    "state": "AL",
@@ -680,7 +680,7 @@
    "level": "middle"
   },
   {
-   "slug": "ben-c-rain-high-school",
+   "slug": "ben-c-rain-hs",
    "name": "Ben C Rain High School",
    "nces": "010237000898",
    "state": "AL",
@@ -693,7 +693,7 @@
    "level": "high"
   },
   {
-   "slug": "benjamin-russell-high-school",
+   "slug": "benjamin-russell-hs",
    "name": "Benjamin Russell High School",
    "nces": "010003000003",
    "state": "AL",
@@ -706,7 +706,7 @@
    "level": "high"
   },
   {
-   "slug": "bernice-j-causey-middle-school",
+   "slug": "bernice-causey-ms",
    "name": "Bernice J Causey Middle School",
    "nces": "010237001435",
    "state": "AL",
@@ -719,7 +719,7 @@
    "level": "middle"
   },
   {
-   "slug": "berry-high-school",
+   "slug": "berry-hs",
    "name": "Berry High School",
    "nces": "010147000521",
    "state": "AL",
@@ -732,7 +732,7 @@
    "level": "high"
   },
   {
-   "slug": "berry-middle-school",
+   "slug": "berry-ms",
    "name": "Berry Middle School",
    "nces": "010000700337",
    "state": "AL",
@@ -745,20 +745,7 @@
    "level": "middle"
   },
   {
-   "slug": "bessemer-center-for-technology",
-   "name": "Bessemer Center for Technology",
-   "nces": "010033001267",
-   "state": "AL",
-   "city": "Bessemer",
-   "district": "Bessemer City",
-   "leaid": "0100330",
-   "zip": "35022",
-   "phone": "(205)432-3805",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "bessemer-city-high-school",
+   "slug": "bessemer-city-hs-al",
    "name": "Bessemer City High School",
    "nces": "010033000087",
    "state": "AL",
@@ -771,7 +758,7 @@
    "level": "high"
   },
   {
-   "slug": "bessemer-city-middle-school",
+   "slug": "bessemer-city-ms-al",
    "name": "Bessemer City Middle School",
    "nces": "010033000086",
    "state": "AL",
@@ -784,7 +771,20 @@
    "level": "middle"
   },
   {
-   "slug": "beulah-high-school-al",
+   "slug": "bessemer-ctr-tec-al",
+   "name": "Bessemer Center for Technology",
+   "nces": "010033001267",
+   "state": "AL",
+   "city": "Bessemer",
+   "district": "Bessemer City",
+   "leaid": "0100330",
+   "zip": "35022",
+   "phone": "(205)432-3805",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "beulah-hs-al",
    "name": "Beulah High School",
    "nces": "010207000791",
    "state": "AL",
@@ -797,7 +797,7 @@
    "level": "high"
   },
   {
-   "slug": "bibb-county-career-academy",
+   "slug": "bibb-co-career-acad",
    "name": "Bibb County Career Academy",
    "nces": "010036000669",
    "state": "AL",
@@ -810,7 +810,7 @@
    "level": "high"
   },
   {
-   "slug": "bibb-county-high-school",
+   "slug": "bibb-county-hs",
    "name": "Bibb County High School",
    "nces": "010036000092",
    "state": "AL",
@@ -823,7 +823,7 @@
    "level": "high"
   },
   {
-   "slug": "blount-county-career-technical-center",
+   "slug": "blount-co-career-al",
    "name": "Blount County Career Technical Center",
    "nces": "010042000682",
    "state": "AL",
@@ -849,7 +849,7 @@
    "level": "high"
   },
   {
-   "slug": "boaz-middle-school",
+   "slug": "boaz-ms",
    "name": "Boaz Middle School",
    "nces": "010001200123",
    "state": "AL",
@@ -862,7 +862,7 @@
    "level": "middle"
   },
   {
-   "slug": "bob-jones-high-school",
+   "slug": "bob-jones-hs",
    "name": "Bob Jones High School",
    "nces": "010000800831",
    "state": "AL",
@@ -875,33 +875,7 @@
    "level": "high"
   },
   {
-   "slug": "booker-t-washington-high-al",
-   "name": "Booker T Washington High",
-   "nces": "010219001811",
-   "state": "AL",
-   "city": "Tuskegee",
-   "district": "Macon County",
-   "leaid": "0102190",
-   "zip": "36083",
-   "phone": "(334)727-0073",
-   "enrollment": 656,
-   "level": "high"
-  },
-  {
-   "slug": "booker-t-washington-magnet-high-school",
-   "name": "Booker T Washington Magnet High School",
-   "nces": "010243000504",
-   "state": "AL",
-   "city": "Montgomery",
-   "district": "Montgomery County",
-   "leaid": "0102430",
-   "zip": "36116",
-   "phone": "(334)269-3617",
-   "enrollment": 492,
-   "level": "high"
-  },
-  {
-   "slug": "booker-t-washington-middle-school",
+   "slug": "booker-wa-mobile-al",
    "name": "Booker T Washington Middle School",
    "nces": "010237000901",
    "state": "AL",
@@ -914,7 +888,33 @@
    "level": "middle"
   },
   {
-   "slug": "bragg-middle-school",
+   "slug": "booker-wa-montgo-al",
+   "name": "Booker T Washington Magnet High School",
+   "nces": "010243000504",
+   "state": "AL",
+   "city": "Montgomery",
+   "district": "Montgomery County",
+   "leaid": "0102430",
+   "zip": "36116",
+   "phone": "(334)269-3617",
+   "enrollment": 492,
+   "level": "high"
+  },
+  {
+   "slug": "booker-washingto-al",
+   "name": "Booker T Washington High",
+   "nces": "010219001811",
+   "state": "AL",
+   "city": "Tuskegee",
+   "district": "Macon County",
+   "leaid": "0102190",
+   "zip": "36083",
+   "phone": "(334)727-0073",
+   "enrollment": 656,
+   "level": "high"
+  },
+  {
+   "slug": "bragg-ms",
    "name": "Bragg Middle School",
    "nces": "010192000689",
    "state": "AL",
@@ -927,7 +927,7 @@
    "level": "middle"
   },
   {
-   "slug": "brewbaker-middle-school",
+   "slug": "brewbaker-ms",
    "name": "Brewbaker Middle School",
    "nces": "010243001563",
    "state": "AL",
@@ -940,7 +940,7 @@
    "level": "middle"
   },
   {
-   "slug": "brewbaker-technology-magnet-high-school",
+   "slug": "brewbaker-techno-al",
    "name": "Brewbaker Technology Magnet High School",
    "nces": "010243001457",
    "state": "AL",
@@ -953,7 +953,7 @@
    "level": "high"
   },
   {
-   "slug": "brewton-middle-school",
+   "slug": "brewton-ms",
    "name": "Brewton Middle School",
    "nces": "010045000215",
    "state": "AL",
@@ -979,7 +979,7 @@
    "level": "high"
   },
   {
-   "slug": "bridgeport-middle-school-al",
+   "slug": "bridgeport-ms-al",
    "name": "Bridgeport Middle School",
    "nces": "010183000655",
    "state": "AL",
@@ -992,7 +992,7 @@
    "level": "middle"
   },
   {
-   "slug": "brindlee-mountain-high-school",
+   "slug": "brindlee-mountai-al",
    "name": "Brindlee Mountain High School",
    "nces": "010000601585",
    "state": "AL",
@@ -1005,7 +1005,7 @@
    "level": "high"
   },
   {
-   "slug": "brooks-high-school",
+   "slug": "brooks-hs",
    "name": "Brooks High School",
    "nces": "010201000764",
    "state": "AL",
@@ -1018,7 +1018,7 @@
    "level": "high"
   },
   {
-   "slug": "brookwood-high-school-al",
+   "slug": "brookwood-hs-al",
    "name": "Brookwood High School",
    "nces": "010339001274",
    "state": "AL",
@@ -1031,7 +1031,7 @@
    "level": "high"
   },
   {
-   "slug": "brookwood-middle-school-al",
+   "slug": "brookwood-ms-al",
    "name": "Brookwood Middle School",
    "nces": "010339001540",
    "state": "AL",
@@ -1044,7 +1044,7 @@
    "level": "middle"
   },
   {
-   "slug": "buckhorn-high-school",
+   "slug": "buckhorn-hs",
    "name": "Buckhorn High School",
    "nces": "010222001683",
    "state": "AL",
@@ -1057,7 +1057,7 @@
    "level": "high"
   },
   {
-   "slug": "buckhorn-middle-school",
+   "slug": "buckhorn-ms",
    "name": "Buckhorn Middle School",
    "nces": "010222002163",
    "state": "AL",
@@ -1070,7 +1070,7 @@
    "level": "middle"
   },
   {
-   "slug": "bullock-county-career-technical-center",
+   "slug": "bullock-co-caree-al",
    "name": "Bullock County Career Technical Center",
    "nces": "010048000688",
    "state": "AL",
@@ -1083,7 +1083,7 @@
    "level": "high"
   },
   {
-   "slug": "bullock-county-high-school",
+   "slug": "bullock-co-hs",
    "name": "Bullock County High School",
    "nces": "010048000218",
    "state": "AL",
@@ -1096,7 +1096,7 @@
    "level": "high"
   },
   {
-   "slug": "burns-middle-school-al",
+   "slug": "burns-ms-al",
    "name": "Burns Middle School",
    "nces": "010237000990",
    "state": "AL",
@@ -1109,7 +1109,7 @@
    "level": "middle"
   },
   {
-   "slug": "bush-hills-steam-academy",
+   "slug": "bush-hills-steam-al",
    "name": "Bush Hills STEAM Academy",
    "nces": "010039002204",
    "state": "AL",
@@ -1122,7 +1122,7 @@
    "level": "middle"
   },
   {
-   "slug": "butler-county-area-vocational-school",
+   "slug": "butler-co-area-voc",
    "name": "Butler County Area Vocational School",
    "nces": "010051000690",
    "state": "AL",
@@ -1148,7 +1148,7 @@
    "level": "high"
   },
   {
-   "slug": "c-j-donald-middle-school",
+   "slug": "c-j-donald-ms",
    "name": "C J Donald Middle School",
    "nces": "010144000515",
    "state": "AL",
@@ -1187,7 +1187,7 @@
    "level": "middle"
   },
   {
-   "slug": "calhoun-county-career-technical-center",
+   "slug": "calhoun-co-caree-al",
    "name": "Calhoun County Career Technical Center",
    "nces": "010054000708",
    "state": "AL",
@@ -1200,7 +1200,7 @@
    "level": "high"
   },
   {
-   "slug": "calhoun-high-school-al",
+   "slug": "calhoun-hs-al",
    "name": "Calhoun High School",
    "nces": "010216000815",
    "state": "AL",
@@ -1213,7 +1213,7 @@
    "level": "high"
   },
   {
-   "slug": "calloway-smith-middle-school",
+   "slug": "calloway-smith-ms",
    "name": "Calloway Smith Middle School",
    "nces": "010237000992",
    "state": "AL",
@@ -1226,7 +1226,7 @@
    "level": "middle"
   },
   {
-   "slug": "camden-school-of-arts-technology",
+   "slug": "camden-arts-tech-al",
    "name": "Camden School of Arts Technology",
    "nces": "010351001809",
    "state": "AL",
@@ -1239,7 +1239,7 @@
    "level": "middle"
   },
   {
-   "slug": "capitol-heights-middle-school",
+   "slug": "capitol-heights-ms",
    "name": "Capitol Heights Middle School",
    "nces": "010243000995",
    "state": "AL",
@@ -1252,7 +1252,7 @@
    "level": "middle"
   },
   {
-   "slug": "carbon-hill-high-school",
+   "slug": "carbon-hill-hs",
    "name": "Carbon Hill High School",
    "nces": "010345000135",
    "state": "AL",
@@ -1265,7 +1265,7 @@
    "level": "high"
   },
   {
-   "slug": "career-academies-of-decatur",
+   "slug": "career-academies-al",
    "name": "Career Academies of Decatur",
    "nces": "010117002710",
    "state": "AL",
@@ -1278,7 +1278,7 @@
    "level": "high"
   },
   {
-   "slug": "career-technical-center-attalla-al",
+   "slug": "career-te-attall-al",
    "name": "Career Technical Center",
    "nces": "010138000853",
    "state": "AL",
@@ -1291,7 +1291,7 @@
    "level": "high"
   },
   {
-   "slug": "career-technical-center-decatur-al",
+   "slug": "career-te-decatu-al",
    "name": "Career Technical Center",
    "nces": "010117002457",
    "state": "AL",
@@ -1304,7 +1304,7 @@
    "level": "high"
   },
   {
-   "slug": "career-technical-education-center",
+   "slug": "career-tech-educ-al",
    "name": "Career Technical Education Center",
    "nces": "010303001190",
    "state": "AL",
@@ -1317,7 +1317,7 @@
    "level": "high"
   },
   {
-   "slug": "carr-middle-school",
+   "slug": "carr-ms",
    "name": "Carr Middle School",
    "nces": "010243002152",
    "state": "AL",
@@ -1330,20 +1330,7 @@
    "level": "middle"
   },
   {
-   "slug": "carroll-high-school-al",
-   "name": "Carroll High School",
-   "nces": "010264001080",
-   "state": "AL",
-   "city": "Ozark",
-   "district": "Ozark City",
-   "leaid": "0102640",
-   "zip": "36360",
-   "phone": "(334)774-4915",
-   "enrollment": 640,
-   "level": "high"
-  },
-  {
-   "slug": "carroll-high-school-career-center",
+   "slug": "carroll-high-car-al",
    "name": "Carroll High School Career Center",
    "nces": "010264001386",
    "state": "AL",
@@ -1356,7 +1343,20 @@
    "level": "high"
   },
   {
-   "slug": "carver-senior-high-school",
+   "slug": "carroll-hs-al",
+   "name": "Carroll High School",
+   "nces": "010264001080",
+   "state": "AL",
+   "city": "Ozark",
+   "district": "Ozark City",
+   "leaid": "0102640",
+   "zip": "36360",
+   "phone": "(334)774-4915",
+   "enrollment": 640,
+   "level": "high"
+  },
+  {
+   "slug": "carver-shs",
    "name": "Carver Senior High School",
    "nces": "010243001015",
    "state": "AL",
@@ -1382,7 +1382,7 @@
    "level": "middle"
   },
   {
-   "slug": "center-point-high-school",
+   "slug": "center-point-hs",
    "name": "Center Point High School",
    "nces": "010192000702",
    "state": "AL",
@@ -1395,7 +1395,7 @@
    "level": "high"
   },
   {
-   "slug": "central-baldwin-middle-school",
+   "slug": "central-baldwin-ms",
    "name": "Central Baldwin Middle School",
    "nces": "010027000162",
    "state": "AL",
@@ -1408,7 +1408,7 @@
    "level": "middle"
   },
   {
-   "slug": "central-high-school-florence-al",
+   "slug": "central-h-floren-al",
    "name": "Central High School",
    "nces": "010201000765",
    "state": "AL",
@@ -1421,7 +1421,7 @@
    "level": "high"
   },
   {
-   "slug": "central-high-school-hayneville-al",
+   "slug": "central-h-haynev-al",
    "name": "Central High School",
    "nces": "010216000817",
    "state": "AL",
@@ -1434,20 +1434,7 @@
    "level": "high"
   },
   {
-   "slug": "central-high-school-of-clay-county",
-   "name": "Central High School of Clay County",
-   "nces": "010075002210",
-   "state": "AL",
-   "city": "Lineville",
-   "district": "Clay County",
-   "leaid": "0100750",
-   "zip": "36266",
-   "phone": "(256)396-1400",
-   "enrollment": 533,
-   "level": "high"
-  },
-  {
-   "slug": "central-high-school-phenix-city-al",
+   "slug": "central-h-phenix-al",
    "name": "Central High School",
    "nces": "010270001088",
    "state": "AL",
@@ -1460,7 +1447,7 @@
    "level": "high"
   },
   {
-   "slug": "central-high-school-rockford-al",
+   "slug": "central-h-rockfo-al",
    "name": "Central High School",
    "nces": "010090001749",
    "state": "AL",
@@ -1473,7 +1460,7 @@
    "level": "high"
   },
   {
-   "slug": "central-high-school-tuscaloosa-al",
+   "slug": "central-h-tuscal-al",
    "name": "Central High School",
    "nces": "010336001608",
    "state": "AL",
@@ -1486,7 +1473,20 @@
    "level": "high"
   },
   {
-   "slug": "central-jr-high-school-of-clay-county",
+   "slug": "central-high-cla-al",
+   "name": "Central High School of Clay County",
+   "nces": "010075002210",
+   "state": "AL",
+   "city": "Lineville",
+   "district": "Clay County",
+   "leaid": "0100750",
+   "zip": "36266",
+   "phone": "(256)396-1400",
+   "enrollment": 533,
+   "level": "high"
+  },
+  {
+   "slug": "central-jr-high-al",
    "name": "Central Jr High School of Clay County",
    "nces": "010075002205",
    "state": "AL",
@@ -1499,7 +1499,7 @@
    "level": "middle"
   },
   {
-   "slug": "centre-middle-school",
+   "slug": "centre-ms",
    "name": "Centre Middle School",
    "nces": "010063000276",
    "state": "AL",
@@ -1512,7 +1512,7 @@
    "level": "middle"
   },
   {
-   "slug": "centreville-middle-school-al",
+   "slug": "centreville-ms-al",
    "name": "Centreville Middle School",
    "nces": "010036000094",
    "state": "AL",
@@ -1525,7 +1525,7 @@
    "level": "middle"
   },
   {
-   "slug": "cf-vigor-high-school",
+   "slug": "cf-vigor-hs",
    "name": "CF Vigor High School",
    "nces": "010237000964",
    "state": "AL",
@@ -1538,7 +1538,7 @@
    "level": "high"
   },
   {
-   "slug": "challenger-middle-school-al",
+   "slug": "challenger-ms-al",
    "name": "Challenger Middle School",
    "nces": "010180001774",
    "state": "AL",
@@ -1551,7 +1551,7 @@
    "level": "middle"
   },
   {
-   "slug": "chapman-middle-school-al",
+   "slug": "chapman-ms-al",
    "name": "Chapman Middle School",
    "nces": "010180001527",
    "state": "AL",
@@ -1564,33 +1564,7 @@
    "level": "middle"
   },
   {
-   "slug": "charles-henderson-high-school",
-   "name": "Charles Henderson High School",
-   "nces": "010333001602",
-   "state": "AL",
-   "city": "Troy",
-   "district": "Troy City",
-   "leaid": "0103330",
-   "zip": "36081",
-   "phone": "(334)566-3510",
-   "enrollment": 546,
-   "level": "high"
-  },
-  {
-   "slug": "charles-henderson-middle",
-   "name": "Charles Henderson Middle",
-   "nces": "010333001603",
-   "state": "AL",
-   "city": "Troy",
-   "district": "Troy City",
-   "leaid": "0103330",
-   "zip": "36081",
-   "phone": "(334)566-5770",
-   "enrollment": 263,
-   "level": "middle"
-  },
-  {
-   "slug": "charles-r-drew-middle-school",
+   "slug": "charles-drew-ms-al",
    "name": "Charles R Drew Middle School",
    "nces": "010318001211",
    "state": "AL",
@@ -1603,7 +1577,33 @@
    "level": "middle"
   },
   {
-   "slug": "chelsea-high-school-al",
+   "slug": "charles-hen-troy-al",
+   "name": "Charles Henderson Middle",
+   "nces": "010333001603",
+   "state": "AL",
+   "city": "Troy",
+   "district": "Troy City",
+   "leaid": "0103330",
+   "zip": "36081",
+   "phone": "(334)566-5770",
+   "enrollment": 263,
+   "level": "middle"
+  },
+  {
+   "slug": "charles-henderso-al",
+   "name": "Charles Henderson High School",
+   "nces": "010333001602",
+   "state": "AL",
+   "city": "Troy",
+   "district": "Troy City",
+   "leaid": "0103330",
+   "zip": "36081",
+   "phone": "(334)566-3510",
+   "enrollment": 546,
+   "level": "high"
+  },
+  {
+   "slug": "chelsea-hs-al",
    "name": "Chelsea High School",
    "nces": "010303001171",
    "state": "AL",
@@ -1616,7 +1616,7 @@
    "level": "high"
   },
   {
-   "slug": "chelsea-middle-school",
+   "slug": "chelsea-ms-al",
    "name": "Chelsea Middle School",
    "nces": "010303000031",
    "state": "AL",
@@ -1629,7 +1629,7 @@
    "level": "middle"
   },
   {
-   "slug": "cherokee-county-career-technology-center",
+   "slug": "cherokee-co-care-al",
    "name": "Cherokee County Career Technology Center",
    "nces": "010063000741",
    "state": "AL",
@@ -1642,7 +1642,7 @@
    "level": "high"
   },
   {
-   "slug": "cherokee-county-high-school",
+   "slug": "cherokee-co-hs",
    "name": "Cherokee County High School",
    "nces": "010063000278",
    "state": "AL",
@@ -1655,7 +1655,7 @@
    "level": "high"
   },
   {
-   "slug": "cherokee-high-school-al",
+   "slug": "cherokee-hs-al",
    "name": "Cherokee High School",
    "nces": "010084000333",
    "state": "AL",
@@ -1668,7 +1668,7 @@
    "level": "high"
   },
   {
-   "slug": "chickasaw-city-high-school",
+   "slug": "chickasaw-city-hs",
    "name": "Chickasaw City High School",
    "nces": "010018802194",
    "state": "AL",
@@ -1681,7 +1681,7 @@
    "level": "high"
   },
   {
-   "slug": "chickasaw-middle-school",
+   "slug": "chickasaw-ms",
    "name": "Chickasaw Middle School",
    "nces": "010018802428",
    "state": "AL",
@@ -1694,7 +1694,7 @@
    "level": "middle"
   },
   {
-   "slug": "childersburg-high-school",
+   "slug": "childersburg-hs",
    "name": "Childersburg High School",
    "nces": "010318001213",
    "state": "AL",
@@ -1707,7 +1707,7 @@
    "level": "high"
   },
   {
-   "slug": "childersburg-middle-school",
+   "slug": "childersburg-ms",
    "name": "Childersburg Middle School",
    "nces": "010318001756",
    "state": "AL",
@@ -1720,7 +1720,7 @@
    "level": "middle"
   },
   {
-   "slug": "chilton-county-alternative-school",
+   "slug": "chilton-co-alter-al",
    "name": "Chilton County Alternative School",
    "nces": "010066002190",
    "state": "AL",
@@ -1733,7 +1733,7 @@
    "level": "high"
   },
   {
-   "slug": "chilton-county-high-school",
+   "slug": "chilton-co-hs",
    "name": "Chilton County High School",
    "nces": "010066001491",
    "state": "AL",
@@ -1746,7 +1746,7 @@
    "level": "high"
   },
   {
-   "slug": "choctaw-county-high-school-al",
+   "slug": "choctaw-co-hs-al",
    "name": "Choctaw County High School",
    "nces": "010069000291",
    "state": "AL",
@@ -1759,7 +1759,7 @@
    "level": "high"
   },
   {
-   "slug": "citronelle-center-for-advanced-technology",
+   "slug": "citronelle-ctr-a-al",
    "name": "Citronelle Center for Advanced Technology",
    "nces": "010237002477",
    "state": "AL",
@@ -1772,7 +1772,7 @@
    "level": "high"
   },
   {
-   "slug": "citronelle-high-school",
+   "slug": "citronelle-hs",
    "name": "Citronelle High School",
    "nces": "010237000906",
    "state": "AL",
@@ -1798,7 +1798,7 @@
    "level": "middle"
   },
   {
-   "slug": "cl-scarborough-model-middle-school",
+   "slug": "cl-scarborough-m-al",
    "name": "CL Scarborough Model Middle School",
    "nces": "010237000954",
    "state": "AL",
@@ -1811,7 +1811,7 @@
    "level": "middle"
   },
   {
-   "slug": "clanton-intermediate-school",
+   "slug": "clanton-is",
    "name": "Clanton Intermediate School",
    "nces": "010066001431",
    "state": "AL",
@@ -1824,7 +1824,7 @@
    "level": "middle"
   },
   {
-   "slug": "clanton-middle-school",
+   "slug": "clanton-ms",
    "name": "Clanton Middle School",
    "nces": "010066000287",
    "state": "AL",
@@ -1837,7 +1837,7 @@
    "level": "middle"
   },
   {
-   "slug": "clarke-county-high-school",
+   "slug": "clarke-county-hs-al",
    "name": "Clarke County High School",
    "nces": "010072000298",
    "state": "AL",
@@ -1850,7 +1850,7 @@
    "level": "high"
   },
   {
-   "slug": "clarkshaw-magnet-school",
+   "slug": "clarkshaw-magnet",
    "name": "ClarkShaw Magnet School",
    "nces": "010237000931",
    "state": "AL",
@@ -1863,7 +1863,7 @@
    "level": "middle"
   },
   {
-   "slug": "clay-county-career-development-center",
+   "slug": "clay-co-career-d-al",
    "name": "Clay County Career Development Center",
    "nces": "010075002666",
    "state": "AL",
@@ -1876,7 +1876,7 @@
    "level": "high"
   },
   {
-   "slug": "claychalkville-high-school",
+   "slug": "claychalkville-hs",
    "name": "ClayChalkville High School",
    "nces": "010192000469",
    "state": "AL",
@@ -1889,7 +1889,7 @@
    "level": "high"
   },
   {
-   "slug": "claychalkville-middle-school",
+   "slug": "claychalkville-ms",
    "name": "ClayChalkville Middle School",
    "nces": "010192000472",
    "state": "AL",
@@ -1902,7 +1902,7 @@
    "level": "middle"
   },
   {
-   "slug": "cleburne-county-alternative-school",
+   "slug": "cleburne-co-alte-al",
    "name": "Cleburne County Alternative School",
    "nces": "010078002361",
    "state": "AL",
@@ -1915,7 +1915,7 @@
    "level": "high"
   },
   {
-   "slug": "cleburne-county-career-technical-school",
+   "slug": "cleburne-co-care-al",
    "name": "Cleburne County Career Technical School",
    "nces": "010078000768",
    "state": "AL",
@@ -1928,7 +1928,7 @@
    "level": "high"
   },
   {
-   "slug": "cleburne-county-high-school",
+   "slug": "cleburne-co-hs",
    "name": "Cleburne County High School",
    "nces": "010078000318",
    "state": "AL",
@@ -1941,7 +1941,7 @@
    "level": "high"
   },
   {
-   "slug": "cleburne-county-middle-school",
+   "slug": "cleburne-co-ms",
    "name": "Cleburne County Middle School",
    "nces": "010078001671",
    "state": "AL",
@@ -1954,7 +1954,7 @@
    "level": "middle"
   },
   {
-   "slug": "clements-high-school",
+   "slug": "clements-hs",
    "name": "Clements High School",
    "nces": "010210000799",
    "state": "AL",
@@ -1967,7 +1967,7 @@
    "level": "high"
   },
   {
-   "slug": "cleveland-high-school-al",
+   "slug": "cleveland-hs-al",
    "name": "Cleveland High School",
    "nces": "010042000206",
    "state": "AL",
@@ -1980,7 +1980,7 @@
    "level": "high"
   },
   {
-   "slug": "colbert-county-high-school",
+   "slug": "colbert-co-hs",
    "name": "Colbert County High School",
    "nces": "010084000334",
    "state": "AL",
@@ -1993,7 +1993,7 @@
    "level": "high"
   },
   {
-   "slug": "colbert-heights-high-school",
+   "slug": "colbert-heights-hs",
    "name": "Colbert Heights High School",
    "nces": "010084000335",
    "state": "AL",
@@ -2006,7 +2006,7 @@
    "level": "high"
   },
   {
-   "slug": "cold-springs-high-school",
+   "slug": "cold-springs-hs-al",
    "name": "Cold Springs High School",
    "nces": "010102000374",
    "state": "AL",
@@ -2019,7 +2019,7 @@
    "level": "high"
   },
   {
-   "slug": "college-and-career-academy",
+   "slug": "college-career-acad",
    "name": "College and Career Academy",
    "nces": "010171000875",
    "state": "AL",
@@ -2032,7 +2032,7 @@
    "level": "high"
   },
   {
-   "slug": "collins-intermediate-school",
+   "slug": "collins-is",
    "name": "Collins Intermediate School",
    "nces": "010294001486",
    "state": "AL",
@@ -2045,7 +2045,7 @@
    "level": "middle"
   },
   {
-   "slug": "collinsriverside-middle-school",
+   "slug": "collinsriverside-ms",
    "name": "CollinsRiverside Middle School",
    "nces": "010339001289",
    "state": "AL",
@@ -2058,7 +2058,7 @@
    "level": "middle"
   },
   {
-   "slug": "columbia-high-school-al",
+   "slug": "columbia-hs-al",
    "name": "Columbia High School",
    "nces": "010180001651",
    "state": "AL",
@@ -2071,7 +2071,7 @@
    "level": "high"
   },
   {
-   "slug": "columbiana-middle-school",
+   "slug": "columbiana-ms",
    "name": "Columbiana Middle School",
    "nces": "010303001173",
    "state": "AL",
@@ -2084,7 +2084,7 @@
    "level": "middle"
   },
   {
-   "slug": "conecuh-county-area-vocational-center",
+   "slug": "conecuh-co-area-al",
    "name": "Conecuh County Area Vocational Center",
    "nces": "010087002519",
    "state": "AL",
@@ -2097,7 +2097,7 @@
    "level": "high"
   },
   {
-   "slug": "continuous-learning-center",
+   "slug": "continuous-learn-al",
    "name": "Continuous Learning Center",
    "nces": "010237001686",
    "state": "AL",
@@ -2110,7 +2110,7 @@
    "level": "high"
   },
   {
-   "slug": "coppinville-school",
+   "slug": "coppinville",
    "name": "Coppinville School",
    "nces": "010132000474",
    "state": "AL",
@@ -2123,7 +2123,7 @@
    "level": "middle"
   },
   {
-   "slug": "cordova-high-school-al",
+   "slug": "cordova-hs-al",
    "name": "Cordova High School",
    "nces": "010345001308",
    "state": "AL",
@@ -2136,7 +2136,7 @@
    "level": "high"
   },
   {
-   "slug": "corner-high-school",
+   "slug": "corner-hs",
    "name": "Corner High School",
    "nces": "010192000698",
    "state": "AL",
@@ -2149,7 +2149,7 @@
    "level": "high"
   },
   {
-   "slug": "corner-middle-school",
+   "slug": "corner-ms",
    "name": "Corner Middle School",
    "nces": "010192002174",
    "state": "AL",
@@ -2162,7 +2162,7 @@
    "level": "middle"
   },
   {
-   "slug": "cottonwood-high-school",
+   "slug": "cottonwood-hs",
    "name": "Cottonwood High School",
    "nces": "010177000612",
    "state": "AL",
@@ -2175,7 +2175,7 @@
    "level": "high"
   },
   {
-   "slug": "crenshaw-county-career-academy",
+   "slug": "crenshaw-co-care-al",
    "name": "Crenshaw County Career Academy",
    "nces": "010096000801",
    "state": "AL",
@@ -2188,7 +2188,7 @@
    "level": "high"
   },
   {
-   "slug": "crossroads-school",
+   "slug": "crossroads-al",
    "name": "Crossroads School",
    "nces": "010000702359",
    "state": "AL",
@@ -2201,7 +2201,7 @@
    "level": "high"
   },
   {
-   "slug": "crossville-high-school",
+   "slug": "crossville-hs",
    "name": "Crossville High School",
    "nces": "010114001860",
    "state": "AL",
@@ -2214,7 +2214,7 @@
    "level": "high"
   },
   {
-   "slug": "crossville-middle-school",
+   "slug": "crossville-ms",
    "name": "Crossville Middle School",
    "nces": "010114002357",
    "state": "AL",
@@ -2227,7 +2227,7 @@
    "level": "middle"
   },
   {
-   "slug": "cullman-area-resource-education",
+   "slug": "cullman-area-res-al",
    "name": "Cullman Area Resource Education",
    "nces": "010102001567",
    "state": "AL",
@@ -2240,7 +2240,7 @@
    "level": "high"
   },
   {
-   "slug": "cullman-area-technology-academy",
+   "slug": "cullman-area-tec-al",
    "name": "Cullman Area Technology Academy",
    "nces": "010102000803",
    "state": "AL",
@@ -2253,7 +2253,7 @@
    "level": "high"
   },
   {
-   "slug": "cullman-city-career-tech",
+   "slug": "cullman-city-car-al",
    "name": "Cullman City Career Tech",
    "nces": "010099001323",
    "state": "AL",
@@ -2266,7 +2266,7 @@
    "level": "high"
   },
   {
-   "slug": "cullman-high-school",
+   "slug": "cullman-hs",
    "name": "Cullman High School",
    "nces": "010099000370",
    "state": "AL",
@@ -2279,7 +2279,7 @@
    "level": "high"
   },
   {
-   "slug": "cullman-middle-school",
+   "slug": "cullman-ms",
    "name": "Cullman Middle School",
    "nces": "010099000369",
    "state": "AL",
@@ -2292,7 +2292,7 @@
    "level": "middle"
   },
   {
-   "slug": "curry-high-school",
+   "slug": "curry-hs",
    "name": "Curry High School",
    "nces": "010345001310",
    "state": "AL",
@@ -2305,7 +2305,7 @@
    "level": "high"
   },
   {
-   "slug": "curry-middle-school",
+   "slug": "curry-ms",
    "name": "Curry Middle School",
    "nces": "010345001703",
    "state": "AL",
@@ -2318,7 +2318,7 @@
    "level": "middle"
   },
   {
-   "slug": "d-a-smith-middle-school",
+   "slug": "d-a-smith-ms",
    "name": "D A Smith Middle School",
    "nces": "010264001081",
    "state": "AL",
@@ -2331,7 +2331,7 @@
    "level": "middle"
   },
   {
-   "slug": "dadeville-high-school",
+   "slug": "dadeville-hs",
    "name": "Dadeville High School",
    "nces": "010321001229",
    "state": "AL",
@@ -2344,7 +2344,7 @@
    "level": "high"
   },
   {
-   "slug": "dale-county-high-school",
+   "slug": "dale-county-hs",
    "name": "Dale County High School",
    "nces": "010105000389",
    "state": "AL",
@@ -2357,7 +2357,7 @@
    "level": "high"
   },
   {
-   "slug": "daleville-high-school",
+   "slug": "daleville-hs",
    "name": "Daleville High School",
    "nces": "010108000394",
    "state": "AL",
@@ -2370,7 +2370,7 @@
    "level": "high"
   },
   {
-   "slug": "daleville-middle-school",
+   "slug": "daleville-ms",
    "name": "Daleville Middle School",
    "nces": "010108002497",
    "state": "AL",
@@ -2383,7 +2383,7 @@
    "level": "middle"
   },
   {
-   "slug": "dallas-county-career-technical-center",
+   "slug": "dallas-co-career-al",
    "name": "Dallas County Career Technical Center",
    "nces": "010111000818",
    "state": "AL",
@@ -2396,7 +2396,7 @@
    "level": "high"
   },
   {
-   "slug": "dallas-county-high-school",
+   "slug": "dallas-county-hs",
    "name": "Dallas County High School",
    "nces": "010111000397",
    "state": "AL",
@@ -2409,7 +2409,7 @@
    "level": "high"
   },
   {
-   "slug": "danville-high-school-al",
+   "slug": "danville-hs-al",
    "name": "Danville High School",
    "nces": "010248001042",
    "state": "AL",
@@ -2422,7 +2422,7 @@
    "level": "high"
   },
   {
-   "slug": "danville-middle-school-al",
+   "slug": "danville-ms-al",
    "name": "Danville Middle School",
    "nces": "010248000574",
    "state": "AL",
@@ -2435,7 +2435,7 @@
    "level": "middle"
   },
   {
-   "slug": "daphne-high-school",
+   "slug": "daphne-hs",
    "name": "Daphne High School",
    "nces": "010027001759",
    "state": "AL",
@@ -2448,7 +2448,7 @@
    "level": "high"
   },
   {
-   "slug": "daphne-middle-school",
+   "slug": "daphne-ms",
    "name": "Daphne Middle School",
    "nces": "010027000013",
    "state": "AL",
@@ -2461,7 +2461,7 @@
    "level": "middle"
   },
   {
-   "slug": "dauphin-junior-high-school",
+   "slug": "dauphin-jhs",
    "name": "Dauphin Junior High School",
    "nces": "010132000475",
    "state": "AL",
@@ -2474,7 +2474,7 @@
    "level": "middle"
   },
   {
-   "slug": "davisemerson-middle-school",
+   "slug": "davisemerson-ms",
    "name": "DavisEmerson Middle School",
    "nces": "010339002088",
    "state": "AL",
@@ -2487,7 +2487,7 @@
    "level": "middle"
   },
   {
-   "slug": "decatur-high-developmental",
+   "slug": "decatur-high-dev-al",
    "name": "Decatur High Developmental",
    "nces": "010117002175",
    "state": "AL",
@@ -2500,7 +2500,7 @@
    "level": "high"
   },
   {
-   "slug": "decatur-high-school-al",
+   "slug": "decatur-hs-al",
    "name": "Decatur High School",
    "nces": "010117000429",
    "state": "AL",
@@ -2513,7 +2513,7 @@
    "level": "high"
   },
   {
-   "slug": "decatur-middle-school-al",
+   "slug": "decatur-ms-al",
    "name": "Decatur Middle School",
    "nces": "010117000433",
    "state": "AL",
@@ -2526,7 +2526,7 @@
    "level": "middle"
   },
   {
-   "slug": "dekalb-technical-center",
+   "slug": "dekalb-tech-ctr",
    "name": "Dekalb Technical Center",
    "nces": "010114000832",
    "state": "AL",
@@ -2539,7 +2539,7 @@
    "level": "high"
   },
   {
-   "slug": "demopolis-high-school",
+   "slug": "demopolis-hs",
    "name": "Demopolis High School",
    "nces": "010120000148",
    "state": "AL",
@@ -2552,7 +2552,7 @@
    "level": "high"
   },
   {
-   "slug": "demopolis-middle-school",
+   "slug": "demopolis-ms",
    "name": "Demopolis Middle School",
    "nces": "010120000439",
    "state": "AL",
@@ -2565,7 +2565,7 @@
    "level": "middle"
   },
   {
-   "slug": "denton-magnet-school-of-technology",
+   "slug": "denton-magnet-te-al",
    "name": "Denton Magnet School of Technology",
    "nces": "010237000897",
    "state": "AL",
@@ -2578,7 +2578,7 @@
    "level": "middle"
   },
   {
-   "slug": "deshler-career-technical-center",
+   "slug": "deshler-career-t-al",
    "name": "Deshler Career Technical Center",
    "nces": "010342001400",
    "state": "AL",
@@ -2591,7 +2591,7 @@
    "level": "high"
   },
   {
-   "slug": "deshler-high-school-al",
+   "slug": "deshler-hs-al",
    "name": "Deshler High School",
    "nces": "010342001297",
    "state": "AL",
@@ -2604,7 +2604,7 @@
    "level": "high"
   },
   {
-   "slug": "deshler-middle-school",
+   "slug": "deshler-ms",
    "name": "Deshler Middle School",
    "nces": "010342001298",
    "state": "AL",
@@ -2617,7 +2617,7 @@
    "level": "middle"
   },
   {
-   "slug": "discovery-middle-school-al",
+   "slug": "discovery-ms-al",
    "name": "Discovery Middle School",
    "nces": "010000800495",
    "state": "AL",
@@ -2643,7 +2643,7 @@
    "level": "high"
   },
   {
-   "slug": "dothan-6th-grade-center",
+   "slug": "dothan-6th-grade-al",
    "name": "Dothan 6th Grade Center",
    "nces": "010123000447",
    "state": "AL",
@@ -2656,7 +2656,7 @@
    "level": "middle"
   },
   {
-   "slug": "dothan-city-virtual-school",
+   "slug": "dothan-city-virtual",
    "name": "Dothan City Virtual School",
    "nces": "010123002512",
    "state": "AL",
@@ -2669,7 +2669,7 @@
    "level": "high"
   },
   {
-   "slug": "dothan-high-school",
+   "slug": "dothan-hs",
    "name": "Dothan High School",
    "nces": "010123001501",
    "state": "AL",
@@ -2682,7 +2682,7 @@
    "level": "high"
   },
   {
-   "slug": "dothan-preparatory-academy",
+   "slug": "dothan-prep-acad",
    "name": "Dothan Preparatory Academy",
    "nces": "010123002480",
    "state": "AL",
@@ -2695,7 +2695,7 @@
    "level": "middle"
   },
   {
-   "slug": "dothan-technology-center",
+   "slug": "dothan-technolog-al",
    "name": "Dothan Technology Center",
    "nces": "010123001349",
    "state": "AL",
@@ -2708,7 +2708,7 @@
    "level": "high"
   },
   {
-   "slug": "double-springs-middle-school",
+   "slug": "double-springs-ms",
    "name": "Double Springs Middle School",
    "nces": "010358001464",
    "state": "AL",
@@ -2721,7 +2721,7 @@
    "level": "middle"
   },
   {
-   "slug": "douglas-high-school-al",
+   "slug": "douglas-hs-al",
    "name": "Douglas High School",
    "nces": "010000600878",
    "state": "AL",
@@ -2734,7 +2734,7 @@
    "level": "high"
   },
   {
-   "slug": "douglas-middle-school-al",
+   "slug": "douglas-ms-al",
    "name": "Douglas Middle School",
    "nces": "010000601812",
    "state": "AL",
@@ -2747,7 +2747,7 @@
    "level": "middle"
   },
   {
-   "slug": "downtown-educational-center",
+   "slug": "downtown-educati-al",
    "name": "Downtown Educational Center",
    "nces": "010162001646",
    "state": "AL",
@@ -2760,7 +2760,7 @@
    "level": "high"
   },
   {
-   "slug": "drake-middle-school",
+   "slug": "drake-ms",
    "name": "Drake Middle School",
    "nces": "010021000041",
    "state": "AL",
@@ -2773,7 +2773,7 @@
    "level": "middle"
   },
   {
-   "slug": "dunbar-creative-performing-arts",
+   "slug": "dunbar-creative-al",
    "name": "Dunbar Creative Performing Arts",
    "nces": "010237000916",
    "state": "AL",
@@ -2786,7 +2786,7 @@
    "level": "middle"
   },
   {
-   "slug": "duncanville-middle-school",
+   "slug": "duncanville-ms",
    "name": "Duncanville Middle School",
    "nces": "010339001882",
    "state": "AL",
@@ -2799,7 +2799,7 @@
    "level": "middle"
   },
   {
-   "slug": "dupuy-alternative-school",
+   "slug": "dupuy-alternative",
    "name": "Dupuy Alternative School",
    "nces": "010039001288",
    "state": "AL",
@@ -2812,7 +2812,7 @@
    "level": "high"
   },
   {
-   "slug": "duran-junior-high-school",
+   "slug": "duran-jhs",
    "name": "Duran Junior High School",
    "nces": "010265001570",
    "state": "AL",
@@ -2825,7 +2825,7 @@
    "level": "middle"
   },
   {
-   "slug": "e-h-gentry-technical-facility",
+   "slug": "e-gentry-tech-fa-al",
    "name": "E H Gentry Technical Facility",
    "nces": "010000901406",
    "state": "AL",
@@ -2838,33 +2838,7 @@
    "level": "high"
   },
   {
-   "slug": "east-lawrence-high-school",
-   "name": "East Lawrence High School",
-   "nces": "010204001546",
-   "state": "AL",
-   "city": "Trinity",
-   "district": "Lawrence County",
-   "leaid": "0102040",
-   "zip": "35673",
-   "phone": "(256)905-2430",
-   "enrollment": 408,
-   "level": "high"
-  },
-  {
-   "slug": "east-lawrence-middle-school",
-   "name": "East Lawrence Middle School",
-   "nces": "010204000778",
-   "state": "AL",
-   "city": "Trinity",
-   "district": "Lawrence County",
-   "leaid": "0102040",
-   "zip": "35673",
-   "phone": "(256)905-2420",
-   "enrollment": 409,
-   "level": "middle"
-  },
-  {
-   "slug": "east-limestone-high-school",
+   "slug": "e-limestone-hs",
    "name": "East Limestone High School",
    "nces": "010210000800",
    "state": "AL",
@@ -2877,7 +2851,33 @@
    "level": "high"
   },
   {
-   "slug": "east-samford-school",
+   "slug": "east-lawrence-hs",
+   "name": "East Lawrence High School",
+   "nces": "010204001546",
+   "state": "AL",
+   "city": "Trinity",
+   "district": "Lawrence County",
+   "leaid": "0102040",
+   "zip": "35673",
+   "phone": "(256)905-2430",
+   "enrollment": 408,
+   "level": "high"
+  },
+  {
+   "slug": "east-lawrence-ms",
+   "name": "East Lawrence Middle School",
+   "nces": "010204000778",
+   "state": "AL",
+   "city": "Trinity",
+   "district": "Lawrence County",
+   "leaid": "0102040",
+   "zip": "35673",
+   "phone": "(256)905-2420",
+   "enrollment": 409,
+   "level": "middle"
+  },
+  {
+   "slug": "east-samford",
    "name": "East Samford School",
    "nces": "010021002440",
    "state": "AL",
@@ -2890,7 +2890,7 @@
    "level": "middle"
   },
   {
-   "slug": "eastwood-middle-school-al",
+   "slug": "eastwood-ms-al",
    "name": "Eastwood Middle School",
    "nces": "010336001255",
    "state": "AL",
@@ -2903,7 +2903,7 @@
    "level": "middle"
   },
   {
-   "slug": "echols-middle-school",
+   "slug": "echols-ms",
    "name": "Echols Middle School",
    "nces": "010339001462",
    "state": "AL",
@@ -2916,7 +2916,7 @@
    "level": "middle"
   },
   {
-   "slug": "eclectic-middle-school",
+   "slug": "eclectic-ms",
    "name": "Eclectic Middle School",
    "nces": "010129001432",
    "state": "AL",
@@ -2929,7 +2929,7 @@
    "level": "middle"
   },
   {
-   "slug": "eden-area-technical-center",
+   "slug": "eden-area-tech-ctr",
    "name": "Eden Area Technical Center",
    "nces": "010306201180",
    "state": "AL",
@@ -2942,7 +2942,7 @@
    "level": "high"
   },
   {
-   "slug": "edward-bell-career-technical-center",
+   "slug": "edward-bell-care-al",
    "name": "Edward Bell Career Technical Center",
    "nces": "010321002364",
    "state": "AL",
@@ -2951,6 +2951,19 @@
    "leaid": "0103210",
    "zip": "36850",
    "phone": "(256)896-0160",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "elba-career-acad",
+   "name": "The Elba Career Academy",
+   "nces": "010126001354",
+   "state": "AL",
+   "city": "Elba",
+   "district": "Elba City",
+   "leaid": "0101260",
+   "zip": "36323",
+   "phone": "(334)897-3000",
    "enrollment": null,
    "level": "high"
   },
@@ -2968,7 +2981,7 @@
    "level": "high"
   },
   {
-   "slug": "elberta-high-school",
+   "slug": "elberta-hs",
    "name": "Elberta High School",
    "nces": "010027000057",
    "state": "AL",
@@ -2981,7 +2994,7 @@
    "level": "high"
   },
   {
-   "slug": "elberta-middle-school",
+   "slug": "elberta-ms",
    "name": "Elberta Middle School",
    "nces": "010027002490",
    "state": "AL",
@@ -2994,7 +3007,7 @@
    "level": "middle"
   },
   {
-   "slug": "elkmont-high-school",
+   "slug": "elkmont-hs",
    "name": "Elkmont High School",
    "nces": "010210001549",
    "state": "AL",
@@ -3007,20 +3020,7 @@
    "level": "high"
   },
   {
-   "slug": "elmore-county-high-school",
-   "name": "Elmore County High School",
-   "nces": "010129000463",
-   "state": "AL",
-   "city": "Eclectic",
-   "district": "Elmore County",
-   "leaid": "0101290",
-   "zip": "36024",
-   "phone": "(334)541-3661",
-   "enrollment": 494,
-   "level": "high"
-  },
-  {
-   "slug": "elmore-county-technical-center",
+   "slug": "elmore-co-tech-ctr",
    "name": "Elmore County Technical Center",
    "nces": "010129000834",
    "state": "AL",
@@ -3033,7 +3033,20 @@
    "level": "high"
   },
   {
-   "slug": "empower-community-school-upper-campus",
+   "slug": "elmore-county-hs",
+   "name": "Elmore County High School",
+   "nces": "010129000463",
+   "state": "AL",
+   "city": "Eclectic",
+   "district": "Elmore County",
+   "leaid": "0101290",
+   "zip": "36024",
+   "phone": "(334)541-3661",
+   "enrollment": 494,
+   "level": "high"
+  },
+  {
+   "slug": "empower-comm-upper",
    "name": "Empower Community School Upper Campus",
    "nces": "010358202713",
    "state": "AL",
@@ -3046,7 +3059,7 @@
    "level": "middle"
   },
   {
-   "slug": "enterprise-career-and-technology-center",
+   "slug": "enterprise-caree-al",
    "name": "Enterprise Career and Technology Center",
    "nces": "010132002455",
    "state": "AL",
@@ -3059,7 +3072,7 @@
    "level": "high"
   },
   {
-   "slug": "enterprise-high-school-al",
+   "slug": "enterprise-hs-al",
    "name": "Enterprise High School",
    "nces": "010132000476",
    "state": "AL",
@@ -3072,7 +3085,7 @@
    "level": "high"
   },
   {
-   "slug": "erwin-middle-school",
+   "slug": "erwin-ms",
    "name": "Erwin Middle School",
    "nces": "010192002182",
    "state": "AL",
@@ -3085,7 +3098,7 @@
    "level": "middle"
   },
   {
-   "slug": "escambia-county-high-school",
+   "slug": "escambia-co-hs",
    "name": "Escambia County High School",
    "nces": "010135000484",
    "state": "AL",
@@ -3098,7 +3111,7 @@
    "level": "high"
   },
   {
-   "slug": "escambia-county-middle-school",
+   "slug": "escambia-co-ms",
    "name": "Escambia County Middle School",
    "nces": "010135000485",
    "state": "AL",
@@ -3111,7 +3124,7 @@
    "level": "middle"
   },
   {
-   "slug": "escambiabrewton-career-technical-center",
+   "slug": "escambiabrewton-al",
    "name": "EscambiaBrewton Career Technical Center",
    "nces": "010135000841",
    "state": "AL",
@@ -3124,7 +3137,7 @@
    "level": "high"
   },
   {
-   "slug": "etowah-high-school-al",
+   "slug": "etowah-hs-al",
    "name": "Etowah High School",
    "nces": "010018000033",
    "state": "AL",
@@ -3137,7 +3150,7 @@
    "level": "high"
   },
   {
-   "slug": "etowah-middle-school",
+   "slug": "etowah-ms",
    "name": "Etowah Middle School",
    "nces": "010018000034",
    "state": "AL",
@@ -3150,7 +3163,7 @@
    "level": "middle"
   },
   {
-   "slug": "eufaula-high-school",
+   "slug": "eufaula-hs-al",
    "name": "Eufaula High School",
    "nces": "010141000511",
    "state": "AL",
@@ -3163,7 +3176,7 @@
    "level": "high"
   },
   {
-   "slug": "evelyn-d-houston-elementary-school",
+   "slug": "evelyn-houston-es",
    "name": "Evelyn D Houston Elementary School",
    "nces": "010315001724",
    "state": "AL",
@@ -3176,7 +3189,7 @@
    "level": "middle"
   },
   {
-   "slug": "evening-educational-options",
+   "slug": "evening-educatio-al",
    "name": "Evening Educational Options",
    "nces": "010237002177",
    "state": "AL",
@@ -3202,7 +3215,7 @@
    "level": "high"
   },
   {
-   "slug": "fairfield-area-vocational-school",
+   "slug": "fairfield-area-voc",
    "name": "Fairfield Area Vocational School",
    "nces": "010144001363",
    "state": "AL",
@@ -3215,7 +3228,7 @@
    "level": "high"
   },
   {
-   "slug": "fairfield-high-preparatory-school",
+   "slug": "fairfield-high-prep",
    "name": "Fairfield High Preparatory School",
    "nces": "010144000516",
    "state": "AL",
@@ -3228,7 +3241,7 @@
    "level": "high"
   },
   {
-   "slug": "fairhope-high-school",
+   "slug": "fairhope-hs",
    "name": "Fairhope High School",
    "nces": "010027000100",
    "state": "AL",
@@ -3241,7 +3254,7 @@
    "level": "high"
   },
   {
-   "slug": "fairhope-middle-school",
+   "slug": "fairhope-ms",
    "name": "Fairhope Middle School",
    "nces": "010027000059",
    "state": "AL",
@@ -3254,7 +3267,7 @@
    "level": "middle"
   },
   {
-   "slug": "fairview-high-school-al",
+   "slug": "fairview-hs-al",
    "name": "Fairview High School",
    "nces": "010102000377",
    "state": "AL",
@@ -3267,7 +3280,7 @@
    "level": "high"
   },
   {
-   "slug": "fairview-middle-school-al",
+   "slug": "fairview-ms-al",
    "name": "Fairview Middle School",
    "nces": "010102000400",
    "state": "AL",
@@ -3280,7 +3293,7 @@
    "level": "middle"
   },
   {
-   "slug": "falkville-high-school",
+   "slug": "falkville-hs",
    "name": "Falkville High School",
    "nces": "010248001044",
    "state": "AL",
@@ -3293,7 +3306,7 @@
    "level": "high"
   },
   {
-   "slug": "fayette-county-high-school-al",
+   "slug": "fayette-co-hs-al",
    "name": "Fayette County High School",
    "nces": "010147001787",
    "state": "AL",
@@ -3306,7 +3319,7 @@
    "level": "high"
   },
   {
-   "slug": "fayette-middle-school",
+   "slug": "fayette-ms",
    "name": "Fayette Middle School",
    "nces": "010147000523",
    "state": "AL",
@@ -3319,7 +3332,7 @@
    "level": "middle"
   },
   {
-   "slug": "flomaton-high-school",
+   "slug": "flomaton-hs",
    "name": "Flomaton High School",
    "nces": "010135000487",
    "state": "AL",
@@ -3332,7 +3345,7 @@
    "level": "high"
   },
   {
-   "slug": "florala-high-school",
+   "slug": "florala-hs",
    "name": "Florala High School",
    "nces": "010093000360",
    "state": "AL",
@@ -3345,7 +3358,7 @@
    "level": "high"
   },
   {
-   "slug": "florence-high-school-al",
+   "slug": "florence-hs-al",
    "name": "Florence High School",
    "nces": "010153000528",
    "state": "AL",
@@ -3358,7 +3371,7 @@
    "level": "high"
   },
   {
-   "slug": "florence-learning-center",
+   "slug": "florence-learnin-al",
    "name": "Florence Learning Center",
    "nces": "010153001644",
    "state": "AL",
@@ -3371,7 +3384,7 @@
    "level": "high"
   },
   {
-   "slug": "florence-middle-school-al",
+   "slug": "florence-ms-al",
    "name": "Florence Middle School",
    "nces": "010153000536",
    "state": "AL",
@@ -3384,7 +3397,7 @@
    "level": "middle"
   },
   {
-   "slug": "floyd-middle-school-al",
+   "slug": "floyd-ms-al",
    "name": "Floyd Middle School",
    "nces": "010243001013",
    "state": "AL",
@@ -3397,7 +3410,7 @@
    "level": "middle"
   },
   {
-   "slug": "foley-high-school",
+   "slug": "foley-hs",
    "name": "Foley High School",
    "nces": "010027001784",
    "state": "AL",
@@ -3410,7 +3423,7 @@
    "level": "high"
   },
   {
-   "slug": "foley-middle-school-al",
+   "slug": "foley-ms-al",
    "name": "Foley Middle School",
    "nces": "010027000060",
    "state": "AL",
@@ -3423,7 +3436,7 @@
    "level": "middle"
   },
   {
-   "slug": "fort-payne-high-school",
+   "slug": "fort-payne-hs",
    "name": "Fort Payne High School",
    "nces": "010156000538",
    "state": "AL",
@@ -3436,7 +3449,7 @@
    "level": "high"
   },
   {
-   "slug": "fort-payne-middle-school",
+   "slug": "fort-payne-ms",
    "name": "Fort Payne Middle School",
    "nces": "010156001750",
    "state": "AL",
@@ -3462,7 +3475,7 @@
    "level": "middle"
   },
   {
-   "slug": "franklin-county-career-technical-center",
+   "slug": "franklin-co-care-al",
    "name": "Franklin County Career Technical Center",
    "nces": "010159000860",
    "state": "AL",
@@ -3475,7 +3488,7 @@
    "level": "high"
   },
   {
-   "slug": "fultondale-high-school",
+   "slug": "fultondale-hs",
    "name": "Fultondale High School",
    "nces": "010192000704",
    "state": "AL",
@@ -3488,7 +3501,7 @@
    "level": "high"
   },
   {
-   "slug": "gadsden-city-high-school",
+   "slug": "gadsden-city-hs",
    "name": "Gadsden City High School",
    "nces": "010162001824",
    "state": "AL",
@@ -3501,7 +3514,7 @@
    "level": "high"
   },
   {
-   "slug": "gadsden-middle-school",
+   "slug": "gadsden-ms",
    "name": "Gadsden Middle School",
    "nces": "010162000553",
    "state": "AL",
@@ -3514,7 +3527,7 @@
    "level": "middle"
   },
   {
-   "slug": "gardendale-high-school",
+   "slug": "gardendale-hs",
    "name": "Gardendale High School",
    "nces": "010192000706",
    "state": "AL",
@@ -3527,7 +3540,7 @@
    "level": "high"
   },
   {
-   "slug": "gaston-high-school",
+   "slug": "gaston-hs",
    "name": "Gaston High School",
    "nces": "010138000496",
    "state": "AL",
@@ -3553,7 +3566,7 @@
    "level": "high"
   },
   {
-   "slug": "geneva-county-high-school",
+   "slug": "geneva-county-hs",
    "name": "Geneva County High School",
    "nces": "010166000570",
    "state": "AL",
@@ -3566,7 +3579,7 @@
    "level": "high"
   },
   {
-   "slug": "geneva-county-middle-school",
+   "slug": "geneva-county-ms",
    "name": "Geneva County Middle School",
    "nces": "010166001792",
    "state": "AL",
@@ -3579,7 +3592,7 @@
    "level": "middle"
   },
   {
-   "slug": "geneva-high-school-al",
+   "slug": "geneva-hs-al",
    "name": "Geneva High School",
    "nces": "010164000567",
    "state": "AL",
@@ -3592,7 +3605,7 @@
    "level": "high"
   },
   {
-   "slug": "geneva-middle-school-al",
+   "slug": "geneva-ms-al",
    "name": "Geneva Middle School",
    "nces": "010164001788",
    "state": "AL",
@@ -3605,7 +3618,7 @@
    "level": "middle"
   },
   {
-   "slug": "geneva-regional-career-technical-center",
+   "slug": "geneva-reg-caree-al",
    "name": "Geneva Regional Career Technical Center",
    "nces": "010166002418",
    "state": "AL",
@@ -3618,20 +3631,7 @@
    "level": "high"
   },
   {
-   "slug": "george-h-bryant-vocationalagricultural-center",
-   "name": "George H Bryant VocationalAgricultural Center",
-   "nces": "010237001086",
-   "state": "AL",
-   "city": "Irvington",
-   "district": "Mobile County",
-   "leaid": "0102370",
-   "zip": "36544",
-   "phone": "(251)957-2845",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "george-p-austin-junior-high-school",
+   "slug": "george-austin-jhs",
    "name": "George P Austin Junior High School",
    "nces": "010213000811",
    "state": "AL",
@@ -3644,7 +3644,20 @@
    "level": "middle"
   },
   {
-   "slug": "george-w-long-high-school",
+   "slug": "george-bryant-vo-al",
+   "name": "George H Bryant VocationalAgricultural Center",
+   "nces": "010237001086",
+   "state": "AL",
+   "city": "Irvington",
+   "district": "Mobile County",
+   "leaid": "0102370",
+   "zip": "36544",
+   "phone": "(251)957-2845",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "george-w-long-hs",
    "name": "George W Long High School",
    "nces": "010105000390",
    "state": "AL",
@@ -3657,7 +3670,7 @@
    "level": "high"
   },
   {
-   "slug": "george-washington-carver-high-school",
+   "slug": "george-washingto-al",
    "name": "George Washington Carver High School",
    "nces": "010039001468",
    "state": "AL",
@@ -3670,7 +3683,7 @@
    "level": "high"
   },
   {
-   "slug": "glencoe-high-school-al",
+   "slug": "glencoe-hs-al",
    "name": "Glencoe High School",
    "nces": "010138000498",
    "state": "AL",
@@ -3683,7 +3696,7 @@
    "level": "high"
   },
   {
-   "slug": "glencoe-middle-school",
+   "slug": "glencoe-ms",
    "name": "Glencoe Middle School",
    "nces": "010138001507",
    "state": "AL",
@@ -3696,7 +3709,7 @@
    "level": "middle"
   },
   {
-   "slug": "good-hope-high-school",
+   "slug": "good-hope-hs",
    "name": "Good Hope High School",
    "nces": "010102000379",
    "state": "AL",
@@ -3709,7 +3722,7 @@
    "level": "high"
   },
   {
-   "slug": "good-hope-middle-school-al",
+   "slug": "good-hope-ms-al",
    "name": "Good Hope Middle School",
    "nces": "010102000413",
    "state": "AL",
@@ -3722,7 +3735,7 @@
    "level": "middle"
   },
   {
-   "slug": "goodwyn-middle-school",
+   "slug": "goodwyn-ms",
    "name": "Goodwyn Middle School",
    "nces": "010243001017",
    "state": "AL",
@@ -3735,7 +3748,7 @@
    "level": "middle"
   },
   {
-   "slug": "gordo-high-school",
+   "slug": "gordo-hs",
    "name": "Gordo High School",
    "nces": "010273001104",
    "state": "AL",
@@ -3748,7 +3761,7 @@
    "level": "high"
   },
   {
-   "slug": "goshen-high-school-al",
+   "slug": "goshen-hs-al",
    "name": "Goshen High School",
    "nces": "010279001114",
    "state": "AL",
@@ -3761,7 +3774,7 @@
    "level": "high"
   },
   {
-   "slug": "grand-bay-middle-school",
+   "slug": "grand-bay-ms",
    "name": "Grand Bay Middle School",
    "nces": "010237000938",
    "state": "AL",
@@ -3774,7 +3787,7 @@
    "level": "middle"
   },
   {
-   "slug": "green-acres-middle-school",
+   "slug": "green-acres-ms-al",
    "name": "Green Acres Middle School",
    "nces": "010039000133",
    "state": "AL",
@@ -3787,7 +3800,7 @@
    "level": "middle"
   },
   {
-   "slug": "greene-county-career-center-al",
+   "slug": "greene-co-career-al",
    "name": "Greene County Career Center",
    "nces": "010168002181",
    "state": "AL",
@@ -3800,7 +3813,7 @@
    "level": "high"
   },
   {
-   "slug": "greene-county-high-school-al",
+   "slug": "greene-county-hs-al",
    "name": "Greene County High School",
    "nces": "010168000576",
    "state": "AL",
@@ -3813,7 +3826,7 @@
    "level": "high"
   },
   {
-   "slug": "greensboro-high-school",
+   "slug": "greensboro-hs",
    "name": "Greensboro High School",
    "nces": "010171002162",
    "state": "AL",
@@ -3826,7 +3839,7 @@
    "level": "high"
   },
   {
-   "slug": "greensboro-middle-school",
+   "slug": "greensboro-ms",
    "name": "Greensboro Middle School",
    "nces": "010171002156",
    "state": "AL",
@@ -3839,7 +3852,7 @@
    "level": "middle"
   },
   {
-   "slug": "greenville-high-school-al",
+   "slug": "greenville-hs-al",
    "name": "Greenville High School",
    "nces": "010051000226",
    "state": "AL",
@@ -3852,7 +3865,7 @@
    "level": "high"
   },
   {
-   "slug": "greenville-middle-school-al",
+   "slug": "greenville-ms-al",
    "name": "Greenville Middle School",
    "nces": "010051000228",
    "state": "AL",
@@ -3865,7 +3878,7 @@
    "level": "middle"
   },
   {
-   "slug": "gulf-shores-high-school",
+   "slug": "gulf-shores-hs",
    "name": "Gulf Shores High School",
    "nces": "010020202473",
    "state": "AL",
@@ -3878,7 +3891,7 @@
    "level": "high"
   },
   {
-   "slug": "gulf-shores-middle-school",
+   "slug": "gulf-shores-ms",
    "name": "Gulf Shores Middle School",
    "nces": "010020202471",
    "state": "AL",
@@ -3891,7 +3904,7 @@
    "level": "middle"
   },
   {
-   "slug": "guntersville-high-school",
+   "slug": "guntersville-hs",
    "name": "Guntersville High School",
    "nces": "010169000582",
    "state": "AL",
@@ -3904,7 +3917,7 @@
    "level": "high"
   },
   {
-   "slug": "guntersville-middle-school",
+   "slug": "guntersville-ms",
    "name": "Guntersville Middle School",
    "nces": "010169000579",
    "state": "AL",
@@ -3917,7 +3930,7 @@
    "level": "middle"
   },
   {
-   "slug": "hackleburg-high-school",
+   "slug": "hackleburg-hs",
    "name": "Hackleburg High School",
    "nces": "010231000866",
    "state": "AL",
@@ -3930,7 +3943,7 @@
    "level": "high"
   },
   {
-   "slug": "hale-county-high-school",
+   "slug": "hale-county-hs",
    "name": "Hale County High School",
    "nces": "010171000588",
    "state": "AL",
@@ -3943,7 +3956,7 @@
    "level": "high"
   },
   {
-   "slug": "hale-county-middle-school",
+   "slug": "hale-county-ms",
    "name": "Hale County Middle School",
    "nces": "010171002411",
    "state": "AL",
@@ -3956,7 +3969,7 @@
    "level": "middle"
   },
   {
-   "slug": "haleyville-center-of-technology",
+   "slug": "haleyville-ctr-t-al",
    "name": "Haleyville Center of Technology",
    "nces": "010172001370",
    "state": "AL",
@@ -3969,7 +3982,7 @@
    "level": "high"
   },
   {
-   "slug": "haleyville-high-school",
+   "slug": "haleyville-hs",
    "name": "Haleyville High School",
    "nces": "010172000594",
    "state": "AL",
@@ -3982,7 +3995,7 @@
    "level": "high"
   },
   {
-   "slug": "haleyville-middle-school",
+   "slug": "haleyville-ms",
    "name": "Haleyville Middle School",
    "nces": "010172001885",
    "state": "AL",
@@ -3995,7 +4008,7 @@
    "level": "middle"
   },
   {
-   "slug": "hamilton-high-school-al",
+   "slug": "hamilton-hs-al",
    "name": "Hamilton High School",
    "nces": "010231000868",
    "state": "AL",
@@ -4008,7 +4021,7 @@
    "level": "high"
   },
   {
-   "slug": "hamilton-middle-school-al",
+   "slug": "hamilton-ms-al",
    "name": "Hamilton Middle School",
    "nces": "010231000867",
    "state": "AL",
@@ -4021,7 +4034,7 @@
    "level": "middle"
   },
   {
-   "slug": "hampton-cove-middle-school",
+   "slug": "hampton-cove-ms",
    "name": "Hampton Cove Middle School",
    "nces": "010180002093",
    "state": "AL",
@@ -4034,7 +4047,7 @@
    "level": "middle"
   },
   {
-   "slug": "hanceville-high-school",
+   "slug": "hanceville-hs",
    "name": "Hanceville High School",
    "nces": "010102000380",
    "state": "AL",
@@ -4047,7 +4060,7 @@
    "level": "high"
   },
   {
-   "slug": "hanceville-middle-school",
+   "slug": "hanceville-ms",
    "name": "Hanceville Middle School",
    "nces": "010102000420",
    "state": "AL",
@@ -4060,7 +4073,7 @@
    "level": "middle"
   },
   {
-   "slug": "handley-high-school",
+   "slug": "handley-hs",
    "name": "Handley High School",
    "nces": "010285001126",
    "state": "AL",
@@ -4073,7 +4086,7 @@
    "level": "high"
   },
   {
-   "slug": "handley-middle-school",
+   "slug": "handley-ms",
    "name": "Handley Middle School",
    "nces": "010285001127",
    "state": "AL",
@@ -4086,7 +4099,7 @@
    "level": "middle"
   },
   {
-   "slug": "hartselle-high-school",
+   "slug": "hartselle-hs",
    "name": "Hartselle High School",
    "nces": "010173000599",
    "state": "AL",
@@ -4099,7 +4112,7 @@
    "level": "high"
   },
   {
-   "slug": "hartselle-intermediate-school",
+   "slug": "hartselle-is",
    "name": "Hartselle Intermediate School",
    "nces": "010173002356",
    "state": "AL",
@@ -4112,7 +4125,7 @@
    "level": "middle"
   },
   {
-   "slug": "hartselle-junior-high-school",
+   "slug": "hartselle-jhs",
    "name": "Hartselle Junior High School",
    "nces": "010173000598",
    "state": "AL",
@@ -4125,7 +4138,7 @@
    "level": "middle"
   },
   {
-   "slug": "hatton-high-school",
+   "slug": "hatton-hs",
    "name": "Hatton High School",
    "nces": "010204000780",
    "state": "AL",
@@ -4138,7 +4151,7 @@
    "level": "high"
   },
   {
-   "slug": "hayden-high-school-al",
+   "slug": "hayden-hs-al",
    "name": "Hayden High School",
    "nces": "010042000208",
    "state": "AL",
@@ -4151,7 +4164,7 @@
    "level": "high"
   },
   {
-   "slug": "hayden-middle-school-al",
+   "slug": "hayden-ms-al",
    "name": "Hayden Middle School",
    "nces": "010042001870",
    "state": "AL",
@@ -4164,7 +4177,7 @@
    "level": "middle"
   },
   {
-   "slug": "hayneville-middle-school",
+   "slug": "hayneville-ms",
    "name": "Hayneville Middle School",
    "nces": "010216001636",
    "state": "AL",
@@ -4177,7 +4190,7 @@
    "level": "middle"
   },
   {
-   "slug": "hazel-green-high-school",
+   "slug": "hazel-green-hs",
    "name": "Hazel Green High School",
    "nces": "010222000836",
    "state": "AL",
@@ -4190,7 +4203,7 @@
    "level": "high"
   },
   {
-   "slug": "headland-high-school",
+   "slug": "headland-hs",
    "name": "Headland High School",
    "nces": "010174000604",
    "state": "AL",
@@ -4203,7 +4216,7 @@
    "level": "high"
   },
   {
-   "slug": "headland-middle-school",
+   "slug": "headland-ms",
    "name": "Headland Middle School",
    "nces": "010174000605",
    "state": "AL",
@@ -4216,7 +4229,7 @@
    "level": "middle"
   },
   {
-   "slug": "helena-high-school-al",
+   "slug": "helena-hs-al",
    "name": "Helena High School",
    "nces": "010303002191",
    "state": "AL",
@@ -4242,7 +4255,7 @@
    "level": "middle"
   },
   {
-   "slug": "hewitttrussville-high-school",
+   "slug": "hewitttrussville-hs",
    "name": "HewittTrussville High School",
    "nces": "010001301682",
    "state": "AL",
@@ -4255,7 +4268,7 @@
    "level": "high"
   },
   {
-   "slug": "hewitttrussville-middle-school",
+   "slug": "hewitttrussville-ms",
    "name": "HewittTrussville Middle School",
    "nces": "010001300714",
    "state": "AL",
@@ -4268,7 +4281,7 @@
    "level": "middle"
   },
   {
-   "slug": "hillcrest-high-school-evergreen-al",
+   "slug": "hillcrest-evergr-al",
    "name": "Hillcrest High School",
    "nces": "010087001766",
    "state": "AL",
@@ -4281,20 +4294,7 @@
    "level": "high"
   },
   {
-   "slug": "hillcrest-high-school-tuscaloosa-al",
-   "name": "Hillcrest High School",
-   "nces": "010339000052",
-   "state": "AL",
-   "city": "Tuscaloosa",
-   "district": "Tuscaloosa County",
-   "leaid": "0103390",
-   "zip": "35405",
-   "phone": "(205)342-2800",
-   "enrollment": 1434,
-   "level": "high"
-  },
-  {
-   "slug": "hillcrest-middle-school-al",
+   "slug": "hillcrest-ms-al",
    "name": "Hillcrest Middle School",
    "nces": "010339001280",
    "state": "AL",
@@ -4307,7 +4307,20 @@
    "level": "middle"
   },
   {
-   "slug": "hokes-bluff-high-school",
+   "slug": "hillcrest-tuscal-al",
+   "name": "Hillcrest High School",
+   "nces": "010339000052",
+   "state": "AL",
+   "city": "Tuscaloosa",
+   "district": "Tuscaloosa County",
+   "leaid": "0103390",
+   "zip": "35405",
+   "phone": "(205)342-2800",
+   "enrollment": 1434,
+   "level": "high"
+  },
+  {
+   "slug": "hokes-bluff-hs",
    "name": "Hokes Bluff High School",
    "nces": "010138001662",
    "state": "AL",
@@ -4320,7 +4333,7 @@
    "level": "high"
   },
   {
-   "slug": "hokes-bluff-middle-school",
+   "slug": "hokes-bluff-ms",
    "name": "Hokes Bluff Middle School",
    "nces": "010138000500",
    "state": "AL",
@@ -4333,7 +4346,7 @@
    "level": "middle"
   },
   {
-   "slug": "holly-pond-high-school",
+   "slug": "holly-pond-hs",
    "name": "Holly Pond High School",
    "nces": "010102000381",
    "state": "AL",
@@ -4359,7 +4372,7 @@
    "level": "high"
   },
   {
-   "slug": "holtville-high-school",
+   "slug": "holtville-hs",
    "name": "Holtville High School",
    "nces": "010129000465",
    "state": "AL",
@@ -4372,7 +4385,7 @@
    "level": "high"
   },
   {
-   "slug": "holtville-middle-school",
+   "slug": "holtville-ms",
    "name": "Holtville Middle School",
    "nces": "010129001451",
    "state": "AL",
@@ -4385,7 +4398,7 @@
    "level": "middle"
   },
   {
-   "slug": "homebound-high-school",
+   "slug": "homebound-hs",
    "name": "Homebound High School",
    "nces": "010039001765",
    "state": "AL",
@@ -4398,7 +4411,7 @@
    "level": "high"
   },
   {
-   "slug": "homewood-high-school",
+   "slug": "homewood-hs",
    "name": "Homewood High School",
    "nces": "010176000608",
    "state": "AL",
@@ -4411,7 +4424,7 @@
    "level": "high"
   },
   {
-   "slug": "homewood-middle-school",
+   "slug": "homewood-ms",
    "name": "Homewood Middle School",
    "nces": "010176000609",
    "state": "AL",
@@ -4424,7 +4437,7 @@
    "level": "middle"
   },
   {
-   "slug": "hoover-high-school-al",
+   "slug": "hoover-hs-al",
    "name": "Hoover High School",
    "nces": "010000700251",
    "state": "AL",
@@ -4450,7 +4463,7 @@
    "level": "high"
   },
   {
-   "slug": "houston-county-area-vocational-center",
+   "slug": "houston-co-area-al",
    "name": "Houston County Area Vocational Center",
    "nces": "010177000885",
    "state": "AL",
@@ -4463,7 +4476,7 @@
    "level": "high"
   },
   {
-   "slug": "houston-county-high-school-al",
+   "slug": "houston-co-hs-al",
    "name": "Houston County High School",
    "nces": "010177000614",
    "state": "AL",
@@ -4476,7 +4489,7 @@
    "level": "high"
   },
   {
-   "slug": "hueytown-high-school",
+   "slug": "hueytown-hs",
    "name": "Hueytown High School",
    "nces": "010192000717",
    "state": "AL",
@@ -4489,7 +4502,7 @@
    "level": "high"
   },
   {
-   "slug": "hueytown-middle-school",
+   "slug": "hueytown-ms",
    "name": "Hueytown Middle School",
    "nces": "010192000735",
    "state": "AL",
@@ -4502,7 +4515,7 @@
    "level": "middle"
   },
   {
-   "slug": "huffman-high-schoolmagnet",
+   "slug": "huffman-high-sch-al",
    "name": "Huffman High SchoolMagnet",
    "nces": "010039000141",
    "state": "AL",
@@ -4515,7 +4528,7 @@
    "level": "high"
   },
   {
-   "slug": "huffman-middle-school",
+   "slug": "huffman-ms",
    "name": "Huffman Middle School",
    "nces": "010039000140",
    "state": "AL",
@@ -4528,7 +4541,7 @@
    "level": "middle"
   },
   {
-   "slug": "huntsville-center-for-technology",
+   "slug": "huntsville-ctr-t-al",
    "name": "Huntsville Center for Technology",
    "nces": "010180001379",
    "state": "AL",
@@ -4541,7 +4554,7 @@
    "level": "high"
   },
   {
-   "slug": "huntsville-high-school-al",
+   "slug": "huntsville-hs-al",
    "name": "Huntsville High School",
    "nces": "010180000631",
    "state": "AL",
@@ -4554,7 +4567,7 @@
    "level": "high"
   },
   {
-   "slug": "huntsville-junior-high-school",
+   "slug": "huntsville-jhs",
    "name": "Huntsville Junior High School",
    "nces": "010180000632",
    "state": "AL",
@@ -4567,7 +4580,7 @@
    "level": "middle"
   },
   {
-   "slug": "i3-academy-phase-2",
+   "slug": "i3-acad-phase-2",
    "name": "I3 Academy Phase 2",
    "nces": "010020402510",
    "state": "AL",
@@ -4593,7 +4606,7 @@
    "level": "high"
   },
   {
-   "slug": "inspire-virtual-academy",
+   "slug": "inspire-virtual-al",
    "name": "Inspire Virtual Academy",
    "nces": "010060002515",
    "state": "AL",
@@ -4606,7 +4619,7 @@
    "level": "high"
   },
   {
-   "slug": "ira-f-simmons-middle-school",
+   "slug": "ira-f-simmons-ms",
    "name": "Ira F Simmons Middle School",
    "nces": "010000701741",
    "state": "AL",
@@ -4619,7 +4632,7 @@
    "level": "middle"
   },
   {
-   "slug": "irondale-middle-school",
+   "slug": "irondale-ms",
    "name": "Irondale Middle School",
    "nces": "010192002117",
    "state": "AL",
@@ -4632,7 +4645,7 @@
    "level": "middle"
   },
   {
-   "slug": "jackson-high-school-al",
+   "slug": "jackson-hs-al",
    "name": "Jackson High School",
    "nces": "010072001493",
    "state": "AL",
@@ -4645,7 +4658,7 @@
    "level": "high"
   },
   {
-   "slug": "jackson-middle-school-al",
+   "slug": "jackson-ms-al",
    "name": "Jackson Middle School",
    "nces": "010072000304",
    "state": "AL",
@@ -4658,7 +4671,7 @@
    "level": "middle"
   },
   {
-   "slug": "jacksonolin-high-school",
+   "slug": "jacksonolin-hs",
    "name": "JacksonOlin High School",
    "nces": "010039000164",
    "state": "AL",
@@ -4671,7 +4684,7 @@
    "level": "high"
   },
   {
-   "slug": "jacksonville-high-school-al",
+   "slug": "jacksonville-hs-al",
    "name": "Jacksonville High School",
    "nces": "010186000673",
    "state": "AL",
@@ -4684,7 +4697,7 @@
    "level": "high"
   },
   {
-   "slug": "james-clemens-high-school",
+   "slug": "james-clemens-hs",
    "name": "James Clemens High School",
    "nces": "010000802198",
    "state": "AL",
@@ -4697,7 +4710,7 @@
    "level": "high"
   },
   {
-   "slug": "jasper-high-school-al",
+   "slug": "jasper-hs-al",
    "name": "Jasper High School",
    "nces": "010189000678",
    "state": "AL",
@@ -4710,7 +4723,7 @@
    "level": "high"
   },
   {
-   "slug": "jasper-junior-high-school",
+   "slug": "jasper-jhs",
    "name": "Jasper Junior High School",
    "nces": "010189002434",
    "state": "AL",
@@ -4723,7 +4736,7 @@
    "level": "middle"
   },
   {
-   "slug": "jb-pennington-high-school",
+   "slug": "jb-pennington-hs",
    "name": "JB Pennington High School",
    "nces": "010042000209",
    "state": "AL",
@@ -4736,7 +4749,7 @@
    "level": "high"
   },
   {
-   "slug": "jefferson-county-international-baccalaureate-school",
+   "slug": "jefferson-co-int-al",
    "name": "Jefferson County International Baccalaureate School",
    "nces": "010192002421",
    "state": "AL",
@@ -4749,7 +4762,7 @@
    "level": "middle"
   },
   {
-   "slug": "jemison-high-school-huntsville-al",
+   "slug": "jemison-h-huntsv-al",
    "name": "Jemison High School",
    "nces": "010180002419",
    "state": "AL",
@@ -4762,7 +4775,7 @@
    "level": "high"
   },
   {
-   "slug": "jemison-high-school-jemison-al",
+   "slug": "jemison-h-jemiso-al",
    "name": "Jemison High School",
    "nces": "010066000262",
    "state": "AL",
@@ -4775,7 +4788,7 @@
    "level": "high"
   },
   {
-   "slug": "jemison-intermediate-school",
+   "slug": "jemison-is",
    "name": "Jemison Intermediate School",
    "nces": "010066002437",
    "state": "AL",
@@ -4788,7 +4801,7 @@
    "level": "middle"
   },
   {
-   "slug": "jemison-middle-school",
+   "slug": "jemison-ms",
    "name": "Jemison Middle School",
    "nces": "010066000745",
    "state": "AL",
@@ -4801,7 +4814,7 @@
    "level": "middle"
   },
   {
-   "slug": "john-l-leflore-magnet-school",
+   "slug": "john-leflore-magnet",
    "name": "John L Leflore Magnet School",
    "nces": "010237000962",
    "state": "AL",
@@ -4814,7 +4827,7 @@
    "level": "high"
   },
   {
-   "slug": "john-p-powell-middle-school",
+   "slug": "john-p-powell-ms",
    "name": "John P Powell Middle School",
    "nces": "010060000269",
    "state": "AL",
@@ -4827,7 +4840,7 @@
    "level": "middle"
   },
   {
-   "slug": "johnson-abernathy-graetz-high-school",
+   "slug": "johnson-abernath-al",
    "name": "Johnson Abernathy Graetz High School",
    "nces": "010243001024",
    "state": "AL",
@@ -4840,7 +4853,7 @@
    "level": "high"
   },
   {
-   "slug": "jones-valley-middle-school",
+   "slug": "jones-valley-ms",
    "name": "Jones Valley Middle School",
    "nces": "010039000191",
    "state": "AL",
@@ -4853,7 +4866,7 @@
    "level": "middle"
   },
   {
-   "slug": "journey-middle-school",
+   "slug": "journey-ms-al",
    "name": "Journey Middle School",
    "nces": "010000802522",
    "state": "AL",
@@ -4866,20 +4879,20 @@
    "level": "middle"
   },
   {
-   "slug": "kate-d-smith-dar-high-school",
-   "name": "Kate D Smith DAR High School",
-   "nces": "010000600883",
+   "slug": "judy-jester-lear-al",
+   "name": "The Judy Jester Learning Center",
+   "nces": "010204000777",
    "state": "AL",
-   "city": "Grant",
-   "district": "Marshall County",
-   "leaid": "0100006",
-   "zip": "35747",
-   "phone": "(256)728-4238",
-   "enrollment": 372,
+   "city": "Moulton",
+   "district": "Lawrence County",
+   "leaid": "0102040",
+   "zip": "35674",
+   "phone": "(256)627-4769",
+   "enrollment": null,
    "level": "high"
   },
   {
-   "slug": "kate-duncan-smith-dar-middle",
+   "slug": "kate-duncan-smit-al",
    "name": "Kate Duncan Smith DAR Middle",
    "nces": "010000600193",
    "state": "AL",
@@ -4892,7 +4905,20 @@
    "level": "middle"
   },
   {
-   "slug": "katherine-h-hankins-middle-school",
+   "slug": "kate-smith-dar-hs",
+   "name": "Kate D Smith DAR High School",
+   "nces": "010000600883",
+   "state": "AL",
+   "city": "Grant",
+   "district": "Marshall County",
+   "leaid": "0100006",
+   "zip": "35747",
+   "phone": "(256)728-4238",
+   "enrollment": 372,
+   "level": "high"
+  },
+  {
+   "slug": "katherine-hankin-al",
    "name": "Katherine H Hankins Middle School",
    "nces": "010237000961",
    "state": "AL",
@@ -4905,7 +4931,7 @@
    "level": "middle"
   },
   {
-   "slug": "keith-middlehigh-school",
+   "slug": "keith-middlehigh",
    "name": "Keith MiddleHigh School",
    "nces": "010111000402",
    "state": "AL",
@@ -4918,7 +4944,7 @@
    "level": "high"
   },
   {
-   "slug": "kevin-dukes-career-innovation-academy",
+   "slug": "kevin-dukes-care-al",
    "name": "Kevin Dukes Career Innovation Academy",
    "nces": "010183000908",
    "state": "AL",
@@ -4931,7 +4957,7 @@
    "level": "high"
   },
   {
-   "slug": "lafayette-high-school-al",
+   "slug": "lafayette-hs-al",
    "name": "Lafayette High School",
    "nces": "010060000263",
    "state": "AL",
@@ -4944,7 +4970,7 @@
    "level": "high"
   },
   {
-   "slug": "lamar-county-school-of-technology",
+   "slug": "lamar-co-technology",
    "name": "Lamar County School of Technology",
    "nces": "010195000941",
    "state": "AL",
@@ -4957,7 +4983,7 @@
    "level": "high"
   },
   {
-   "slug": "lanett-junior-high-school",
+   "slug": "lanett-jhs",
    "name": "Lanett Junior High School",
    "nces": "010198000760",
    "state": "AL",
@@ -4970,7 +4996,7 @@
    "level": "middle"
   },
   {
-   "slug": "lanett-senior-high-school",
+   "slug": "lanett-shs",
    "name": "Lanett Senior High School",
    "nces": "010198000759",
    "state": "AL",
@@ -4983,7 +5009,7 @@
    "level": "high"
   },
   {
-   "slug": "lauderdale-county-high-school",
+   "slug": "lauderdale-co-hs",
    "name": "Lauderdale County High School",
    "nces": "010201000767",
    "state": "AL",
@@ -4996,7 +5022,7 @@
    "level": "high"
   },
   {
-   "slug": "lawrence-county-career-technical-center",
+   "slug": "lawrence-co-care-al",
    "name": "Lawrence County Career Technical Center",
    "nces": "010204000958",
    "state": "AL",
@@ -5009,7 +5035,7 @@
    "level": "high"
   },
   {
-   "slug": "lawrence-county-developmental",
+   "slug": "lawrence-co-deve-al",
    "name": "Lawrence County Developmental",
    "nces": "010204002211",
    "state": "AL",
@@ -5022,7 +5048,7 @@
    "level": "high"
   },
   {
-   "slug": "lawrence-county-high-school-al",
+   "slug": "lawrence-co-hs-al",
    "name": "Lawrence County High School",
    "nces": "010204000783",
    "state": "AL",
@@ -5035,7 +5061,7 @@
    "level": "high"
   },
   {
-   "slug": "lee-county-learning-center",
+   "slug": "lee-co-learning-ctr",
    "name": "Lee County Learning Center",
    "nces": "010207002704",
    "state": "AL",
@@ -5061,7 +5087,7 @@
    "level": "high"
   },
   {
-   "slug": "leeds-high-school-al",
+   "slug": "leeds-hs-al",
    "name": "Leeds High School",
    "nces": "010001102096",
    "state": "AL",
@@ -5074,7 +5100,7 @@
    "level": "high"
   },
   {
-   "slug": "leeds-middle-school",
+   "slug": "leeds-ms",
    "name": "Leeds Middle School",
    "nces": "010001102095",
    "state": "AL",
@@ -5087,7 +5113,7 @@
    "level": "middle"
   },
   {
-   "slug": "legacy-prep-intermediate",
+   "slug": "legacy-prep-inte-al",
    "name": "Legacy Prep Intermediate",
    "nces": "010020102712",
    "state": "AL",
@@ -5100,7 +5126,7 @@
    "level": "middle"
   },
   {
-   "slug": "lexington-high-school-al",
+   "slug": "lexington-hs-al",
    "name": "Lexington High School",
    "nces": "010201000770",
    "state": "AL",
@@ -5113,7 +5139,7 @@
    "level": "high"
   },
   {
-   "slug": "liberty-middle-school-al",
+   "slug": "liberty-ms-al",
    "name": "Liberty Middle School",
    "nces": "010000801798",
    "state": "AL",
@@ -5126,7 +5152,7 @@
    "level": "middle"
   },
   {
-   "slug": "liberty-park-middle-school",
+   "slug": "liberty-park-ms",
    "name": "Liberty Park Middle School",
    "nces": "010343002135",
    "state": "AL",
@@ -5139,7 +5165,7 @@
    "level": "middle"
   },
   {
-   "slug": "lillie-b-williamson-high-school",
+   "slug": "lillie-williamso-al",
    "name": "Lillie B Williamson High School",
    "nces": "010237000969",
    "state": "AL",
@@ -5152,7 +5178,7 @@
    "level": "high"
   },
   {
-   "slug": "limestone-county-area-vocational-technology",
+   "slug": "limestone-co-are-al",
    "name": "Limestone County Area Vocational Technology",
    "nces": "010210000959",
    "state": "AL",
@@ -5165,7 +5191,7 @@
    "level": "high"
   },
   {
-   "slug": "lincoln-high-school-al",
+   "slug": "lincoln-hs-al",
    "name": "Lincoln High School",
    "nces": "010318001214",
    "state": "AL",
@@ -5178,7 +5204,7 @@
    "level": "high"
   },
   {
-   "slug": "linden-high-school-al",
+   "slug": "linden-hs-al",
    "name": "Linden High School",
    "nces": "010213000813",
    "state": "AL",
@@ -5191,7 +5217,7 @@
    "level": "high"
   },
   {
-   "slug": "litchfield-middle-school-al",
+   "slug": "litchfield-ms-al",
    "name": "Litchfield Middle School",
    "nces": "010162000552",
    "state": "AL",
@@ -5204,7 +5230,7 @@
    "level": "middle"
   },
   {
-   "slug": "loachapoka-high-school",
+   "slug": "loachapoka-hs",
    "name": "Loachapoka High School",
    "nces": "010207000792",
    "state": "AL",
@@ -5217,7 +5243,7 @@
    "level": "high"
   },
   {
-   "slug": "locust-fork-high-school",
+   "slug": "locust-fork-hs",
    "name": "Locust Fork High School",
    "nces": "010042000210",
    "state": "AL",
@@ -5230,7 +5256,7 @@
    "level": "high"
   },
   {
-   "slug": "lott-middle-school",
+   "slug": "lott-ms",
    "name": "Lott Middle School",
    "nces": "010237001438",
    "state": "AL",
@@ -5243,7 +5269,7 @@
    "level": "middle"
   },
   {
-   "slug": "louise-m-smith-development-center",
+   "slug": "louise-smith-dev-al",
    "name": "Louise M Smith Development Center",
    "nces": "010024001550",
    "state": "AL",
@@ -5256,7 +5282,7 @@
    "level": "high"
   },
   {
-   "slug": "loveless-academic-magnet-program-high-school",
+   "slug": "loveless-academi-al",
    "name": "Loveless Academic Magnet Program High School",
    "nces": "010243001417",
    "state": "AL",
@@ -5269,7 +5295,7 @@
    "level": "high"
   },
   {
-   "slug": "lowndes-county-career-technical-center",
+   "slug": "lowndes-co-caree-al",
    "name": "Lowndes County Career Technical Center",
    "nces": "010216000974",
    "state": "AL",
@@ -5282,7 +5308,7 @@
    "level": "high"
   },
   {
-   "slug": "lowndes-county-middle-school",
+   "slug": "lowndes-co-ms",
    "name": "Lowndes County Middle School",
    "nces": "010216001637",
    "state": "AL",
@@ -5308,7 +5334,7 @@
    "level": "high"
   },
   {
-   "slug": "macon-county-area-vocational-school",
+   "slug": "macon-co-area-voc",
    "name": "Macon County Area Vocational School",
    "nces": "010219002353",
    "state": "AL",
@@ -5321,7 +5347,7 @@
    "level": "high"
   },
   {
-   "slug": "maddox-intermediate-school",
+   "slug": "maddox-is",
    "name": "Maddox Intermediate School",
    "nces": "010189000674",
    "state": "AL",
@@ -5334,7 +5360,7 @@
    "level": "middle"
   },
   {
-   "slug": "madison-county-career-technical-center",
+   "slug": "madison-co-caree-al",
    "name": "Madison County Career Technical Center",
    "nces": "010222000984",
    "state": "AL",
@@ -5347,7 +5373,7 @@
    "level": "high"
   },
   {
-   "slug": "madison-county-high-school-al",
+   "slug": "madison-co-hs-al",
    "name": "Madison County High School",
    "nces": "010222000556",
    "state": "AL",
@@ -5360,7 +5386,7 @@
    "level": "high"
   },
   {
-   "slug": "madison-county-virtual-academy",
+   "slug": "madison-co-virtu-al",
    "name": "Madison County Virtual Academy",
    "nces": "010222002479",
    "state": "AL",
@@ -5373,7 +5399,7 @@
    "level": "high"
   },
   {
-   "slug": "magic-city-acceptance-academy",
+   "slug": "magic-city-accep-al",
    "name": "Magic City Acceptance Academy",
    "nces": "010021102505",
    "state": "AL",
@@ -5386,7 +5412,7 @@
    "level": "high"
   },
   {
-   "slug": "marbury-high-school",
+   "slug": "marbury-hs",
    "name": "Marbury High School",
    "nces": "010024000046",
    "state": "AL",
@@ -5399,7 +5425,7 @@
    "level": "high"
   },
   {
-   "slug": "marbury-middle-school",
+   "slug": "marbury-ms",
    "name": "Marbury Middle School",
    "nces": "010024002159",
    "state": "AL",
@@ -5412,7 +5438,7 @@
    "level": "middle"
   },
   {
-   "slug": "marion-county-high-school-al",
+   "slug": "marion-county-hs-al",
    "name": "Marion County High School",
    "nces": "010231000863",
    "state": "AL",
@@ -5425,7 +5451,7 @@
    "level": "high"
   },
   {
-   "slug": "marshall-county-online-school",
+   "slug": "marshall-co-online",
    "name": "Marshall County Online School",
    "nces": "010000602705",
    "state": "AL",
@@ -5438,7 +5464,7 @@
    "level": "high"
   },
   {
-   "slug": "marshall-technical-school",
+   "slug": "marshall-tech",
    "name": "Marshall Technical School",
    "nces": "010000600987",
    "state": "AL",
@@ -5451,7 +5477,7 @@
    "level": "high"
   },
   {
-   "slug": "mary-g-montgomery-high-school",
+   "slug": "mary-montgomery-hs",
    "name": "Mary G Montgomery High School",
    "nces": "010237000934",
    "state": "AL",
@@ -5464,7 +5490,7 @@
    "level": "high"
   },
   {
-   "slug": "mattie-t-blount-high-school",
+   "slug": "mattie-blount-hs",
    "name": "Mattie T Blount High School",
    "nces": "010237000900",
    "state": "AL",
@@ -5477,7 +5503,7 @@
    "level": "high"
   },
   {
-   "slug": "mcadory-high-school",
+   "slug": "mcadory-hs",
    "name": "McAdory High School",
    "nces": "010192000725",
    "state": "AL",
@@ -5490,7 +5516,7 @@
    "level": "high"
   },
   {
-   "slug": "mcadory-middle-school",
+   "slug": "mcadory-ms",
    "name": "McAdory Middle School",
    "nces": "010192002166",
    "state": "AL",
@@ -5503,7 +5529,7 @@
    "level": "middle"
   },
   {
-   "slug": "mcintosh-high-school-al",
+   "slug": "mcintosh-hs-al",
    "name": "McIntosh High School",
    "nces": "010348001338",
    "state": "AL",
@@ -5516,7 +5542,7 @@
    "level": "high"
   },
   {
-   "slug": "mcintyre-comprehensive-academy",
+   "slug": "mcintyre-compreh-al",
    "name": "McIntyre Comprehensive Academy",
    "nces": "010243001011",
    "state": "AL",
@@ -5529,7 +5555,7 @@
    "level": "high"
   },
   {
-   "slug": "mckee-middle-school",
+   "slug": "mckee-ms",
    "name": "McKee Middle School",
    "nces": "010243001524",
    "state": "AL",
@@ -5555,7 +5581,7 @@
    "level": "high"
   },
   {
-   "slug": "meridianville-middle-school",
+   "slug": "meridianville-ms",
    "name": "Meridianville Middle School",
    "nces": "010222001411",
    "state": "AL",
@@ -5568,7 +5594,7 @@
    "level": "middle"
   },
   {
-   "slug": "midfield-area-vocational-department",
+   "slug": "midfield-area-vo-al",
    "name": "Midfield Area Vocational Department",
    "nces": "010235001381",
    "state": "AL",
@@ -5581,7 +5607,7 @@
    "level": "high"
   },
   {
-   "slug": "midfield-high-school",
+   "slug": "midfield-hs",
    "name": "Midfield High School",
    "nces": "010235000891",
    "state": "AL",
@@ -5594,7 +5620,7 @@
    "level": "high"
   },
   {
-   "slug": "millbrook-middle-school-al",
+   "slug": "millbrook-ms-al",
    "name": "Millbrook Middle School",
    "nces": "010129001660",
    "state": "AL",
@@ -5607,7 +5633,7 @@
    "level": "middle"
   },
   {
-   "slug": "minor-high-school",
+   "slug": "minor-hs",
    "name": "Minor High School",
    "nces": "010192001752",
    "state": "AL",
@@ -5620,7 +5646,7 @@
    "level": "high"
   },
   {
-   "slug": "minor-middle-school",
+   "slug": "minor-ms",
    "name": "Minor Middle School",
    "nces": "010192000687",
    "state": "AL",
@@ -5633,7 +5659,7 @@
    "level": "middle"
   },
   {
-   "slug": "mobile-county-training-middle-school",
+   "slug": "mobile-co-traini-al",
    "name": "Mobile County Training Middle School",
    "nces": "010237000939",
    "state": "AL",
@@ -5646,7 +5672,7 @@
    "level": "middle"
   },
   {
-   "slug": "monroe-county-careertechnical-center",
+   "slug": "monroe-co-career-al",
    "name": "Monroe County Careertechnical Center",
    "nces": "010240001094",
    "state": "AL",
@@ -5659,7 +5685,7 @@
    "level": "high"
   },
   {
-   "slug": "monroe-county-high-school",
+   "slug": "monroe-county-hs",
    "name": "Monroe County High School",
    "nces": "010240000973",
    "state": "AL",
@@ -5672,7 +5698,7 @@
    "level": "high"
   },
   {
-   "slug": "monroeville-middle-school",
+   "slug": "monroeville-ms",
    "name": "Monroeville Middle School",
    "nces": "010240000983",
    "state": "AL",
@@ -5685,7 +5711,7 @@
    "level": "middle"
   },
   {
-   "slug": "monrovia-middle-school-al",
+   "slug": "monrovia-ms-al",
    "name": "Monrovia Middle School",
    "nces": "010222000560",
    "state": "AL",
@@ -5698,7 +5724,7 @@
    "level": "middle"
   },
   {
-   "slug": "montevallo-high-school",
+   "slug": "montevallo-hs",
    "name": "Montevallo High School",
    "nces": "010303001177",
    "state": "AL",
@@ -5711,7 +5737,7 @@
    "level": "high"
   },
   {
-   "slug": "montevallo-middle-school",
+   "slug": "montevallo-ms",
    "name": "Montevallo Middle School",
    "nces": "010303001178",
    "state": "AL",
@@ -5724,7 +5750,7 @@
    "level": "middle"
   },
   {
-   "slug": "montgomery-preparatory-academy-for-career-technologies",
+   "slug": "montgomery-prep-al",
    "name": "Montgomery Preparatory Academy for Career Technologies",
    "nces": "010243002413",
    "state": "AL",
@@ -5737,7 +5763,7 @@
    "level": "high"
   },
   {
-   "slug": "moody-high-school",
+   "slug": "moody-hs",
    "name": "Moody High School",
    "nces": "010306201591",
    "state": "AL",
@@ -5750,7 +5776,7 @@
    "level": "high"
   },
   {
-   "slug": "moody-junior-high-school",
+   "slug": "moody-jhs",
    "name": "Moody Junior High School",
    "nces": "010306201537",
    "state": "AL",
@@ -5763,7 +5789,7 @@
    "level": "middle"
   },
   {
-   "slug": "moody-middle-school",
+   "slug": "moody-ms",
    "name": "Moody Middle School",
    "nces": "010306201372",
    "state": "AL",
@@ -5776,7 +5802,7 @@
    "level": "middle"
   },
   {
-   "slug": "moorer-middle-school",
+   "slug": "moorer-ms",
    "name": "Moorer Middle School",
    "nces": "010141000513",
    "state": "AL",
@@ -5789,7 +5815,7 @@
    "level": "middle"
   },
   {
-   "slug": "morgan-county-learning-center",
+   "slug": "morgan-co-learni-al",
    "name": "Morgan County Learning Center",
    "nces": "010248001526",
    "state": "AL",
@@ -5802,7 +5828,7 @@
    "level": "high"
   },
   {
-   "slug": "morgan-county-schools-technology-park",
+   "slug": "morgan-co-techno-al",
    "name": "Morgan County Schools Technology Park",
    "nces": "010248001121",
    "state": "AL",
@@ -5815,7 +5841,7 @@
    "level": "high"
   },
   {
-   "slug": "morris-middle-school",
+   "slug": "morris-ms-al",
    "name": "Morris Middle School",
    "nces": "010180002484",
    "state": "AL",
@@ -5828,7 +5854,7 @@
    "level": "middle"
   },
   {
-   "slug": "mortimer-jordan-high-school",
+   "slug": "mortimer-jordan-hs",
    "name": "Mortimer Jordan High School",
    "nces": "010192000728",
    "state": "AL",
@@ -5841,7 +5867,7 @@
    "level": "high"
   },
   {
-   "slug": "moulton-middle-school",
+   "slug": "moulton-ms",
    "name": "Moulton Middle School",
    "nces": "010204000786",
    "state": "AL",
@@ -5854,7 +5880,7 @@
    "level": "middle"
   },
   {
-   "slug": "mountain-brook-high-school",
+   "slug": "mountain-brook-hs",
    "name": "Mountain Brook High School",
    "nces": "010249001056",
    "state": "AL",
@@ -5867,7 +5893,7 @@
    "level": "high"
   },
   {
-   "slug": "mountain-brook-junior-high-school",
+   "slug": "mountain-brook-jhs",
    "name": "Mountain Brook Junior High School",
    "nces": "010249001057",
    "state": "AL",
@@ -5880,7 +5906,7 @@
    "level": "middle"
   },
   {
-   "slug": "mountain-gap-middle-school",
+   "slug": "mountain-gap-ms",
    "name": "Mountain Gap Middle School",
    "nces": "010180001530",
    "state": "AL",
@@ -5893,7 +5919,7 @@
    "level": "middle"
   },
   {
-   "slug": "munford-high-school-al",
+   "slug": "munford-hs-al",
    "name": "Munford High School",
    "nces": "010318001220",
    "state": "AL",
@@ -5906,7 +5932,7 @@
    "level": "high"
   },
   {
-   "slug": "munford-middle-school-al",
+   "slug": "munford-ms-al",
    "name": "Munford Middle School",
    "nces": "010318002086",
    "state": "AL",
@@ -5919,7 +5945,7 @@
    "level": "middle"
   },
   {
-   "slug": "murphy-high-school",
+   "slug": "murphy-hs",
    "name": "Murphy High School",
    "nces": "010237000942",
    "state": "AL",
@@ -5932,7 +5958,7 @@
    "level": "high"
   },
   {
-   "slug": "muscle-shoals-career-academy",
+   "slug": "muscle-shoals-ca-al",
    "name": "Muscle Shoals Career Academy",
    "nces": "010252001382",
    "state": "AL",
@@ -5945,7 +5971,7 @@
    "level": "high"
   },
   {
-   "slug": "muscle-shoals-high-school",
+   "slug": "muscle-shoals-hs",
    "name": "Muscle Shoals High School",
    "nces": "010252001062",
    "state": "AL",
@@ -5958,7 +5984,7 @@
    "level": "high"
   },
   {
-   "slug": "muscle-shoals-middle-school",
+   "slug": "muscle-shoals-ms",
    "name": "Muscle Shoals Middle School",
    "nces": "010252001059",
    "state": "AL",
@@ -5971,7 +5997,33 @@
    "level": "middle"
   },
   {
-   "slug": "new-brockton-high-school",
+   "slug": "n-baldwin-ctr-te-al",
+   "name": "North Baldwin Center for Technology",
+   "nces": "010027000664",
+   "state": "AL",
+   "city": "Bay Minette",
+   "district": "Baldwin County",
+   "leaid": "0100270",
+   "zip": "36507",
+   "phone": "(251)937-6751",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "n-jefferson-ms",
+   "name": "North Jefferson Middle School",
+   "nces": "010192002079",
+   "state": "AL",
+   "city": "Kimberly",
+   "district": "Jefferson County",
+   "leaid": "0101920",
+   "zip": "35091",
+   "phone": "(205)379-4000",
+   "enrollment": 669,
+   "level": "middle"
+  },
+  {
+   "slug": "new-brockton-hs",
    "name": "New Brockton High School",
    "nces": "010081001494",
    "state": "AL",
@@ -5984,7 +6036,7 @@
    "level": "high"
   },
   {
-   "slug": "new-brockton-middle-school",
+   "slug": "new-brockton-ms",
    "name": "New Brockton Middle School",
    "nces": "010081002545",
    "state": "AL",
@@ -5997,7 +6049,7 @@
    "level": "middle"
   },
   {
-   "slug": "new-century-technology-high-school",
+   "slug": "new-century-tech-al",
    "name": "New Century Technology High School",
    "nces": "010180001374",
    "state": "AL",
@@ -6023,7 +6075,7 @@
    "level": "high"
   },
   {
-   "slug": "new-hope-high-school-al",
+   "slug": "new-hope-hs-al",
    "name": "New Hope High School",
    "nces": "010222000843",
    "state": "AL",
@@ -6036,7 +6088,7 @@
    "level": "high"
   },
   {
-   "slug": "new-horizon-alternative-school",
+   "slug": "new-horizon-alte-al",
    "name": "New Horizon Alternative School",
    "nces": "010033001264",
    "state": "AL",
@@ -6049,7 +6101,7 @@
    "level": "high"
   },
   {
-   "slug": "nicholslawson-middle-school",
+   "slug": "nicholslawson-ms",
    "name": "NicholsLawson Middle School",
    "nces": "010312002100",
    "state": "AL",
@@ -6062,20 +6114,7 @@
    "level": "middle"
   },
   {
-   "slug": "north-baldwin-center-for-technology",
-   "name": "North Baldwin Center for Technology",
-   "nces": "010027000664",
-   "state": "AL",
-   "city": "Bay Minette",
-   "district": "Baldwin County",
-   "leaid": "0100270",
-   "zip": "36507",
-   "phone": "(251)937-6751",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "north-jackson-high-school",
+   "slug": "north-jackson-hs",
    "name": "North Jackson High School",
    "nces": "010183001751",
    "state": "AL",
@@ -6088,20 +6127,7 @@
    "level": "high"
   },
   {
-   "slug": "north-jefferson-middle-school",
-   "name": "North Jefferson Middle School",
-   "nces": "010192002079",
-   "state": "AL",
-   "city": "Kimberly",
-   "district": "Jefferson County",
-   "leaid": "0101920",
-   "zip": "35091",
-   "phone": "(205)379-4000",
-   "enrollment": 669,
-   "level": "middle"
-  },
-  {
-   "slug": "northport-intermediate-school",
+   "slug": "northport-is",
    "name": "Northport Intermediate School",
    "nces": "010339002517",
    "state": "AL",
@@ -6114,7 +6140,7 @@
    "level": "middle"
   },
   {
-   "slug": "northridge-high-school-al",
+   "slug": "northridge-hs-al",
    "name": "Northridge High School",
    "nces": "010336002102",
    "state": "AL",
@@ -6127,7 +6153,7 @@
    "level": "high"
   },
   {
-   "slug": "northridge-middle-school-al",
+   "slug": "northridge-ms-al",
    "name": "Northridge Middle School",
    "nces": "010336001889",
    "state": "AL",
@@ -6140,7 +6166,7 @@
    "level": "middle"
   },
   {
-   "slug": "northside-high-school-al",
+   "slug": "northside-hs-al",
    "name": "Northside High School",
    "nces": "010339001287",
    "state": "AL",
@@ -6153,7 +6179,7 @@
    "level": "high"
   },
   {
-   "slug": "northside-middle-school-al",
+   "slug": "northside-ms-al",
    "name": "Northside Middle School",
    "nces": "010339002087",
    "state": "AL",
@@ -6166,7 +6192,7 @@
    "level": "middle"
   },
   {
-   "slug": "oak-grove-high-school-al",
+   "slug": "oak-grove-hs-al",
    "name": "Oak Grove High School",
    "nces": "010192000732",
    "state": "AL",
@@ -6179,7 +6205,7 @@
    "level": "high"
   },
   {
-   "slug": "oak-mountain-high-school",
+   "slug": "oak-mountain-hs",
    "name": "Oak Mountain High School",
    "nces": "010303001189",
    "state": "AL",
@@ -6192,7 +6218,7 @@
    "level": "high"
   },
   {
-   "slug": "oak-mountain-middle-school",
+   "slug": "oak-mountain-ms",
    "name": "Oak Mountain Middle School",
    "nces": "010303000124",
    "state": "AL",
@@ -6205,7 +6231,7 @@
    "level": "middle"
   },
   {
-   "slug": "oakman-high-school",
+   "slug": "oakman-hs",
    "name": "Oakman High School",
    "nces": "010345001320",
    "state": "AL",
@@ -6218,7 +6244,7 @@
    "level": "high"
   },
   {
-   "slug": "oakman-middle-school",
+   "slug": "oakman-ms",
    "name": "Oakman Middle School",
    "nces": "010345001319",
    "state": "AL",
@@ -6231,7 +6257,7 @@
    "level": "middle"
   },
   {
-   "slug": "odenville-middle-school",
+   "slug": "odenville-ms",
    "name": "Odenville Middle School",
    "nces": "010306201172",
    "state": "AL",
@@ -6244,7 +6270,7 @@
    "level": "middle"
   },
   {
-   "slug": "ohatchee-high-school",
+   "slug": "ohatchee-hs",
    "name": "Ohatchee High School",
    "nces": "010054000240",
    "state": "AL",
@@ -6257,7 +6283,7 @@
    "level": "high"
   },
   {
-   "slug": "oneonta-high-school",
+   "slug": "oneonta-hs",
    "name": "Oneonta High School",
    "nces": "010255001064",
    "state": "AL",
@@ -6270,7 +6296,7 @@
    "level": "high"
   },
   {
-   "slug": "oneonta-middle-school-al",
+   "slug": "oneonta-ms-al",
    "name": "Oneonta Middle School",
    "nces": "010255002355",
    "state": "AL",
@@ -6283,7 +6309,7 @@
    "level": "middle"
   },
   {
-   "slug": "opelika-high-school",
+   "slug": "opelika-hs",
    "name": "Opelika High School",
    "nces": "010258001070",
    "state": "AL",
@@ -6296,7 +6322,7 @@
    "level": "high"
   },
   {
-   "slug": "opelika-middle-school",
+   "slug": "opelika-ms",
    "name": "Opelika Middle School",
    "nces": "010258001071",
    "state": "AL",
@@ -6322,7 +6348,7 @@
    "level": "high"
   },
   {
-   "slug": "opp-middle-school",
+   "slug": "opp-ms",
    "name": "Opp Middle School",
    "nces": "010261001074",
    "state": "AL",
@@ -6335,7 +6361,7 @@
    "level": "middle"
   },
   {
-   "slug": "opportunity-academy-al",
+   "slug": "opportunity-acad-al",
    "name": "Opportunity Academy",
    "nces": "010105002426",
    "state": "AL",
@@ -6348,7 +6374,7 @@
    "level": "high"
   },
   {
-   "slug": "orange-beach-middlehigh-school",
+   "slug": "orange-beach-mid-al",
    "name": "Orange Beach MiddleHigh School",
    "nces": "010358102555",
    "state": "AL",
@@ -6361,7 +6387,7 @@
    "level": "high"
   },
   {
-   "slug": "ossie-ware-mitchell-middle-school",
+   "slug": "ossie-ware-mitch-al",
    "name": "Ossie Ware Mitchell Middle School",
    "nces": "010039001823",
    "state": "AL",
@@ -6374,7 +6400,7 @@
    "level": "middle"
   },
   {
-   "slug": "oxford-area-vocational-school",
+   "slug": "oxford-area-voc",
    "name": "Oxford Area Vocational School",
    "nces": "010263501384",
    "state": "AL",
@@ -6387,7 +6413,7 @@
    "level": "high"
   },
   {
-   "slug": "oxford-high-school-al",
+   "slug": "oxford-hs-al",
    "name": "Oxford High School",
    "nces": "010263501075",
    "state": "AL",
@@ -6400,7 +6426,7 @@
    "level": "high"
   },
   {
-   "slug": "oxford-middle-school-al",
+   "slug": "oxford-ms-al",
    "name": "Oxford Middle School",
    "nces": "010263501383",
    "state": "AL",
@@ -6413,7 +6439,7 @@
    "level": "middle"
   },
   {
-   "slug": "park-crossing-high-school",
+   "slug": "park-crossing-hs",
    "name": "Park Crossing High School",
    "nces": "010243002214",
    "state": "AL",
@@ -6426,7 +6452,7 @@
    "level": "high"
   },
   {
-   "slug": "parker-high-school-al",
+   "slug": "parker-hs-al",
    "name": "Parker High School",
    "nces": "010039000165",
    "state": "AL",
@@ -6452,7 +6478,7 @@
    "level": "high"
   },
   {
-   "slug": "paul-w-bryant-high-school",
+   "slug": "paul-w-bryant-hs",
    "name": "Paul W Bryant High School",
    "nces": "010336002101",
    "state": "AL",
@@ -6465,7 +6491,7 @@
    "level": "high"
   },
   {
-   "slug": "pelham-high-school-al",
+   "slug": "pelham-hs-al",
    "name": "Pelham High School",
    "nces": "010019402399",
    "state": "AL",
@@ -6478,7 +6504,7 @@
    "level": "high"
   },
   {
-   "slug": "pelham-park-middle-school",
+   "slug": "pelham-park-ms",
    "name": "Pelham Park Middle School",
    "nces": "010019402398",
    "state": "AL",
@@ -6491,7 +6517,7 @@
    "level": "middle"
   },
   {
-   "slug": "pell-city-high-school",
+   "slug": "pell-city-hs",
    "name": "Pell City High School",
    "nces": "010265001573",
    "state": "AL",
@@ -6504,7 +6530,7 @@
    "level": "high"
   },
   {
-   "slug": "percy-julian-high-school",
+   "slug": "percy-julian-hs",
    "name": "Percy Julian High School",
    "nces": "010243001035",
    "state": "AL",
@@ -6517,7 +6543,7 @@
    "level": "high"
   },
   {
-   "slug": "peter-f-alba-middle-school",
+   "slug": "peter-f-alba-ms",
    "name": "Peter F Alba Middle School",
    "nces": "010237000895",
    "state": "AL",
@@ -6530,7 +6556,7 @@
    "level": "middle"
   },
   {
-   "slug": "peter-j-kirksey-career-center",
+   "slug": "peter-kirksey-ca-al",
    "name": "Peter J Kirksey Career Center",
    "nces": "010168000864",
    "state": "AL",
@@ -6543,7 +6569,7 @@
    "level": "high"
   },
   {
-   "slug": "phenix-city-intermediate-school",
+   "slug": "phenix-city-is",
    "name": "Phenix City Intermediate School",
    "nces": "010270001090",
    "state": "AL",
@@ -6556,7 +6582,7 @@
    "level": "middle"
   },
   {
-   "slug": "phil-campbell-high-school",
+   "slug": "phil-campbell-hs",
    "name": "Phil Campbell High School",
    "nces": "010159000544",
    "state": "AL",
@@ -6569,7 +6595,7 @@
    "level": "high"
   },
   {
-   "slug": "phillips-high-school",
+   "slug": "phillips-hs",
    "name": "Phillips High School",
    "nces": "010231000869",
    "state": "AL",
@@ -6582,7 +6608,7 @@
    "level": "high"
   },
   {
-   "slug": "phillips-preparatory-middle-school",
+   "slug": "phillips-prep-ms",
    "name": "Phillips Preparatory Middle School",
    "nces": "010237000947",
    "state": "AL",
@@ -6595,7 +6621,7 @@
    "level": "middle"
   },
   {
-   "slug": "pickens-county-college-and-career-center",
+   "slug": "pickens-co-colle-al",
    "name": "Pickens County College and Career Center",
    "nces": "010273001131",
    "state": "AL",
@@ -6608,7 +6634,7 @@
    "level": "high"
   },
   {
-   "slug": "pickens-county-high-school-al",
+   "slug": "pickens-co-hs-al",
    "name": "Pickens County High School",
    "nces": "010273001102",
    "state": "AL",
@@ -6621,7 +6647,7 @@
    "level": "high"
   },
   {
-   "slug": "piedmont-high-school",
+   "slug": "piedmont-hs-al",
    "name": "Piedmont High School",
    "nces": "010276001108",
    "state": "AL",
@@ -6634,7 +6660,7 @@
    "level": "high"
   },
   {
-   "slug": "piedmont-middle-school-al",
+   "slug": "piedmont-ms-al",
    "name": "Piedmont Middle School",
    "nces": "010276001818",
    "state": "AL",
@@ -6647,7 +6673,7 @@
    "level": "middle"
   },
   {
-   "slug": "pike-county-alternative-learning-center",
+   "slug": "pike-co-alternat-al",
    "name": "Pike County Alternative Learning Center",
    "nces": "010279002155",
    "state": "AL",
@@ -6660,7 +6686,7 @@
    "level": "high"
   },
   {
-   "slug": "pike-county-high-school-al",
+   "slug": "pike-county-hs-al",
    "name": "Pike County High School",
    "nces": "010279001112",
    "state": "AL",
@@ -6673,7 +6699,7 @@
    "level": "high"
   },
   {
-   "slug": "pike-road-high-school",
+   "slug": "pike-road-hs",
    "name": "Pike Road High School",
    "nces": "010019502441",
    "state": "AL",
@@ -6686,7 +6712,7 @@
    "level": "high"
   },
   {
-   "slug": "pike-road-intermediate-school",
+   "slug": "pike-road-is",
    "name": "Pike Road Intermediate School",
    "nces": "010019502424",
    "state": "AL",
@@ -6699,7 +6725,7 @@
    "level": "middle"
   },
   {
-   "slug": "pike-road-jr-high-school",
+   "slug": "pike-road-jr-hs",
    "name": "Pike Road Jr High School",
    "nces": "010019502498",
    "state": "AL",
@@ -6712,7 +6738,7 @@
    "level": "middle"
   },
   {
-   "slug": "pillans-middle-school",
+   "slug": "pillans-ms",
    "name": "Pillans Middle School",
    "nces": "010237000946",
    "state": "AL",
@@ -6725,7 +6751,7 @@
    "level": "middle"
   },
   {
-   "slug": "pinson-valley-high-school",
+   "slug": "pinson-valley-hs",
    "name": "Pinson Valley High School",
    "nces": "010192000734",
    "state": "AL",
@@ -6738,7 +6764,7 @@
    "level": "high"
   },
   {
-   "slug": "pizitz-middle-school",
+   "slug": "pizitz-ms",
    "name": "Pizitz Middle School",
    "nces": "010343001301",
    "state": "AL",
@@ -6751,7 +6777,7 @@
    "level": "middle"
   },
   {
-   "slug": "pleasant-grove-high-school",
+   "slug": "pleasant-grove-h-al",
    "name": "Pleasant Grove High School",
    "nces": "010192000737",
    "state": "AL",
@@ -6764,7 +6790,7 @@
    "level": "high"
   },
   {
-   "slug": "pleasant-valley-high-school-al",
+   "slug": "pleasant-valley-al",
    "name": "Pleasant Valley High School",
    "nces": "010054001488",
    "state": "AL",
@@ -6777,7 +6803,7 @@
    "level": "high"
   },
   {
-   "slug": "prattville-high-school",
+   "slug": "prattville-hs",
    "name": "Prattville High School",
    "nces": "010024000048",
    "state": "AL",
@@ -6790,7 +6816,7 @@
    "level": "high"
   },
   {
-   "slug": "prattville-intermediate-school",
+   "slug": "prattville-is",
    "name": "Prattville Intermediate School",
    "nces": "010024000050",
    "state": "AL",
@@ -6803,7 +6829,7 @@
    "level": "middle"
   },
   {
-   "slug": "prattville-junior-high-school",
+   "slug": "prattville-jhs",
    "name": "Prattville Junior High School",
    "nces": "010024000049",
    "state": "AL",
@@ -6816,7 +6842,7 @@
    "level": "middle"
   },
   {
-   "slug": "priceville-high-school",
+   "slug": "priceville-hs",
    "name": "Priceville High School",
    "nces": "010248001048",
    "state": "AL",
@@ -6829,7 +6855,7 @@
    "level": "high"
   },
   {
-   "slug": "priceville-junior-high-school",
+   "slug": "priceville-jhs",
    "name": "Priceville Junior High School",
    "nces": "010248001871",
    "state": "AL",
@@ -6842,7 +6868,7 @@
    "level": "middle"
   },
   {
-   "slug": "project-success-learning-center",
+   "slug": "project-success-al",
    "name": "Project Success Learning Center",
    "nces": "010216001578",
    "state": "AL",
@@ -6855,7 +6881,7 @@
    "level": "high"
   },
   {
-   "slug": "rainbow-middle-school",
+   "slug": "rainbow-ms",
    "name": "Rainbow Middle School",
    "nces": "010138001508",
    "state": "AL",
@@ -6868,7 +6894,7 @@
    "level": "middle"
   },
   {
-   "slug": "ramsay-high-school",
+   "slug": "ramsay-hs",
    "name": "Ramsay High School",
    "nces": "010039000176",
    "state": "AL",
@@ -6881,7 +6907,7 @@
    "level": "high"
   },
   {
-   "slug": "ranburne-high-school",
+   "slug": "ranburne-hs",
    "name": "Ranburne High School",
    "nces": "010078000321",
    "state": "AL",
@@ -6894,7 +6920,7 @@
    "level": "high"
   },
   {
-   "slug": "randolph-county-high-school",
+   "slug": "randolph-co-hs",
    "name": "Randolph County High School",
    "nces": "010282001119",
    "state": "AL",
@@ -6907,20 +6933,7 @@
    "level": "high"
   },
   {
-   "slug": "randolphroanoke-career-technology-center-wedowee-al-1139",
-   "name": "RandolphRoanoke Career Technology Center",
-   "nces": "010282001139",
-   "state": "AL",
-   "city": "Wedowee",
-   "district": "Randolph County",
-   "leaid": "0102820",
-   "zip": "36278",
-   "phone": "(256)357-2839",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "randolphroanoke-career-technology-center-wedowee-al-1387",
+   "slug": "randolphroanoke-9uz",
    "name": "RandolphRoanoke Career Technology Center",
    "nces": "010285001387",
    "state": "AL",
@@ -6933,7 +6946,33 @@
    "level": "high"
   },
   {
-   "slug": "red-bay-high-school",
+   "slug": "randolphroanoke-yur",
+   "name": "RandolphRoanoke Career Technology Center",
+   "nces": "010282001139",
+   "state": "AL",
+   "city": "Wedowee",
+   "district": "Randolph County",
+   "leaid": "0102820",
+   "zip": "36278",
+   "phone": "(256)357-2839",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "rbhudson-steam-acad",
+   "name": "The RBHudson STEAM Academy",
+   "nces": "010297001161",
+   "state": "AL",
+   "city": "Selma",
+   "district": "Selma City",
+   "leaid": "0102970",
+   "zip": "36701",
+   "phone": "(334)874-1675",
+   "enrollment": 279,
+   "level": "middle"
+  },
+  {
+   "slug": "red-bay-hs",
    "name": "Red Bay High School",
    "nces": "010159000545",
    "state": "AL",
@@ -6946,7 +6985,7 @@
    "level": "high"
   },
   {
-   "slug": "redland-middle-school-al",
+   "slug": "redland-ms-al",
    "name": "Redland Middle School",
    "nces": "010129002520",
    "state": "AL",
@@ -6959,7 +6998,7 @@
    "level": "middle"
   },
   {
-   "slug": "reeltown-high-school",
+   "slug": "reeltown-hs",
    "name": "Reeltown High School",
    "nces": "010321001234",
    "state": "AL",
@@ -6972,7 +7011,7 @@
    "level": "high"
   },
   {
-   "slug": "rehobeth-elementary-school",
+   "slug": "rehobeth-es",
    "name": "Rehobeth Elementary School",
    "nces": "010177002078",
    "state": "AL",
@@ -6985,7 +7024,7 @@
    "level": "middle"
   },
   {
-   "slug": "rehobeth-high-school",
+   "slug": "rehobeth-hs",
    "name": "Rehobeth High School",
    "nces": "010177000615",
    "state": "AL",
@@ -6998,7 +7037,7 @@
    "level": "high"
   },
   {
-   "slug": "rehobeth-middle-school",
+   "slug": "rehobeth-ms",
    "name": "Rehobeth Middle School",
    "nces": "010177002077",
    "state": "AL",
@@ -7011,7 +7050,7 @@
    "level": "middle"
   },
   {
-   "slug": "riverchase-career-connection-center",
+   "slug": "riverchase-caree-al",
    "name": "Riverchase Career Connection Center",
    "nces": "010000702487",
    "state": "AL",
@@ -7024,7 +7063,7 @@
    "level": "high"
   },
   {
-   "slug": "riverton-intermediate-school",
+   "slug": "riverton-is",
    "name": "Riverton Intermediate School",
    "nces": "010222002178",
    "state": "AL",
@@ -7037,7 +7076,7 @@
    "level": "middle"
   },
   {
-   "slug": "robert-brown-middle-school",
+   "slug": "robert-brown-ms",
    "name": "Robert Brown Middle School",
    "nces": "010168001520",
    "state": "AL",
@@ -7050,7 +7089,7 @@
    "level": "middle"
   },
   {
-   "slug": "robert-f-bumpus-middle-school",
+   "slug": "robert-bumpus-ms",
    "name": "Robert F Bumpus Middle School",
    "nces": "010000701422",
    "state": "AL",
@@ -7063,7 +7102,7 @@
    "level": "middle"
   },
   {
-   "slug": "robertsdale-high-school",
+   "slug": "robertsdale-hs",
    "name": "Robertsdale High School",
    "nces": "010027000024",
    "state": "AL",
@@ -7076,7 +7115,7 @@
    "level": "high"
   },
   {
-   "slug": "rogers-high-school-al",
+   "slug": "rogers-hs-al",
    "name": "Rogers High School",
    "nces": "010201000772",
    "state": "AL",
@@ -7102,7 +7141,7 @@
    "level": "middle"
   },
   {
-   "slug": "rudd-middle-school",
+   "slug": "rudd-ms",
    "name": "Rudd Middle School",
    "nces": "010192001543",
    "state": "AL",
@@ -7115,7 +7154,7 @@
    "level": "middle"
   },
   {
-   "slug": "russell-county-high-school-al",
+   "slug": "russell-co-hs-al",
    "name": "Russell County High School",
    "nces": "010288001802",
    "state": "AL",
@@ -7128,7 +7167,7 @@
    "level": "high"
   },
   {
-   "slug": "russell-county-middle-school-al",
+   "slug": "russell-co-ms-al",
    "name": "Russell County Middle School",
    "nces": "010288001441",
    "state": "AL",
@@ -7141,7 +7180,7 @@
    "level": "middle"
   },
   {
-   "slug": "russellville-city-career-tech-center",
+   "slug": "russellville-cit-al",
    "name": "Russellville City Career Tech Center",
    "nces": "010291002435",
    "state": "AL",
@@ -7154,7 +7193,7 @@
    "level": "high"
   },
   {
-   "slug": "russellville-high-school-al",
+   "slug": "russellville-hs-al",
    "name": "Russellville High School",
    "nces": "010291001142",
    "state": "AL",
@@ -7167,7 +7206,7 @@
    "level": "high"
   },
   {
-   "slug": "russellville-middle-school-al",
+   "slug": "russellville-ms-al",
    "name": "Russellville Middle School",
    "nces": "010291001141",
    "state": "AL",
@@ -7193,20 +7232,33 @@
    "level": "middle"
   },
   {
-   "slug": "saint-clair-county-high-school",
-   "name": "Saint Clair County High School",
-   "nces": "010306201367",
+   "slug": "s-baldwin-ctr-te-al",
+   "name": "South Baldwin Center for Technology",
+   "nces": "010027000665",
    "state": "AL",
-   "city": "Odenville",
-   "district": "St Clair County",
-   "leaid": "0103062",
-   "zip": "35120",
-   "phone": "(205)629-6222",
-   "enrollment": 665,
+   "city": "Robertsdale",
+   "district": "Baldwin County",
+   "leaid": "0100270",
+   "zip": "36567",
+   "phone": "(251)947-5041",
+   "enrollment": null,
    "level": "high"
   },
   {
-   "slug": "saints-virtual-academy",
+   "slug": "s-highlands-ms",
+   "name": "South Highlands Middle School",
+   "nces": "010048000221",
+   "state": "AL",
+   "city": "Union Springs",
+   "district": "Bullock County",
+   "leaid": "0100480",
+   "zip": "36089",
+   "phone": "(334)651-0183",
+   "enrollment": 382,
+   "level": "middle"
+  },
+  {
+   "slug": "saints-virtual-acad",
    "name": "Saints Virtual Academy",
    "nces": "010297002523",
    "state": "AL",
@@ -7232,7 +7284,7 @@
    "level": "high"
   },
   {
-   "slug": "samson-high-school",
+   "slug": "samson-hs",
    "name": "Samson High School",
    "nces": "010166000571",
    "state": "AL",
@@ -7245,7 +7297,7 @@
    "level": "high"
   },
   {
-   "slug": "samson-middle-school",
+   "slug": "samson-ms",
    "name": "Samson Middle School",
    "nces": "010166001772",
    "state": "AL",
@@ -7258,7 +7310,7 @@
    "level": "middle"
   },
   {
-   "slug": "sanford-middle-school-al",
+   "slug": "sanford-ms-al",
    "name": "Sanford Middle School",
    "nces": "010207000793",
    "state": "AL",
@@ -7271,7 +7323,7 @@
    "level": "middle"
   },
   {
-   "slug": "sansom-middle-school",
+   "slug": "sansom-ms",
    "name": "Sansom Middle School",
    "nces": "010162000559",
    "state": "AL",
@@ -7284,7 +7336,7 @@
    "level": "middle"
   },
   {
-   "slug": "saraland-high-school",
+   "slug": "saraland-hs",
    "name": "Saraland High School",
    "nces": "010018502137",
    "state": "AL",
@@ -7297,7 +7349,7 @@
    "level": "high"
   },
   {
-   "slug": "saraland-middle-schooladams-campus",
+   "slug": "saraland-middle-al",
    "name": "Saraland Middle SchoolAdams Campus",
    "nces": "010018500893",
    "state": "AL",
@@ -7310,7 +7362,7 @@
    "level": "middle"
   },
   {
-   "slug": "sardis-high-school",
+   "slug": "sardis-hs",
    "name": "Sardis High School",
    "nces": "010138000505",
    "state": "AL",
@@ -7323,7 +7375,7 @@
    "level": "high"
   },
   {
-   "slug": "sardis-middle-school",
+   "slug": "sardis-ms",
    "name": "Sardis Middle School",
    "nces": "010138002351",
    "state": "AL",
@@ -7336,7 +7388,7 @@
    "level": "middle"
   },
   {
-   "slug": "satsuma-high-school",
+   "slug": "satsuma-hs",
    "name": "Satsuma High School",
    "nces": "010018902195",
    "state": "AL",
@@ -7349,7 +7401,7 @@
    "level": "high"
   },
   {
-   "slug": "school-of-discovery-genesis-center",
+   "slug": "school-discovery-al",
    "name": "School of Discovery Genesis Center",
    "nces": "010297001153",
    "state": "AL",
@@ -7362,7 +7414,7 @@
    "level": "middle"
   },
   {
-   "slug": "scottsboro-high-school",
+   "slug": "scottsboro-hs",
    "name": "Scottsboro High School",
    "nces": "010294001147",
    "state": "AL",
@@ -7375,7 +7427,7 @@
    "level": "high"
   },
   {
-   "slug": "scottsboro-junior-high-school",
+   "slug": "scottsboro-jhs",
    "name": "Scottsboro Junior High School",
    "nces": "010294001148",
    "state": "AL",
@@ -7388,7 +7440,7 @@
    "level": "middle"
   },
   {
-   "slug": "selma-high-school",
+   "slug": "selma-hs",
    "name": "Selma High School",
    "nces": "010297001160",
    "state": "AL",
@@ -7401,7 +7453,7 @@
    "level": "high"
   },
   {
-   "slug": "semmes-middle-school",
+   "slug": "semmes-ms",
    "name": "Semmes Middle School",
    "nces": "010237000955",
    "state": "AL",
@@ -7414,7 +7466,7 @@
    "level": "middle"
   },
   {
-   "slug": "shades-valley-high-school",
+   "slug": "shades-valley-hs",
    "name": "Shades Valley High School",
    "nces": "010192000744",
    "state": "AL",
@@ -7427,7 +7479,7 @@
    "level": "high"
   },
   {
-   "slug": "sheffield-high-school",
+   "slug": "sheffield-hs",
    "name": "Sheffield High School",
    "nces": "010300001164",
    "state": "AL",
@@ -7440,7 +7492,7 @@
    "level": "high"
   },
   {
-   "slug": "sheffield-junior-high-school",
+   "slug": "sheffield-jhs",
    "name": "Sheffield Junior High School",
    "nces": "010300000160",
    "state": "AL",
@@ -7453,7 +7505,7 @@
    "level": "middle"
   },
   {
-   "slug": "shelby-county-high-school-al",
+   "slug": "shelby-county-hs-al",
    "name": "Shelby County High School",
    "nces": "010303001174",
    "state": "AL",
@@ -7466,7 +7518,7 @@
    "level": "high"
   },
   {
-   "slug": "sipsey-valley-high-school",
+   "slug": "sipsey-valley-hs",
    "name": "Sipsey Valley High School",
    "nces": "010339002153",
    "state": "AL",
@@ -7479,7 +7531,7 @@
    "level": "high"
   },
   {
-   "slug": "sipsey-valley-middle-school",
+   "slug": "sipsey-valley-ms",
    "name": "Sipsey Valley Middle School",
    "nces": "010339002154",
    "state": "AL",
@@ -7492,7 +7544,7 @@
    "level": "middle"
   },
   {
-   "slug": "slocomb-high-school",
+   "slug": "slocomb-hs",
    "name": "Slocomb High School",
    "nces": "010166001519",
    "state": "AL",
@@ -7505,7 +7557,7 @@
    "level": "high"
   },
   {
-   "slug": "slocomb-middle-school",
+   "slug": "slocomb-ms",
    "name": "Slocomb Middle School",
    "nces": "010166001794",
    "state": "AL",
@@ -7518,7 +7570,7 @@
    "level": "middle"
   },
   {
-   "slug": "smith-middle-school-al",
+   "slug": "smith-ms-al",
    "name": "Smith Middle School",
    "nces": "010039000184",
    "state": "AL",
@@ -7531,7 +7583,7 @@
    "level": "middle"
   },
   {
-   "slug": "smiths-station-high-school",
+   "slug": "smiths-station-hs",
    "name": "Smiths Station High School",
    "nces": "010207000795",
    "state": "AL",
@@ -7544,7 +7596,7 @@
    "level": "high"
   },
   {
-   "slug": "smiths-station-junior-high-school",
+   "slug": "smiths-station-jhs",
    "name": "Smiths Station Junior High School",
    "nces": "010207000796",
    "state": "AL",
@@ -7557,20 +7609,7 @@
    "level": "middle"
   },
   {
-   "slug": "south-baldwin-center-for-technology",
-   "name": "South Baldwin Center for Technology",
-   "nces": "010027000665",
-   "state": "AL",
-   "city": "Robertsdale",
-   "district": "Baldwin County",
-   "leaid": "0100270",
-   "zip": "36567",
-   "phone": "(251)947-5041",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "south-dale-middle-school",
+   "slug": "south-dale-ms",
    "name": "South Dale Middle School",
    "nces": "010105000393",
    "state": "AL",
@@ -7583,7 +7622,7 @@
    "level": "middle"
   },
   {
-   "slug": "south-girard-school",
+   "slug": "south-girard",
    "name": "South Girard School",
    "nces": "010270001092",
    "state": "AL",
@@ -7596,20 +7635,7 @@
    "level": "middle"
   },
   {
-   "slug": "south-highlands-middle-school",
-   "name": "South Highlands Middle School",
-   "nces": "010048000221",
-   "state": "AL",
-   "city": "Union Springs",
-   "district": "Bullock County",
-   "leaid": "0100480",
-   "zip": "36089",
-   "phone": "(334)651-0183",
-   "enrollment": 382,
-   "level": "middle"
-  },
-  {
-   "slug": "southern-choctaw-high-school",
+   "slug": "southern-choctaw-hs",
    "name": "Southern Choctaw High School",
    "nces": "010069000297",
    "state": "AL",
@@ -7622,7 +7648,7 @@
    "level": "high"
   },
   {
-   "slug": "southlawn-middle-school",
+   "slug": "southlawn-ms",
    "name": "Southlawn Middle School",
    "nces": "010243001111",
    "state": "AL",
@@ -7635,33 +7661,7 @@
    "level": "middle"
   },
   {
-   "slug": "southside-high-school-selma-al",
-   "name": "Southside High School",
-   "nces": "010111000406",
-   "state": "AL",
-   "city": "Selma",
-   "district": "Dallas County",
-   "leaid": "0101110",
-   "zip": "36701",
-   "phone": "(334)872-0518",
-   "enrollment": 285,
-   "level": "high"
-  },
-  {
-   "slug": "southside-high-school-southside-al",
-   "name": "Southside High School",
-   "nces": "010138000506",
-   "state": "AL",
-   "city": "Southside",
-   "district": "Etowah County",
-   "leaid": "0101380",
-   "zip": "35907",
-   "phone": "(256)442-2172",
-   "enrollment": 825,
-   "level": "high"
-  },
-  {
-   "slug": "southside-middle-school-al",
+   "slug": "southside-ms-al",
    "name": "Southside Middle School",
    "nces": "010324001236",
    "state": "AL",
@@ -7674,7 +7674,33 @@
    "level": "middle"
   },
   {
-   "slug": "spain-park-high-school",
+   "slug": "southside-selma-al",
+   "name": "Southside High School",
+   "nces": "010111000406",
+   "state": "AL",
+   "city": "Selma",
+   "district": "Dallas County",
+   "leaid": "0101110",
+   "zip": "36701",
+   "phone": "(334)872-0518",
+   "enrollment": 285,
+   "level": "high"
+  },
+  {
+   "slug": "southside-souths-al",
+   "name": "Southside High School",
+   "nces": "010138000506",
+   "state": "AL",
+   "city": "Southside",
+   "district": "Etowah County",
+   "leaid": "0101380",
+   "zip": "35907",
+   "phone": "(256)442-2172",
+   "enrollment": 825,
+   "level": "high"
+  },
+  {
+   "slug": "spain-park-hs",
    "name": "Spain Park High School",
    "nces": "010000701456",
    "state": "AL",
@@ -7687,7 +7713,7 @@
    "level": "high"
   },
   {
-   "slug": "spanish-fort-high-school",
+   "slug": "spanish-fort-hs",
    "name": "Spanish Fort High School",
    "nces": "010027002073",
    "state": "AL",
@@ -7700,7 +7726,7 @@
    "level": "high"
   },
   {
-   "slug": "spanish-fort-middle-school",
+   "slug": "spanish-fort-ms",
    "name": "Spanish Fort Middle School",
    "nces": "010027001888",
    "state": "AL",
@@ -7713,7 +7739,7 @@
    "level": "middle"
   },
   {
-   "slug": "sparkman-high-school",
+   "slug": "sparkman-hs",
    "name": "Sparkman High School",
    "nces": "010222000848",
    "state": "AL",
@@ -7726,7 +7752,7 @@
    "level": "high"
   },
   {
-   "slug": "sparkman-middle-school",
+   "slug": "sparkman-ms",
    "name": "Sparkman Middle School",
    "nces": "010222001412",
    "state": "AL",
@@ -7739,7 +7765,7 @@
    "level": "middle"
   },
   {
-   "slug": "springville-high-school",
+   "slug": "springville-hs",
    "name": "Springville High School",
    "nces": "010306201377",
    "state": "AL",
@@ -7752,7 +7778,7 @@
    "level": "high"
   },
   {
-   "slug": "springville-middle-school",
+   "slug": "springville-ms",
    "name": "Springville Middle School",
    "nces": "010306200520",
    "state": "AL",
@@ -7765,7 +7791,20 @@
    "level": "middle"
   },
   {
-   "slug": "stanhope-elmore-high-school",
+   "slug": "st-clair-co-hs",
+   "name": "Saint Clair County High School",
+   "nces": "010306201367",
+   "state": "AL",
+   "city": "Odenville",
+   "district": "St Clair County",
+   "leaid": "0103062",
+   "zip": "35120",
+   "phone": "(205)629-6222",
+   "enrollment": 665,
+   "level": "high"
+  },
+  {
+   "slug": "stanhope-elmore-hs",
    "name": "Stanhope Elmore High School",
    "nces": "010129000468",
    "state": "AL",
@@ -7778,7 +7817,7 @@
    "level": "high"
   },
   {
-   "slug": "star-program-middle",
+   "slug": "star-program-ms",
    "name": "STAR Program Middle",
    "nces": "010303002672",
    "state": "AL",
@@ -7791,7 +7830,7 @@
    "level": "middle"
   },
   {
-   "slug": "stevenson-middle-school-al",
+   "slug": "stevenson-ms-al",
    "name": "Stevenson Middle School",
    "nces": "010183001534",
    "state": "AL",
@@ -7804,7 +7843,7 @@
    "level": "middle"
   },
   {
-   "slug": "straughn-high-school",
+   "slug": "straughn-hs",
    "name": "Straughn High School",
    "nces": "010093000363",
    "state": "AL",
@@ -7817,7 +7856,7 @@
    "level": "high"
   },
   {
-   "slug": "straughn-middle-school",
+   "slug": "straughn-ms",
    "name": "Straughn Middle School",
    "nces": "010093001672",
    "state": "AL",
@@ -7830,7 +7869,7 @@
    "level": "middle"
   },
   {
-   "slug": "sumiton-middle-school",
+   "slug": "sumiton-ms",
    "name": "Sumiton Middle School",
    "nces": "010345001325",
    "state": "AL",
@@ -7843,7 +7882,7 @@
    "level": "middle"
   },
   {
-   "slug": "sumter-central-high-school",
+   "slug": "sumter-central-hs",
    "name": "Sumter Central High School",
    "nces": "010309002201",
    "state": "AL",
@@ -7856,7 +7895,7 @@
    "level": "high"
   },
   {
-   "slug": "susan-moore-high-school",
+   "slug": "susan-moore-hs",
    "name": "Susan Moore High School",
    "nces": "010042000213",
    "state": "AL",
@@ -7869,7 +7908,7 @@
    "level": "high"
   },
   {
-   "slug": "sylacauga-high-school",
+   "slug": "sylacauga-hs",
    "name": "Sylacauga High School",
    "nces": "010312001200",
    "state": "AL",
@@ -7882,7 +7921,7 @@
    "level": "high"
   },
   {
-   "slug": "talladega-career-technical-center",
+   "slug": "talladega-career-al",
    "name": "Talladega Career Technical Center",
    "nces": "010315001390",
    "state": "AL",
@@ -7895,7 +7934,7 @@
    "level": "high"
   },
   {
-   "slug": "talladega-high-school",
+   "slug": "talladega-hs",
    "name": "Talladega High School",
    "nces": "010315001207",
    "state": "AL",
@@ -7908,7 +7947,7 @@
    "level": "high"
   },
   {
-   "slug": "tallassee-high-school",
+   "slug": "tallassee-hs",
    "name": "Tallassee High School",
    "nces": "010324001238",
    "state": "AL",
@@ -7921,7 +7960,7 @@
    "level": "high"
   },
   {
-   "slug": "tanner-high-school",
+   "slug": "tanner-hs",
    "name": "Tanner High School",
    "nces": "010210000808",
    "state": "AL",
@@ -7934,7 +7973,7 @@
    "level": "high"
   },
   {
-   "slug": "tarrant-high-school",
+   "slug": "tarrant-hs",
    "name": "Tarrant High School",
    "nces": "010327001240",
    "state": "AL",
@@ -7947,7 +7986,7 @@
    "level": "high"
   },
   {
-   "slug": "tharptown-high-school",
+   "slug": "tharptown-hs",
    "name": "Tharptown High School",
    "nces": "010159001869",
    "state": "AL",
@@ -7960,46 +7999,7 @@
    "level": "high"
   },
   {
-   "slug": "the-elba-career-academy",
-   "name": "The Elba Career Academy",
-   "nces": "010126001354",
-   "state": "AL",
-   "city": "Elba",
-   "district": "Elba City",
-   "leaid": "0101260",
-   "zip": "36323",
-   "phone": "(334)897-3000",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "the-judy-jester-learning-center",
-   "name": "The Judy Jester Learning Center",
-   "nces": "010204000777",
-   "state": "AL",
-   "city": "Moulton",
-   "district": "Lawrence County",
-   "leaid": "0102040",
-   "zip": "35674",
-   "phone": "(256)627-4769",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "the-rbhudson-steam-academy",
-   "name": "The RBHudson STEAM Academy",
-   "nces": "010297001161",
-   "state": "AL",
-   "city": "Selma",
-   "district": "Selma City",
-   "leaid": "0102970",
-   "zip": "36701",
-   "phone": "(334)874-1675",
-   "enrollment": 279,
-   "level": "middle"
-  },
-  {
-   "slug": "theodore-high-school",
+   "slug": "theodore-hs",
    "name": "Theodore High School",
    "nces": "010237001688",
    "state": "AL",
@@ -8012,7 +8012,7 @@
    "level": "high"
   },
   {
-   "slug": "thomasville-high-school-al",
+   "slug": "thomasville-hs-al",
    "name": "Thomasville High School",
    "nces": "010330001248",
    "state": "AL",
@@ -8025,7 +8025,7 @@
    "level": "high"
   },
   {
-   "slug": "thomasville-middle-school",
+   "slug": "thomasville-ms-al",
    "name": "Thomasville Middle School",
    "nces": "010330002499",
    "state": "AL",
@@ -8038,7 +8038,7 @@
    "level": "middle"
   },
   {
-   "slug": "thompson-high-school-al",
+   "slug": "thompson-hs-al",
    "name": "Thompson High School",
    "nces": "010019001183",
    "state": "AL",
@@ -8051,7 +8051,7 @@
    "level": "high"
   },
   {
-   "slug": "thompson-middle-school-al",
+   "slug": "thompson-ms-al",
    "name": "Thompson Middle School",
    "nces": "010019001184",
    "state": "AL",
@@ -8064,7 +8064,7 @@
    "level": "middle"
   },
   {
-   "slug": "thurgood-marshall-middle-school-al",
+   "slug": "thurgood-marshal-al",
    "name": "Thurgood Marshall Middle School",
    "nces": "010087000348",
    "state": "AL",
@@ -8077,7 +8077,7 @@
    "level": "middle"
   },
   {
-   "slug": "tipton-durant-middle-school",
+   "slug": "tipton-durant-ms",
    "name": "Tipton Durant Middle School",
    "nces": "010111000408",
    "state": "AL",
@@ -8090,7 +8090,7 @@
    "level": "middle"
   },
   {
-   "slug": "tl-faulkner-school",
+   "slug": "tl-faulkner",
    "name": "TL Faulkner School",
    "nces": "010237001083",
    "state": "AL",
@@ -8103,7 +8103,7 @@
    "level": "high"
   },
   {
-   "slug": "tr-miller-high-school",
+   "slug": "tr-miller-hs",
    "name": "TR Miller High School",
    "nces": "010045000216",
    "state": "AL",
@@ -8116,7 +8116,7 @@
    "level": "high"
   },
   {
-   "slug": "troypike-center-for-technology",
+   "slug": "troypike-ctr-tec-al",
    "name": "TroyPike Center for Technology",
    "nces": "010279001137",
    "state": "AL",
@@ -8129,7 +8129,7 @@
    "level": "high"
   },
   {
-   "slug": "troypike-regional-center-for-technology",
+   "slug": "troypike-reg-ctr-al",
    "name": "TroyPike Regional Center for Technology",
    "nces": "010333002524",
    "state": "AL",
@@ -8142,7 +8142,7 @@
    "level": "high"
   },
   {
-   "slug": "tuscaloosa-career-and-technology-academy",
+   "slug": "tuscaloosa-caree-al",
    "name": "Tuscaloosa Career and Technology Academy",
    "nces": "010336001399",
    "state": "AL",
@@ -8155,7 +8155,7 @@
    "level": "high"
   },
   {
-   "slug": "tuscaloosa-county-high-school",
+   "slug": "tuscaloosa-co-hs",
    "name": "Tuscaloosa County High School",
    "nces": "010339001291",
    "state": "AL",
@@ -8168,7 +8168,7 @@
    "level": "high"
   },
   {
-   "slug": "tuscaloosa-county-juvenile-detention-center",
+   "slug": "tuscaloosa-co-ju-al",
    "name": "Tuscaloosa County Juvenile Detention Center",
    "nces": "010339000233",
    "state": "AL",
@@ -8181,7 +8181,7 @@
    "level": "high"
   },
   {
-   "slug": "tuscaloosa-magnet-school-middle",
+   "slug": "tuscaloosa-magne-al",
    "name": "Tuscaloosa Magnet School Middle",
    "nces": "010336002143",
    "state": "AL",
@@ -8194,7 +8194,7 @@
    "level": "middle"
   },
   {
-   "slug": "tuskegee-public-elementary",
+   "slug": "tuskegee-public-al",
    "name": "Tuskegee Public Elementary",
    "nces": "010219000827",
    "state": "AL",
@@ -8207,7 +8207,7 @@
    "level": "middle"
   },
   {
-   "slug": "university-charter-school-secondary",
+   "slug": "university-ch-se-al",
    "name": "University Charter School Secondary",
    "nces": "010019902557",
    "state": "AL",
@@ -8220,7 +8220,7 @@
    "level": "high"
   },
   {
-   "slug": "valley-high-school-al",
+   "slug": "valley-hs-al",
    "name": "Valley High School",
    "nces": "010060000271",
    "state": "AL",
@@ -8233,7 +8233,7 @@
    "level": "high"
   },
   {
-   "slug": "vestavia-hills-high-school",
+   "slug": "vestavia-hills-hs",
    "name": "Vestavia Hills High School",
    "nces": "010343001304",
    "state": "AL",
@@ -8246,7 +8246,7 @@
    "level": "high"
   },
   {
-   "slug": "vincent-middle-high-school",
+   "slug": "vincent-mhs",
    "name": "Vincent Middle High School",
    "nces": "010303001187",
    "state": "AL",
@@ -8259,7 +8259,7 @@
    "level": "high"
   },
   {
-   "slug": "vinemont-high-school",
+   "slug": "vinemont-hs",
    "name": "Vinemont High School",
    "nces": "010102000385",
    "state": "AL",
@@ -8272,7 +8272,7 @@
    "level": "high"
   },
   {
-   "slug": "vinemont-middle-school",
+   "slug": "vinemont-ms",
    "name": "Vinemont Middle School",
    "nces": "010102000453",
    "state": "AL",
@@ -8285,7 +8285,7 @@
    "level": "middle"
   },
   {
-   "slug": "virgil-grissom-high-school",
+   "slug": "virgil-grissom-hs",
    "name": "Virgil Grissom High School",
    "nces": "010180000629",
    "state": "AL",
@@ -8298,20 +8298,7 @@
    "level": "high"
   },
   {
-   "slug": "w-a-lecroy-career-technical-center",
-   "name": "W A Lecroy Career Technical Center",
-   "nces": "010066000748",
-   "state": "AL",
-   "city": "Clanton",
-   "district": "Chilton County",
-   "leaid": "0100660",
-   "zip": "35045",
-   "phone": "(205)280-2920",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "w-f-burns-middle-school",
+   "slug": "w-f-burns-ms",
    "name": "W F Burns Middle School",
    "nces": "010060000272",
    "state": "AL",
@@ -8324,7 +8311,7 @@
    "level": "middle"
   },
   {
-   "slug": "w-j-carroll-intermediate-school",
+   "slug": "w-j-carroll-is",
    "name": "W J Carroll Intermediate School",
    "nces": "010027000056",
    "state": "AL",
@@ -8337,163 +8324,20 @@
    "level": "middle"
   },
   {
-   "slug": "w-s-neal-high-school",
-   "name": "W S Neal High School",
-   "nces": "010135000492",
+   "slug": "w-lecroy-career-al",
+   "name": "W A Lecroy Career Technical Center",
+   "nces": "010066000748",
    "state": "AL",
-   "city": "East Brewton",
-   "district": "Escambia County",
-   "leaid": "0101350",
-   "zip": "36426",
-   "phone": "(251)867-4225",
-   "enrollment": 370,
-   "level": "high"
-  },
-  {
-   "slug": "w-s-neal-middle-school",
-   "name": "W S Neal Middle School",
-   "nces": "010135001506",
-   "state": "AL",
-   "city": "East Brewton",
-   "district": "Escambia County",
-   "leaid": "0101350",
-   "zip": "36426",
-   "phone": "(251)867-5035",
-   "enrollment": 386,
-   "level": "middle"
-  },
-  {
-   "slug": "walker-county-center-of-technology",
-   "name": "Walker County Center of Technology",
-   "nces": "010345001237",
-   "state": "AL",
-   "city": "Jasper",
-   "district": "Walker County",
-   "leaid": "0103450",
-   "zip": "35501",
-   "phone": "(205)387-0561",
+   "city": "Clanton",
+   "district": "Chilton County",
+   "leaid": "0100660",
+   "zip": "35045",
+   "phone": "(205)280-2920",
    "enrollment": null,
    "level": "high"
   },
   {
-   "slug": "washington-county-career-technical-center",
-   "name": "Washington County Career Technical Center",
-   "nces": "010348001242",
-   "state": "AL",
-   "city": "Chatom",
-   "district": "Washington County",
-   "leaid": "0103480",
-   "zip": "36518",
-   "phone": "(251)847-2040",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "washington-county-high-school-al",
-   "name": "Washington County High School",
-   "nces": "010348001335",
-   "state": "AL",
-   "city": "Chatom",
-   "district": "Washington County",
-   "leaid": "0103480",
-   "zip": "36518",
-   "phone": "(251)847-2851",
-   "enrollment": 395,
-   "level": "high"
-  },
-  {
-   "slug": "we-putnam-middle-schoolmagnet",
-   "name": "WE Putnam Middle SchoolMagnet",
-   "nces": "010039000175",
-   "state": "AL",
-   "city": "Birmingham",
-   "district": "Birmingham City",
-   "leaid": "0100390",
-   "zip": "35210",
-   "phone": "(205)231-8680",
-   "enrollment": 184,
-   "level": "middle"
-  },
-  {
-   "slug": "weaver-high-school-al",
-   "name": "Weaver High School",
-   "nces": "010054000247",
-   "state": "AL",
-   "city": "Weaver",
-   "district": "Calhoun County",
-   "leaid": "0100540",
-   "zip": "36277",
-   "phone": "(256)741-7201",
-   "enrollment": 468,
-   "level": "high"
-  },
-  {
-   "slug": "wellborn-high-school",
-   "name": "Wellborn High School",
-   "nces": "010054001489",
-   "state": "AL",
-   "city": "Anniston",
-   "district": "Calhoun County",
-   "leaid": "0100540",
-   "zip": "36201",
-   "phone": "(256)741-7603",
-   "enrollment": 425,
-   "level": "high"
-  },
-  {
-   "slug": "wenonah-high-school",
-   "name": "Wenonah High School",
-   "nces": "010039000192",
-   "state": "AL",
-   "city": "Birmingham",
-   "district": "Birmingham City",
-   "leaid": "0100390",
-   "zip": "35221",
-   "phone": "(205)231-1675",
-   "enrollment": 670,
-   "level": "high"
-  },
-  {
-   "slug": "west-blocton-high-school",
-   "name": "West Blocton High School",
-   "nces": "010036000099",
-   "state": "AL",
-   "city": "West Blocton",
-   "district": "Bibb County",
-   "leaid": "0100360",
-   "zip": "35184",
-   "phone": "(205)938-9002",
-   "enrollment": 368,
-   "level": "high"
-  },
-  {
-   "slug": "west-blocton-middle-school",
-   "name": "West Blocton Middle School",
-   "nces": "010036001426",
-   "state": "AL",
-   "city": "West Blocton",
-   "district": "Bibb County",
-   "leaid": "0100360",
-   "zip": "35184",
-   "phone": "(205)938-2451",
-   "enrollment": 387,
-   "level": "middle"
-  },
-  {
-   "slug": "west-end-high-school",
-   "name": "West End High School",
-   "nces": "010138000507",
-   "state": "AL",
-   "city": "Walnut Grove",
-   "district": "Etowah County",
-   "leaid": "0101380",
-   "zip": "35990",
-   "phone": "(256)622-1112",
-   "enrollment": 370,
-   "level": "high"
-  },
-  {
-   "slug": "west-limestone-high-school",
+   "slug": "w-limestone-hs",
    "name": "West Limestone High School",
    "nces": "010210000810",
    "state": "AL",
@@ -8506,7 +8350,163 @@
    "level": "high"
   },
   {
-   "slug": "west-morgan-high-school",
+   "slug": "w-s-neal-hs",
+   "name": "W S Neal High School",
+   "nces": "010135000492",
+   "state": "AL",
+   "city": "East Brewton",
+   "district": "Escambia County",
+   "leaid": "0101350",
+   "zip": "36426",
+   "phone": "(251)867-4225",
+   "enrollment": 370,
+   "level": "high"
+  },
+  {
+   "slug": "w-s-neal-ms",
+   "name": "W S Neal Middle School",
+   "nces": "010135001506",
+   "state": "AL",
+   "city": "East Brewton",
+   "district": "Escambia County",
+   "leaid": "0101350",
+   "zip": "36426",
+   "phone": "(251)867-5035",
+   "enrollment": 386,
+   "level": "middle"
+  },
+  {
+   "slug": "walker-co-ctr-te-al",
+   "name": "Walker County Center of Technology",
+   "nces": "010345001237",
+   "state": "AL",
+   "city": "Jasper",
+   "district": "Walker County",
+   "leaid": "0103450",
+   "zip": "35501",
+   "phone": "(205)387-0561",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "washington-co-ca-al",
+   "name": "Washington County Career Technical Center",
+   "nces": "010348001242",
+   "state": "AL",
+   "city": "Chatom",
+   "district": "Washington County",
+   "leaid": "0103480",
+   "zip": "36518",
+   "phone": "(251)847-2040",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "washington-co-hs-al",
+   "name": "Washington County High School",
+   "nces": "010348001335",
+   "state": "AL",
+   "city": "Chatom",
+   "district": "Washington County",
+   "leaid": "0103480",
+   "zip": "36518",
+   "phone": "(251)847-2851",
+   "enrollment": 395,
+   "level": "high"
+  },
+  {
+   "slug": "we-putnam-middle-al",
+   "name": "WE Putnam Middle SchoolMagnet",
+   "nces": "010039000175",
+   "state": "AL",
+   "city": "Birmingham",
+   "district": "Birmingham City",
+   "leaid": "0100390",
+   "zip": "35210",
+   "phone": "(205)231-8680",
+   "enrollment": 184,
+   "level": "middle"
+  },
+  {
+   "slug": "weaver-hs-al",
+   "name": "Weaver High School",
+   "nces": "010054000247",
+   "state": "AL",
+   "city": "Weaver",
+   "district": "Calhoun County",
+   "leaid": "0100540",
+   "zip": "36277",
+   "phone": "(256)741-7201",
+   "enrollment": 468,
+   "level": "high"
+  },
+  {
+   "slug": "wellborn-hs",
+   "name": "Wellborn High School",
+   "nces": "010054001489",
+   "state": "AL",
+   "city": "Anniston",
+   "district": "Calhoun County",
+   "leaid": "0100540",
+   "zip": "36201",
+   "phone": "(256)741-7603",
+   "enrollment": 425,
+   "level": "high"
+  },
+  {
+   "slug": "wenonah-hs",
+   "name": "Wenonah High School",
+   "nces": "010039000192",
+   "state": "AL",
+   "city": "Birmingham",
+   "district": "Birmingham City",
+   "leaid": "0100390",
+   "zip": "35221",
+   "phone": "(205)231-1675",
+   "enrollment": 670,
+   "level": "high"
+  },
+  {
+   "slug": "west-blocton-hs",
+   "name": "West Blocton High School",
+   "nces": "010036000099",
+   "state": "AL",
+   "city": "West Blocton",
+   "district": "Bibb County",
+   "leaid": "0100360",
+   "zip": "35184",
+   "phone": "(205)938-9002",
+   "enrollment": 368,
+   "level": "high"
+  },
+  {
+   "slug": "west-blocton-ms",
+   "name": "West Blocton Middle School",
+   "nces": "010036001426",
+   "state": "AL",
+   "city": "West Blocton",
+   "district": "Bibb County",
+   "leaid": "0100360",
+   "zip": "35184",
+   "phone": "(205)938-2451",
+   "enrollment": 387,
+   "level": "middle"
+  },
+  {
+   "slug": "west-end-hs",
+   "name": "West End High School",
+   "nces": "010138000507",
+   "state": "AL",
+   "city": "Walnut Grove",
+   "district": "Etowah County",
+   "leaid": "0101380",
+   "zip": "35990",
+   "phone": "(256)622-1112",
+   "enrollment": 370,
+   "level": "high"
+  },
+  {
+   "slug": "west-morgan-hs",
    "name": "West Morgan High School",
    "nces": "010248001052",
    "state": "AL",
@@ -8519,7 +8519,7 @@
    "level": "high"
   },
   {
-   "slug": "west-morgan-middle-school",
+   "slug": "west-morgan-ms",
    "name": "West Morgan Middle School",
    "nces": "010248001864",
    "state": "AL",
@@ -8532,7 +8532,7 @@
    "level": "middle"
   },
   {
-   "slug": "west-point-high-school-al",
+   "slug": "west-point-hs-al",
    "name": "West Point High School",
    "nces": "010102000387",
    "state": "AL",
@@ -8545,7 +8545,7 @@
    "level": "high"
   },
   {
-   "slug": "west-point-middle-school",
+   "slug": "west-point-ms",
    "name": "West Point Middle School",
    "nces": "010102000459",
    "state": "AL",
@@ -8558,7 +8558,7 @@
    "level": "middle"
   },
   {
-   "slug": "westlawn-middle-school",
+   "slug": "westlawn-ms",
    "name": "Westlawn Middle School",
    "nces": "010336001268",
    "state": "AL",
@@ -8571,7 +8571,7 @@
    "level": "middle"
   },
   {
-   "slug": "wetumpka-high-school",
+   "slug": "wetumpka-hs",
    "name": "Wetumpka High School",
    "nces": "010129000471",
    "state": "AL",
@@ -8584,7 +8584,7 @@
    "level": "high"
   },
   {
-   "slug": "wetumpka-middle-school",
+   "slug": "wetumpka-ms",
    "name": "Wetumpka Middle School",
    "nces": "010129000102",
    "state": "AL",
@@ -8597,7 +8597,7 @@
    "level": "middle"
   },
   {
-   "slug": "white-plains-high-school",
+   "slug": "white-plains-hs",
    "name": "White Plains High School",
    "nces": "010054000250",
    "state": "AL",
@@ -8610,7 +8610,7 @@
    "level": "high"
   },
   {
-   "slug": "white-plains-middle-school-al",
+   "slug": "white-plains-ms-al",
    "name": "White Plains Middle School",
    "nces": "010054001884",
    "state": "AL",
@@ -8623,7 +8623,7 @@
    "level": "middle"
   },
   {
-   "slug": "whitesburg-middle-school-al",
+   "slug": "whitesburg-ms-al",
    "name": "Whitesburg Middle School",
    "nces": "010180001531",
    "state": "AL",
@@ -8636,7 +8636,7 @@
    "level": "middle"
   },
   {
-   "slug": "wicksburg-high-school",
+   "slug": "wicksburg-hs",
    "name": "Wicksburg High School",
    "nces": "010177000617",
    "state": "AL",
@@ -8649,7 +8649,7 @@
    "level": "high"
   },
   {
-   "slug": "wilcox-central-high-school",
+   "slug": "wilcox-central-hs",
    "name": "Wilcox Central High School",
    "nces": "010351001780",
    "state": "AL",
@@ -8662,7 +8662,7 @@
    "level": "high"
   },
   {
-   "slug": "wilkerson-middle-school",
+   "slug": "wilkerson-ms",
    "name": "Wilkerson Middle School",
    "nces": "010039000196",
    "state": "AL",
@@ -8675,20 +8675,7 @@
    "level": "middle"
   },
   {
-   "slug": "william-l-radney-elementary-school",
-   "name": "William L Radney Elementary School",
-   "nces": "010003000006",
-   "state": "AL",
-   "city": "Alexander City",
-   "district": "Alexander City",
-   "leaid": "0100030",
-   "zip": "35010",
-   "phone": "(256)234-8636",
-   "enrollment": 414,
-   "level": "middle"
-  },
-  {
-   "slug": "william-r-martin-middle-school",
+   "slug": "william-martin-ms",
    "name": "William R Martin Middle School",
    "nces": "010111000814",
    "state": "AL",
@@ -8701,7 +8688,20 @@
    "level": "middle"
   },
   {
-   "slug": "williams-intermediate-school",
+   "slug": "william-radney-es",
+   "name": "William L Radney Elementary School",
+   "nces": "010003000006",
+   "state": "AL",
+   "city": "Alexander City",
+   "district": "Alexander City",
+   "leaid": "0100030",
+   "zip": "35010",
+   "phone": "(256)234-8636",
+   "enrollment": 414,
+   "level": "middle"
+  },
+  {
+   "slug": "williams-is",
    "name": "Williams Intermediate School",
    "nces": "010265001883",
    "state": "AL",
@@ -8714,7 +8714,7 @@
    "level": "middle"
   },
   {
-   "slug": "williams-middle-school-al",
+   "slug": "williams-ms-al",
    "name": "Williams Middle School",
    "nces": "010180002146",
    "state": "AL",
@@ -8727,7 +8727,7 @@
    "level": "middle"
   },
   {
-   "slug": "wilson-hall-middle-school",
+   "slug": "wilson-hall-ms",
    "name": "Wilson Hall Middle School",
    "nces": "010072000306",
    "state": "AL",
@@ -8740,7 +8740,7 @@
    "level": "middle"
   },
   {
-   "slug": "wilson-high-school",
+   "slug": "wilson-hs-al",
    "name": "Wilson High School",
    "nces": "010201000775",
    "state": "AL",
@@ -8753,7 +8753,7 @@
    "level": "high"
   },
   {
-   "slug": "winfield-high-school-al",
+   "slug": "winfield-hs-al",
    "name": "Winfield High School",
    "nces": "010354001355",
    "state": "AL",
@@ -8766,7 +8766,7 @@
    "level": "high"
   },
   {
-   "slug": "winfield-middle-school-al",
+   "slug": "winfield-ms-al",
    "name": "Winfield Middle School",
    "nces": "010354000343",
    "state": "AL",
@@ -8779,7 +8779,7 @@
    "level": "middle"
   },
   {
-   "slug": "winston-career-academy",
+   "slug": "winston-career-acad",
    "name": "Winston Career Academy",
    "nces": "010358001243",
    "state": "AL",
@@ -8792,7 +8792,7 @@
    "level": "high"
   },
   {
-   "slug": "winston-county-high-school",
+   "slug": "winston-co-hs",
    "name": "Winston County High School",
    "nces": "010358001357",
    "state": "AL",
@@ -8805,7 +8805,7 @@
    "level": "high"
   },
   {
-   "slug": "winterboro-high-school",
+   "slug": "winterboro-hs",
    "name": "Winterboro High School",
    "nces": "010318001226",
    "state": "AL",
@@ -8818,7 +8818,7 @@
    "level": "high"
   },
   {
-   "slug": "woodland-high-school-al",
+   "slug": "woodland-hs-al",
    "name": "Woodland High School",
    "nces": "010282001125",
    "state": "AL",
@@ -8831,7 +8831,7 @@
    "level": "high"
   },
   {
-   "slug": "woodlawn-high-schoolmagnet",
+   "slug": "woodlawn-high-sc-al",
    "name": "Woodlawn High SchoolMagnet",
    "nces": "010039000198",
    "state": "AL",
@@ -8844,7 +8844,7 @@
    "level": "high"
   },
   {
-   "slug": "wp-davidson-high-school",
+   "slug": "wp-davidson-hs",
    "name": "WP Davidson High School",
    "nces": "010237000912",
    "state": "AL",

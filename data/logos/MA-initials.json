@@ -1,0 +1,473 @@
+{
+ "note": "Schools given a generated initials badge as a last resort (scripts/card/initials_logo.py).",
+ "schools": {
+  "alexander-bruce": {
+   "initials": "ABB",
+   "name": "Alexander B Bruce",
+   "primary": "#034cb2",
+   "secondary": "#6d6e71",
+   "why": [
+    "missing"
+   ]
+  },
+  "arlington-ms-ma": {
+   "initials": "A",
+   "name": "Arlington Middle School",
+   "primary": "#034cb2",
+   "secondary": "#6d6e71",
+   "why": [
+    "missing"
+   ]
+  },
+  "arthur-longsjo-ms": {
+   "initials": "AML",
+   "name": "Arthur M Longsjo Middle School",
+   "primary": "#cc0022",
+   "secondary": "#1a1a1a",
+   "why": [
+    "missing"
+   ]
+  },
+  "berkshire-arts-t-ma": {
+   "initials": "BAT",
+   "name": "Berkshire Arts and Technology Charter Public School",
+   "primary": "#fdd503",
+   "secondary": "#1a1a1a",
+   "why": [
+    "missing"
+   ]
+  },
+  "blackstone-millv-ma": {
+   "initials": "BMR",
+   "name": "Blackstone Millville RHS",
+   "primary": "#4b2e83",
+   "secondary": "#f0a830",
+   "why": [
+    "missing"
+   ]
+  },
+  "breed-ms": {
+   "initials": "B",
+   "name": "Breed Middle School",
+   "primary": "#292f60",
+   "secondary": "#d89018",
+   "why": [
+    "missing"
+   ]
+  },
+  "charles-roderick": {
+   "initials": "CER",
+   "name": "Charles E Roderick",
+   "primary": "#244a2a",
+   "secondary": "#b46c0c",
+   "why": [
+    "unreadable"
+   ]
+  },
+  "comm-ch-cambridge": {
+   "initials": "CCC",
+   "name": "Community Charter School of Cambridge",
+   "primary": "#e52833",
+   "secondary": "#3d3d3d",
+   "why": [
+    "wide"
+   ]
+  },
+  "danvers-high": {
+   "initials": "D",
+   "name": "Danvers High",
+   "primary": "#0051ba",
+   "secondary": "#6092d4",
+   "why": [
+    "unreadable"
+   ]
+  },
+  "dartmouth-middle-ma": {
+   "initials": "D",
+   "name": "Dartmouth Middle",
+   "primary": "#005f2f",
+   "secondary": "#1a1a1a",
+   "why": [
+    "missing"
+   ]
+  },
+  "dr-kevin-hurley-ms": {
+   "initials": "DKM",
+   "name": "Dr. Kevin M. Hurley Middle School",
+   "primary": "#034cb2",
+   "secondary": "#1580a5",
+   "why": [
+    "missing"
+   ]
+  },
+  "east-ms-braint-ma": {
+   "initials": "E",
+   "name": "East Middle School",
+   "primary": "#21409a",
+   "secondary": "#1e2b99",
+   "why": [
+    "missing"
+   ]
+  },
+  "ephraim-curtis-ms": {
+   "initials": "EC",
+   "name": "Ephraim Curtis Middle",
+   "primary": "#052353",
+   "secondary": "#d81818",
+   "why": [
+    "missing"
+   ]
+  },
+  "fecteau-leary-jr-ma": {
+   "initials": "FL",
+   "name": "Fecteau-Leary Junior/Senior High School",
+   "primary": "#292f60",
+   "secondary": "#d89018",
+   "why": [
+    "missing"
+   ]
+  },
+  "foxborough-high": {
+   "initials": "F",
+   "name": "Foxborough High",
+   "primary": "#022c66",
+   "secondary": "#c8880a",
+   "why": [
+    "missing"
+   ]
+  },
+  "frederick-hartne-ma": {
+   "initials": "FWH",
+   "name": "Frederick W. Hartnett Middle School",
+   "primary": "#4b2e83",
+   "secondary": "#f0a830",
+   "why": [
+    "missing"
+   ]
+  },
+  "frost-ms-ma": {
+   "initials": "F",
+   "name": "Frost Middle School",
+   "primary": "#034cb2",
+   "secondary": "#6d6e71",
+   "why": [
+    "missing"
+   ]
+  },
+  "glenbrook-middle": {
+   "initials": "G",
+   "name": "Glenbrook Middle",
+   "primary": "#1b1b1b",
+   "secondary": "#9a9a9a",
+   "why": [
+    "missing"
+   ]
+  },
+  "goodrich-academy": {
+   "initials": "GA",
+   "name": "Goodrich Academy",
+   "primary": "#cc0022",
+   "secondary": "#1a1a1a",
+   "why": [
+    "missing"
+   ]
+  },
+  "grafton-middle-ma": {
+   "initials": "G",
+   "name": "Grafton Middle",
+   "primary": "#00321f",
+   "secondary": "#005b34",
+   "why": [
+    "missing"
+   ]
+  },
+  "guilmette-ms": {
+   "initials": "G",
+   "name": "Guilmette Middle School",
+   "primary": "#034cb2",
+   "secondary": "#6d6e71",
+   "why": [
+    "missing"
+   ]
+  },
+  "hanover-middle": {
+   "initials": "H",
+   "name": "Hanover Middle",
+   "primary": "#1c2f5f",
+   "secondary": "#f0b323",
+   "why": [
+    "missing"
+   ]
+  },
+  "hanson-ms": {
+   "initials": "H",
+   "name": "Hanson Middle School",
+   "primary": "#cc0022",
+   "secondary": "#222222",
+   "why": [
+    "missing"
+   ]
+  },
+  "high-learning-ctr": {
+   "initials": "L",
+   "name": "High School Learning Center",
+   "primary": "#034cb2",
+   "secondary": "#6d6e71",
+   "why": [
+    "missing"
+   ]
+  },
+  "holten-richmond-ms": {
+   "initials": "HR",
+   "name": "Holten Richmond Middle School",
+   "primary": "#0051ba",
+   "secondary": "#6092d4",
+   "why": [
+    "unreadable"
+   ]
+  },
+  "john-j-ahern": {
+   "initials": "JJA",
+   "name": "John J Ahern",
+   "primary": "#022c66",
+   "secondary": "#c8880a",
+   "why": [
+    "missing"
+   ]
+  },
+  "king-philip-ms-ma": {
+   "initials": "KP",
+   "name": "King Philip Middle School",
+   "primary": "#0b3d2c",
+   "secondary": "#f0a830",
+   "why": [
+    "missing"
+   ]
+  },
+  "leonard-ms-ma": {
+   "initials": "L",
+   "name": "Leonard Middle School",
+   "primary": "#034cb2",
+   "secondary": "#6d6e71",
+   "why": [
+    "missing"
+   ]
+  },
+  "memorial-ms-ma": {
+   "initials": "M",
+   "name": "Memorial Middle School",
+   "primary": "#cc0022",
+   "secondary": "#1a1a1a",
+   "why": [
+    "missing"
+   ]
+  },
+  "michael-smith-ms": {
+   "initials": "MES",
+   "name": "Michael E. Smith Middle School",
+   "primary": "#d5350b",
+   "secondary": "#222222",
+   "why": [
+    "missing"
+   ]
+  },
+  "miscoe-hill": {
+   "initials": "MH",
+   "name": "Miscoe Hill School",
+   "primary": "#004860",
+   "secondary": "#a7a9ac",
+   "why": [
+    "missing"
+   ]
+  },
+  "monument-mt-reg-hs": {
+   "initials": "MMR",
+   "name": "Monument Mt Regional High",
+   "primary": "#13362f",
+   "secondary": "#650b1f",
+   "why": [
+    "missing"
+   ]
+  },
+  "murdock-ms-ma": {
+   "initials": "M",
+   "name": "Murdock Middle School",
+   "primary": "#034cb2",
+   "secondary": "#0c1f5c",
+   "why": [
+    "missing"
+   ]
+  },
+  "norfolk-co-ag": {
+   "initials": "NCA",
+   "name": "Norfolk County Agricultural",
+   "primary": "#073763",
+   "secondary": "#d5b75b",
+   "why": [
+    "missing"
+   ]
+  },
+  "oak-ms": {
+   "initials": "O",
+   "name": "Oak Middle School",
+   "primary": "#1f3a6e",
+   "secondary": "#b8a04a",
+   "why": [
+    "missing"
+   ]
+  },
+  "oliver-ms-ma": {
+   "initials": "O",
+   "name": "Oliver Middle School",
+   "primary": "#034cb2",
+   "secondary": "#6d6e71",
+   "why": [
+    "missing"
+   ]
+  },
+  "parthum-ms": {
+   "initials": "P",
+   "name": "Parthum Middle School",
+   "primary": "#034cb2",
+   "secondary": "#6d6e71",
+   "why": [
+    "missing"
+   ]
+  },
+  "phoenix-a-spring-ma": {
+   "initials": "PAP",
+   "name": "Phoenix Academy Public Charter High School Springfield",
+   "primary": "#5d1f82",
+   "secondary": "#ff9800",
+   "why": [
+    "missing"
+   ]
+  },
+  "phoenix-acad-ch-ma": {
+   "initials": "PAC",
+   "name": "Phoenix Academy Charter Public High School Chelsea",
+   "primary": "#5d1f82",
+   "secondary": "#ff9800",
+   "why": [
+    "missing"
+   ]
+  },
+  "phoenix-acad-pub-ma": {
+   "initials": "PAP",
+   "name": "Phoenix Academy Public Charter High School Lawrence",
+   "primary": "#5d1f82",
+   "secondary": "#ff9800",
+   "why": [
+    "missing"
+   ]
+  },
+  "pickering-middle": {
+   "initials": "P",
+   "name": "Pickering Middle",
+   "primary": "#292f60",
+   "secondary": "#d89018",
+   "why": [
+    "missing"
+   ]
+  },
+  "ralph-maley-ms": {
+   "initials": "RBO",
+   "name": "Ralph B O'Maley Middle",
+   "primary": "#8f0018",
+   "secondary": "#c8880a",
+   "why": [
+    "missing"
+   ]
+  },
+  "sherwood-ms-ma": {
+   "initials": "S",
+   "name": "Sherwood Middle School",
+   "primary": "#1f3a6e",
+   "secondary": "#b8a04a",
+   "why": [
+    "missing"
+   ]
+  },
+  "somerset-berkley-ma": {
+   "initials": "SBR",
+   "name": "Somerset Berkley Regional High School",
+   "primary": "#192652",
+   "secondary": "#38393e",
+   "why": [
+    "unreadable"
+   ]
+  },
+  "south-ms-braint-ma": {
+   "initials": "S",
+   "name": "South Middle School",
+   "primary": "#21409a",
+   "secondary": "#1e2b99",
+   "why": [
+    "missing"
+   ]
+  },
+  "spark-academy": {
+   "initials": "SA",
+   "name": "Spark Academy",
+   "primary": "#034cb2",
+   "secondary": "#6d6e71",
+   "why": [
+    "missing"
+   ]
+  },
+  "w-boylston-jr-shs": {
+   "initials": "WB",
+   "name": "West Boylston Junior/Senior High",
+   "primary": "#2b3e85",
+   "secondary": "#1f7bc8",
+   "why": [
+    "missing"
+   ]
+  },
+  "w-du-bois-reg-ms": {
+   "initials": "WEB",
+   "name": "W.E.B. Du Bois Regional Middle School",
+   "primary": "#13362f",
+   "secondary": "#650b1f",
+   "why": [
+    "missing"
+   ]
+  },
+  "w-springfield-ms": {
+   "initials": "WS",
+   "name": "West Springfield Middle",
+   "primary": "#003366",
+   "secondary": "#6a8fb0",
+   "why": [
+    "missing"
+   ]
+  },
+  "whitman-hanson-reg": {
+   "initials": "WHR",
+   "name": "Whitman Hanson Regional",
+   "primary": "#cc0022",
+   "secondary": "#222222",
+   "why": [
+    "missing"
+   ]
+  },
+  "whitman-middle-ma": {
+   "initials": "W",
+   "name": "Whitman Middle",
+   "primary": "#cc0022",
+   "secondary": "#222222",
+   "why": [
+    "missing"
+   ]
+  },
+  "williams-middle-ma": {
+   "initials": "W",
+   "name": "Williams Middle",
+   "primary": "#1b1b1b",
+   "secondary": "#9a9a9a",
+   "why": [
+    "missing"
+   ]
+  }
+ }
+}

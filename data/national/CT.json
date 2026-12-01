@@ -4,7 +4,7 @@
  "count": 387,
  "schools": [
   {
-   "slug": "a-baldwin-middle-school",
+   "slug": "a-baldwin-ms",
    "name": "A. Baldwin Middle School",
    "nces": "090180000328",
    "state": "CT",
@@ -17,7 +17,7 @@
    "level": "middle"
   },
   {
-   "slug": "a-i-prince-technical-high-school",
+   "slug": "a-prince-tech-hs",
    "name": "A. I. Prince Technical High School",
    "nces": "090000201136",
    "state": "CT",
@@ -30,7 +30,7 @@
    "level": "high"
   },
   {
-   "slug": "academy-of-aerospace-and-engineering",
+   "slug": "acad-aerospace-eng",
    "name": "Academy of Aerospace and Engineering",
    "nces": "090070001513",
    "state": "CT",
@@ -43,20 +43,7 @@
    "level": "high"
   },
   {
-   "slug": "academy-of-computer-science-and-engineering",
-   "name": "Academy of Computer Science and Engineering",
-   "nces": "090070001532",
-   "state": "CT",
-   "city": "Enfield",
-   "district": "Capitol Region Education Council",
-   "leaid": "0900700",
-   "zip": "06082",
-   "phone": "(860)253-0274",
-   "enrollment": 550,
-   "level": "high"
-  },
-  {
-   "slug": "academy-of-computer-science-and-engineering-middle-school",
+   "slug": "acad-comp-east-h-ct",
    "name": "Academy of Computer Science and Engineering Middle School",
    "nces": "090070001364",
    "state": "CT",
@@ -69,7 +56,33 @@
    "level": "middle"
   },
   {
-   "slug": "academy-of-international-studies-6-12",
+   "slug": "acad-computer-sc-ct",
+   "name": "Academy of Computer Science and Engineering",
+   "nces": "090070001532",
+   "state": "CT",
+   "city": "Enfield",
+   "district": "Capitol Region Education Council",
+   "leaid": "0900700",
+   "zip": "06082",
+   "phone": "(860)253-0274",
+   "enrollment": 550,
+   "level": "high"
+  },
+  {
+   "slug": "acad-information-ct",
+   "name": "The Academy of Information Technology & Engineering",
+   "nces": "090432001468",
+   "state": "CT",
+   "city": "Stamford",
+   "district": "Stamford School District",
+   "leaid": "0904320",
+   "zip": "06905",
+   "phone": "(203)977-4336",
+   "enrollment": 658,
+   "level": "high"
+  },
+  {
+   "slug": "acad-intl-studie-ct",
    "name": "Academy of International Studies 6-12",
    "nces": "090070000880",
    "state": "CT",
@@ -82,7 +95,7 @@
    "level": "high"
   },
   {
-   "slug": "academy-of-science-and-innovation",
+   "slug": "acad-sci-innovation",
    "name": "Academy of Science and Innovation",
    "nces": "090070001592",
    "state": "CT",
@@ -108,8 +121,8 @@
    "level": "middle"
   },
   {
-   "slug": "aerospace-hydrospace-engineering-and-physical-sciences-magne",
-   "name": "Aerospace/Hydrospace Engineering and Physical Sciences Magne",
+   "slug": "aerospace-hydros-ct",
+   "name": "Aerospace/Hydrospace Engineering and Physical Sciences Magnet School",
    "nces": "090045001639",
    "state": "CT",
    "city": "Bridgeport",
@@ -121,7 +134,7 @@
    "level": "high"
   },
   {
-   "slug": "afir-lisa-s-house",
+   "slug": "afir-lisa-house",
    "name": "AFIR-LISA'S House",
    "nces": "090022211303",
    "state": "CT",
@@ -134,7 +147,7 @@
    "level": "high"
   },
   {
-   "slug": "albert-d-griswold-middle-school",
+   "slug": "albert-griswold-ms",
    "name": "Albert D. Griswold Middle School",
    "nces": "090384000782",
    "state": "CT",
@@ -147,7 +160,7 @@
    "level": "middle"
   },
   {
-   "slug": "amity-middle-school-bethany",
+   "slug": "amity-middle-bet-ct",
    "name": "Amity Middle School: Bethany",
    "nces": "090366001114",
    "state": "CT",
@@ -160,7 +173,7 @@
    "level": "middle"
   },
   {
-   "slug": "amity-middle-school-orange",
+   "slug": "amity-middle-orange",
    "name": "Amity Middle School: Orange",
    "nces": "090366000769",
    "state": "CT",
@@ -173,7 +186,7 @@
    "level": "middle"
   },
   {
-   "slug": "amity-regional-high-school",
+   "slug": "amity-reg-hs",
    "name": "Amity Regional High School",
    "nces": "090366000770",
    "state": "CT",
@@ -186,7 +199,7 @@
    "level": "high"
   },
   {
-   "slug": "ansonia-high-school-ct",
+   "slug": "ansonia-hs-ct",
    "name": "Ansonia High School",
    "nces": "090006010002",
    "state": "CT",
@@ -199,7 +212,7 @@
    "level": "high"
   },
   {
-   "slug": "ansonia-middle-school-ct",
+   "slug": "ansonia-ms-ct",
    "name": "Ansonia Middle School",
    "nces": "090006010008",
    "state": "CT",
@@ -212,7 +225,7 @@
    "level": "middle"
   },
   {
-   "slug": "arts-at-the-capitol-theater-magnet-school-act",
+   "slug": "arts-at-capitol-ct",
    "name": "Arts at the Capitol Theater Magnet School (ACT)",
    "nces": "090136001507",
    "state": "CT",
@@ -238,7 +251,7 @@
    "level": "high"
   },
   {
-   "slug": "avon-middle-school-ct",
+   "slug": "avon-ms-ct",
    "name": "Avon Middle School",
    "nces": "090012000012",
    "state": "CT",
@@ -264,7 +277,7 @@
    "level": "high"
   },
   {
-   "slug": "bassick-high-school",
+   "slug": "bassick-hs",
    "name": "Bassick High School",
    "nces": "090045000050",
    "state": "CT",
@@ -277,7 +290,7 @@
    "level": "high"
   },
   {
-   "slug": "bedford-middle-school-ct",
+   "slug": "bedford-ms-ct",
    "name": "Bedford Middle School",
    "nces": "090504001048",
    "state": "CT",
@@ -290,7 +303,7 @@
    "level": "middle"
   },
   {
-   "slug": "beman-middle-school",
+   "slug": "beman-ms",
    "name": "Beman Middle School",
    "nces": "090249000459",
    "state": "CT",
@@ -303,7 +316,7 @@
    "level": "middle"
   },
   {
-   "slug": "bennie-dover-jackson-middle-school",
+   "slug": "bennie-dover-jac-ct",
    "name": "Bennie Dover Jackson Middle School",
    "nces": "090282000596",
    "state": "CT",
@@ -316,7 +329,7 @@
    "level": "middle"
   },
   {
-   "slug": "berlin-high-school",
+   "slug": "berlin-hs",
    "name": "Berlin High School",
    "nces": "090021000016",
    "state": "CT",
@@ -329,7 +342,7 @@
    "level": "high"
   },
   {
-   "slug": "betances-stem-magnet-school",
+   "slug": "betances-stem-ma-ct",
    "name": "Betances STEM Magnet School",
    "nces": "090192001616",
    "state": "CT",
@@ -342,7 +355,7 @@
    "level": "middle"
   },
   {
-   "slug": "bethel-high-school",
+   "slug": "bethel-hs-ct",
    "name": "Bethel High School",
    "nces": "090027000024",
    "state": "CT",
@@ -355,7 +368,7 @@
    "level": "high"
   },
   {
-   "slug": "bethel-middle-school-ct",
+   "slug": "bethel-ms-ct",
    "name": "Bethel Middle School",
    "nces": "090027000025",
    "state": "CT",
@@ -368,7 +381,7 @@
    "level": "middle"
   },
   {
-   "slug": "betsy-ross-arts-magnet-school",
+   "slug": "betsy-ross-arts-ct",
    "name": "Betsy Ross Arts Magnet School",
    "nces": "090279000545",
    "state": "CT",
@@ -381,8 +394,8 @@
    "level": "middle"
   },
   {
-   "slug": "biotechnology-research-and-zoological-studies-magnet-high-scho",
-   "name": "Biotechnology Research & Zoological Studies Magnet High Scho",
+   "slug": "biotechnology-re-ct",
+   "name": "Biotechnology Research & Zoological Studies Magnet High School",
    "nces": "090045001636",
    "state": "CT",
    "city": "Bridgeport",
@@ -394,7 +407,7 @@
    "level": "high"
   },
   {
-   "slug": "bloomfield-high-school-ct",
+   "slug": "bloomfield-hs-ct",
    "name": "Bloomfield High School",
    "nces": "090033000029",
    "state": "CT",
@@ -407,7 +420,7 @@
    "level": "high"
   },
   {
-   "slug": "bolton-high-school",
+   "slug": "bolton-hs",
    "name": "Bolton High School",
    "nces": "090036000037",
    "state": "CT",
@@ -420,7 +433,7 @@
    "level": "high"
   },
   {
-   "slug": "branford-high-school",
+   "slug": "branford-hs-ct",
    "name": "Branford High School",
    "nces": "090042000039",
    "state": "CT",
@@ -433,7 +446,33 @@
    "level": "high"
   },
   {
-   "slug": "bridgeport-military-academy",
+   "slug": "bridge-academy-ct",
+   "name": "The Bridge Academy",
+   "nces": "090001500809",
+   "state": "CT",
+   "city": "Bridgeport",
+   "district": "The Bridge Academy District",
+   "leaid": "0900015",
+   "zip": "06608",
+   "phone": "(203)336-9999",
+   "enrollment": 281,
+   "level": "high"
+  },
+  {
+   "slug": "bridge-at-aces",
+   "name": "The Bridge at ACES",
+   "nces": "090007011244",
+   "state": "CT",
+   "city": "Hamden",
+   "district": "Area Cooperative Educational Services",
+   "leaid": "0900070",
+   "zip": "06517",
+   "phone": "(203)507-5545",
+   "enrollment": 32,
+   "level": "high"
+  },
+  {
+   "slug": "bridgeport-milit-ct",
    "name": "Bridgeport Military Academy",
    "nces": "090045001631",
    "state": "CT",
@@ -446,7 +485,7 @@
    "level": "high"
   },
   {
-   "slug": "bridgeport-residential-center",
+   "slug": "bridgeport-resid-ct",
    "name": "Bridgeport Residential Center",
    "nces": "090022201927",
    "state": "CT",
@@ -459,7 +498,7 @@
    "level": "high"
   },
   {
-   "slug": "brien-mcmahon-high-school",
+   "slug": "brien-mcmahon-hs",
    "name": "Brien McMahon High School",
    "nces": "090309000638",
    "state": "CT",
@@ -472,7 +511,7 @@
    "level": "high"
   },
   {
-   "slug": "bristol-arts-and-innovation-magnet-school",
+   "slug": "bristol-arts-inn-ct",
    "name": "Bristol Arts and Innovation Magnet School",
    "nces": "090051001945",
    "state": "CT",
@@ -485,7 +524,7 @@
    "level": "high"
   },
   {
-   "slug": "bristol-central-high-school",
+   "slug": "bristol-central-hs",
    "name": "Bristol Central High School",
    "nces": "090051000092",
    "state": "CT",
@@ -498,7 +537,7 @@
    "level": "high"
   },
   {
-   "slug": "bristol-eastern-high-school",
+   "slug": "bristol-eastern-hs",
    "name": "Bristol Eastern High School",
    "nces": "090051000093",
    "state": "CT",
@@ -511,7 +550,7 @@
    "level": "high"
   },
   {
-   "slug": "bristow-middle-school",
+   "slug": "bristow-ms-ct",
    "name": "Bristow Middle School",
    "nces": "090492001419",
    "state": "CT",
@@ -524,7 +563,7 @@
    "level": "middle"
   },
   {
-   "slug": "broadview-middle-school",
+   "slug": "broadview-ms",
    "name": "Broadview Middle School",
    "nces": "090102000149",
    "state": "CT",
@@ -537,7 +576,7 @@
    "level": "middle"
   },
   {
-   "slug": "brookfield-high-school",
+   "slug": "brookfield-hs-ct",
    "name": "Brookfield High School",
    "nces": "090054000109",
    "state": "CT",
@@ -550,7 +589,7 @@
    "level": "high"
   },
   {
-   "slug": "brooklyn-middle-school",
+   "slug": "brooklyn-ms",
    "name": "Brooklyn Middle School",
    "nces": "090057000114",
    "state": "CT",
@@ -563,7 +602,7 @@
    "level": "middle"
   },
   {
-   "slug": "brownstone-intermediate-school",
+   "slug": "brownstone-is",
    "name": "Brownstone Intermediate School",
    "nces": "090339001393",
    "state": "CT",
@@ -576,7 +615,7 @@
    "level": "middle"
   },
   {
-   "slug": "bulkeley-high-school",
+   "slug": "bulkeley-hs",
    "name": "Bulkeley High School",
    "nces": "090192001572",
    "state": "CT",
@@ -589,7 +628,7 @@
    "level": "high"
   },
   {
-   "slug": "bullard-havens-technical-high-school",
+   "slug": "bullard-havens-t-ct",
    "name": "Bullard-Havens Technical High School",
    "nces": "090000201137",
    "state": "CT",
@@ -602,7 +641,7 @@
    "level": "high"
   },
   {
-   "slug": "bunnell-high-school",
+   "slug": "bunnell-hs",
    "name": "Bunnell High School",
    "nces": "090444000885",
    "state": "CT",
@@ -615,7 +654,7 @@
    "level": "high"
   },
   {
-   "slug": "burr-middle-school",
+   "slug": "burr-ms",
    "name": "Burr Middle School",
    "nces": "090192000358",
    "state": "CT",
@@ -628,7 +667,7 @@
    "level": "middle"
   },
   {
-   "slug": "canton-high-school-ct",
+   "slug": "canton-hs-ct",
    "name": "Canton High School",
    "nces": "090069000118",
    "state": "CT",
@@ -641,7 +680,7 @@
    "level": "high"
   },
   {
-   "slug": "canton-intermediate-school",
+   "slug": "canton-is",
    "name": "Canton Intermediate School",
    "nces": "090069000119",
    "state": "CT",
@@ -654,7 +693,7 @@
    "level": "middle"
   },
   {
-   "slug": "canton-middle-school-ct",
+   "slug": "canton-ms-ct",
    "name": "Canton Middle School",
    "nces": "090069001376",
    "state": "CT",
@@ -667,7 +706,7 @@
    "level": "middle"
   },
   {
-   "slug": "capt-nathan-hale-school",
+   "slug": "capt-nathan-hale",
    "name": "Capt. Nathan Hale School",
    "nces": "090096000141",
    "state": "CT",
@@ -680,7 +719,7 @@
    "level": "middle"
   },
   {
-   "slug": "carmen-arace-intermediate-school",
+   "slug": "carmen-arace-is",
    "name": "Carmen Arace Intermediate School",
    "nces": "090033001375",
    "state": "CT",
@@ -693,7 +732,7 @@
    "level": "middle"
   },
   {
-   "slug": "carmen-arace-middle-school",
+   "slug": "carmen-arace-ms",
    "name": "Carmen Arace Middle School",
    "nces": "090033000034",
    "state": "CT",
@@ -706,7 +745,7 @@
    "level": "middle"
   },
   {
-   "slug": "carrigan-5-6-intermediate-school",
+   "slug": "carrigan-5-6-is",
    "name": "Carrigan 5/6 Intermediate School",
    "nces": "090495001037",
    "state": "CT",
@@ -719,7 +758,7 @@
    "level": "middle"
   },
   {
-   "slug": "catherine-m-mcgee-middle-school",
+   "slug": "catherine-mcgee-ms",
    "name": "Catherine M. McGee Middle School",
    "nces": "090021000017",
    "state": "CT",
@@ -732,20 +771,7 @@
    "level": "middle"
   },
   {
-   "slug": "center-for-global-studies",
-   "name": "Center for Global Studies",
-   "nces": "090309001917",
-   "state": "CT",
-   "city": "Norwalk",
-   "district": "Norwalk School District",
-   "leaid": "0903090",
-   "zip": "06854",
-   "phone": "(203)852-9488",
-   "enrollment": 283,
-   "level": "high"
-  },
-  {
-   "slug": "central-high-school",
+   "slug": "central-hs-ct",
    "name": "Central High School",
    "nces": "090045000056",
    "state": "CT",
@@ -758,7 +784,7 @@
    "level": "high"
   },
   {
-   "slug": "central-middle-school-ct",
+   "slug": "central-ms-ct",
    "name": "Central Middle School",
    "nces": "090171000295",
    "state": "CT",
@@ -771,7 +797,7 @@
    "level": "middle"
   },
   {
-   "slug": "cheshire-high-school",
+   "slug": "cheshire-hs",
    "name": "Cheshire High School",
    "nces": "090075000123",
    "state": "CT",
@@ -784,7 +810,7 @@
    "level": "high"
   },
   {
-   "slug": "chippens-hill-middle-school",
+   "slug": "chippens-hill-ms",
    "name": "Chippens Hill Middle School",
    "nces": "090051000089",
    "state": "CT",
@@ -797,7 +823,7 @@
    "level": "middle"
   },
   {
-   "slug": "city-hill-middle-school",
+   "slug": "city-hill-ms",
    "name": "City Hill Middle School",
    "nces": "090264000501",
    "state": "CT",
@@ -810,7 +836,7 @@
    "level": "middle"
   },
   {
-   "slug": "clark-lane-middle-school",
+   "slug": "clark-lane-ms",
    "name": "Clark Lane Middle School",
    "nces": "090486000994",
    "state": "CT",
@@ -823,7 +849,7 @@
    "level": "middle"
   },
   {
-   "slug": "classical-magnet-school",
+   "slug": "classical-magnet",
    "name": "Classical Magnet School",
    "nces": "090192001478",
    "state": "CT",
@@ -849,7 +875,7 @@
    "level": "middle"
   },
   {
-   "slug": "coginchaug-regional-high-school",
+   "slug": "coginchaug-reg-hs",
    "name": "Coginchaug Regional High School",
    "nces": "090353500737",
    "state": "CT",
@@ -862,7 +888,7 @@
    "level": "high"
   },
   {
-   "slug": "coleytown-middle-school",
+   "slug": "coleytown-ms",
    "name": "Coleytown Middle School",
    "nces": "090504001052",
    "state": "CT",
@@ -875,7 +901,7 @@
    "level": "middle"
   },
   {
-   "slug": "common-ground-high-school",
+   "slug": "common-ground-hs",
    "name": "Common Ground High School",
    "nces": "090001400807",
    "state": "CT",
@@ -888,7 +914,7 @@
    "level": "high"
   },
   {
-   "slug": "conard-high-school",
+   "slug": "conard-hs",
    "name": "Conard High School",
    "nces": "090492001013",
    "state": "CT",
@@ -901,7 +927,7 @@
    "level": "high"
   },
   {
-   "slug": "connecticut-ib-academy",
+   "slug": "connecticut-ib-acad",
    "name": "Connecticut IB Academy",
    "nces": "090126001477",
    "state": "CT",
@@ -914,7 +940,7 @@
    "level": "high"
   },
   {
-   "slug": "connecticut-river-academy-at-goodwin-university",
+   "slug": "connecticut-rive-ct",
    "name": "Connecticut River Academy at Goodwin University",
    "nces": "090022601581",
    "state": "CT",
@@ -927,7 +953,7 @@
    "level": "high"
   },
   {
-   "slug": "cooperative-high-school-inter-district-magnet",
+   "slug": "cooperative-high-ct",
    "name": "Cooperative High School - Inter-District Magnet",
    "nces": "090279001207",
    "state": "CT",
@@ -953,7 +979,7 @@
    "level": "high"
   },
   {
-   "slug": "coventry-high-school-ct",
+   "slug": "coventry-hs-ct",
    "name": "Coventry High School",
    "nces": "090096000143",
    "state": "CT",
@@ -966,7 +992,7 @@
    "level": "high"
   },
   {
-   "slug": "cromwell-high-school",
+   "slug": "cromwell-hs",
    "name": "Cromwell High School",
    "nces": "090099000145",
    "state": "CT",
@@ -979,7 +1005,7 @@
    "level": "high"
   },
   {
-   "slug": "cromwell-middle-school",
+   "slug": "cromwell-ms",
    "name": "Cromwell Middle School",
    "nces": "090099000147",
    "state": "CT",
@@ -992,7 +1018,7 @@
    "level": "middle"
   },
   {
-   "slug": "crosby-high-school",
+   "slug": "crosby-hs",
    "name": "Crosby High School",
    "nces": "090483000971",
    "state": "CT",
@@ -1005,7 +1031,7 @@
    "level": "high"
   },
   {
-   "slug": "cross-street-intermediate-school",
+   "slug": "cross-street-is",
    "name": "Cross Street Intermediate School",
    "nces": "090264000502",
    "state": "CT",
@@ -1018,7 +1044,20 @@
    "level": "middle"
   },
   {
-   "slug": "dag-hammarskjold-middle-school",
+   "slug": "ctr-global-studies",
+   "name": "Center for Global Studies",
+   "nces": "090309001917",
+   "state": "CT",
+   "city": "Norwalk",
+   "district": "Norwalk School District",
+   "leaid": "0903090",
+   "zip": "06854",
+   "phone": "(203)852-9488",
+   "enrollment": 283,
+   "level": "high"
+  },
+  {
+   "slug": "dag-hammarskjold-ms",
    "name": "Dag Hammarskjold Middle School",
    "nces": "090474000951",
    "state": "CT",
@@ -1031,7 +1070,7 @@
    "level": "middle"
   },
   {
-   "slug": "danbury-high-school",
+   "slug": "danbury-hs-ct",
    "name": "Danbury High School",
    "nces": "090102000150",
    "state": "CT",
@@ -1044,7 +1083,7 @@
    "level": "high"
   },
   {
-   "slug": "daniel-hand-high-school",
+   "slug": "daniel-hand-hs",
    "name": "Daniel Hand High School",
    "nces": "090228000411",
    "state": "CT",
@@ -1057,7 +1096,7 @@
    "level": "high"
   },
   {
-   "slug": "darien-high-school",
+   "slug": "darien-hs",
    "name": "Darien High School",
    "nces": "090105000164",
    "state": "CT",
@@ -1070,7 +1109,7 @@
    "level": "high"
   },
   {
-   "slug": "david-wooster-middle-school",
+   "slug": "david-wooster-ms",
    "name": "David Wooster Middle School",
    "nces": "090444000900",
    "state": "CT",
@@ -1083,7 +1122,7 @@
    "level": "middle"
   },
   {
-   "slug": "derby-high-school-ct",
+   "slug": "derby-hs-ct",
    "name": "Derby High School",
    "nces": "090111000175",
    "state": "CT",
@@ -1096,7 +1135,7 @@
    "level": "high"
   },
   {
-   "slug": "derby-middle-school-ct",
+   "slug": "derby-ms-ct",
    "name": "Derby Middle School",
    "nces": "090111001578",
    "state": "CT",
@@ -1109,7 +1148,7 @@
    "level": "middle"
   },
   {
-   "slug": "dodd-middle-school",
+   "slug": "dodd-ms",
    "name": "Dodd Middle School",
    "nces": "090075000125",
    "state": "CT",
@@ -1135,7 +1174,7 @@
    "level": "middle"
   },
   {
-   "slug": "dr-helen-baldwin-middle-school",
+   "slug": "dr-helen-baldwin-ms",
    "name": "Dr. Helen Baldwin Middle School",
    "nces": "090066001187",
    "state": "CT",
@@ -1148,7 +1187,7 @@
    "level": "middle"
   },
   {
-   "slug": "e-c-adams-middle-school",
+   "slug": "e-c-adams-ms",
    "name": "E. C. Adams Middle School",
    "nces": "090180000331",
    "state": "CT",
@@ -1161,7 +1200,7 @@
    "level": "middle"
   },
   {
-   "slug": "e-c-goodwin-technical-high-school",
+   "slug": "e-goodwin-tech-hs",
    "name": "E. C. Goodwin Technical High School",
    "nces": "090000201138",
    "state": "CT",
@@ -1174,7 +1213,7 @@
    "level": "high"
   },
   {
-   "slug": "e-o-smith-high-school",
+   "slug": "e-o-smith-hs",
    "name": "E. O. Smith High School",
    "nces": "090000501215",
    "state": "CT",
@@ -1187,7 +1226,7 @@
    "level": "high"
   },
   {
-   "slug": "east-granby-high-school",
+   "slug": "east-granby-hs",
    "name": "East Granby High School",
    "nces": "090117000181",
    "state": "CT",
@@ -1200,7 +1239,7 @@
    "level": "high"
   },
   {
-   "slug": "east-granby-middle-school",
+   "slug": "east-granby-ms",
    "name": "East Granby Middle School",
    "nces": "090117000182",
    "state": "CT",
@@ -1213,7 +1252,7 @@
    "level": "middle"
   },
   {
-   "slug": "east-hampton-high-school-ct",
+   "slug": "east-hampton-hs-ct",
    "name": "East Hampton High School",
    "nces": "090123000187",
    "state": "CT",
@@ -1226,7 +1265,7 @@
    "level": "high"
   },
   {
-   "slug": "east-hampton-middle-school-ct",
+   "slug": "east-hampton-ms-ct",
    "name": "East Hampton Middle School",
    "nces": "090123000188",
    "state": "CT",
@@ -1239,7 +1278,7 @@
    "level": "middle"
   },
   {
-   "slug": "east-hartford-high-school",
+   "slug": "east-hartford-hs",
    "name": "East Hartford High School",
    "nces": "090126000200",
    "state": "CT",
@@ -1252,7 +1291,7 @@
    "level": "high"
   },
   {
-   "slug": "east-hartford-middle-school",
+   "slug": "east-hartford-ms",
    "name": "East Hartford Middle School",
    "nces": "090126000197",
    "state": "CT",
@@ -1265,7 +1304,7 @@
    "level": "middle"
   },
   {
-   "slug": "east-haven-high-school",
+   "slug": "east-haven-hs",
    "name": "East Haven High School",
    "nces": "090129000216",
    "state": "CT",
@@ -1278,7 +1317,7 @@
    "level": "high"
   },
   {
-   "slug": "east-lyme-high-school",
+   "slug": "east-lyme-hs",
    "name": "East Lyme High School",
    "nces": "090132000223",
    "state": "CT",
@@ -1291,7 +1330,7 @@
    "level": "high"
   },
   {
-   "slug": "east-lyme-middle-school",
+   "slug": "east-lyme-ms",
    "name": "East Lyme Middle School",
    "nces": "090132000224",
    "state": "CT",
@@ -1304,7 +1343,7 @@
    "level": "middle"
   },
   {
-   "slug": "east-ridge-middle-school-ct",
+   "slug": "east-ridge-ms-ct",
    "name": "East Ridge Middle School",
    "nces": "090381000776",
    "state": "CT",
@@ -1317,7 +1356,7 @@
    "level": "middle"
   },
   {
-   "slug": "east-shore-middle-school",
+   "slug": "east-shore-ms",
    "name": "East Shore Middle School",
    "nces": "090252000484",
    "state": "CT",
@@ -1330,7 +1369,7 @@
    "level": "middle"
   },
   {
-   "slug": "east-windsor-high-school",
+   "slug": "east-windsor-hs",
    "name": "East Windsor High School",
    "nces": "090135000229",
    "state": "CT",
@@ -1343,7 +1382,7 @@
    "level": "high"
   },
   {
-   "slug": "east-windsor-middle-school",
+   "slug": "east-windsor-ms",
    "name": "East Windsor Middle School",
    "nces": "090135000230",
    "state": "CT",
@@ -1356,7 +1395,7 @@
    "level": "middle"
   },
   {
-   "slug": "eastern-middle-school-ct",
+   "slug": "eastern-ms-ct",
    "name": "Eastern Middle School",
    "nces": "090171000298",
    "state": "CT",
@@ -1369,7 +1408,7 @@
    "level": "middle"
   },
   {
-   "slug": "edison-middle-school-ct",
+   "slug": "edison-ms-ct",
    "name": "Edison Middle School",
    "nces": "090240001948",
    "state": "CT",
@@ -1382,7 +1421,7 @@
    "level": "middle"
   },
   {
-   "slug": "eli-terry-jr-middle-school",
+   "slug": "eli-terry-jr-ms",
    "name": "Eli Terry Jr. Middle School",
    "nces": "090333000705",
    "state": "CT",
@@ -1395,7 +1434,7 @@
    "level": "middle"
   },
   {
-   "slug": "eli-whitney-technical-high-school",
+   "slug": "eli-whitney-tech-hs",
    "name": "Eli Whitney Technical High School",
    "nces": "090000201140",
    "state": "CT",
@@ -1408,7 +1447,7 @@
    "level": "high"
   },
   {
-   "slug": "elisabeth-m-bennet-academy",
+   "slug": "elisabeth-bennet-ct",
    "name": "Elisabeth M. Bennet Academy",
    "nces": "090231001533",
    "state": "CT",
@@ -1421,7 +1460,7 @@
    "level": "middle"
   },
   {
-   "slug": "ella-t-grasso-technical-high-school",
+   "slug": "ella-grasso-tech-hs",
    "name": "Ella T. Grasso Technical High School",
    "nces": "090000201139",
    "state": "CT",
@@ -1434,7 +1473,7 @@
    "level": "high"
   },
   {
-   "slug": "ellington-high-school",
+   "slug": "ellington-hs-ct",
    "name": "Ellington High School",
    "nces": "090144000237",
    "state": "CT",
@@ -1447,7 +1486,7 @@
    "level": "high"
   },
   {
-   "slug": "ellington-middle-school",
+   "slug": "ellington-ms",
    "name": "Ellington Middle School",
    "nces": "090144000238",
    "state": "CT",
@@ -1460,7 +1499,7 @@
    "level": "middle"
   },
   {
-   "slug": "emmett-o-brien-technical-high-school",
+   "slug": "emmett-brien-tec-ct",
    "name": "Emmett O'Brien Technical High School",
    "nces": "090000201141",
    "state": "CT",
@@ -1473,7 +1512,7 @@
    "level": "high"
   },
   {
-   "slug": "enfield-high-school",
+   "slug": "enfield-hs",
    "name": "Enfield High School",
    "nces": "090147000243",
    "state": "CT",
@@ -1486,7 +1525,7 @@
    "level": "high"
   },
   {
-   "slug": "engineering-science-university-magnet-school",
+   "slug": "eng-sci-universi-ct",
    "name": "Engineering - Science University Magnet School",
    "nces": "090279001519",
    "state": "CT",
@@ -1512,7 +1551,7 @@
    "level": "high"
   },
   {
-   "slug": "fairfield-ludlowe-high-school",
+   "slug": "fairfield-ludlow-ct",
    "name": "Fairfield Ludlowe High School",
    "nces": "090153001379",
    "state": "CT",
@@ -1525,7 +1564,7 @@
    "level": "high"
   },
   {
-   "slug": "fairfield-warde-high-school",
+   "slug": "fairfield-warde-hs",
    "name": "Fairfield Warde High School",
    "nces": "090153000256",
    "state": "CT",
@@ -1538,7 +1577,7 @@
    "level": "high"
   },
   {
-   "slug": "fairfield-woods-middle-school",
+   "slug": "fairfield-woods-ms",
    "name": "Fairfield Woods Middle School",
    "nces": "090153000258",
    "state": "CT",
@@ -1551,7 +1590,7 @@
    "level": "middle"
   },
   {
-   "slug": "farmington-high-school",
+   "slug": "farmington-hs-ct",
    "name": "Farmington High School",
    "nces": "090156000273",
    "state": "CT",
@@ -1564,7 +1603,7 @@
    "level": "high"
   },
   {
-   "slug": "francis-t-maloney-high-school",
+   "slug": "francis-maloney-hs",
    "name": "Francis T. Maloney High School",
    "nces": "090240000441",
    "state": "CT",
@@ -1577,7 +1616,7 @@
    "level": "high"
   },
   {
-   "slug": "francis-walsh-intermediate-school",
+   "slug": "francis-walsh-is",
    "name": "Francis Walsh Intermediate School",
    "nces": "090042000041",
    "state": "CT",
@@ -1590,7 +1629,7 @@
    "level": "middle"
   },
   {
-   "slug": "frank-ward-strong-school",
+   "slug": "frank-ward-strong",
    "name": "Frank Ward Strong School",
    "nces": "090353500739",
    "state": "CT",
@@ -1603,7 +1642,7 @@
    "level": "middle"
   },
   {
-   "slug": "gideon-welles-school",
+   "slug": "gideon-welles",
    "name": "Gideon Welles School",
    "nces": "090162000279",
    "state": "CT",
@@ -1616,7 +1655,20 @@
    "level": "middle"
   },
   {
-   "slug": "glastonbury-high-school",
+   "slug": "gilbert",
+   "name": "The Gilbert School",
+   "nces": "090537201222",
+   "state": "CT",
+   "city": "Winsted",
+   "district": "The Gilbert School District",
+   "leaid": "0905372",
+   "zip": "06098",
+   "phone": "(860)379-8521",
+   "enrollment": 452,
+   "level": "high"
+  },
+  {
+   "slug": "glastonbury-hs",
    "name": "Glastonbury High School",
    "nces": "090162000283",
    "state": "CT",
@@ -1629,7 +1681,7 @@
    "level": "high"
   },
   {
-   "slug": "global-experience-magnet-school",
+   "slug": "global-experienc-ct",
    "name": "Global Experience Magnet School",
    "nces": "090033001615",
    "state": "CT",
@@ -1642,7 +1694,7 @@
    "level": "high"
   },
   {
-   "slug": "granby-memorial-high-school",
+   "slug": "granby-mem-hs",
    "name": "Granby Memorial High School",
    "nces": "090168000289",
    "state": "CT",
@@ -1655,7 +1707,7 @@
    "level": "high"
   },
   {
-   "slug": "granby-memorial-middle-school",
+   "slug": "granby-mem-ms",
    "name": "Granby Memorial Middle School",
    "nces": "090168000291",
    "state": "CT",
@@ -1668,7 +1720,7 @@
    "level": "middle"
   },
   {
-   "slug": "great-oaks-charter-school-ct",
+   "slug": "great-oaks-ch-ct",
    "name": "Great Oaks Charter School",
    "nces": "090021901782",
    "state": "CT",
@@ -1681,7 +1733,7 @@
    "level": "high"
   },
   {
-   "slug": "great-path-academy-at-ct-state-manchester",
+   "slug": "great-path-acad-ct",
    "name": "Great Path Academy at CT State Manchester",
    "nces": "090192001403",
    "state": "CT",
@@ -1694,7 +1746,7 @@
    "level": "high"
   },
   {
-   "slug": "greater-hartford-academy-of-the-arts-high-school-full-day",
+   "slug": "greater-hartford-ct",
    "name": "Greater Hartford Academy of the Arts High School - Full Day",
    "nces": "090070001497",
    "state": "CT",
@@ -1707,7 +1759,7 @@
    "level": "high"
   },
   {
-   "slug": "greenwich-high-school",
+   "slug": "greenwich-hs",
    "name": "Greenwich High School",
    "nces": "090171000300",
    "state": "CT",
@@ -1720,7 +1772,7 @@
    "level": "high"
   },
   {
-   "slug": "griswold-high-school",
+   "slug": "griswold-hs",
    "name": "Griswold High School",
    "nces": "090174000311",
    "state": "CT",
@@ -1733,7 +1785,7 @@
    "level": "high"
   },
   {
-   "slug": "griswold-middle-school",
+   "slug": "griswold-ms",
    "name": "Griswold Middle School",
    "nces": "090174000019",
    "state": "CT",
@@ -1746,7 +1798,7 @@
    "level": "middle"
   },
   {
-   "slug": "griswold-soule-street-academy",
+   "slug": "griswold-soule-s-ct",
    "name": "Griswold Soule Street Academy",
    "nces": "090174001721",
    "state": "CT",
@@ -1759,7 +1811,7 @@
    "level": "high"
   },
   {
-   "slug": "groton-middle-school",
+   "slug": "groton-ms",
    "name": "Groton Middle School",
    "nces": "090177001938",
    "state": "CT",
@@ -1772,7 +1824,7 @@
    "level": "middle"
   },
   {
-   "slug": "guilford-high-school",
+   "slug": "guilford-hs-ct",
    "name": "Guilford High School",
    "nces": "090180000332",
    "state": "CT",
@@ -1785,20 +1837,7 @@
    "level": "high"
   },
   {
-   "slug": "h-c-wilcox-technical-high-school",
-   "name": "H. C. Wilcox Technical High School",
-   "nces": "090000201142",
-   "state": "CT",
-   "city": "Meriden",
-   "district": "Connecticut Technical Education and Career System",
-   "leaid": "0900002",
-   "zip": "06450",
-   "phone": "(203)238-6260",
-   "enrollment": 753,
-   "level": "high"
-  },
-  {
-   "slug": "h-h-ellis-technical-high-school",
+   "slug": "h-ellis-tech-hs",
    "name": "H. H. Ellis Technical High School",
    "nces": "090000201143",
    "state": "CT",
@@ -1811,20 +1850,20 @@
    "level": "high"
   },
   {
-   "slug": "haddam-killingworth-high-school",
-   "name": "Haddam-Killingworth High School",
-   "nces": "090353900759",
+   "slug": "h-wilcox-tech-hs",
+   "name": "H. C. Wilcox Technical High School",
+   "nces": "090000201142",
    "state": "CT",
-   "city": "Higganum",
-   "district": "Regional School District 17",
-   "leaid": "0903539",
-   "zip": "06441",
-   "phone": "(860)345-8541",
-   "enrollment": 466,
+   "city": "Meriden",
+   "district": "Connecticut Technical Education and Career System",
+   "leaid": "0900002",
+   "zip": "06450",
+   "phone": "(203)238-6260",
+   "enrollment": 753,
    "level": "high"
   },
   {
-   "slug": "haddam-killingworth-middle-school",
+   "slug": "haddam-ki-killin-ct",
    "name": "Haddam-Killingworth Middle School",
    "nces": "090353901201",
    "state": "CT",
@@ -1835,6 +1874,19 @@
    "phone": "(860)663-1241",
    "enrollment": 423,
    "level": "middle"
+  },
+  {
+   "slug": "haddam-killingwo-ct",
+   "name": "Haddam-Killingworth High School",
+   "nces": "090353900759",
+   "state": "CT",
+   "city": "Higganum",
+   "district": "Regional School District 17",
+   "leaid": "0903539",
+   "zip": "06441",
+   "phone": "(860)345-8541",
+   "enrollment": 466,
+   "level": "high"
   },
   {
    "slug": "hall-high-school",
@@ -1850,7 +1902,7 @@
    "level": "high"
   },
   {
-   "slug": "hall-memorial-school",
+   "slug": "hall-memorial",
    "name": "Hall Memorial School",
    "nces": "090510001070",
    "state": "CT",
@@ -1863,7 +1915,7 @@
    "level": "middle"
   },
   {
-   "slug": "hamden-high-school",
+   "slug": "hamden-hs",
    "name": "Hamden High School",
    "nces": "090186000339",
    "state": "CT",
@@ -1876,7 +1928,7 @@
    "level": "high"
   },
   {
-   "slug": "hamden-middle-school",
+   "slug": "hamden-ms",
    "name": "Hamden Middle School",
    "nces": "090186000342",
    "state": "CT",
@@ -1889,7 +1941,7 @@
    "level": "middle"
   },
   {
-   "slug": "har-bur-middle-school",
+   "slug": "har-bur-ms",
    "name": "Har-Bur Middle School",
    "nces": "090352000727",
    "state": "CT",
@@ -1902,7 +1954,7 @@
    "level": "middle"
   },
   {
-   "slug": "harborside-middle-school",
+   "slug": "harborside-ms",
    "name": "Harborside Middle School",
    "nces": "090252000468",
    "state": "CT",
@@ -1915,7 +1967,7 @@
    "level": "middle"
   },
   {
-   "slug": "harry-b-flood-middle-school",
+   "slug": "harry-b-flood-ms",
    "name": "Harry B. Flood Middle School",
    "nces": "090444000888",
    "state": "CT",
@@ -1928,7 +1980,7 @@
    "level": "middle"
   },
   {
-   "slug": "harry-m-bailey-middle-school",
+   "slug": "harry-bailey-ms",
    "name": "Harry M. Bailey Middle School",
    "nces": "090495001036",
    "state": "CT",
@@ -1941,7 +1993,7 @@
    "level": "middle"
   },
   {
-   "slug": "hartford-magnet-trinity-college-academy",
+   "slug": "hartford-magnet-ct",
    "name": "Hartford Magnet Trinity College Academy",
    "nces": "090192001295",
    "state": "CT",
@@ -1954,7 +2006,7 @@
    "level": "high"
   },
   {
-   "slug": "hartford-public-high-school",
+   "slug": "hartford-public-hs",
    "name": "Hartford Public High School",
    "nces": "090192001925",
    "state": "CT",
@@ -1967,7 +2019,7 @@
    "level": "high"
   },
   {
-   "slug": "hartford-residential-center",
+   "slug": "hartford-residen-ct",
    "name": "Hartford Residential Center",
    "nces": "090022201933",
    "state": "CT",
@@ -1980,7 +2032,7 @@
    "level": "high"
   },
   {
-   "slug": "helen-keller-middle-school",
+   "slug": "helen-keller-ms-ct",
    "name": "Helen Keller Middle School",
    "nces": "090141000233",
    "state": "CT",
@@ -1993,7 +2045,7 @@
    "level": "middle"
   },
   {
-   "slug": "henry-abbott-technical-high-school",
+   "slug": "henry-abbott-tec-ct",
    "name": "Henry Abbott Technical High School",
    "nces": "090000201144",
    "state": "CT",
@@ -2006,7 +2058,7 @@
    "level": "high"
   },
   {
-   "slug": "henry-james-memorial-school",
+   "slug": "henry-james-mem",
    "name": "Henry James Memorial School",
    "nces": "090411000811",
    "state": "CT",
@@ -2019,7 +2071,7 @@
    "level": "middle"
   },
   {
-   "slug": "high-school-in-the-community",
+   "slug": "high-in-comm",
    "name": "High School in the Community",
    "nces": "090279000558",
    "state": "CT",
@@ -2032,7 +2084,7 @@
    "level": "high"
   },
   {
-   "slug": "hill-regional-career-high-school",
+   "slug": "hill-reg-career-hs",
    "name": "Hill Regional Career High School",
    "nces": "090279000556",
    "state": "CT",
@@ -2045,7 +2097,7 @@
    "level": "high"
   },
   {
-   "slug": "hillcrest-middle-school-ct",
+   "slug": "hillcrest-ms-ct",
    "name": "Hillcrest Middle School",
    "nces": "090462000930",
    "state": "CT",
@@ -2058,7 +2110,7 @@
    "level": "middle"
   },
   {
-   "slug": "hillside-intermediate-school-ct",
+   "slug": "hillside-is-ct",
    "name": "Hillside Intermediate School",
    "nces": "090264000504",
    "state": "CT",
@@ -2071,7 +2123,7 @@
    "level": "middle"
   },
   {
-   "slug": "housatonic-valley-regional-high-school",
+   "slug": "housatonic-valle-ct",
    "name": "Housatonic Valley Regional High School",
    "nces": "090360000766",
    "state": "CT",
@@ -2084,7 +2136,7 @@
    "level": "high"
   },
   {
-   "slug": "house-of-arts-letters-and-science-hals-academy",
+   "slug": "house-arts-lette-ct",
    "name": "House of Arts Letters and Science (HALS) Academy",
    "nces": "090267001445",
    "state": "CT",
@@ -2097,7 +2149,7 @@
    "level": "middle"
   },
   {
-   "slug": "howell-cheney-technical-high-school",
+   "slug": "howell-cheney-te-ct",
    "name": "Howell Cheney Technical High School",
    "nces": "090000201145",
    "state": "CT",
@@ -2110,7 +2162,7 @@
    "level": "high"
   },
   {
-   "slug": "illing-middle-school",
+   "slug": "illing-ms",
    "name": "Illing Middle School",
    "nces": "090231000421",
    "state": "CT",
@@ -2123,8 +2175,8 @@
    "level": "middle"
   },
   {
-   "slug": "information-technology-and-software-engineering-magnet-high-sc",
-   "name": "Information Technology & Software Engineering Magnet High Sc",
+   "slug": "information-tech-ct",
+   "name": "Information Technology & Software Engineering Magnet High School",
    "nces": "090045001633",
    "state": "CT",
    "city": "Bridgeport",
@@ -2136,7 +2188,7 @@
    "level": "high"
   },
   {
-   "slug": "interdistrict-school-for-arts-and-communication",
+   "slug": "interdistrict-ar-ct",
    "name": "Interdistrict School for Arts and Communication",
    "nces": "090001100797",
    "state": "CT",
@@ -2149,7 +2201,7 @@
    "level": "middle"
   },
   {
-   "slug": "intermediate-school",
+   "slug": "intermediate",
    "name": "Intermediate School",
    "nces": "090405000801",
    "state": "CT",
@@ -2162,7 +2214,7 @@
    "level": "middle"
   },
   {
-   "slug": "irving-a-robbins-middle-school",
+   "slug": "irving-robbins-ms",
    "name": "Irving A. Robbins Middle School",
    "nces": "090156000274",
    "state": "CT",
@@ -2175,7 +2227,7 @@
    "level": "middle"
   },
   {
-   "slug": "j-m-wright-technical-high-school",
+   "slug": "j-wright-tech-hs",
    "name": "J. M. Wright Technical High School",
    "nces": "090000201672",
    "state": "CT",
@@ -2188,7 +2240,7 @@
    "level": "high"
   },
   {
-   "slug": "james-h-moran-middle-school",
+   "slug": "james-h-moran-ms",
    "name": "James H. Moran Middle School",
    "nces": "090474000954",
    "state": "CT",
@@ -2201,7 +2253,7 @@
    "level": "middle"
   },
   {
-   "slug": "james-hillhouse-high-school",
+   "slug": "james-hillhouse-hs",
    "name": "James Hillhouse High School",
    "nces": "090279000563",
    "state": "CT",
@@ -2214,7 +2266,7 @@
    "level": "high"
   },
   {
-   "slug": "jared-eliot-school",
+   "slug": "jared-eliot",
    "name": "Jared Eliot School",
    "nces": "090081000133",
    "state": "CT",
@@ -2227,7 +2279,7 @@
    "level": "middle"
   },
   {
-   "slug": "jockey-hollow-school",
+   "slug": "jockey-hollow",
    "name": "Jockey Hollow School",
    "nces": "090255000920",
    "state": "CT",
@@ -2240,7 +2292,7 @@
    "level": "middle"
   },
   {
-   "slug": "joel-barlow-high-school",
+   "slug": "joel-barlow-hs",
    "name": "Joel Barlow High School",
    "nces": "090378000773",
    "state": "CT",
@@ -2253,20 +2305,7 @@
    "level": "high"
   },
   {
-   "slug": "john-f-kennedy-high-school",
-   "name": "John F. Kennedy High School",
-   "nces": "090483000979",
-   "state": "CT",
-   "city": "Waterbury",
-   "district": "Waterbury School District",
-   "leaid": "0904830",
-   "zip": "06708",
-   "phone": "(203)574-8153",
-   "enrollment": 1391,
-   "level": "high"
-  },
-  {
-   "slug": "john-f-kennedy-middle-school-enfield-ct",
+   "slug": "john-kenn-enfiel-ct",
    "name": "John F. Kennedy Middle School",
    "nces": "090147000249",
    "state": "CT",
@@ -2279,7 +2318,7 @@
    "level": "middle"
   },
   {
-   "slug": "john-f-kennedy-middle-school-plantsville-ct",
+   "slug": "john-kenn-plants-ct",
    "name": "John F. Kennedy Middle School",
    "nces": "090423000832",
    "state": "CT",
@@ -2292,7 +2331,20 @@
    "level": "middle"
   },
   {
-   "slug": "john-read-middle-school",
+   "slug": "john-kennedy-hs-ct",
+   "name": "John F. Kennedy High School",
+   "nces": "090483000979",
+   "state": "CT",
+   "city": "Waterbury",
+   "district": "Waterbury School District",
+   "leaid": "0904830",
+   "zip": "06708",
+   "phone": "(203)574-8153",
+   "enrollment": 1391,
+   "level": "high"
+  },
+  {
+   "slug": "john-read-ms",
    "name": "John Read Middle School",
    "nces": "090351000721",
    "state": "CT",
@@ -2305,7 +2357,7 @@
    "level": "middle"
   },
   {
-   "slug": "john-wallace-middle-school",
+   "slug": "john-wallace-ms",
    "name": "John Wallace Middle School",
    "nces": "090288001120",
    "state": "CT",
@@ -2318,7 +2370,7 @@
    "level": "middle"
   },
   {
-   "slug": "john-winthrop-middle-school",
+   "slug": "john-winthrop-ms",
    "name": "John Winthrop Middle School",
    "nces": "090363000767",
    "state": "CT",
@@ -2331,7 +2383,7 @@
    "level": "middle"
   },
   {
-   "slug": "jonathan-law-high-school",
+   "slug": "jonathan-law-hs",
    "name": "Jonathan Law High School",
    "nces": "090252000472",
    "state": "CT",
@@ -2344,7 +2396,7 @@
    "level": "high"
   },
   {
-   "slug": "joseph-a-depaolo-middle-school",
+   "slug": "joseph-depaolo-ms",
    "name": "Joseph A. Depaolo Middle School",
    "nces": "090423000833",
    "state": "CT",
@@ -2357,7 +2409,7 @@
    "level": "middle"
   },
   {
-   "slug": "joseph-a-foran-high-school",
+   "slug": "joseph-foran-hs",
    "name": "Joseph A. Foran High School",
    "nces": "090252000473",
    "state": "CT",
@@ -2370,7 +2422,7 @@
    "level": "high"
   },
   {
-   "slug": "joseph-melillo-middle-school",
+   "slug": "joseph-melillo-ms",
    "name": "Joseph Melillo Middle School",
    "nces": "090129000217",
    "state": "CT",
@@ -2383,7 +2435,7 @@
    "level": "middle"
   },
   {
-   "slug": "kelly-steam-magnet-middle-school",
+   "slug": "kelly-steam-magn-ct",
    "name": "Kelly STEAM Magnet Middle School",
    "nces": "090312000670",
    "state": "CT",
@@ -2396,7 +2448,7 @@
    "level": "middle"
   },
   {
-   "slug": "killingly-high-school",
+   "slug": "killingly-hs",
    "name": "Killingly High School",
    "nces": "090207000392",
    "state": "CT",
@@ -2409,7 +2461,7 @@
    "level": "high"
   },
   {
-   "slug": "killingly-intermediate-school",
+   "slug": "killingly-is",
    "name": "Killingly Intermediate School",
    "nces": "090207000393",
    "state": "CT",
@@ -2422,7 +2474,7 @@
    "level": "middle"
   },
   {
-   "slug": "king-philip-middle-school-ct",
+   "slug": "king-philip-ms-ct",
    "name": "King Philip Middle School",
    "nces": "090492001017",
    "state": "CT",
@@ -2435,8 +2487,8 @@
    "level": "middle"
   },
   {
-   "slug": "kinsella-magnet-school-of-performing-arts-high-school-campu",
-   "name": "Kinsella Magnet School of Performing Arts: High School Campu",
+   "slug": "kinsella-magnet-ct",
+   "name": "Kinsella Magnet School of Performing Arts: High School Campus",
    "nces": "090192011232",
    "state": "CT",
    "city": "Hartford",
@@ -2448,7 +2500,7 @@
    "level": "high"
   },
   {
-   "slug": "lakeview-high-school-ct",
+   "slug": "lakeview-hs-ct",
    "name": "Lakeview High School",
    "nces": "090537411299",
    "state": "CT",
@@ -2461,7 +2513,7 @@
    "level": "high"
   },
   {
-   "slug": "lebanon-middle-school-ct",
+   "slug": "lebanon-ms-ct",
    "name": "Lebanon Middle School",
    "nces": "090213000028",
    "state": "CT",
@@ -2474,7 +2526,7 @@
    "level": "middle"
   },
   {
-   "slug": "ledyard-high-school",
+   "slug": "ledyard-hs",
    "name": "Ledyard High School",
    "nces": "090216000401",
    "state": "CT",
@@ -2487,7 +2539,7 @@
    "level": "high"
   },
   {
-   "slug": "ledyard-middle-school",
+   "slug": "ledyard-ms",
    "name": "Ledyard Middle School",
    "nces": "090216000402",
    "state": "CT",
@@ -2500,7 +2552,7 @@
    "level": "middle"
   },
   {
-   "slug": "leonard-j-tyl-middle-school",
+   "slug": "leonard-j-tyl-ms",
    "name": "Leonard J. Tyl Middle School",
    "nces": "090258000035",
    "state": "CT",
@@ -2513,7 +2565,7 @@
    "level": "middle"
   },
   {
-   "slug": "lewis-s-mills-high-school",
+   "slug": "lewis-s-mills-hs",
    "name": "Lewis S. Mills High School",
    "nces": "090352000730",
    "state": "CT",
@@ -2526,7 +2578,7 @@
    "level": "high"
   },
   {
-   "slug": "lincoln-middle-school-ct",
+   "slug": "lincoln-ms-ct",
    "name": "Lincoln Middle School",
    "nces": "090240000447",
    "state": "CT",
@@ -2539,7 +2591,7 @@
    "level": "middle"
   },
   {
-   "slug": "long-river-middle-school",
+   "slug": "long-river-ms",
    "name": "Long River Middle School",
    "nces": "090353800756",
    "state": "CT",
@@ -2552,7 +2604,7 @@
    "level": "middle"
   },
   {
-   "slug": "lyman-hall-high-school",
+   "slug": "lyman-hall-hs",
    "name": "Lyman Hall High School",
    "nces": "090474000955",
    "state": "CT",
@@ -2565,7 +2617,7 @@
    "level": "high"
   },
   {
-   "slug": "lyman-memorial-high-school",
+   "slug": "lyman-mem-hs",
    "name": "Lyman Memorial High School",
    "nces": "090213000396",
    "state": "CT",
@@ -2578,7 +2630,7 @@
    "level": "high"
   },
   {
-   "slug": "lyme-old-lyme-high-school",
+   "slug": "lyme-old-lyme-hs",
    "name": "Lyme-Old Lyme High School",
    "nces": "090354000763",
    "state": "CT",
@@ -2591,7 +2643,7 @@
    "level": "high"
   },
   {
-   "slug": "lyme-old-lyme-middle-school",
+   "slug": "lyme-old-lyme-ms",
    "name": "Lyme-Old Lyme Middle School",
    "nces": "090354001123",
    "state": "CT",
@@ -2604,7 +2656,7 @@
    "level": "middle"
   },
   {
-   "slug": "m-l-king-jr-middle-school",
+   "slug": "m-l-king-jr-ms",
    "name": "M. L. King Jr. Middle School",
    "nces": "090192000369",
    "state": "CT",
@@ -2617,7 +2669,7 @@
    "level": "middle"
   },
   {
-   "slug": "mabelle-b-avery-middle-school",
+   "slug": "mabelle-avery-ms",
    "name": "Mabelle B. Avery Middle School",
    "nces": "090414000818",
    "state": "CT",
@@ -2630,7 +2682,7 @@
    "level": "middle"
   },
   {
-   "slug": "madison-middle-school-ct",
+   "slug": "madison-ms-ct",
    "name": "Madison Middle School",
    "nces": "090462000933",
    "state": "CT",
@@ -2643,7 +2695,7 @@
    "level": "middle"
   },
   {
-   "slug": "manchester-high-school",
+   "slug": "manchester-hs-ct",
    "name": "Manchester High School",
    "nces": "090231000424",
    "state": "CT",
@@ -2656,7 +2708,7 @@
    "level": "high"
   },
   {
-   "slug": "mansfield-middle-school-ct",
+   "slug": "mansfield-ms-ct",
    "name": "Mansfield Middle School",
    "nces": "090234000433",
    "state": "CT",
@@ -2669,7 +2721,7 @@
    "level": "middle"
   },
   {
-   "slug": "marine-science-magnet-high-school",
+   "slug": "marine-sci-magne-ct",
    "name": "Marine Science Magnet High School",
    "nces": "090345001606",
    "state": "CT",
@@ -2682,7 +2734,7 @@
    "level": "high"
   },
   {
-   "slug": "mark-t-sheehan-high-school",
+   "slug": "mark-sheehan-hs",
    "name": "Mark T. Sheehan High School",
    "nces": "090474000956",
    "state": "CT",
@@ -2695,7 +2747,7 @@
    "level": "high"
   },
   {
-   "slug": "martin-kellogg-middle-school",
+   "slug": "martin-kellogg-ms",
    "name": "Martin Kellogg Middle School",
    "nces": "090288000608",
    "state": "CT",
@@ -2708,7 +2760,7 @@
    "level": "middle"
   },
   {
-   "slug": "masuk-high-school",
+   "slug": "masuk-hs",
    "name": "Masuk High School",
    "nces": "090255000489",
    "state": "CT",
@@ -2721,7 +2773,7 @@
    "level": "high"
   },
   {
-   "slug": "mcdonough-middle-school-ct",
+   "slug": "mcdonough-ms-ct",
    "name": "McDonough Middle School",
    "nces": "090192000371",
    "state": "CT",
@@ -2734,7 +2786,7 @@
    "level": "middle"
   },
   {
-   "slug": "memorial-middle-school-ct",
+   "slug": "memorial-ms-ct",
    "name": "Memorial Middle School",
    "nces": "090353700748",
    "state": "CT",
@@ -2747,7 +2799,7 @@
    "level": "middle"
   },
   {
-   "slug": "metropolitan-business-academy",
+   "slug": "metropolitan-bus-ct",
    "name": "Metropolitan Business Academy",
    "nces": "090279001485",
    "state": "CT",
@@ -2760,7 +2812,7 @@
    "level": "high"
   },
   {
-   "slug": "michael-f-wallace-middle-school",
+   "slug": "michael-wallace-ms",
    "name": "Michael F. Wallace Middle School",
    "nces": "090483000983",
    "state": "CT",
@@ -2773,7 +2825,7 @@
    "level": "middle"
   },
   {
-   "slug": "middle-school-of-plainville",
+   "slug": "middle-plainville",
    "name": "Middle School of Plainville",
    "nces": "090330000048",
    "state": "CT",
@@ -2786,7 +2838,7 @@
    "level": "middle"
   },
   {
-   "slug": "middlebrook-school",
+   "slug": "middlebrook",
    "name": "Middlebrook School",
    "nces": "090513001073",
    "state": "CT",
@@ -2799,7 +2851,7 @@
    "level": "middle"
   },
   {
-   "slug": "middlesex-middle-school",
+   "slug": "middlesex-ms",
    "name": "Middlesex Middle School",
    "nces": "090105000169",
    "state": "CT",
@@ -2812,7 +2864,7 @@
    "level": "middle"
   },
   {
-   "slug": "middletown-high-school",
+   "slug": "middletown-hs-ct",
    "name": "Middletown High School",
    "nces": "090249000465",
    "state": "CT",
@@ -2825,7 +2877,7 @@
    "level": "high"
   },
   {
-   "slug": "milner-middle-school",
+   "slug": "milner-ms",
    "name": "Milner Middle School",
    "nces": "090192000381",
    "state": "CT",
@@ -2838,7 +2890,7 @@
    "level": "middle"
   },
   {
-   "slug": "montville-high-school",
+   "slug": "montville-hs",
    "name": "Montville High School",
    "nces": "090258000495",
    "state": "CT",
@@ -2851,215 +2903,20 @@
    "level": "high"
   },
   {
-   "slug": "nathan-hale-middle-school-ct",
-   "name": "Nathan Hale Middle School",
-   "nces": "090309000653",
+   "slug": "morgan",
+   "name": "The Morgan School",
+   "nces": "090081000134",
    "state": "CT",
-   "city": "Norwalk",
-   "district": "Norwalk School District",
-   "leaid": "0903090",
-   "zip": "06851",
-   "phone": "(203)899-2910",
-   "enrollment": 499,
-   "level": "middle"
-  },
-  {
-   "slug": "nathan-hale-ray-high-school",
-   "name": "Nathan Hale-Ray High School",
-   "nces": "090120000185",
-   "state": "CT",
-   "city": "Moodus",
-   "district": "East Haddam School District",
-   "leaid": "0901200",
-   "zip": "06469",
-   "phone": "(860)873-5065",
-   "enrollment": 262,
+   "city": "Clinton",
+   "district": "Clinton School District",
+   "leaid": "0900810",
+   "zip": "06413",
+   "phone": "(860)664-6504",
+   "enrollment": 473,
    "level": "high"
   },
   {
-   "slug": "nathan-hale-ray-middle-school",
-   "name": "Nathan Hale-Ray Middle School",
-   "nces": "090120000198",
-   "state": "CT",
-   "city": "Moodus",
-   "district": "East Haddam School District",
-   "leaid": "0901200",
-   "zip": "06469",
-   "phone": "(860)873-5081",
-   "enrollment": 346,
-   "level": "middle"
-  },
-  {
-   "slug": "naugatuck-high-school",
-   "name": "Naugatuck High School",
-   "nces": "090264000505",
-   "state": "CT",
-   "city": "Naugatuck",
-   "district": "Naugatuck School District",
-   "leaid": "0902640",
-   "zip": "06770",
-   "phone": "(203)720-5400",
-   "enrollment": 1202,
-   "level": "high"
-  },
-  {
-   "slug": "new-britain-high-school",
-   "name": "New Britain High School",
-   "nces": "090267000521",
-   "state": "CT",
-   "city": "New Britain",
-   "district": "New Britain School District",
-   "leaid": "0902670",
-   "zip": "06051",
-   "phone": "(860)225-6300",
-   "enrollment": 2521,
-   "level": "high"
-  },
-  {
-   "slug": "new-canaan-high-school",
-   "name": "New Canaan High School",
-   "nces": "090270000531",
-   "state": "CT",
-   "city": "New Canaan",
-   "district": "New Canaan School District",
-   "leaid": "0902700",
-   "zip": "06840",
-   "phone": "(203)594-4600",
-   "enrollment": 1257,
-   "level": "high"
-  },
-  {
-   "slug": "new-fairfield-high-school",
-   "name": "New Fairfield High School",
-   "nces": "090273000537",
-   "state": "CT",
-   "city": "New Fairfield",
-   "district": "New Fairfield School District",
-   "leaid": "0902730",
-   "zip": "06812",
-   "phone": "(203)312-5800",
-   "enrollment": 693,
-   "level": "high"
-  },
-  {
-   "slug": "new-fairfield-middle-school",
-   "name": "New Fairfield Middle School",
-   "nces": "090273001224",
-   "state": "CT",
-   "city": "New Fairfield",
-   "district": "New Fairfield School District",
-   "leaid": "0902730",
-   "zip": "06812",
-   "phone": "(203)312-5885",
-   "enrollment": 464,
-   "level": "middle"
-  },
-  {
-   "slug": "new-haven-academy",
-   "name": "New Haven Academy",
-   "nces": "090279000547",
-   "state": "CT",
-   "city": "New Haven",
-   "district": "New Haven School District",
-   "leaid": "0902790",
-   "zip": "06511",
-   "phone": "(475)220-6600",
-   "enrollment": 321,
-   "level": "high"
-  },
-  {
-   "slug": "new-london-high-school-ct",
-   "name": "New London High School",
-   "nces": "090282000595",
-   "state": "CT",
-   "city": "New London",
-   "district": "New London School District",
-   "leaid": "0902820",
-   "zip": "06320",
-   "phone": "(860)437-6400",
-   "enrollment": 605,
-   "level": "high"
-  },
-  {
-   "slug": "new-london-visual-and-performing-arts-magnet-pathway",
-   "name": "New London Visual and Performing Arts Magnet Pathway",
-   "nces": "090282001919",
-   "state": "CT",
-   "city": "New London",
-   "district": "New London School District",
-   "leaid": "0902820",
-   "zip": "06320",
-   "phone": "(860)449-6800",
-   "enrollment": 268,
-   "level": "high"
-  },
-  {
-   "slug": "new-milford-high-school",
-   "name": "New Milford High School",
-   "nces": "090285000602",
-   "state": "CT",
-   "city": "New Milford",
-   "district": "New Milford School District",
-   "leaid": "0902850",
-   "zip": "06776",
-   "phone": "(860)350-6647",
-   "enrollment": 1150,
-   "level": "high"
-  },
-  {
-   "slug": "newington-high-school",
-   "name": "Newington High School",
-   "nces": "090288000610",
-   "state": "CT",
-   "city": "Newington",
-   "district": "Newington School District",
-   "leaid": "0902880",
-   "zip": "06111",
-   "phone": "(860)666-5611",
-   "enrollment": 1255,
-   "level": "high"
-  },
-  {
-   "slug": "newtown-high-school",
-   "name": "Newtown High School",
-   "nces": "090291000615",
-   "state": "CT",
-   "city": "Sandy Hook",
-   "district": "Newtown School District",
-   "leaid": "0902910",
-   "zip": "06482",
-   "phone": "(203)426-7646",
-   "enrollment": 1254,
-   "level": "high"
-  },
-  {
-   "slug": "newtown-middle-school",
-   "name": "Newtown Middle School",
-   "nces": "090291000616",
-   "state": "CT",
-   "city": "Newtown",
-   "district": "Newtown School District",
-   "leaid": "0902910",
-   "zip": "06470",
-   "phone": "(203)426-7638",
-   "enrollment": 593,
-   "level": "middle"
-  },
-  {
-   "slug": "nonnewaug-high-school",
-   "name": "Nonnewaug High School",
-   "nces": "090353600745",
-   "state": "CT",
-   "city": "Woodbury",
-   "district": "Regional School District 14",
-   "leaid": "0903536",
-   "zip": "06798",
-   "phone": "(203)263-2186",
-   "enrollment": 647,
-   "level": "high"
-  },
-  {
-   "slug": "north-branford-high-school",
+   "slug": "n-branford-hs",
    "name": "North Branford High School",
    "nces": "090297000621",
    "state": "CT",
@@ -3072,7 +2929,7 @@
    "level": "high"
   },
   {
-   "slug": "north-branford-intermediate-school",
+   "slug": "n-branford-is",
    "name": "North Branford Intermediate School",
    "nces": "090297000622",
    "state": "CT",
@@ -3085,7 +2942,215 @@
    "level": "middle"
   },
   {
-   "slug": "north-end-middle-school",
+   "slug": "nathan-hale-ms-ct",
+   "name": "Nathan Hale Middle School",
+   "nces": "090309000653",
+   "state": "CT",
+   "city": "Norwalk",
+   "district": "Norwalk School District",
+   "leaid": "0903090",
+   "zip": "06851",
+   "phone": "(203)899-2910",
+   "enrollment": 499,
+   "level": "middle"
+  },
+  {
+   "slug": "nathan-hale-ray-hs",
+   "name": "Nathan Hale-Ray High School",
+   "nces": "090120000185",
+   "state": "CT",
+   "city": "Moodus",
+   "district": "East Haddam School District",
+   "leaid": "0901200",
+   "zip": "06469",
+   "phone": "(860)873-5065",
+   "enrollment": 262,
+   "level": "high"
+  },
+  {
+   "slug": "nathan-hale-ray-ms",
+   "name": "Nathan Hale-Ray Middle School",
+   "nces": "090120000198",
+   "state": "CT",
+   "city": "Moodus",
+   "district": "East Haddam School District",
+   "leaid": "0901200",
+   "zip": "06469",
+   "phone": "(860)873-5081",
+   "enrollment": 346,
+   "level": "middle"
+  },
+  {
+   "slug": "naugatuck-hs",
+   "name": "Naugatuck High School",
+   "nces": "090264000505",
+   "state": "CT",
+   "city": "Naugatuck",
+   "district": "Naugatuck School District",
+   "leaid": "0902640",
+   "zip": "06770",
+   "phone": "(203)720-5400",
+   "enrollment": 1202,
+   "level": "high"
+  },
+  {
+   "slug": "new-britain-hs",
+   "name": "New Britain High School",
+   "nces": "090267000521",
+   "state": "CT",
+   "city": "New Britain",
+   "district": "New Britain School District",
+   "leaid": "0902670",
+   "zip": "06051",
+   "phone": "(860)225-6300",
+   "enrollment": 2521,
+   "level": "high"
+  },
+  {
+   "slug": "new-canaan-hs",
+   "name": "New Canaan High School",
+   "nces": "090270000531",
+   "state": "CT",
+   "city": "New Canaan",
+   "district": "New Canaan School District",
+   "leaid": "0902700",
+   "zip": "06840",
+   "phone": "(203)594-4600",
+   "enrollment": 1257,
+   "level": "high"
+  },
+  {
+   "slug": "new-fairfield-hs",
+   "name": "New Fairfield High School",
+   "nces": "090273000537",
+   "state": "CT",
+   "city": "New Fairfield",
+   "district": "New Fairfield School District",
+   "leaid": "0902730",
+   "zip": "06812",
+   "phone": "(203)312-5800",
+   "enrollment": 693,
+   "level": "high"
+  },
+  {
+   "slug": "new-fairfield-ms",
+   "name": "New Fairfield Middle School",
+   "nces": "090273001224",
+   "state": "CT",
+   "city": "New Fairfield",
+   "district": "New Fairfield School District",
+   "leaid": "0902730",
+   "zip": "06812",
+   "phone": "(203)312-5885",
+   "enrollment": 464,
+   "level": "middle"
+  },
+  {
+   "slug": "new-haven-acad",
+   "name": "New Haven Academy",
+   "nces": "090279000547",
+   "state": "CT",
+   "city": "New Haven",
+   "district": "New Haven School District",
+   "leaid": "0902790",
+   "zip": "06511",
+   "phone": "(475)220-6600",
+   "enrollment": 321,
+   "level": "high"
+  },
+  {
+   "slug": "new-london-hs-ct",
+   "name": "New London High School",
+   "nces": "090282000595",
+   "state": "CT",
+   "city": "New London",
+   "district": "New London School District",
+   "leaid": "0902820",
+   "zip": "06320",
+   "phone": "(860)437-6400",
+   "enrollment": 605,
+   "level": "high"
+  },
+  {
+   "slug": "new-london-visua-ct",
+   "name": "New London Visual and Performing Arts Magnet Pathway",
+   "nces": "090282001919",
+   "state": "CT",
+   "city": "New London",
+   "district": "New London School District",
+   "leaid": "0902820",
+   "zip": "06320",
+   "phone": "(860)449-6800",
+   "enrollment": 268,
+   "level": "high"
+  },
+  {
+   "slug": "new-milford-hs-ct",
+   "name": "New Milford High School",
+   "nces": "090285000602",
+   "state": "CT",
+   "city": "New Milford",
+   "district": "New Milford School District",
+   "leaid": "0902850",
+   "zip": "06776",
+   "phone": "(860)350-6647",
+   "enrollment": 1150,
+   "level": "high"
+  },
+  {
+   "slug": "newington-hs",
+   "name": "Newington High School",
+   "nces": "090288000610",
+   "state": "CT",
+   "city": "Newington",
+   "district": "Newington School District",
+   "leaid": "0902880",
+   "zip": "06111",
+   "phone": "(860)666-5611",
+   "enrollment": 1255,
+   "level": "high"
+  },
+  {
+   "slug": "newtown-hs-ct",
+   "name": "Newtown High School",
+   "nces": "090291000615",
+   "state": "CT",
+   "city": "Sandy Hook",
+   "district": "Newtown School District",
+   "leaid": "0902910",
+   "zip": "06482",
+   "phone": "(203)426-7646",
+   "enrollment": 1254,
+   "level": "high"
+  },
+  {
+   "slug": "newtown-ms-ct",
+   "name": "Newtown Middle School",
+   "nces": "090291000616",
+   "state": "CT",
+   "city": "Newtown",
+   "district": "Newtown School District",
+   "leaid": "0902910",
+   "zip": "06470",
+   "phone": "(203)426-7638",
+   "enrollment": 593,
+   "level": "middle"
+  },
+  {
+   "slug": "nonnewaug-hs",
+   "name": "Nonnewaug High School",
+   "nces": "090353600745",
+   "state": "CT",
+   "city": "Woodbury",
+   "district": "Regional School District 14",
+   "leaid": "0903536",
+   "zip": "06798",
+   "phone": "(203)263-2186",
+   "enrollment": 647,
+   "level": "high"
+  },
+  {
+   "slug": "north-end-ms",
    "name": "North End Middle School",
    "nces": "090483001115",
    "state": "CT",
@@ -3098,7 +3163,7 @@
    "level": "middle"
   },
   {
-   "slug": "north-haven-high-school",
+   "slug": "north-haven-hs",
    "name": "North Haven High School",
    "nces": "090303000631",
    "state": "CT",
@@ -3111,7 +3176,7 @@
    "level": "high"
   },
   {
-   "slug": "north-haven-middle-school",
+   "slug": "north-haven-ms",
    "name": "North Haven Middle School",
    "nces": "090303000632",
    "state": "CT",
@@ -3124,7 +3189,7 @@
    "level": "middle"
   },
   {
-   "slug": "northeast-middle-school-ct",
+   "slug": "northeast-ms-ct",
    "name": "Northeast Middle School",
    "nces": "090051000104",
    "state": "CT",
@@ -3137,7 +3202,7 @@
    "level": "middle"
   },
   {
-   "slug": "northwestern-regional-high-school",
+   "slug": "northwestern-reg-hs",
    "name": "Northwestern Regional High School",
    "nces": "090372000771",
    "state": "CT",
@@ -3150,7 +3215,7 @@
    "level": "high"
   },
   {
-   "slug": "northwestern-regional-middle-school",
+   "slug": "northwestern-reg-ms",
    "name": "Northwestern Regional Middle School",
    "nces": "090372001226",
    "state": "CT",
@@ -3163,7 +3228,7 @@
    "level": "middle"
   },
   {
-   "slug": "norwalk-high-school",
+   "slug": "norwalk-hs-ct",
    "name": "Norwalk High School",
    "nces": "090309000655",
    "state": "CT",
@@ -3176,7 +3241,7 @@
    "level": "high"
   },
   {
-   "slug": "norwich-free-academy",
+   "slug": "norwich-free-acad",
    "name": "Norwich Free Academy",
    "nces": "090537101221",
    "state": "CT",
@@ -3189,7 +3254,7 @@
    "level": "high"
   },
   {
-   "slug": "norwich-technical-high-school",
+   "slug": "norwich-tech-hs",
    "name": "Norwich Technical High School",
    "nces": "090000201147",
    "state": "CT",
@@ -3202,7 +3267,7 @@
    "level": "high"
   },
   {
-   "slug": "old-saybrook-middle-school",
+   "slug": "old-saybrook-ms",
    "name": "Old Saybrook Middle School",
    "nces": "090318000007",
    "state": "CT",
@@ -3215,7 +3280,7 @@
    "level": "middle"
   },
   {
-   "slug": "old-saybrook-senior-high-school",
+   "slug": "old-saybrook-shs",
    "name": "Old Saybrook Senior High School",
    "nces": "090318000684",
    "state": "CT",
@@ -3228,7 +3293,7 @@
    "level": "high"
   },
   {
-   "slug": "oliver-wolcott-technical-high-school",
+   "slug": "oliver-wolcott-t-ct",
    "name": "Oliver Wolcott Technical High School",
    "nces": "090000201148",
    "state": "CT",
@@ -3241,7 +3306,7 @@
    "level": "high"
   },
   {
-   "slug": "orville-h-platt-high-school",
+   "slug": "orville-platt-hs",
    "name": "Orville H. Platt High School",
    "nces": "090240000449",
    "state": "CT",
@@ -3254,7 +3319,7 @@
    "level": "high"
   },
   {
-   "slug": "oxford-high-school-ct",
+   "slug": "oxford-hs-ct",
    "name": "Oxford High School",
    "nces": "090324001504",
    "state": "CT",
@@ -3267,7 +3332,7 @@
    "level": "high"
   },
   {
-   "slug": "oxford-middle-school-ct",
+   "slug": "oxford-ms-ct",
    "name": "Oxford Middle School",
    "nces": "090324000690",
    "state": "CT",
@@ -3293,7 +3358,7 @@
    "level": "high"
   },
   {
-   "slug": "parish-hill-high-school",
+   "slug": "parish-hill-hs",
    "name": "Parish Hill High School",
    "nces": "090357000765",
    "state": "CT",
@@ -3306,7 +3371,7 @@
    "level": "high"
   },
   {
-   "slug": "park-city-prep-charter-school",
+   "slug": "park-city-prep-ch",
    "name": "Park City Prep Charter School",
    "nces": "090003301449",
    "state": "CT",
@@ -3319,7 +3384,7 @@
    "level": "middle"
   },
   {
-   "slug": "pathways-academy-of-technology-and-design",
+   "slug": "pathways-acad-te-ct",
    "name": "Pathways Academy of Technology and Design",
    "nces": "090192001479",
    "state": "CT",
@@ -3332,7 +3397,7 @@
    "level": "high"
   },
   {
-   "slug": "perry-hill-elementary-school",
+   "slug": "perry-hill-es",
    "name": "Perry Hill Elementary School",
    "nces": "090405001584",
    "state": "CT",
@@ -3345,7 +3410,7 @@
    "level": "middle"
   },
   {
-   "slug": "plainfield-central-school",
+   "slug": "plainfield-central",
    "name": "Plainfield Central School",
    "nces": "090327000693",
    "state": "CT",
@@ -3358,7 +3423,7 @@
    "level": "middle"
   },
   {
-   "slug": "plainfield-high-school-ct",
+   "slug": "plainfield-hs-ct",
    "name": "Plainfield High School",
    "nces": "090327000695",
    "state": "CT",
@@ -3371,7 +3436,7 @@
    "level": "high"
   },
   {
-   "slug": "plainville-high-school",
+   "slug": "plainville-hs",
    "name": "Plainville High School",
    "nces": "090330000703",
    "state": "CT",
@@ -3384,7 +3449,7 @@
    "level": "high"
   },
   {
-   "slug": "platt-technical-high-school",
+   "slug": "platt-tech-hs",
    "name": "Platt Technical High School",
    "nces": "090000201149",
    "state": "CT",
@@ -3397,7 +3462,7 @@
    "level": "high"
   },
   {
-   "slug": "plumb-hill-middle-school",
+   "slug": "plumb-hill-ms",
    "name": "Plumb Hill Middle School",
    "nces": "090537411298",
    "state": "CT",
@@ -3410,7 +3475,7 @@
    "level": "middle"
   },
   {
-   "slug": "pomperaug-regional-high-school",
+   "slug": "pomperaug-reg-hs",
    "name": "Pomperaug Regional High School",
    "nces": "090353700749",
    "state": "CT",
@@ -3423,7 +3488,7 @@
    "level": "high"
   },
   {
-   "slug": "ponus-ridge-steam-academy",
+   "slug": "ponus-ridge-stea-ct",
    "name": "Ponus Ridge STEAM Academy",
    "nces": "090309000656",
    "state": "CT",
@@ -3436,7 +3501,7 @@
    "level": "middle"
   },
   {
-   "slug": "portland-high-school-ct",
+   "slug": "portland-hs-ct",
    "name": "Portland High School",
    "nces": "090339000712",
    "state": "CT",
@@ -3449,7 +3514,7 @@
    "level": "high"
   },
   {
-   "slug": "portland-middle-school-ct",
+   "slug": "portland-ms-ct",
    "name": "Portland Middle School",
    "nces": "090339000713",
    "state": "CT",
@@ -3462,7 +3527,7 @@
    "level": "middle"
   },
   {
-   "slug": "preston-plains-school",
+   "slug": "preston-plains",
    "name": "Preston Plains School",
    "nces": "090342000717",
    "state": "CT",
@@ -3475,7 +3540,7 @@
    "level": "middle"
   },
   {
-   "slug": "pulaski-middle-school",
+   "slug": "pulaski-ms",
    "name": "Pulaski Middle School",
    "nces": "090267000518",
    "state": "CT",
@@ -3488,7 +3553,7 @@
    "level": "middle"
   },
   {
-   "slug": "putnam-high-school-ct",
+   "slug": "putnam-hs-ct",
    "name": "Putnam High School",
    "nces": "090348000719",
    "state": "CT",
@@ -3501,7 +3566,7 @@
    "level": "high"
   },
   {
-   "slug": "putnam-middle-school",
+   "slug": "putnam-ms",
    "name": "Putnam Middle School",
    "nces": "090348000720",
    "state": "CT",
@@ -3514,7 +3579,7 @@
    "level": "middle"
   },
   {
-   "slug": "quinebaug-middle-college",
+   "slug": "quinebaug-middle-ct",
    "name": "Quinebaug Middle College",
    "nces": "090136001530",
    "state": "CT",
@@ -3527,7 +3592,7 @@
    "level": "high"
   },
   {
-   "slug": "reed-intermediate-school",
+   "slug": "reed-is",
    "name": "Reed Intermediate School",
    "nces": "090291001487",
    "state": "CT",
@@ -3540,33 +3605,7 @@
    "level": "middle"
   },
   {
-   "slug": "regions-secure-bridgeport",
-   "name": "REGIONS secure Bridgeport",
-   "nces": "090022201935",
-   "state": "CT",
-   "city": "Bridgeport",
-   "district": "Judicial Centers",
-   "leaid": "0900222",
-   "zip": "06604",
-   "phone": "(203)579-6548",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "regions-secure-hamden",
-   "name": "REGIONS secure Hamden",
-   "nces": "090022201941",
-   "state": "CT",
-   "city": "Hamden",
-   "district": "Judicial Centers",
-   "leaid": "0900222",
-   "zip": "06514",
-   "phone": "(860)566-2030",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "regions-secure-hartford",
+   "slug": "regions-s-hartfo-ct",
    "name": "REGIONS secure Hartford",
    "nces": "090022201926",
    "state": "CT",
@@ -3579,20 +3618,7 @@
    "level": "high"
   },
   {
-   "slug": "regions-staff-secure-hartford",
-   "name": "REGIONS staff-secure Hartford",
-   "nces": "090022201940",
-   "state": "CT",
-   "city": "Hartford",
-   "district": "Judicial Centers",
-   "leaid": "0900222",
-   "zip": "06106",
-   "phone": "(860)566-2030",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "regions-staff-secure-waterbury",
+   "slug": "regions-s-waterb-ct",
    "name": "REGIONS staff secure Waterbury",
    "nces": "090022201924",
    "state": "CT",
@@ -3605,7 +3631,46 @@
    "level": "high"
   },
   {
-   "slug": "renzulli-gifted-and-talented-academy",
+   "slug": "regions-secure-b-ct",
+   "name": "REGIONS secure Bridgeport",
+   "nces": "090022201935",
+   "state": "CT",
+   "city": "Bridgeport",
+   "district": "Judicial Centers",
+   "leaid": "0900222",
+   "zip": "06604",
+   "phone": "(203)579-6548",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "regions-secure-h-ct",
+   "name": "REGIONS secure Hamden",
+   "nces": "090022201941",
+   "state": "CT",
+   "city": "Hamden",
+   "district": "Judicial Centers",
+   "leaid": "0900222",
+   "zip": "06514",
+   "phone": "(860)566-2030",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "regions-staff-se-ct",
+   "name": "REGIONS staff-secure Hartford",
+   "nces": "090022201940",
+   "state": "CT",
+   "city": "Hartford",
+   "district": "Judicial Centers",
+   "leaid": "0900222",
+   "zip": "06106",
+   "phone": "(860)566-2030",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "renzulli-gifted-ct",
    "name": "Renzulli Gifted and Talented Academy",
    "nces": "090192001582",
    "state": "CT",
@@ -3631,7 +3696,7 @@
    "level": "high"
   },
   {
-   "slug": "rham-middle-school",
+   "slug": "rham-ms",
    "name": "RHAM Middle School",
    "nces": "090375001210",
    "state": "CT",
@@ -3644,7 +3709,7 @@
    "level": "middle"
   },
   {
-   "slug": "ridgefield-high-school",
+   "slug": "ridgefield-hs-ct",
    "name": "Ridgefield High School",
    "nces": "090381000779",
    "state": "CT",
@@ -3657,7 +3722,7 @@
    "level": "high"
   },
   {
-   "slug": "rippowam-middle-school",
+   "slug": "rippowam-ms",
    "name": "Rippowam Middle School",
    "nces": "090432001353",
    "state": "CT",
@@ -3670,7 +3735,7 @@
    "level": "middle"
   },
   {
-   "slug": "robert-e-fitch-high-school",
+   "slug": "robert-fitch-hs",
    "name": "Robert E. Fitch High School",
    "nces": "090177000318",
    "state": "CT",
@@ -3683,7 +3748,7 @@
    "level": "high"
   },
   {
-   "slug": "rochambeau-middle-school",
+   "slug": "rochambeau-ms",
    "name": "Rochambeau Middle School",
    "nces": "090353700751",
    "state": "CT",
@@ -3696,7 +3761,7 @@
    "level": "middle"
   },
   {
-   "slug": "rockville-high-school",
+   "slug": "rockville-hs",
    "name": "Rockville High School",
    "nces": "090468000943",
    "state": "CT",
@@ -3709,7 +3774,7 @@
    "level": "high"
   },
   {
-   "slug": "rocky-hill-high-school",
+   "slug": "rocky-hill-hs",
    "name": "Rocky Hill High School",
    "nces": "090384000785",
    "state": "CT",
@@ -3722,7 +3787,7 @@
    "level": "high"
   },
   {
-   "slug": "roger-ludlowe-middle-school",
+   "slug": "roger-ludlowe-ms",
    "name": "Roger Ludlowe Middle School",
    "nces": "090153000919",
    "state": "CT",
@@ -3735,7 +3800,7 @@
    "level": "middle"
   },
   {
-   "slug": "rogers-park-middle-school",
+   "slug": "rogers-park-ms",
    "name": "Rogers Park Middle School",
    "nces": "090102000160",
    "state": "CT",
@@ -3748,7 +3813,7 @@
    "level": "middle"
   },
   {
-   "slug": "roton-middle-school",
+   "slug": "roton-ms",
    "name": "Roton Middle School",
    "nces": "090309000657",
    "state": "CT",
@@ -3761,7 +3826,7 @@
    "level": "middle"
   },
   {
-   "slug": "sage-park-middle-school",
+   "slug": "sage-park-ms",
    "name": "Sage Park Middle School",
    "nces": "090522001095",
    "state": "CT",
@@ -3774,7 +3839,7 @@
    "level": "middle"
   },
   {
-   "slug": "saxe-middle-school",
+   "slug": "saxe-ms",
    "name": "Saxe Middle School",
    "nces": "090270000532",
    "state": "CT",
@@ -3787,7 +3852,7 @@
    "level": "middle"
   },
   {
-   "slug": "schaghticoke-middle-school",
+   "slug": "schaghticoke-ms",
    "name": "Schaghticoke Middle School",
    "nces": "090285000603",
    "state": "CT",
@@ -3800,20 +3865,7 @@
    "level": "middle"
   },
   {
-   "slug": "science-and-technology-magnet-pathway-for-high-school-grades",
-   "name": "Science and Technology Magnet Pathway for High School Grades",
-   "nces": "090282001913",
-   "state": "CT",
-   "city": "New London",
-   "district": "New London School District",
-   "leaid": "0902820",
-   "zip": "06320",
-   "phone": "(860)447-6400",
-   "enrollment": 171,
-   "level": "high"
-  },
-  {
-   "slug": "science-and-technology-magnet-pathway-for-middle-grades",
+   "slug": "sci-techn-new-lo-ct",
    "name": "Science and Technology Magnet Pathway for Middle Grades",
    "nces": "090282001949",
    "state": "CT",
@@ -3826,7 +3878,20 @@
    "level": "middle"
   },
   {
-   "slug": "scofield-middle-school",
+   "slug": "sci-technology-m-ct",
+   "name": "Science and Technology Magnet Pathway for High School Grades",
+   "nces": "090282001913",
+   "state": "CT",
+   "city": "New London",
+   "district": "New London School District",
+   "leaid": "0902820",
+   "zip": "06320",
+   "phone": "(860)447-6400",
+   "enrollment": 171,
+   "level": "high"
+  },
+  {
+   "slug": "scofield-ms",
    "name": "Scofield Middle School",
    "nces": "090432000009",
    "state": "CT",
@@ -3839,7 +3904,7 @@
    "level": "middle"
   },
   {
-   "slug": "scotts-ridge-middle-school",
+   "slug": "scotts-ridge-ms",
    "name": "Scotts Ridge Middle School",
    "nces": "090381001361",
    "state": "CT",
@@ -3852,7 +3917,7 @@
    "level": "middle"
   },
   {
-   "slug": "sedgwick-middle-school",
+   "slug": "sedgwick-ms",
    "name": "Sedgwick Middle School",
    "nces": "090492001021",
    "state": "CT",
@@ -3865,7 +3930,7 @@
    "level": "middle"
   },
   {
-   "slug": "seymour-high-school-ct",
+   "slug": "seymour-hs-ct",
    "name": "Seymour High School",
    "nces": "090399000793",
    "state": "CT",
@@ -3878,7 +3943,7 @@
    "level": "high"
   },
   {
-   "slug": "seymour-middle-school-ct",
+   "slug": "seymour-ms-ct",
    "name": "Seymour Middle School",
    "nces": "090399000794",
    "state": "CT",
@@ -3891,7 +3956,7 @@
    "level": "middle"
   },
   {
-   "slug": "shelton-high-school",
+   "slug": "shelton-hs-ct",
    "name": "Shelton High School",
    "nces": "090405000806",
    "state": "CT",
@@ -3904,7 +3969,7 @@
    "level": "high"
   },
   {
-   "slug": "shepaug-valley-school",
+   "slug": "shepaug-valley",
    "name": "Shepaug Valley School",
    "nces": "090353001632",
    "state": "CT",
@@ -3917,7 +3982,7 @@
    "level": "high"
   },
   {
-   "slug": "silas-deane-middle-school",
+   "slug": "silas-deane-ms",
    "name": "Silas Deane Middle School",
    "nces": "090507001066",
    "state": "CT",
@@ -3930,7 +3995,7 @@
    "level": "middle"
   },
   {
-   "slug": "simsbury-high-school",
+   "slug": "simsbury-hs",
    "name": "Simsbury High School",
    "nces": "090411000813",
    "state": "CT",
@@ -3943,7 +4008,7 @@
    "level": "high"
   },
   {
-   "slug": "slade-middle-school",
+   "slug": "slade-ms",
    "name": "Slade Middle School",
    "nces": "090267000522",
    "state": "CT",
@@ -3956,7 +4021,7 @@
    "level": "middle"
   },
   {
-   "slug": "smith-middle-school-ct",
+   "slug": "smith-ms-ct",
    "name": "Smith Middle School",
    "nces": "090162000282",
    "state": "CT",
@@ -3969,7 +4034,7 @@
    "level": "middle"
   },
   {
-   "slug": "somers-high-school",
+   "slug": "somers-hs",
    "name": "Somers High School",
    "nces": "090414000819",
    "state": "CT",
@@ -3995,7 +4060,7 @@
    "level": "high"
   },
   {
-   "slug": "south-windsor-high-school",
+   "slug": "south-windsor-hs",
    "name": "South Windsor High School",
    "nces": "090417000826",
    "state": "CT",
@@ -4008,7 +4073,7 @@
    "level": "high"
   },
   {
-   "slug": "southington-high-school",
+   "slug": "southington-hs",
    "name": "Southington High School",
    "nces": "090423000838",
    "state": "CT",
@@ -4021,7 +4086,7 @@
    "level": "high"
   },
   {
-   "slug": "sport-and-medical-sciences-academy",
+   "slug": "sport-medical-sc-ct",
    "name": "Sport and Medical Sciences Academy",
    "nces": "090192001370",
    "state": "CT",
@@ -4034,7 +4099,7 @@
    "level": "high"
   },
   {
-   "slug": "stafford-high-school",
+   "slug": "stafford-hs",
    "name": "Stafford High School",
    "nces": "090429000845",
    "state": "CT",
@@ -4047,7 +4112,7 @@
    "level": "high"
   },
   {
-   "slug": "stafford-middle-school-ct",
+   "slug": "stafford-ms-ct",
    "name": "Stafford Middle School",
    "nces": "090429000061",
    "state": "CT",
@@ -4060,7 +4125,7 @@
    "level": "middle"
   },
   {
-   "slug": "stamford-high-school",
+   "slug": "stamford-hs",
    "name": "Stamford High School",
    "nces": "090432000867",
    "state": "CT",
@@ -4073,7 +4138,7 @@
    "level": "high"
   },
   {
-   "slug": "staples-high-school",
+   "slug": "staples-hs",
    "name": "Staples High School",
    "nces": "090504001058",
    "state": "CT",
@@ -4086,7 +4151,7 @@
    "level": "high"
   },
   {
-   "slug": "stonington-high-school",
+   "slug": "stonington-hs",
    "name": "Stonington High School",
    "nces": "090438000881",
    "state": "CT",
@@ -4099,7 +4164,7 @@
    "level": "high"
   },
   {
-   "slug": "stonington-middle-school",
+   "slug": "stonington-ms",
    "name": "Stonington Middle School",
    "nces": "090438000877",
    "state": "CT",
@@ -4112,7 +4177,7 @@
    "level": "middle"
   },
   {
-   "slug": "stratford-high-school",
+   "slug": "stratford-hs-ct",
    "name": "Stratford High School",
    "nces": "090444000897",
    "state": "CT",
@@ -4125,7 +4190,7 @@
    "level": "high"
   },
   {
-   "slug": "suffield-high-school",
+   "slug": "suffield-hs",
    "name": "Suffield High School",
    "nces": "090447000904",
    "state": "CT",
@@ -4138,7 +4203,7 @@
    "level": "high"
   },
   {
-   "slug": "suffield-middle-school",
+   "slug": "suffield-ms",
    "name": "Suffield Middle School",
    "nces": "090447000902",
    "state": "CT",
@@ -4151,7 +4216,7 @@
    "level": "middle"
   },
   {
-   "slug": "sunset-ridge-middle-school",
+   "slug": "sunset-ridge-ms-ct",
    "name": "Sunset Ridge Middle School",
    "nces": "090126001275",
    "state": "CT",
@@ -4164,7 +4229,7 @@
    "level": "middle"
   },
   {
-   "slug": "swift-middle-school",
+   "slug": "swift-ms-ct",
    "name": "Swift Middle School",
    "nces": "090489001007",
    "state": "CT",
@@ -4177,7 +4242,7 @@
    "level": "middle"
   },
   {
-   "slug": "teachers-memorial-global-studies-magnet-middle-school",
+   "slug": "teachers-mem-glo-ct",
    "name": "Teachers' Memorial Global Studies Magnet Middle School",
    "nces": "090312000674",
    "state": "CT",
@@ -4190,7 +4255,7 @@
    "level": "middle"
   },
   {
-   "slug": "terryville-high-school",
+   "slug": "terryville-hs",
    "name": "Terryville High School",
    "nces": "090333001199",
    "state": "CT",
@@ -4203,85 +4268,7 @@
    "level": "high"
   },
   {
-   "slug": "the-academy-of-information-technology-and-engineering",
-   "name": "The Academy of Information Technology & Engineering",
-   "nces": "090432001468",
-   "state": "CT",
-   "city": "Stamford",
-   "district": "Stamford School District",
-   "leaid": "0904320",
-   "zip": "06905",
-   "phone": "(203)977-4336",
-   "enrollment": 658,
-   "level": "high"
-  },
-  {
-   "slug": "the-bridge-academy-ct",
-   "name": "The Bridge Academy",
-   "nces": "090001500809",
-   "state": "CT",
-   "city": "Bridgeport",
-   "district": "The Bridge Academy District",
-   "leaid": "0900015",
-   "zip": "06608",
-   "phone": "(203)336-9999",
-   "enrollment": 281,
-   "level": "high"
-  },
-  {
-   "slug": "the-bridge-at-aces",
-   "name": "The Bridge at ACES",
-   "nces": "090007011244",
-   "state": "CT",
-   "city": "Hamden",
-   "district": "Area Cooperative Educational Services",
-   "leaid": "0900070",
-   "zip": "06517",
-   "phone": "(203)507-5545",
-   "enrollment": 32,
-   "level": "high"
-  },
-  {
-   "slug": "the-gilbert-school",
-   "name": "The Gilbert School",
-   "nces": "090537201222",
-   "state": "CT",
-   "city": "Winsted",
-   "district": "The Gilbert School District",
-   "leaid": "0905372",
-   "zip": "06098",
-   "phone": "(860)379-8521",
-   "enrollment": 452,
-   "level": "high"
-  },
-  {
-   "slug": "the-morgan-school",
-   "name": "The Morgan School",
-   "nces": "090081000134",
-   "state": "CT",
-   "city": "Clinton",
-   "district": "Clinton School District",
-   "leaid": "0900810",
-   "zip": "06413",
-   "phone": "(860)664-6504",
-   "enrollment": 473,
-   "level": "high"
-  },
-  {
-   "slug": "the-woodstock-academy",
-   "name": "The Woodstock Academy",
-   "nces": "090537311223",
-   "state": "CT",
-   "city": "Woodstock",
-   "district": "The Woodstock Academy District",
-   "leaid": "0905373",
-   "zip": "06281",
-   "phone": "(860)928-6575",
-   "enrollment": 1011,
-   "level": "high"
-  },
-  {
-   "slug": "thomaston-center-school",
+   "slug": "thomaston-center",
    "name": "Thomaston Center School",
    "nces": "090450001117",
    "state": "CT",
@@ -4294,7 +4281,7 @@
    "level": "middle"
   },
   {
-   "slug": "thomaston-high-school",
+   "slug": "thomaston-hs",
    "name": "Thomaston High School",
    "nces": "090450000908",
    "state": "CT",
@@ -4307,7 +4294,7 @@
    "level": "high"
   },
   {
-   "slug": "thompson-brook-school",
+   "slug": "thompson-brook",
    "name": "Thompson Brook School",
    "nces": "090012001367",
    "state": "CT",
@@ -4320,7 +4307,7 @@
    "level": "middle"
   },
   {
-   "slug": "thompson-middle-school-ct",
+   "slug": "thompson-ms-ct",
    "name": "Thompson Middle School",
    "nces": "090453000910",
    "state": "CT",
@@ -4333,7 +4320,7 @@
    "level": "middle"
   },
   {
-   "slug": "three-rivers-middle-college-magnet-school",
+   "slug": "three-rivers-mid-ct",
    "name": "Three Rivers Middle College Magnet School",
    "nces": "090345001617",
    "state": "CT",
@@ -4346,7 +4333,7 @@
    "level": "high"
   },
   {
-   "slug": "timothy-edwards-school",
+   "slug": "timothy-edwards",
    "name": "Timothy Edwards School",
    "nces": "090417000827",
    "state": "CT",
@@ -4359,7 +4346,7 @@
    "level": "middle"
   },
   {
-   "slug": "tolland-high-school",
+   "slug": "tolland-hs",
    "name": "Tolland High School",
    "nces": "090456000914",
    "state": "CT",
@@ -4372,7 +4359,7 @@
    "level": "high"
   },
   {
-   "slug": "tolland-middle-school",
+   "slug": "tolland-ms",
    "name": "Tolland Middle School",
    "nces": "090456000915",
    "state": "CT",
@@ -4385,7 +4372,7 @@
    "level": "middle"
   },
   {
-   "slug": "tomlinson-middle-school-ct",
+   "slug": "tomlinson-ms-ct",
    "name": "Tomlinson Middle School",
    "nces": "090153000271",
    "state": "CT",
@@ -4398,7 +4385,7 @@
    "level": "middle"
   },
   {
-   "slug": "torrington-high-school",
+   "slug": "torrington-hs-ct",
    "name": "Torrington High School",
    "nces": "090459000924",
    "state": "CT",
@@ -4411,7 +4398,7 @@
    "level": "high"
   },
   {
-   "slug": "torrington-middle-school-ct",
+   "slug": "torrington-ms-ct",
    "name": "Torrington Middle School",
    "nces": "090459000925",
    "state": "CT",
@@ -4424,7 +4411,7 @@
    "level": "middle"
   },
   {
-   "slug": "tourtellotte-memorial-high-school",
+   "slug": "tourtellotte-mem-hs",
    "name": "Tourtellotte Memorial High School",
    "nces": "090453000911",
    "state": "CT",
@@ -4437,7 +4424,7 @@
    "level": "high"
   },
   {
-   "slug": "trumbull-high-school",
+   "slug": "trumbull-hs",
    "name": "Trumbull High School",
    "nces": "090462000937",
    "state": "CT",
@@ -4450,7 +4437,7 @@
    "level": "high"
   },
   {
-   "slug": "turn-of-river-school",
+   "slug": "turn-river",
    "name": "Turn of River School",
    "nces": "090432000870",
    "state": "CT",
@@ -4463,7 +4450,7 @@
    "level": "middle"
   },
   {
-   "slug": "tyrrell-middle-school",
+   "slug": "tyrrell-ms",
    "name": "Tyrrell Middle School",
    "nces": "090528001102",
    "state": "CT",
@@ -4476,7 +4463,7 @@
    "level": "middle"
   },
   {
-   "slug": "university-high-school-of-science-and-engineering",
+   "slug": "university-high-ct",
    "name": "University High School of Science and Engineering",
    "nces": "090192001381",
    "state": "CT",
@@ -4489,7 +4476,7 @@
    "level": "high"
   },
   {
-   "slug": "valley-regional-high-school",
+   "slug": "valley-reg-hs",
    "name": "Valley Regional High School",
    "nces": "090363000768",
    "state": "CT",
@@ -4502,7 +4489,7 @@
    "level": "high"
   },
   {
-   "slug": "vernon-center-middle-school",
+   "slug": "vernon-center-ms",
    "name": "Vernon Center Middle School",
    "nces": "090468000947",
    "state": "CT",
@@ -4515,7 +4502,7 @@
    "level": "middle"
   },
   {
-   "slug": "vinal-technical-high-school",
+   "slug": "vinal-tech-hs",
    "name": "Vinal Technical High School",
    "nces": "090000201150",
    "state": "CT",
@@ -4528,7 +4515,7 @@
    "level": "high"
   },
   {
-   "slug": "w-f-kaynor-technical-high-school",
+   "slug": "w-kaynor-tech-hs",
    "name": "W. F. Kaynor Technical High School",
    "nces": "090000201151",
    "state": "CT",
@@ -4541,163 +4528,7 @@
    "level": "high"
   },
   {
-   "slug": "walter-c-polson-middle-school",
-   "name": "Walter C. Polson Middle School",
-   "nces": "090228001480",
-   "state": "CT",
-   "city": "Madison",
-   "district": "Madison School District",
-   "leaid": "0902280",
-   "zip": "06443",
-   "phone": "(203)245-6480",
-   "enrollment": 541,
-   "level": "middle"
-  },
-  {
-   "slug": "warren-harding-high-school",
-   "name": "Warren Harding High School",
-   "nces": "090045000067",
-   "state": "CT",
-   "city": "Bridgeport",
-   "district": "Bridgeport School District",
-   "leaid": "0900450",
-   "zip": "06610",
-   "phone": "(203)275-2751",
-   "enrollment": 1324,
-   "level": "high"
-  },
-  {
-   "slug": "washington-middle-school-ct",
-   "name": "Washington Middle School",
-   "nces": "090240001194",
-   "state": "CT",
-   "city": "Meriden",
-   "district": "Meriden School District",
-   "leaid": "0902400",
-   "zip": "06450",
-   "phone": "(203)235-6606",
-   "enrollment": 536,
-   "level": "middle"
-  },
-  {
-   "slug": "waterbury-arts-magnet-school",
-   "name": "Waterbury Arts Magnet School",
-   "nces": "090483001396",
-   "state": "CT",
-   "city": "Waterbury",
-   "district": "Waterbury School District",
-   "leaid": "0904830",
-   "zip": "06706",
-   "phone": "(203)573-6300",
-   "enrollment": 820,
-   "level": "high"
-  },
-  {
-   "slug": "waterbury-career-academy",
-   "name": "Waterbury Career Academy",
-   "nces": "090483001638",
-   "state": "CT",
-   "city": "Waterbury",
-   "district": "Waterbury School District",
-   "leaid": "0904830",
-   "zip": "06704",
-   "phone": "(203)574-8000",
-   "enrollment": 709,
-   "level": "high"
-  },
-  {
-   "slug": "waterford-high-school",
-   "name": "Waterford High School",
-   "nces": "090486001001",
-   "state": "CT",
-   "city": "Waterford",
-   "district": "Waterford School District",
-   "leaid": "0904860",
-   "zip": "06385",
-   "phone": "(860)437-6956",
-   "enrollment": 713,
-   "level": "high"
-  },
-  {
-   "slug": "watertown-high-school",
-   "name": "Watertown High School",
-   "nces": "090489001008",
-   "state": "CT",
-   "city": "Watertown",
-   "district": "Watertown School District",
-   "leaid": "0904890",
-   "zip": "06795",
-   "phone": "(860)945-4810",
-   "enrollment": 693,
-   "level": "high"
-  },
-  {
-   "slug": "weaver-high-school",
-   "name": "Weaver High School",
-   "nces": "090192001939",
-   "state": "CT",
-   "city": "Hartford",
-   "district": "Hartford School District",
-   "leaid": "0901920",
-   "zip": "06112",
-   "phone": "(860)695-1640",
-   "enrollment": 721,
-   "level": "high"
-  },
-  {
-   "slug": "west-haven-high-school",
-   "name": "West Haven High School",
-   "nces": "090495001041",
-   "state": "CT",
-   "city": "West Haven",
-   "district": "West Haven School District",
-   "leaid": "0904950",
-   "zip": "06516",
-   "phone": "(203)937-4360",
-   "enrollment": 1813,
-   "level": "high"
-  },
-  {
-   "slug": "west-rocks-middle-school",
-   "name": "West Rocks Middle School",
-   "nces": "090309000661",
-   "state": "CT",
-   "city": "Norwalk",
-   "district": "Norwalk School District",
-   "leaid": "0903090",
-   "zip": "06851",
-   "phone": "(203)899-2970",
-   "enrollment": 657,
-   "level": "middle"
-  },
-  {
-   "slug": "west-shore-middle-school",
-   "name": "West Shore Middle School",
-   "nces": "090252000474",
-   "state": "CT",
-   "city": "Milford",
-   "district": "Milford School District",
-   "leaid": "0902520",
-   "zip": "06460",
-   "phone": "(203)783-3553",
-   "enrollment": 394,
-   "level": "middle"
-  },
-  {
-   "slug": "west-side-middle-school-ct",
-   "name": "West Side Middle School",
-   "nces": "090483000991",
-   "state": "CT",
-   "city": "Waterbury",
-   "district": "Waterbury School District",
-   "leaid": "0904830",
-   "zip": "06708",
-   "phone": "(203)574-8120",
-   "enrollment": 848,
-   "level": "middle"
-  },
-  {
-   "slug": "west-woods-upper-elementary-school",
+   "slug": "w-woods-upper-es",
    "name": "West Woods Upper Elementary School",
    "nces": "090156001368",
    "state": "CT",
@@ -4710,7 +4541,163 @@
    "level": "middle"
   },
   {
-   "slug": "westbrook-high-school-ct",
+   "slug": "walter-polson-ms",
+   "name": "Walter C. Polson Middle School",
+   "nces": "090228001480",
+   "state": "CT",
+   "city": "Madison",
+   "district": "Madison School District",
+   "leaid": "0902280",
+   "zip": "06443",
+   "phone": "(203)245-6480",
+   "enrollment": 541,
+   "level": "middle"
+  },
+  {
+   "slug": "warren-harding-h-ct",
+   "name": "Warren Harding High School",
+   "nces": "090045000067",
+   "state": "CT",
+   "city": "Bridgeport",
+   "district": "Bridgeport School District",
+   "leaid": "0900450",
+   "zip": "06610",
+   "phone": "(203)275-2751",
+   "enrollment": 1324,
+   "level": "high"
+  },
+  {
+   "slug": "washington-ms-ct",
+   "name": "Washington Middle School",
+   "nces": "090240001194",
+   "state": "CT",
+   "city": "Meriden",
+   "district": "Meriden School District",
+   "leaid": "0902400",
+   "zip": "06450",
+   "phone": "(203)235-6606",
+   "enrollment": 536,
+   "level": "middle"
+  },
+  {
+   "slug": "waterbury-arts-m-ct",
+   "name": "Waterbury Arts Magnet School",
+   "nces": "090483001396",
+   "state": "CT",
+   "city": "Waterbury",
+   "district": "Waterbury School District",
+   "leaid": "0904830",
+   "zip": "06706",
+   "phone": "(203)573-6300",
+   "enrollment": 820,
+   "level": "high"
+  },
+  {
+   "slug": "waterbury-career-ct",
+   "name": "Waterbury Career Academy",
+   "nces": "090483001638",
+   "state": "CT",
+   "city": "Waterbury",
+   "district": "Waterbury School District",
+   "leaid": "0904830",
+   "zip": "06704",
+   "phone": "(203)574-8000",
+   "enrollment": 709,
+   "level": "high"
+  },
+  {
+   "slug": "waterford-hs-ct",
+   "name": "Waterford High School",
+   "nces": "090486001001",
+   "state": "CT",
+   "city": "Waterford",
+   "district": "Waterford School District",
+   "leaid": "0904860",
+   "zip": "06385",
+   "phone": "(860)437-6956",
+   "enrollment": 713,
+   "level": "high"
+  },
+  {
+   "slug": "watertown-hs-ct",
+   "name": "Watertown High School",
+   "nces": "090489001008",
+   "state": "CT",
+   "city": "Watertown",
+   "district": "Watertown School District",
+   "leaid": "0904890",
+   "zip": "06795",
+   "phone": "(860)945-4810",
+   "enrollment": 693,
+   "level": "high"
+  },
+  {
+   "slug": "weaver-hs-ct",
+   "name": "Weaver High School",
+   "nces": "090192001939",
+   "state": "CT",
+   "city": "Hartford",
+   "district": "Hartford School District",
+   "leaid": "0901920",
+   "zip": "06112",
+   "phone": "(860)695-1640",
+   "enrollment": 721,
+   "level": "high"
+  },
+  {
+   "slug": "west-haven-hs",
+   "name": "West Haven High School",
+   "nces": "090495001041",
+   "state": "CT",
+   "city": "West Haven",
+   "district": "West Haven School District",
+   "leaid": "0904950",
+   "zip": "06516",
+   "phone": "(203)937-4360",
+   "enrollment": 1813,
+   "level": "high"
+  },
+  {
+   "slug": "west-rocks-ms",
+   "name": "West Rocks Middle School",
+   "nces": "090309000661",
+   "state": "CT",
+   "city": "Norwalk",
+   "district": "Norwalk School District",
+   "leaid": "0903090",
+   "zip": "06851",
+   "phone": "(203)899-2970",
+   "enrollment": 657,
+   "level": "middle"
+  },
+  {
+   "slug": "west-shore-ms",
+   "name": "West Shore Middle School",
+   "nces": "090252000474",
+   "state": "CT",
+   "city": "Milford",
+   "district": "Milford School District",
+   "leaid": "0902520",
+   "zip": "06460",
+   "phone": "(203)783-3553",
+   "enrollment": 394,
+   "level": "middle"
+  },
+  {
+   "slug": "west-side-ms-ct",
+   "name": "West Side Middle School",
+   "nces": "090483000991",
+   "state": "CT",
+   "city": "Waterbury",
+   "district": "Waterbury School District",
+   "leaid": "0904830",
+   "zip": "06708",
+   "phone": "(203)574-8120",
+   "enrollment": 848,
+   "level": "middle"
+  },
+  {
+   "slug": "westbrook-hs-ct",
    "name": "Westbrook High School",
    "nces": "090498001044",
    "state": "CT",
@@ -4723,7 +4710,7 @@
    "level": "high"
   },
   {
-   "slug": "westbrook-middle-school-ct",
+   "slug": "westbrook-ms-ct",
    "name": "Westbrook Middle School",
    "nces": "090498001043",
    "state": "CT",
@@ -4736,7 +4723,7 @@
    "level": "middle"
   },
   {
-   "slug": "western-middle-school-ct",
+   "slug": "western-ms-ct",
    "name": "Western Middle School",
    "nces": "090171000309",
    "state": "CT",
@@ -4749,7 +4736,7 @@
    "level": "middle"
   },
   {
-   "slug": "westhill-high-school",
+   "slug": "westhill-hs-ct",
    "name": "Westhill High School",
    "nces": "090432000871",
    "state": "CT",
@@ -4762,7 +4749,7 @@
    "level": "high"
   },
   {
-   "slug": "weston-high-school",
+   "slug": "weston-hs-ct",
    "name": "Weston High School",
    "nces": "090501001046",
    "state": "CT",
@@ -4775,7 +4762,7 @@
    "level": "high"
   },
   {
-   "slug": "weston-middle-school-ct",
+   "slug": "weston-ms-ct",
    "name": "Weston Middle School",
    "nces": "090501001047",
    "state": "CT",
@@ -4788,7 +4775,7 @@
    "level": "middle"
   },
   {
-   "slug": "westside-middle-school-academy",
+   "slug": "westside-middle-ct",
    "name": "Westside Middle School Academy",
    "nces": "090102001691",
    "state": "CT",
@@ -4801,7 +4788,7 @@
    "level": "middle"
   },
   {
-   "slug": "wethersfield-high-school",
+   "slug": "wethersfield-hs",
    "name": "Wethersfield High School",
    "nces": "090507001068",
    "state": "CT",
@@ -4814,7 +4801,7 @@
    "level": "high"
   },
   {
-   "slug": "wheeler-high-school-ct",
+   "slug": "wheeler-hs-ct",
    "name": "Wheeler High School",
    "nces": "090306000635",
    "state": "CT",
@@ -4827,7 +4814,7 @@
    "level": "high"
   },
   {
-   "slug": "whisconier-middle-school",
+   "slug": "whisconier-ms",
    "name": "Whisconier Middle School",
    "nces": "090054000112",
    "state": "CT",
@@ -4840,7 +4827,7 @@
    "level": "middle"
   },
   {
-   "slug": "whiting-forensic-hospital",
+   "slug": "whiting-forensic-ct",
    "name": "Whiting Forensic Hospital",
    "nces": "090002701922",
    "state": "CT",
@@ -4853,7 +4840,7 @@
    "level": "high"
   },
   {
-   "slug": "wilbur-cross-high-school",
+   "slug": "wilbur-cross-hs",
    "name": "Wilbur Cross High School",
    "nces": "090279000585",
    "state": "CT",
@@ -4866,7 +4853,7 @@
    "level": "high"
   },
   {
-   "slug": "wilby-high-school",
+   "slug": "wilby-hs",
    "name": "Wilby High School",
    "nces": "090483000992",
    "state": "CT",
@@ -4879,7 +4866,7 @@
    "level": "high"
   },
   {
-   "slug": "william-j-johnston-middle-school",
+   "slug": "william-johnston-ms",
    "name": "William J. Johnston Middle School",
    "nces": "090084000136",
    "state": "CT",
@@ -4892,7 +4879,7 @@
    "level": "middle"
   },
   {
-   "slug": "wilton-high-school",
+   "slug": "wilton-hs-ct",
    "name": "Wilton High School",
    "nces": "090513001076",
    "state": "CT",
@@ -4905,7 +4892,7 @@
    "level": "high"
   },
   {
-   "slug": "windham-high-school-ct",
+   "slug": "windham-hs-ct",
    "name": "Windham High School",
    "nces": "090519001086",
    "state": "CT",
@@ -4918,7 +4905,7 @@
    "level": "high"
   },
   {
-   "slug": "windham-middle-school-ct",
+   "slug": "windham-ms-ct",
    "name": "Windham Middle School",
    "nces": "090519001081",
    "state": "CT",
@@ -4931,7 +4918,7 @@
    "level": "middle"
   },
   {
-   "slug": "windham-technical-high-school",
+   "slug": "windham-tech-hs",
    "name": "Windham Technical High School",
    "nces": "090000201152",
    "state": "CT",
@@ -4944,7 +4931,7 @@
    "level": "high"
   },
   {
-   "slug": "windsor-high-school",
+   "slug": "windsor-hs-ct",
    "name": "Windsor High School",
    "nces": "090522001096",
    "state": "CT",
@@ -4957,7 +4944,7 @@
    "level": "high"
   },
   {
-   "slug": "windsor-locks-high-school",
+   "slug": "windsor-locks-hs",
    "name": "Windsor Locks High School",
    "nces": "090525001100",
    "state": "CT",
@@ -4970,7 +4957,7 @@
    "level": "high"
   },
   {
-   "slug": "windsor-locks-middle-school",
+   "slug": "windsor-locks-ms",
    "name": "Windsor Locks Middle School",
    "nces": "090525001101",
    "state": "CT",
@@ -4983,7 +4970,7 @@
    "level": "middle"
   },
   {
-   "slug": "wolcott-high-school",
+   "slug": "wolcott-hs",
    "name": "Wolcott High School",
    "nces": "090528001107",
    "state": "CT",
@@ -4996,7 +4983,7 @@
    "level": "high"
   },
   {
-   "slug": "woodbury-middle-school-ct",
+   "slug": "woodbury-ms-ct",
    "name": "Woodbury Middle School",
    "nces": "090353600746",
    "state": "CT",
@@ -5009,7 +4996,7 @@
    "level": "middle"
   },
   {
-   "slug": "woodland-regional-high-school",
+   "slug": "woodland-reg-hs",
    "name": "Woodland Regional High School",
    "nces": "090353801356",
    "state": "CT",
@@ -5022,7 +5009,20 @@
    "level": "high"
   },
   {
-   "slug": "woodstock-middle-school-ct",
+   "slug": "woodstock-acad",
+   "name": "The Woodstock Academy",
+   "nces": "090537311223",
+   "state": "CT",
+   "city": "Woodstock",
+   "district": "The Woodstock Academy District",
+   "leaid": "0905373",
+   "zip": "06281",
+   "phone": "(860)928-6575",
+   "enrollment": 1011,
+   "level": "high"
+  },
+  {
+   "slug": "woodstock-ms-ct",
    "name": "Woodstock Middle School",
    "nces": "090537000573",
    "state": "CT",

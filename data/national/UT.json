@@ -4,7 +4,7 @@
  "count": 346,
  "schools": [
   {
-   "slug": "academy-for-math-engineering-and-science",
+   "slug": "acad-math-eng-sci",
    "name": "Academy for Math Engineering & Science",
    "nces": "490001700904",
    "state": "UT",
@@ -17,7 +17,7 @@
    "level": "high"
   },
   {
-   "slug": "albert-r-lyman-middle",
+   "slug": "albert-lyman-ms",
    "name": "Albert R. Lyman Middle",
    "nces": "490090000526",
    "state": "UT",
@@ -69,7 +69,7 @@
    "level": "high"
   },
   {
-   "slug": "american-academy-of-innovation",
+   "slug": "american-acad-in-ut",
    "name": "American Academy of Innovation",
    "nces": "490018601483",
    "state": "UT",
@@ -82,7 +82,7 @@
    "level": "high"
   },
   {
-   "slug": "american-fork-high",
+   "slug": "american-fork-hs",
    "name": "American Fork High",
    "nces": "490003000002",
    "state": "UT",
@@ -95,7 +95,7 @@
    "level": "high"
   },
   {
-   "slug": "american-fork-jr-high",
+   "slug": "american-fork-jr-hs",
    "name": "American Fork Jr High",
    "nces": "490003000003",
    "state": "UT",
@@ -108,7 +108,7 @@
    "level": "middle"
   },
   {
-   "slug": "american-preparatory-academy-draper-3",
+   "slug": "american-prep-ac-ut",
    "name": "American Preparatory Academy - Draper #3",
    "nces": "490000501471",
    "state": "UT",
@@ -121,7 +121,7 @@
    "level": "high"
   },
   {
-   "slug": "arizona-state-university-prep-digital-powered-by-juab",
+   "slug": "arizona-state-un-ut",
    "name": "Arizona State University Prep Digital Powered by Juab",
    "nces": "490045001625",
    "state": "UT",
@@ -134,7 +134,7 @@
    "level": "high"
   },
   {
-   "slug": "ashley-valley-educ-ctr",
+   "slug": "ashley-valley-ed-ut",
    "name": "Ashley Valley Educ. Ctr.",
    "nces": "490108001302",
    "state": "UT",
@@ -173,7 +173,7 @@
    "level": "high"
   },
   {
-   "slug": "beehive-science-and-technology-academy",
+   "slug": "beehive-sci-tech-ut",
    "name": "Beehive Science & Technology Academy",
    "nces": "490002301060",
    "state": "UT",
@@ -251,7 +251,7 @@
    "level": "high"
   },
   {
-   "slug": "bonneville-jr-high",
+   "slug": "bonneville-jr-hs",
    "name": "Bonneville Jr High",
    "nces": "490036000200",
    "state": "UT",
@@ -277,7 +277,7 @@
    "level": "high"
   },
   {
-   "slug": "bountiful-jr-high",
+   "slug": "bountiful-jr-hs",
    "name": "Bountiful Jr High",
    "nces": "490021000106",
    "state": "UT",
@@ -316,7 +316,7 @@
    "level": "high"
   },
   {
-   "slug": "bryce-valley-high",
+   "slug": "bryce-valley-hs",
    "name": "Bryce Valley High",
    "nces": "490030000184",
    "state": "UT",
@@ -355,6 +355,32 @@
    "level": "high"
   },
   {
+   "slug": "canyon-vi-huntin-ut",
+   "name": "Canyon View Middle School",
+   "nces": "490027000174",
+   "state": "UT",
+   "city": "Huntington",
+   "district": "Emery District",
+   "leaid": "4900270",
+   "zip": "84528",
+   "phone": "(435)687-2265",
+   "enrollment": 215,
+   "level": "middle"
+  },
+  {
+   "slug": "canyon-vie-cedar-ut",
+   "name": "Canyon View Middle",
+   "nces": "490039001122",
+   "state": "UT",
+   "city": "Cedar City",
+   "district": "Iron District",
+   "leaid": "4900390",
+   "zip": "84721",
+   "phone": "(435)586-2830",
+   "enrollment": 948,
+   "level": "middle"
+  },
+  {
    "slug": "canyon-view-high",
    "name": "Canyon View High",
    "nces": "490039000473",
@@ -368,7 +394,7 @@
    "level": "high"
   },
   {
-   "slug": "canyon-view-jr-high",
+   "slug": "canyon-view-jr-hs",
    "name": "Canyon View Jr High",
    "nces": "490003000819",
    "state": "UT",
@@ -381,33 +407,7 @@
    "level": "middle"
   },
   {
-   "slug": "canyon-view-middle",
-   "name": "Canyon View Middle",
-   "nces": "490039001122",
-   "state": "UT",
-   "city": "Cedar City",
-   "district": "Iron District",
-   "leaid": "4900390",
-   "zip": "84721",
-   "phone": "(435)586-2830",
-   "enrollment": 948,
-   "level": "middle"
-  },
-  {
-   "slug": "canyon-view-middle-school",
-   "name": "Canyon View Middle School",
-   "nces": "490027000174",
-   "state": "UT",
-   "city": "Huntington",
-   "district": "Emery District",
-   "leaid": "4900270",
-   "zip": "84528",
-   "phone": "(435)687-2265",
-   "enrollment": 215,
-   "level": "middle"
-  },
-  {
-   "slug": "canyons-technical-education-center",
+   "slug": "canyons-tech-edu-ut",
    "name": "Canyons Technical Education Center",
    "nces": "490014201189",
    "state": "UT",
@@ -420,7 +420,7 @@
    "level": "high"
   },
   {
-   "slug": "canyons-virtual-academy",
+   "slug": "canyons-virtual-ut",
    "name": "Canyons Virtual Academy",
    "nces": "490014201529",
    "state": "UT",
@@ -498,7 +498,7 @@
    "level": "high"
   },
   {
-   "slug": "cedar-valley-high",
+   "slug": "cedar-valley-hs",
    "name": "Cedar Valley High",
    "nces": "490003001538",
    "state": "UT",
@@ -511,7 +511,7 @@
    "level": "high"
   },
   {
-   "slug": "centennial-jr-high",
+   "slug": "centennial-jr-hs",
    "name": "Centennial Jr High",
    "nces": "490021001403",
    "state": "UT",
@@ -524,7 +524,7 @@
    "level": "middle"
   },
   {
-   "slug": "centennial-middle-ut",
+   "slug": "centennial-ms-ut",
    "name": "Centennial Middle",
    "nces": "490081000438",
    "state": "UT",
@@ -537,7 +537,7 @@
    "level": "middle"
   },
   {
-   "slug": "centerville-jr-high",
+   "slug": "centerville-jr-hs",
    "name": "Centerville Jr High",
    "nces": "490021000109",
    "state": "UT",
@@ -550,7 +550,7 @@
    "level": "middle"
   },
   {
-   "slug": "central-davis-jr-high",
+   "slug": "central-davis-jr-hs",
    "name": "Central Davis Jr High",
    "nces": "490021000111",
    "state": "UT",
@@ -563,7 +563,7 @@
    "level": "middle"
   },
   {
-   "slug": "churchill-jr-high",
+   "slug": "churchill-jr-hs",
    "name": "Churchill Jr High",
    "nces": "490036000205",
    "state": "UT",
@@ -589,7 +589,7 @@
    "level": "high"
   },
   {
-   "slug": "clarke-n-johnsen-jr-high",
+   "slug": "clarke-johnsen-j-ut",
    "name": "Clarke N. Johnsen Jr High",
    "nces": "490105001263",
    "state": "UT",
@@ -628,7 +628,7 @@
    "level": "high"
   },
   {
-   "slug": "copper-hills-high",
+   "slug": "copper-hills-hs",
    "name": "Copper Hills High",
    "nces": "490042000346",
    "state": "UT",
@@ -641,7 +641,7 @@
    "level": "high"
   },
   {
-   "slug": "copper-mountain-middle",
+   "slug": "copper-mountain-ms",
    "name": "Copper Mountain Middle",
    "nces": "490042001459",
    "state": "UT",
@@ -654,7 +654,7 @@
    "level": "middle"
   },
   {
-   "slug": "corner-canyon-high",
+   "slug": "corner-canyon-hs",
    "name": "Corner Canyon High",
    "nces": "490014201428",
    "state": "UT",
@@ -680,7 +680,7 @@
    "level": "high"
   },
   {
-   "slug": "crimson-cliffs-high",
+   "slug": "crimson-cliffs-hs",
    "name": "Crimson Cliffs High",
    "nces": "490114001559",
    "state": "UT",
@@ -758,7 +758,7 @@
    "level": "middle"
   },
   {
-   "slug": "desert-hills-high",
+   "slug": "desert-hills-hs-ut",
    "name": "Desert Hills High",
    "nces": "490114001290",
    "state": "UT",
@@ -771,7 +771,7 @@
    "level": "high"
   },
   {
-   "slug": "diamond-fork-middle",
+   "slug": "diamond-fork-ms",
    "name": "Diamond Fork Middle",
    "nces": "490063001564",
    "state": "UT",
@@ -784,7 +784,7 @@
    "level": "middle"
   },
   {
-   "slug": "diamond-ridge-high-school",
+   "slug": "diamond-ridge-hs",
    "name": "Diamond Ridge High School",
    "nces": "490014201504",
    "state": "UT",
@@ -810,7 +810,7 @@
    "level": "high"
   },
   {
-   "slug": "draper-park-middle",
+   "slug": "draper-park-ms",
    "name": "Draper Park Middle",
    "nces": "490014200875",
    "state": "UT",
@@ -836,20 +836,7 @@
    "level": "high"
   },
   {
-   "slug": "east-high-ut",
-   "name": "East High",
-   "nces": "490087000486",
-   "state": "UT",
-   "city": "Salt Lake City",
-   "district": "Salt Lake District",
-   "leaid": "4900870",
-   "zip": "84102",
-   "phone": "(801)583-1661",
-   "enrollment": 1764,
-   "level": "high"
-  },
-  {
-   "slug": "east-hollywood-high",
+   "slug": "e-hollywood-hs",
    "name": "East Hollywood High",
    "nces": "490003601072",
    "state": "UT",
@@ -862,7 +849,7 @@
    "level": "high"
   },
   {
-   "slug": "east-shore-online",
+   "slug": "e-shore-online",
    "name": "East Shore Online",
    "nces": "490003001436",
    "state": "UT",
@@ -872,6 +859,19 @@
    "zip": "84058",
    "phone": "(801)227-2440",
    "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "east-high-ut",
+   "name": "East High",
+   "nces": "490087000486",
+   "state": "UT",
+   "city": "Salt Lake City",
+   "district": "Salt Lake District",
+   "leaid": "4900870",
+   "zip": "84102",
+   "phone": "(801)583-1661",
+   "enrollment": 1764,
    "level": "high"
   },
   {
@@ -888,7 +888,7 @@
    "level": "middle"
   },
   {
-   "slug": "ecker-hill-middle",
+   "slug": "ecker-hill-ms",
    "name": "Ecker Hill Middle",
    "nces": "490075000485",
    "state": "UT",
@@ -901,7 +901,7 @@
    "level": "middle"
   },
   {
-   "slug": "eisenhower-jr-high",
+   "slug": "eisenhower-jr-hs-ut",
    "name": "Eisenhower Jr High",
    "nces": "490036000215",
    "state": "UT",
@@ -992,7 +992,7 @@
    "level": "high"
   },
   {
-   "slug": "evergreen-jr-high",
+   "slug": "evergreen-jr-hs-ut",
    "name": "Evergreen Jr High",
    "nces": "490036000216",
    "state": "UT",
@@ -1005,7 +1005,7 @@
    "level": "middle"
   },
   {
-   "slug": "fairfield-jr-high",
+   "slug": "fairfield-jr-hs",
    "name": "Fairfield Jr High",
    "nces": "490021000169",
    "state": "UT",
@@ -1031,7 +1031,7 @@
    "level": "high"
   },
   {
-   "slug": "farmington-jr-high",
+   "slug": "farmington-jr-hs",
    "name": "Farmington Jr High",
    "nces": "490021000749",
    "state": "UT",
@@ -1044,7 +1044,7 @@
    "level": "middle"
   },
   {
-   "slug": "fast-forward-high",
+   "slug": "fast-forward-hs",
    "name": "Fast Forward High",
    "nces": "490001900906",
    "state": "UT",
@@ -1070,7 +1070,7 @@
    "level": "middle"
   },
   {
-   "slug": "fort-herriman-middle",
+   "slug": "fort-herriman-ms",
    "name": "Fort Herriman Middle",
    "nces": "490042001075",
    "state": "UT",
@@ -1083,7 +1083,7 @@
    "level": "middle"
   },
   {
-   "slug": "fossil-ridge-intermediate",
+   "slug": "fossil-ridge-int-ut",
    "name": "Fossil Ridge Intermediate",
    "nces": "490114001076",
    "state": "UT",
@@ -1109,7 +1109,7 @@
    "level": "high"
   },
   {
-   "slug": "frontier-middle-school-ut",
+   "slug": "frontier-ms-ut",
    "name": "Frontier Middle School",
    "nces": "490003001454",
    "state": "UT",
@@ -1122,7 +1122,7 @@
    "level": "middle"
   },
   {
-   "slug": "george-washington-high-ut",
+   "slug": "george-washingto-ut",
    "name": "George Washington High",
    "nces": "490072001265",
    "state": "UT",
@@ -1148,7 +1148,7 @@
    "level": "middle"
   },
   {
-   "slug": "grand-county-high",
+   "slug": "grand-county-hs",
    "name": "Grand County High",
    "nces": "490033000191",
    "state": "UT",
@@ -1161,7 +1161,7 @@
    "level": "high"
   },
   {
-   "slug": "grand-county-middle",
+   "slug": "grand-county-ms",
    "name": "Grand County Middle",
    "nces": "490033000192",
    "state": "UT",
@@ -1187,7 +1187,7 @@
    "level": "high"
   },
   {
-   "slug": "granite-park-jr-high",
+   "slug": "granite-park-jr-hs",
    "name": "Granite Park Jr High",
    "nces": "490036000223",
    "state": "UT",
@@ -1200,7 +1200,7 @@
    "level": "middle"
   },
   {
-   "slug": "granite-technical-institute",
+   "slug": "granite-tech-ins-ut",
    "name": "Granite Technical Institute",
    "nces": "490036001119",
    "state": "UT",
@@ -1226,7 +1226,7 @@
    "level": "high"
   },
   {
-   "slug": "grantsville-jr-high",
+   "slug": "grantsville-jr-hs",
    "name": "Grantsville Jr High",
    "nces": "490105000784",
    "state": "UT",
@@ -1239,7 +1239,7 @@
    "level": "middle"
   },
   {
-   "slug": "green-canyon-high-school",
+   "slug": "green-canyon-hs",
    "name": "Green Canyon High School",
    "nces": "490012001512",
    "state": "UT",
@@ -1265,7 +1265,7 @@
    "level": "high"
   },
   {
-   "slug": "gunnison-valley-high",
+   "slug": "gunnison-valley-hs",
    "name": "Gunnison Valley High",
    "nces": "490096000550",
    "state": "UT",
@@ -1278,7 +1278,7 @@
    "level": "high"
   },
   {
-   "slug": "gunnison-valley-middle",
+   "slug": "gunnison-valley-ms",
    "name": "Gunnison Valley Middle",
    "nces": "490096000668",
    "state": "UT",
@@ -1330,7 +1330,7 @@
    "level": "high"
   },
   {
-   "slug": "hidden-valley-middle-ut",
+   "slug": "hidden-valley-ms-ut",
    "name": "Hidden Valley Middle",
    "nces": "490042001541",
    "state": "UT",
@@ -1356,7 +1356,7 @@
    "level": "high"
   },
   {
-   "slug": "highland-junior-high",
+   "slug": "highland-jhs",
    "name": "Highland Junior High",
    "nces": "490072001294",
    "state": "UT",
@@ -1382,7 +1382,7 @@
    "level": "high"
   },
   {
-   "slug": "hillcrest-jr-high",
+   "slug": "hillcrest-jr-hs",
    "name": "Hillcrest Jr High",
    "nces": "490060000369",
    "state": "UT",
@@ -1408,7 +1408,7 @@
    "level": "middle"
   },
   {
-   "slug": "horizon-academy",
+   "slug": "horizon-academy-ut",
    "name": "Horizon Academy",
    "nces": "490120001548",
    "state": "UT",
@@ -1421,7 +1421,7 @@
    "level": "high"
   },
   {
-   "slug": "horizonte-instruction-and-training-center",
+   "slug": "horizonte-instru-ut",
    "name": "Horizonte Instruction & Training Center",
    "nces": "490087000732",
    "state": "UT",
@@ -1460,7 +1460,7 @@
    "level": "middle"
   },
   {
-   "slug": "independence-high-ut",
+   "slug": "independence-hs-ut",
    "name": "Independence High",
    "nces": "490081000836",
    "state": "UT",
@@ -1473,7 +1473,7 @@
    "level": "high"
   },
   {
-   "slug": "indian-hills-middle-ut",
+   "slug": "indian-hills-ms-ut",
    "name": "Indian Hills Middle",
    "nces": "490014200719",
    "state": "UT",
@@ -1486,7 +1486,7 @@
    "level": "middle"
   },
   {
-   "slug": "innovations-early-college-high-school",
+   "slug": "innovations-earl-ut",
    "name": "Innovations Early College High School",
    "nces": "490087001422",
    "state": "UT",
@@ -1499,7 +1499,7 @@
    "level": "high"
   },
   {
-   "slug": "intech-collegiate-academy",
+   "slug": "intech-collegiat-ut",
    "name": "InTech Collegiate Academy",
    "nces": "490003901129",
    "state": "UT",
@@ -1512,7 +1512,7 @@
    "level": "high"
   },
   {
-   "slug": "itineris-early-college-high",
+   "slug": "itineris-early-c-ut",
    "name": "Itineris Early College High",
    "nces": "490006700997",
    "state": "UT",
@@ -1525,7 +1525,7 @@
    "level": "high"
   },
   {
-   "slug": "joel-p-jensen-middle",
+   "slug": "joel-p-jensen-ms",
    "name": "Joel P. Jensen Middle",
    "nces": "490042000816",
    "state": "UT",
@@ -1538,7 +1538,7 @@
    "level": "middle"
   },
   {
-   "slug": "john-f-kennedy-jr-high",
+   "slug": "john-kennedy-jr-hs",
    "name": "John F. Kennedy Jr High",
    "nces": "490036000233",
    "state": "UT",
@@ -1551,20 +1551,7 @@
    "level": "middle"
   },
   {
-   "slug": "jordan-academy-for-technology-and-careers-north",
-   "name": "Jordan Academy for Technology and Careers - North",
-   "nces": "490042001186",
-   "state": "UT",
-   "city": "West Jordan",
-   "district": "Jordan District",
-   "leaid": "4900420",
-   "zip": "84088",
-   "phone": "(801)256-5900",
-   "enrollment": null,
-   "level": "high"
-  },
-  {
-   "slug": "jordan-academy-for-technology-and-careers-south",
+   "slug": "jordan-ac-rivert-ut",
    "name": "Jordan Academy for Technology & Careers South",
    "nces": "490042001495",
    "state": "UT",
@@ -1572,6 +1559,19 @@
    "district": "Jordan District",
    "leaid": "4900420",
    "zip": "84065",
+   "phone": "(801)256-5900",
+   "enrollment": null,
+   "level": "high"
+  },
+  {
+   "slug": "jordan-acad-tech-ut",
+   "name": "Jordan Academy for Technology and Careers - North",
+   "nces": "490042001186",
+   "state": "UT",
+   "city": "West Jordan",
+   "district": "Jordan District",
+   "leaid": "4900420",
+   "zip": "84088",
    "phone": "(801)256-5900",
    "enrollment": null,
    "level": "high"
@@ -1668,7 +1668,7 @@
    "level": "middle"
   },
   {
-   "slug": "karl-g-maeser-preparatory-academy",
+   "slug": "karl-maeser-prep-ut",
    "name": "Karl G. Maeser Preparatory Academy",
    "nces": "490005601175",
    "state": "UT",
@@ -1681,7 +1681,7 @@
    "level": "high"
   },
   {
-   "slug": "kaysville-jr-high",
+   "slug": "kaysville-jr-hs",
    "name": "Kaysville Jr High",
    "nces": "490021000126",
    "state": "UT",
@@ -1720,7 +1720,7 @@
    "level": "middle"
   },
   {
-   "slug": "kelsey-peak-virtual-middle",
+   "slug": "kelsey-peak-virt-ut",
    "name": "Kelsey Peak Virtual Middle",
    "nces": "490042001612",
    "state": "UT",
@@ -1746,7 +1746,7 @@
    "level": "high"
   },
   {
-   "slug": "lake-mountain-middle",
+   "slug": "lake-mountain-ms",
    "name": "Lake Mountain Middle",
    "nces": "490003001575",
    "state": "UT",
@@ -1759,7 +1759,7 @@
    "level": "middle"
   },
   {
-   "slug": "lake-powell-high-school",
+   "slug": "lake-powell-hs",
    "name": "Lake Powell High School",
    "nces": "490048000954",
    "state": "UT",
@@ -1772,7 +1772,7 @@
    "level": "high"
   },
   {
-   "slug": "lakeridge-jr-high",
+   "slug": "lakeridge-jr-hs",
    "name": "Lakeridge Jr High",
    "nces": "490003000016",
    "state": "UT",
@@ -1798,7 +1798,7 @@
    "level": "high"
   },
   {
-   "slug": "lava-ridge-intermediate",
+   "slug": "lava-ridge-inter-ut",
    "name": "Lava Ridge Intermediate",
    "nces": "490114000779",
    "state": "UT",
@@ -1824,7 +1824,7 @@
    "level": "high"
   },
   {
-   "slug": "leadership-academy-of-utah",
+   "slug": "leadership-acad-ut",
    "name": "Leadership Academy of Utah",
    "nces": "490019601516",
    "state": "UT",
@@ -1876,7 +1876,7 @@
    "level": "middle"
   },
   {
-   "slug": "life-skills-academy",
+   "slug": "life-skills-acad",
    "name": "Life Skills Academy",
    "nces": "490014201384",
    "state": "UT",
@@ -1915,7 +1915,7 @@
    "level": "high"
   },
   {
-   "slug": "malan-s-peak-secondary",
+   "slug": "malan-peak-secon-ut",
    "name": "Malan's Peak Secondary",
    "nces": "490072001550",
    "state": "UT",
@@ -1954,7 +1954,7 @@
    "level": "high"
   },
   {
-   "slug": "maple-grove-middle",
+   "slug": "maple-grove-ms-ut",
    "name": "Maple Grove Middle",
    "nces": "490063001560",
    "state": "UT",
@@ -1967,7 +1967,7 @@
    "level": "middle"
   },
   {
-   "slug": "maple-mountain-high",
+   "slug": "maple-mountain-hs",
    "name": "Maple Mountain High",
    "nces": "490063001159",
    "state": "UT",
@@ -1980,7 +1980,7 @@
    "level": "high"
   },
   {
-   "slug": "mapleton-junior-high",
+   "slug": "mapleton-jhs",
    "name": "Mapleton Junior High",
    "nces": "490063001127",
    "state": "UT",
@@ -1993,7 +1993,7 @@
    "level": "middle"
   },
   {
-   "slug": "merit-college-preparatory-academy",
+   "slug": "merit-college-pr-ut",
    "name": "Merit College Preparatory Academy",
    "nces": "490013101220",
    "state": "UT",
@@ -2058,7 +2058,7 @@
    "level": "high"
   },
   {
-   "slug": "millcreek-jr-high",
+   "slug": "millcreek-jr-hs",
    "name": "Millcreek Jr High",
    "nces": "490021000133",
    "state": "UT",
@@ -2071,7 +2071,7 @@
    "level": "middle"
   },
   {
-   "slug": "minersville-school",
+   "slug": "minersville",
    "name": "Minersville School",
    "nces": "490006000912",
    "state": "UT",
@@ -2084,7 +2084,7 @@
    "level": "middle"
   },
   {
-   "slug": "mont-harmon-middle",
+   "slug": "mont-harmon-ms",
    "name": "Mont Harmon Middle",
    "nces": "490015000093",
    "state": "UT",
@@ -2110,7 +2110,7 @@
    "level": "high"
   },
   {
-   "slug": "monument-valley-high",
+   "slug": "monument-valley-ut",
    "name": "Monument Valley High",
    "nces": "490090000802",
    "state": "UT",
@@ -2149,7 +2149,7 @@
    "level": "middle"
   },
   {
-   "slug": "mound-fort-junior-high",
+   "slug": "mound-fort-jhs",
    "name": "Mound Fort Junior High",
    "nces": "490072001295",
    "state": "UT",
@@ -2162,7 +2162,7 @@
    "level": "middle"
   },
   {
-   "slug": "mount-logan-middle",
+   "slug": "mount-logan-ms",
    "name": "Mount Logan Middle",
    "nces": "490051000352",
    "state": "UT",
@@ -2175,7 +2175,7 @@
    "level": "middle"
   },
   {
-   "slug": "mount-ogden-junior-high",
+   "slug": "mount-ogden-jhs",
    "name": "Mount Ogden Junior High",
    "nces": "490072001288",
    "state": "UT",
@@ -2188,7 +2188,7 @@
    "level": "middle"
   },
   {
-   "slug": "mountain-creek-middle-school",
+   "slug": "mountain-creek-m-ut",
    "name": "Mountain Creek Middle School",
    "nces": "490042001540",
    "state": "UT",
@@ -2201,7 +2201,7 @@
    "level": "middle"
   },
   {
-   "slug": "mountain-crest-high",
+   "slug": "mountain-crest-hs",
    "name": "Mountain Crest High",
    "nces": "490012000792",
    "state": "UT",
@@ -2214,7 +2214,7 @@
    "level": "high"
   },
   {
-   "slug": "mountain-green-middle",
+   "slug": "mountain-green-ms",
    "name": "Mountain Green Middle",
    "nces": "490057001554",
    "state": "UT",
@@ -2227,7 +2227,7 @@
    "level": "middle"
   },
   {
-   "slug": "mountain-heights-academy-ut",
+   "slug": "mountain-heights-ut",
    "name": "Mountain Heights Academy",
    "nces": "490013801285",
    "state": "UT",
@@ -2253,7 +2253,7 @@
    "level": "high"
   },
   {
-   "slug": "mountain-ridge-high",
+   "slug": "mountain-ridge-h-ut",
    "name": "Mountain Ridge High",
    "nces": "490042001525",
    "state": "UT",
@@ -2266,7 +2266,7 @@
    "level": "high"
   },
   {
-   "slug": "mountain-ridge-jr-high",
+   "slug": "mountain-ridge-j-ut",
    "name": "Mountain Ridge Jr High",
    "nces": "490003000074",
    "state": "UT",
@@ -2279,7 +2279,7 @@
    "level": "middle"
   },
   {
-   "slug": "mountain-view-high-ut",
+   "slug": "mountain-view-hs-ut",
    "name": "Mountain View High",
    "nces": "490003000706",
    "state": "UT",
@@ -2292,7 +2292,7 @@
    "level": "high"
   },
   {
-   "slug": "mountain-view-jr-high",
+   "slug": "mountain-view-jr-hs",
    "name": "Mountain View Jr High",
    "nces": "490120001629",
    "state": "UT",
@@ -2331,7 +2331,7 @@
    "level": "middle"
   },
   {
-   "slug": "mueller-park-jr-high",
+   "slug": "mueller-park-jr-hs",
    "name": "Mueller Park Jr High",
    "nces": "490021000750",
    "state": "UT",
@@ -2344,7 +2344,7 @@
    "level": "middle"
   },
   {
-   "slug": "murray-adult-transition",
+   "slug": "murray-adult-tra-ut",
    "name": "Murray Adult Transition",
    "nces": "490060000988",
    "state": "UT",
@@ -2370,59 +2370,7 @@
    "level": "high"
   },
   {
-   "slug": "navajo-mountain-high",
-   "name": "Navajo Mountain High",
-   "nces": "490090000491",
-   "state": "UT",
-   "city": "Navajo Mt",
-   "district": "San Juan District",
-   "leaid": "4900900",
-   "zip": "84510",
-   "phone": "(435)678-1287",
-   "enrollment": 24,
-   "level": "high"
-  },
-  {
-   "slug": "no-ut-acad-for-math-engineering-and-science",
-   "name": "No. UT. Acad. for Math Engineering & Science",
-   "nces": "490006300993",
-   "state": "UT",
-   "city": "Layton",
-   "district": "No. UT. Acad. for Math Engineering & Science",
-   "leaid": "4900063",
-   "zip": "84041",
-   "phone": "(801)395-3350",
-   "enrollment": 667,
-   "level": "high"
-  },
-  {
-   "slug": "no-ut-acad-of-math-engineering-and-science-ogden",
-   "name": "No. UT. Acad. of Math Engineering & Science Ogden",
-   "nces": "490006301528",
-   "state": "UT",
-   "city": "Ogden",
-   "district": "No. UT. Acad. for Math Engineering & Science",
-   "leaid": "4900063",
-   "zip": "84408",
-   "phone": "(801)513-4084",
-   "enrollment": 459,
-   "level": "high"
-  },
-  {
-   "slug": "north-cache-middle-school",
-   "name": "North Cache Middle School",
-   "nces": "490012000078",
-   "state": "UT",
-   "city": "Richmond",
-   "district": "Cache District",
-   "leaid": "4900120",
-   "zip": "84333",
-   "phone": "(435)258-2452",
-   "enrollment": 1194,
-   "level": "middle"
-  },
-  {
-   "slug": "north-davis-jr-high",
+   "slug": "n-davis-jr-hs",
    "name": "North Davis Jr High",
    "nces": "490021000135",
    "state": "UT",
@@ -2435,7 +2383,7 @@
    "level": "middle"
   },
   {
-   "slug": "north-layton-jr-high",
+   "slug": "n-layton-jr-hs",
    "name": "North Layton Jr High",
    "nces": "490021000136",
    "state": "UT",
@@ -2448,7 +2396,7 @@
    "level": "middle"
   },
   {
-   "slug": "north-ogden-jr-high",
+   "slug": "n-ogden-jr-hs",
    "name": "North Ogden Jr High",
    "nces": "490120000625",
    "state": "UT",
@@ -2461,7 +2409,59 @@
    "level": "middle"
   },
   {
-   "slug": "north-sanpete-high",
+   "slug": "navajo-mountain-hs",
+   "name": "Navajo Mountain High",
+   "nces": "490090000491",
+   "state": "UT",
+   "city": "Navajo Mt",
+   "district": "San Juan District",
+   "leaid": "4900900",
+   "zip": "84510",
+   "phone": "(435)678-1287",
+   "enrollment": 24,
+   "level": "high"
+  },
+  {
+   "slug": "no-ut-acad-math-ut",
+   "name": "No. UT. Acad. for Math Engineering & Science",
+   "nces": "490006300993",
+   "state": "UT",
+   "city": "Layton",
+   "district": "No. UT. Acad. for Math Engineering & Science",
+   "leaid": "4900063",
+   "zip": "84041",
+   "phone": "(801)395-3350",
+   "enrollment": 667,
+   "level": "high"
+  },
+  {
+   "slug": "no-ut-acad-ogden-ut",
+   "name": "No. UT. Acad. of Math Engineering & Science Ogden",
+   "nces": "490006301528",
+   "state": "UT",
+   "city": "Ogden",
+   "district": "No. UT. Acad. for Math Engineering & Science",
+   "leaid": "4900063",
+   "zip": "84408",
+   "phone": "(801)513-4084",
+   "enrollment": 459,
+   "level": "high"
+  },
+  {
+   "slug": "north-cache-ms",
+   "name": "North Cache Middle School",
+   "nces": "490012000078",
+   "state": "UT",
+   "city": "Richmond",
+   "district": "Cache District",
+   "leaid": "4900120",
+   "zip": "84333",
+   "phone": "(435)258-2452",
+   "enrollment": 1194,
+   "level": "middle"
+  },
+  {
+   "slug": "north-sanpete-hs",
    "name": "North Sanpete High",
    "nces": "490066000412",
    "state": "UT",
@@ -2474,7 +2474,7 @@
    "level": "high"
   },
   {
-   "slug": "north-sanpete-middle",
+   "slug": "north-sanpete-ms",
    "name": "North Sanpete Middle",
    "nces": "490066000413",
    "state": "UT",
@@ -2487,7 +2487,7 @@
    "level": "middle"
   },
   {
-   "slug": "north-sevier-high",
+   "slug": "north-sevier-hs",
    "name": "North Sevier High",
    "nces": "490093000542",
    "state": "UT",
@@ -2500,7 +2500,7 @@
    "level": "high"
   },
   {
-   "slug": "north-sevier-middle",
+   "slug": "north-sevier-ms",
    "name": "North Sevier Middle",
    "nces": "490093000782",
    "state": "UT",
@@ -2513,7 +2513,7 @@
    "level": "middle"
   },
   {
-   "slug": "north-summit-high",
+   "slug": "north-summit-hs",
    "name": "North Summit High",
    "nces": "490069000415",
    "state": "UT",
@@ -2526,7 +2526,7 @@
    "level": "high"
   },
   {
-   "slug": "north-summit-middle",
+   "slug": "north-summit-ms",
    "name": "North Summit Middle",
    "nces": "490069000724",
    "state": "UT",
@@ -2578,7 +2578,7 @@
    "level": "high"
   },
   {
-   "slug": "ogden-online-secondary",
+   "slug": "ogden-online-sec-ut",
    "name": "Ogden Online Secondary",
    "nces": "490072001607",
    "state": "UT",
@@ -2591,7 +2591,7 @@
    "level": "high"
   },
   {
-   "slug": "ogden-technical-high-school",
+   "slug": "ogden-tech-hs",
    "name": "Ogden Technical High School",
    "nces": "490072001649",
    "state": "UT",
@@ -2630,7 +2630,7 @@
    "level": "middle"
   },
   {
-   "slug": "oquirrh-hills-middle",
+   "slug": "oquirrh-hills-ms",
    "name": "Oquirrh Hills Middle",
    "nces": "490042000720",
    "state": "UT",
@@ -2708,7 +2708,7 @@
    "level": "middle"
   },
   {
-   "slug": "paradigm-high-school",
+   "slug": "paradigm-hs",
    "name": "Paradigm High School",
    "nces": "490005201153",
    "state": "UT",
@@ -2799,7 +2799,7 @@
    "level": "high"
   },
   {
-   "slug": "pleasant-grove-high-ut",
+   "slug": "pleasant-grove-h-ut",
    "name": "Pleasant Grove High",
    "nces": "490003000024",
    "state": "UT",
@@ -2812,7 +2812,7 @@
    "level": "high"
   },
   {
-   "slug": "pleasant-grove-jr-high",
+   "slug": "pleasant-grove-j-ut",
    "name": "Pleasant Grove Jr High",
    "nces": "490003000025",
    "state": "UT",
@@ -2825,7 +2825,7 @@
    "level": "middle"
   },
   {
-   "slug": "polaris-high-school",
+   "slug": "polaris-hs",
    "name": "Polaris High School",
    "nces": "490003001435",
    "state": "UT",
@@ -2838,7 +2838,7 @@
    "level": "high"
   },
   {
-   "slug": "provo-adult-education",
+   "slug": "provo-adult-educ-ut",
    "name": "Provo Adult Education",
    "nces": "490081000860",
    "state": "UT",
@@ -2890,7 +2890,7 @@
    "level": "high"
   },
   {
-   "slug": "rich-middle-school",
+   "slug": "rich-ms",
    "name": "Rich Middle School",
    "nces": "490084000838",
    "state": "UT",
@@ -2916,7 +2916,7 @@
    "level": "high"
   },
   {
-   "slug": "ridgeline-high-school-ut",
+   "slug": "ridgeline-hs-ut",
    "name": "Ridgeline High School",
    "nces": "490012001487",
    "state": "UT",
@@ -2942,7 +2942,7 @@
    "level": "high"
   },
   {
-   "slug": "riverview-jr-high",
+   "slug": "riverview-jr-hs",
    "name": "Riverview Jr High",
    "nces": "490060000376",
    "state": "UT",
@@ -2955,7 +2955,7 @@
    "level": "middle"
   },
   {
-   "slug": "rockwell-charter-high-school",
+   "slug": "rockwell-ch-hs",
    "name": "Rockwell Charter High School",
    "nces": "490012501199",
    "state": "UT",
@@ -2968,7 +2968,7 @@
    "level": "high"
   },
   {
-   "slug": "rocky-mountain-jr-high",
+   "slug": "rocky-mountain-j-ut",
    "name": "Rocky Mountain Jr High",
    "nces": "490120000212",
    "state": "UT",
@@ -2981,7 +2981,7 @@
    "level": "middle"
   },
   {
-   "slug": "rocky-mountain-middle",
+   "slug": "rocky-mountain-m-ut",
    "name": "Rocky Mountain Middle",
    "nces": "490111000738",
    "state": "UT",
@@ -2994,7 +2994,7 @@
    "level": "middle"
   },
   {
-   "slug": "roosevelt-jr-high",
+   "slug": "roosevelt-jr-hs",
    "name": "Roosevelt Jr High",
    "nces": "490024000167",
    "state": "UT",
@@ -3007,7 +3007,7 @@
    "level": "middle"
   },
   {
-   "slug": "roots-charter-high-school",
+   "slug": "roots-charter-hs",
    "name": "Roots Charter High School",
    "nces": "490017801477",
    "state": "UT",
@@ -3046,6 +3046,32 @@
    "level": "middle"
   },
   {
+   "slug": "s-davis-jr-hs",
+   "name": "South Davis Jr High",
+   "nces": "490021000142",
+   "state": "UT",
+   "city": "Bountiful",
+   "district": "Davis District",
+   "leaid": "4900210",
+   "zip": "84010",
+   "phone": "(801)402-6400",
+   "enrollment": 953,
+   "level": "middle"
+  },
+  {
+   "slug": "s-ogden-jr-hs",
+   "name": "South Ogden Jr High",
+   "nces": "490120000638",
+   "state": "UT",
+   "city": "Ogden",
+   "district": "Weber District",
+   "leaid": "4901200",
+   "zip": "84405",
+   "phone": "(801)452-4460",
+   "enrollment": 799,
+   "level": "middle"
+  },
+  {
    "slug": "salem-hills-high",
    "name": "Salem Hills High",
    "nces": "490063001160",
@@ -3059,7 +3085,7 @@
    "level": "high"
   },
   {
-   "slug": "salem-junior-high",
+   "slug": "salem-jhs-ut",
    "name": "Salem Junior High",
    "nces": "490063001390",
    "state": "UT",
@@ -3072,7 +3098,7 @@
    "level": "middle"
   },
   {
-   "slug": "salt-lake-academy-high-school",
+   "slug": "salt-lake-acad-hs",
    "name": "Salt Lake Academy High School",
    "nces": "490019701517",
    "state": "UT",
@@ -3085,7 +3111,7 @@
    "level": "high"
   },
   {
-   "slug": "salt-lake-arts-academy",
+   "slug": "salt-lake-arts-acad",
    "name": "Salt Lake Arts Academy",
    "nces": "490001800905",
    "state": "UT",
@@ -3098,7 +3124,7 @@
    "level": "middle"
   },
   {
-   "slug": "salt-lake-center-for-science-education",
+   "slug": "salt-lake-ctr-sc-ut",
    "name": "Salt Lake Center for Science Education",
    "nces": "490012301208",
    "state": "UT",
@@ -3111,20 +3137,7 @@
    "level": "high"
   },
   {
-   "slug": "salt-lake-center-for-science-education-bryant",
-   "name": "Salt Lake Center for Science Education Bryant",
-   "nces": "490087000477",
-   "state": "UT",
-   "city": "Salt Lake City",
-   "district": "Salt Lake District",
-   "leaid": "4900870",
-   "zip": "84102",
-   "phone": "(801)578-8118",
-   "enrollment": 348,
-   "level": "middle"
-  },
-  {
-   "slug": "salt-lake-school-for-the-performing-arts",
+   "slug": "salt-lake-perfor-ut",
    "name": "Salt Lake School for the Performing Arts",
    "nces": "490014301151",
    "state": "UT",
@@ -3137,7 +3150,20 @@
    "level": "high"
   },
   {
-   "slug": "salt-lake-technology-center",
+   "slug": "salt-lake-salt-l-ut",
+   "name": "Salt Lake Center for Science Education Bryant",
+   "nces": "490087000477",
+   "state": "UT",
+   "city": "Salt Lake City",
+   "district": "Salt Lake District",
+   "leaid": "4900870",
+   "zip": "84102",
+   "phone": "(801)578-8118",
+   "enrollment": 348,
+   "level": "middle"
+  },
+  {
+   "slug": "salt-lake-techno-ut",
    "name": "Salt Lake Technology Center",
    "nces": "490087001170",
    "state": "UT",
@@ -3163,7 +3189,7 @@
    "level": "high"
   },
   {
-   "slug": "san-rafael-middle-school",
+   "slug": "san-rafael-ms",
    "name": "San Rafael Middle School",
    "nces": "490027000182",
    "state": "UT",
@@ -3176,7 +3202,7 @@
    "level": "middle"
   },
   {
-   "slug": "sand-ridge-jr-high",
+   "slug": "sand-ridge-jr-hs",
    "name": "Sand Ridge Jr High",
    "nces": "490120000637",
    "state": "UT",
@@ -3189,7 +3215,7 @@
    "level": "middle"
   },
   {
-   "slug": "scott-m-matheson-jr-high",
+   "slug": "scott-matheson-j-ut",
    "name": "Scott M Matheson Jr High",
    "nces": "490036000763",
    "state": "UT",
@@ -3202,7 +3228,7 @@
    "level": "middle"
   },
   {
-   "slug": "sevier-career-and-technical-education-center",
+   "slug": "sevier-career-te-ut",
    "name": "Sevier Career and Technical Education Center",
    "nces": "490093001465",
    "state": "UT",
@@ -3215,7 +3241,7 @@
    "level": "high"
   },
   {
-   "slug": "shoreline-junior-high",
+   "slug": "shoreline-jhs",
    "name": "Shoreline Junior High",
    "nces": "490021001569",
    "state": "UT",
@@ -3228,7 +3254,7 @@
    "level": "middle"
   },
   {
-   "slug": "shoreline-middle-school",
+   "slug": "shoreline-ms",
    "name": "Shoreline Middle School",
    "nces": "490081000452",
    "state": "UT",
@@ -3241,7 +3267,7 @@
    "level": "middle"
   },
   {
-   "slug": "silver-summit-academy",
+   "slug": "silver-summit-acad",
    "name": "Silver Summit Academy",
    "nces": "490099001534",
    "state": "UT",
@@ -3293,7 +3319,7 @@
    "level": "high"
   },
   {
-   "slug": "skyridge-high-school",
+   "slug": "skyridge-hs",
    "name": "Skyridge High School",
    "nces": "490003001486",
    "state": "UT",
@@ -3319,7 +3345,7 @@
    "level": "high"
   },
   {
-   "slug": "snowcrest-jr-high",
+   "slug": "snowcrest-jr-hs",
    "name": "Snowcrest Jr High",
    "nces": "490120000669",
    "state": "UT",
@@ -3332,7 +3358,7 @@
    "level": "middle"
   },
   {
-   "slug": "south-cache-middle-school",
+   "slug": "south-cache-ms",
    "name": "South Cache Middle School",
    "nces": "490012000084",
    "state": "UT",
@@ -3345,20 +3371,7 @@
    "level": "middle"
   },
   {
-   "slug": "south-davis-jr-high",
-   "name": "South Davis Jr High",
-   "nces": "490021000142",
-   "state": "UT",
-   "city": "Bountiful",
-   "district": "Davis District",
-   "leaid": "4900210",
-   "zip": "84010",
-   "phone": "(801)402-6400",
-   "enrollment": 953,
-   "level": "middle"
-  },
-  {
-   "slug": "south-hills-middle",
+   "slug": "south-hills-ms-ut",
    "name": "South Hills Middle",
    "nces": "490042000531",
    "state": "UT",
@@ -3371,7 +3384,7 @@
    "level": "middle"
   },
   {
-   "slug": "south-jordan-middle",
+   "slug": "south-jordan-ms",
    "name": "South Jordan Middle",
    "nces": "490042000896",
    "state": "UT",
@@ -3384,20 +3397,7 @@
    "level": "middle"
   },
   {
-   "slug": "south-ogden-jr-high",
-   "name": "South Ogden Jr High",
-   "nces": "490120000638",
-   "state": "UT",
-   "city": "Ogden",
-   "district": "Weber District",
-   "leaid": "4901200",
-   "zip": "84405",
-   "phone": "(801)452-4460",
-   "enrollment": 799,
-   "level": "middle"
-  },
-  {
-   "slug": "south-sevier-high",
+   "slug": "south-sevier-hs",
    "name": "South Sevier High",
    "nces": "490093000547",
    "state": "UT",
@@ -3410,7 +3410,7 @@
    "level": "high"
   },
   {
-   "slug": "south-sevier-middle",
+   "slug": "south-sevier-ms",
    "name": "South Sevier Middle",
    "nces": "490093000783",
    "state": "UT",
@@ -3423,7 +3423,7 @@
    "level": "middle"
   },
   {
-   "slug": "south-summit-high",
+   "slug": "south-summit-hs",
    "name": "South Summit High",
    "nces": "490099000557",
    "state": "UT",
@@ -3436,7 +3436,7 @@
    "level": "high"
   },
   {
-   "slug": "south-summit-middle",
+   "slug": "south-summit-ms",
    "name": "South Summit Middle",
    "nces": "490099000733",
    "state": "UT",
@@ -3449,7 +3449,7 @@
    "level": "middle"
   },
   {
-   "slug": "south-valley-school",
+   "slug": "south-valley",
    "name": "South Valley School",
    "nces": "490042000323",
    "state": "UT",
@@ -3462,7 +3462,7 @@
    "level": "high"
   },
   {
-   "slug": "southpointe-adult-high",
+   "slug": "southpointe-adul-ut",
    "name": "Southpointe Adult High",
    "nces": "490042001427",
    "state": "UT",
@@ -3488,7 +3488,7 @@
    "level": "high"
   },
   {
-   "slug": "spanish-fork-high",
+   "slug": "spanish-fork-hs",
    "name": "Spanish Fork High",
    "nces": "490063000399",
    "state": "UT",
@@ -3501,7 +3501,7 @@
    "level": "high"
   },
   {
-   "slug": "spanish-fork-jr-high",
+   "slug": "spanish-fork-jr-hs",
    "name": "Spanish Fork Jr High",
    "nces": "490063000482",
    "state": "UT",
@@ -3514,7 +3514,7 @@
    "level": "middle"
   },
   {
-   "slug": "spring-canyon-middle",
+   "slug": "spring-canyon-ms",
    "name": "Spring Canyon Middle",
    "nces": "490063001558",
    "state": "UT",
@@ -3527,7 +3527,7 @@
    "level": "middle"
   },
   {
-   "slug": "spring-creek-middle-school-ut",
+   "slug": "spring-creek-ms-ut",
    "name": "Spring Creek Middle School",
    "nces": "490012000846",
    "state": "UT",
@@ -3553,7 +3553,7 @@
    "level": "high"
   },
   {
-   "slug": "springville-jr-high",
+   "slug": "springville-jr-hs",
    "name": "Springville Jr High",
    "nces": "490063000403",
    "state": "UT",
@@ -3566,7 +3566,7 @@
    "level": "middle"
   },
   {
-   "slug": "st-george-academy",
+   "slug": "st-george-acad",
    "name": "St. George Academy",
    "nces": "490018801485",
    "state": "UT",
@@ -3644,7 +3644,7 @@
    "level": "high"
   },
   {
-   "slug": "sunrise-high-school",
+   "slug": "sunrise-hs",
    "name": "Sunrise High School",
    "nces": "490009000707",
    "state": "UT",
@@ -3657,7 +3657,7 @@
    "level": "high"
   },
   {
-   "slug": "sunrise-ridge-intermediate",
+   "slug": "sunrise-ridge-in-ut",
    "name": "Sunrise Ridge Intermediate",
    "nces": "490114001300",
    "state": "UT",
@@ -3683,7 +3683,7 @@
    "level": "middle"
   },
   {
-   "slug": "sunset-ridge-middle",
+   "slug": "sunset-ridge-ms-ut",
    "name": "Sunset Ridge Middle",
    "nces": "490042001103",
    "state": "UT",
@@ -3748,7 +3748,7 @@
    "level": "high"
   },
   {
-   "slug": "taylorsville-high",
+   "slug": "taylorsville-hs",
    "name": "Taylorsville High",
    "nces": "490036000764",
    "state": "UT",
@@ -3761,7 +3761,7 @@
    "level": "high"
   },
   {
-   "slug": "thomas-jefferson-jr-high",
+   "slug": "thomas-jefferson-ut",
    "name": "Thomas Jefferson Jr High",
    "nces": "490036000871",
    "state": "UT",
@@ -3774,7 +3774,7 @@
    "level": "middle"
   },
   {
-   "slug": "timberline-middle",
+   "slug": "timberline-ms-ut",
    "name": "Timberline Middle",
    "nces": "490003000909",
    "state": "UT",
@@ -3800,7 +3800,7 @@
    "level": "high"
   },
   {
-   "slug": "timpanogos-middle-school",
+   "slug": "timpanogos-ms",
    "name": "Timpanogos Middle School",
    "nces": "490111001533",
    "state": "UT",
@@ -3839,7 +3839,7 @@
    "level": "high"
   },
   {
-   "slug": "tonaquint-intermediate",
+   "slug": "tonaquint-interm-ut",
    "name": "Tonaquint Intermediate",
    "nces": "490114001198",
    "state": "UT",
@@ -3852,7 +3852,7 @@
    "level": "middle"
   },
   {
-   "slug": "tooele-community-learning-center",
+   "slug": "tooele-comm-lear-ut",
    "name": "Tooele Community Learning Center",
    "nces": "490105001401",
    "state": "UT",
@@ -3917,7 +3917,7 @@
    "level": "high"
   },
   {
-   "slug": "uintah-middle-school",
+   "slug": "uintah-ms",
    "name": "Uintah Middle School",
    "nces": "490108000588",
    "state": "UT",
@@ -3930,7 +3930,7 @@
    "level": "middle"
   },
   {
-   "slug": "uintah-river-high",
+   "slug": "uintah-river-hs",
    "name": "Uintah River High",
    "nces": "490001300671",
    "state": "UT",
@@ -3969,7 +3969,7 @@
    "level": "middle"
   },
   {
-   "slug": "utah-arts-academy",
+   "slug": "utah-arts-acad",
    "name": "Utah Arts Academy",
    "nces": "490001200673",
    "state": "UT",
@@ -3982,7 +3982,7 @@
    "level": "high"
   },
   {
-   "slug": "utah-career-path-high-school",
+   "slug": "utah-career-path-hs",
    "name": "Utah Career Path High School",
    "nces": "490017101460",
    "state": "UT",
@@ -3995,7 +3995,7 @@
    "level": "high"
   },
   {
-   "slug": "utah-county-academy-of-science",
+   "slug": "utah-co-acad-sci",
    "name": "Utah County Academy of Science",
    "nces": "490002001106",
    "state": "UT",
@@ -4008,7 +4008,7 @@
    "level": "high"
   },
   {
-   "slug": "utah-international-charter-school",
+   "slug": "utah-intl-ch",
    "name": "Utah International Charter School",
    "nces": "490016601433",
    "state": "UT",
@@ -4021,20 +4021,7 @@
    "level": "high"
   },
   {
-   "slug": "utah-military-academy",
-   "name": "Utah Military Academy",
-   "nces": "490017601463",
-   "state": "UT",
-   "city": "Riverdale",
-   "district": "Utah Military Academy",
-   "leaid": "4900176",
-   "zip": "84405",
-   "phone": "(801)689-3013",
-   "enrollment": 595,
-   "level": "high"
-  },
-  {
-   "slug": "utah-military-academy-camp-williams",
+   "slug": "utah-military-ac-ut",
    "name": "Utah Military Academy - Camp Williams",
    "nces": "490017601501",
    "state": "UT",
@@ -4044,6 +4031,19 @@
    "zip": "84043",
    "phone": "(385)498-6167",
    "enrollment": 357,
+   "level": "high"
+  },
+  {
+   "slug": "utah-military-acad",
+   "name": "Utah Military Academy",
+   "nces": "490017601463",
+   "state": "UT",
+   "city": "Riverdale",
+   "district": "Utah Military Academy",
+   "leaid": "4900176",
+   "zip": "84405",
+   "phone": "(801)689-3013",
+   "enrollment": 595,
    "level": "high"
   },
   {
@@ -4060,19 +4060,6 @@
    "level": "high"
   },
   {
-   "slug": "valley-high-school-ut",
-   "name": "Valley High School",
-   "nces": "490042000329",
-   "state": "UT",
-   "city": "South Jordan",
-   "district": "Jordan District",
-   "leaid": "4900420",
-   "zip": "84095",
-   "phone": "(801)572-7035",
-   "enrollment": 347,
-   "level": "high"
-  },
-  {
    "slug": "valley-high-ut",
    "name": "Valley High",
    "nces": "490048000341",
@@ -4083,6 +4070,19 @@
    "zip": "84758",
    "phone": "(435)648-2278",
    "enrollment": 154,
+   "level": "high"
+  },
+  {
+   "slug": "valley-hs-ut",
+   "name": "Valley High School",
+   "nces": "490042000329",
+   "state": "UT",
+   "city": "South Jordan",
+   "district": "Jordan District",
+   "leaid": "4900420",
+   "zip": "84095",
+   "phone": "(801)572-7035",
+   "enrollment": 347,
    "level": "high"
   },
   {
@@ -4099,7 +4099,7 @@
    "level": "middle"
   },
   {
-   "slug": "valley-view-middle-ut",
+   "slug": "valley-view-ms-ut",
    "name": "Valley View Middle",
    "nces": "490063001561",
    "state": "UT",
@@ -4164,7 +4164,7 @@
    "level": "middle"
   },
   {
-   "slug": "vista-education-campus",
+   "slug": "vista-education",
    "name": "Vista Education Campus",
    "nces": "490021001658",
    "state": "UT",
@@ -4177,7 +4177,7 @@
    "level": "high"
   },
   {
-   "slug": "wahlquist-jr-high",
+   "slug": "wahlquist-jr-hs",
    "name": "Wahlquist Jr High",
    "nces": "490120000643",
    "state": "UT",
@@ -4216,7 +4216,7 @@
    "level": "middle"
   },
   {
-   "slug": "washington-fields-intermediate",
+   "slug": "washington-field-ut",
    "name": "Washington Fields Intermediate",
    "nces": "490114001555",
    "state": "UT",
@@ -4229,7 +4229,7 @@
    "level": "middle"
   },
   {
-   "slug": "water-canyon-high",
+   "slug": "water-canyon-hs",
    "name": "Water Canyon High",
    "nces": "490114001521",
    "state": "UT",
@@ -4268,7 +4268,7 @@
    "level": "high"
   },
   {
-   "slug": "weber-innovation-high-school",
+   "slug": "weber-innovation-hs",
    "name": "Weber Innovation High School",
    "nces": "490120001482",
    "state": "UT",
@@ -4320,7 +4320,7 @@
    "level": "high"
   },
   {
-   "slug": "west-desert-high-school",
+   "slug": "west-desert-hs",
    "name": "West Desert High School",
    "nces": "490102000735",
    "state": "UT",
@@ -4333,7 +4333,7 @@
    "level": "high"
   },
   {
-   "slug": "west-field-high-school",
+   "slug": "west-field-hs",
    "name": "West Field High School",
    "nces": "490120001604",
    "state": "UT",
@@ -4359,7 +4359,7 @@
    "level": "high"
   },
   {
-   "slug": "west-hills-middle",
+   "slug": "west-hills-ms",
    "name": "West Hills Middle",
    "nces": "490042000428",
    "state": "UT",
@@ -4385,7 +4385,7 @@
    "level": "high"
   },
   {
-   "slug": "west-jordan-middle",
+   "slug": "west-jordan-ms",
    "name": "West Jordan Middle",
    "nces": "490042000330",
    "state": "UT",
@@ -4398,7 +4398,7 @@
    "level": "middle"
   },
   {
-   "slug": "west-lake-jr-high",
+   "slug": "west-lake-jr-hs",
    "name": "West Lake Jr High",
    "nces": "490036000272",
    "state": "UT",
@@ -4411,7 +4411,7 @@
    "level": "middle"
   },
   {
-   "slug": "west-point-jr-high",
+   "slug": "west-point-jr-hs",
    "name": "West Point Jr High",
    "nces": "490021000923",
    "state": "UT",
@@ -4450,7 +4450,7 @@
    "level": "high"
   },
   {
-   "slug": "willowcreek-middle",
+   "slug": "willowcreek-ms-ut",
    "name": "Willowcreek Middle",
    "nces": "490003001109",
    "state": "UT",
@@ -4463,7 +4463,7 @@
    "level": "middle"
   },
   {
-   "slug": "winter-sports-school",
+   "slug": "winter-sports",
    "name": "Winter Sports School",
    "nces": "490016801444",
    "state": "UT",

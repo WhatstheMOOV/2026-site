@@ -1,0 +1,18 @@
+{
+ "note": "The federal CCD cuts school names at 60 characters ('...High School Campu'). Full names for the ones it cut, by slug. Applied by scripts/fix-truncated-names.js to data/national/<ST>.json, the index shards and promoted records; slugs are unchanged.",
+ "fixes": {
+  "aerospace-hydros-ct": "Aerospace/Hydrospace Engineering and Physical Sciences Magnet School",
+  "biotechnology-re-ct": "Biotechnology Research & Zoological Studies Magnet High School",
+  "information-tech-ct": "Information Technology & Software Engineering Magnet High School",
+  "kinsella-magnet-ct": "Kinsella Magnet School of Performing Arts: High School Campus",
+  "gateway-t-spring-ma": "Gateway to College at Springfield Technical Community College",
+  "springfield-rena-ma": "The Springfield Renaissance School an Expeditionary Learning School",
+  "acad-sci-math-te-mi": "Academy of Science Math and Technology Early College High School",
+  "unlimited-classr-oh": "The Unlimited Classroom dba Valley Virtual Remote Learning Academy",
+  "w-cleveland-drop-oh": "West Cleveland Drop Back In dba Frederick Douglass High School",
+  "c-williams-middl-sc": "C. E. Williams Middle School for Creative and Scientific Arts",
+  "sumner-co-portla-tn": "Sumner County Middle Technical College High School at Portland",
+  "united-ch-brookl-ny": "United Charter High School for Advanced Math and Science III",
+  "summit-acad-alte-oh": "Summit Academy Alternative Learners Warren Middle & Secondary"
+ }
+}

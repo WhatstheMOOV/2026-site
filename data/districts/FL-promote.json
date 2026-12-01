@@ -1,0 +1,95 @@
+{
+ "state": "FL",
+ "note": "five campaign districts only; high-confidence except Miami-Dade, see FL-review.md",
+ "districts": {
+  "1200180": {
+   "district": "Broward",
+   "state": "FL",
+   "domain": "browardschools.com",
+   "url": "https://www.browardschools.com/",
+   "colors": {
+    "primary": "#f4c436",
+    "secondary": "#1474a4"
+   },
+   "logo": "https://media.brand.dev/9704e121-323f-4c6a-bb8e-d3c825d215da.png",
+   "schools": 110,
+   "evidence": [
+    "own-zip:33351",
+    "own-area-code:754",
+    "town+postal:Coral Springs",
+    "name:broward"
+   ],
+   "source": "pattern"
+  },
+  "1200390": {
+   "district": "Miami-Dade",
+   "state": "FL",
+   "domain": "dadeschools.net",
+   "url": "https://www.dadeschools.net/",
+   "colors": {
+    "primary": "#189df7",
+    "secondary": "#73c3f9"
+   },
+   "logo": "https://media.brand.dev/490d2464-7789-421a-ab86-d51d9528c28d.png",
+   "schools": 208,
+   "evidence": [],
+   "source": "search"
+  },
+  "1201440": {
+   "district": "Orange",
+   "state": "FL",
+   "domain": "ocps.net",
+   "url": "https://ocps.net/",
+   "colors": {
+    "primary": "#bfb531",
+    "secondary": "#fcfcfc"
+   },
+   "logo": "https://media.brand.dev/38f7c704-7690-493d-b75d-58768bec5796.png",
+   "schools": 96,
+   "evidence": [
+    "own-zip:32801",
+    "own-area-code:407",
+    "town+postal:Orlando",
+    "name:orange"
+   ],
+   "source": "pattern"
+  },
+  "1201500": {
+   "district": "Palm Beach",
+   "state": "FL",
+   "domain": "palmbeachschools.org",
+   "url": "https://www.palmbeachschools.org/",
+   "colors": {
+    "primary": "#1c2d5d",
+    "secondary": "#aa0d34"
+   },
+   "logo": "https://media.brand.dev/29a59f33-7efc-455e-978d-af339859855b.png",
+   "schools": 89,
+   "evidence": [
+    "own-zip:33406",
+    "own-area-code:561"
+   ],
+   "source": "pattern"
+  },
+  "1201710": {
+   "district": "Seminole",
+   "state": "FL",
+   "domain": "scps.k12.fl.us",
+   "url": "https://scps.k12.fl.us/",
+   "colors": {
+    "primary": "#ac0c00",
+    "secondary": "#ec0b31"
+   },
+   "logo": "https://media.brand.dev/4b025709-34a6-419b-86db-fcc948644550.png",
+   "schools": 24,
+   "evidence": [
+    "k12-state-domain",
+    "own-zip:32773",
+    "own-area-code:407",
+    "town+postal:Sanford",
+    "name:seminole"
+   ],
+   "source": "pattern"
+  }
+ }
+}

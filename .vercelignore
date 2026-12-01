@@ -24,3 +24,10 @@ data/photos/
 # Build tooling and internal docs.
 scripts/
 docs/
+
+# quahog roster snapshot for the dashboard: internal.
+data/quahog-status.json
+
+# per-state school lists for the dashboard: internal.
+data/coverage/
+data/logos/

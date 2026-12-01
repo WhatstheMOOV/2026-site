@@ -4,7 +4,7 @@
  "count": 946,
  "schools": [
   {
-   "slug": "abbotsford-middle-senior-high",
+   "slug": "abbotsford-middl-wi",
    "name": "Abbotsford Middle/Senior High",
    "nces": "550003000002",
    "state": "WI",
@@ -17,7 +17,7 @@
    "level": "high"
   },
   {
-   "slug": "adams-friendship-high",
+   "slug": "adams-friendship-hs",
    "name": "Adams-Friendship High",
    "nces": "550006000005",
    "state": "WI",
@@ -30,7 +30,7 @@
    "level": "high"
   },
   {
-   "slug": "adams-friendship-middle",
+   "slug": "adams-friendship-ms",
    "name": "Adams-Friendship Middle",
    "nces": "550006001454",
    "state": "WI",
@@ -43,7 +43,7 @@
    "level": "middle"
   },
   {
-   "slug": "albany-community-middle",
+   "slug": "albany-comm-ms",
    "name": "Albany Community Middle",
    "nces": "550012002357",
    "state": "WI",
@@ -69,7 +69,7 @@
    "level": "high"
   },
   {
-   "slug": "aldrich-intermediate",
+   "slug": "aldrich-intermed-wi",
    "name": "Aldrich Intermediate",
    "nces": "550105000137",
    "state": "WI",
@@ -108,7 +108,7 @@
    "level": "high"
   },
   {
-   "slug": "algoma-venture-academy",
+   "slug": "algoma-venture-acad",
    "name": "Algoma Venture Academy",
    "nces": "550015003149",
    "state": "WI",
@@ -121,7 +121,7 @@
    "level": "high"
   },
   {
-   "slug": "alliance-school-of-milwaukee",
+   "slug": "alliance-milwaukee",
    "name": "Alliance School of Milwaukee",
    "nces": "550960002603",
    "state": "WI",
@@ -147,7 +147,7 @@
    "level": "high"
   },
   {
-   "slug": "almond-bancroft-high",
+   "slug": "almond-bancroft-hs",
    "name": "Almond-Bancroft High",
    "nces": "550024000024",
    "state": "WI",
@@ -160,7 +160,7 @@
    "level": "high"
   },
   {
-   "slug": "almond-bancroft-middle",
+   "slug": "almond-bancroft-ms",
    "name": "Almond-Bancroft Middle",
    "nces": "550024003076",
    "state": "WI",
@@ -251,7 +251,7 @@
    "level": "middle"
   },
   {
-   "slug": "andrew-s-douglas-middle",
+   "slug": "andrew-douglas-ms",
    "name": "Andrew S Douglas Middle",
    "nces": "550960003123",
    "state": "WI",
@@ -264,7 +264,7 @@
    "level": "middle"
   },
   {
-   "slug": "anthony-acres-school",
+   "slug": "anthony-acres",
    "name": "Anthony Acres School",
    "nces": "550978003132",
    "state": "WI",
@@ -303,7 +303,7 @@
    "level": "middle"
   },
   {
-   "slug": "appleton-cooperative-educational-center",
+   "slug": "appleton-coopera-wi",
    "name": "Appleton Cooperative Educational Center",
    "nces": "550039002679",
    "state": "WI",
@@ -329,7 +329,7 @@
    "level": "high"
   },
   {
-   "slug": "appleton-technical-academy",
+   "slug": "appleton-tech-acad",
    "name": "Appleton Technical Academy",
    "nces": "550039002964",
    "state": "WI",
@@ -511,20 +511,7 @@
    "level": "high"
   },
   {
-   "slug": "audubon-technology-and-communication-high",
-   "name": "Audubon Technology and Communication High",
-   "nces": "550960002782",
-   "state": "WI",
-   "city": "Milwaukee",
-   "district": "Milwaukee School District",
-   "leaid": "5509600",
-   "zip": "53215",
-   "phone": "(414)902-7800",
-   "enrollment": 436,
-   "level": "high"
-  },
-  {
-   "slug": "audubon-technology-and-communication-middle",
+   "slug": "audubon-t-milwau-wi",
    "name": "Audubon Technology and Communication Middle",
    "nces": "550960001123",
    "state": "WI",
@@ -535,6 +522,19 @@
    "phone": "(414)902-7800",
    "enrollment": 345,
    "level": "middle"
+  },
+  {
+   "slug": "audubon-technolo-wi",
+   "name": "Audubon Technology and Communication High",
+   "nces": "550960002782",
+   "state": "WI",
+   "city": "Milwaukee",
+   "district": "Milwaukee School District",
+   "leaid": "5509600",
+   "zip": "53215",
+   "phone": "(414)902-7800",
+   "enrollment": 436,
+   "level": "high"
   },
   {
    "slug": "augusta-high",
@@ -589,7 +589,7 @@
    "level": "middle"
   },
   {
-   "slug": "badger-ridge-middle",
+   "slug": "badger-ridge-ms",
    "name": "Badger Ridge Middle",
    "nces": "551533001973",
    "state": "WI",
@@ -602,7 +602,7 @@
    "level": "middle"
   },
   {
-   "slug": "badger-rock-middle",
+   "slug": "badger-rock-ms",
    "name": "Badger Rock Middle",
    "nces": "550852002866",
    "state": "WI",
@@ -615,7 +615,7 @@
    "level": "middle"
   },
   {
-   "slug": "baldwin-woodville-high",
+   "slug": "baldwin-woodvill-wi",
    "name": "Baldwin-Woodville High",
    "nces": "550072000094",
    "state": "WI",
@@ -628,7 +628,7 @@
    "level": "high"
   },
   {
-   "slug": "bangor-middle-high",
+   "slug": "bangor-middle-hs",
    "name": "Bangor Middle/High",
    "nces": "550078000101",
    "state": "WI",
@@ -641,7 +641,7 @@
    "level": "high"
   },
   {
-   "slug": "banner-preparatory-school-of-milwaukee",
+   "slug": "banner-prep-milw-wi",
    "name": "Banner Preparatory School of Milwaukee",
    "nces": "550960002707",
    "state": "WI",
@@ -680,7 +680,7 @@
    "level": "high"
   },
   {
-   "slug": "barneveld-middle-school",
+   "slug": "barneveld-ms",
    "name": "Barneveld Middle School",
    "nces": "550084003158",
    "state": "WI",
@@ -797,7 +797,7 @@
    "level": "high"
   },
   {
-   "slug": "beaver-dam-middle",
+   "slug": "beaver-dam-ms",
    "name": "Beaver Dam Middle",
    "nces": "550096000122",
    "state": "WI",
@@ -823,7 +823,7 @@
    "level": "high"
   },
   {
-   "slug": "belleville-middle",
+   "slug": "belleville-ms-wi",
    "name": "Belleville Middle",
    "nces": "550099000133",
    "state": "WI",
@@ -849,7 +849,7 @@
    "level": "high"
   },
   {
-   "slug": "beloit-learning-academy",
+   "slug": "beloit-learning-wi",
    "name": "Beloit Learning Academy",
    "nces": "550105002974",
    "state": "WI",
@@ -862,7 +862,7 @@
    "level": "high"
   },
   {
-   "slug": "benjamin-franklin-junior-high",
+   "slug": "benjamin-frankli-wi",
    "name": "Benjamin Franklin Junior High",
    "nces": "551449001868",
    "state": "WI",
@@ -927,7 +927,7 @@
    "level": "middle"
   },
   {
-   "slug": "bessie-allen-middle",
+   "slug": "bessie-allen-ms",
    "name": "Bessie Allen Middle",
    "nces": "551074001396",
    "state": "WI",
@@ -979,6 +979,19 @@
    "level": "middle"
   },
   {
+   "slug": "black-haw-madiso-wi",
+   "name": "Black Hawk Middle",
+   "nces": "550852000959",
+   "state": "WI",
+   "city": "Madison",
+   "district": "Madison Metropolitan School District",
+   "leaid": "5508520",
+   "zip": "53704",
+   "phone": "(608)204-4360",
+   "enrollment": 300,
+   "level": "middle"
+  },
+  {
    "slug": "black-hawk-high",
    "name": "Black Hawk High",
    "nces": "550573000605",
@@ -992,20 +1005,7 @@
    "level": "high"
   },
   {
-   "slug": "black-hawk-middle-madison-wi",
-   "name": "Black Hawk Middle",
-   "nces": "550852000959",
-   "state": "WI",
-   "city": "Madison",
-   "district": "Madison Metropolitan School District",
-   "leaid": "5508520",
-   "zip": "53704",
-   "phone": "(608)204-4360",
-   "enrollment": 300,
-   "level": "middle"
-  },
-  {
-   "slug": "black-hawk-middle-south-wayne-wi",
+   "slug": "black-hawk-south-wi",
    "name": "Black Hawk Middle",
    "nces": "550573000606",
    "state": "WI",
@@ -1018,20 +1018,7 @@
    "level": "middle"
   },
   {
-   "slug": "black-river-falls-high",
-   "name": "Black River Falls High",
-   "nces": "550126000175",
-   "state": "WI",
-   "city": "Black River Falls",
-   "district": "Black River Falls School District",
-   "leaid": "5501260",
-   "zip": "54615",
-   "phone": "(715)284-4324",
-   "enrollment": 500,
-   "level": "high"
-  },
-  {
-   "slug": "black-river-falls-middle",
+   "slug": "black-rive-black-wi",
    "name": "Black River Falls Middle",
    "nces": "550126000174",
    "state": "WI",
@@ -1044,7 +1031,20 @@
    "level": "middle"
   },
   {
-   "slug": "blair-taylor-middle-high",
+   "slug": "black-river-fall-wi",
+   "name": "Black River Falls High",
+   "nces": "550126000175",
+   "state": "WI",
+   "city": "Black River Falls",
+   "district": "Black River Falls School District",
+   "leaid": "5501260",
+   "zip": "54615",
+   "phone": "(715)284-4324",
+   "enrollment": 500,
+   "level": "high"
+  },
+  {
+   "slug": "blair-taylor-mid-wi",
    "name": "Blair-Taylor Middle/High",
    "nces": "550001602378",
    "state": "WI",
@@ -1083,7 +1083,7 @@
    "level": "middle"
   },
   {
-   "slug": "bluff-view-middle",
+   "slug": "bluff-view-ms",
    "name": "Bluff View Middle",
    "nces": "551215002844",
    "state": "WI",
@@ -1135,7 +1135,7 @@
    "level": "high"
   },
   {
-   "slug": "boscobel-junior-high",
+   "slug": "boscobel-jhs",
    "name": "Boscobel Junior High",
    "nces": "550150000194",
    "state": "WI",
@@ -1174,7 +1174,7 @@
    "level": "high"
   },
   {
-   "slug": "boyceville-middle",
+   "slug": "boyceville-ms",
    "name": "Boyceville Middle",
    "nces": "550159002460",
    "state": "WI",
@@ -1200,7 +1200,7 @@
    "level": "high"
   },
   {
-   "slug": "bradley-technology-high",
+   "slug": "bradley-technolo-wi",
    "name": "Bradley Technology High",
    "nces": "550960001218",
    "state": "WI",
@@ -1265,7 +1265,7 @@
    "level": "middle"
   },
   {
-   "slug": "brookfield-central-high",
+   "slug": "brookfield-centr-wi",
    "name": "Brookfield Central High",
    "nces": "550177000214",
    "state": "WI",
@@ -1278,7 +1278,7 @@
    "level": "high"
   },
   {
-   "slug": "brookfield-east-high",
+   "slug": "brookfield-e-hs",
    "name": "Brookfield East High",
    "nces": "550177000215",
    "state": "WI",
@@ -1304,7 +1304,7 @@
    "level": "high"
   },
   {
-   "slug": "brown-deer-middle-high",
+   "slug": "brown-deer-middl-wi",
    "name": "Brown Deer Middle/High",
    "nces": "550180000230",
    "state": "WI",
@@ -1356,7 +1356,7 @@
    "level": "middle"
   },
   {
-   "slug": "burlington-high-school-wi",
+   "slug": "burlington-hs-wi",
    "name": "Burlington High School",
    "nces": "550189000237",
    "state": "WI",
@@ -1408,7 +1408,7 @@
    "level": "high"
   },
   {
-   "slug": "cadott-junior-high",
+   "slug": "cadott-jhs",
    "name": "Cadott Junior High",
    "nces": "550204000249",
    "state": "WI",
@@ -1421,7 +1421,7 @@
    "level": "middle"
   },
   {
-   "slug": "cambria-friesland-middle-high",
+   "slug": "cambria-frieslan-wi",
    "name": "Cambria Friesland Middle/High",
    "nces": "550207000250",
    "state": "WI",
@@ -1473,7 +1473,7 @@
    "level": "middle"
   },
   {
-   "slug": "campbellsport-high",
+   "slug": "campbellsport-hs",
    "name": "Campbellsport High",
    "nces": "550216000259",
    "state": "WI",
@@ -1486,7 +1486,7 @@
    "level": "high"
   },
   {
-   "slug": "campbellsport-middle",
+   "slug": "campbellsport-ms",
    "name": "Campbellsport Middle",
    "nces": "550216002484",
    "state": "WI",
@@ -1512,7 +1512,7 @@
    "level": "high"
   },
   {
-   "slug": "career-and-college-academy",
+   "slug": "career-college-acad",
    "name": "Career and College Academy",
    "nces": "550429002520",
    "state": "WI",
@@ -1525,7 +1525,7 @@
    "level": "high"
   },
   {
-   "slug": "carmen-hi-southeast-campus",
+   "slug": "carmen-hi-se",
    "name": "Carmen Hi Southeast Campus",
    "nces": "550960003054",
    "state": "WI",
@@ -1538,7 +1538,7 @@
    "level": "high"
   },
   {
-   "slug": "carmen-high-school-of-science-and-technology-south-campus",
+   "slug": "carmen-high-sci-wi",
    "name": "Carmen High School of Science and Technology South Campus",
    "nces": "550960002755",
    "state": "WI",
@@ -1551,7 +1551,7 @@
    "level": "high"
   },
   {
-   "slug": "carmen-mid-hi-northwest-campus",
+   "slug": "carmen-mid-hi-nw",
    "name": "Carmen Mid/Hi Northwest Campus",
    "nces": "550960002980",
    "state": "WI",
@@ -1564,7 +1564,7 @@
    "level": "high"
   },
   {
-   "slug": "carmen-middle-school-south",
+   "slug": "carmen-middle-s",
    "name": "Carmen Middle School South",
    "nces": "550007603157",
    "state": "WI",
@@ -1590,7 +1590,7 @@
    "level": "high"
   },
   {
-   "slug": "cashton-middle-high",
+   "slug": "cashton-middle-hs",
    "name": "Cashton Middle/High",
    "nces": "550234000263",
    "state": "WI",
@@ -1629,20 +1629,7 @@
    "level": "high"
   },
   {
-   "slug": "cedar-grove-belgium-high",
-   "name": "Cedar Grove-Belgium High",
-   "nces": "550243000267",
-   "state": "WI",
-   "city": "Cedar Grove",
-   "district": "Cedar Grove-Belgium Area School District",
-   "leaid": "5502430",
-   "zip": "53013",
-   "phone": "(920)668-8686",
-   "enrollment": 265,
-   "level": "high"
-  },
-  {
-   "slug": "cedar-grove-belgium-middle",
+   "slug": "cedar-grov-cedar-wi",
    "name": "Cedar Grove-Belgium Middle",
    "nces": "550243001629",
    "state": "WI",
@@ -1653,6 +1640,19 @@
    "phone": "(920)668-8518",
    "enrollment": 252,
    "level": "middle"
+  },
+  {
+   "slug": "cedar-grove-belg-wi",
+   "name": "Cedar Grove-Belgium High",
+   "nces": "550243000267",
+   "state": "WI",
+   "city": "Cedar Grove",
+   "district": "Cedar Grove-Belgium Area School District",
+   "leaid": "5502430",
+   "zip": "53013",
+   "phone": "(920)668-8686",
+   "enrollment": 265,
+   "level": "high"
   },
   {
    "slug": "cedarburg-high",
@@ -1668,20 +1668,7 @@
    "level": "high"
   },
   {
-   "slug": "central-heights-middle-wi",
-   "name": "Central Heights Middle",
-   "nces": "551464003161",
-   "state": "WI",
-   "city": "Sun Prairie",
-   "district": "Sun Prairie Area School District",
-   "leaid": "5514640",
-   "zip": "53590",
-   "phone": "(608)834-8000",
-   "enrollment": 560,
-   "level": "middle"
-  },
-  {
-   "slug": "central-high-la-crosse-wi",
+   "slug": "central-h-la-cro-wi",
    "name": "Central High",
    "nces": "550753000854",
    "state": "WI",
@@ -1694,20 +1681,7 @@
    "level": "high"
   },
   {
-   "slug": "central-high-salem-wi",
-   "name": "Central High",
-   "nces": "551329001751",
-   "state": "WI",
-   "city": "Salem",
-   "district": "Westosha Central UHS School District",
-   "leaid": "5513290",
-   "zip": "53168",
-   "phone": "(262)843-2321",
-   "enrollment": 1309,
-   "level": "high"
-  },
-  {
-   "slug": "central-high-sheboygan-wi",
+   "slug": "central-h-sheboy-wi",
    "name": "Central High",
    "nces": "551365002879",
    "state": "WI",
@@ -1720,7 +1694,7 @@
    "level": "high"
   },
   {
-   "slug": "central-high-west-allis-wi",
+   "slug": "central-h-west-a-wi",
    "name": "Central High",
    "nces": "551626002101",
    "state": "WI",
@@ -1730,6 +1704,32 @@
    "zip": "53227",
    "phone": "(414)604-3110",
    "enrollment": 961,
+   "level": "high"
+  },
+  {
+   "slug": "central-heights-wi",
+   "name": "Central Heights Middle",
+   "nces": "551464003161",
+   "state": "WI",
+   "city": "Sun Prairie",
+   "district": "Sun Prairie Area School District",
+   "leaid": "5514640",
+   "zip": "53590",
+   "phone": "(608)834-8000",
+   "enrollment": 560,
+   "level": "middle"
+  },
+  {
+   "slug": "central-hs-salem-wi",
+   "name": "Central High",
+   "nces": "551329001751",
+   "state": "WI",
+   "city": "Salem",
+   "district": "Westosha Central UHS School District",
+   "leaid": "5513290",
+   "zip": "53168",
+   "phone": "(262)843-2321",
+   "enrollment": 1309,
    "level": "high"
   },
   {
@@ -1746,7 +1746,7 @@
    "level": "middle"
   },
   {
-   "slug": "central-sands-community-high-school",
+   "slug": "central-sands-co-wi",
    "name": "Central Sands Community High School",
    "nces": "551724503386",
    "state": "WI",
@@ -1759,7 +1759,7 @@
    "level": "high"
   },
   {
-   "slug": "central-wisconsin-stem-academy",
+   "slug": "central-wisconsi-wi",
    "name": "Central Wisconsin STEM Academy",
    "nces": "551038002957",
    "state": "WI",
@@ -1772,7 +1772,7 @@
    "level": "middle"
   },
   {
-   "slug": "charles-f-fernandez-center-alt-learning",
+   "slug": "charles-fernande-wi",
    "name": "Charles F Fernandez Center Alt Learning",
    "nces": "551449001116",
    "state": "WI",
@@ -1798,7 +1798,7 @@
    "level": "high"
   },
   {
-   "slug": "chequamegon-middle",
+   "slug": "chequamegon-ms",
    "name": "Chequamegon Middle",
    "nces": "550005802766",
    "state": "WI",
@@ -1811,7 +1811,7 @@
    "level": "middle"
   },
   {
-   "slug": "cherokee-heights-middle",
+   "slug": "cherokee-heights-ms",
    "name": "Cherokee Heights Middle",
    "nces": "550852000922",
    "state": "WI",
@@ -1824,20 +1824,7 @@
    "level": "middle"
   },
   {
-   "slug": "chetek-weyerhaeuser-high",
-   "name": "Chetek-Weyerhaeuser High",
-   "nces": "550006102807",
-   "state": "WI",
-   "city": "Chetek",
-   "district": "Chetek-Weyerhaeuser Area School District",
-   "leaid": "5500061",
-   "zip": "54728",
-   "phone": "(715)924-3137",
-   "enrollment": 254,
-   "level": "high"
-  },
-  {
-   "slug": "chetek-weyerhaeuser-middle",
+   "slug": "chetek-we-chetek-wi",
    "name": "Chetek-Weyerhaeuser Middle",
    "nces": "550006102806",
    "state": "WI",
@@ -1848,6 +1835,19 @@
    "phone": "(715)924-3136",
    "enrollment": 204,
    "level": "middle"
+  },
+  {
+   "slug": "chetek-weyerhaeu-wi",
+   "name": "Chetek-Weyerhaeuser High",
+   "nces": "550006102807",
+   "state": "WI",
+   "city": "Chetek",
+   "district": "Chetek-Weyerhaeuser Area School District",
+   "leaid": "5500061",
+   "zip": "54728",
+   "phone": "(715)924-3137",
+   "enrollment": 254,
+   "level": "high"
   },
   {
    "slug": "chilton-high",
@@ -1876,7 +1876,7 @@
    "level": "middle"
   },
   {
-   "slug": "chippewa-falls-high",
+   "slug": "chippewa-falls-hs",
    "name": "Chippewa Falls High",
    "nces": "550255000282",
    "state": "WI",
@@ -1889,7 +1889,7 @@
    "level": "high"
   },
   {
-   "slug": "chippewa-falls-middle",
+   "slug": "chippewa-falls-ms",
    "name": "Chippewa Falls Middle",
    "nces": "550255000281",
    "state": "WI",
@@ -1902,7 +1902,7 @@
    "level": "middle"
   },
   {
-   "slug": "clark-street-community-school",
+   "slug": "clark-street-comm",
    "name": "Clark Street Community School",
    "nces": "550951002882",
    "state": "WI",
@@ -1967,7 +1967,7 @@
    "level": "high"
   },
   {
-   "slug": "clear-lake-junior-high",
+   "slug": "clear-lake-jhs",
    "name": "Clear Lake Junior High",
    "nces": "550261000293",
    "state": "WI",
@@ -1980,7 +1980,7 @@
    "level": "middle"
   },
   {
-   "slug": "clinton-junior-high",
+   "slug": "clinton-jhs-wi",
    "name": "Clinton Junior High",
    "nces": "550264000297",
    "state": "WI",
@@ -1993,7 +1993,7 @@
    "level": "middle"
   },
   {
-   "slug": "clinton-senior-high-wi",
+   "slug": "clinton-shs-wi",
    "name": "Clinton Senior High",
    "nces": "550264000296",
    "state": "WI",
@@ -2006,7 +2006,7 @@
    "level": "high"
   },
   {
-   "slug": "clintonville-high",
+   "slug": "clintonville-hs",
    "name": "Clintonville High",
    "nces": "550267000302",
    "state": "WI",
@@ -2019,7 +2019,7 @@
    "level": "high"
   },
   {
-   "slug": "clintonville-middle",
+   "slug": "clintonville-ms",
    "name": "Clintonville Middle",
    "nces": "550267000301",
    "state": "WI",
@@ -2032,7 +2032,7 @@
    "level": "middle"
   },
   {
-   "slug": "cochrane-fountain-city-high",
+   "slug": "cochrane-fountai-wi",
    "name": "Cochrane-Fountain City High",
    "nces": "550270000307",
    "state": "WI",
@@ -2136,7 +2136,7 @@
    "level": "middle"
   },
   {
-   "slug": "copper-lake-school",
+   "slug": "copper-lake",
    "name": "Copper Lake School",
    "nces": "550003502110",
    "state": "WI",
@@ -2305,7 +2305,7 @@
    "level": "high"
   },
   {
-   "slug": "cumberland-middle-wi",
+   "slug": "cumberland-ms-wi",
    "name": "Cumberland Middle",
    "nces": "550309000304",
    "state": "WI",
@@ -2331,7 +2331,7 @@
    "level": "high"
   },
   {
-   "slug": "d-c-everest-idea-school",
+   "slug": "d-c-everest-idea",
    "name": "D C Everest Idea School",
    "nces": "551317002885",
    "state": "WI",
@@ -2344,7 +2344,7 @@
    "level": "high"
   },
   {
-   "slug": "d-c-everest-middle",
+   "slug": "d-c-everest-ms",
    "name": "D C Everest Middle",
    "nces": "551317002534",
    "state": "WI",
@@ -2448,7 +2448,7 @@
    "level": "middle"
   },
   {
-   "slug": "deer-creek-intermediate",
+   "slug": "deer-creek-inter-wi",
    "name": "Deer Creek Intermediate",
    "nces": "551326001747",
    "state": "WI",
@@ -2487,7 +2487,7 @@
    "level": "middle"
   },
   {
-   "slug": "delavan-darien-high",
+   "slug": "delavan-darien-hs",
    "name": "Delavan-Darien High",
    "nces": "550364000386",
    "state": "WI",
@@ -2500,7 +2500,7 @@
    "level": "high"
   },
   {
-   "slug": "delavan-darien-technical-school-inc",
+   "slug": "delavan-darien-t-wi",
    "name": "Delavan Darien Technical School Inc",
    "nces": "550364003165",
    "state": "WI",
@@ -2552,7 +2552,7 @@
    "level": "middle"
   },
   {
-   "slug": "destinations-career-academy-of-wisconsin-high",
+   "slug": "destinations-car-wi",
    "name": "Destinations Career Academy of Wisconsin High",
    "nces": "550891003039",
    "state": "WI",
@@ -2565,7 +2565,7 @@
    "level": "high"
   },
   {
-   "slug": "doc-black-river-correctional-ctr",
+   "slug": "doc-black-river-wi",
    "name": "DOC: Black River Correctional Ctr",
    "nces": "550003502116",
    "state": "WI",
@@ -2578,7 +2578,7 @@
    "level": "high"
   },
   {
-   "slug": "doc-chippewa-valley-correctional-treatm-ent-facility",
+   "slug": "doc-chippewa-val-wi",
    "name": "DOC: Chippewa Valley Correctional Treatm ent Facility",
    "nces": "550003503104",
    "state": "WI",
@@ -2591,7 +2591,7 @@
    "level": "high"
   },
   {
-   "slug": "doc-columbia-correctional-institution",
+   "slug": "doc-columbia-cor-wi",
    "name": "DOC: Columbia Correctional Institution",
    "nces": "550003502005",
    "state": "WI",
@@ -2604,7 +2604,7 @@
    "level": "high"
   },
   {
-   "slug": "doc-drug-abuse-correctional-center",
+   "slug": "doc-drug-abuse-c-wi",
    "name": "DOC: Drug Abuse Correctional Center",
    "nces": "550003503163",
    "state": "WI",
@@ -2617,7 +2617,7 @@
    "level": "high"
   },
   {
-   "slug": "doc-felmers-o-chaney-correctional-cent-er",
+   "slug": "doc-felmers-chan-wi",
    "name": "DOC: Felmers O. Chaney Correctional Cent er",
    "nces": "550003502843",
    "state": "WI",
@@ -2630,7 +2630,7 @@
    "level": "high"
   },
   {
-   "slug": "doc-flambeau-correctional-center",
+   "slug": "doc-flambeau-cor-wi",
    "name": "DOC: Flambeau Correctional Center",
    "nces": "550003502634",
    "state": "WI",
@@ -2643,7 +2643,7 @@
    "level": "high"
   },
   {
-   "slug": "doc-fox-lake-correctional-institution",
+   "slug": "doc-fox-lake-cor-wi",
    "name": "DOC: Fox Lake Correctional Institution",
    "nces": "550003502010",
    "state": "WI",
@@ -2656,7 +2656,7 @@
    "level": "high"
   },
   {
-   "slug": "doc-green-bay-correctional-institution",
+   "slug": "doc-green-bay-co-wi",
    "name": "DOC: Green Bay Correctional Institution",
    "nces": "550003501945",
    "state": "WI",
@@ -2669,7 +2669,7 @@
    "level": "high"
   },
   {
-   "slug": "doc-jackson-correctional-institution",
+   "slug": "doc-jackson-corr-wi",
    "name": "DOC: Jackson Correctional Institution",
    "nces": "550003501970",
    "state": "WI",
@@ -2682,7 +2682,7 @@
    "level": "high"
   },
   {
-   "slug": "doc-john-burke-correctional-center",
+   "slug": "doc-john-burke-c-wi",
    "name": "DOC: John Burke Correctional Center",
    "nces": "550003502635",
    "state": "WI",
@@ -2695,7 +2695,7 @@
    "level": "high"
   },
   {
-   "slug": "doc-kettle-moraine-correctional-institu-tion",
+   "slug": "doc-kettle-morai-wi",
    "name": "DOC: Kettle Moraine Correctional Institu tion",
    "nces": "550003502026",
    "state": "WI",
@@ -2708,7 +2708,7 @@
    "level": "high"
   },
   {
-   "slug": "doc-lincoln-hills-copper-lake-school",
+   "slug": "doc-lincoln-hill-wi",
    "name": "DOC: Lincoln Hills/Copper Lake School",
    "nces": "550003502016",
    "state": "WI",
@@ -2721,7 +2721,7 @@
    "level": "high"
   },
   {
-   "slug": "doc-milwaukee-secure-detention-facility",
+   "slug": "doc-milwaukee-se-wi",
    "name": "DOC: Milwaukee Secure Detention Facility",
    "nces": "550003502561",
    "state": "WI",
@@ -2734,7 +2734,7 @@
    "level": "high"
   },
   {
-   "slug": "doc-new-lisbon-correctional-facility",
+   "slug": "doc-new-lisbon-c-wi",
    "name": "DOC: New Lisbon Correctional Facility",
    "nces": "550003502633",
    "state": "WI",
@@ -2747,7 +2747,7 @@
    "level": "high"
   },
   {
-   "slug": "doc-oakhill-correctional-institution",
+   "slug": "doc-oakhill-corr-wi",
    "name": "DOC: Oakhill Correctional Institution",
    "nces": "550003502043",
    "state": "WI",
@@ -2760,7 +2760,7 @@
    "level": "high"
   },
   {
-   "slug": "doc-oshkosh-correctional-institution",
+   "slug": "doc-oshkosh-corr-wi",
    "name": "DOC: Oshkosh Correctional Institution",
    "nces": "550003502052",
    "state": "WI",
@@ -2773,7 +2773,7 @@
    "level": "high"
   },
   {
-   "slug": "doc-prairie-du-chien-correctional-insti-tution",
+   "slug": "doc-prairie-du-c-wi",
    "name": "DOC: Prairie du Chien Correctional Insti tution",
    "nces": "550003502090",
    "state": "WI",
@@ -2786,7 +2786,7 @@
    "level": "high"
   },
   {
-   "slug": "doc-racine-correctional-institution",
+   "slug": "doc-racine-corre-wi",
    "name": "DOC: Racine Correctional Institution",
    "nces": "550003501949",
    "state": "WI",
@@ -2799,7 +2799,7 @@
    "level": "high"
   },
   {
-   "slug": "doc-racine-youthful-offender-correction-al-facility",
+   "slug": "doc-racine-youth-wi",
    "name": "DOC: Racine Youthful Offender Correction al Facility",
    "nces": "550003501965",
    "state": "WI",
@@ -2812,7 +2812,7 @@
    "level": "high"
   },
   {
-   "slug": "doc-redgranite-correctional-institution",
+   "slug": "doc-redgranite-c-wi",
    "name": "DOC: Redgranite Correctional Institution",
    "nces": "550003502233",
    "state": "WI",
@@ -2825,7 +2825,7 @@
    "level": "high"
   },
   {
-   "slug": "doc-robert-e-ellsworth-correctional-cen-ter",
+   "slug": "doc-robert-ellsw-wi",
    "name": "DOC: Robert E Ellsworth Correctional Cen ter",
    "nces": "550003502572",
    "state": "WI",
@@ -2838,7 +2838,7 @@
    "level": "high"
   },
   {
-   "slug": "doc-st-croix-correctional-center",
+   "slug": "doc-st-croix-cor-wi",
    "name": "DOC: St. Croix Correctional Center",
    "nces": "550003502842",
    "state": "WI",
@@ -2851,7 +2851,7 @@
    "level": "high"
   },
   {
-   "slug": "doc-stanley-correctional-institution",
+   "slug": "doc-stanley-corr-wi",
    "name": "DOC: Stanley Correctional Institution",
    "nces": "550003502632",
    "state": "WI",
@@ -2864,7 +2864,7 @@
    "level": "high"
   },
   {
-   "slug": "doc-taycheedah-correctional-institution",
+   "slug": "doc-taycheedah-c-wi",
    "name": "DOC: Taycheedah Correctional Institution",
    "nces": "550003502118",
    "state": "WI",
@@ -2877,7 +2877,7 @@
    "level": "high"
   },
   {
-   "slug": "doc-thompson-correctional-center",
+   "slug": "doc-thompson-cor-wi",
    "name": "DOC: Thompson Correctional Center",
    "nces": "550003502835",
    "state": "WI",
@@ -2890,7 +2890,7 @@
    "level": "high"
   },
   {
-   "slug": "doc-waupun-correctional-institution",
+   "slug": "doc-waupun-corre-wi",
    "name": "DOC: Waupun Correctional Institution",
    "nces": "550003502112",
    "state": "WI",
@@ -2903,7 +2903,7 @@
    "level": "high"
   },
   {
-   "slug": "doc-wisconsin-secure-program-facility",
+   "slug": "doc-wisconsin-se-wi",
    "name": "DOC: Wisconsin Secure Program Facility",
    "nces": "550003502581",
    "state": "WI",
@@ -2955,7 +2955,7 @@
    "level": "high"
   },
   {
-   "slug": "dodgeville-middle",
+   "slug": "dodgeville-ms",
    "name": "Dodgeville Middle",
    "nces": "550369000391",
    "state": "WI",
@@ -2968,7 +2968,7 @@
    "level": "middle"
   },
   {
-   "slug": "dr-howard-fuller-collegiate-academy",
+   "slug": "dr-howard-fuller-wi",
    "name": "Dr Howard Fuller Collegiate Academy",
    "nces": "550006602865",
    "state": "WI",
@@ -2994,7 +2994,7 @@
    "level": "high"
   },
   {
-   "slug": "drummond-junior-high",
+   "slug": "drummond-jhs",
    "name": "Drummond Junior High",
    "nces": "550381000397",
    "state": "WI",
@@ -3007,7 +3007,7 @@
    "level": "middle"
   },
   {
-   "slug": "durand-middle-high",
+   "slug": "durand-middle-hs",
    "name": "Durand Middle/High",
    "nces": "550384000136",
    "state": "WI",
@@ -3020,7 +3020,7 @@
    "level": "high"
   },
   {
-   "slug": "eachieve-academy-wisconsin",
+   "slug": "eachieve-acad-wi-wi",
    "name": "EAchieve Academy - Wisconsin",
    "nces": "551578003380",
    "state": "WI",
@@ -3046,7 +3046,7 @@
    "level": "high"
   },
   {
-   "slug": "east-high-appleton-wi",
+   "slug": "east-high-applet-wi",
    "name": "East High",
    "nces": "550039000047",
    "state": "WI",
@@ -3059,7 +3059,7 @@
    "level": "high"
   },
   {
-   "slug": "east-high-green-bay-wi",
+   "slug": "east-high-green-wi",
    "name": "East High",
    "nces": "550582000618",
    "state": "WI",
@@ -3072,7 +3072,7 @@
    "level": "high"
   },
   {
-   "slug": "east-high-madison-wi",
+   "slug": "east-high-madiso-wi",
    "name": "East High",
    "nces": "550852000925",
    "state": "WI",
@@ -3098,7 +3098,7 @@
    "level": "high"
   },
   {
-   "slug": "east-high-wauwatosa-wi",
+   "slug": "east-high-wauwat-wi",
    "name": "East High",
    "nces": "551599002077",
    "state": "WI",
@@ -3111,7 +3111,7 @@
    "level": "high"
   },
   {
-   "slug": "east-high-west-bend-wi",
+   "slug": "east-high-west-b-wi",
    "name": "East High",
    "nces": "551629002128",
    "state": "WI",
@@ -3202,7 +3202,7 @@
    "level": "middle"
   },
   {
-   "slug": "edison-middle-green-bay-wi",
+   "slug": "edison-ms-green-wi",
    "name": "Edison Middle",
    "nces": "550582000619",
    "state": "WI",
@@ -3215,7 +3215,7 @@
    "level": "middle"
   },
   {
-   "slug": "edison-middle-janesville-wi",
+   "slug": "edison-ms-janesv-wi",
    "name": "Edison Middle",
    "nces": "550702000758",
    "state": "WI",
@@ -3241,7 +3241,7 @@
    "level": "middle"
   },
   {
-   "slug": "eisenhower-middle-high",
+   "slug": "eisenhower-middl-wi",
    "name": "Eisenhower Middle/High",
    "nces": "551047001366",
    "state": "WI",
@@ -3293,7 +3293,7 @@
    "level": "high"
   },
   {
-   "slug": "eleva-strum-middle",
+   "slug": "eleva-strum-ms",
    "name": "Eleva-Strum Middle",
    "nces": "550420003081",
    "state": "WI",
@@ -3332,7 +3332,7 @@
    "level": "middle"
   },
   {
-   "slug": "elkhart-lake-high",
+   "slug": "elkhart-lake-hs",
    "name": "Elkhart Lake High",
    "nces": "550426000456",
    "state": "WI",
@@ -3345,7 +3345,7 @@
    "level": "high"
   },
   {
-   "slug": "elkhorn-area-high",
+   "slug": "elkhorn-area-hs",
    "name": "Elkhorn Area High",
    "nces": "550429000459",
    "state": "WI",
@@ -3358,7 +3358,7 @@
    "level": "high"
   },
   {
-   "slug": "elkhorn-area-middle",
+   "slug": "elkhorn-area-ms",
    "name": "Elkhorn Area Middle",
    "nces": "550429000460",
    "state": "WI",
@@ -3423,7 +3423,7 @@
    "level": "middle"
   },
   {
-   "slug": "endeavor-charter-school",
+   "slug": "endeavor-charter",
    "name": "Endeavor Charter School",
    "nces": "551575002981",
    "state": "WI",
@@ -3436,7 +3436,7 @@
    "level": "high"
   },
   {
-   "slug": "enrich-excel-achieve-learning-academy",
+   "slug": "enrich-excel-ach-wi",
    "name": "Enrich Excel Achieve Learning Academy",
    "nces": "551590002747",
    "state": "WI",
@@ -3501,7 +3501,7 @@
    "level": "high"
   },
   {
-   "slug": "ezekiel-gillespie-middle-school",
+   "slug": "ezekiel-gillespi-wi",
    "name": "Ezekiel Gillespie Middle School",
    "nces": "550852000938",
    "state": "WI",
@@ -3540,7 +3540,7 @@
    "level": "high"
   },
   {
-   "slug": "fall-creek-middle",
+   "slug": "fall-creek-ms",
    "name": "Fall Creek Middle",
    "nces": "550450000482",
    "state": "WI",
@@ -3566,7 +3566,7 @@
    "level": "high"
   },
   {
-   "slug": "farnsworth-middle",
+   "slug": "farnsworth-ms-wi",
    "name": "Farnsworth Middle",
    "nces": "551365001783",
    "state": "WI",
@@ -3670,7 +3670,7 @@
    "level": "high"
   },
   {
-   "slug": "fond-du-lac-stem-academy",
+   "slug": "fond-du-lac-stem-wi",
    "name": "Fond du Lac STEM Academy",
    "nces": "550468002966",
    "state": "WI",
@@ -3683,7 +3683,7 @@
    "level": "high"
   },
   {
-   "slug": "forest-park-middle-wi",
+   "slug": "forest-park-ms-wi",
    "name": "Forest Park Middle",
    "nces": "550483000521",
    "state": "WI",
@@ -3696,7 +3696,7 @@
    "level": "middle"
   },
   {
-   "slug": "fort-atkinson-high",
+   "slug": "fort-atkinson-hs",
    "name": "Fort Atkinson High",
    "nces": "550474000510",
    "state": "WI",
@@ -3709,7 +3709,7 @@
    "level": "high"
   },
   {
-   "slug": "fort-atkinson-middle",
+   "slug": "fort-atkinson-ms",
    "name": "Fort Atkinson Middle",
    "nces": "550474000512",
    "state": "WI",
@@ -3722,7 +3722,7 @@
    "level": "middle"
   },
   {
-   "slug": "fox-cities-leadership-academy",
+   "slug": "fox-cities-leade-wi",
    "name": "Fox Cities Leadership Academy",
    "nces": "550039002724",
    "state": "WI",
@@ -3761,7 +3761,7 @@
    "level": "middle"
   },
   {
-   "slug": "foxview-intermediate",
+   "slug": "foxview-intermed-wi",
    "name": "Foxview Intermediate",
    "nces": "550321002488",
    "state": "WI",
@@ -3774,7 +3774,7 @@
    "level": "middle"
   },
   {
-   "slug": "fran-fruzen-intermediate",
+   "slug": "fran-fruzen-inte-wi",
    "name": "Fran Fruzen Intermediate",
    "nces": "550105003011",
    "state": "WI",
@@ -3787,7 +3787,7 @@
    "level": "middle"
   },
   {
-   "slug": "frank-lloyd-wright-intermediate",
+   "slug": "frank-lloyd-wrig-wi",
    "name": "Frank Lloyd Wright Intermediate",
    "nces": "551626002102",
    "state": "WI",
@@ -3813,20 +3813,7 @@
    "level": "high"
   },
   {
-   "slug": "franklin-middle-green-bay-wi",
-   "name": "Franklin Middle",
-   "nces": "550582000623",
-   "state": "WI",
-   "city": "Green Bay",
-   "district": "Green Bay Area Public School District",
-   "leaid": "5505820",
-   "zip": "54303",
-   "phone": "(920)492-2670",
-   "enrollment": 560,
-   "level": "middle"
-  },
-  {
-   "slug": "franklin-middle-janesville-wi",
+   "slug": "franklin-janesv-wi",
    "name": "Franklin Middle",
    "nces": "550702000759",
    "state": "WI",
@@ -3839,7 +3826,20 @@
    "level": "middle"
   },
   {
-   "slug": "frederic-6-12-school",
+   "slug": "franklin-m-green-wi",
+   "name": "Franklin Middle",
+   "nces": "550582000623",
+   "state": "WI",
+   "city": "Green Bay",
+   "district": "Green Bay Area Public School District",
+   "leaid": "5505820",
+   "zip": "54303",
+   "phone": "(920)492-2670",
+   "enrollment": 560,
+   "level": "middle"
+  },
+  {
+   "slug": "frederic-6-12",
    "name": "Frederic 6-12 School",
    "nces": "550486000526",
    "state": "WI",
@@ -3878,7 +3878,7 @@
    "level": "middle"
   },
   {
-   "slug": "fremont-stem-academy-inc",
+   "slug": "fremont-stem-aca-wi",
    "name": "Fremont STEM Academy Inc.",
    "nces": "551650003172",
    "state": "WI",
@@ -3891,20 +3891,7 @@
    "level": "middle"
   },
   {
-   "slug": "galesville-ettrick-trempealeau-high",
-   "name": "Galesville-Ettrick-Trempealeau High",
-   "nces": "550496000536",
-   "state": "WI",
-   "city": "Galesville",
-   "district": "Galesville-Ettrick-Trempealeau School District",
-   "leaid": "5504960",
-   "zip": "54630",
-   "phone": "(608)582-2291",
-   "enrollment": 411,
-   "level": "high"
-  },
-  {
-   "slug": "galesville-ettrick-trempealeau-middle",
+   "slug": "galesvill-galesv-wi",
    "name": "Galesville-Ettrick-Trempealeau Middle",
    "nces": "550496000537",
    "state": "WI",
@@ -3917,20 +3904,20 @@
    "level": "middle"
   },
   {
-   "slug": "george-d-warriner-high-school-for-personalized-learning",
-   "name": "George D Warriner High School for Personalized Learning",
-   "nces": "551365002695",
+   "slug": "galesville-ettri-wi",
+   "name": "Galesville-Ettrick-Trempealeau High",
+   "nces": "550496000536",
    "state": "WI",
-   "city": "Sheboygan",
-   "district": "Sheboygan Area School District",
-   "leaid": "5513650",
-   "zip": "53081",
-   "phone": "(920)459-0945",
-   "enrollment": 123,
+   "city": "Galesville",
+   "district": "Galesville-Ettrick-Trempealeau School District",
+   "leaid": "5504960",
+   "zip": "54630",
+   "phone": "(608)582-2291",
+   "enrollment": 411,
    "level": "high"
   },
   {
-   "slug": "george-d-warriner-middle",
+   "slug": "george-warriner-ms",
    "name": "George D Warriner Middle",
    "nces": "551365002900",
    "state": "WI",
@@ -3941,6 +3928,19 @@
    "phone": "(920)459-0945",
    "enrollment": 43,
    "level": "middle"
+  },
+  {
+   "slug": "george-warriner-wi",
+   "name": "George D Warriner High School for Personalized Learning",
+   "nces": "551365002695",
+   "state": "WI",
+   "city": "Sheboygan",
+   "district": "Sheboygan Area School District",
+   "leaid": "5513650",
+   "zip": "53081",
+   "phone": "(920)459-0945",
+   "enrollment": 123,
+   "level": "high"
   },
   {
    "slug": "germantown-high-wi",
@@ -4060,7 +4060,7 @@
    "level": "middle"
   },
   {
-   "slug": "glacial-drumlin-school",
+   "slug": "glacial-drumlin",
    "name": "Glacial Drumlin School",
    "nces": "550981001293",
    "state": "WI",
@@ -4073,7 +4073,7 @@
    "level": "middle"
   },
   {
-   "slug": "glacier-creek-middle",
+   "slug": "glacier-creek-ms",
    "name": "Glacier Creek Middle",
    "nces": "550951000754",
    "state": "WI",
@@ -4086,7 +4086,7 @@
    "level": "middle"
   },
   {
-   "slug": "glen-hills-middle",
+   "slug": "glen-hills-ms",
    "name": "Glen Hills Middle",
    "nces": "550546000575",
    "state": "WI",
@@ -4099,7 +4099,7 @@
    "level": "middle"
   },
   {
-   "slug": "glenwood-city-high",
+   "slug": "glenwood-city-hs",
    "name": "Glenwood City High",
    "nces": "550552000587",
    "state": "WI",
@@ -4112,7 +4112,7 @@
    "level": "high"
   },
   {
-   "slug": "glenwood-city-middle",
+   "slug": "glenwood-city-ms",
    "name": "Glenwood City Middle",
    "nces": "550552000588",
    "state": "WI",
@@ -4138,7 +4138,7 @@
    "level": "high"
   },
   {
-   "slug": "gordon-correctional-center",
+   "slug": "gordon-correctio-wi",
    "name": "Gordon Correctional Center",
    "nces": "550003502836",
    "state": "WI",
@@ -4203,7 +4203,7 @@
    "level": "high"
   },
   {
-   "slug": "grantsburg-middle",
+   "slug": "grantsburg-ms",
    "name": "Grantsburg Middle",
    "nces": "550567000603",
    "state": "WI",
@@ -4229,7 +4229,7 @@
    "level": "high"
   },
   {
-   "slug": "green-tree-preparatory-academy",
+   "slug": "green-tree-prep-wi",
    "name": "Green Tree Preparatory Academy",
    "nces": "550960003111",
    "state": "WI",
@@ -4281,7 +4281,7 @@
    "level": "high"
   },
   {
-   "slug": "greenfield-middle-wi",
+   "slug": "greenfield-ms-wi",
    "name": "Greenfield Middle",
    "nces": "550594000654",
    "state": "WI",
@@ -4294,7 +4294,7 @@
    "level": "middle"
   },
   {
-   "slug": "greenville-middle-wi",
+   "slug": "greenville-ms-wi",
    "name": "Greenville Middle",
    "nces": "550660002573",
    "state": "WI",
@@ -4359,32 +4359,6 @@
    "level": "high"
   },
   {
-   "slug": "hamilton-high-milwaukee-wi",
-   "name": "Hamilton High",
-   "nces": "550960001180",
-   "state": "WI",
-   "city": "Milwaukee",
-   "district": "Milwaukee School District",
-   "leaid": "5509600",
-   "zip": "53220",
-   "phone": "(414)327-9300",
-   "enrollment": 1472,
-   "level": "high"
-  },
-  {
-   "slug": "hamilton-high-sussex-wi",
-   "name": "Hamilton High",
-   "nces": "550603000664",
-   "state": "WI",
-   "city": "Sussex",
-   "district": "Hamilton School District",
-   "leaid": "5506030",
-   "zip": "53089",
-   "phone": "(262)246-6471",
-   "enrollment": 1577,
-   "level": "high"
-  },
-  {
    "slug": "hamilton-middle-wi",
    "name": "Hamilton Middle",
    "nces": "550852000966",
@@ -4398,7 +4372,33 @@
    "level": "middle"
   },
   {
-   "slug": "harborside-academy",
+   "slug": "hamilton-milwau-wi",
+   "name": "Hamilton High",
+   "nces": "550960001180",
+   "state": "WI",
+   "city": "Milwaukee",
+   "district": "Milwaukee School District",
+   "leaid": "5509600",
+   "zip": "53220",
+   "phone": "(414)327-9300",
+   "enrollment": 1472,
+   "level": "high"
+  },
+  {
+   "slug": "hamilton-sussex-wi",
+   "name": "Hamilton High",
+   "nces": "550603000664",
+   "state": "WI",
+   "city": "Sussex",
+   "district": "Hamilton School District",
+   "leaid": "5506030",
+   "zip": "53089",
+   "phone": "(262)246-6471",
+   "enrollment": 1577,
+   "level": "high"
+  },
+  {
+   "slug": "harborside-acad",
    "name": "Harborside Academy",
    "nces": "550732002754",
    "state": "WI",
@@ -4411,7 +4411,7 @@
    "level": "high"
   },
   {
-   "slug": "harold-s-vincent-school-of-agricultural-science",
+   "slug": "harold-vincent-a-wi",
    "name": "Harold S Vincent School of Agricultural Science",
    "nces": "550960002272",
    "state": "WI",
@@ -4437,7 +4437,7 @@
    "level": "high"
   },
   {
-   "slug": "harvest-intermediate-school",
+   "slug": "harvest-is",
    "name": "Harvest Intermediate School",
    "nces": "550318003152",
    "state": "WI",
@@ -4476,20 +4476,7 @@
    "level": "middle"
   },
   {
-   "slug": "high-marq-environmental-charter-school",
-   "name": "High Marq Environmental Charter School",
-   "nces": "550987002821",
-   "state": "WI",
-   "city": "Montello",
-   "district": "Montello School District",
-   "leaid": "5509870",
-   "zip": "53949",
-   "phone": "(608)297-7617",
-   "enrollment": 33,
-   "level": "high"
-  },
-  {
-   "slug": "high-school-of-health-sciences",
+   "slug": "high-health-sci",
    "name": "High School of Health Sciences",
    "nces": "550351002988",
    "state": "WI",
@@ -4502,7 +4489,20 @@
    "level": "high"
   },
   {
-   "slug": "highland-community-high",
+   "slug": "high-marq-enviro-wi",
+   "name": "High Marq Environmental Charter School",
+   "nces": "550987002821",
+   "state": "WI",
+   "city": "Montello",
+   "district": "Montello School District",
+   "leaid": "5509870",
+   "zip": "53949",
+   "phone": "(608)297-7617",
+   "enrollment": 33,
+   "level": "high"
+  },
+  {
+   "slug": "highland-comm-hs",
    "name": "Highland Community High",
    "nces": "550642000699",
    "state": "WI",
@@ -4515,7 +4515,7 @@
    "level": "high"
   },
   {
-   "slug": "highland-community-middle",
+   "slug": "highland-comm-ms",
    "name": "Highland Community Middle",
    "nces": "550642002829",
    "state": "WI",
@@ -4645,6 +4645,32 @@
    "level": "middle"
   },
   {
+   "slug": "horace-ma-sheboy-wi",
+   "name": "Horace Mann Middle",
+   "nces": "551365001785",
+   "state": "WI",
+   "city": "Sheboygan",
+   "district": "Sheboygan Area School District",
+   "leaid": "5513650",
+   "zip": "53081",
+   "phone": "(920)459-3666",
+   "enrollment": 617,
+   "level": "middle"
+  },
+  {
+   "slug": "horace-ma-wausau-wi",
+   "name": "Horace Mann Middle",
+   "nces": "551590000544",
+   "state": "WI",
+   "city": "Wausau",
+   "district": "Wausau School District",
+   "leaid": "5515900",
+   "zip": "54403",
+   "phone": "(715)261-0725",
+   "enrollment": 635,
+   "level": "middle"
+  },
+  {
    "slug": "horace-mann-high",
    "name": "Horace Mann High",
    "nces": "551074001399",
@@ -4658,33 +4684,7 @@
    "level": "high"
   },
   {
-   "slug": "horace-mann-middle-sheboygan-wi",
-   "name": "Horace Mann Middle",
-   "nces": "551365001785",
-   "state": "WI",
-   "city": "Sheboygan",
-   "district": "Sheboygan Area School District",
-   "leaid": "5513650",
-   "zip": "53081",
-   "phone": "(920)459-3666",
-   "enrollment": 617,
-   "level": "middle"
-  },
-  {
-   "slug": "horace-mann-middle-wausau-wi",
-   "name": "Horace Mann Middle",
-   "nces": "551590000544",
-   "state": "WI",
-   "city": "Wausau",
-   "district": "Wausau School District",
-   "leaid": "5515900",
-   "zip": "54403",
-   "phone": "(715)261-0725",
-   "enrollment": 635,
-   "level": "middle"
-  },
-  {
-   "slug": "horicon-high-school",
+   "slug": "horicon-hs",
    "name": "Horicon High School",
    "nces": "550657000712",
    "state": "WI",
@@ -4697,7 +4697,7 @@
    "level": "high"
   },
   {
-   "slug": "horicon-middle-school",
+   "slug": "horicon-ms",
    "name": "Horicon Middle School",
    "nces": "550657000713",
    "state": "WI",
@@ -4749,7 +4749,7 @@
    "level": "high"
   },
   {
-   "slug": "hortonville-middle",
+   "slug": "hortonville-ms",
    "name": "Hortonville Middle",
    "nces": "550660002408",
    "state": "WI",
@@ -4762,7 +4762,7 @@
    "level": "middle"
   },
   {
-   "slug": "howards-grove-high",
+   "slug": "howards-grove-hs",
    "name": "Howards Grove High",
    "nces": "550666000721",
    "state": "WI",
@@ -4775,7 +4775,7 @@
    "level": "high"
   },
   {
-   "slug": "howards-grove-middle",
+   "slug": "howards-grove-ms",
    "name": "Howards Grove Middle",
    "nces": "550666000563",
    "state": "WI",
@@ -4814,7 +4814,7 @@
    "level": "middle"
   },
   {
-   "slug": "hudson-virtual-charter-school",
+   "slug": "hudson-virtual-ch",
    "name": "Hudson Virtual Charter School",
    "nces": "550669003129",
    "state": "WI",
@@ -4853,7 +4853,7 @@
    "level": "high"
   },
   {
-   "slug": "ilead-charter-sch",
+   "slug": "ilead-ch-sch",
    "name": "ILEAD Charter Sch",
    "nces": "550885002863",
    "state": "WI",
@@ -4866,7 +4866,7 @@
    "level": "high"
   },
   {
-   "slug": "independence-high-wi",
+   "slug": "independence-hs-wi",
    "name": "Independence High",
    "nces": "550681000740",
    "state": "WI",
@@ -4879,7 +4879,7 @@
    "level": "high"
   },
   {
-   "slug": "independence-middle-wi",
+   "slug": "independence-ms-wi",
    "name": "Independence Middle",
    "nces": "550681002990",
    "state": "WI",
@@ -4892,7 +4892,7 @@
    "level": "middle"
   },
   {
-   "slug": "indian-mound-middle",
+   "slug": "indian-mound-ms",
    "name": "Indian Mound Middle",
    "nces": "550891001036",
    "state": "WI",
@@ -4905,7 +4905,7 @@
    "level": "middle"
   },
   {
-   "slug": "indian-trail-high-school-and-academy",
+   "slug": "indian-trail-hig-wi",
    "name": "Indian Trail High School and Academy",
    "nces": "550732001461",
    "state": "WI",
@@ -4918,7 +4918,7 @@
    "level": "high"
   },
   {
-   "slug": "innovations-stem-academy",
+   "slug": "innovations-stem-wi",
    "name": "Innovations STEM Academy",
    "nces": "551416003001",
    "state": "WI",
@@ -4931,7 +4931,7 @@
    "level": "middle"
   },
   {
-   "slug": "innovative-and-alternative-middle",
+   "slug": "innovative-alter-wi",
    "name": "Innovative and Alternative Middle",
    "nces": "550852002909",
    "state": "WI",
@@ -4957,7 +4957,7 @@
    "level": "high"
   },
   {
-   "slug": "insight-school-of-wisconsin-high",
+   "slug": "insight-wisconsi-wi",
    "name": "Insight School of Wisconsin High",
    "nces": "550891003067",
    "state": "WI",
@@ -4970,7 +4970,7 @@
    "level": "high"
   },
   {
-   "slug": "iola-scandinavia-high",
+   "slug": "iola-scandinavia-hs",
    "name": "Iola-Scandinavia High",
    "nces": "550684000742",
    "state": "WI",
@@ -5022,7 +5022,7 @@
    "level": "middle"
   },
   {
-   "slug": "j-c-mckenna-middle",
+   "slug": "j-c-mckenna-ms",
    "name": "J C McKenna Middle",
    "nces": "550444000479",
    "state": "WI",
@@ -5035,7 +5035,7 @@
    "level": "middle"
   },
   {
-   "slug": "jack-young-middle",
+   "slug": "jack-young-ms",
    "name": "Jack Young Middle",
    "nces": "550081000102",
    "state": "WI",
@@ -5048,7 +5048,7 @@
    "level": "middle"
   },
   {
-   "slug": "james-e-dottke-project-based-learning-high-school",
+   "slug": "james-dottke-pro-wi",
    "name": "James E Dottke Project-Based Learning High School",
    "nces": "551626002490",
    "state": "WI",
@@ -5061,7 +5061,7 @@
    "level": "high"
   },
   {
-   "slug": "james-madison-academic-campus",
+   "slug": "james-madison-ac-wi",
    "name": "James Madison Academic Campus",
    "nces": "550960002700",
    "state": "WI",
@@ -5074,7 +5074,7 @@
    "level": "high"
   },
   {
-   "slug": "james-williams-middle",
+   "slug": "james-williams-ms",
    "name": "James Williams Middle",
    "nces": "551272001677",
    "state": "WI",
@@ -5087,7 +5087,7 @@
    "level": "middle"
   },
   {
-   "slug": "james-wright-middle",
+   "slug": "james-wright-ms",
    "name": "James Wright Middle",
    "nces": "550852000373",
    "state": "WI",
@@ -5126,7 +5126,7 @@
    "level": "middle"
   },
   {
-   "slug": "john-dewey-academy-of-learning",
+   "slug": "john-dewey-acad-wi",
    "name": "John Dewey Academy of Learning",
    "nces": "550582002857",
    "state": "WI",
@@ -5139,7 +5139,7 @@
    "level": "high"
   },
   {
-   "slug": "john-edwards-high",
+   "slug": "john-edwards-hs",
    "name": "John Edwards High",
    "nces": "551197001564",
    "state": "WI",
@@ -5152,7 +5152,7 @@
    "level": "high"
   },
   {
-   "slug": "john-edwards-middle",
+   "slug": "john-edwards-ms",
    "name": "John Edwards Middle",
    "nces": "551197000580",
    "state": "WI",
@@ -5204,7 +5204,7 @@
    "level": "high"
   },
   {
-   "slug": "kaleidoscope-academy",
+   "slug": "kaleidoscope-acad",
    "name": "Kaleidoscope Academy",
    "nces": "550039002759",
    "state": "WI",
@@ -5217,7 +5217,7 @@
    "level": "middle"
   },
   {
-   "slug": "karcher-middle-school",
+   "slug": "karcher-ms",
    "name": "Karcher Middle School",
    "nces": "550189000238",
    "state": "WI",
@@ -5256,7 +5256,7 @@
    "level": "middle"
   },
   {
-   "slug": "kenosha-high-school-of-technology-enhanced-curriculum",
+   "slug": "kenosha-high-tec-wi",
    "name": "Kenosha High School of Technology Enhanced Curriculum",
    "nces": "551724603387",
    "state": "WI",
@@ -5269,7 +5269,7 @@
    "level": "high"
   },
   {
-   "slug": "kettle-moraine-high",
+   "slug": "kettle-moraine-hs",
    "name": "Kettle Moraine High",
    "nces": "550351000376",
    "state": "WI",
@@ -5282,7 +5282,7 @@
    "level": "high"
   },
   {
-   "slug": "kettle-moraine-middle",
+   "slug": "kettle-moraine-ms",
    "name": "Kettle Moraine Middle",
    "nces": "550351000377",
    "state": "WI",
@@ -5412,7 +5412,7 @@
    "level": "high"
   },
   {
-   "slug": "king-international",
+   "slug": "king-intl",
    "name": "King International",
    "nces": "550960001199",
    "state": "WI",
@@ -5425,7 +5425,7 @@
    "level": "high"
   },
   {
-   "slug": "king-international-baccalaureate-middle",
+   "slug": "king-intl-baccal-wi",
    "name": "King International Baccalaureate Middle",
    "nces": "550960002961",
    "state": "WI",
@@ -5490,7 +5490,7 @@
    "level": "middle"
   },
   {
-   "slug": "koshkonong-trails-school",
+   "slug": "koshkonong-trails",
    "name": "Koshkonong Trails School",
    "nces": "550210003093",
    "state": "WI",
@@ -5516,7 +5516,7 @@
    "level": "middle"
   },
   {
-   "slug": "la-crosse-polytechnic-school",
+   "slug": "la-crosse-polyte-wi",
    "name": "La Crosse Polytechnic School",
    "nces": "550753002887",
    "state": "WI",
@@ -5568,7 +5568,7 @@
    "level": "high"
   },
   {
-   "slug": "lad-lake-synergy-school",
+   "slug": "lad-lake-synergy",
    "name": "Lad Lake Synergy School",
    "nces": "550960002567",
    "state": "WI",
@@ -5620,7 +5620,7 @@
    "level": "high"
   },
   {
-   "slug": "lake-denoon-middle",
+   "slug": "lake-denoon-ms",
    "name": "Lake Denoon Middle",
    "nces": "551017001850",
    "state": "WI",
@@ -5633,7 +5633,7 @@
    "level": "middle"
   },
   {
-   "slug": "lake-geneva-middle",
+   "slug": "lake-geneva-ms",
    "name": "Lake Geneva Middle",
    "nces": "550762000881",
    "state": "WI",
@@ -5646,7 +5646,7 @@
    "level": "middle"
   },
   {
-   "slug": "lake-holcombe-middle",
+   "slug": "lake-holcombe-ms",
    "name": "Lake Holcombe Middle",
    "nces": "550768003166",
    "state": "WI",
@@ -5672,7 +5672,7 @@
    "level": "high"
   },
   {
-   "slug": "lake-mills-middle",
+   "slug": "lake-mills-ms-wi",
    "name": "Lake Mills Middle",
    "nces": "550771000888",
    "state": "WI",
@@ -5685,7 +5685,7 @@
    "level": "middle"
   },
   {
-   "slug": "lake-shore-middle",
+   "slug": "lake-shore-ms-wi",
    "name": "Lake Shore Middle",
    "nces": "550913001086",
    "state": "WI",
@@ -5711,7 +5711,7 @@
    "level": "high"
   },
   {
-   "slug": "lakeland-star-acad-lsa",
+   "slug": "lakeland-star-ac-wi",
    "name": "Lakeland STAR Acad (LSA)",
    "nces": "550963003090",
    "state": "WI",
@@ -5724,7 +5724,7 @@
    "level": "high"
   },
   {
-   "slug": "lakeland-star-school-strong-talented-adventurous-remarkable",
+   "slug": "lakeland-star-st-wi",
    "name": "Lakeland STAR School--Strong Talented Adventurous Remarkable",
    "nces": "550969003083",
    "state": "WI",
@@ -5737,7 +5737,7 @@
    "level": "middle"
   },
   {
-   "slug": "lakeview-technology-academy",
+   "slug": "lakeview-technol-wi",
    "name": "Lakeview Technology Academy",
    "nces": "550732001462",
    "state": "WI",
@@ -5815,7 +5815,7 @@
    "level": "high"
   },
   {
-   "slug": "lemonweir-academy",
+   "slug": "lemonweir-acad",
    "name": "Lemonweir Academy",
    "nces": "550885003167",
    "state": "WI",
@@ -5867,7 +5867,7 @@
    "level": "middle"
   },
   {
-   "slug": "lighthouse-academy-wi",
+   "slug": "lighthouse-acad-wi",
    "name": "Lighthouse Academy",
    "nces": "551365003407",
    "state": "WI",
@@ -5880,7 +5880,7 @@
    "level": "high"
   },
   {
-   "slug": "lincoln-high-manitowoc-wi",
+   "slug": "lincoln-h-manito-wi",
    "name": "Lincoln High",
    "nces": "550861000976",
    "state": "WI",
@@ -5893,7 +5893,7 @@
    "level": "high"
   },
   {
-   "slug": "lincoln-high-wisconsin-rapids-wi",
+   "slug": "lincoln-h-wiscon-wi",
    "name": "Lincoln High",
    "nces": "551707002209",
    "state": "WI",
@@ -5906,7 +5906,7 @@
    "level": "high"
   },
   {
-   "slug": "lincoln-jr-sr-high-school",
+   "slug": "lincoln-jr-sr-hs-wi",
    "name": "Lincoln Jr/Sr High School",
    "nces": "550021000020",
    "state": "WI",
@@ -5932,7 +5932,7 @@
    "level": "middle"
   },
   {
-   "slug": "lineville-intermediate",
+   "slug": "lineville-interm-wi",
    "name": "Lineville Intermediate",
    "nces": "550663002456",
    "state": "WI",
@@ -5945,7 +5945,7 @@
    "level": "middle"
   },
   {
-   "slug": "little-chute-career-pathways-academy",
+   "slug": "little-chute-car-wi",
    "name": "Little Chute Career Pathways Academy",
    "nces": "550816002905",
    "state": "WI",
@@ -5958,7 +5958,7 @@
    "level": "high"
   },
   {
-   "slug": "little-chute-high",
+   "slug": "little-chute-hs",
    "name": "Little Chute High",
    "nces": "550816000901",
    "state": "WI",
@@ -5971,7 +5971,7 @@
    "level": "high"
   },
   {
-   "slug": "little-chute-intermediate",
+   "slug": "little-chute-int-wi",
    "name": "Little Chute Intermediate",
    "nces": "550816002858",
    "state": "WI",
@@ -5984,7 +5984,7 @@
    "level": "middle"
   },
   {
-   "slug": "little-chute-middle",
+   "slug": "little-chute-ms",
    "name": "Little Chute Middle",
    "nces": "550816000902",
    "state": "WI",
@@ -6101,7 +6101,7 @@
    "level": "middle"
   },
   {
-   "slug": "longfellow-middle-la-crosse-wi",
+   "slug": "longfello-la-cro-wi",
    "name": "Longfellow Middle",
    "nces": "550753000866",
    "state": "WI",
@@ -6114,7 +6114,7 @@
    "level": "middle"
   },
   {
-   "slug": "longfellow-middle-wauwatosa-wi",
+   "slug": "longfello-wauwat-wi",
    "name": "Longfellow Middle",
    "nces": "551599002083",
    "state": "WI",
@@ -6140,7 +6140,7 @@
    "level": "high"
   },
   {
-   "slug": "loyal-middle-school",
+   "slug": "loyal-ms",
    "name": "Loyal Middle School",
    "nces": "550825000913",
    "state": "WI",
@@ -6179,7 +6179,7 @@
    "level": "middle"
   },
   {
-   "slug": "luxemburg-casco-high",
+   "slug": "luxemburg-casco-hs",
    "name": "Luxemburg-Casco High",
    "nces": "550834000918",
    "state": "WI",
@@ -6192,7 +6192,7 @@
    "level": "high"
   },
   {
-   "slug": "luxemburg-casco-middle",
+   "slug": "luxemburg-casco-ms",
    "name": "Luxemburg-Casco Middle",
    "nces": "550834000917",
    "state": "WI",
@@ -6244,7 +6244,7 @@
    "level": "middle"
   },
   {
-   "slug": "maple-dale-school",
+   "slug": "maple-dale",
    "name": "Maple Dale School",
    "nces": "550477000516",
    "state": "WI",
@@ -6257,7 +6257,7 @@
    "level": "middle"
   },
   {
-   "slug": "mapleview-intermediate",
+   "slug": "mapleview-interm-wi",
    "name": "Mapleview Intermediate",
    "nces": "550747002642",
    "state": "WI",
@@ -6296,7 +6296,7 @@
    "level": "high"
   },
   {
-   "slug": "marathon-venture-academy",
+   "slug": "marathon-venture-wi",
    "name": "Marathon Venture Academy",
    "nces": "550867002893",
    "state": "WI",
@@ -6374,33 +6374,7 @@
    "level": "middle"
   },
   {
-   "slug": "marshall-high-marshall-wi",
-   "name": "Marshall High",
-   "nces": "550879001013",
-   "state": "WI",
-   "city": "Marshall",
-   "district": "Marshall School District",
-   "leaid": "5508790",
-   "zip": "53559",
-   "phone": "(608)655-1310",
-   "enrollment": 281,
-   "level": "high"
-  },
-  {
-   "slug": "marshall-high-milwaukee-wi",
-   "name": "Marshall High",
-   "nces": "550960001215",
-   "state": "WI",
-   "city": "Milwaukee",
-   "district": "Milwaukee School District",
-   "leaid": "5509600",
-   "zip": "53216",
-   "phone": "(414)393-2300",
-   "enrollment": 639,
-   "level": "high"
-  },
-  {
-   "slug": "marshall-middle-janesville-wi",
+   "slug": "marshall-janesv-wi",
    "name": "Marshall Middle",
    "nces": "550702000768",
    "state": "WI",
@@ -6413,7 +6387,20 @@
    "level": "middle"
   },
   {
-   "slug": "marshall-middle-marshall-wi",
+   "slug": "marshall-marsha-wi",
+   "name": "Marshall High",
+   "nces": "550879001013",
+   "state": "WI",
+   "city": "Marshall",
+   "district": "Marshall School District",
+   "leaid": "5508790",
+   "zip": "53559",
+   "phone": "(608)655-1310",
+   "enrollment": 281,
+   "level": "high"
+  },
+  {
+   "slug": "marshall-middle-tkm",
    "name": "Marshall Middle",
    "nces": "550879001014",
    "state": "WI",
@@ -6424,6 +6411,19 @@
    "phone": "(608)655-1571",
    "enrollment": 128,
    "level": "middle"
+  },
+  {
+   "slug": "marshall-milwau-wi",
+   "name": "Marshall High",
+   "nces": "550960001215",
+   "state": "WI",
+   "city": "Milwaukee",
+   "district": "Milwaukee School District",
+   "leaid": "5509600",
+   "zip": "53216",
+   "phone": "(414)393-2300",
+   "enrollment": 639,
+   "level": "high"
   },
   {
    "slug": "marshfield-high-wi",
@@ -6439,7 +6439,7 @@
    "level": "high"
   },
   {
-   "slug": "marshfield-middle",
+   "slug": "marshfield-ms",
    "name": "Marshfield Middle",
    "nces": "550882001020",
    "state": "WI",
@@ -6465,7 +6465,7 @@
    "level": "high"
   },
   {
-   "slug": "mayville-junior-senior-high",
+   "slug": "mayville-jr-shs",
    "name": "Mayville Junior-Senior High",
    "nces": "550888001030",
    "state": "WI",
@@ -6491,7 +6491,7 @@
    "level": "high"
   },
   {
-   "slug": "mckinley-charter-school",
+   "slug": "mckinley-charter",
    "name": "McKinley Charter School",
    "nces": "550405000705",
    "state": "WI",
@@ -6504,7 +6504,7 @@
    "level": "high"
   },
   {
-   "slug": "mcnaughton-correctional-center",
+   "slug": "mcnaughton-corre-wi",
    "name": "McNaughton Correctional Center",
    "nces": "550003503025",
    "state": "WI",
@@ -6543,7 +6543,7 @@
    "level": "middle"
   },
   {
-   "slug": "melrose-mindoro-junior-senior-high",
+   "slug": "melrose-mindoro-wi",
    "name": "Melrose-Mindoro Junior/Senior High",
    "nces": "550900001051",
    "state": "WI",
@@ -6556,7 +6556,7 @@
    "level": "high"
   },
   {
-   "slug": "memorial-high-beloit-wi",
+   "slug": "mem-hs-beloit-wi",
    "name": "Memorial High",
    "nces": "550105000146",
    "state": "WI",
@@ -6569,7 +6569,7 @@
    "level": "high"
   },
   {
-   "slug": "memorial-high-eau-claire-wi",
+   "slug": "mem-hs-eau-cl-wi",
    "name": "Memorial High",
    "nces": "550405000429",
    "state": "WI",
@@ -6595,7 +6595,7 @@
    "level": "high"
   },
   {
-   "slug": "menominee-indian-high",
+   "slug": "menominee-indian-hs",
    "name": "Menominee Indian High",
    "nces": "550907001070",
    "state": "WI",
@@ -6608,7 +6608,7 @@
    "level": "high"
   },
   {
-   "slug": "menominee-indian-middle",
+   "slug": "menominee-indian-ms",
    "name": "Menominee Indian Middle",
    "nces": "550907001071",
    "state": "WI",
@@ -6621,7 +6621,7 @@
    "level": "middle"
   },
   {
-   "slug": "menomonee-falls-high",
+   "slug": "menomonee-falls-hs",
    "name": "Menomonee Falls High",
    "nces": "550906002338",
    "state": "WI",
@@ -6660,7 +6660,7 @@
    "level": "middle"
   },
   {
-   "slug": "merrill-adult-diploma-academy",
+   "slug": "merrill-adult-di-wi",
    "name": "Merrill Adult Diploma Academy",
    "nces": "550921002743",
    "state": "WI",
@@ -6751,7 +6751,7 @@
    "level": "middle"
   },
   {
-   "slug": "milwaukee-county-community-reintegration-center",
+   "slug": "milwaukee-co-com-wi",
    "name": "Milwaukee County Community Reintegration Center",
    "nces": "550483002685",
    "state": "WI",
@@ -6764,7 +6764,7 @@
    "level": "high"
   },
   {
-   "slug": "milwaukee-county-youth-education-center",
+   "slug": "milwaukee-co-you-wi",
    "name": "Milwaukee County Youth Education Center",
    "nces": "550960001306",
    "state": "WI",
@@ -6777,7 +6777,7 @@
    "level": "high"
   },
   {
-   "slug": "milwaukee-high-school-of-the-arts",
+   "slug": "milwaukee-high-arts",
    "name": "Milwaukee High School of the Arts",
    "nces": "550960002339",
    "state": "WI",
@@ -6790,7 +6790,7 @@
    "level": "high"
   },
   {
-   "slug": "milwaukee-school-of-languages",
+   "slug": "milwaukee-languages",
    "name": "Milwaukee School of Languages",
    "nces": "550960001273",
    "state": "WI",
@@ -6803,7 +6803,7 @@
    "level": "high"
   },
   {
-   "slug": "mineral-point-high",
+   "slug": "mineral-point-hs",
    "name": "Mineral Point High",
    "nces": "550966001276",
    "state": "WI",
@@ -6816,7 +6816,7 @@
    "level": "high"
   },
   {
-   "slug": "mineral-point-middle",
+   "slug": "mineral-point-ms",
    "name": "Mineral Point Middle",
    "nces": "550966001277",
    "state": "WI",
@@ -6881,7 +6881,7 @@
    "level": "middle"
   },
   {
-   "slug": "monona-grove-high",
+   "slug": "monona-grove-hs",
    "name": "Monona Grove High",
    "nces": "550981001291",
    "state": "WI",
@@ -6894,7 +6894,7 @@
    "level": "high"
   },
   {
-   "slug": "monona-grove-liberal-arts",
+   "slug": "monona-grove-lib-wi",
    "name": "Monona Grove Liberal Arts",
    "nces": "550981002828",
    "state": "WI",
@@ -6933,7 +6933,7 @@
    "level": "middle"
   },
   {
-   "slug": "montello-junior-senior-high",
+   "slug": "montello-jr-shs",
    "name": "Montello Junior/Senior High",
    "nces": "550987001303",
    "state": "WI",
@@ -6959,7 +6959,7 @@
    "level": "high"
   },
   {
-   "slug": "monticello-middle-wi",
+   "slug": "monticello-ms-wi",
    "name": "Monticello Middle",
    "nces": "550990000384",
    "state": "WI",
@@ -7024,7 +7024,7 @@
    "level": "high"
   },
   {
-   "slug": "mount-horeb-middle",
+   "slug": "mount-horeb-ms",
    "name": "Mount Horeb Middle",
    "nces": "550999000385",
    "state": "WI",
@@ -7063,7 +7063,7 @@
    "level": "high"
   },
   {
-   "slug": "muskego-lakes-middle",
+   "slug": "muskego-lakes-ms",
    "name": "Muskego Lakes Middle",
    "nces": "551017001330",
    "state": "WI",
@@ -7074,6 +7074,32 @@
    "phone": "(262)971-1860",
    "enrollment": 676,
    "level": "middle"
+  },
+  {
+   "slug": "n-crawford-hs",
+   "name": "North Crawford High",
+   "nces": "550498000543",
+   "state": "WI",
+   "city": "Soldiers Grove",
+   "district": "North Crawford School District",
+   "leaid": "5504980",
+   "zip": "54655",
+   "phone": "(608)735-4311",
+   "enrollment": 123,
+   "level": "high"
+  },
+  {
+   "slug": "n-division-hs",
+   "name": "North Division High",
+   "nces": "550960002730",
+   "state": "WI",
+   "city": "Milwaukee",
+   "district": "Milwaukee School District",
+   "leaid": "5509600",
+   "zip": "53206",
+   "phone": "(414)267-4900",
+   "enrollment": 346,
+   "level": "high"
   },
   {
    "slug": "n-gage-academy",
@@ -7102,7 +7128,7 @@
    "level": "high"
   },
   {
-   "slug": "nature-hill-intermediate",
+   "slug": "nature-hill-inte-wi",
    "name": "Nature Hill Intermediate",
    "nces": "551089002795",
    "state": "WI",
@@ -7113,6 +7139,32 @@
    "phone": "(262)569-4945",
    "enrollment": 750,
    "level": "middle"
+  },
+  {
+   "slug": "ne-wisconsin-inn-wi",
+   "name": "Northeast Wisconsin School of Innovation",
+   "nces": "550582003105",
+   "state": "WI",
+   "city": "Green Bay",
+   "district": "Green Bay Area Public School District",
+   "leaid": "5505820",
+   "zip": "54301",
+   "phone": "(920)272-7639",
+   "enrollment": 228,
+   "level": "high"
+  },
+  {
+   "slug": "ne-wisconsin-lea-wi",
+   "name": "Northeast Wisconsin Learning Academy",
+   "nces": "551092003060",
+   "state": "WI",
+   "city": "Oconto",
+   "district": "Oconto Unified School District",
+   "leaid": "5510920",
+   "zip": "54153",
+   "phone": "(920)834-7812",
+   "enrollment": 13,
+   "level": "high"
   },
   {
    "slug": "necedah-high",
@@ -7154,7 +7206,7 @@
    "level": "high"
   },
   {
-   "slug": "neenah-middle-school",
+   "slug": "neenah-ms",
    "name": "Neenah Middle School",
    "nces": "551032002308",
    "state": "WI",
@@ -7180,7 +7232,7 @@
    "level": "high"
   },
   {
-   "slug": "neillsville-middle",
+   "slug": "neillsville-ms",
    "name": "Neillsville Middle",
    "nces": "551035002326",
    "state": "WI",
@@ -7232,7 +7284,7 @@
    "level": "high"
   },
   {
-   "slug": "new-auburn-middle",
+   "slug": "new-auburn-ms",
    "name": "New Auburn Middle",
    "nces": "551044003117",
    "state": "WI",
@@ -7245,7 +7297,7 @@
    "level": "middle"
   },
   {
-   "slug": "new-berlin-west-middle-high",
+   "slug": "new-berlin-middl-wi",
    "name": "New Berlin West Middle/High",
    "nces": "551047001372",
    "state": "WI",
@@ -7271,7 +7323,7 @@
    "level": "high"
   },
   {
-   "slug": "new-glarus-middle",
+   "slug": "new-glarus-ms",
    "name": "New Glarus Middle",
    "nces": "551050002929",
    "state": "WI",
@@ -7284,7 +7336,7 @@
    "level": "middle"
   },
   {
-   "slug": "new-holstein-high",
+   "slug": "new-holstein-hs",
    "name": "New Holstein High",
    "nces": "551053001379",
    "state": "WI",
@@ -7297,7 +7349,7 @@
    "level": "high"
   },
   {
-   "slug": "new-holstein-middle",
+   "slug": "new-holstein-ms",
    "name": "New Holstein Middle",
    "nces": "551053002550",
    "state": "WI",
@@ -7310,7 +7362,7 @@
    "level": "middle"
   },
   {
-   "slug": "new-horizons-for-learning",
+   "slug": "new-horizons-lea-wi",
    "name": "New Horizons for Learning",
    "nces": "551380002623",
    "state": "WI",
@@ -7323,7 +7375,7 @@
    "level": "high"
   },
   {
-   "slug": "new-lisbon-junior-high-high",
+   "slug": "new-lisbon-jr-hi-wi",
    "name": "New Lisbon Junior High/High",
    "nces": "551056001382",
    "state": "WI",
@@ -7349,7 +7401,7 @@
    "level": "high"
   },
   {
-   "slug": "new-london-middle",
+   "slug": "new-london-ms-wi",
    "name": "New London Middle",
    "nces": "551059001388",
    "state": "WI",
@@ -7362,7 +7414,7 @@
    "level": "middle"
   },
   {
-   "slug": "new-richmond-high",
+   "slug": "new-richmond-hs-wi",
    "name": "New Richmond High",
    "nces": "551062001390",
    "state": "WI",
@@ -7375,7 +7427,7 @@
    "level": "high"
   },
   {
-   "slug": "new-richmond-middle",
+   "slug": "new-richmond-ms-wi",
    "name": "New Richmond Middle",
    "nces": "551062001391",
    "state": "WI",
@@ -7388,7 +7440,7 @@
    "level": "middle"
   },
   {
-   "slug": "new-visions-charter-school",
+   "slug": "new-visions-ch",
    "name": "New Visions Charter School",
    "nces": "550765003109",
    "state": "WI",
@@ -7440,33 +7492,7 @@
    "level": "middle"
   },
   {
-   "slug": "north-crawford-high",
-   "name": "North Crawford High",
-   "nces": "550498000543",
-   "state": "WI",
-   "city": "Soldiers Grove",
-   "district": "North Crawford School District",
-   "leaid": "5504980",
-   "zip": "54655",
-   "phone": "(608)735-4311",
-   "enrollment": 123,
-   "level": "high"
-  },
-  {
-   "slug": "north-division-high",
-   "name": "North Division High",
-   "nces": "550960002730",
-   "state": "WI",
-   "city": "Milwaukee",
-   "district": "Milwaukee School District",
-   "leaid": "5509600",
-   "zip": "53206",
-   "phone": "(414)267-4900",
-   "enrollment": 346,
-   "level": "high"
-  },
-  {
-   "slug": "north-high-appleton-wi",
+   "slug": "north-hs-applet-wi",
    "name": "North High",
    "nces": "550039000597",
    "state": "WI",
@@ -7479,7 +7505,7 @@
    "level": "high"
   },
   {
-   "slug": "north-high-eau-claire-wi",
+   "slug": "north-hs-eau-cl-wi",
    "name": "North High",
    "nces": "550405000431",
    "state": "WI",
@@ -7492,7 +7518,7 @@
    "level": "high"
   },
   {
-   "slug": "north-high-oshkosh-wi",
+   "slug": "north-hs-oshkos-wi",
    "name": "North High",
    "nces": "551119001495",
    "state": "WI",
@@ -7505,7 +7531,7 @@
    "level": "high"
   },
   {
-   "slug": "north-high-sheboygan-wi",
+   "slug": "north-hs-sheboy-wi",
    "name": "North High",
    "nces": "551365001794",
    "state": "WI",
@@ -7518,7 +7544,7 @@
    "level": "high"
   },
   {
-   "slug": "north-high-waukesha-wi",
+   "slug": "north-hs-waukes-wi",
    "name": "North High",
    "nces": "551578002019",
    "state": "WI",
@@ -7544,7 +7570,7 @@
    "level": "middle"
   },
   {
-   "slug": "north-shore-middle-wi",
+   "slug": "north-shore-ms-wi",
    "name": "North Shore Middle",
    "nces": "550614001282",
    "state": "WI",
@@ -7557,7 +7583,7 @@
    "level": "middle"
   },
   {
-   "slug": "north-star-academy-wi",
+   "slug": "north-star-acad-wi",
    "name": "North Star Academy",
    "nces": "550213002500",
    "state": "WI",
@@ -7570,33 +7596,7 @@
    "level": "high"
   },
   {
-   "slug": "northeast-wisconsin-learning-academy",
-   "name": "Northeast Wisconsin Learning Academy",
-   "nces": "551092003060",
-   "state": "WI",
-   "city": "Oconto",
-   "district": "Oconto Unified School District",
-   "leaid": "5510920",
-   "zip": "54153",
-   "phone": "(920)834-7812",
-   "enrollment": 13,
-   "level": "high"
-  },
-  {
-   "slug": "northeast-wisconsin-school-of-innovation",
-   "name": "Northeast Wisconsin School of Innovation",
-   "nces": "550582003105",
-   "state": "WI",
-   "city": "Green Bay",
-   "district": "Green Bay Area Public School District",
-   "leaid": "5505820",
-   "zip": "54301",
-   "phone": "(920)272-7639",
-   "enrollment": 228,
-   "level": "high"
-  },
-  {
-   "slug": "northern-waters-environmental-school",
+   "slug": "northern-waters-wi",
    "name": "Northern Waters Environmental School",
    "nces": "550627002867",
    "state": "WI",
@@ -7609,7 +7609,7 @@
    "level": "high"
   },
   {
-   "slug": "northland-pines-middle-and-high-school",
+   "slug": "northland-pines-wi",
    "name": "Northland Pines Middle and High School",
    "nces": "550386000406",
    "state": "WI",
@@ -7622,7 +7622,7 @@
    "level": "high"
   },
   {
-   "slug": "northside-intermediate",
+   "slug": "northside-interm-wi",
    "name": "Northside Intermediate",
    "nces": "550957000382",
    "state": "WI",
@@ -7648,7 +7648,7 @@
    "level": "middle"
   },
   {
-   "slug": "northwestern-high-wi",
+   "slug": "northwestern-hs-wi",
    "name": "Northwestern High",
    "nces": "550864000987",
    "state": "WI",
@@ -7661,7 +7661,7 @@
    "level": "high"
   },
   {
-   "slug": "northwestern-middle",
+   "slug": "northwestern-ms-wi",
    "name": "Northwestern Middle",
    "nces": "550864000988",
    "state": "WI",
@@ -7674,7 +7674,7 @@
    "level": "middle"
   },
   {
-   "slug": "northwood-high-middle",
+   "slug": "northwood-high-ms",
    "name": "Northwood High/Middle",
    "nces": "550972002934",
    "state": "WI",
@@ -7687,7 +7687,7 @@
    "level": "high"
   },
   {
-   "slug": "nova-northwest-opportunities-vocational-academy",
+   "slug": "nova-nw-opportun-wi",
    "name": "NOVA-Northwest Opportunities Vocational Academy",
    "nces": "550960000843",
    "state": "WI",
@@ -7713,7 +7713,7 @@
    "level": "middle"
   },
   {
-   "slug": "oak-creek-east-middle",
+   "slug": "oak-creek-e-ms",
    "name": "Oak Creek East Middle",
    "nces": "551083001412",
    "state": "WI",
@@ -7739,7 +7739,7 @@
    "level": "high"
   },
   {
-   "slug": "oak-creek-west-middle",
+   "slug": "oak-creek-w-ms",
    "name": "Oak Creek West Middle",
    "nces": "551083000419",
    "state": "WI",
@@ -7791,7 +7791,7 @@
    "level": "high"
   },
   {
-   "slug": "oconto-falls-high",
+   "slug": "oconto-falls-hs",
    "name": "Oconto Falls High",
    "nces": "551095001435",
    "state": "WI",
@@ -7908,7 +7908,7 @@
    "level": "middle"
   },
   {
-   "slug": "one-city-preparatory-academy",
+   "slug": "one-city-prep-acad",
    "name": "One City Preparatory Academy",
    "nces": "550008303385",
    "state": "WI",
@@ -7947,7 +7947,7 @@
    "level": "middle"
   },
   {
-   "slug": "oregon-correctional-center",
+   "slug": "oregon-correctio-wi",
    "name": "Oregon Correctional Center",
    "nces": "550003503023",
    "state": "WI",
@@ -8012,7 +8012,7 @@
    "level": "middle"
   },
   {
-   "slug": "osseo-fairchild-high",
+   "slug": "osseo-fairchild-hs",
    "name": "Osseo-Fairchild High",
    "nces": "551122001508",
    "state": "WI",
@@ -8025,7 +8025,7 @@
    "level": "high"
   },
   {
-   "slug": "osseo-fairchild-middle",
+   "slug": "osseo-fairchild-ms",
    "name": "Osseo-Fairchild Middle",
    "nces": "551122002398",
    "state": "WI",
@@ -8051,7 +8051,7 @@
    "level": "high"
   },
   {
-   "slug": "owen-withee-junior-high",
+   "slug": "owen-withee-jhs",
    "name": "Owen-Withee Junior High",
    "nces": "551131001511",
    "state": "WI",
@@ -8090,7 +8090,7 @@
    "level": "middle"
   },
   {
-   "slug": "p-j-jacobs-junior-high",
+   "slug": "p-j-jacobs-jhs",
    "name": "P J Jacobs Junior High",
    "nces": "551449001877",
    "state": "WI",
@@ -8103,7 +8103,7 @@
    "level": "middle"
   },
   {
-   "slug": "palmyra-eagle-high",
+   "slug": "palmyra-eagle-hs",
    "name": "Palmyra-Eagle High",
    "nces": "551135002274",
    "state": "WI",
@@ -8116,7 +8116,7 @@
    "level": "high"
   },
   {
-   "slug": "palmyra-eagle-middle",
+   "slug": "palmyra-eagle-ms",
    "name": "Palmyra-Eagle Middle",
    "nces": "551135002418",
    "state": "WI",
@@ -8142,7 +8142,7 @@
    "level": "high"
   },
   {
-   "slug": "pardeeville-middle",
+   "slug": "pardeeville-ms",
    "name": "Pardeeville Middle",
    "nces": "551137001519",
    "state": "WI",
@@ -8207,7 +8207,7 @@
    "level": "middle"
   },
   {
-   "slug": "parkview-academy-of-virtual-education",
+   "slug": "parkview-acad-vi-wi",
    "name": "Parkview Academy of Virtual Education",
    "nces": "551113003169",
    "state": "WI",
@@ -8233,7 +8233,7 @@
    "level": "high"
   },
   {
-   "slug": "parkview-junior-high",
+   "slug": "parkview-jhs",
    "name": "Parkview Junior High",
    "nces": "551113001477",
    "state": "WI",
@@ -8259,7 +8259,7 @@
    "level": "middle"
   },
   {
-   "slug": "partner-charter-school",
+   "slug": "partner-charter",
    "name": "PARTNER Charter School",
    "nces": "551296003393",
    "state": "WI",
@@ -8285,7 +8285,7 @@
    "level": "high"
   },
   {
-   "slug": "patrick-marsh-middle",
+   "slug": "patrick-marsh-ms",
    "name": "Patrick Marsh Middle",
    "nces": "551464001401",
    "state": "WI",
@@ -8376,7 +8376,7 @@
    "level": "high"
   },
   {
-   "slug": "phantom-knight-school-of-opportunity",
+   "slug": "phantom-knight-o-wi",
    "name": "Phantom Knight School of Opportunity",
    "nces": "551632002752",
    "state": "WI",
@@ -8441,7 +8441,7 @@
    "level": "middle"
   },
   {
-   "slug": "pilgrim-park-middle",
+   "slug": "pilgrim-park-ms",
    "name": "Pilgrim Park Middle",
    "nces": "550177002331",
    "state": "WI",
@@ -8480,7 +8480,7 @@
    "level": "high"
   },
   {
-   "slug": "platteville-middle",
+   "slug": "platteville-ms",
    "name": "Platteville Middle",
    "nces": "551185001554",
    "state": "WI",
@@ -8506,7 +8506,7 @@
    "level": "high"
   },
   {
-   "slug": "plum-city-middle-school",
+   "slug": "plum-city-ms",
    "name": "Plum City Middle School",
    "nces": "551188003404",
    "state": "WI",
@@ -8532,7 +8532,7 @@
    "level": "high"
   },
   {
-   "slug": "point-of-discovery-school",
+   "slug": "point-discovery",
    "name": "Point of Discovery School",
    "nces": "551449003019",
    "state": "WI",
@@ -8545,7 +8545,7 @@
    "level": "high"
   },
   {
-   "slug": "port-washington-high",
+   "slug": "port-washington-hs",
    "name": "Port Washington High",
    "nces": "551200001568",
    "state": "WI",
@@ -8558,7 +8558,7 @@
    "level": "high"
   },
   {
-   "slug": "portage-academy-of-achievement",
+   "slug": "portage-acad-ach-wi",
    "name": "Portage Academy of Achievement",
    "nces": "551206002174",
    "state": "WI",
@@ -8636,7 +8636,7 @@
    "level": "middle"
   },
   {
-   "slug": "prairie-du-chien-high",
+   "slug": "prairie-du-chien-hs",
    "name": "Prairie du Chien High",
    "nces": "551215001584",
    "state": "WI",
@@ -8649,7 +8649,7 @@
    "level": "high"
   },
   {
-   "slug": "prairie-farm-high",
+   "slug": "prairie-farm-hs",
    "name": "Prairie Farm High",
    "nces": "551218001586",
    "state": "WI",
@@ -8662,7 +8662,7 @@
    "level": "high"
   },
   {
-   "slug": "prairie-farm-middle",
+   "slug": "prairie-farm-ms",
    "name": "Prairie Farm Middle",
    "nces": "551218000445",
    "state": "WI",
@@ -8675,7 +8675,7 @@
    "level": "middle"
   },
   {
-   "slug": "prairie-phoenix-academy",
+   "slug": "prairie-phoenix-wi",
    "name": "Prairie Phoenix Academy",
    "nces": "551464002625",
    "state": "WI",
@@ -8688,7 +8688,7 @@
    "level": "high"
   },
   {
-   "slug": "prairie-river-middle",
+   "slug": "prairie-river-ms",
    "name": "Prairie River Middle",
    "nces": "550921001506",
    "state": "WI",
@@ -8701,7 +8701,7 @@
    "level": "middle"
   },
   {
-   "slug": "prairie-view-middle-wi",
+   "slug": "prairie-view-ms-wi",
    "name": "Prairie View Middle",
    "nces": "551464001400",
    "state": "WI",
@@ -8779,7 +8779,7 @@
    "level": "middle"
   },
   {
-   "slug": "project-stay-supporting-teachers-and-youth",
+   "slug": "project-stay-sup-wi",
    "name": "Project STAY-Supporting Teachers and Youth",
    "nces": "550960001007",
    "state": "WI",
@@ -8792,7 +8792,7 @@
    "level": "high"
   },
   {
-   "slug": "pulaski-community-middle",
+   "slug": "pulaski-comm-ms",
    "name": "Pulaski Community Middle",
    "nces": "551233001888",
    "state": "WI",
@@ -8805,7 +8805,7 @@
    "level": "middle"
   },
   {
-   "slug": "pulaski-high-milwaukee-wi",
+   "slug": "pulaski-h-milwau-wi",
    "name": "Pulaski High",
    "nces": "550960001235",
    "state": "WI",
@@ -8818,7 +8818,7 @@
    "level": "high"
   },
   {
-   "slug": "pulaski-high-pulaski-wi",
+   "slug": "pulaski-h-pulask-wi",
    "name": "Pulaski High",
    "nces": "551233001600",
    "state": "WI",
@@ -8831,7 +8831,7 @@
    "level": "high"
   },
   {
-   "slug": "racine-county-jail",
+   "slug": "racine-co-jail",
    "name": "Racine County Jail",
    "nces": "551236003383",
    "state": "WI",
@@ -8857,7 +8857,7 @@
    "level": "high"
   },
   {
-   "slug": "randolph-middle-school-wi",
+   "slug": "randolph-ms-wi",
    "name": "Randolph Middle School",
    "nces": "551242003160",
    "state": "WI",
@@ -8883,7 +8883,7 @@
    "level": "high"
   },
   {
-   "slug": "random-lake-middle",
+   "slug": "random-lake-ms",
    "name": "Random Lake Middle",
    "nces": "551245002421",
    "state": "WI",
@@ -8896,7 +8896,7 @@
    "level": "middle"
   },
   {
-   "slug": "reagan-college-preparatory-high",
+   "slug": "reagan-college-p-wi",
    "name": "Reagan College Preparatory High",
    "nces": "550960003342",
    "state": "WI",
@@ -8909,7 +8909,7 @@
    "level": "high"
   },
   {
-   "slug": "reedsburg-area-high",
+   "slug": "reedsburg-area-hs",
    "name": "Reedsburg Area High",
    "nces": "551266001664",
    "state": "WI",
@@ -8922,7 +8922,7 @@
    "level": "high"
   },
   {
-   "slug": "reedsville-jr-sr-high-school",
+   "slug": "reedsville-jr-sr-hs",
    "name": "Reedsville Jr/Sr High School",
    "nces": "551269001670",
    "state": "WI",
@@ -8935,7 +8935,7 @@
    "level": "high"
   },
   {
-   "slug": "renaissance-charter-academy",
+   "slug": "renaissance-ch-acad",
    "name": "Renaissance Charter Academy",
    "nces": "551305001910",
    "state": "WI",
@@ -8948,7 +8948,7 @@
    "level": "high"
   },
   {
-   "slug": "renaissance-school",
+   "slug": "renaissance-wi",
    "name": "Renaissance School",
    "nces": "550039002282",
    "state": "WI",
@@ -8961,7 +8961,7 @@
    "level": "high"
   },
   {
-   "slug": "reuther-central-high",
+   "slug": "reuther-central-hs",
    "name": "Reuther Central High",
    "nces": "550732000822",
    "state": "WI",
@@ -9052,7 +9052,7 @@
    "level": "middle"
   },
   {
-   "slug": "richland-center-high",
+   "slug": "richland-ctr-hs",
    "name": "Richland Center High",
    "nces": "551296001707",
    "state": "WI",
@@ -9104,7 +9104,7 @@
    "level": "middle"
   },
   {
-   "slug": "river-bluff-middle",
+   "slug": "river-bluff-ms",
    "name": "River Bluff Middle",
    "nces": "551455001887",
    "state": "WI",
@@ -9117,7 +9117,7 @@
    "level": "middle"
   },
   {
-   "slug": "river-cities-high",
+   "slug": "river-cities-hs",
    "name": "River Cities High",
    "nces": "551707003365",
    "state": "WI",
@@ -9156,7 +9156,7 @@
    "level": "high"
   },
   {
-   "slug": "river-ridge-middle",
+   "slug": "river-ridge-ms-wi",
    "name": "River Ridge Middle",
    "nces": "550001700685",
    "state": "WI",
@@ -9169,7 +9169,7 @@
    "level": "middle"
   },
   {
-   "slug": "river-valley-high-wi",
+   "slug": "river-valley-hs-wi",
    "name": "River Valley High",
    "nces": "551425001855",
    "state": "WI",
@@ -9182,7 +9182,7 @@
    "level": "high"
   },
   {
-   "slug": "river-valley-middle-wi",
+   "slug": "river-valley-ms-wi",
    "name": "River Valley Middle",
    "nces": "551425001856",
    "state": "WI",
@@ -9195,7 +9195,7 @@
    "level": "middle"
   },
   {
-   "slug": "river-view-school",
+   "slug": "river-view",
    "name": "River View School",
    "nces": "550729001700",
    "state": "WI",
@@ -9208,7 +9208,7 @@
    "level": "middle"
   },
   {
-   "slug": "riverdale-academy",
+   "slug": "riverdale-acad",
    "name": "Riverdale Academy",
    "nces": "551014003084",
    "state": "WI",
@@ -9234,7 +9234,7 @@
    "level": "high"
   },
   {
-   "slug": "riverdale-junior-high",
+   "slug": "riverdale-jhs",
    "name": "Riverdale Junior High",
    "nces": "551014001064",
    "state": "WI",
@@ -9273,7 +9273,7 @@
    "level": "middle"
   },
   {
-   "slug": "riverview-middle-barron-wi",
+   "slug": "riverview-barron-wi",
    "name": "Riverview Middle",
    "nces": "550087000118",
    "state": "WI",
@@ -9286,7 +9286,7 @@
    "level": "middle"
   },
   {
-   "slug": "riverview-middle-plymouth-wi",
+   "slug": "riverview-plymou-wi",
    "name": "Riverview Middle",
    "nces": "551194001563",
    "state": "WI",
@@ -9312,7 +9312,7 @@
    "level": "high"
   },
   {
-   "slug": "rock-river-charter-school",
+   "slug": "rock-river-ch",
    "name": "Rock River Charter School",
    "nces": "550702001698",
    "state": "WI",
@@ -9325,7 +9325,7 @@
    "level": "high"
   },
   {
-   "slug": "rock-university-high",
+   "slug": "rock-university-hs",
    "name": "Rock University High",
    "nces": "550702002952",
    "state": "WI",
@@ -9351,7 +9351,7 @@
    "level": "high"
   },
   {
-   "slug": "rome-corners-intermediate",
+   "slug": "rome-corners-int-wi",
    "name": "Rome Corners Intermediate",
    "nces": "551110002524",
    "state": "WI",
@@ -9377,7 +9377,7 @@
    "level": "middle"
   },
   {
-   "slug": "rosendale-brandon-middle",
+   "slug": "rosendale-brando-wi",
    "name": "Rosendale-Brandon Middle",
    "nces": "551310001728",
    "state": "WI",
@@ -9442,6 +9442,71 @@
    "level": "middle"
   },
   {
+   "slug": "s-accelerated-acad",
+   "name": "South Accelerated Academy",
+   "nces": "550960003057",
+   "state": "WI",
+   "city": "Milwaukee",
+   "district": "Milwaukee School District",
+   "leaid": "5509600",
+   "zip": "53204",
+   "phone": "(414)773-9858",
+   "enrollment": 57,
+   "level": "high"
+  },
+  {
+   "slug": "s-division-hs",
+   "name": "South Division High",
+   "nces": "550960001247",
+   "state": "WI",
+   "city": "Milwaukee",
+   "district": "Milwaukee School District",
+   "leaid": "5509600",
+   "zip": "53204",
+   "phone": "(414)902-8300",
+   "enrollment": 923,
+   "level": "high"
+  },
+  {
+   "slug": "s-milwaukee-hs",
+   "name": "South Milwaukee High",
+   "nces": "551404001832",
+   "state": "WI",
+   "city": "South Milwaukee",
+   "district": "South Milwaukee School District",
+   "leaid": "5514040",
+   "zip": "53172",
+   "phone": "(414)766-5100",
+   "enrollment": 920,
+   "level": "high"
+  },
+  {
+   "slug": "s-milwaukee-ms",
+   "name": "South Milwaukee Middle",
+   "nces": "551404001831",
+   "state": "WI",
+   "city": "South Milwaukee",
+   "district": "South Milwaukee School District",
+   "leaid": "5514040",
+   "zip": "53172",
+   "phone": "(414)766-5800",
+   "enrollment": 610,
+   "level": "middle"
+  },
+  {
+   "slug": "s-shore-jr-sr-hs",
+   "name": "South Shore Jr/Sr High",
+   "nces": "551203001574",
+   "state": "WI",
+   "city": "Port Wing",
+   "district": "South Shore School District",
+   "leaid": "5512030",
+   "zip": "54865",
+   "phone": "(715)774-3500",
+   "enrollment": 91,
+   "level": "high"
+  },
+  {
    "slug": "sabish-middle",
    "name": "Sabish Middle",
    "nces": "550468000504",
@@ -9455,59 +9520,7 @@
    "level": "middle"
   },
   {
-   "slug": "saint-croix-central-high",
-   "name": "Saint Croix Central High",
-   "nces": "550606000672",
-   "state": "WI",
-   "city": "Hammond",
-   "district": "Saint Croix Central School District",
-   "leaid": "5506060",
-   "zip": "54015",
-   "phone": "(715)796-5383",
-   "enrollment": 486,
-   "level": "high"
-  },
-  {
-   "slug": "saint-croix-central-middle",
-   "name": "Saint Croix Central Middle",
-   "nces": "550606000673",
-   "state": "WI",
-   "city": "Hammond",
-   "district": "Saint Croix Central School District",
-   "leaid": "5506060",
-   "zip": "54015",
-   "phone": "(715)796-2256",
-   "enrollment": 476,
-   "level": "middle"
-  },
-  {
-   "slug": "saint-croix-falls-high",
-   "name": "Saint Croix Falls High",
-   "nces": "551323001746",
-   "state": "WI",
-   "city": "Saint Croix Falls",
-   "district": "Saint Croix Falls School District",
-   "leaid": "5513230",
-   "zip": "54024",
-   "phone": "(715)483-2507",
-   "enrollment": 345,
-   "level": "high"
-  },
-  {
-   "slug": "saint-croix-falls-middle",
-   "name": "Saint Croix Falls Middle",
-   "nces": "551323002314",
-   "state": "WI",
-   "city": "Saint Croix Falls",
-   "district": "Saint Croix Falls School District",
-   "leaid": "5513230",
-   "zip": "54024",
-   "phone": "(715)483-2507",
-   "enrollment": 297,
-   "level": "middle"
-  },
-  {
-   "slug": "saint-francis-high",
+   "slug": "saint-francis-hs",
    "name": "Saint Francis High",
    "nces": "551326001748",
    "state": "WI",
@@ -9520,7 +9533,7 @@
    "level": "high"
   },
   {
-   "slug": "sauk-prairie-high",
+   "slug": "sauk-prairie-hs",
    "name": "Sauk Prairie High",
    "nces": "551341001759",
    "state": "WI",
@@ -9533,7 +9546,7 @@
    "level": "high"
   },
   {
-   "slug": "sauk-prairie-middle",
+   "slug": "sauk-prairie-ms",
    "name": "Sauk Prairie Middle",
    "nces": "551341001760",
    "state": "WI",
@@ -9546,7 +9559,7 @@
    "level": "middle"
   },
   {
-   "slug": "savanna-oaks-middle",
+   "slug": "savanna-oaks-ms",
    "name": "Savanna Oaks Middle",
    "nces": "551533001149",
    "state": "WI",
@@ -9559,7 +9572,7 @@
    "level": "middle"
   },
   {
-   "slug": "school-for-arts-and-performance",
+   "slug": "school-arts-perf-wi",
    "name": "School for Arts and Performance",
    "nces": "550351002861",
    "state": "WI",
@@ -9572,20 +9585,7 @@
    "level": "high"
   },
   {
-   "slug": "school-of-options-and-applied-research-high",
-   "name": "School of Options and Applied Research High",
-   "nces": "550386003013",
-   "state": "WI",
-   "city": "Eagle River",
-   "district": "Northland Pines School District",
-   "leaid": "5503860",
-   "zip": "54521",
-   "phone": "(715)547-3619",
-   "enrollment": 65,
-   "level": "high"
-  },
-  {
-   "slug": "school-of-options-and-applied-research-middle",
+   "slug": "school-op-land-o-wi",
    "name": "School of Options and Applied Research Middle",
    "nces": "550386002938",
    "state": "WI",
@@ -9598,7 +9598,20 @@
    "level": "middle"
   },
   {
-   "slug": "school-of-technology-and-arts-ii",
+   "slug": "school-options-a-wi",
+   "name": "School of Options and Applied Research High",
+   "nces": "550386003013",
+   "state": "WI",
+   "city": "Eagle River",
+   "district": "Northland Pines School District",
+   "leaid": "5503860",
+   "zip": "54521",
+   "phone": "(715)547-3619",
+   "enrollment": 65,
+   "level": "high"
+  },
+  {
+   "slug": "school-technolog-wi",
    "name": "School of Technology and Arts II",
    "nces": "550753001295",
    "state": "WI",
@@ -9624,7 +9637,7 @@
    "level": "high"
   },
   {
-   "slug": "seneca-junior-high-wi",
+   "slug": "seneca-jhs-wi",
    "name": "Seneca Junior High",
    "nces": "551347002399",
    "state": "WI",
@@ -9663,7 +9676,7 @@
    "level": "high"
   },
   {
-   "slug": "sevastopol-middle",
+   "slug": "sevastopol-ms",
    "name": "Sevastopol Middle",
    "nces": "551350000496",
    "state": "WI",
@@ -9702,7 +9715,7 @@
    "level": "middle"
   },
   {
-   "slug": "shabazz-city-high",
+   "slug": "shabazz-city-hs",
    "name": "Shabazz-City High",
    "nces": "550852002265",
    "state": "WI",
@@ -9728,7 +9741,7 @@
    "level": "high"
   },
   {
-   "slug": "shawano-community-middle",
+   "slug": "shawano-comm-ms",
    "name": "Shawano Community Middle",
    "nces": "551362001775",
    "state": "WI",
@@ -9754,7 +9767,7 @@
    "level": "high"
   },
   {
-   "slug": "sheboygan-falls-high",
+   "slug": "sheboygan-falls-hs",
    "name": "Sheboygan Falls High",
    "nces": "551368001802",
    "state": "WI",
@@ -9767,7 +9780,7 @@
    "level": "high"
   },
   {
-   "slug": "sheboygan-falls-middle",
+   "slug": "sheboygan-falls-ms",
    "name": "Sheboygan Falls Middle",
    "nces": "551368002289",
    "state": "WI",
@@ -9780,7 +9793,7 @@
    "level": "middle"
   },
   {
-   "slug": "shell-lake-junior-senior-high",
+   "slug": "shell-lake-jr-shs",
    "name": "Shell Lake Junior/Senior High",
    "nces": "551371001805",
    "state": "WI",
@@ -9832,7 +9845,7 @@
    "level": "high"
   },
   {
-   "slug": "shorewood-intermediate",
+   "slug": "shorewood-interm-wi",
    "name": "Shorewood Intermediate",
    "nces": "551380001812",
    "state": "WI",
@@ -9858,7 +9871,7 @@
    "level": "high"
   },
   {
-   "slug": "shullsburg-junior-high",
+   "slug": "shullsburg-jhs",
    "name": "Shullsburg Junior High",
    "nces": "551383002400",
    "state": "WI",
@@ -9871,7 +9884,7 @@
    "level": "middle"
   },
   {
-   "slug": "silver-lake-intermediate",
+   "slug": "silver-lake-inte-wi",
    "name": "Silver Lake Intermediate",
    "nces": "551089001422",
    "state": "WI",
@@ -9884,7 +9897,7 @@
    "level": "middle"
   },
   {
-   "slug": "silver-spring-intermediate",
+   "slug": "silver-spring-in-wi",
    "name": "Silver Spring Intermediate",
    "nces": "550603003118",
    "state": "WI",
@@ -9897,7 +9910,7 @@
    "level": "middle"
   },
   {
-   "slug": "silverbrook-intermediate",
+   "slug": "silverbrook-inte-wi",
    "name": "Silverbrook Intermediate",
    "nces": "551629002134",
    "state": "WI",
@@ -9975,33 +9988,7 @@
    "level": "middle"
   },
   {
-   "slug": "south-accelerated-academy",
-   "name": "South Accelerated Academy",
-   "nces": "550960003057",
-   "state": "WI",
-   "city": "Milwaukee",
-   "district": "Milwaukee School District",
-   "leaid": "5509600",
-   "zip": "53204",
-   "phone": "(414)773-9858",
-   "enrollment": 57,
-   "level": "high"
-  },
-  {
-   "slug": "south-division-high",
-   "name": "South Division High",
-   "nces": "550960001247",
-   "state": "WI",
-   "city": "Milwaukee",
-   "district": "Milwaukee School District",
-   "leaid": "5509600",
-   "zip": "53204",
-   "phone": "(414)902-8300",
-   "enrollment": 923,
-   "level": "high"
-  },
-  {
-   "slug": "south-high-sheboygan-wi",
+   "slug": "south-hs-sheboy-wi",
    "name": "South High",
    "nces": "551365001797",
    "state": "WI",
@@ -10014,7 +10001,7 @@
    "level": "high"
   },
   {
-   "slug": "south-high-waukesha-wi",
+   "slug": "south-hs-waukes-wi",
    "name": "South High",
    "nces": "551578002025",
    "state": "WI",
@@ -10040,33 +10027,7 @@
    "level": "middle"
   },
   {
-   "slug": "south-milwaukee-high",
-   "name": "South Milwaukee High",
-   "nces": "551404001832",
-   "state": "WI",
-   "city": "South Milwaukee",
-   "district": "South Milwaukee School District",
-   "leaid": "5514040",
-   "zip": "53172",
-   "phone": "(414)766-5100",
-   "enrollment": 920,
-   "level": "high"
-  },
-  {
-   "slug": "south-milwaukee-middle",
-   "name": "South Milwaukee Middle",
-   "nces": "551404001831",
-   "state": "WI",
-   "city": "South Milwaukee",
-   "district": "South Milwaukee School District",
-   "leaid": "5514040",
-   "zip": "53172",
-   "phone": "(414)766-5800",
-   "enrollment": 610,
-   "level": "middle"
-  },
-  {
-   "slug": "south-park-middle",
+   "slug": "south-park-ms-wi",
    "name": "South Park Middle",
    "nces": "551119001501",
    "state": "WI",
@@ -10079,20 +10040,7 @@
    "level": "middle"
   },
   {
-   "slug": "south-shore-jr-sr-high",
-   "name": "South Shore Jr/Sr High",
-   "nces": "551203001574",
-   "state": "WI",
-   "city": "Port Wing",
-   "district": "South Shore School District",
-   "leaid": "5512030",
-   "zip": "54865",
-   "phone": "(715)774-3500",
-   "enrollment": 91,
-   "level": "high"
-  },
-  {
-   "slug": "southern-door-high",
+   "slug": "southern-door-hs",
    "name": "Southern Door High",
    "nces": "551413001834",
    "state": "WI",
@@ -10105,7 +10053,7 @@
    "level": "high"
   },
   {
-   "slug": "southern-door-middle",
+   "slug": "southern-door-ms",
    "name": "Southern Door Middle",
    "nces": "551413001835",
    "state": "WI",
@@ -10131,20 +10079,7 @@
    "level": "high"
   },
   {
-   "slug": "southwestern-wisconsin-community-middle",
-   "name": "Southwestern Wisconsin Community Middle",
-   "nces": "550630003097",
-   "state": "WI",
-   "city": "Hazel Green",
-   "district": "Southwestern Wisconsin School District",
-   "leaid": "5506300",
-   "zip": "53811",
-   "phone": "(608)854-2261",
-   "enrollment": 96,
-   "level": "middle"
-  },
-  {
-   "slug": "southwestern-wisconsin-high",
+   "slug": "southweste-hazel-wi",
    "name": "Southwestern Wisconsin High",
    "nces": "550630000696",
    "state": "WI",
@@ -10157,7 +10092,20 @@
    "level": "high"
   },
   {
-   "slug": "sparta-alternative-independent-learning-school",
+   "slug": "southwestern-wis-wi",
+   "name": "Southwestern Wisconsin Community Middle",
+   "nces": "550630003097",
+   "state": "WI",
+   "city": "Hazel Green",
+   "district": "Southwestern Wisconsin School District",
+   "leaid": "5506300",
+   "zip": "53811",
+   "phone": "(608)854-2261",
+   "enrollment": 96,
+   "level": "middle"
+  },
+  {
+   "slug": "sparta-alternati-wi",
    "name": "Sparta Alternative Independent Learning School",
    "nces": "551416002486",
    "state": "WI",
@@ -10183,7 +10131,7 @@
    "level": "high"
   },
   {
-   "slug": "sparta-meadowview-middle",
+   "slug": "sparta-meadowvie-wi",
    "name": "Sparta Meadowview Middle",
    "nces": "551416001842",
    "state": "WI",
@@ -10196,7 +10144,7 @@
    "level": "middle"
   },
   {
-   "slug": "spencer-junior-high-high",
+   "slug": "spencer-jr-high-hs",
    "name": "Spencer Junior High/High",
    "nces": "551419001845",
    "state": "WI",
@@ -10235,7 +10183,7 @@
    "level": "middle"
   },
   {
-   "slug": "spring-harbor-middle",
+   "slug": "spring-harbor-ms",
    "name": "Spring Harbor Middle",
    "nces": "550852000649",
    "state": "WI",
@@ -10248,7 +10196,7 @@
    "level": "middle"
   },
   {
-   "slug": "spring-valley-high-wi",
+   "slug": "spring-valley-hs-wi",
    "name": "Spring Valley High",
    "nces": "551434001863",
    "state": "WI",
@@ -10261,7 +10209,7 @@
    "level": "high"
   },
   {
-   "slug": "spring-valley-middle",
+   "slug": "spring-valley-ms",
    "name": "Spring Valley Middle",
    "nces": "551434000511",
    "state": "WI",
@@ -10274,7 +10222,59 @@
    "level": "middle"
   },
   {
-   "slug": "stanley-boyd-high",
+   "slug": "st-croix-central-hs",
+   "name": "Saint Croix Central High",
+   "nces": "550606000672",
+   "state": "WI",
+   "city": "Hammond",
+   "district": "Saint Croix Central School District",
+   "leaid": "5506060",
+   "zip": "54015",
+   "phone": "(715)796-5383",
+   "enrollment": 486,
+   "level": "high"
+  },
+  {
+   "slug": "st-croix-central-ms",
+   "name": "Saint Croix Central Middle",
+   "nces": "550606000673",
+   "state": "WI",
+   "city": "Hammond",
+   "district": "Saint Croix Central School District",
+   "leaid": "5506060",
+   "zip": "54015",
+   "phone": "(715)796-2256",
+   "enrollment": 476,
+   "level": "middle"
+  },
+  {
+   "slug": "st-croix-falls-hs",
+   "name": "Saint Croix Falls High",
+   "nces": "551323001746",
+   "state": "WI",
+   "city": "Saint Croix Falls",
+   "district": "Saint Croix Falls School District",
+   "leaid": "5513230",
+   "zip": "54024",
+   "phone": "(715)483-2507",
+   "enrollment": 345,
+   "level": "high"
+  },
+  {
+   "slug": "st-croix-falls-ms",
+   "name": "Saint Croix Falls Middle",
+   "nces": "551323002314",
+   "state": "WI",
+   "city": "Saint Croix Falls",
+   "district": "Saint Croix Falls School District",
+   "leaid": "5513230",
+   "zip": "54024",
+   "phone": "(715)483-2507",
+   "enrollment": 297,
+   "level": "middle"
+  },
+  {
+   "slug": "stanley-boyd-hs",
    "name": "Stanley-Boyd High",
    "nces": "551443001867",
    "state": "WI",
@@ -10287,7 +10287,7 @@
    "level": "high"
   },
   {
-   "slug": "stanley-boyd-middle",
+   "slug": "stanley-boyd-ms",
    "name": "Stanley-Boyd Middle",
    "nces": "551443001866",
    "state": "WI",
@@ -10313,7 +10313,7 @@
    "level": "middle"
   },
   {
-   "slug": "stevens-point-area-senior-high",
+   "slug": "stevens-point-ar-wi",
    "name": "Stevens Point Area Senior High",
    "nces": "551449001880",
    "state": "WI",
@@ -10339,7 +10339,7 @@
    "level": "high"
   },
   {
-   "slug": "stockbridge-middle",
+   "slug": "stockbridge-ms-wi",
    "name": "Stockbridge Middle",
    "nces": "551452002499",
    "state": "WI",
@@ -10391,7 +10391,7 @@
    "level": "middle"
   },
   {
-   "slug": "sturgeon-bay-high",
+   "slug": "sturgeon-bay-hs",
    "name": "Sturgeon Bay High",
    "nces": "551461001894",
    "state": "WI",
@@ -10404,7 +10404,7 @@
    "level": "high"
   },
   {
-   "slug": "sun-prairie-east-high",
+   "slug": "sun-prairie-e-hs",
    "name": "Sun Prairie East High",
    "nces": "551464001902",
    "state": "WI",
@@ -10417,7 +10417,7 @@
    "level": "high"
   },
   {
-   "slug": "sun-prairie-west-high",
+   "slug": "sun-prairie-w-hs",
    "name": "Sun Prairie West High",
    "nces": "551464003162",
    "state": "WI",
@@ -10495,7 +10495,7 @@
    "level": "high"
   },
   {
-   "slug": "tesla-engineering-charter-school",
+   "slug": "tesla-eng-ch",
    "name": "Tesla Engineering Charter School",
    "nces": "550039002547",
    "state": "WI",
@@ -10534,7 +10534,7 @@
    "level": "middle"
   },
   {
-   "slug": "thomas-jefferson-middle-wi",
+   "slug": "thomas-jefferson-wi",
    "name": "Thomas Jefferson Middle",
    "nces": "551200001570",
    "state": "WI",
@@ -10573,7 +10573,7 @@
    "level": "high"
   },
   {
-   "slug": "three-lakes-junior-high",
+   "slug": "three-lakes-jhs",
    "name": "Three Lakes Junior High",
    "nces": "551485002954",
    "state": "WI",
@@ -10729,7 +10729,7 @@
    "level": "high"
   },
   {
-   "slug": "tri-county-middle",
+   "slug": "tri-county-ms-wi",
    "name": "Tri-County Middle",
    "nces": "551182002620",
    "state": "WI",
@@ -10781,7 +10781,7 @@
    "level": "high"
   },
   {
-   "slug": "turtle-lake-middle",
+   "slug": "turtle-lake-ms",
    "name": "Turtle Lake Middle",
    "nces": "551506003068",
    "state": "WI",
@@ -10820,7 +10820,7 @@
    "level": "high"
   },
   {
-   "slug": "united-community-center-acosta-middle-school",
+   "slug": "united-comm-ctr-wi",
    "name": "United Community Center Acosta Middle School",
    "nces": "550007703047",
    "state": "WI",
@@ -10898,7 +10898,7 @@
    "level": "middle"
   },
   {
-   "slug": "valley-new-school",
+   "slug": "valley-new",
    "name": "Valley New School",
    "nces": "550039003341",
    "state": "WI",
@@ -10911,7 +10911,7 @@
    "level": "high"
   },
   {
-   "slug": "vel-phillips-memorial-high-school",
+   "slug": "vel-phillips-mem-hs",
    "name": "Vel Phillips Memorial High School",
    "nces": "550852000937",
    "state": "WI",
@@ -10924,7 +10924,7 @@
    "level": "high"
   },
   {
-   "slug": "vel-phillips-middle-school",
+   "slug": "vel-phillips-ms",
    "name": "Vel Phillips Middle School",
    "nces": "551119001492",
    "state": "WI",
@@ -10950,7 +10950,7 @@
    "level": "high"
   },
   {
-   "slug": "vernon-county-area-better-futures-high",
+   "slug": "vernon-co-area-b-wi",
    "name": "Vernon County Area Better Futures High",
    "nces": "551536002513",
    "state": "WI",
@@ -11002,7 +11002,7 @@
    "level": "middle"
   },
   {
-   "slug": "vincent-accelerated-academy",
+   "slug": "vincent-accelera-wi",
    "name": "Vincent Accelerated Academy",
    "nces": "550960003055",
    "state": "WI",
@@ -11038,6 +11038,19 @@
    "zip": "54665",
    "phone": "(608)637-3171",
    "enrollment": 253,
+   "level": "middle"
+  },
+  {
+   "slug": "w-milwaukee-inte-wi",
+   "name": "West Milwaukee Intermediate",
+   "nces": "551626002106",
+   "state": "WI",
+   "city": "West Milwaukee",
+   "district": "West Allis-West Milwaukee School District",
+   "leaid": "5516260",
+   "zip": "53214",
+   "phone": "(414)604-3310",
+   "enrollment": 378,
    "level": "middle"
   },
   {
@@ -11106,33 +11119,7 @@
    "level": "middle"
   },
   {
-   "slug": "washington-island-high",
-   "name": "Washington Island High",
-   "nces": "551557001987",
-   "state": "WI",
-   "city": "Washington Island",
-   "district": "Washington Island School District",
-   "leaid": "5515570",
-   "zip": "54246",
-   "phone": "(920)847-2507",
-   "enrollment": 23,
-   "level": "high"
-  },
-  {
-   "slug": "washington-middle-green-bay-wi",
-   "name": "Washington Middle",
-   "nces": "550582000641",
-   "state": "WI",
-   "city": "Green Bay",
-   "district": "Green Bay Area Public School District",
-   "leaid": "5505820",
-   "zip": "54301",
-   "phone": "(920)448-2095",
-   "enrollment": 688,
-   "level": "middle"
-  },
-  {
-   "slug": "washington-middle-kenosha-wi",
+   "slug": "washingto-kenosh-wi",
    "name": "Washington Middle",
    "nces": "550732000831",
    "state": "WI",
@@ -11145,7 +11132,7 @@
    "level": "middle"
   },
   {
-   "slug": "washington-middle-manitowoc-wi",
+   "slug": "washingto-manito-wi",
    "name": "Washington Middle",
    "nces": "550861000980",
    "state": "WI",
@@ -11158,7 +11145,7 @@
    "level": "middle"
   },
   {
-   "slug": "washington-middle-oconto-falls-wi",
+   "slug": "washingto-oconto-wi",
    "name": "Washington Middle",
    "nces": "551095001438",
    "state": "WI",
@@ -11169,6 +11156,32 @@
    "phone": "(920)848-4463",
    "enrollment": 377,
    "level": "middle"
+  },
+  {
+   "slug": "washington-green-wi",
+   "name": "Washington Middle",
+   "nces": "550582000641",
+   "state": "WI",
+   "city": "Green Bay",
+   "district": "Green Bay Area Public School District",
+   "leaid": "5505820",
+   "zip": "54301",
+   "phone": "(920)448-2095",
+   "enrollment": 688,
+   "level": "middle"
+  },
+  {
+   "slug": "washington-islan-wi",
+   "name": "Washington Island High",
+   "nces": "551557001987",
+   "state": "WI",
+   "city": "Washington Island",
+   "district": "Washington Island School District",
+   "leaid": "5515570",
+   "zip": "54246",
+   "phone": "(920)847-2507",
+   "enrollment": 23,
+   "level": "high"
   },
   {
    "slug": "waterford-high-wi",
@@ -11197,7 +11210,7 @@
    "level": "high"
   },
   {
-   "slug": "waterloo-intermediate",
+   "slug": "waterloo-interme-wi",
    "name": "Waterloo Intermediate",
    "nces": "551572002628",
    "state": "WI",
@@ -11236,7 +11249,7 @@
    "level": "high"
   },
   {
-   "slug": "waukesha-academy-of-health-professions",
+   "slug": "waukesha-acad-he-wi",
    "name": "Waukesha Academy of Health Professions",
    "nces": "551578003334",
    "state": "WI",
@@ -11249,7 +11262,7 @@
    "level": "high"
   },
   {
-   "slug": "waukesha-east-alternative-school",
+   "slug": "waukesha-alterna-wi",
    "name": "Waukesha East Alternative School",
    "nces": "551578002502",
    "state": "WI",
@@ -11262,7 +11275,7 @@
    "level": "high"
   },
   {
-   "slug": "waukesha-engineering-preparatory-academy",
+   "slug": "waukesha-eng-pre-wi",
    "name": "Waukesha Engineering Preparatory Academy",
    "nces": "551578002688",
    "state": "WI",
@@ -11275,7 +11288,7 @@
    "level": "high"
   },
   {
-   "slug": "waukesha-transition-academy",
+   "slug": "waukesha-transit-wi",
    "name": "Waukesha Transition Academy",
    "nces": "551578002960",
    "state": "WI",
@@ -11301,7 +11314,7 @@
    "level": "high"
   },
   {
-   "slug": "waunakee-intermediate",
+   "slug": "waunakee-interme-wi",
    "name": "Waunakee Intermediate",
    "nces": "551581002029",
    "state": "WI",
@@ -11353,7 +11366,7 @@
    "level": "middle"
   },
   {
-   "slug": "waupun-area-junior-senior-high-school",
+   "slug": "waupun-area-jr-shs",
    "name": "Waupun Area Junior/Senior High School",
    "nces": "551587002045",
    "state": "WI",
@@ -11431,7 +11444,7 @@
    "level": "middle"
   },
   {
-   "slug": "wayne-bartels-middle",
+   "slug": "wayne-bartels-ms",
    "name": "Wayne Bartels Middle",
    "nces": "551206002283",
    "state": "WI",
@@ -11470,7 +11483,7 @@
    "level": "high"
   },
   {
-   "slug": "webster-middle-cedarburg-wi",
+   "slug": "webster-m-cedarb-wi",
    "name": "Webster Middle",
    "nces": "550246000273",
    "state": "WI",
@@ -11483,7 +11496,7 @@
    "level": "middle"
   },
   {
-   "slug": "webster-middle-webster-wi",
+   "slug": "webster-m-webste-wi",
    "name": "Webster Middle",
    "nces": "551623002100",
    "state": "WI",
@@ -11496,7 +11509,7 @@
    "level": "middle"
   },
   {
-   "slug": "wedgewood-park-school",
+   "slug": "wedgewood-park",
    "name": "Wedgewood Park School",
    "nces": "550960002737",
    "state": "WI",
@@ -11509,7 +11522,7 @@
    "level": "middle"
   },
   {
-   "slug": "west-de-pere-high",
+   "slug": "west-de-pere-hs",
    "name": "West De Pere High",
    "nces": "551632002138",
    "state": "WI",
@@ -11522,7 +11535,7 @@
    "level": "high"
   },
   {
-   "slug": "west-de-pere-intermediate-school",
+   "slug": "west-de-pere-is",
    "name": "West De Pere Intermediate School",
    "nces": "551632003147",
    "state": "WI",
@@ -11535,7 +11548,7 @@
    "level": "middle"
   },
   {
-   "slug": "west-de-pere-middle",
+   "slug": "west-de-pere-ms",
    "name": "West De Pere Middle",
    "nces": "551632000545",
    "state": "WI",
@@ -11548,7 +11561,7 @@
    "level": "middle"
   },
   {
-   "slug": "west-high-appleton-wi",
+   "slug": "west-high-applet-wi",
    "name": "West High",
    "nces": "550039000048",
    "state": "WI",
@@ -11561,7 +11574,7 @@
    "level": "high"
   },
   {
-   "slug": "west-high-green-bay-wi",
+   "slug": "west-high-green-wi",
    "name": "West High",
    "nces": "550582000644",
    "state": "WI",
@@ -11574,7 +11587,7 @@
    "level": "high"
   },
   {
-   "slug": "west-high-madison-wi",
+   "slug": "west-high-madiso-wi",
    "name": "West High",
    "nces": "550852000967",
    "state": "WI",
@@ -11587,7 +11600,7 @@
    "level": "high"
   },
   {
-   "slug": "west-high-oshkosh-wi",
+   "slug": "west-high-oshkos-wi",
    "name": "West High",
    "nces": "551119001496",
    "state": "WI",
@@ -11600,7 +11613,7 @@
    "level": "high"
   },
   {
-   "slug": "west-high-waukesha-wi",
+   "slug": "west-high-waukes-wi",
    "name": "West High",
    "nces": "551578000528",
    "state": "WI",
@@ -11626,7 +11639,7 @@
    "level": "high"
   },
   {
-   "slug": "west-high-wauwatosa-wi",
+   "slug": "west-high-wauwat-wi",
    "name": "West High",
    "nces": "551599002091",
    "state": "WI",
@@ -11639,7 +11652,7 @@
    "level": "high"
   },
   {
-   "slug": "west-high-west-bend-wi",
+   "slug": "west-high-west-b-wi",
    "name": "West High",
    "nces": "551629002135",
    "state": "WI",
@@ -11650,19 +11663,6 @@
    "phone": "(262)335-5532",
    "enrollment": 1085,
    "level": "high"
-  },
-  {
-   "slug": "west-milwaukee-intermediate",
-   "name": "West Milwaukee Intermediate",
-   "nces": "551626002106",
-   "state": "WI",
-   "city": "West Milwaukee",
-   "district": "West Allis-West Milwaukee School District",
-   "leaid": "5516260",
-   "zip": "53214",
-   "phone": "(414)604-3310",
-   "enrollment": 378,
-   "level": "middle"
   },
   {
    "slug": "west-salem-high",
@@ -11678,7 +11678,7 @@
    "level": "high"
   },
   {
-   "slug": "west-salem-middle",
+   "slug": "west-salem-ms",
    "name": "West Salem Middle",
    "nces": "551635002324",
    "state": "WI",
@@ -11717,7 +11717,7 @@
    "level": "middle"
   },
   {
-   "slug": "westfield-area-high",
+   "slug": "westfield-area-hs",
    "name": "Westfield Area High",
    "nces": "551644002151",
    "state": "WI",
@@ -11730,7 +11730,7 @@
    "level": "high"
   },
   {
-   "slug": "westfield-area-middle",
+   "slug": "westfield-area-ms",
    "name": "Westfield Area Middle",
    "nces": "551644002535",
    "state": "WI",
@@ -11743,7 +11743,7 @@
    "level": "middle"
   },
   {
-   "slug": "weston-jr-high-school",
+   "slug": "weston-jr-hs",
    "name": "Weston Jr High School",
    "nces": "551647002156",
    "state": "WI",
@@ -11756,7 +11756,7 @@
    "level": "middle"
   },
   {
-   "slug": "weston-sr-high-school",
+   "slug": "weston-sr-hs",
    "name": "Weston Sr High School",
    "nces": "551647002155",
    "state": "WI",
@@ -11808,7 +11808,7 @@
    "level": "high"
   },
   {
-   "slug": "white-lake-middle",
+   "slug": "white-lake-ms-wi",
    "name": "White Lake Middle",
    "nces": "551659003108",
    "state": "WI",
@@ -11821,7 +11821,7 @@
    "level": "middle"
   },
   {
-   "slug": "whitefish-bay-high",
+   "slug": "whitefish-bay-hs",
    "name": "Whitefish Bay High",
    "nces": "551662002170",
    "state": "WI",
@@ -11834,7 +11834,7 @@
    "level": "high"
   },
   {
-   "slug": "whitefish-bay-middle",
+   "slug": "whitefish-bay-ms",
    "name": "Whitefish Bay Middle",
    "nces": "551662002402",
    "state": "WI",
@@ -11847,7 +11847,7 @@
    "level": "middle"
   },
   {
-   "slug": "whitehall-memorial-junior-senior-high",
+   "slug": "whitehall-mem-jr-wi",
    "name": "Whitehall Memorial Junior/Senior High",
    "nces": "551665002176",
    "state": "WI",
@@ -11860,7 +11860,7 @@
    "level": "high"
   },
   {
-   "slug": "whitehorse-middle",
+   "slug": "whitehorse-ms",
    "name": "Whitehorse Middle",
    "nces": "550852000934",
    "state": "WI",
@@ -11886,7 +11886,7 @@
    "level": "high"
   },
   {
-   "slug": "whitewater-middle-wi",
+   "slug": "whitewater-ms-wi",
    "name": "Whitewater Middle",
    "nces": "551668002178",
    "state": "WI",
@@ -11938,7 +11938,7 @@
    "level": "middle"
   },
   {
-   "slug": "whs-information-technology",
+   "slug": "whs-information-wi",
    "name": "WHS Information Technology",
    "nces": "550960002608",
    "state": "WI",
@@ -11964,7 +11964,7 @@
    "level": "high"
   },
   {
-   "slug": "wildlands-charter-school",
+   "slug": "wildlands-ch",
    "name": "Wildlands Charter School",
    "nces": "550063002586",
    "state": "WI",
@@ -11977,7 +11977,7 @@
    "level": "high"
   },
   {
-   "slug": "williams-bay-high",
+   "slug": "williams-bay-hs",
    "name": "Williams Bay High",
    "nces": "551674002187",
    "state": "WI",
@@ -11990,7 +11990,7 @@
    "level": "high"
   },
   {
-   "slug": "williams-bay-middle",
+   "slug": "williams-bay-ms",
    "name": "Williams Bay Middle",
    "nces": "551674000277",
    "state": "WI",
@@ -12016,7 +12016,7 @@
    "level": "high"
   },
   {
-   "slug": "wilson-middle-appleton-wi",
+   "slug": "wilson-ms-applet-wi",
    "name": "Wilson Middle",
    "nces": "550039000065",
    "state": "WI",
@@ -12029,7 +12029,7 @@
    "level": "middle"
   },
   {
-   "slug": "wilson-middle-manitowoc-wi",
+   "slug": "wilson-ms-manito-wi",
    "name": "Wilson Middle",
    "nces": "550861000981",
    "state": "WI",
@@ -12042,7 +12042,7 @@
    "level": "middle"
   },
   {
-   "slug": "winnebago-correctional-center",
+   "slug": "winnebago-correc-wi",
    "name": "Winnebago Correctional Center",
    "nces": "550003503140",
    "state": "WI",
@@ -12068,7 +12068,7 @@
    "level": "high"
   },
   {
-   "slug": "winneconne-middle",
+   "slug": "winneconne-ms",
    "name": "Winneconne Middle",
    "nces": "551683002192",
    "state": "WI",
@@ -12107,7 +12107,7 @@
    "level": "middle"
   },
   {
-   "slug": "wisconsin-dells-high",
+   "slug": "wisconsin-dells-hs",
    "name": "Wisconsin Dells High",
    "nces": "551704002200",
    "state": "WI",
@@ -12120,7 +12120,7 @@
    "level": "high"
   },
   {
-   "slug": "wisconsin-dells-middle-school",
+   "slug": "wisconsin-dells-ms",
    "name": "Wisconsin Dells Middle School",
    "nces": "551704002271",
    "state": "WI",
@@ -12133,7 +12133,7 @@
    "level": "middle"
   },
   {
-   "slug": "wisconsin-heights-high",
+   "slug": "wisconsin-height-wi",
    "name": "Wisconsin Heights High",
    "nces": "550123000172",
    "state": "WI",
@@ -12146,20 +12146,7 @@
    "level": "high"
   },
   {
-   "slug": "wisconsin-heights-middle",
-   "name": "Wisconsin Heights Middle",
-   "nces": "550123000609",
-   "state": "WI",
-   "city": "Mazomanie",
-   "district": "Wisconsin Heights School District",
-   "leaid": "5501230",
-   "zip": "53560",
-   "phone": "(608)767-2586",
-   "enrollment": 153,
-   "level": "middle"
-  },
-  {
-   "slug": "wisconsin-hills-middle",
+   "slug": "wisconsin-hills-ms",
    "name": "Wisconsin Hills Middle",
    "nces": "550177000228",
    "state": "WI",
@@ -12172,7 +12159,20 @@
    "level": "middle"
   },
   {
-   "slug": "wisconsin-rapids-area-middle",
+   "slug": "wisconsin-mazoma-wi",
+   "name": "Wisconsin Heights Middle",
+   "nces": "550123000609",
+   "state": "WI",
+   "city": "Mazomanie",
+   "district": "Wisconsin Heights School District",
+   "leaid": "5501230",
+   "zip": "53560",
+   "phone": "(608)767-2586",
+   "enrollment": 153,
+   "level": "middle"
+  },
+  {
+   "slug": "wisconsin-rapids-wi",
    "name": "Wisconsin Rapids Area Middle",
    "nces": "551707002216",
    "state": "WI",
@@ -12185,7 +12185,7 @@
    "level": "middle"
   },
   {
-   "slug": "wisconsin-resource-center",
+   "slug": "wisconsin-resour-wi",
    "name": "Wisconsin Resource Center",
    "nces": "550003602080",
    "state": "WI",
@@ -12198,7 +12198,7 @@
    "level": "high"
   },
   {
-   "slug": "wisconsin-virtual-academy-high-wiva",
+   "slug": "wisconsin-virtua-wi",
    "name": "Wisconsin Virtual Academy High (WIVA)",
    "nces": "550891002975",
    "state": "WI",
@@ -12211,7 +12211,7 @@
    "level": "high"
   },
   {
-   "slug": "wittenberg-birnamwood-high",
+   "slug": "wittenberg-birna-wi",
    "name": "Wittenberg-Birnamwood High",
    "nces": "551710002222",
    "state": "WI",
@@ -12224,7 +12224,7 @@
    "level": "high"
   },
   {
-   "slug": "wonewoc-center-high",
+   "slug": "wonewoc-ctr-hs",
    "name": "Wonewoc-Center High",
    "nces": "551713002225",
    "state": "WI",
@@ -12237,7 +12237,7 @@
    "level": "high"
   },
   {
-   "slug": "wonewoc-center-junior-high",
+   "slug": "wonewoc-ctr-jhs",
    "name": "Wonewoc-Center Junior High",
    "nces": "551713002226",
    "state": "WI",
@@ -12250,7 +12250,7 @@
    "level": "middle"
   },
   {
-   "slug": "woodland-intermediate",
+   "slug": "woodland-interme-wi",
    "name": "Woodland Intermediate",
    "nces": "550747002824",
    "state": "WI",
@@ -12289,7 +12289,7 @@
    "level": "high"
   },
   {
-   "slug": "wrightstown-middle",
+   "slug": "wrightstown-ms",
    "name": "Wrightstown Middle",
    "nces": "551719000280",
    "state": "WI",

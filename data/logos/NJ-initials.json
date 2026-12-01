@@ -1,0 +1,347 @@
+{
+ "note": "Schools given a generated initials badge as a last resort (scripts/card/initials_logo.py).",
+ "schools": {
+  "anthony-wayne-ms": {
+   "initials": "AW",
+   "name": "Anthony Wayne Middle School",
+   "primary": "#5c010b",
+   "secondary": "#000000",
+   "why": [
+    "missing"
+   ]
+  },
+  "applied-technolo-nj": {
+   "initials": "AT",
+   "name": "Applied Technology High School",
+   "primary": "#051f41",
+   "secondary": "#c5b358",
+   "why": [
+    "missing"
+   ]
+  },
+  "avalon-es": {
+   "initials": "A",
+   "name": "Avalon Elementary School",
+   "primary": "#024170",
+   "secondary": "#0277ad",
+   "why": [
+    "missing"
+   ]
+  },
+  "bergen-co-academies": {
+   "initials": "BCA",
+   "name": "Bergen County Academies",
+   "primary": "#051f41",
+   "secondary": "#c5b358",
+   "why": [
+    "missing"
+   ]
+  },
+  "bergen-co-instit-nj": {
+   "initials": "BCI",
+   "name": "Bergen County Institute for Science and Technology",
+   "primary": "#051f41",
+   "secondary": "#c5b358",
+   "why": [
+    "missing"
+   ]
+  },
+  "bergen-co-tech-p4s": {
+   "initials": "BCT",
+   "name": "Bergen County Technical High School - Paramus",
+   "primary": "#051f41",
+   "secondary": "#c5b358",
+   "why": [
+    "missing"
+   ]
+  },
+  "bergen-co-tech-p54": {
+   "initials": "BCT",
+   "name": "Bergen County Technical High School - Paramus",
+   "primary": "#051f41",
+   "secondary": "#c5b358",
+   "why": [
+    "missing"
+   ]
+  },
+  "branchburg-centr-nj": {
+   "initials": "BC",
+   "name": "Branchburg Central Middle School",
+   "primary": "#0b1c6d",
+   "secondary": "#221e1f",
+   "why": [
+    "missing"
+   ]
+  },
+  "cape-may-co-hs": {
+   "initials": "CMC",
+   "name": "Cape May County High School",
+   "primary": "#17155c",
+   "secondary": "#27a9e1",
+   "why": [
+    "missing"
+   ]
+  },
+  "cape-may-co-tech-hs": {
+   "initials": "CMC",
+   "name": "Cape May County Technical High School",
+   "primary": "#326632",
+   "secondary": "#4f5250",
+   "why": [
+    "missing"
+   ]
+  },
+  "career-ctr-scesc": {
+   "initials": "CS",
+   "name": "The Career Center of the SCESC",
+   "primary": "#344a9e",
+   "secondary": "#69a182",
+   "why": [
+    "missing"
+   ]
+  },
+  "chartertech-high-nj": {
+   "initials": "CPA",
+   "name": "Chartertech High School for the Performing Arts",
+   "primary": "#a549b3",
+   "secondary": "#00b25b",
+   "why": [
+    "missing"
+   ]
+  },
+  "clifton-barkalow": {
+   "initials": "CTB",
+   "name": "Clifton T. Barkalow School",
+   "primary": "#3e495c",
+   "secondary": "#944748",
+   "why": [
+    "missing"
+   ]
+  },
+  "cumberland-co-te-nj": {
+   "initials": "CCT",
+   "name": "Cumberland County Technical Education Center",
+   "primary": "#004080",
+   "secondary": "#000000",
+   "why": [
+    "missing"
+   ]
+  },
+  "david-brearley-mhs": {
+   "initials": "DB",
+   "name": "David Brearley Middle/High School",
+   "primary": "#0c0c54",
+   "secondary": "#d4920c",
+   "why": [
+    "missing"
+   ]
+  },
+  "discovery-ch-nj": {
+   "initials": "DC",
+   "name": "Discovery Charter School",
+   "primary": "#e40c24",
+   "secondary": "#222222",
+   "why": [
+    "missing"
+   ]
+  },
+  "dwight-eisenhower": {
+   "initials": "DDE",
+   "name": "Dwight D. Eisenhower School",
+   "primary": "#3e495c",
+   "secondary": "#944748",
+   "why": [
+    "missing"
+   ]
+  },
+  "eagle-acad-young-nj": {
+   "initials": "EAY",
+   "name": "Eagle Academy for Young Men of Newark",
+   "primary": "#0f3b60",
+   "secondary": "#8e0a0b",
+   "why": [
+    "missing"
+   ]
+  },
+  "forrestdale": {
+   "initials": "F",
+   "name": "Forrestdale School",
+   "primary": "#8640c4",
+   "secondary": "#401d5d",
+   "why": [
+    "missing"
+   ]
+  },
+  "george-was-wayne-nj": {
+   "initials": "GW",
+   "name": "George Washington Middle School",
+   "primary": "#5c010b",
+   "secondary": "#000000",
+   "why": [
+    "missing"
+   ]
+  },
+  "hardyston-townsh-nj": {
+   "initials": "HT",
+   "name": "Hardyston Township Middle School",
+   "primary": "#1a1f2f",
+   "secondary": "#0d83dd",
+   "why": [
+    "missing"
+   ]
+  },
+  "hartford-upper-es": {
+   "initials": "H",
+   "name": "Hartford Upper Elementary School",
+   "primary": "#6a9a85",
+   "secondary": "#020302",
+   "why": [
+    "missing"
+   ]
+  },
+  "john-f-kennedy": {
+   "initials": "JFK",
+   "name": "John F. Kennedy School",
+   "primary": "#0f3b60",
+   "secondary": "#8e0a0b",
+   "why": [
+    "missing"
+   ]
+  },
+  "logan-ms-nj": {
+   "initials": "L",
+   "name": "Logan Middle School",
+   "primary": "#0c3c84",
+   "secondary": "#fad128",
+   "why": [
+    "missing"
+   ]
+  },
+  "mem-ms-eatont-nj": {
+   "initials": "M",
+   "name": "Memorial Middle School",
+   "primary": "#010161",
+   "secondary": "#ffcc00",
+   "why": [
+    "wide"
+   ]
+  },
+  "morris-plains-bo-nj": {
+   "initials": "MPB",
+   "name": "Morris Plains Borough School",
+   "primary": "#6e1214",
+   "secondary": "#9a9a9a",
+   "why": [
+    "missing"
+   ]
+  },
+  "mullica-township-ms": {
+   "initials": "MT",
+   "name": "Mullica Township Middle School",
+   "primary": "#274f37",
+   "secondary": "#000000",
+   "why": [
+    "missing"
+   ]
+  },
+  "neeta-school": {
+   "initials": "N",
+   "name": "Neeta School",
+   "primary": "#2072a7",
+   "secondary": "#fbe000",
+   "why": [
+    "missing"
+   ]
+  },
+  "raymond-kershaw": {
+   "initials": "RWK",
+   "name": "Raymond W. Kershaw School",
+   "primary": "#342476",
+   "secondary": "#e3d29a",
+   "why": [
+    "missing"
+   ]
+  },
+  "salem-hs-nj": {
+   "initials": "S",
+   "name": "Salem High School",
+   "primary": "#202bb0",
+   "secondary": "#111111",
+   "why": [
+    "wide"
+   ]
+  },
+  "salem-ms-nj": {
+   "initials": "S",
+   "name": "Salem Middle School",
+   "primary": "#202bb0",
+   "secondary": "#111111",
+   "why": [
+    "wide"
+   ]
+  },
+  "sandman-cons": {
+   "initials": "SC",
+   "name": "Sandman Consolidated School",
+   "primary": "#5a8c2d",
+   "secondary": "#e95f28",
+   "why": [
+    "missing"
+   ]
+  },
+  "schuyler-colfax-ms": {
+   "initials": "SC",
+   "name": "Schuyler Colfax Middle School",
+   "primary": "#5c010b",
+   "secondary": "#000000",
+   "why": [
+    "missing"
+   ]
+  },
+  "somerset-seconda-nj": {
+   "initials": "SSA",
+   "name": "Somerset Secondary Academy",
+   "primary": "#344a9e",
+   "secondary": "#69a182",
+   "why": [
+    "missing"
+   ]
+  },
+  "t-harrington-ms": {
+   "initials": "TEH",
+   "name": "T. E. Harrington Middle School",
+   "primary": "#6a9a85",
+   "secondary": "#020302",
+   "why": [
+    "missing"
+   ]
+  },
+  "union-avenue-ms": {
+   "initials": "UA",
+   "name": "Union Avenue Middle School",
+   "primary": "#2e0056",
+   "secondary": "#ffbf00",
+   "why": [
+    "unreadable"
+   ]
+  },
+  "university-ms-nj": {
+   "initials": "U",
+   "name": "University Middle School",
+   "primary": "#2e0056",
+   "secondary": "#ffbf00",
+   "why": [
+    "unreadable"
+   ]
+  },
+  "voorhees-ms": {
+   "initials": "V",
+   "name": "Voorhees Middle School",
+   "primary": "#004252",
+   "secondary": "#b3114d",
+   "why": [
+    "missing"
+   ]
+  }
+ }
+}

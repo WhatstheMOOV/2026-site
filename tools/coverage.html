@@ -50,7 +50,30 @@
   a{color:var(--accent)}
   .note{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--warn);
     border-radius:8px;padding:12px 14px;color:var(--muted);font-size:13.5px;margin-top:14px}
-  @media (max-width:640px){ th,td{padding:7px 8px;font-size:13px} .hideSm{display:none} }
+  /* ---- Schools table ---- */
+  .controls{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 12px}
+  .controls select,.controls input{font:inherit;font-size:14px;padding:7px 10px;border:1px solid var(--line);
+    border-radius:8px;background:var(--card);color:var(--ink)}
+  .controls input[type=search]{flex:1;min-width:180px}
+  .controls label{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--muted)}
+  #schools td,#schools th{white-space:normal;text-align:left;vertical-align:top}
+  #schools td.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;word-break:break-all}
+  #schools a{text-decoration:none}
+  #schools a:hover{text-decoration:underline}
+  .badges{display:flex;flex-wrap:wrap;gap:4px}
+  .b{display:inline-block;padding:1px 7px;border-radius:99px;font-size:11.5px;font-weight:600;
+    border:1px solid var(--line);color:var(--muted);white-space:nowrap}
+  .b.ok{color:var(--ok);border-color:color-mix(in srgb,var(--ok) 45%,var(--line))}
+  .b.warn{color:var(--warn);border-color:color-mix(in srgb,var(--warn) 45%,var(--line))}
+  .b.bad{color:var(--bad);border-color:color-mix(in srgb,var(--bad) 45%,var(--line))}
+  .copy{font:inherit;font-size:11.5px;padding:1px 7px;border:1px solid var(--line);border-radius:6px;
+    background:transparent;color:var(--muted);cursor:pointer;margin-left:4px}
+  .more{margin:10px 0 0;font:inherit;font-size:14px;padding:8px 14px;border-radius:8px;border:1px solid var(--line);
+    background:var(--card);color:var(--ink);cursor:pointer}
+  .count{color:var(--muted);font-size:13px;margin:0 0 8px}
+  .showSm{display:none}
+  @media (max-width:640px){
+    .showSm{display:block} th,td{padding:7px 8px;font-size:13px} .hideSm{display:none} }
 </style>
 </head>
 <body>
@@ -76,15 +99,48 @@
       <th data-k="districts">Districts</th>
       <th data-k="accepted">Accepted</th>
       <th data-k="tier05Schools">Branded</th>
+      <th data-k="onQuahog">Quahog</th>
+      <th data-k="printed">Printed</th>
+      <th data-k="sisSchools">SIS</th>
       <th data-k="review" class="hideSm">Review</th>
       <th data-k="blocked" class="hideSm">Blocked</th>
       <th data-k="unresolved" class="hideSm">Unresolved</th>
       <th data-k="pct">Done</th>
+      <th data-k="slugsOverChipBudget">Slug too long</th>
       <th data-k="estCreditsToDo">Est. credits</th>
     </tr></thead>
     <tbody></tbody>
   </table>
 
+
+  <div class="sec">SIS <span class="muted" style="font-weight:400">— which system each school's page names, from the District SIS Tracker</span></div>
+  <div id="sisVendors" class="badges" style="margin:0 0 18px;gap:6px"></div>
+
+  <div class="sec" id="schoolsSec">Schools <span class="muted" style="font-weight:400">— every slug and link, by state</span></div>
+  <div class="controls">
+    <select id="stateSel" aria-label="State"></select>
+    <input type="search" id="q" placeholder="Search name, town, district or slug" aria-label="Search">
+    <select id="dist" aria-label="District"><option value="">All districts</option></select>
+    <select id="filt" aria-label="Status filter">
+      <option value="all">All</option>
+      <option value="complete">Complete</option>
+      <option value="needphoto">Needs a photo</option>
+      <option value="flagged">Photo flagged</option>
+      <option value="nologo">No logo</option>
+      <option value="nobrand">No branding</option>
+      <option value="quahog">On quahog</option>
+      <option value="printed">Printed</option>
+      <option value="sis">SIS known</option>
+      <option value="nosis">No SIS</option>
+    </select>
+    <label><input type="checkbox" id="allStates"> all states</label>
+  </div>
+  <p class="count" id="count"></p>
+  <table id="schools">
+    <thead><tr><th>School</th><th class="hideSm">District</th><th>Status</th><th>Slug &amp; links</th></tr></thead>
+    <tbody></tbody>
+  </table>
+  <button class="more" id="more" hidden></button>
   <div class="note" id="note"></div>
 </div>
 
@@ -100,9 +156,15 @@ function tiles(t, d){
     ['Districts in the US', fmt(t.districts)],
     ['Districts enriched', fmt(done) + ' <span class="muted" style="font-size:14px">(' + pct.toFixed(1) + '%)</span>'],
     ['Accepted domains', fmt(t.accepted)],
-    ['Schools branded', fmt(t.brandedSchools) + ' <span class="muted" style="font-size:14px">(' + (100*t.brandedSchools/t.schools).toFixed(1) + '%)</span>'],
+    ['Schools complete', fmt(t.completeSchools) + ' <span class="muted" style="font-size:14px">(' + (100*t.completeSchools/t.schools).toFixed(1) + '%)</span>'],
+    ['Awaiting a photo', fmt(t.awaitingPhoto)],
     ['Credits spent', fmt(t.creditsSpent)],
     ['Credits to finish US', fmt(t.estCreditsRemaining)],
+    ['On quahog', fmt(t.onQuahog) + ' <span class="muted" style="font-size:14px">(' + fmt(t.quahogWithTapUrl) + ' with tapUrl, ' + fmt(t.quahogWithSis || 0) + ' with SIS)</span>'],
+    ['Printed in moov-print', fmt(t.printed)],
+    ['SIS known', fmt(t.sisSchools) + ' <span class="muted" style="font-size:14px">(' + (100*t.sisSchools/t.schools).toFixed(0) + '% of schools, ' + fmt(t.sisDistricts) + ' districts)</span>'],
+    ['Slugs tracked', fmt(t.slugs)],
+    ['Too long for a chip', fmt(t.slugsOverChipBudget) + ' <span class="muted" style="font-size:14px">(' + (100*t.slugsOverChipBudget/t.slugs).toFixed(0) + '%)</span>'],
   ].map(([l,n]) => `<div class="tile"><div class="n">${n}</div><div class="l">${l}</div></div>`).join('');
 
   const b = document.getElementById('globalBar');
@@ -130,11 +192,15 @@ function rows(){
       <td>${fmt(s.districts)}</td>
       <td class="ok">${done?fmt(s.accepted):'—'}</td>
       <td>${(s.tier1Schools+s.tier05Schools)?fmt(s.tier1Schools+s.tier05Schools):'<span class="muted">—</span>'}</td>
+      <td>${s.onQuahog?fmt(s.onQuahog):'<span class="muted">—</span>'}</td>
+      <td class="${s.printed?'ok':''}">${s.printed?fmt(s.printed):'<span class="muted">—</span>'}</td>
+      <td title="${fmt(s.sisDistricts)} districts">${s.sisSchools?fmt(s.sisSchools)+' <span class="muted" style="font-size:12px">'+(100*s.sisSchools/s.schools).toFixed(0)+'%</span>':'<span class="muted">—</span>'}</td>
       <td class="warn hideSm">${done?fmt(s.review):'—'}</td>
       <td class="block hideSm">${done?fmt(s.blocked):'—'}</td>
       <td class="bad hideSm">${done?fmt(s.unresolved):'—'}</td>
       <td>${done?`${pct.toFixed(0)}%<div class="bar" style="height:6px;margin-top:3px">
            ${seg(s.accepted,'var(--ok)')}${seg(s.review,'var(--warn)')}${seg(s.blocked,'var(--block)')}${seg(s.unresolved,'var(--bad)')}</div>`:'<span class="muted">—</span>'}</td>
+      <td class="${s.slugsOverChipBudget?'warn':'ok'}">${fmt(s.slugsOverChipBudget)} / ${fmt(s.slugs)}</td>
       <td class="${done?'muted':''}">${done?'done':fmt(s.estCreditsToDo)}</td>
     </tr>`;
   }).join('');
@@ -146,12 +212,127 @@ document.querySelectorAll('#tbl th').forEach(th => th.onclick = () => {
   sortKey = k; rows();
 });
 
+
+// ---- Schools table -----------------------------------------------------------
+const SITE = 'https://joinmoov.com';
+const cache = {};
+let schoolRows = [], shown = 300;
+async function loadState(st){
+  if (!cache[st]) cache[st] = await fetch('/data/coverage/' + st + '.json').then(r => r.json()).then(a => a.map(x => ({...x, st})));
+  return cache[st];
+}
+const complete = x => x.b && x.l && (x.p === 'published' || x.p === 'approved');
+function badges(x){
+  const out = [];
+  if (complete(x)) out.push('<span class="b ok">complete</span>');
+  else {
+    if (!x.b) out.push('<span class="b bad">no branding</span>');
+    else if (!x.l) out.push('<span class="b warn">' + (x.li ? 'logo: ' + esc(x.li) : 'no logo') + '</span>');
+    if (x.b && !x.p) out.push('<span class="b warn">needs photo</span>');
+    if (x.p === 'flagged') out.push('<span class="b bad">photo flagged</span>');
+  }
+  if (x.p === 'approved') out.push('<span class="b">photo not yet on site</span>');
+  if (x.q) out.push('<span class="b ok">on quahog</span>');
+  if (x.t) out.push('<span class="b ok">printed ' + x.t + '</span>');
+  out.push(x.si ? '<span class="b">SIS: ' + esc(x.si) + '</span>' : '<span class="b" style="opacity:.6">SIS unknown</span>');
+  return '<div class="badges">' + out.join('') + '</div>';
+}
+function esc(v){ return String(v ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
+function match(x, q, f){
+  const dv = document.getElementById('dist').value;
+  if (dv && x.le !== dv) return false;
+  if (q && !(x.n + ' ' + x.c + ' ' + x.d + ' ' + x.s + ' ' + x.h + ' ' + x.x + ' ' + (x.si || '')).toLowerCase().includes(q)) return false;
+  switch (f) {
+    case 'complete': return complete(x);
+    case 'needphoto': return x.b && !x.p;
+    case 'flagged': return x.p === 'flagged';
+    case 'nologo': return x.b && !x.l;
+    case 'nobrand': return !x.b;
+    case 'quahog': return !!x.q;
+    case 'printed': return !!x.t;
+    case 'sis': return !!x.si;
+    case 'nosis': return !x.si;
+    default: return true;
+  }
+}
+function draw(){
+  const q = document.getElementById('q').value.trim().toLowerCase();
+  const f = document.getElementById('filt').value;
+  const hits = schoolRows.filter(x => match(x, q, f));
+  const all = document.getElementById('allStates').checked;
+  document.getElementById('count').textContent =
+    fmt(hits.length) + ' of ' + fmt(schoolRows.length) + ' schools' + (all ? ' across all states' : '');
+  document.querySelector('#schools tbody').innerHTML = hits.slice(0, shown).map(x => {
+    const ex = SITE + '/example/' + x.s, e = SITE + '/e/' + x.x;
+    return `<tr>
+      <td><b>${esc(x.n)}</b><div class="muted" style="font-size:12.5px">${esc(x.c)}, ${x.st}</div>
+        <div class="muted showSm" style="font-size:12px">${esc(x.d)}</div></td>
+      <td class="hideSm">${esc(x.d)}<div class="muted" style="font-size:11.5px">LEA ${esc(x.le || '')}</div></td>
+      <td>${badges(x)}</td>
+      <td class="mono"><a href="${ex}" target="_blank" rel="noopener">/example/${esc(x.s)}</a><button class="copy" data-c="${ex}">copy</button>
+        <br><a href="${e}" target="_blank" rel="noopener">/e/${esc(x.x)}</a><button class="copy" data-c="${e}">copy</button>
+        ${x.h ? `<div class="muted" style="font-family:inherit;word-break:normal;font-size:11.5px">page shows hand-made: ${esc(x.h)}</div>` : ''}</td>
+    </tr>`;
+  }).join('');
+  const more = document.getElementById('more');
+  more.hidden = hits.length <= shown;
+  more.textContent = 'Show all ' + fmt(hits.length);
+}
+async function loadSchools(){
+  const all = document.getElementById('allStates').checked;
+  const st = document.getElementById('stateSel').value;
+  document.getElementById('count').textContent = 'loading…';
+  schoolRows = all ? (await Promise.all(DATA.states.map(s => loadState(s.state)))).flat() : await loadState(st);
+  // District picker: every district in what is loaded, with its school count.
+  const dsel = document.getElementById('dist');
+  const keep = dsel.value;
+  const ds = new Map();
+  for (const x of schoolRows) {
+    const k = x.le || '';
+    if (!ds.has(k)) ds.set(k, { name: x.d, st: x.st, n: 0 });
+    ds.get(k).n++;
+  }
+  dsel.innerHTML = '<option value="">All districts (' + fmt(ds.size) + ')</option>' +
+    [...ds.entries()].sort((a, b) => a[1].name.localeCompare(b[1].name))
+      .map(([k, v]) => `<option value="${esc(k)}">${esc(v.name)}${all ? ' (' + v.st + ')' : ''} — ${v.n}</option>`).join('');
+  if (ds.has(keep)) dsel.value = keep;
+  shown = 300; draw();
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest('.copy');
+  if (b) { navigator.clipboard && navigator.clipboard.writeText(b.dataset.c); b.textContent = 'copied'; setTimeout(() => b.textContent = 'copy', 1200); }
+});
+document.getElementById('q').addEventListener('input', () => { shown = 300; draw(); });
+document.getElementById('filt').addEventListener('change', () => { shown = 300; draw(); });
+document.getElementById('dist').addEventListener('change', () => { shown = 300; draw(); });
+document.getElementById('stateSel').addEventListener('change', loadSchools);
+document.getElementById('allStates').addEventListener('change', loadSchools);
+document.getElementById('more').addEventListener('click', () => { shown = 1e9; draw(); });
+// Clicking a state in the table above opens its schools.
+document.querySelector('#tbl tbody').addEventListener('click', e => {
+  const tr = e.target.closest('tr'); if (!tr) return;
+  const st = tr.querySelector('td b')?.textContent; if (!st) return;
+  document.getElementById('allStates').checked = false;
+  document.getElementById('stateSel').value = st; loadSchools();
+  document.getElementById('schoolsSec').scrollIntoView({behavior:'smooth'});
+});
+
 fetch('/data/coverage.json').then(r=>r.json()).then(d=>{
   DATA = d;
   document.getElementById('sub').textContent =
-    `NCES ${d.ccdYear} data · built ${d.builtAt} · ${d.creditsPerDistrict} credits per district, measured over Connecticut`;
+    `NCES ${d.ccdYear} data · built ${d.builtAt} · ${d.creditsPerDistrict} credits per district, measured over Connecticut`
+    + (d.totals.quahogSnapshotAt ? ` · quahog read ${d.totals.quahogSnapshotAt}` : '');
   tiles(d.totals, d);
+  const v = d.totals.sisVendors || {};
+  document.getElementById('sisVendors').innerHTML = Object.entries(v).map(([k, n]) =>
+    `<span class="b">${esc(k)} <b style="color:var(--ink)">${fmt(n)}</b></span>`).join('')
+    + `<span class="b warn">unknown <b>${fmt(d.totals.schools - (d.totals.sisSchools || 0))}</b></span>`;
   rows();
+  const sel = document.getElementById('stateSel');
+  sel.innerHTML = d.states.slice().sort((a,b)=>a.state.localeCompare(b.state))
+    .map(x => `<option value="${x.state}">${x.state} — ${fmt(x.schools)} schools</option>`).join('');
+  sel.value = 'CT';
+  loadSchools();
   const t = d.totals;
   document.getElementById('note').innerHTML =
     `<b>Reading this:</b> every one of the ${fmt(t.schools)} schools already has a working
@@ -162,9 +343,17 @@ fetch('/data/coverage.json').then(r=>r.json()).then(d=>{
      <br><br><b>Blocked</b> means the domain is almost certainly right but the site served a bot
      challenge, so nothing could be confirmed — those are a few seconds each to check by hand.
      Nothing in <b>review</b> or <b>blocked</b> reaches a page.
-     <br><br><b>Branded</b> counts schools that render with real colours and a logo:
-     the hand-made records plus the ones that inherit their district's branding from an
-     accepted domain. Those cost no extra credits beyond the district lookup.`;
+     <br><br><b>Complete</b> means the page has all three: colours, a logo and a building
+     photo. <b>Awaiting a photo</b> have colours and a logo from their district but no
+     building shot yet &mdash; colours and logos are per district (13,265 of them) and already
+     paid for, whereas a photo is per school (39,715) and cannot be inherited, which is why it
+     is the part that lags.
+     <br><br><b>Too long for a chip</b> counts slugs whose
+     <code>/example/&lt;slug&gt;</code> URL exceeds the ${d.chip.budgetChars} characters an NFC
+     chip is confirmed to hold &mdash; only ${d.chip.slugBudgetChars} of those are left for the
+     slug itself. Shortening cannot close that gap, so chips carry
+     <code>${d.chip.shortPrefix}&lt;nces&gt;</code> instead, which is always
+     ${d.chip.shortUrlChars} characters. The readable slug stays for email.`;
 }).catch(e=>{
   document.getElementById('sub').textContent =
     'Could not load /data/coverage.json — run: node scripts/build-coverage.js';

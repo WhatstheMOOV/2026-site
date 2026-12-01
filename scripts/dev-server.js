@@ -57,6 +57,19 @@ http.createServer(async (req, res) => {
       req.url = `/api/example?slug=${encodeURIComponent(m[1])}`;
       return void (await example(req, res));
     }
+    // Preview photos straight from the fetch cache, before anything is uploaded.
+    const ph = /^\/photo-cache\/(.+\.jpg)$/.exec(p);
+    if (ph) {
+      const base = process.env.PHOTO_CACHE
+        || path.join(process.env.TMPDIR || '/tmp', 'school-photos');
+      const f = path.join(base, 'img', path.basename(ph[1]));
+      if (fs.existsSync(f)) {
+        res.setHeader('Content-Type', 'image/jpeg');
+        res.end(fs.readFileSync(f));
+        return;
+      }
+    }
+
     if (p === '/' || p === '') {
       if (serveStatic(req, res, '/index.html')) return;
     }

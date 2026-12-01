@@ -1,0 +1,4787 @@
+{
+ "state": "MA",
+ "minPx": 100,
+ "schools": {
+  "1-lt-charles-whi-ma": {
+   "logo": "https://image.maxpreps.io/school-mascot/0/b/4/0b401c01-2945-4c42-955a-ed52d7d8f7a1.gif?version=636724284000000000&format=png",
+   "issues": [],
+   "w": 440,
+   "h": 470,
+   "aspect": 0.94
+  },
+  "abington-high": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/22812/logo/25625/Abington_Public_Schools_MA_logo.png",
+   "issues": [],
+   "w": 1103,
+   "h": 1148,
+   "aspect": 0.96
+  },
+  "abington-ms-ma": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/22812/logo/25625/Abington_Public_Schools_MA_logo.png",
+   "issues": [],
+   "w": 1103,
+   "h": 1148,
+   "aspect": 0.96
+  },
+  "acad-pacific-rim-ch": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F3244f67a5960e46e.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 843,
+   "h": 830,
+   "aspect": 1.02
+  },
+  "acton-boxborough-ma": {
+   "logo": "https://image.maxpreps.io/school-mascot/9/4/e/94e70474-400f-4334-ba22-62c983d11bcc.gif?version=636826203000000000&format=png",
+   "issues": [],
+   "w": 331,
+   "h": 344,
+   "aspect": 0.96
+  },
+  "advanced-math-sc-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F22588c85910224c8.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 393,
+   "h": 397,
+   "aspect": 0.99
+  },
+  "agawam-high": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/5233/logo/1251/Agawam_Logo.png",
+   "issues": [],
+   "w": 297,
+   "h": 395,
+   "aspect": 0.75
+  },
+  "agawam-jhs": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/5233/logo/1251/Agawam_Logo.png",
+   "issues": [],
+   "w": 297,
+   "h": 395,
+   "aspect": 0.75
+  },
+  "albert-f-ford-ms": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/14559/logo/15947/Acushnet_Public_Schools_v2_logo_template_300.png",
+   "issues": [],
+   "w": 1083,
+   "h": 1017,
+   "aspect": 1.06
+  },
+  "albert-holland-t-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fboston-figure.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 306,
+   "h": 454,
+   "aspect": 0.67
+  },
+  "alexander-bruce": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Finitials%2Falexander-bruce.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 514,
+   "h": 514,
+   "aspect": 1.0
+  },
+  "algonquin-reg-hs": {
+   "logo": "https://files.smartsites.parentsquare.com/7326/header_logo_img_lcbkfl.png",
+   "issues": [],
+   "w": 681,
+   "h": 612,
+   "aspect": 1.11
+  },
+  "amesbury-high": {
+   "logo": "https://resources.finalsite.net/images/v1720712994/schoolsamesburymagov/kyjzl4qhnrdxqjr0ibqu/AmesburyPublicSchools.png",
+   "issues": [],
+   "w": 254,
+   "h": 254,
+   "aspect": 1.0
+  },
+  "amesbury-innovat-ma": {
+   "logo": "https://resources.finalsite.net/images/v1720712994/schoolsamesburymagov/kyjzl4qhnrdxqjr0ibqu/AmesburyPublicSchools.png",
+   "issues": [],
+   "w": 254,
+   "h": 254,
+   "aspect": 1.0
+  },
+  "amesbury-middle": {
+   "logo": "https://resources.finalsite.net/images/v1720712994/schoolsamesburymagov/kyjzl4qhnrdxqjr0ibqu/AmesburyPublicSchools.png",
+   "issues": [],
+   "w": 254,
+   "h": 254,
+   "aspect": 1.0
+  },
+  "amherst-reg-hs": {
+   "logo": "https://resources.finalsite.net/images/v1755879582/arpsorg/y3lqprjeocadwwgjulhe/ARPSLogo.png",
+   "issues": [],
+   "w": 3371,
+   "h": 3370,
+   "aspect": 1.0
+  },
+  "amherst-reg-ms": {
+   "logo": "https://resources.finalsite.net/images/v1755879582/arpsorg/y3lqprjeocadwwgjulhe/ARPSLogo.png",
+   "issues": [],
+   "w": 3371,
+   "h": 3370,
+   "aspect": 1.0
+  },
+  "andover-high-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F71b2dbc5d9aab07f.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 264,
+   "h": 149,
+   "aspect": 1.77
+  },
+  "andover-west-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fcef3f2652c2b26fc.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 159,
+   "h": 190,
+   "aspect": 0.84
+  },
+  "annie-sullivan-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F030f3ee8d3afa75a.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 382,
+   "h": 382,
+   "aspect": 1.0
+  },
+  "another-course-t-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fboston-figure.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 306,
+   "h": 454,
+   "aspect": 0.67
+  },
+  "apponequet-reg-hs": {
+   "logo": "https://files.smartsites.parentsquare.com/12418/_variants/contain-1440w/header_logo_img_9r680j4grmaibdkbcka.png",
+   "issues": [],
+   "w": 292,
+   "h": 292,
+   "aspect": 1.0
+  },
+  "arlington-high-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F8689564213389f01.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 163,
+   "h": 163,
+   "aspect": 1.0
+  },
+  "arlington-ms-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Finitials%2Farlington-ms-ma.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 514,
+   "h": 514,
+   "aspect": 1.0
+  },
+  "arthur-coolidge-ms": {
+   "logo": "https://cdn.schoolblocks.com/organizations/8b8712bc-fe87-4de0-b45d-71fe77e8e97d/8b8712bc-fe87-4de0-b45d-71fe77e8e97d_icon_16587753322294567.png",
+   "issues": [],
+   "w": 498,
+   "h": 503,
+   "aspect": 0.99
+  },
+  "arthur-longsjo-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Finitials%2Farthur-longsjo-ms.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "ashfield-ms": {
+   "logo": "https://www.bpsma.org/pics/school_logo.png",
+   "issues": [],
+   "w": 236,
+   "h": 236,
+   "aspect": 1.0
+  },
+  "ashland-high-ma": {
+   "logo": "https://resources.finalsite.net/images/v1732540238/ashlandk12maus/wvs0bzrex886b4ohzx9i/APSWebsiteFavicon.png",
+   "issues": [],
+   "w": 2070,
+   "h": 2176,
+   "aspect": 0.95
+  },
+  "ashland-middle-ma": {
+   "logo": "https://resources.finalsite.net/images/v1732540238/ashlandk12maus/wvs0bzrex886b4ohzx9i/APSWebsiteFavicon.png",
+   "issues": [],
+   "w": 2070,
+   "h": 2176,
+   "aspect": 0.95
+  },
+  "assabet-valley-v-ma": {
+   "logo": "https://www.assabet.org/images/logo.png",
+   "issues": [],
+   "w": 289,
+   "h": 279,
+   "aspect": 1.04
+  },
+  "athol-high": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fe86aaaebc4af97ae.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 1024,
+   "h": 1024,
+   "aspect": 1.0,
+   "fill": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Ffill%2Fb6ea0a6d244c565e.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd"
+  },
+  "athol-royalston-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fa49bb989c914dce8.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 368,
+   "h": 363,
+   "aspect": 1.01
+  },
+  "atlantic-middle": {
+   "logo": "https://cdnsm5-ss19.sharpschool.com/UserFiles/Servers/Server_22782318/Templates/favicon/apple-touch-icon.png",
+   "issues": [],
+   "w": 170,
+   "h": 168,
+   "aspect": 1.01
+  },
+  "attleboro-comm-acad": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/11134/logo/12545/APS_Seal_3333cc_white.png",
+   "issues": [],
+   "w": 1354,
+   "h": 1353,
+   "aspect": 1.0
+  },
+  "attleboro-high": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/11134/logo/12545/APS_Seal_3333cc_white.png",
+   "issues": [],
+   "w": 1354,
+   "h": 1353,
+   "aspect": 1.0
+  },
+  "attleboro-virtua-ma": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/11134/logo/12545/APS_Seal_3333cc_white.png",
+   "issues": [],
+   "w": 1354,
+   "h": 1353,
+   "aspect": 1.0
+  },
+  "auburn-middle-ma": {
+   "logo": "https://image.maxpreps.io/school-mascot/2/8/c/28cfdd22-3b5e-4e76-80e9-207e3e1174c1.gif?version=635978697000000000&format=png",
+   "issues": [],
+   "w": 1556,
+   "h": 1024,
+   "aspect": 1.52
+  },
+  "auburn-shs-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F18f0c3a6b6c70cbf.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 1556,
+   "h": 1024,
+   "aspect": 1.52
+  },
+  "avon-mhs": {
+   "logo": "https://resources.finalsite.net/images/v1790253595/avonk12maus/rp7iyymxa5d3xbefinuj/AVONPUBLICSCHOOLLOGO_1.png",
+   "issues": [],
+   "w": 990,
+   "h": 972,
+   "aspect": 1.02
+  },
+  "ayer-shirley-reg-hs": {
+   "logo": "https://resources.finalsite.net/images/v1732624465/asrsdorg/emagf7sxl9wwylzzy29w/ASRSDLogo.png",
+   "issues": [],
+   "w": 384,
+   "h": 384,
+   "aspect": 1.0
+  },
+  "ayer-shirley-reg-ms": {
+   "logo": "https://resources.finalsite.net/images/v1732624465/asrsdorg/emagf7sxl9wwylzzy29w/ASRSDLogo.png",
+   "issues": [],
+   "w": 384,
+   "h": 384,
+   "aspect": 1.0
+  },
+  "b-f-butler-ms": {
+   "logo": "https://resources.finalsite.net/images/v1739195708/lowellpublicsd/ff8or66joeiyhwxlefjz/LowellPublicSchoolsPrimaryLogoImage.png",
+   "issues": [],
+   "w": 239,
+   "h": 104,
+   "aspect": 2.3
+  },
+  "b-m-c-durfee-hs": {
+   "logo": "https://resources.finalsite.net/images/v1528734764/fallriverschoolsorg/aja5u60zgtdvz46t0jpn/transparent_frps_logo.png",
+   "issues": [],
+   "w": 517,
+   "h": 353,
+   "aspect": 1.46
+  },
+  "barnstable-high": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F8b06dfea4c30e3d4.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 2844,
+   "h": 1225,
+   "aspect": 2.32
+  },
+  "barnstable-is": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F8b06dfea4c30e3d4.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 2844,
+   "h": 1225,
+   "aspect": 2.32
+  },
+  "bartlett-hs-ma": {
+   "logo": "https://resources.finalsite.net/images/v1675360903/websterschoolsorg/to6svybrzuizuk6bomsn/WebsterW_white_1.png",
+   "issues": [],
+   "w": 2900,
+   "h": 1600,
+   "aspect": 1.81
+  },
+  "bay-path-reg-voc-ma": {
+   "logo": "https://image.maxpreps.io/school-mascot/5/5/f/55fb7783-d91f-4784-a3ca-bbc4bb953bae.gif?format=png",
+   "issues": [],
+   "w": 900,
+   "h": 900,
+   "aspect": 1.0,
+   "fill": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Ffill%2Fc2b1f25f1e4cc31c.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd"
+  },
+  "baystate-acad-ch": {
+   "logo": "https://bacps.net/wp-content/uploads/2025/06/LOGOTP.png",
+   "issues": [],
+   "w": 539,
+   "h": 566,
+   "aspect": 0.95
+  },
+  "bedford-high": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F0bceb8f9d4dd4bb2.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 387,
+   "h": 413,
+   "aspect": 0.94
+  },
+  "belchertown-high": {
+   "logo": "https://www.belchertownps.org/wp-content/uploads/2023/01/bps_logo_seal.png",
+   "issues": [],
+   "w": 376,
+   "h": 376,
+   "aspect": 1.0
+  },
+  "bellamy-middle": {
+   "logo": "https://cdn.schoolblocks.com/organizations/35311abf-6efa-4d70-9f69-ef12d19796ca/terraces/24379/Copy%20of%20CPS%20Logo_8wopyK4.png",
+   "issues": [],
+   "w": 197,
+   "h": 195,
+   "aspect": 1.01
+  },
+  "bellingham-hs-ma": {
+   "logo": "https://files.smartsites.parentsquare.com/11719/footer_logo_img_vv7ppeciiq68clnfhkm.png",
+   "issues": [],
+   "w": 135,
+   "h": 132,
+   "aspect": 1.02
+  },
+  "bellingham-mem": {
+   "logo": "https://files.smartsites.parentsquare.com/11719/footer_logo_img_vv7ppeciiq68clnfhkm.png",
+   "issues": [],
+   "w": 135,
+   "h": 132,
+   "aspect": 1.02
+  },
+  "belmont-high-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fdfda89227ec417c8.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 495,
+   "h": 426,
+   "aspect": 1.16
+  },
+  "belmont-ms-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F602a17af65da4dd3.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 911,
+   "h": 886,
+   "aspect": 1.03
+  },
+  "benjamin-friedma-ma": {
+   "logo": "https://files.smartsites.parentsquare.com/11325/header_logo_img_g3rkgdjeto0o3oanihc.png",
+   "issues": [],
+   "w": 208,
+   "h": 286,
+   "aspect": 0.73
+  },
+  "berkley-ms": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/10943/logo/12361/logo_berkley-web.png",
+   "issues": [],
+   "w": 1158,
+   "h": 924,
+   "aspect": 1.25
+  },
+  "berkshire-arts-t-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Finitials%2Fberkshire-arts-t-ma.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "beverly-high": {
+   "logo": "https://3.files.edl.io/6c35/25/07/08/220220-723c95cd-17b7-406b-b796-053ec12099ea.png",
+   "issues": [],
+   "w": 269,
+   "h": 268,
+   "aspect": 1.0
+  },
+  "beverly-ms": {
+   "logo": "https://3.files.edl.io/6c35/25/07/08/220220-723c95cd-17b7-406b-b796-053ec12099ea.png",
+   "issues": [],
+   "w": 269,
+   "h": 268,
+   "aspect": 1.0
+  },
+  "bigelow-middle": {
+   "logo": "https://resources.finalsite.net/images/v1741366802/newtonk12maus/huqie65bhohzoblimzbg/thrive_nowords.png",
+   "issues": [],
+   "w": 1457,
+   "h": 1449,
+   "aspect": 1.01
+  },
+  "billerica-mem-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F2f226716540c4375.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 512,
+   "h": 512,
+   "aspect": 1.0,
+   "fill": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Ffill%2Fc9de5eba73e4309f.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd"
+  },
+  "blackstone-millv-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Finitials%2Fblackstone-millv-ma.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "blackstone-valley": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fac49c3afb6be1ea2.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 214,
+   "h": 151,
+   "aspect": 1.42
+  },
+  "blanchard-middle": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fa6711f64b6938c9c.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 747,
+   "h": 334,
+   "aspect": 2.24
+  },
+  "blue-hills-reg-v-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fe27094e34fb0fb52.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 234,
+   "h": 233,
+   "aspect": 1.0
+  },
+  "boston-adult-tec-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fboston-figure.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 306,
+   "h": 454,
+   "aspect": 0.67
+  },
+  "boston-arts-acad": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fboston-figure.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 306,
+   "h": 454,
+   "aspect": 0.67
+  },
+  "boston-collabora-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fboston-figure.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 306,
+   "h": 454,
+   "aspect": 0.67
+  },
+  "boston-collegiat-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F63c79f2ff9ce874d.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 1600,
+   "h": 2000,
+   "aspect": 0.8
+  },
+  "boston-day-eveni-ma": {
+   "logo": "https://bdea.org/wp-content/uploads/2023/08/BDEA_300.jpg",
+   "issues": [],
+   "w": 300,
+   "h": 304,
+   "aspect": 0.99,
+   "fill": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Ffill%2F5a86252a9247254e.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd"
+  },
+  "boston-green-aca-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fd46b7b6b3686d1da.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 2954,
+   "h": 2930,
+   "aspect": 1.01
+  },
+  "boston-intl-high-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fboston-figure.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 306,
+   "h": 454,
+   "aspect": 0.67
+  },
+  "boston-latin": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fboston-figure.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 306,
+   "h": 454,
+   "aspect": 0.67
+  },
+  "boston-latin-acad": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fboston-figure.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 306,
+   "h": 454,
+   "aspect": 0.67
+  },
+  "boston-prep-ch": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F7ae67da91649db74.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 155,
+   "h": 91,
+   "aspect": 1.7
+  },
+  "bourne-hs": {
+   "logo": "https://resources.finalsite.net/images/v1749519099/bournepsorg/azec0v1p3mmysoi4gsql/Helm_Final.png",
+   "issues": [],
+   "w": 1362,
+   "h": 1365,
+   "aspect": 1.0
+  },
+  "bourne-ms": {
+   "logo": "https://resources.finalsite.net/images/v1749519099/bournepsorg/azec0v1p3mmysoi4gsql/Helm_Final.png",
+   "issues": [],
+   "w": 1362,
+   "h": 1365,
+   "aspect": 1.0
+  },
+  "braintree-high": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F2c19c089cb99f805.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 200,
+   "h": 200,
+   "aspect": 1.0,
+   "fill": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Ffill%2F6b985676c53cc4c5.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd"
+  },
+  "breed-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Finitials%2Fbreed-ms.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "bridgewater-ms-ma": {
+   "logo": "https://image.maxpreps.io/school-mascot/e/0/0/e0076a82-51b4-4bd3-a330-ff3a4716f43b.gif?version=635796343800000000&format=png",
+   "issues": [],
+   "w": 464,
+   "h": 463,
+   "aspect": 1.0
+  },
+  "bridgewater-rayn-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fc3dfc37bd162de7a.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 464,
+   "h": 463,
+   "aspect": 1.0
+  },
+  "brighton-hs-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fboston-figure.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 306,
+   "h": 454,
+   "aspect": 0.67
+  },
+  "bristol-co-ag-hs": {
+   "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/77/de/f4/77def4d3-c623-0523-a668-2943eec5b280/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.jpeg/512x512bb.png",
+   "issues": [],
+   "w": 339,
+   "h": 339,
+   "aspect": 1.0
+  },
+  "bristol-plymouth-ma": {
+   "logo": "https://resources.finalsite.net/images/v1716323358/bptechorg/wku28prhkdv4ze6viai6/bplogo21.png",
+   "issues": [],
+   "w": 200,
+   "h": 200,
+   "aspect": 1.0
+  },
+  "broad-meadows-ms": {
+   "logo": "https://cdnsm5-ss19.sharpschool.com/UserFiles/Servers/Server_22782318/Templates/favicon/apple-touch-icon.png",
+   "issues": [],
+   "w": 170,
+   "h": 168,
+   "aspect": 1.01
+  },
+  "brockton-high": {
+   "logo": "https://www.bpsma.org/pics/school_logo.png",
+   "issues": [],
+   "w": 236,
+   "h": 236,
+   "aspect": 1.0
+  },
+  "brockton-therape-ma": {
+   "logo": "https://www.bpsma.org/pics/school_logo.png",
+   "issues": [],
+   "w": 236,
+   "h": 236,
+   "aspect": 1.0
+  },
+  "brockton-virtual-ma": {
+   "logo": "https://www.bpsma.org/pics/school_logo.png",
+   "issues": [],
+   "w": 236,
+   "h": 236,
+   "aspect": 1.0
+  },
+  "brookline-high": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fd8fcd1e184eabbe2.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 400,
+   "h": 400,
+   "aspect": 1.0,
+   "fill": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Ffill%2F2a0c7c52c3fd517f.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd"
+  },
+  "burlington-high-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F33a2d33212e07a87.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 373,
+   "h": 322,
+   "aspect": 1.16
+  },
+  "burncoat-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F96aa640daf6b7717.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 288,
+   "h": 288,
+   "aspect": 1.0
+  },
+  "burncoat-shs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F96aa640daf6b7717.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 288,
+   "h": 288,
+   "aspect": 1.0
+  },
+  "cambridge-rindge-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fa234e805e3d5aa0c.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 284,
+   "h": 363,
+   "aspect": 0.78
+  },
+  "cambridge-street-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fd95d05c9bd2cb580.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 101,
+   "h": 116,
+   "aspect": 0.87
+  },
+  "cameron-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F51165d1f2f7e08c1.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 281,
+   "h": 503,
+   "aspect": 0.56
+  },
+  "canton-high-ma": {
+   "logo": "https://image.maxpreps.io/school-mascot/b/4/d/b4d6bbe8-fffe-49d1-acf4-fab1c1c8a32d.gif?format=png",
+   "issues": [],
+   "w": 727,
+   "h": 696,
+   "aspect": 1.04,
+   "fill": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Ffill%2F853034b54a02dc0b.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd"
+  },
+  "cape-cod-lightho-ma": {
+   "logo": "https://www.cclighthouseschool.org/pics/logo.png",
+   "issues": [],
+   "w": 130,
+   "h": 161,
+   "aspect": 0.81
+  },
+  "cape-cod-region-ma": {
+   "logo": "https://cdn.prod.website-files.com/5d014347ec964660d52eb302/5fda3df7da693a24302a1525_Untitled-1.png",
+   "issues": [],
+   "w": 338,
+   "h": 442,
+   "aspect": 0.76
+  },
+  "career-academy": {
+   "logo": "https://resources.finalsite.net/images/v1739195708/lowellpublicsd/ff8or66joeiyhwxlefjz/LowellPublicSchoolsPrimaryLogoImage.png",
+   "issues": [],
+   "w": 239,
+   "h": 104,
+   "aspect": 2.3
+  },
+  "carter-school": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fboston-figure.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 306,
+   "h": 454,
+   "aspect": 0.67
+  },
+  "carver-mhs": {
+   "logo": "https://carver.org/wp-content/uploads/2026/09/cropped-CARVER-MIDDLE-HIGH-SCHOOL-LOGOS-500-x-500-px-3.png",
+   "issues": [],
+   "w": 496,
+   "h": 497,
+   "aspect": 1.0
+  },
+  "central-middle-ma": {
+   "logo": "https://cdnsm5-ss19.sharpschool.com/UserFiles/Servers/Server_22782318/Templates/favicon/apple-touch-icon.png",
+   "issues": [],
+   "w": 170,
+   "h": 168,
+   "aspect": 1.01
+  },
+  "central-tree-ms": {
+   "logo": "https://resources.finalsite.net/images/v1738964519/wrsdnet/sxe6jmawg14u2wuwgnwb/WRSDLogo.png",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0,
+   "fill": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Ffill%2Ffcf79fb13a061c51.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd"
+  },
+  "champion-hs-ma": {
+   "logo": "https://www.bpsma.org/pics/school_logo.png",
+   "issues": [],
+   "w": 236,
+   "h": 236,
+   "aspect": 1.0
+  },
+  "charles-brown-ms": {
+   "logo": "https://resources.finalsite.net/images/v1741366802/newtonk12maus/huqie65bhohzoblimzbg/thrive_nowords.png",
+   "issues": [],
+   "w": 1457,
+   "h": 1449,
+   "aspect": 1.01
+  },
+  "charles-mccann-v-ma": {
+   "logo": "https://resources.finalsite.net/images/v1699389560/mccanntechorg/bq14z5r1titwkmbpdias/MTECH-GW_800.png",
+   "issues": [],
+   "w": 760,
+   "h": 524,
+   "aspect": 1.45
+  },
+  "charles-pierce-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F0fbb4401c8ff0c9d.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 396,
+   "h": 223,
+   "aspect": 1.78
+  },
+  "charles-roderick": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Finitials%2Fcharles-roderick.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "charlestown-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fboston-figure.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 306,
+   "h": 454,
+   "aspect": 0.67
+  },
+  "charlton-ms": {
+   "logo": "https://resources.finalsite.net/images/v1687463842/dudley/y9fylrfxcfminmn0daut/DC-Logo_2.png",
+   "issues": [],
+   "w": 194,
+   "h": 286,
+   "aspect": 0.68
+  },
+  "chelmsford-high": {
+   "logo": "https://chelmsfordschools.org/wp-content/themes/chelmsforddistrict/apple-touch-icon.png",
+   "issues": [],
+   "w": 160,
+   "h": 180,
+   "aspect": 0.89
+  },
+  "chelsea-high": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fd04f662b57933a25.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 453,
+   "h": 397,
+   "aspect": 1.14
+  },
+  "chelsea-opportun-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fd04f662b57933a25.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 453,
+   "h": 397,
+   "aspect": 1.14
+  },
+  "chelsea-virtual-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fd04f662b57933a25.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 453,
+   "h": 397,
+   "aspect": 1.14
+  },
+  "chestnut-acceler-ma": {
+   "logo": "https://cdnsm5-ss18.sharpschool.com/UserFiles/Servers/Server_494605/Image/Departments/Communications/2025%20Summer%20Uploads/SPS%20Color%20Logo%20No%20White%20Field%202025.png",
+   "issues": [],
+   "w": 1983,
+   "h": 1983,
+   "aspect": 1.0
+  },
+  "chestnut-hill-comm": {
+   "logo": "https://www.belchertownps.org/wp-content/uploads/2023/01/bps_logo_seal.png",
+   "issues": [],
+   "w": 376,
+   "h": 376,
+   "aspect": 1.0
+  },
+  "chicopee-academy": {
+   "logo": "https://cdn.schoolblocks.com/organizations/35311abf-6efa-4d70-9f69-ef12d19796ca/terraces/24379/Copy%20of%20CPS%20Logo_8wopyK4.png",
+   "issues": [],
+   "w": 197,
+   "h": 195,
+   "aspect": 1.01
+  },
+  "chicopee-compreh-ma": {
+   "logo": "https://cdn.schoolblocks.com/organizations/35311abf-6efa-4d70-9f69-ef12d19796ca/terraces/24379/Copy%20of%20CPS%20Logo_8wopyK4.png",
+   "issues": [],
+   "w": 197,
+   "h": 195,
+   "aspect": 1.01
+  },
+  "chicopee-high": {
+   "logo": "https://cdn.schoolblocks.com/organizations/35311abf-6efa-4d70-9f69-ef12d19796ca/terraces/24379/Copy%20of%20CPS%20Logo_8wopyK4.png",
+   "issues": [],
+   "w": 197,
+   "h": 195,
+   "aspect": 1.01
+  },
+  "chocksett-ms": {
+   "logo": "https://resources.finalsite.net/images/v1738964519/wrsdnet/sxe6jmawg14u2wuwgnwb/WRSDLogo.png",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0,
+   "fill": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Ffill%2Ffcf79fb13a061c51.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd"
+  },
+  "christa-mcauliff-ma": {
+   "logo": "https://mcauliffecharter.org/wp-content/themes/mcauliffe/assets/img/logo-seal-256.png",
+   "issues": [],
+   "w": 234,
+   "h": 232,
+   "aspect": 1.01
+  },
+  "citylab-innovati-ma": {
+   "logo": "https://www.reverek12.org/apple-touch-icon.png",
+   "issues": [],
+   "w": 156,
+   "h": 156,
+   "aspect": 1.0
+  },
+  "claremont-acad": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F96aa640daf6b7717.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 288,
+   "h": 288,
+   "aspect": 1.0
+  },
+  "clark-avenue": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fd04f662b57933a25.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 453,
+   "h": 397,
+   "aspect": 1.14
+  },
+  "classical-high": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fc5d3e4d8046ac8d1.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 1024,
+   "h": 799,
+   "aspect": 1.28
+  },
+  "clinton-ms-ma": {
+   "logo": "https://files.smartsites.parentsquare.com/11841/header_logo_img_ooua68o9paqq8ndjfei.png",
+   "issues": [],
+   "w": 211,
+   "h": 289,
+   "aspect": 0.73
+  },
+  "clinton-shs-ma": {
+   "logo": "https://files.smartsites.parentsquare.com/11841/header_logo_img_ooua68o9paqq8ndjfei.png",
+   "issues": [],
+   "w": 211,
+   "h": 289,
+   "aspect": 0.73
+  },
+  "cohasset-hs": {
+   "logo": "https://resources.finalsite.net/images/v1710527226/cohassetk12org/jmnv0r1dz7z2wtfo84fb/Cohasset_School_Wheel1.png",
+   "issues": [],
+   "w": 1800,
+   "h": 1800,
+   "aspect": 1.0
+  },
+  "cohasset-ms": {
+   "logo": "https://resources.finalsite.net/images/v1710527226/cohassetk12org/jmnv0r1dz7z2wtfo84fb/Cohasset_School_Wheel1.png",
+   "issues": [],
+   "w": 1800,
+   "h": 1800,
+   "aspect": 1.0
+  },
+  "col-moses-parker": {
+   "logo": "https://chelmsfordschools.org/wp-content/themes/chelmsforddistrict/apple-touch-icon.png",
+   "issues": [],
+   "w": 160,
+   "h": 180,
+   "aspect": 0.89
+  },
+  "collins-middle": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fe7b0b87e124a8024.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 512,
+   "h": 512,
+   "aspect": 1.0,
+   "fill": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Ffill%2F32e548038977ad89.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd"
+  },
+  "comm-acad": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fboston-figure.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 306,
+   "h": 454,
+   "aspect": 0.67
+  },
+  "comm-acad-sci-he-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fboston-figure.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 306,
+   "h": 454,
+   "aspect": 0.67
+  },
+  "comm-ch-cambridge": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Finitials%2Fcomm-ch-cambridge.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "concord-carlisle-hs": {
+   "logo": "https://resources.finalsite.net/images/v1713367330/concordpsorg/matlbhaa4v2ip0e8rf1b/Favicon.png",
+   "issues": [],
+   "w": 419,
+   "h": 478,
+   "aspect": 0.88
+  },
+  "concord-middle-ma": {
+   "logo": "https://resources.finalsite.net/images/v1728543766/concordpsorg/t5rfvdyalnh8iyd5qu9u/31742_ConcordPublicSchools_UP-011.jpg",
+   "issues": [],
+   "w": 2100,
+   "h": 2100,
+   "aspect": 1.0
+  },
+  "consentino-ms": {
+   "logo": "https://image.maxpreps.io/school-mascot/9/3/9/93998949-b23a-4cca-8de5-90799fb0fabf.gif?format=png",
+   "issues": [],
+   "w": 683,
+   "h": 727,
+   "aspect": 0.94
+  },
+  "conservatory-arts": {
+   "logo": "https://cdnsm5-ss18.sharpschool.com/UserFiles/Servers/Server_494605/Image/Departments/Communications/2025%20Summer%20Uploads/SPS%20Color%20Logo%20No%20White%20Field%202025.png",
+   "issues": [],
+   "w": 1983,
+   "h": 1983,
+   "aspect": 1.0
+  },
+  "ctr-tech-educati-ma": {
+   "logo": "https://image.maxpreps.io/school-mascot/8/5/4/854ba0e4-cd23-448c-b9fe-71c90086cbb5.gif?version=633924342600000000&format=png",
+   "issues": [],
+   "w": 596,
+   "h": 641,
+   "aspect": 0.93
+  },
+  "curtis-tufts": {
+   "logo": "https://resources.finalsite.net/images/v1634896032/mps02155org/fxnctonlamjxv0zrrqm6/MedfordMustangsHorseHeadLogojs.png",
+   "issues": [],
+   "w": 1201,
+   "h": 1112,
+   "aspect": 1.08
+  },
+  "cyril-brennan-ms": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/11134/logo/12545/APS_Seal_3333cc_white.png",
+   "issues": [],
+   "w": 1354,
+   "h": 1353,
+   "aspect": 1.0
+  },
+  "cyrus-peirce": {
+   "logo": "https://resources.finalsite.net/images/v1732223794/npskorg/pl4rz4jtwjk2hkoxrony/NPSlogo_edited_whitecircle-bluebackinprogress.png",
+   "issues": [],
+   "w": 634,
+   "h": 634,
+   "aspect": 1.0
+  },
+  "daniel-joyce-ms": {
+   "logo": "https://www.woburnps.com/wp-content/uploads/2022/04/cropped-Screen-Shot-2022-04-25-at-8.23.00-AM.png",
+   "issues": [],
+   "w": 488,
+   "h": 474,
+   "aspect": 1.03
+  },
+  "danvers-high": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Finitials%2Fdanvers-high.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "dartmouth-high": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fa7d0792b721fb6ae.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 415,
+   "h": 404,
+   "aspect": 1.03
+  },
+  "dartmouth-middle-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Finitials%2Fdartmouth-middle-ma.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "david-j-quinn-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F1cd141d363645471.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 1113,
+   "h": 1411,
+   "aspect": 0.79
+  },
+  "david-prouty-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F36fa1dca70c35766.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 462,
+   "h": 468,
+   "aspect": 0.99
+  },
+  "dearborn-6-12-st-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fboston-figure.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 306,
+   "h": 454,
+   "aspect": 0.67
+  },
+  "dedham-high": {
+   "logo": "https://files.smartsites.parentsquare.com/12630/seal%20about%20history_1777995583.png",
+   "issues": [],
+   "w": 271,
+   "h": 278,
+   "aspect": 0.97
+  },
+  "dedham-ms": {
+   "logo": "https://files.smartsites.parentsquare.com/12630/seal%20about%20history_1777995583.png",
+   "issues": [],
+   "w": 271,
+   "h": 278,
+   "aspect": 0.97
+  },
+  "dennis-yarmouth-ma": {
+   "logo": "https://posts.parentsquare.com/inline_images_b0b5b1d69f7c1067_1792591799950-DY+Dolphin+Logo+Full+Color+%281%29.png",
+   "issues": [],
+   "w": 1636,
+   "h": 1393,
+   "aspect": 1.17
+  },
+  "dennis-yarmouth-ms": {
+   "logo": "https://posts.parentsquare.com/inline_images_b0b5b1d69f7c1067_1792591799950-DY+Dolphin+Logo+Full+Color+%281%29.png",
+   "issues": [],
+   "w": 1636,
+   "h": 1393,
+   "aspect": 1.17
+  },
+  "dighton-ms": {
+   "logo": "https://image.maxpreps.io/school-mascot/c/6/0/c60f76b7-85c7-4707-8f28-d905722bb077.gif?version=636917890800000000&format=png",
+   "issues": [],
+   "w": 400,
+   "h": 400,
+   "aspect": 1.0,
+   "fill": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Ffill%2F41bbb525cbffa144.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd"
+  },
+  "dighton-rehoboth-ma": {
+   "logo": "https://image.maxpreps.io/school-mascot/c/6/0/c60f76b7-85c7-4707-8f28-d905722bb077.gif?version=636917890800000000&format=png",
+   "issues": [],
+   "w": 400,
+   "h": 400,
+   "aspect": 1.0,
+   "fill": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Ffill%2F41bbb525cbffa144.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd"
+  },
+  "diman-reg-voc-te-ma": {
+   "logo": "https://resources.finalsite.net/images/v1708974589/dimanregionalorg/afhwuoebq2apce4l9uza/DimanLogoWhiteOrange.png",
+   "issues": [],
+   "w": 2988,
+   "h": 2988,
+   "aspect": 1.0
+  },
+  "doherty-mem-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F96aa640daf6b7717.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 288,
+   "h": 288,
+   "aspect": 1.0
+  },
+  "doherty-middle": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fcef3f2652c2b26fc.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 159,
+   "h": 190,
+   "aspect": 0.84
+  },
+  "dorothy-beckwith": {
+   "logo": "https://image.maxpreps.io/school-mascot/c/6/0/c60f76b7-85c7-4707-8f28-d905722bb077.gif?version=636917890800000000&format=png",
+   "issues": [],
+   "w": 400,
+   "h": 400,
+   "aspect": 1.0,
+   "fill": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Ffill%2F41bbb525cbffa144.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd"
+  },
+  "douglas-hs-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F52ae4eb4d4000973.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 168,
+   "h": 125,
+   "aspect": 1.34
+  },
+  "douglas-ms-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F8d0bdcee142fd2da.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 410,
+   "h": 315,
+   "aspect": 1.3
+  },
+  "dover-sher-dover-ma": {
+   "logo": "https://resources.finalsite.net/images/v1673464639/doversherborn/mza6nvjzfmmlqcwph55o/DS_websitelogo1.png",
+   "issues": [],
+   "w": 1862,
+   "h": 1884,
+   "aspect": 0.99
+  },
+  "dover-sherborn-r-ma": {
+   "logo": "https://resources.finalsite.net/images/v1673464639/doversherborn/mza6nvjzfmmlqcwph55o/DS_websitelogo1.png",
+   "issues": [],
+   "w": 1862,
+   "h": 1884,
+   "aspect": 0.99
+  },
+  "dr-an-wang": {
+   "logo": "https://resources.finalsite.net/images/v1739195708/lowellpublicsd/ff8or66joeiyhwxlefjz/LowellPublicSchoolsPrimaryLogoImage.png",
+   "issues": [],
+   "w": 239,
+   "h": 104,
+   "aspect": 2.3
+  },
+  "dr-kevin-hurley-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Finitials%2Fdr-kevin-hurley-ms.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "dr-paul-nettle": {
+   "logo": "https://image.maxpreps.io/school-mascot/9/3/9/93998949-b23a-4cca-8de5-90799fb0fabf.gif?format=png",
+   "issues": [],
+   "w": 683,
+   "h": 727,
+   "aspect": 0.94
+  },
+  "dr-philip-coakle-ma": {
+   "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/29/12/97/2912977b-f738-b244-96c7-c5fa05dd8539/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.jpeg/512x512bb.png",
+   "issues": [],
+   "w": 349,
+   "h": 368,
+   "aspect": 0.95
+  },
+  "dracut-shs": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/4731/logo/6710/Dracut.png",
+   "issues": [],
+   "w": 557,
+   "h": 565,
+   "aspect": 0.99
+  },
+  "drury-high": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F4b186330c117d15a.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 986,
+   "h": 885,
+   "aspect": 1.11
+  },
+  "dudley-ms": {
+   "logo": "https://resources.finalsite.net/images/v1687463842/dudley/y9fylrfxcfminmn0daut/DC-Logo_2.png",
+   "issues": [],
+   "w": 194,
+   "h": 286,
+   "aspect": 0.68
+  },
+  "dupont-middle": {
+   "logo": "https://cdn.schoolblocks.com/organizations/35311abf-6efa-4d70-9f69-ef12d19796ca/terraces/24379/Copy%20of%20CPS%20Logo_8wopyK4.png",
+   "issues": [],
+   "w": 197,
+   "h": 195,
+   "aspect": 1.01
+  },
+  "duxbury-high": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F018da995127d796a.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 483,
+   "h": 569,
+   "aspect": 0.85
+  },
+  "duxbury-middle": {
+   "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/13/64/4f/13644fdb-471b-3f70-3c71-7687a04a9883/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.jpeg/512x512bb.png",
+   "issues": [],
+   "w": 262,
+   "h": 335,
+   "aspect": 0.78
+  },
+  "e-bridgewater-jr-ma": {
+   "logo": "https://www.ebps.net/pics/school_logo.png",
+   "issues": [],
+   "w": 142,
+   "h": 196,
+   "aspect": 0.72
+  },
+  "e-w-thurston-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fc4a4ac74b8255d1f.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 933,
+   "h": 885,
+   "aspect": 1.05
+  },
+  "eagle-education-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F69849e65619f01e0.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 502,
+   "h": 502,
+   "aspect": 1.0
+  },
+  "east-boston-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fboston-figure.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 306,
+   "h": 454,
+   "aspect": 0.67
+  },
+  "east-ms-braint-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Finitials%2Feast-ms-braint-ma.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 514,
+   "h": 514,
+   "aspect": 1.0
+  },
+  "east-ms-brockt-ma": {
+   "logo": "https://www.bpsma.org/pics/school_logo.png",
+   "issues": [],
+   "w": 236,
+   "h": 236,
+   "aspect": 1.0
+  },
+  "easthampton-high": {
+   "logo": "https://irp.cdn-website.com/f1f160f2/dms3rep/multi/9766a07dc84b6630714e2bb95dd3a28f.png",
+   "issues": [],
+   "w": 243,
+   "h": 200,
+   "aspect": 1.22
+  },
+  "easton-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fcd97feecdd87a5ba.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 340,
+   "h": 156,
+   "aspect": 2.18
+  },
+  "edison-evening-acad": {
+   "logo": "https://www.bpsma.org/pics/school_logo.png",
+   "issues": [],
+   "w": 236,
+   "h": 236,
+   "aspect": 1.0
+  },
+  "edward-kennedy-a-ma": {
+   "logo": "https://www.kennedyacademy.org/pics/header_logo.png",
+   "issues": [],
+   "w": 184,
+   "h": 105,
+   "aspect": 1.75
+  },
+  "english-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fboston-figure.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 306,
+   "h": 454,
+   "aspect": 0.67
+  },
+  "ephraim-curtis-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Finitials%2Fephraim-curtis-ms.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "essex-shore-ag-tech": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F5f0f807d3ec97e7d.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 378,
+   "h": 225,
+   "aspect": 1.68
+  },
+  "eugene-wright-sc-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fd04f662b57933a25.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 453,
+   "h": 397,
+   "aspect": 1.14
+  },
+  "everett-high": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fc8558d8c9e4ab3b2.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 368,
+   "h": 239,
+   "aspect": 1.54
+  },
+  "excel-acad-ch": {
+   "logo": "https://www.excelacademy.org/wp-content/uploads/cropped-excel-shield.png",
+   "issues": [],
+   "w": 512,
+   "h": 512,
+   "aspect": 1.0
+  },
+  "excel-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fboston-figure.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 306,
+   "h": 454,
+   "aspect": 0.67
+  },
+  "f-a-day-middle": {
+   "logo": "https://resources.finalsite.net/images/v1741366802/newtonk12maus/huqie65bhohzoblimzbg/thrive_nowords.png",
+   "issues": [],
+   "w": 1457,
+   "h": 1449,
+   "aspect": 1.01
+  },
+  "fairhaven-high": {
+   "logo": "https://cdnsm5-ss16.sharpschool.com/UserFiles/Servers/Server_106444/Image/FPS_logo_FINAL.png",
+   "issues": [],
+   "w": 150,
+   "h": 150,
+   "aspect": 1.0
+  },
+  "falmouth-high": {
+   "logo": "https://cdnsm5-ss20.sharpschool.com/UserFiles/Servers/Server_6135882/Image/logo/logo.png",
+   "issues": [],
+   "w": 496,
+   "h": 496,
+   "aspect": 1.0
+  },
+  "fecteau-leary-jr-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Finitials%2Ffecteau-leary-jr-ma.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "fenway-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fboston-figure.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 306,
+   "h": 454,
+   "aspect": 0.67
+  },
+  "fitchburg-high": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fcd14cc2fa95e6a08.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 394,
+   "h": 398,
+   "aspect": 0.99
+  },
+  "forest-grove-ms-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F96aa640daf6b7717.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 288,
+   "h": 288,
+   "aspect": 1.0
+  },
+  "forest-park-ms-ma": {
+   "logo": "https://cdnsm5-ss18.sharpschool.com/UserFiles/Servers/Server_494605/Image/Departments/Communications/2025%20Summer%20Uploads/SPS%20Color%20Logo%20No%20White%20Field%202025.png",
+   "issues": [],
+   "w": 1983,
+   "h": 1983,
+   "aspect": 1.0
+  },
+  "four-rivers-ch": {
+   "logo": "https://fourriverscharter.org/wp-content/uploads/2024/08/FRLogo.png",
+   "issues": [],
+   "w": 439,
+   "h": 593,
+   "aspect": 0.74
+  },
+  "fowler-school": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fb0613c1fc1b3514c.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 1297,
+   "h": 1376,
+   "aspect": 0.94
+  },
+  "foxborough-high": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Finitials%2Ffoxborough-high.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "framingham-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F213358ea09a1c8a0.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 798,
+   "h": 600,
+   "aspect": 1.33
+  },
+  "francis-parker-c-ma": {
+   "logo": "https://irp.cdn-website.com/2b1a709a/dms3rep/multi/Page+3.jpg",
+   "issues": [],
+   "w": 466,
+   "h": 354,
+   "aspect": 1.32
+  },
+  "franklin-co-tech": {
+   "logo": "https://www.fcts.us/pics/school_logo.jpg",
+   "issues": [],
+   "w": 263,
+   "h": 184,
+   "aspect": 1.43
+  },
+  "franklin-high-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fafeb97da1b74e83a.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 400,
+   "h": 400,
+   "aspect": 1.0,
+   "fill": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Ffill%2Fdee76592b2c36527.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd"
+  },
+  "frederick-hartne-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Finitials%2Ffrederick-hartne-ma.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "frederick-pilot-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fboston-figure.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 306,
+   "h": 454,
+   "aspect": 0.67
+  },
+  "freetown-lakevil-ma": {
+   "logo": "https://files.smartsites.parentsquare.com/12418/_variants/contain-1440w/header_logo_img_9r680j4grmaibdkbcka.png",
+   "issues": [],
+   "w": 292,
+   "h": 292,
+   "aspect": 1.0
+  },
+  "frontier-reg": {
+   "logo": "https://www.frsu38.org/wp-content/uploads/2022/01/21_FRS_F_WHawk.png",
+   "issues": [],
+   "w": 2097,
+   "h": 1661,
+   "aspect": 1.26
+  },
+  "frost-ms-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Finitials%2Ffrost-ms-ma.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 514,
+   "h": 514,
+   "aspect": 1.0
+  },
+  "full-circle-hs": {
+   "logo": "https://www.somerville.k12.ma.us/wp-content/uploads/2026/05/sps-icon-1024x1024.png",
+   "issues": [],
+   "w": 705,
+   "h": 785,
+   "aspect": 0.9
+  },
+  "fuller-middle": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F51165d1f2f7e08c1.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 281,
+   "h": 503,
+   "aspect": 0.56
+  },
+  "furnace-brook-ms": {
+   "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d5/ed/5a/d5ed5a03-294e-d0c8-85af-9fffb63c0d20/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.jpeg/512x512bb.png",
+   "issues": [],
+   "w": 336,
+   "h": 320,
+   "aspect": 1.05
+  },
+  "galvin-ms": {
+   "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7c/ae/18/7cae18a1-4bcf-f2d8-3a83-1b419767d394/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.png",
+   "issues": [],
+   "w": 368,
+   "h": 368,
+   "aspect": 1.0
+  },
+  "gardner-acad-lea-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fc47dbf9a4fc6c8d3.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 181,
+   "h": 170,
+   "aspect": 1.06
+  },
+  "gardner-high": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F0878df9f46432746.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 616,
+   "h": 454,
+   "aspect": 1.36
+  },
+  "gardner-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fc47dbf9a4fc6c8d3.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 181,
+   "h": 170,
+   "aspect": 1.06
+  },
+  "garfield-ms-ma": {
+   "logo": "https://www.reverek12.org/apple-touch-icon.png",
+   "issues": [],
+   "w": 156,
+   "h": 156,
+   "aspect": 1.0
+  },
+  "gates-ms": {
+   "logo": "https://files.smartsites.parentsquare.com/10045/footer_logo_img_1gdc3lp59ti7apblnmf.png",
+   "issues": [],
+   "w": 1808,
+   "h": 1807,
+   "aspect": 1.0
+  },
+  "gateway-academy": {
+   "logo": "https://image.maxpreps.io/school-mascot/9/3/9/93998949-b23a-4cca-8de5-90799fb0fabf.gif?format=png",
+   "issues": [],
+   "w": 683,
+   "h": 727,
+   "aspect": 0.94
+  },
+  "gateway-regional": {
+   "logo": "https://resources.finalsite.net/images/v1753843210/grsdorg/o0cxcrzm7c4yfd8yy8g7/GatewayLogo.webp",
+   "issues": [],
+   "w": 482,
+   "h": 481,
+   "aspect": 1.0
+  },
+  "gateway-t-holyok-ma": {
+   "logo": "https://cdnsm5-ss18.sharpschool.com/UserFiles/Servers/Server_494605/Image/Departments/Communications/2025%20Summer%20Uploads/SPS%20Color%20Logo%20No%20White%20Field%202025.png",
+   "issues": [],
+   "w": 1983,
+   "h": 1983,
+   "aspect": 1.0
+  },
+  "gateway-t-spring-ma": {
+   "logo": "https://cdnsm5-ss18.sharpschool.com/UserFiles/Servers/Server_494605/Image/Departments/Communications/2025%20Summer%20Uploads/SPS%20Color%20Logo%20No%20White%20Field%202025.png",
+   "issues": [],
+   "w": 1983,
+   "h": 1983,
+   "aspect": 1.0
+  },
+  "gateway-to-colle-ma": {
+   "logo": "https://files.smartsites.parentsquare.com/11185/social_media_preview_img_4mfeaoh4smt2dnldlfb.png",
+   "issues": [],
+   "w": 169,
+   "h": 216,
+   "aspect": 0.78
+  },
+  "georgetown-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F1869a95ce176a9ed.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 400,
+   "h": 322,
+   "aspect": 1.24
+  },
+  "georgetown-ms-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F1869a95ce176a9ed.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 400,
+   "h": 322,
+   "aspect": 1.24
+  },
+  "gibbs-school": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F8689564213389f01.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 163,
+   "h": 163,
+   "aspect": 1.0
+  },
+  "glenbrook-middle": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Finitials%2Fglenbrook-middle.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "global-learning-ch": {
+   "logo": "https://www.glcps.org/apple-touch-icon.png",
+   "issues": [],
+   "w": 81,
+   "h": 156,
+   "aspect": 0.52
+  },
+  "gloucester-high-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fe6df51f09d9ca929.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 430,
+   "h": 430,
+   "aspect": 1.0
+  },
+  "goodrich-academy": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Finitials%2Fgoodrich-academy.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "gr-lawrence-reg-ma": {
+   "logo": "https://resources.finalsite.net/images/v1726086214/gltsnet/pt3kkvfbgkshhivdpuut/GL-Logo1.png",
+   "issues": [],
+   "w": 196,
+   "h": 198,
+   "aspect": 0.99
+  },
+  "gr-lowell-reg-vo-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F3c103562e13f8466.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 682,
+   "h": 358,
+   "aspect": 1.91
+  },
+  "gr-new-bedford-v-ma": {
+   "logo": "https://files.smartsites.parentsquare.com/12443/footer_logo_img_afhvh74lu1pp3miidcn.png",
+   "issues": [],
+   "w": 133,
+   "h": 135,
+   "aspect": 0.99
+  },
+  "grafton-hs-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F106b334424b54255.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 618,
+   "h": 399,
+   "aspect": 1.55
+  },
+  "grafton-middle-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Finitials%2Fgrafton-middle-ma.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "granby-jr-sr-hs": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/3849/logo/6396/granby_ram_logo-.png",
+   "issues": [],
+   "w": 2354,
+   "h": 1739,
+   "aspect": 1.35
+  },
+  "great-falls-ms": {
+   "logo": "https://www.gmrsd.org/wp-content/uploads/2025/04/cropped-district_logo.jpg",
+   "issues": [],
+   "w": 512,
+   "h": 512,
+   "aspect": 1.0,
+   "fill": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Ffill%2F67556442732b61b5.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd"
+  },
+  "greater-egleston-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fboston-figure.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 306,
+   "h": 454,
+   "aspect": 0.67
+  },
+  "greenfield-high-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F73fbe0d29fc987aa.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 396,
+   "h": 250,
+   "aspect": 1.58
+  },
+  "greenfield-ms-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fb6511d49ebac9f38.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 1390,
+   "h": 1390,
+   "aspect": 1.0
+  },
+  "greenleaf-acad": {
+   "logo": "https://image.maxpreps.io/school-mascot/9/3/9/93998949-b23a-4cca-8de5-90799fb0fabf.gif?format=png",
+   "issues": [],
+   "w": 683,
+   "h": 727,
+   "aspect": 0.94
+  },
+  "groton-du-groton-ma": {
+   "logo": "https://image.maxpreps.io/school-mascot/3/0/9/3099d74c-dd1f-44e0-b113-b5279a130dd5.gif?version=637066568400000000&format=png",
+   "issues": [],
+   "w": 328,
+   "h": 328,
+   "aspect": 1.0
+  },
+  "groton-dunstable-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fe1fd7d463b85ff69.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 329,
+   "h": 329,
+   "aspect": 1.0
+  },
+  "guilmette-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Finitials%2Fguilmette-ms.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 514,
+   "h": 514,
+   "aspect": 1.0
+  },
+  "hale": {
+   "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/95/c8/f8/95c8f850-c3d7-bbb0-84a6-ffc6647e6fe7/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.jpeg/512x512bb.png",
+   "issues": [],
+   "w": 315,
+   "h": 316,
+   "aspect": 1.0
+  },
+  "hamilton-wenham-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F205c15e1a3214392.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 365,
+   "h": 369,
+   "aspect": 0.99
+  },
+  "hampden-ch-sci": {
+   "logo": "https://cdn.prod.website-files.com/689abe9d275f95e492002312/69163935e60ce0fc6d77a740_hampdenlogo.jpg",
+   "issues": [],
+   "w": 249,
+   "h": 213,
+   "aspect": 1.17
+  },
+  "hampshire-reg-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fd992700d866a4152.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 179,
+   "h": 291,
+   "aspect": 0.62
+  },
+  "hanover-high-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fceb338689c1e122e.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 1024,
+   "h": 576,
+   "aspect": 1.78
+  },
+  "hanover-middle": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Finitials%2Fhanover-middle.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "hanson-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Finitials%2Fhanson-ms.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "harold-qualters-ms": {
+   "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8e/5a/bb/8e5abbf0-5364-8840-ca0e-a282d0f45f7d/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.jpeg/512x512bb.png",
+   "issues": [],
+   "w": 359,
+   "h": 294,
+   "aspect": 1.22
+  },
+  "hastings-middle": {
+   "logo": "https://cdnsm5-ss16.sharpschool.com/UserFiles/Servers/Server_106444/Image/FPS_logo_FINAL.png",
+   "issues": [],
+   "w": 150,
+   "h": 150,
+   "aspect": 1.0
+  },
+  "haverhill-high": {
+   "logo": "https://image.maxpreps.io/school-mascot/9/3/9/93998949-b23a-4cca-8de5-90799fb0fabf.gif?format=png",
+   "issues": [],
+   "w": 683,
+   "h": 727,
+   "aspect": 0.94
+  },
+  "hawthorne-brook": {
+   "logo": "https://resources.finalsite.net/images/v1705605724/nmrsdorg/olzdogpgkhx2peu9yypi/NMRSD_Logo_NEW.jpg",
+   "issues": [],
+   "w": 990,
+   "h": 990,
+   "aspect": 1.0
+  },
+  "henry-robinson-ms": {
+   "logo": "https://resources.finalsite.net/images/v1739195708/lowellpublicsd/ff8or66joeiyhwxlefjz/LowellPublicSchoolsPrimaryLogoImage.png",
+   "issues": [],
+   "w": 239,
+   "h": 104,
+   "aspect": 2.3
+  },
+  "higginson-lewis-8": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fboston-figure.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 306,
+   "h": 454,
+   "aspect": 0.67
+  },
+  "high-commerce": {
+   "logo": "https://cdnsm5-ss18.sharpschool.com/UserFiles/Servers/Server_494605/Image/Departments/Communications/2025%20Summer%20Uploads/SPS%20Color%20Logo%20No%20White%20Field%202025.png",
+   "issues": [],
+   "w": 1983,
+   "h": 1983,
+   "aspect": 1.0
+  },
+  "high-learning-ctr": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Finitials%2Fhigh-learning-ctr.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 514,
+   "h": 514,
+   "aspect": 1.0
+  },
+  "high-rock-school": {
+   "logo": "https://image.maxpreps.io/school-mascot/b/2/d/b2de80b3-8b2f-4e53-b55c-a8d8cbee7614.gif?version=636251679600000000&format=png",
+   "issues": [],
+   "w": 364,
+   "h": 245,
+   "aspect": 1.49
+  },
+  "hingham-high": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Ff66404de9e9753a6.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 192,
+   "h": 363,
+   "aspect": 0.53
+  },
+  "hingham-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Ff66404de9e9753a6.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 192,
+   "h": 363,
+   "aspect": 0.53
+  },
+  "holbrook-mhs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fefd7701396c6c73f.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 267,
+   "h": 157,
+   "aspect": 1.7
+  },
+  "holliston-high": {
+   "logo": "https://resources.finalsite.net/images/v1598277235/hollistonk12maus/x6msntdeahcwu1wrdlil/logo-no-words.png",
+   "issues": [],
+   "w": 240,
+   "h": 180,
+   "aspect": 1.33
+  },
+  "holten-richmond-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Finitials%2Fholten-richmond-ms.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "holyoke-high": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fc39fa20ad89c05e9.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 400,
+   "h": 400,
+   "aspect": 1.0
+  },
+  "holyoke-stem-acad": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F2fba688846c77fca.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 376,
+   "h": 376,
+   "aspect": 1.0
+  },
+  "hoosac-valley-hs": {
+   "logo": "https://resources.finalsite.net/images/v1646076002/hoosacvalleyorg/sksxywbxyplrblwpmg4e/HV-logo-0222.jpg",
+   "issues": [],
+   "w": 1874,
+   "h": 1530,
+   "aspect": 1.22
+  },
+  "hoosac-valley-ms": {
+   "logo": "https://resources.finalsite.net/images/v1646076002/hoosacvalleyorg/sksxywbxyplrblwpmg4e/HV-logo-0222.jpg",
+   "issues": [],
+   "w": 1874,
+   "h": 1530,
+   "aspect": 1.22
+  },
+  "hopedale-jr-sr-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F17f484b7b010ca80.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 270,
+   "h": 210,
+   "aspect": 1.29
+  },
+  "hopkins-academy": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fcaf7bd33f02b0531.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 300,
+   "h": 300,
+   "aspect": 1.0
+  },
+  "hopkinton-high": {
+   "logo": "https://cdn.schoolblocks.com/organizations/6a412efe-e16a-4e30-9a8c-c503c6b4dcdd/6a412efe-e16a-4e30-9a8c-c503c6b4dcdd_logo_17256453235412645.png",
+   "issues": [],
+   "w": 286,
+   "h": 373,
+   "aspect": 0.77
+  },
+  "hopkinton-ms-ma": {
+   "logo": "https://cdn.schoolblocks.com/organizations/6a412efe-e16a-4e30-9a8c-c503c6b4dcdd/6a412efe-e16a-4e30-9a8c-c503c6b4dcdd_logo_17256453235412645.png",
+   "issues": [],
+   "w": 286,
+   "h": 373,
+   "aspect": 0.77
+  },
+  "horace-mann": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F030f3ee8d3afa75a.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 382,
+   "h": 382,
+   "aspect": 1.0
+  },
+  "howard-school": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F8b4ed680bf4c0344.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 275,
+   "h": 248,
+   "aspect": 1.11
+  },
+  "hudson-high-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F1cd141d363645471.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 1113,
+   "h": 1411,
+   "aspect": 0.79
+  },
+  "hull-high": {
+   "logo": "https://www.hullpublicschools.org/apple-touch-icon.png",
+   "issues": [],
+   "w": 153,
+   "h": 120,
+   "aspect": 1.27
+  },
+  "impact-prep-at-c-ma": {
+   "logo": "https://cdnsm5-ss18.sharpschool.com/UserFiles/Servers/Server_494605/Image/Departments/Communications/2025%20Summer%20Uploads/SPS%20Color%20Logo%20No%20White%20Field%202025.png",
+   "issues": [],
+   "w": 1983,
+   "h": 1983,
+   "aspect": 1.0
+  },
+  "innovation-acad-ch": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F1ffbab4015aae674.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 1600,
+   "h": 755,
+   "aspect": 2.12
+  },
+  "ipswich-high": {
+   "logo": "https://resources.finalsite.net/images/v1715787523/ipsk12net/uwtftugca99rowut6hra/tigerlogo.png",
+   "issues": [],
+   "w": 352,
+   "h": 290,
+   "aspect": 1.21
+  },
+  "ipswich-ms": {
+   "logo": "https://resources.finalsite.net/images/v1715787523/ipsk12net/uwtftugca99rowut6hra/tigerlogo.png",
+   "issues": [],
+   "w": 352,
+   "h": 290,
+   "aspect": 1.21
+  },
+  "j-f-kennedy-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F0e096006925e2070.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 858,
+   "h": 806,
+   "aspect": 1.06
+  },
+  "j-henry-higgins-ms": {
+   "logo": "https://peabody.k12.ma.us/wp-content/uploads/2019/01/cropped-peabody-p.png",
+   "issues": [],
+   "w": 486,
+   "h": 448,
+   "aspect": 1.08
+  },
+  "jabish-ms": {
+   "logo": "https://www.belchertownps.org/wp-content/uploads/2023/01/bps_logo_seal.png",
+   "issues": [],
+   "w": 376,
+   "h": 376,
+   "aspect": 1.0
+  },
+  "james-s-daley-ms": {
+   "logo": "https://resources.finalsite.net/images/v1739195708/lowellpublicsd/ff8or66joeiyhwxlefjz/LowellPublicSchoolsPrimaryLogoImage.png",
+   "issues": [],
+   "w": 239,
+   "h": 104,
+   "aspect": 2.3
+  },
+  "james-sullivan-ms": {
+   "logo": "https://resources.finalsite.net/images/v1739195708/lowellpublicsd/ff8or66joeiyhwxlefjz/LowellPublicSchoolsPrimaryLogoImage.png",
+   "issues": [],
+   "w": 239,
+   "h": 104,
+   "aspect": 2.3
+  },
+  "john-duggan-acad": {
+   "logo": "https://cdnsm5-ss18.sharpschool.com/UserFiles/Servers/Server_494605/Image/Departments/Communications/2025%20Summer%20Uploads/SPS%20Color%20Logo%20No%20White%20Field%202025.png",
+   "issues": [],
+   "w": 1983,
+   "h": 1983,
+   "aspect": 1.0
+  },
+  "john-f-parker-ms": {
+   "logo": "https://files.smartsites.parentsquare.com/11325/header_logo_img_g3rkgdjeto0o3oanihc.png",
+   "issues": [],
+   "w": 208,
+   "h": 286,
+   "aspect": 0.73
+  },
+  "john-f-ryan": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F6fb9302cb1001e80.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 512,
+   "h": 512,
+   "aspect": 1.0,
+   "fill": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Ffill%2F50dca66a0aabc660.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd"
+  },
+  "john-g-whittier": {
+   "logo": "https://image.maxpreps.io/school-mascot/9/3/9/93998949-b23a-4cca-8de5-90799fb0fabf.gif?format=png",
+   "issues": [],
+   "w": 683,
+   "h": 727,
+   "aspect": 0.94
+  },
+  "john-glenn-ms-ma": {
+   "logo": "https://image.maxpreps.io/school-mascot/9/d/e/9de39ca5-c60b-41f6-8dcf-1517e3cf6950.gif?version=637066515600000000&format=png",
+   "issues": [],
+   "w": 387,
+   "h": 413,
+   "aspect": 0.94
+  },
+  "john-j-ahern": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Finitials%2Fjohn-j-ahern.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "john-kenn-floren-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fdda26c373f4d6366.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 207,
+   "h": 209,
+   "aspect": 0.99
+  },
+  "john-kenn-spring-ma": {
+   "logo": "https://cdnsm5-ss18.sharpschool.com/UserFiles/Servers/Server_494605/Image/Departments/Communications/2025%20Summer%20Uploads/SPS%20Color%20Logo%20No%20White%20Field%202025.png",
+   "issues": [],
+   "w": 1983,
+   "h": 1983,
+   "aspect": 1.0
+  },
+  "john-kenn-waltha-ma": {
+   "logo": "https://files.smartsites.parentsquare.com/13149/header_logo_img_m507ok3iamea8aacdaf.png",
+   "issues": [],
+   "w": 171,
+   "h": 171,
+   "aspect": 1.0
+  },
+  "john-kenn-woburn-ma": {
+   "logo": "https://www.woburnps.com/wp-content/uploads/2022/04/cropped-Screen-Shot-2022-04-25-at-8.23.00-AM.png",
+   "issues": [],
+   "w": 488,
+   "h": 474,
+   "aspect": 1.03
+  },
+  "john-mcdevitt-ms": {
+   "logo": "https://files.smartsites.parentsquare.com/13149/header_logo_img_m507ok3iamea8aacdaf.png",
+   "issues": [],
+   "w": 171,
+   "h": 171,
+   "aspect": 1.0
+  },
+  "john-mcglynn-ms": {
+   "logo": "https://resources.finalsite.net/images/v1634896032/mps02155org/fxnctonlamjxv0zrrqm6/MedfordMustangsHorseHeadLogojs.png",
+   "issues": [],
+   "w": 1201,
+   "h": 1112,
+   "aspect": 1.08
+  },
+  "john-nichols-ms": {
+   "logo": "https://resources.finalsite.net/images/v1681208846/middleborok12maus/paouksl53v3co6tmzyqa/DistrictAltLogo_FavIcon.png",
+   "issues": [],
+   "w": 471,
+   "h": 461,
+   "aspect": 1.02
+  },
+  "john-t-reid-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F69849e65619f01e0.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 502,
+   "h": 502,
+   "aspect": 1.0
+  },
+  "john-w-rogers-ms": {
+   "logo": "https://image.maxpreps.io/school-mascot/c/6/a/c6afb7bf-b011-4fc7-9bf0-44f064aa1fbc.gif?version=636723561600000000&format=png",
+   "issues": [],
+   "w": 400,
+   "h": 397,
+   "aspect": 1.01
+  },
+  "john-w-wynn-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F6fb9302cb1001e80.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 512,
+   "h": 512,
+   "aspect": 1.0,
+   "fill": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Ffill%2F50dca66a0aabc660.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd"
+  },
+  "jonas-clarke-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F49c8125a980836b3.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 1779,
+   "h": 1060,
+   "aspect": 1.68
+  },
+  "joseph-a-browne": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fd04f662b57933a25.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 453,
+   "h": 397,
+   "aspect": 1.14
+  },
+  "joseph-case-high": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/16432/logo/17645/logo_template_300.png",
+   "issues": [],
+   "w": 1084,
+   "h": 1089,
+   "aspect": 1.0
+  },
+  "joseph-case-jr-hs": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/16432/logo/17645/logo_template_300.png",
+   "issues": [],
+   "w": 1084,
+   "h": 1089,
+   "aspect": 1.0
+  },
+  "joseph-h-martin": {
+   "logo": "https://files.smartsites.parentsquare.com/11325/header_logo_img_g3rkgdjeto0o3oanihc.png",
+   "issues": [],
+   "w": 208,
+   "h": 286,
+   "aspect": 0.73
+  },
+  "joseph-keefe-tec-ma": {
+   "logo": "https://resources.finalsite.net/images/v1725371376/keefetechorg/kpqdnfm8ybbq6psrqph8/JosephPKeefeTechnicalHighSchoolfavicon.png",
+   "issues": [],
+   "w": 246,
+   "h": 246,
+   "aspect": 1.0
+  },
+  "joseph-metcalf": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F2fba688846c77fca.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 376,
+   "h": 376,
+   "aspect": 1.0
+  },
+  "justus-richardso-ma": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/4731/logo/6710/Dracut.png",
+   "issues": [],
+   "w": 557,
+   "h": 565,
+   "aspect": 0.99
+  },
+  "kathryn-stoklosa-ms": {
+   "logo": "https://resources.finalsite.net/images/v1739195708/lowellpublicsd/ff8or66joeiyhwxlefjz/LowellPublicSchoolsPrimaryLogoImage.png",
+   "issues": [],
+   "w": 239,
+   "h": 104,
+   "aspect": 2.3
+  },
+  "keith-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F65a7a87580aa8d3b.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 228,
+   "h": 220,
+   "aspect": 1.04
+  },
+  "keough-mem-acad": {
+   "logo": "https://files.smartsites.parentsquare.com/11719/footer_logo_img_vv7ppeciiq68clnfhkm.png",
+   "issues": [],
+   "w": 135,
+   "h": 132,
+   "aspect": 1.02
+  },
+  "kiley-academy": {
+   "logo": "https://cdnsm5-ss18.sharpschool.com/UserFiles/Servers/Server_494605/Image/Departments/Communications/2025%20Summer%20Uploads/SPS%20Color%20Logo%20No%20White%20Field%202025.png",
+   "issues": [],
+   "w": 1983,
+   "h": 1983,
+   "aspect": 1.0
+  },
+  "kiley-prep": {
+   "logo": "https://cdnsm5-ss18.sharpschool.com/UserFiles/Servers/Server_494605/Image/Departments/Communications/2025%20Summer%20Uploads/SPS%20Color%20Logo%20No%20White%20Field%202025.png",
+   "issues": [],
+   "w": 1983,
+   "h": 1983,
+   "aspect": 1.0
+  },
+  "king-philip-ms-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Finitials%2Fking-philip-ms-ma.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "king-philip-reg-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F8c11e5dd5dd20215.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 400,
+   "h": 400,
+   "aspect": 1.0,
+   "fill": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Ffill%2F85e6388eedcdc0bf.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd"
+  },
+  "knox-trail-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fc1e63a64dc73857b.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 3608,
+   "h": 3609,
+   "aspect": 1.0
+  },
+  "laura-lee-therap-ma": {
+   "logo": "https://resources.finalsite.net/images/v1739195708/lowellpublicsd/ff8or66joeiyhwxlefjz/LowellPublicSchoolsPrimaryLogoImage.png",
+   "issues": [],
+   "w": 239,
+   "h": 104,
+   "aspect": 2.3
+  },
+  "lawrence": {
+   "logo": "https://cdnsm5-ss20.sharpschool.com/UserFiles/Servers/Server_6135882/Image/logo/logo.png",
+   "issues": [],
+   "w": 496,
+   "h": 496,
+   "aspect": 1.0
+  },
+  "lawrence-hs-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F8dcbc3e79926e425.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 1002,
+   "h": 895,
+   "aspect": 1.12
+  },
+  "leblanc-therapeu-ma": {
+   "logo": "https://resources.finalsite.net/images/v1739195708/lowellpublicsd/ff8or66joeiyhwxlefjz/LowellPublicSchoolsPrimaryLogoImage.png",
+   "issues": [],
+   "w": 239,
+   "h": 104,
+   "aspect": 2.3
+  },
+  "lee-mhs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fd611f57270222c20.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 202,
+   "h": 193,
+   "aspect": 1.05
+  },
+  "leicester-high": {
+   "logo": "https://cdnsm5-ss13.sharpschool.com/UserFiles/Servers/Server_340945/Image/4-LPS-Seal.png",
+   "issues": [],
+   "w": 225,
+   "h": 231,
+   "aspect": 0.97,
+   "fill": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Ffill%2Fefce5fda6bbf737a.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd"
+  },
+  "leicester-middle": {
+   "logo": "https://cdnsm5-ss13.sharpschool.com/UserFiles/Servers/Server_340945/Image/4-LPS-Seal.png",
+   "issues": [],
+   "w": 225,
+   "h": 231,
+   "aspect": 0.97,
+   "fill": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Ffill%2Fefce5fda6bbf737a.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd"
+  },
+  "lenox-mem-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F856abde9e3114cfc.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 148,
+   "h": 164,
+   "aspect": 0.9
+  },
+  "leominster-acad": {
+   "logo": "https://image.maxpreps.io/school-mascot/8/5/4/854ba0e4-cd23-448c-b9fe-71c90086cbb5.gif?version=633924342600000000&format=png",
+   "issues": [],
+   "w": 596,
+   "h": 641,
+   "aspect": 0.93
+  },
+  "leominster-ctr-e-ma": {
+   "logo": "https://image.maxpreps.io/school-mascot/8/5/4/854ba0e4-cd23-448c-b9fe-71c90086cbb5.gif?version=633924342600000000&format=png",
+   "issues": [],
+   "w": 596,
+   "h": 641,
+   "aspect": 0.93
+  },
+  "leominster-hs": {
+   "logo": "https://image.maxpreps.io/school-mascot/8/5/4/854ba0e4-cd23-448c-b9fe-71c90086cbb5.gif?version=633924342600000000&format=png",
+   "issues": [],
+   "w": 596,
+   "h": 641,
+   "aspect": 0.93
+  },
+  "leonard-ms-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Finitials%2Fleonard-ms-ma.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 514,
+   "h": 514,
+   "aspect": 1.0
+  },
+  "lexington-high-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F58ef244f656a3adc.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 900,
+   "h": 900,
+   "aspect": 1.0,
+   "fill": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Ffill%2F396d81b23a9cf8da.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd"
+  },
+  "libertas-acad-ch": {
+   "logo": "https://libertasacademy.org/wp-content/uploads/2021/11/Large-Logo-Footer.jpg",
+   "issues": [],
+   "w": 462,
+   "h": 568,
+   "aspect": 0.81
+  },
+  "liberty-prep-acad": {
+   "logo": "https://cdnsm5-ss18.sharpschool.com/UserFiles/Servers/Server_494605/Image/Departments/Communications/2025%20Summer%20Uploads/SPS%20Color%20Logo%20No%20White%20Field%202025.png",
+   "issues": [],
+   "w": 1983,
+   "h": 1983,
+   "aspect": 1.0
+  },
+  "lincoln-sudbury-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fcbefa146bcecd3a1.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 465,
+   "h": 388,
+   "aspect": 1.2
+  },
+  "littleton-hs-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F1153801da5709405.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 550,
+   "h": 592,
+   "aspect": 0.93
+  },
+  "littleton-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F1153801da5709405.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 550,
+   "h": 592,
+   "aspect": 0.93
+  },
+  "locke-middle": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F265bef8734c199a8.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 1024,
+   "h": 1008,
+   "aspect": 1.02
+  },
+  "longmeadow-high": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Ffe0a1af0907ccdf3.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 391,
+   "h": 336,
+   "aspect": 1.16
+  },
+  "lowell-high-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F941d7af0bd077794.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 500,
+   "h": 500,
+   "aspect": 1.0,
+   "fill": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Ffill%2F4dd492588cd22e4a.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd"
+  },
+  "lowell-middlesex-ma": {
+   "logo": "https://www.lmacs.org/wp-content/uploads/2026/08/cropped-cropped-Logo-Your-Path-Your-Future-PNG.png",
+   "issues": [],
+   "w": 449,
+   "h": 472,
+   "aspect": 0.95
+  },
+  "lt-clayre-sulliv-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F2fba688846c77fca.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 376,
+   "h": 376,
+   "aspect": 1.0
+  },
+  "ludlow-shs": {
+   "logo": "https://files.smartsites.parentsquare.com/5339/rmea89a5o6qb9jaiebm.png",
+   "issues": [],
+   "w": 265,
+   "h": 266,
+   "aspect": 1.0
+  },
+  "lunenburg-high": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F4310c6f5c7c2adb2.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 400,
+   "h": 338,
+   "aspect": 1.18
+  },
+  "lunenburg-ms": {
+   "logo": "https://image.maxpreps.io/school-mascot/9/7/d/97ddd3c0-16cb-4b16-86c8-639c6112cb38.gif?version=636615393600000000&format=png",
+   "issues": [],
+   "w": 400,
+   "h": 338,
+   "aspect": 1.18
+  },
+  "luther-burbank-m-ma": {
+   "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/95/c8/f8/95c8f850-c3d7-bbb0-84a6-ffc6647e6fe7/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.jpeg/512x512bb.png",
+   "issues": [],
+   "w": 315,
+   "h": 316,
+   "aspect": 1.0
+  },
+  "lynn-english-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fae96b32645a08338.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 376,
+   "h": 327,
+   "aspect": 1.15
+  },
+  "lynnfield-high": {
+   "logo": "https://files.smartsites.parentsquare.com/12898/footer_logo_img_6f4sqv2tjp2k6kmjpod.png",
+   "issues": [],
+   "w": 150,
+   "h": 150,
+   "aspect": 1.0
+  },
+  "lynnfield-ms": {
+   "logo": "https://files.smartsites.parentsquare.com/12898/footer_logo_img_6f4sqv2tjp2k6kmjpod.png",
+   "issues": [],
+   "w": 150,
+   "h": 150,
+   "aspect": 1.0
+  },
+  "lyon-high-school": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fboston-figure.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 306,
+   "h": 454,
+   "aspect": 0.67
+  },
+  "ma-acad-math-sci": {
+   "logo": "https://wp.wpi.edu/massacademy/files/2017/07/logo.png",
+   "issues": [],
+   "w": 287,
+   "h": 288,
+   "aspect": 1.0
+  },
+  "madeleine-dugger-ma": {
+   "logo": "https://resources.finalsite.net/images/v1634896032/mps02155org/fxnctonlamjxv0zrrqm6/MedfordMustangsHorseHeadLogojs.png",
+   "issues": [],
+   "w": 1201,
+   "h": 1112,
+   "aspect": 1.08
+  },
+  "madison-park-tec-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fboston-figure.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 306,
+   "h": 454,
+   "aspect": 0.67
+  },
+  "malden-high-ma": {
+   "logo": "https://resources.finalsite.net/images/v1745587705/maldenpsorg/qqoeydxpt4yr9lq8firh/DraftLogo2025500x500px.png",
+   "issues": [],
+   "w": 500,
+   "h": 500,
+   "aspect": 1.0
+  },
+  "mancheste-manche-ma": {
+   "logo": "https://resources.finalsite.net/images/v1741370944/mersdorg/jnlasl4cpmms8pvvhdlg/HeaderLogo.png",
+   "issues": [],
+   "w": 423,
+   "h": 424,
+   "aspect": 1.0
+  },
+  "manchester-essex-ma": {
+   "logo": "https://resources.finalsite.net/images/v1741370944/mersdorg/jnlasl4cpmms8pvvhdlg/HeaderLogo.png",
+   "issues": [],
+   "w": 423,
+   "h": 424,
+   "aspect": 1.0
+  },
+  "mansfield-high-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F57d865d649489560.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 382,
+   "h": 370,
+   "aspect": 1.03
+  },
+  "map-acad-ch": {
+   "logo": "https://themapacademy.org/wp-content/uploads/2016/07/favicon.png",
+   "issues": [],
+   "w": 500,
+   "h": 500,
+   "aspect": 1.0
+  },
+  "marblehead-comm-ch": {
+   "logo": "https://files.smartsites.parentsquare.com/10262/social_media_preview_img_ejfrt253q9uf6ecidbd.png",
+   "issues": [],
+   "w": 743,
+   "h": 744,
+   "aspect": 1.0
+  },
+  "marblehead-high": {
+   "logo": "https://resources.finalsite.net/images/v1739290957/marbleheadschoolsorg/hg2svhym4qzgtzck2lfp/M.png",
+   "issues": [],
+   "w": 806,
+   "h": 809,
+   "aspect": 1.0
+  },
+  "marblehead-veter-ma": {
+   "logo": "https://resources.finalsite.net/images/v1739290957/marbleheadschoolsorg/hg2svhym4qzgtzck2lfp/M.png",
+   "issues": [],
+   "w": 806,
+   "h": 809,
+   "aspect": 1.0
+  },
+  "margarita-muniz-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fboston-figure.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 306,
+   "h": 454,
+   "aspect": 0.67
+  },
+  "maria-weston-cha-ma": {
+   "logo": "https://resources.finalsite.net/images/v1705396914/weymouthschoolsorg/mogjsryv2wabyxfvtdtl/logo-weimouth-public-schools.png",
+   "issues": [],
+   "w": 778,
+   "h": 776,
+   "aspect": 1.0
+  },
+  "marlborough-high": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fe42d9de7d6d12be8.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 440,
+   "h": 470,
+   "aspect": 0.94
+  },
+  "marshall-ms-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F81791094c71dc2d3.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 512,
+   "h": 512,
+   "aspect": 1.0,
+   "fill": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Ffill%2F8065ac64e047b3dd.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd"
+  },
+  "marshall-simonds-ms": {
+   "logo": "https://image.maxpreps.io/school-mascot/1/f/6/1f6b93c5-739d-4612-a4bf-bee21631ba07.gif?version=637066515600000000&format=png",
+   "issues": [],
+   "w": 373,
+   "h": 322,
+   "aspect": 1.16
+  },
+  "marshfield-high-ma": {
+   "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d5/ed/5a/d5ed5a03-294e-d0c8-85af-9fffb63c0d20/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.jpeg/512x512bb.png",
+   "issues": [],
+   "w": 336,
+   "h": 320,
+   "aspect": 1.05
+  },
+  "martha-vineyard-ma": {
+   "logo": "https://mvyps.org/wp-content/uploads/2019/08/cropped-mvicon-270x270.png",
+   "issues": [],
+   "w": 270,
+   "h": 270,
+   "aspect": 1.0,
+   "fill": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Ffill%2Ff594f3ea66f3bf9e.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd"
+  },
+  "masconomet-reg-hs": {
+   "logo": "https://resources.finalsite.net/images/v1726749554/masconometorg/rxj031ir0gtbgqgv5mcv/OfficialLogolarge.png",
+   "issues": [],
+   "w": 772,
+   "h": 775,
+   "aspect": 1.0
+  },
+  "masconomet-reg-ms": {
+   "logo": "https://resources.finalsite.net/images/v1726749554/masconometorg/rxj031ir0gtbgqgv5mcv/OfficialLogolarge.png",
+   "issues": [],
+   "w": 772,
+   "h": 775,
+   "aspect": 1.0
+  },
+  "mashpee-mhs": {
+   "logo": "https://www.mpspk12.org/shared/assets/logos/Websitelogo.png",
+   "issues": [],
+   "w": 1526,
+   "h": 1101,
+   "aspect": 1.39
+  },
+  "matthew-kuss-ms": {
+   "logo": "https://resources.finalsite.net/images/v1528734764/fallriverschoolsorg/aja5u60zgtdvz46t0jpn/transparent_frps_logo.png",
+   "issues": [],
+   "w": 517,
+   "h": 353,
+   "aspect": 1.46
+  },
+  "maynard-high": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F05e9a94c3c26ce50.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 371,
+   "h": 322,
+   "aspect": 1.15
+  },
+  "mccall-middle": {
+   "logo": "https://files.smartsites.parentsquare.com/6621/header_logo_img_geoalj.png",
+   "issues": [],
+   "w": 288,
+   "h": 288,
+   "aspect": 1.0
+  },
+  "mccarthy-ms": {
+   "logo": "https://chelmsfordschools.org/wp-content/themes/chelmsforddistrict/apple-touch-icon.png",
+   "issues": [],
+   "w": 160,
+   "h": 180,
+   "aspect": 0.89
+  },
+  "medfield-shs": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/2279/logo/3135/Medfield_Public_Schools_Logo.png",
+   "issues": [],
+   "w": 282,
+   "h": 206,
+   "aspect": 1.37
+  },
+  "medford-high-ma": {
+   "logo": "https://resources.finalsite.net/images/v1634896032/mps02155org/fxnctonlamjxv0zrrqm6/MedfordMustangsHorseHeadLogojs.png",
+   "issues": [],
+   "w": 1201,
+   "h": 1112,
+   "aspect": 1.08
+  },
+  "medway-high": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/8888/logo/10339/MEDWAY_PUBLIC_SCHOOLS__logo_template_300.png",
+   "issues": [],
+   "w": 1142,
+   "h": 749,
+   "aspect": 1.52
+  },
+  "medway-middle": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/8888/logo/10339/MEDWAY_PUBLIC_SCHOOLS__logo_template_300.png",
+   "issues": [],
+   "w": 1142,
+   "h": 749,
+   "aspect": 1.52
+  },
+  "melrose-high-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F9e480c94112d77c7.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 598,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "melrose-middle-ma": {
+   "logo": "https://image.maxpreps.io/school-mascot/5/9/f/59f88996-4098-48a1-84b5-eee8e5e833b9.gif?version=636274152000000000&format=png",
+   "issues": [],
+   "w": 598,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "memorial-ms-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Finitials%2Fmemorial-ms-ma.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "methuen-high": {
+   "logo": "https://resources.finalsite.net/images/v1614253914/methuenk12maus/x8ry99dwtkfsmyl1pii3/mps_logojpeg.jpg",
+   "issues": [],
+   "w": 210,
+   "h": 212,
+   "aspect": 0.99
+  },
+  "michael-smith-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Finitials%2Fmichael-smith-ms.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "middleborough-hs": {
+   "logo": "https://resources.finalsite.net/images/v1681208846/middleborok12maus/paouksl53v3co6tmzyqa/DistrictAltLogo_FavIcon.png",
+   "issues": [],
+   "w": 471,
+   "h": 461,
+   "aspect": 1.02
+  },
+  "miles-river-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F9134d430e0badb0c.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 214,
+   "h": 202,
+   "aspect": 1.06
+  },
+  "milford-high-ma": {
+   "logo": "https://resources.finalsite.net/images/v1704999267/milfordpublicschoolscom/f7pnpxh1hqrrhbj883qr/District_Logo.png",
+   "issues": [],
+   "w": 3952,
+   "h": 2671,
+   "aspect": 1.48
+  },
+  "mill-pond-school": {
+   "logo": "https://resources.finalsite.net/images/v1705652734/westboroughk12org/xnlrwcpgatesglmptirg/WestboroughPublicSchoolsPrimaryLogoImage.png",
+   "issues": [],
+   "w": 237,
+   "h": 199,
+   "aspect": 1.19
+  },
+  "millbury-jr-shs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fb3014faf1c10e3dc.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 1021,
+   "h": 627,
+   "aspect": 1.63
+  },
+  "millis-hs": {
+   "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5a/3f/9c/5a3f9c13-ae48-de8e-9ab4-70e316b6577d/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.jpeg/512x512bb.png",
+   "issues": [],
+   "w": 339,
+   "h": 315,
+   "aspect": 1.08
+  },
+  "millis-middle": {
+   "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5a/3f/9c/5a3f9c13-ae48-de8e-9ab4-70e316b6577d/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.jpeg/512x512bb.png",
+   "issues": [],
+   "w": 339,
+   "h": 315,
+   "aspect": 1.08
+  },
+  "milton-high-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F4d3676b860af55f4.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 192,
+   "h": 106,
+   "aspect": 1.81
+  },
+  "minnechaug-reg-hs": {
+   "logo": "https://irp.cdn-website.com/9f6d812e/dms3rep/multi/opt/header_logo-1920w.png",
+   "issues": [],
+   "w": 201,
+   "h": 200,
+   "aspect": 1.0
+  },
+  "minuteman-reg-hs": {
+   "logo": "https://files.smartsites.parentsquare.com/12006/footer_logo_img_c3be8vthfuf8balhail.png",
+   "issues": [],
+   "w": 160,
+   "h": 160,
+   "aspect": 1.0
+  },
+  "miscoe-hill": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Finitials%2Fmiscoe-hill.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "mohawk-trail-reg": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F4ddf39b9436cfcba.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 99,
+   "h": 103,
+   "aspect": 0.96
+  },
+  "monomoy-reg-hs": {
+   "logo": "https://resources.finalsite.net/images/v1685359131/monomoyedu/z2rybdbpp4tlgvgxnpep/MonomoySD-noBkg-lighthouse.png",
+   "issues": [],
+   "w": 306,
+   "h": 289,
+   "aspect": 1.06
+  },
+  "monomoy-reg-ms": {
+   "logo": "https://resources.finalsite.net/images/v1685359131/monomoyedu/z2rybdbpp4tlgvgxnpep/MonomoySD-noBkg-lighthouse.png",
+   "issues": [],
+   "w": 306,
+   "h": 289,
+   "aspect": 1.06
+  },
+  "monson-hs": {
+   "logo": "https://static.wixstatic.com/media/272498_f20a25ac64c24157aded2b94cbcf2394~mv2.png",
+   "issues": [],
+   "w": 1881,
+   "h": 1249,
+   "aspect": 1.51
+  },
+  "montachusett-reg-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F7f02a50a00a75dfe.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 440,
+   "h": 273,
+   "aspect": 1.61
+  },
+  "monument-mt-reg-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Finitials%2Fmonument-mt-reg-hs.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 514,
+   "h": 514,
+   "aspect": 1.0
+  },
+  "morse-pond": {
+   "logo": "https://cdnsm5-ss20.sharpschool.com/UserFiles/Servers/Server_6135882/Image/logo/logo.png",
+   "issues": [],
+   "w": 496,
+   "h": 496,
+   "aspect": 1.0
+  },
+  "morton-middle": {
+   "logo": "https://resources.finalsite.net/images/v1528734764/fallriverschoolsorg/aja5u60zgtdvz46t0jpn/transparent_frps_logo.png",
+   "issues": [],
+   "w": 517,
+   "h": 353,
+   "aspect": 1.46
+  },
+  "mountview-middle": {
+   "logo": "https://resources.finalsite.net/images/v1738964519/wrsdnet/sxe6jmawg14u2wuwgnwb/WRSDLogo.png",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0,
+   "fill": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Ffill%2Ffcf79fb13a061c51.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd"
+  },
+  "mt-everett-reg": {
+   "logo": "https://files.smartsites.parentsquare.com/11963/header_logo_img_5qqr0qg995dj4cmlkcb.png",
+   "issues": [],
+   "w": 144,
+   "h": 145,
+   "aspect": 0.99
+  },
+  "mt-greylock-reg-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F889420c894818374.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 585,
+   "h": 375,
+   "aspect": 1.56
+  },
+  "murdock-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fb422ae19b02f9cc1.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 351,
+   "h": 214,
+   "aspect": 1.64
+  },
+  "murdock-ms-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Finitials%2Fmurdock-ms-ma.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "n-attleboro-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F4433e7e7896cbef0.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 420,
+   "h": 236,
+   "aspect": 1.78
+  },
+  "n-attleborough-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F40940b30ae4a184b.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 1120,
+   "h": 613,
+   "aspect": 1.83
+  },
+  "n-brookfield-hs": {
+   "logo": "https://nbschools.org/wp-content/uploads/2026/05/school_logo.png",
+   "issues": [],
+   "w": 221,
+   "h": 222,
+   "aspect": 1.0
+  },
+  "n-middlesex-reg": {
+   "logo": "https://resources.finalsite.net/images/v1705605724/nmrsdorg/olzdogpgkhx2peu9yypi/NMRSD_Logo_NEW.jpg",
+   "issues": [],
+   "w": 990,
+   "h": 990,
+   "aspect": 1.0
+  },
+  "nantucket-high": {
+   "logo": "https://resources.finalsite.net/images/v1732223794/npskorg/pl4rz4jtwjk2hkoxrony/NPSlogo_edited_whitecircle-bluebackinprogress.png",
+   "issues": [],
+   "w": 634,
+   "h": 634,
+   "aspect": 1.0
+  },
+  "narragansett-ms": {
+   "logo": "https://image.maxpreps.io/school-mascot/7/8/6/78674043-b61d-44f9-bb97-37c21bc21c54.gif?version=636724284000000000&format=png",
+   "issues": [],
+   "w": 429,
+   "h": 329,
+   "aspect": 1.3
+  },
+  "narragansett-reg-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F578806865c61115d.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 429,
+   "h": 329,
+   "aspect": 1.3
+  },
+  "nashoba-regional": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fa6ce810207be7f5a.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 400,
+   "h": 400,
+   "aspect": 1.0
+  },
+  "nashoba-valley-t-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F1b4b79d478fdc142.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 379,
+   "h": 349,
+   "aspect": 1.09
+  },
+  "natick-high": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fb3258c7124b479d0.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 706,
+   "h": 706,
+   "aspect": 1.0,
+   "fill": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Ffill%2Fbcb29c2340f6ac31.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd"
+  },
+  "nauset-reg-hs": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/21918/logo/24732/logo_Nauset-web.png",
+   "issues": [],
+   "w": 1096,
+   "h": 1172,
+   "aspect": 0.94
+  },
+  "nauset-reg-ms": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/21918/logo/24732/logo_Nauset-web.png",
+   "issues": [],
+   "w": 1096,
+   "h": 1172,
+   "aspect": 0.94
+  },
+  "ne-metro-reg-voc": {
+   "logo": "https://files.smartsites.parentsquare.com/5162/footer_logo_img_x9of42.png",
+   "issues": [],
+   "w": 152,
+   "h": 158,
+   "aspect": 0.96
+  },
+  "needham-high": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F6b74d9258d678261.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 364,
+   "h": 245,
+   "aspect": 1.49
+  },
+  "nessacus-reg-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F7f3cbdd38d9752b3.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 682,
+   "h": 681,
+   "aspect": 1.0
+  },
+  "new-bedford-high": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F86e92e79bf85e5f4.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 386,
+   "h": 400,
+   "aspect": 0.96
+  },
+  "new-heights-ch-b-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F63f21924882d763a.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 146,
+   "h": 171,
+   "aspect": 0.85
+  },
+  "new-liberty-inno-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fe7b0b87e124a8024.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 512,
+   "h": 512,
+   "aspect": 1.0,
+   "fill": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Ffill%2F32e548038977ad89.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd"
+  },
+  "new-mission-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fboston-figure.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 306,
+   "h": 454,
+   "aspect": 0.67
+  },
+  "newburyport-high": {
+   "logo": "https://resources.finalsite.net/images/v1681927133/newburyportk12maus/m9uz6u10yar4vdatxq1m/clippershiplogolarge.png",
+   "issues": [],
+   "w": 2745,
+   "h": 1757,
+   "aspect": 1.56
+  },
+  "newton-north-hs": {
+   "logo": "https://resources.finalsite.net/images/v1741366802/newtonk12maus/huqie65bhohzoblimzbg/thrive_nowords.png",
+   "issues": [],
+   "w": 1457,
+   "h": 1449,
+   "aspect": 1.01
+  },
+  "newton-south-hs": {
+   "logo": "https://resources.finalsite.net/images/v1741366802/newtonk12maus/huqie65bhohzoblimzbg/thrive_nowords.png",
+   "issues": [],
+   "w": 1457,
+   "h": 1449,
+   "aspect": 1.01
+  },
+  "next-wave-jhs": {
+   "logo": "https://www.somerville.k12.ma.us/wp-content/uploads/2026/05/sps-icon-1024x1024.png",
+   "issues": [],
+   "w": 705,
+   "h": 785,
+   "aspect": 0.9
+  },
+  "nipmuc-reg-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F3c25f530a2c6e2f5.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 914,
+   "h": 1023,
+   "aspect": 0.89
+  },
+  "nissitissit-ms": {
+   "logo": "https://resources.finalsite.net/images/v1705605724/nmrsdorg/olzdogpgkhx2peu9yypi/NMRSD_Logo_NEW.jpg",
+   "issues": [],
+   "w": 990,
+   "h": 990,
+   "aspect": 1.0
+  },
+  "norfolk-co-ag": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Finitials%2Fnorfolk-co-ag.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "normandin-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F65a7a87580aa8d3b.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 228,
+   "h": 220,
+   "aspect": 1.04
+  },
+  "north-andover-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Ffa6f5968444f88dc.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 412,
+   "h": 405,
+   "aspect": 1.02
+  },
+  "north-andover-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fa604fd6c5b9bc779.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 938,
+   "h": 932,
+   "aspect": 1.01
+  },
+  "north-high-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F96aa640daf6b7717.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 288,
+   "h": 288,
+   "aspect": 1.0
+  },
+  "north-ms-ma": {
+   "logo": "https://www.bpsma.org/pics/school_logo.png",
+   "issues": [],
+   "w": 236,
+   "h": 236,
+   "aspect": 1.0
+  },
+  "north-quincy-hs": {
+   "logo": "https://cdnsm5-ss19.sharpschool.com/UserFiles/Servers/Server_22782318/Templates/favicon/apple-touch-icon.png",
+   "issues": [],
+   "w": 170,
+   "h": 168,
+   "aspect": 1.01
+  },
+  "north-reading-hs": {
+   "logo": "https://resources.finalsite.net/images/v1754397112/northreadingk12maus/llhzdj3svaqjyekftcmo/NorthReadingPublicSchoolsfavicon_1.png",
+   "issues": [],
+   "w": 277,
+   "h": 278,
+   "aspect": 1.0
+  },
+  "north-reading-ms": {
+   "logo": "https://resources.finalsite.net/images/v1754397112/northreadingk12maus/llhzdj3svaqjyekftcmo/NorthReadingPublicSchoolsfavicon_1.png",
+   "issues": [],
+   "w": 277,
+   "h": 278,
+   "aspect": 1.0
+  },
+  "northampton-high-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fbc7d2c287212da1e.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 347,
+   "h": 347,
+   "aspect": 1.0
+  },
+  "northbridge-high": {
+   "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/64/d4/d7/64d4d764-aa21-b595-79f9-2f465990e5f3/AppIcon-0-0-1x_U007emarketing-0-5-0-85-220.jpeg/512x512bb.png",
+   "issues": [],
+   "w": 345,
+   "h": 369,
+   "aspect": 0.93
+  },
+  "northbridge-ms": {
+   "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/64/d4/d7/64d4d764-aa21-b595-79f9-2f465990e5f3/AppIcon-0-0-1x_U007emarketing-0-5-0-85-220.jpeg/512x512bb.png",
+   "issues": [],
+   "w": 345,
+   "h": 369,
+   "aspect": 0.93
+  },
+  "norton-high-ma": {
+   "logo": "https://files.smartsites.parentsquare.com/3416/header_logo_img_etqssbvvojfbbmkfhbm.png",
+   "issues": [],
+   "w": 493,
+   "h": 423,
+   "aspect": 1.17
+  },
+  "norton-middle": {
+   "logo": "https://files.smartsites.parentsquare.com/3416/header_logo_img_etqssbvvojfbbmkfhbm.png",
+   "issues": [],
+   "w": 493,
+   "h": 423,
+   "aspect": 1.17
+  },
+  "norwell-high": {
+   "logo": "https://resources.finalsite.net/images/v1715723838/norwellschoolsorg/m2r4thdh2dbsqq4r9fwl/N.jpg",
+   "issues": [],
+   "w": 1295,
+   "h": 1303,
+   "aspect": 0.99
+  },
+  "norwell-ms-ma": {
+   "logo": "https://resources.finalsite.net/images/v1715723838/norwellschoolsorg/m2r4thdh2dbsqq4r9fwl/N.jpg",
+   "issues": [],
+   "w": 1295,
+   "h": 1303,
+   "aspect": 0.99
+  },
+  "norwood-high-ma": {
+   "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/29/12/97/2912977b-f738-b244-96c7-c5fa05dd8539/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.jpeg/512x512bb.png",
+   "issues": [],
+   "w": 349,
+   "h": 368,
+   "aspect": 0.95
+  },
+  "o-bryant-math-sci": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fboston-figure.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 306,
+   "h": 454,
+   "aspect": 0.67
+  },
+  "o-donnell-ms": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/7053/logo/8308/Stoughton_Public_Schools_Logo.png",
+   "issues": [],
+   "w": 255,
+   "h": 256,
+   "aspect": 1.0
+  },
+  "oak-hill-middle": {
+   "logo": "https://resources.finalsite.net/images/v1741366802/newtonk12maus/huqie65bhohzoblimzbg/thrive_nowords.png",
+   "issues": [],
+   "w": 1457,
+   "h": 1449,
+   "aspect": 1.01
+  },
+  "oak-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Finitials%2Foak-ms.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "oakmont-reg-hs": {
+   "logo": "https://files.smartsites.parentsquare.com/6739/_variants/contain-1440w/header_logo_img_nemglf.png",
+   "issues": [],
+   "w": 296,
+   "h": 178,
+   "aspect": 1.66
+  },
+  "ohrenberger": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fboston-figure.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 306,
+   "h": 454,
+   "aspect": 0.67
+  },
+  "old-colony-reg-v-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F07a1cb74bfcb5c6b.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 400,
+   "h": 305,
+   "aspect": 1.31
+  },
+  "old-hammondtown": {
+   "logo": "https://resources.finalsite.net/images/v1679584749/oldrochesterorg/pxdbkzitohdnvzu4djns/District_logo_Tri-town_Shield800x818.png",
+   "issues": [],
+   "w": 798,
+   "h": 813,
+   "aspect": 0.98
+  },
+  "old-roche-mattap-ma": {
+   "logo": "https://resources.finalsite.net/images/v1679584749/oldrochesterorg/pxdbkzitohdnvzu4djns/District_logo_Tri-town_Shield800x818.png",
+   "issues": [],
+   "w": 798,
+   "h": 813,
+   "aspect": 0.98
+  },
+  "old-rochester-re-ma": {
+   "logo": "https://resources.finalsite.net/images/v1679584749/oldrochesterorg/pxdbkzitohdnvzu4djns/District_logo_Tri-town_Shield800x818.png",
+   "issues": [],
+   "w": 798,
+   "h": 813,
+   "aspect": 0.98
+  },
+  "oliver-ames-high": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fc7799fcb16ac48bf.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 920,
+   "h": 572,
+   "aspect": 1.61
+  },
+  "oliver-ms-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Finitials%2Foliver-ms-ma.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 514,
+   "h": 514,
+   "aspect": 1.0
+  },
+  "ottoson-middle": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F8689564213389f01.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 163,
+   "h": 163,
+   "aspect": 1.0
+  },
+  "overlook-ms": {
+   "logo": "https://files.smartsites.parentsquare.com/6739/_variants/contain-1440w/header_logo_img_nemglf.png",
+   "issues": [],
+   "w": 296,
+   "h": 178,
+   "aspect": 1.66
+  },
+  "oxford-high": {
+   "logo": "https://image.maxpreps.io/school-mascot/f/9/6/f9678336-2e3e-4fe9-8dca-42509a008756.gif?format=png",
+   "issues": [],
+   "w": 378,
+   "h": 307,
+   "aspect": 1.23
+  },
+  "oxford-middle-ma": {
+   "logo": "https://image.maxpreps.io/school-mascot/f/9/6/f9678336-2e3e-4fe9-8dca-42509a008756.gif?format=png",
+   "issues": [],
+   "w": 378,
+   "h": 307,
+   "aspect": 1.23
+  },
+  "p-brent-trottier": {
+   "logo": "https://files.smartsites.parentsquare.com/7326/_variants/contain-1440w/header_logo_img_lcbkfl.png",
+   "issues": [],
+   "w": 681,
+   "h": 612,
+   "aspect": 1.11
+  },
+  "palmer-high": {
+   "logo": "https://www.palmerschools.org/pics/footer_logo.png",
+   "issues": [],
+   "w": 198,
+   "h": 198,
+   "aspect": 1.0
+  },
+  "parthum-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Finitials%2Fparthum-ms.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 514,
+   "h": 514,
+   "aspect": 1.0
+  },
+  "pathfinder-voc-tech": {
+   "logo": "https://pathfindertech.org/wp-content/uploads/2021/02/pathfinder-tech-logo-full-color-rgb.png",
+   "issues": [],
+   "w": 2255,
+   "h": 2284,
+   "aspect": 0.99
+  },
+  "paul-r-baird-ms": {
+   "logo": "https://files.smartsites.parentsquare.com/5339/rmea89a5o6qb9jaiebm.png",
+   "issues": [],
+   "w": 265,
+   "h": 266,
+   "aspect": 1.0
+  },
+  "peabody-veterans-ma": {
+   "logo": "https://peabody.k12.ma.us/wp-content/uploads/2019/01/cropped-peabody-p.png",
+   "issues": [],
+   "w": 486,
+   "h": 448,
+   "aspect": 1.08
+  },
+  "pembroke-comm-ms": {
+   "logo": "https://resources.finalsite.net/images/v1682335073/pembrokek12org/mlbs8cl4fyuosfxzb4zv/logoforwebsite.png",
+   "issues": [],
+   "w": 397,
+   "h": 398,
+   "aspect": 1.0
+  },
+  "pembroke-hs": {
+   "logo": "https://resources.finalsite.net/images/v1682335073/pembrokek12org/mlbs8cl4fyuosfxzb4zv/logoforwebsite.png",
+   "issues": [],
+   "w": 397,
+   "h": 398,
+   "aspect": 1.0
+  },
+  "pentucket-reg-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Ffb5d01b64fce2c54.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 1535,
+   "h": 1530,
+   "aspect": 1.0
+  },
+  "pentucket-reg-sr-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Ffb5d01b64fce2c54.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 1535,
+   "h": 1530,
+   "aspect": 1.0
+  },
+  "phoenix-a-spring-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Finitials%2Fphoenix-a-spring-ma.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "phoenix-acad-ch-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Finitials%2Fphoenix-acad-ch-ma.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "phoenix-acad-pub-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Finitials%2Fphoenix-acad-pub-ma.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "pickering-middle": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Finitials%2Fpickering-middle.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "pioneer-valley-p-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F123825050be54b55.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 225,
+   "h": 120,
+   "aspect": 1.88
+  },
+  "pioneer-valley-reg": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F937fb5d7e7105b21.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 274,
+   "h": 308,
+   "aspect": 0.89
+  },
+  "pittsfield-high": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F12ae82a4d4998195.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 376,
+   "h": 201,
+   "aspect": 1.87
+  },
+  "plouffe-ms": {
+   "logo": "https://www.bpsma.org/pics/school_logo.png",
+   "issues": [],
+   "w": 236,
+   "h": 236,
+   "aspect": 1.0
+  },
+  "plymouth-commun-ma": {
+   "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7d/ef/dc/7defdcdc-f877-0dda-26f6-cf7e794d96e6/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.jpeg/512x512bb.png",
+   "issues": [],
+   "w": 458,
+   "h": 290,
+   "aspect": 1.58
+  },
+  "plymouth-n-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F1ce5d12c78de3aa4.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 786,
+   "h": 715,
+   "aspect": 1.1
+  },
+  "plymouth-s-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F9bd51aafc050e058.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 355,
+   "h": 242,
+   "aspect": 1.47
+  },
+  "plymouth-s-ms": {
+   "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7d/ef/dc/7defdcdc-f877-0dda-26f6-cf7e794d96e6/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.jpeg/512x512bb.png",
+   "issues": [],
+   "w": 458,
+   "h": 290,
+   "aspect": 1.58
+  },
+  "point-webster-ms": {
+   "logo": "https://cdnsm5-ss19.sharpschool.com/UserFiles/Servers/Server_22782318/Templates/favicon/apple-touch-icon.png",
+   "issues": [],
+   "w": 170,
+   "h": 168,
+   "aspect": 1.01
+  },
+  "pollard-middle": {
+   "logo": "https://image.maxpreps.io/school-mascot/b/2/d/b2de80b3-8b2f-4e53-b55c-a8d8cbee7614.gif?version=636251679600000000&format=png",
+   "issues": [],
+   "w": 364,
+   "h": 245,
+   "aspect": 1.49
+  },
+  "proctor-elem": {
+   "logo": "https://files.smartsites.parentsquare.com/6048/header_logo_img_xhjkov.png",
+   "issues": [],
+   "w": 272,
+   "h": 276,
+   "aspect": 0.99
+  },
+  "putnam-avenue-upper": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fd95d05c9bd2cb580.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 101,
+   "h": 116,
+   "aspect": 0.87
+  },
+  "quabbin-reg-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F43e8406b7e32b53f.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 152,
+   "h": 129,
+   "aspect": 1.18
+  },
+  "quabbin-reg-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F43e8406b7e32b53f.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 152,
+   "h": 129,
+   "aspect": 1.18
+  },
+  "quaboag-reg-hs": {
+   "logo": "https://resources.finalsite.net/images/v1731520137/quaboagrsdorg/dvieb1bqbzd1xry3me7h/cougar.png",
+   "issues": [],
+   "w": 441,
+   "h": 285,
+   "aspect": 1.55
+  },
+  "quaboag-reg-midd-ma": {
+   "logo": "https://resources.finalsite.net/images/v1731520137/quaboagrsdorg/dvieb1bqbzd1xry3me7h/cougar.png",
+   "issues": [],
+   "w": 441,
+   "h": 285,
+   "aspect": 1.55
+  },
+  "quincy-high": {
+   "logo": "https://cdnsm5-ss19.sharpschool.com/UserFiles/Servers/Server_22782318/Templates/favicon/apple-touch-icon.png",
+   "issues": [],
+   "w": 170,
+   "h": 168,
+   "aspect": 1.01
+  },
+  "quincy-upper": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fboston-figure.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 306,
+   "h": 454,
+   "aspect": 0.67
+  },
+  "ralph-mahar-reg": {
+   "logo": "https://ecs-cluster-bucket-wsos-prod-two.s3.us-west-2.amazonaws.com/uploads/sites/112/logo-RegionalSchool.png",
+   "issues": [],
+   "w": 190,
+   "h": 230,
+   "aspect": 0.83
+  },
+  "ralph-maley-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Finitials%2Fralph-maley-ms.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "randolph-comm-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F21f1ff81ce0f8cb5.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 293,
+   "h": 305,
+   "aspect": 0.96
+  },
+  "randolph-high-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F9c4122f31c5e4bb4.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 322,
+   "h": 352,
+   "aspect": 0.91
+  },
+  "raymond-grey-jhs": {
+   "logo": "https://image.maxpreps.io/school-mascot/9/4/e/94e70474-400f-4334-ba22-62c983d11bcc.gif?version=636826203000000000&format=png",
+   "issues": [],
+   "w": 331,
+   "h": 344,
+   "aspect": 0.96
+  },
+  "raynham-ms": {
+   "logo": "https://image.maxpreps.io/school-mascot/e/0/0/e0076a82-51b4-4bd3-a330-ff3a4716f43b.gif?version=635796343800000000&format=png",
+   "issues": [],
+   "w": 464,
+   "h": 463,
+   "aspect": 1.0
+  },
+  "reading-mem-hs": {
+   "logo": "https://cdn.schoolblocks.com/organizations/8b8712bc-fe87-4de0-b45d-71fe77e8e97d/8b8712bc-fe87-4de0-b45d-71fe77e8e97d_icon_16587753322294567.png",
+   "issues": [],
+   "w": 498,
+   "h": 503,
+   "aspect": 0.99
+  },
+  "remington-middle": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F030f3ee8d3afa75a.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 382,
+   "h": 382,
+   "aspect": 1.0
+  },
+  "resiliency-prep-ma": {
+   "logo": "https://resources.finalsite.net/images/v1528734764/fallriverschoolsorg/aja5u60zgtdvz46t0jpn/transparent_frps_logo.png",
+   "issues": [],
+   "w": 517,
+   "h": 353,
+   "aspect": 1.46
+  },
+  "revere-high": {
+   "logo": "https://www.reverek12.org/apple-touch-icon.png",
+   "issues": [],
+   "w": 156,
+   "h": 156,
+   "aspect": 1.0
+  },
+  "rindge-avenue-upper": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fd95d05c9bd2cb580.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 101,
+   "h": 116,
+   "aspect": 0.87
+  },
+  "rise-academy-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F15a395d22e972c78.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 1035,
+   "h": 934,
+   "aspect": 1.11
+  },
+  "rising-tide-ch": {
+   "logo": "https://risingtide.org/wp-content/uploads/2019/10/RTLOGO19-1024x1024.png",
+   "issues": [],
+   "w": 983,
+   "h": 983,
+   "aspect": 1.0
+  },
+  "robert-adams-ms": {
+   "logo": "https://resources.finalsite.net/images/v1598277235/hollistonk12maus/x6msntdeahcwu1wrdlil/logo-no-words.png",
+   "issues": [],
+   "w": 240,
+   "h": 180,
+   "aspect": 1.33
+  },
+  "robert-coelho-ms": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/11134/logo/12545/APS_Seal_3333cc_white.png",
+   "issues": [],
+   "w": 1354,
+   "h": 1353,
+   "aspect": 1.0
+  },
+  "robert-melican-ms": {
+   "logo": "https://files.smartsites.parentsquare.com/7326/_variants/contain-1440w/header_logo_img_lcbkfl.png",
+   "issues": [],
+   "w": 681,
+   "h": 612,
+   "aspect": 1.11
+  },
+  "roberta-doering": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/5233/logo/1251/Agawam_Logo.png",
+   "issues": [],
+   "w": 297,
+   "h": 395,
+   "aspect": 0.75
+  },
+  "rockland-shs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F7b9021e8052736ee.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 400,
+   "h": 397,
+   "aspect": 1.01
+  },
+  "rockport-middle-hs": {
+   "logo": "https://files.smartsites.parentsquare.com/12981/header_logo_img_l6lmerb7u85l8imjlhp.png",
+   "issues": [],
+   "w": 382,
+   "h": 577,
+   "aspect": 0.66
+  },
+  "roger-putnam-voc-ma": {
+   "logo": "https://cdnsm5-ss18.sharpschool.com/UserFiles/Servers/Server_494605/Image/Departments/Communications/2025%20Summer%20Uploads/SPS%20Color%20Logo%20No%20White%20Field%202025.png",
+   "issues": [],
+   "w": 1983,
+   "h": 1983,
+   "aspect": 1.0
+  },
+  "roosevelt-ms-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F65a7a87580aa8d3b.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 228,
+   "h": 220,
+   "aspect": 1.04
+  },
+  "roxbury-prep-ch": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F8a3470f786b022c4.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 296,
+   "h": 282,
+   "aspect": 1.05
+  },
+  "rumney-marsh-acad": {
+   "logo": "https://www.reverek12.org/apple-touch-icon.png",
+   "issues": [],
+   "w": 156,
+   "h": 156,
+   "aspect": 1.0
+  },
+  "rupert-a-nock-ms": {
+   "logo": "https://resources.finalsite.net/images/v1681927133/newburyportk12maus/m9uz6u10yar4vdatxq1m/clippershiplogolarge.png",
+   "issues": [],
+   "w": 2745,
+   "h": 1757,
+   "aspect": 1.56
+  },
+  "ruth-batson-acad": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fboston-figure.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 306,
+   "h": 454,
+   "aspect": 0.67
+  },
+  "s-shore-voc-tech-hs": {
+   "logo": "https://southshore.tech/wp-content/uploads/2021/01/ss-logo-512-512-green.png",
+   "issues": [],
+   "w": 392,
+   "h": 424,
+   "aspect": 0.92
+  },
+  "salem-acad-ch": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F5765ec9e6cf5ac8e.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 618,
+   "h": 581,
+   "aspect": 1.06
+  },
+  "salem-high-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fe7b0b87e124a8024.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 512,
+   "h": 512,
+   "aspect": 1.0,
+   "fill": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Ffill%2F32e548038977ad89.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd"
+  },
+  "salem-prep-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fe7b0b87e124a8024.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 512,
+   "h": 512,
+   "aspect": 1.0,
+   "fill": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Ffill%2F32e548038977ad89.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd"
+  },
+  "samoset-school": {
+   "logo": "https://image.maxpreps.io/school-mascot/8/5/4/854ba0e4-cd23-448c-b9fe-71c90086cbb5.gif?version=633924342600000000&format=png",
+   "issues": [],
+   "w": 596,
+   "h": 641,
+   "aspect": 0.93
+  },
+  "sandwich-mhs": {
+   "logo": "https://files.smartsites.parentsquare.com/10358/_variants/contain-1440w/header_logo_img_nvpcer8tb158fmlkbni.png",
+   "issues": [],
+   "w": 453,
+   "h": 448,
+   "aspect": 1.01
+  },
+  "sarah-gibbons-ms": {
+   "logo": "https://resources.finalsite.net/images/v1705652734/westboroughk12org/xnlrwcpgatesglmptirg/WestboroughPublicSchoolsPrimaryLogoImage.png",
+   "issues": [],
+   "w": 237,
+   "h": 199,
+   "aspect": 1.19
+  },
+  "saugus-high-ma": {
+   "logo": "https://saugus.k12.ma.us/pics/header_logo.png",
+   "issues": [],
+   "w": 160,
+   "h": 143,
+   "aspect": 1.12
+  },
+  "saugus-ms": {
+   "logo": "https://saugus.k12.ma.us/pics/header_logo.png",
+   "issues": [],
+   "w": 160,
+   "h": 143,
+   "aspect": 1.12
+  },
+  "scituate-hs-ma": {
+   "logo": "https://files.smartsites.parentsquare.com/10045/footer_logo_img_1gdc3lp59ti7apblnmf.png",
+   "issues": [],
+   "w": 1808,
+   "h": 1807,
+   "aspect": 1.0
+  },
+  "seekonk-high": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fbd939975568a85c1.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 767,
+   "h": 562,
+   "aspect": 1.36
+  },
+  "sharon-high": {
+   "logo": "https://cdn.schoolblocks.com/organizations/9078b65d-f98b-4476-8d47-0e67f302d28a/9078b65d-f98b-4476-8d47-0e67f302d28a_icon_16440202186143289.png",
+   "issues": [],
+   "w": 503,
+   "h": 504,
+   "aspect": 1.0
+  },
+  "sharon-middle": {
+   "logo": "https://cdn.schoolblocks.com/organizations/9078b65d-f98b-4476-8d47-0e67f302d28a/9078b65d-f98b-4476-8d47-0e67f302d28a_icon_16440202186143289.png",
+   "issues": [],
+   "w": 503,
+   "h": 504,
+   "aspect": 1.0
+  },
+  "shawsheen-valley-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F6ab02abd222e7f69.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 574,
+   "h": 574,
+   "aspect": 1.0
+  },
+  "shepherd-hill-re-ma": {
+   "logo": "https://resources.finalsite.net/images/v1687463842/dudley/y9fylrfxcfminmn0daut/DC-Logo_2.png",
+   "issues": [],
+   "w": 194,
+   "h": 286,
+   "aspect": 0.68
+  },
+  "sherwood-ms-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Finitials%2Fsherwood-ms-ma.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "shrewsbury-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Feca5e1ed18832d6c.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 359,
+   "h": 400,
+   "aspect": 0.9
+  },
+  "silver-lake-reg-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F7c65381927facc4f.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 1024,
+   "h": 1024,
+   "aspect": 1.0
+  },
+  "silver-lake-reg-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F7c65381927facc4f.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 1024,
+   "h": 1024,
+   "aspect": 1.0
+  },
+  "sizer-central-ch-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F9280bc455d113554.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 233,
+   "h": 127,
+   "aspect": 1.83
+  },
+  "sky-view-ms-ma": {
+   "logo": "https://image.maxpreps.io/school-mascot/8/5/4/854ba0e4-cd23-448c-b9fe-71c90086cbb5.gif?version=633924342600000000&format=png",
+   "issues": [],
+   "w": 596,
+   "h": 641,
+   "aspect": 0.93
+  },
+  "smith-academy": {
+   "logo": "https://www.hatfieldps.net/shared/logo.png",
+   "issues": [],
+   "w": 168,
+   "h": 203,
+   "aspect": 0.83
+  },
+  "smith-voc-ag-hs": {
+   "logo": "https://static.wixstatic.com/media/e01f32_39f1d27e0d3f476f945eae20ee6d6789~mv2.png",
+   "issues": [],
+   "w": 2006,
+   "h": 2926,
+   "aspect": 0.69
+  },
+  "snowden-intl-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fboston-figure.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 306,
+   "h": 454,
+   "aspect": 0.67
+  },
+  "somerset-berkley-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Finitials%2Fsomerset-berkley-ma.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 514,
+   "h": 514,
+   "aspect": 1.0
+  },
+  "somerset-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F25dcc3ed7a507afb.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 131,
+   "h": 187,
+   "aspect": 0.7
+  },
+  "somerville-high": {
+   "logo": "https://www.somerville.k12.ma.us/wp-content/uploads/2026/05/sps-icon-1024x1024.png",
+   "issues": [],
+   "w": 705,
+   "h": 785,
+   "aspect": 0.9
+  },
+  "south-end-ms": {
+   "logo": "https://cdnsm5-ss18.sharpschool.com/UserFiles/Servers/Server_494605/Image/Departments/Communications/2025%20Summer%20Uploads/SPS%20Color%20Logo%20No%20White%20Field%202025.png",
+   "issues": [],
+   "w": 1983,
+   "h": 1983,
+   "aspect": 1.0
+  },
+  "south-hadley-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F9c40293429e56e88.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 450,
+   "aspect": 1.33
+  },
+  "south-high-comm": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F96aa640daf6b7717.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 288,
+   "h": 288,
+   "aspect": 1.0
+  },
+  "south-ms-braint-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Finitials%2Fsouth-ms-braint-ma.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 514,
+   "h": 514,
+   "aspect": 1.0
+  },
+  "south-ms-brockt-ma": {
+   "logo": "https://www.bpsma.org/pics/school_logo.png",
+   "issues": [],
+   "w": 236,
+   "h": 236,
+   "aspect": 1.0
+  },
+  "south-west-ms": {
+   "logo": "https://cdnsm5-ss19.sharpschool.com/UserFiles/Servers/Server_22782318/Templates/favicon/apple-touch-icon.png",
+   "issues": [],
+   "w": 170,
+   "h": 168,
+   "aspect": 1.01
+  },
+  "southbridge-acad": {
+   "logo": "https://files.smartsites.parentsquare.com/13547/header_logo_img_spjonf0nq58l7kncbmh.png",
+   "issues": [],
+   "w": 1092,
+   "h": 1110,
+   "aspect": 0.98
+  },
+  "southbridge-hs": {
+   "logo": "https://files.smartsites.parentsquare.com/13547/header_logo_img_spjonf0nq58l7kncbmh.png",
+   "issues": [],
+   "w": 1092,
+   "h": 1110,
+   "aspect": 0.98
+  },
+  "southbridge-ms": {
+   "logo": "https://files.smartsites.parentsquare.com/13547/header_logo_img_spjonf0nq58l7kncbmh.png",
+   "issues": [],
+   "w": 1092,
+   "h": 1110,
+   "aspect": 0.98
+  },
+  "southeastern-reg-ma": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/19212/logo/21197/SE_Regional_logo.png",
+   "issues": [],
+   "w": 2013,
+   "h": 2014,
+   "aspect": 1.0
+  },
+  "southwick-reg": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F1096d0b8cab5c078.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 749,
+   "h": 541,
+   "aspect": 1.38
+  },
+  "spark-academy": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Finitials%2Fspark-academy.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 514,
+   "h": 514,
+   "aspect": 1.0
+  },
+  "springfie-spring-ma": {
+   "logo": "https://cdnsm5-ss18.sharpschool.com/UserFiles/Servers/Server_494605/Image/Departments/Communications/2025%20Summer%20Uploads/SPS%20Color%20Logo%20No%20White%20Field%202025.png",
+   "issues": [],
+   "w": 1983,
+   "h": 1983,
+   "aspect": 1.0
+  },
+  "springfield-cent-ma": {
+   "logo": "https://cdnsm5-ss18.sharpschool.com/UserFiles/Servers/Server_494605/Image/Departments/Communications/2025%20Summer%20Uploads/SPS%20Color%20Logo%20No%20White%20Field%202025.png",
+   "issues": [],
+   "w": 1983,
+   "h": 1983,
+   "aspect": 1.0
+  },
+  "springfield-high-ma": {
+   "logo": "https://cdnsm5-ss18.sharpschool.com/UserFiles/Servers/Server_494605/Image/Departments/Communications/2025%20Summer%20Uploads/SPS%20Color%20Logo%20No%20White%20Field%202025.png",
+   "issues": [],
+   "w": 1983,
+   "h": 1983,
+   "aspect": 1.0
+  },
+  "springfield-hs-ma": {
+   "logo": "https://cdnsm5-ss18.sharpschool.com/UserFiles/Servers/Server_494605/Image/Departments/Communications/2025%20Summer%20Uploads/SPS%20Color%20Logo%20No%20White%20Field%202025.png",
+   "issues": [],
+   "w": 1983,
+   "h": 1983,
+   "aspect": 1.0
+  },
+  "springfield-intl-ma": {
+   "logo": "https://cdnsm5-ss18.sharpschool.com/UserFiles/Servers/Server_494605/Image/Departments/Communications/2025%20Summer%20Uploads/SPS%20Color%20Logo%20No%20White%20Field%202025.png",
+   "issues": [],
+   "w": 1983,
+   "h": 1983,
+   "aspect": 1.0
+  },
+  "springfield-lega-ma": {
+   "logo": "https://cdnsm5-ss18.sharpschool.com/UserFiles/Servers/Server_494605/Image/Departments/Communications/2025%20Summer%20Uploads/SPS%20Color%20Logo%20No%20White%20Field%202025.png",
+   "issues": [],
+   "w": 1983,
+   "h": 1983,
+   "aspect": 1.0
+  },
+  "springfield-ms-ma": {
+   "logo": "https://cdnsm5-ss18.sharpschool.com/UserFiles/Servers/Server_494605/Image/Departments/Communications/2025%20Summer%20Uploads/SPS%20Color%20Logo%20No%20White%20Field%202025.png",
+   "issues": [],
+   "w": 1983,
+   "h": 1983,
+   "aspect": 1.0
+  },
+  "springfield-publ-ma": {
+   "logo": "https://cdnsm5-ss18.sharpschool.com/UserFiles/Servers/Server_494605/Image/Departments/Communications/2025%20Summer%20Uploads/SPS%20Color%20Logo%20No%20White%20Field%202025.png",
+   "issues": [],
+   "w": 1983,
+   "h": 1983,
+   "aspect": 1.0
+  },
+  "springfield-real-ma": {
+   "logo": "https://cdnsm5-ss18.sharpschool.com/UserFiles/Servers/Server_494605/Image/Departments/Communications/2025%20Summer%20Uploads/SPS%20Color%20Logo%20No%20White%20Field%202025.png",
+   "issues": [],
+   "w": 1983,
+   "h": 1983,
+   "aspect": 1.0
+  },
+  "springfield-rena-ma": {
+   "logo": "https://cdnsm5-ss18.sharpschool.com/UserFiles/Servers/Server_494605/Image/Departments/Communications/2025%20Summer%20Uploads/SPS%20Color%20Logo%20No%20White%20Field%202025.png",
+   "issues": [],
+   "w": 1983,
+   "h": 1983,
+   "aspect": 1.0
+  },
+  "stacy-middle": {
+   "logo": "https://resources.finalsite.net/images/v1704999267/milfordpublicschoolscom/f7pnpxh1hqrrhbj883qr/District_Logo.png",
+   "issues": [],
+   "w": 3952,
+   "h": 2671,
+   "aspect": 1.48
+  },
+  "stem-middle-acad": {
+   "logo": "https://cdnsm5-ss18.sharpschool.com/UserFiles/Servers/Server_494605/Image/Departments/Communications/2025%20Summer%20Uploads/SPS%20Color%20Logo%20No%20White%20Field%202025.png",
+   "issues": [],
+   "w": 1983,
+   "h": 1983,
+   "aspect": 1.0
+  },
+  "stoneham-central-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fad13608edbbe17c1.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 413,
+   "h": 569,
+   "aspect": 0.73
+  },
+  "stoneham-high": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fad13608edbbe17c1.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 413,
+   "h": 569,
+   "aspect": 0.73
+  },
+  "stony-brook": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fa6711f64b6938c9c.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 747,
+   "h": 334,
+   "aspect": 2.24
+  },
+  "stoughton-high-ma": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/7053/logo/8308/Stoughton_Public_Schools_Logo.png",
+   "issues": [],
+   "w": 255,
+   "h": 256,
+   "aspect": 1.0
+  },
+  "sturgis-charter": {
+   "logo": "https://www.sturgischarterschool.com/wp-content/uploads/2018/10/Sturgis-Logo-transparent-outside-opaque-inside.png",
+   "issues": [],
+   "w": 720,
+   "h": 720,
+   "aspect": 1.0
+  },
+  "sullivan-middle-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F96aa640daf6b7717.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 288,
+   "h": 288,
+   "aspect": 1.0
+  },
+  "susan-anthony-ms-ma": {
+   "logo": "https://www.reverek12.org/apple-touch-icon.png",
+   "issues": [],
+   "w": 156,
+   "h": 156,
+   "aspect": 1.0
+  },
+  "sutton-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F1d237c1af986d234.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 400,
+   "h": 400,
+   "aspect": 1.0
+  },
+  "sutton-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F1d237c1af986d234.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 400,
+   "h": 400,
+   "aspect": 1.0
+  },
+  "swampscott-high": {
+   "logo": "https://www.swampscottps.org/wp-content/uploads/2024/08/swampscott-public-schools-main-logo-logo-mark-full-color-rgb-900px-w-72ppi.png",
+   "issues": [],
+   "w": 180,
+   "h": 132,
+   "aspect": 1.36
+  },
+  "swampscott-ms": {
+   "logo": "https://www.swampscottps.org/wp-content/uploads/2024/08/swampscott-public-schools-main-logo-logo-mark-full-color-rgb-900px-w-72ppi.png",
+   "issues": [],
+   "w": 180,
+   "h": 132,
+   "aspect": 1.36
+  },
+  "taconic-high": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F084a7f9cd7af464e.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 943,
+   "h": 637,
+   "aspect": 1.48
+  },
+  "tahanto-reg-hs": {
+   "logo": "https://resources.finalsite.net/images/v1696507843/bbrsdorg/a1n6ka3znjmdpeebfund/BerlinBoylstonRegionalSchoolDistrictSeal.png",
+   "issues": [],
+   "w": 237,
+   "h": 238,
+   "aspect": 1.0
+  },
+  "talbot-innovation": {
+   "logo": "https://resources.finalsite.net/images/v1528734764/fallriverschoolsorg/aja5u60zgtdvz46t0jpn/transparent_frps_logo.png",
+   "issues": [],
+   "w": 517,
+   "h": 353,
+   "aspect": 1.46
+  },
+  "tantasqua-reg-jr-hs": {
+   "logo": "https://www.tantasqua.org/pics/school_logo.png",
+   "issues": [],
+   "w": 186,
+   "h": 219,
+   "aspect": 0.85
+  },
+  "tantasqua-reg-sr-hs": {
+   "logo": "https://www.tantasqua.org/pics/school_logo.png",
+   "issues": [],
+   "w": 186,
+   "h": 219,
+   "aspect": 0.85
+  },
+  "tantasqua-reg-voc": {
+   "logo": "https://www.tantasqua.org/pics/school_logo.png",
+   "issues": [],
+   "w": 186,
+   "h": 219,
+   "aspect": 0.85
+  },
+  "taunton-alternat-ma": {
+   "logo": "https://files.smartsites.parentsquare.com/11325/header_logo_img_g3rkgdjeto0o3oanihc.png",
+   "issues": [],
+   "w": 208,
+   "h": 286,
+   "aspect": 0.73
+  },
+  "taunton-high": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F3d19889e4d2c1b13.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 400,
+   "h": 397,
+   "aspect": 1.01
+  },
+  "taunton-public-v-ma": {
+   "logo": "https://files.smartsites.parentsquare.com/11325/header_logo_img_g3rkgdjeto0o3oanihc.png",
+   "issues": [],
+   "w": 208,
+   "h": 286,
+   "aspect": 0.73
+  },
+  "techboston-acad": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fboston-figure.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 306,
+   "h": 454,
+   "aspect": 0.67
+  },
+  "tewksbury-mem-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F93a30ea4ae252814.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 700,
+   "h": 711,
+   "aspect": 0.98
+  },
+  "the-bromfield-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F656821cacb83cefb.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 196,
+   "h": 227,
+   "aspect": 0.86
+  },
+  "the-bromfield-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Ff7f4c8d9caff1d30.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 362,
+   "h": 289,
+   "aspect": 1.25
+  },
+  "theodore-herberg-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F69849e65619f01e0.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 502,
+   "h": 502,
+   "aspect": 1.0
+  },
+  "therapeutic-day": {
+   "logo": "https://image.maxpreps.io/school-mascot/e/0/0/e0076a82-51b4-4bd3-a330-ff3a4716f43b.gif?version=635796343800000000&format=png",
+   "issues": [],
+   "w": 464,
+   "h": 463,
+   "aspect": 1.0
+  },
+  "thomas-blake-ms": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/2279/logo/3135/Medfield_Public_Schools_Logo.png",
+   "issues": [],
+   "w": 282,
+   "h": 206,
+   "aspect": 1.37
+  },
+  "thurgood-marshal-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F323e822b10d105b1.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 189,
+   "h": 253,
+   "aspect": 0.75
+  },
+  "tri-co-reg-voc-tech": {
+   "logo": "https://image.maxpreps.io/school-mascot/1/f/6/1f645eca-8a15-42dc-a9aa-2dead373cb8c.gif?format=png",
+   "issues": [],
+   "w": 277,
+   "h": 368,
+   "aspect": 0.75
+  },
+  "trinity-day-acad": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F65a7a87580aa8d3b.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 228,
+   "h": 220,
+   "aspect": 1.04
+  },
+  "triton-reg-hs-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Ftriton-viking.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 252,
+   "h": 294,
+   "aspect": 0.86
+  },
+  "triton-reg-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Ftriton-viking.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 252,
+   "h": 294,
+   "aspect": 0.86
+  },
+  "turners-fall-hs": {
+   "logo": "https://www.gmrsd.org/wp-content/uploads/2025/04/cropped-district_logo.jpg",
+   "issues": [],
+   "w": 512,
+   "h": 512,
+   "aspect": 1.0,
+   "fill": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Ffill%2F67556442732b61b5.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd"
+  },
+  "tyngsborough-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F60f0df8912d037cc.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 233,
+   "h": 233,
+   "aspect": 1.0
+  },
+  "tyngsborough-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F60f0df8912d037cc.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 233,
+   "h": 233,
+   "aspect": 1.0
+  },
+  "university-pk": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F96aa640daf6b7717.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 288,
+   "h": 288,
+   "aspect": 1.0
+  },
+  "upper-cape-cod-v-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fcc86836b06e67c31.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 386,
+   "h": 318,
+   "aspect": 1.21
+  },
+  "uxbridge-high": {
+   "logo": "https://files.smartsites.parentsquare.com/11185/social_media_preview_img_4mfeaoh4smt2dnldlfb.png",
+   "issues": [],
+   "w": 169,
+   "h": 216,
+   "aspect": 0.78
+  },
+  "van-sickle-acad": {
+   "logo": "https://cdnsm5-ss18.sharpschool.com/UserFiles/Servers/Server_494605/Image/Departments/Communications/2025%20Summer%20Uploads/SPS%20Color%20Logo%20No%20White%20Field%202025.png",
+   "issues": [],
+   "w": 1983,
+   "h": 1983,
+   "aspect": 1.0
+  },
+  "van-sickle-prep": {
+   "logo": "https://cdnsm5-ss18.sharpschool.com/UserFiles/Servers/Server_494605/Image/Departments/Communications/2025%20Summer%20Uploads/SPS%20Color%20Logo%20No%20White%20Field%202025.png",
+   "issues": [],
+   "w": 1983,
+   "h": 1983,
+   "aspect": 1.0
+  },
+  "vassal-lane-upper": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fd95d05c9bd2cb580.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 101,
+   "h": 116,
+   "aspect": 0.87
+  },
+  "veritas-prep-ch": {
+   "logo": "https://veritasprepma.org/wp-content/uploads/2022/12/cropped-veritas-logo-icon.png",
+   "issues": [],
+   "w": 512,
+   "h": 441,
+   "aspect": 1.16
+  },
+  "village-school-ma": {
+   "logo": "https://resources.finalsite.net/images/v1739290957/marbleheadschoolsorg/hg2svhym4qzgtzck2lfp/M.png",
+   "issues": [],
+   "w": 806,
+   "h": 809,
+   "aspect": 1.0
+  },
+  "w-boylston-jr-shs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Finitials%2Fw-boylston-jr-shs.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "w-bridgewater-jr-sr": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F8b4ed680bf4c0344.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 275,
+   "h": 248,
+   "aspect": 1.11
+  },
+  "w-du-bois-reg-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Finitials%2Fw-du-bois-reg-ms.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 514,
+   "h": 514,
+   "aspect": 1.0
+  },
+  "w-springfield-hs-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F06cf9426986cb701.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 400,
+   "h": 400,
+   "aspect": 1.0
+  },
+  "w-springfield-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Finitials%2Fw-springfield-ms.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "wachusett-reg-hs": {
+   "logo": "https://resources.finalsite.net/images/v1738964519/wrsdnet/sxe6jmawg14u2wuwgnwb/WRSDLogo.png",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0,
+   "fill": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Ffill%2Ffcf79fb13a061c51.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd"
+  },
+  "wahconah-reg-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fa7bc0a839c559d20.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 245,
+   "h": 269,
+   "aspect": 0.91
+  },
+  "wakefield-mem-hs": {
+   "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7c/ae/18/7cae18a1-4bcf-f2d8-3a83-1b419767d394/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.png",
+   "issues": [],
+   "w": 368,
+   "h": 368,
+   "aspect": 1.0
+  },
+  "walpole-high": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Ff9c6532a62ceed48.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 458,
+   "h": 530,
+   "aspect": 0.86
+  },
+  "walpole-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F93bdd24dfbc16921.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 1122,
+   "h": 1080,
+   "aspect": 1.04
+  },
+  "walsh-middle": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F51165d1f2f7e08c1.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 281,
+   "h": 503,
+   "aspect": 0.56
+  },
+  "walter-parker-ms": {
+   "logo": "https://cdn.schoolblocks.com/organizations/8b8712bc-fe87-4de0-b45d-71fe77e8e97d/8b8712bc-fe87-4de0-b45d-71fe77e8e97d_icon_16587753322294567.png",
+   "issues": [],
+   "w": 498,
+   "h": 503,
+   "aspect": 0.99
+  },
+  "waltham-sr-high": {
+   "logo": "https://files.smartsites.parentsquare.com/13149/header_logo_img_m507ok3iamea8aacdaf.png",
+   "issues": [],
+   "w": 171,
+   "h": 171,
+   "aspect": 1.0
+  },
+  "waltham-valor-hs": {
+   "logo": "https://files.smartsites.parentsquare.com/13149/header_logo_img_m507ok3iamea8aacdaf.png",
+   "issues": [],
+   "w": 171,
+   "h": 171,
+   "aspect": 1.0
+  },
+  "wamsutta-ms": {
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/11134/logo/12545/APS_Seal_3333cc_white.png",
+   "issues": [],
+   "w": 1354,
+   "h": 1353,
+   "aspect": 1.0
+  },
+  "ware-junior-shs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F52f9d855f6380e7a.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 324,
+   "h": 371,
+   "aspect": 0.87
+  },
+  "ware-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F287b24c0074ac8ef.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 178,
+   "h": 187,
+   "aspect": 0.95
+  },
+  "wareham-cooperat-ma": {
+   "logo": "https://image.maxpreps.io/school-mascot/5/f/3/5f3bf59c-2026-458b-bbcc-abd75d50a91a.gif?version=638941239912123810&format=png",
+   "issues": [],
+   "w": 208,
+   "h": 316,
+   "aspect": 0.66
+  },
+  "wareham-middle": {
+   "logo": "https://image.maxpreps.io/school-mascot/5/f/3/5f3bf59c-2026-458b-bbcc-abd75d50a91a.gif?version=638941239912123810&format=png",
+   "issues": [],
+   "w": 208,
+   "h": 316,
+   "aspect": 0.66
+  },
+  "wareham-shs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fbad89dcbb5e2b96a.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 209,
+   "h": 318,
+   "aspect": 0.66
+  },
+  "watertown-high-ma": {
+   "logo": "https://files.smartsites.parentsquare.com/5171/img_lnk__9fk8tva64nnc7bpjhfb.png",
+   "issues": [],
+   "w": 308,
+   "h": 307,
+   "aspect": 1.0
+  },
+  "watertown-middle": {
+   "logo": "https://files.smartsites.parentsquare.com/5171/img_lnk__9fk8tva64nnc7bpjhfb.png",
+   "issues": [],
+   "w": 308,
+   "h": 307,
+   "aspect": 1.0
+  },
+  "wayland-hs-ma": {
+   "logo": "https://files.smartsites.parentsquare.com/10819/footer_logo_img_ssd258dpmdg95fbmmic.png",
+   "issues": [],
+   "w": 6650,
+   "h": 6649,
+   "aspect": 1.0
+  },
+  "wayland-ms": {
+   "logo": "https://files.smartsites.parentsquare.com/10819/footer_logo_img_ssd258dpmdg95fbmmic.png",
+   "issues": [],
+   "w": 6650,
+   "h": 6649,
+   "aspect": 1.0
+  },
+  "webster-ms-ma": {
+   "logo": "https://resources.finalsite.net/images/v1675360903/websterschoolsorg/to6svybrzuizuk6bomsn/WebsterW_white_1.png",
+   "issues": [],
+   "w": 2900,
+   "h": 1600,
+   "aspect": 1.81
+  },
+  "wellesley-middle": {
+   "logo": "https://resources.finalsite.net/images/v1781626855/wellesleypsorg4/v7rk1qwtwlwsaoiiibrw/wps-compass-red-transparent-512_1.png",
+   "issues": [],
+   "w": 499,
+   "h": 505,
+   "aspect": 0.99
+  },
+  "wellesley-sr-hs": {
+   "logo": "https://resources.finalsite.net/images/v1781626855/wellesleypsorg4/v7rk1qwtwlwsaoiiibrw/wps-compass-red-transparent-512_1.png",
+   "issues": [],
+   "w": 499,
+   "h": 505,
+   "aspect": 0.99
+  },
+  "west-ms-ma": {
+   "logo": "https://www.bpsma.org/pics/school_logo.png",
+   "issues": [],
+   "w": 236,
+   "h": 236,
+   "aspect": 1.0
+  },
+  "westborough-high": {
+   "logo": "https://resources.finalsite.net/images/v1705652734/westboroughk12org/xnlrwcpgatesglmptirg/WestboroughPublicSchoolsPrimaryLogoImage.png",
+   "issues": [],
+   "w": 237,
+   "h": 199,
+   "aspect": 1.19
+  },
+  "westfield-high-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F8c019ac59cef4556.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 492,
+   "h": 407,
+   "aspect": 1.21
+  },
+  "westfield-is-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Ff2e9fb9be5e6457e.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 318,
+   "h": 318,
+   "aspect": 1.0
+  },
+  "westfield-ms-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Ff2e9fb9be5e6457e.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 318,
+   "h": 318,
+   "aspect": 1.0
+  },
+  "westfield-tech-acad": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F2de80bdfe42b584d.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 1321,
+   "h": 984,
+   "aspect": 1.34
+  },
+  "westford-academy": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fa6711f64b6938c9c.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 747,
+   "h": 334,
+   "aspect": 2.24
+  },
+  "weston-high": {
+   "logo": "https://www.westonschools.org/wp-content/uploads/2017/09/cropped-W-browser-Icon-with-maroon-background-270x270.png",
+   "issues": [],
+   "w": 270,
+   "h": 270,
+   "aspect": 1.0,
+   "fill": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Ffill%2F3efcb569d48f0d04.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd"
+  },
+  "weston-middle": {
+   "logo": "https://www.westonschools.org/wp-content/uploads/2017/09/cropped-W-browser-Icon-with-maroon-background-270x270.png",
+   "issues": [],
+   "w": 270,
+   "h": 270,
+   "aspect": 1.0,
+   "fill": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Ffill%2F3efcb569d48f0d04.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd"
+  },
+  "westport-mhs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F986f462cb91d4bab.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 962,
+   "h": 1015,
+   "aspect": 0.95
+  },
+  "westwood-high-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F02991d8486be79dd.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 360,
+   "h": 360,
+   "aspect": 1.0,
+   "fill": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Ffill%2F83269c36d39ee098.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd"
+  },
+  "weymouth-hs": {
+   "logo": "https://resources.finalsite.net/images/v1705396914/weymouthschoolsorg/mogjsryv2wabyxfvtdtl/logo-weimouth-public-schools.png",
+   "issues": [],
+   "w": 778,
+   "h": 776,
+   "aspect": 1.0
+  },
+  "whaling-city-jr-shs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F65a7a87580aa8d3b.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 228,
+   "h": 220,
+   "aspect": 1.04
+  },
+  "whitin-intermediate": {
+   "logo": "https://files.smartsites.parentsquare.com/11185/social_media_preview_img_4mfeaoh4smt2dnldlfb.png",
+   "issues": [],
+   "w": 169,
+   "h": 216,
+   "aspect": 0.78
+  },
+  "whitman-hanson-reg": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Finitials%2Fwhitman-hanson-reg.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "whitman-middle-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Finitials%2Fwhitman-middle-ma.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "whittier-reg-voc": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F56abe819b42c13c9.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 527,
+   "h": 417,
+   "aspect": 1.26
+  },
+  "wilbraham-middle": {
+   "logo": "https://irp.cdn-website.com/9f6d812e/dms3rep/multi/opt/header_logo-1920w.png",
+   "issues": [],
+   "w": 201,
+   "h": 200,
+   "aspect": 1.0
+  },
+  "williams-middle-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Finitials%2Fwilliams-middle-ma.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "wilmington-high": {
+   "logo": "https://resources.finalsite.net/images/v1775675710/wpsk12com4/pbah0a2rjgfquwjauyfb/WilmingtonW.jpg",
+   "issues": [],
+   "w": 406,
+   "h": 241,
+   "aspect": 1.68
+  },
+  "wilmington-ms-ma": {
+   "logo": "https://resources.finalsite.net/images/v1775675710/wpsk12com4/pbah0a2rjgfquwjauyfb/WilmingtonW.jpg",
+   "issues": [],
+   "w": 406,
+   "h": 241,
+   "aspect": 1.68
+  },
+  "wilson-middle-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F0e096006925e2070.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 858,
+   "h": 806,
+   "aspect": 1.06
+  },
+  "winchester-hs-ma": {
+   "logo": "https://files.smartsites.parentsquare.com/6621/header_logo_img_geoalj.png",
+   "issues": [],
+   "w": 288,
+   "h": 288,
+   "aspect": 1.0
+  },
+  "winthrop-chenery-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F602a17af65da4dd3.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 911,
+   "h": 886,
+   "aspect": 1.03
+  },
+  "winthrop-hs-ma": {
+   "logo": "https://resources.finalsite.net/images/v1746604086/winthropk12maus/rsmpxbuu2um4lyig3c9f/Logo.png",
+   "issues": [],
+   "w": 194,
+   "h": 274,
+   "aspect": 0.71
+  },
+  "winthrop-ms-ma": {
+   "logo": "https://resources.finalsite.net/images/v1746604086/winthropk12maus/rsmpxbuu2um4lyig3c9f/Logo.png",
+   "issues": [],
+   "w": 194,
+   "h": 274,
+   "aspect": 0.71
+  },
+  "wm-diamond-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F49c8125a980836b3.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 1779,
+   "h": 1060,
+   "aspect": 1.68
+  },
+  "wm-h-galvin-ms": {
+   "logo": "https://image.maxpreps.io/school-mascot/b/4/d/b4d6bbe8-fffe-49d1-acf4-fab1c1c8a32d.gif?format=png",
+   "issues": [],
+   "w": 727,
+   "h": 696,
+   "aspect": 1.04,
+   "fill": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Ffill%2F853034b54a02dc0b.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd"
+  },
+  "woburn-high": {
+   "logo": "https://www.woburnps.com/wp-content/uploads/2022/04/cropped-Screen-Shot-2022-04-25-at-8.23.00-AM.png",
+   "issues": [],
+   "w": 488,
+   "h": 474,
+   "aspect": 1.03
+  },
+  "wood-hill-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2Fcef3f2652c2b26fc.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 159,
+   "h": 190,
+   "aspect": 0.84
+  },
+  "worcester-altern-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F96aa640daf6b7717.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 288,
+   "h": 288,
+   "aspect": 1.0
+  },
+  "worcester-e-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F96aa640daf6b7717.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 288,
+   "h": 288,
+   "aspect": 1.0
+  },
+  "worcester-tech-h-ma": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fma%2F4f6c8ac8acae2019.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 362,
+   "h": 306,
+   "aspect": 1.18
+  }
+ }
+}
