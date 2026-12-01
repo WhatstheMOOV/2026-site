@@ -52,6 +52,16 @@
     [data-theme="light"] .role-caret { color: #0F172A; }
     .role-row:hover .role-caret { color: var(--primary-500); transform: translateX(3px); }
 
+    .role-row-filled { cursor: default; pointer-events: none; opacity: 0.6; }
+    .role-row-filled:hover { border-color: rgba(255,255,255,0.08); transform: none; box-shadow: none; }
+    [data-theme="light"] .role-row-filled:hover { border-color: rgba(15,23,42,0.1); }
+    .role-status {
+      flex: none; font-size: 13px; font-weight: 600; letter-spacing: 0.02em; text-transform: uppercase;
+      padding: 5px 12px; border-radius: 999px; color: var(--dark-200);
+      background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12);
+    }
+    [data-theme="light"] .role-status { color: #475569; background: #F1F5F9; border-color: rgba(15,23,42,0.1); }
+
     .careers-more { margin-top: 40px; font-size: 15px; color: var(--dark-300); }
     [data-theme="light"] .careers-more { color: #64748B; }
     .careers-more a { color: var(--primary-500); text-underline-offset: 3px; }
@@ -142,13 +152,13 @@
           </div>
           <svg class="role-caret" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M7.5 4.5L13 10l-5.5 5.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </a>
-        <a class="role-row" href="/careers/founding-account-executive">
+        <div class="role-row role-row-filled" aria-disabled="true">
           <div class="role-main">
             <h3 class="role-title">Founding Account Executive</h3>
             <div class="role-tags"><span class="role-tag pay">$105K–$120K base · $210K–$240K OTE + equity</span><span class="role-tag">Brooklyn, NY</span><span class="role-tag">On-site</span><span class="role-tag">Full-time</span></div>
           </div>
-          <svg class="role-caret" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M7.5 4.5L13 10l-5.5 5.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </a>
+          <span class="role-status">Filled</span>
+        </div>
       </div>
       <p class="careers-more">Don't see your role? Follow <a href="https://www.linkedin.com/company/joinmoov/jobs" target="_blank" rel="noopener">MOOV on LinkedIn</a> for new openings.</p>
     </div>
