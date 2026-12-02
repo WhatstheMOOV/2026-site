@@ -1,0 +1,311 @@
+{
+ "note": "Schools given a generated initials badge as a last resort (scripts/card/initials_logo.py).",
+ "schools": {
+  "alan-shawn-feins-ri": {
+   "initials": "ASF",
+   "name": "Alan Shawn Feinstein MS of Cov",
+   "primary": "#990000",
+   "secondary": "#000000",
+   "why": [
+    "missing"
+   ]
+  },
+  "archie-r-cole-ms": {
+   "initials": "ARC",
+   "name": "Archie R. Cole MS",
+   "primary": "#5e121a",
+   "secondary": "#000000",
+   "why": [
+    "missing"
+   ]
+  },
+  "aventure-academy": {
+   "initials": "AA",
+   "name": "Aventure Academy",
+   "primary": "#d90b45",
+   "secondary": "#231f20",
+   "why": [
+    "missing"
+   ]
+  },
+  "bridge-academy-ri": {
+   "initials": "BA",
+   "name": "Bridge Academy",
+   "primary": "#d90b45",
+   "secondary": "#231f20",
+   "why": [
+    "missing"
+   ]
+  },
+  "charette-charter": {
+   "initials": "CC",
+   "name": "Charette Charter School",
+   "primary": "#132a4c",
+   "secondary": "#71a971",
+   "why": [
+    "missing"
+   ]
+  },
+  "chariho-career-t-ri": {
+   "initials": "CCT",
+   "name": "Chariho Career and Tech Center",
+   "primary": "#00824b",
+   "secondary": "#246054",
+   "why": [
+    "missing"
+   ]
+  },
+  "chariho-hs": {
+   "initials": "C",
+   "name": "Chariho High School",
+   "primary": "#00824b",
+   "secondary": "#246054",
+   "why": [
+    "missing"
+   ]
+  },
+  "chariho-reg-ms": {
+   "initials": "CR",
+   "name": "Chariho Regional Middle School",
+   "primary": "#00824b",
+   "secondary": "#246054",
+   "why": [
+    "missing"
+   ]
+  },
+  "dr-jorge-alvarez-hs": {
+   "initials": "DJA",
+   "name": "Dr. Jorge Alvarez HS",
+   "primary": "#d90b45",
+   "secondary": "#231f20",
+   "why": [
+    "missing"
+   ]
+  },
+  "e-cubed-academy": {
+   "initials": "ECA",
+   "name": "E-Cubed Academy",
+   "primary": "#d90b45",
+   "secondary": "#231f20",
+   "why": [
+    "missing"
+   ]
+  },
+  "esek-hopkins-ms": {
+   "initials": "EH",
+   "name": "Esek Hopkins Middle",
+   "primary": "#d90b45",
+   "secondary": "#231f20",
+   "why": [
+    "missing"
+   ]
+  },
+  "governor-christo-ri": {
+   "initials": "GCD",
+   "name": "Governor Christopher DelSesto",
+   "primary": "#d90b45",
+   "secondary": "#231f20",
+   "why": [
+    "missing"
+   ]
+  },
+  "greene": {
+   "initials": "G",
+   "name": "The Greene School",
+   "primary": "#087325",
+   "secondary": "#52a473",
+   "why": [
+    "missing"
+   ]
+  },
+  "hope-high-school-ri": {
+   "initials": "H",
+   "name": "Hope High School",
+   "primary": "#d90b45",
+   "secondary": "#231f20",
+   "why": [
+    "missing"
+   ]
+  },
+  "jamestown-lawn": {
+   "initials": "JL",
+   "name": "Jamestown School-Lawn",
+   "primary": "#000000",
+   "secondary": "#555555",
+   "why": [
+    "missing"
+   ]
+  },
+  "john-deering-ms": {
+   "initials": "JFD",
+   "name": "John F. Deering Middle",
+   "primary": "#ff6930",
+   "secondary": "#000000",
+   "why": [
+    "missing"
+   ]
+  },
+  "kickemuit-ms": {
+   "initials": "K",
+   "name": "Kickemuit Middle School",
+   "primary": "#410d50",
+   "secondary": "#454444",
+   "why": [
+    "missing"
+   ]
+  },
+  "lincoln-ms-ri": {
+   "initials": "L",
+   "name": "Lincoln Middle School",
+   "primary": "#cc0033",
+   "secondary": "#00234c",
+   "why": [
+    "missing"
+   ]
+  },
+  "metropolitan-car-ri": {
+   "initials": "MCT",
+   "name": "Metropolitan Career Tech Ctr",
+   "primary": "#0d7bc0",
+   "secondary": "#e5077e",
+   "why": [
+    "wide"
+   ]
+  },
+  "n-smithfield-ms": {
+   "initials": "NSM",
+   "name": "North Smithfield MS",
+   "primary": "#1d643c",
+   "secondary": "#c8880a",
+   "why": [
+    "missing"
+   ]
+  },
+  "nathan-bishop-ms": {
+   "initials": "NB",
+   "name": "Nathan Bishop Middle",
+   "primary": "#d90b45",
+   "secondary": "#231f20",
+   "why": [
+    "missing"
+   ]
+  },
+  "nathanael-greene-ms": {
+   "initials": "NG",
+   "name": "Nathanael Greene Middle",
+   "primary": "#d90b45",
+   "secondary": "#231f20",
+   "why": [
+    "missing"
+   ]
+  },
+  "nicholas-ferri-ms": {
+   "initials": "NF",
+   "name": "Nicholas A. Ferri Middle",
+   "primary": "#062247",
+   "secondary": "#9fdcf8",
+   "why": [
+    "missing"
+   ]
+  },
+  "paul-cuffee-ms": {
+   "initials": "PC",
+   "name": "Paul Cuffee Middle School",
+   "primary": "#0073bc",
+   "secondary": "#3c95cc",
+   "why": [
+    "missing"
+   ]
+  },
+  "paul-cuffee-upper": {
+   "initials": "PC",
+   "name": "Paul Cuffee Upper School",
+   "primary": "#0073bc",
+   "secondary": "#3c95cc",
+   "why": [
+    "missing"
+   ]
+  },
+  "providence-caree-ri": {
+   "initials": "PCT",
+   "name": "Providence Career Technical",
+   "primary": "#d90b45",
+   "secondary": "#231f20",
+   "why": [
+    "missing"
+   ]
+  },
+  "reg-career-tech": {
+   "initials": "RCT",
+   "name": "The Regional Career and Tech",
+   "primary": "#990000",
+   "secondary": "#000000",
+   "why": [
+    "missing"
+   ]
+  },
+  "roger-williams-ms": {
+   "initials": "RW",
+   "name": "Roger Williams Middle",
+   "primary": "#d90b45",
+   "secondary": "#231f20",
+   "why": [
+    "missing"
+   ]
+  },
+  "times2-mhs": {
+   "initials": "T",
+   "name": "Times2 Middle/High School",
+   "primary": "#d90b45",
+   "secondary": "#231f20",
+   "why": [
+    "missing"
+   ]
+  },
+  "trinity-acad-per-ri": {
+   "initials": "TAP",
+   "name": "Trinity Academy Performing Art",
+   "primary": "#2f7660",
+   "secondary": "#f4c61c",
+   "why": [
+    "missing"
+   ]
+  },
+  "w-cooley-acad-in-ri": {
+   "initials": "WBC",
+   "name": "W B Cooley & Acad Internationa",
+   "primary": "#d90b45",
+   "secondary": "#231f20",
+   "why": [
+    "missing"
+   ]
+  },
+  "west-broadway-ms": {
+   "initials": "WB",
+   "name": "West Broadway Middle School",
+   "primary": "#d90b45",
+   "secondary": "#231f20",
+   "why": [
+    "missing"
+   ]
+  },
+  "westerly-hs": {
+   "initials": "W",
+   "name": "Westerly High School",
+   "primary": "#2e3758",
+   "secondary": null,
+   "why": [
+    "missing"
+   ]
+  },
+  "westerly-ms": {
+   "initials": "W",
+   "name": "Westerly Middle School",
+   "primary": "#2e3758",
+   "secondary": null,
+   "why": [
+    "missing"
+   ]
+  }
+ }
+}

@@ -1,25 +1,77 @@
 {
  "state": "RI",
- "note": "high-confidence only; merge into data/schools.json after review",
+ "note": "Branded by research agents from the districts' own sites (scripts/merge-agent-districts.js); every logo still goes through scripts/card/logo_qa.py.",
  "districts": {
+  "4400003": {
+   "district": "MET Career and Tech",
+   "state": "RI",
+   "domain": "themethighschool.org",
+   "url": "https://www.themethighschool.org/",
+   "colors": {
+    "primary": "#0d7bc0",
+    "secondary": "#e5077e"
+   },
+   "logo": "https://www.themethighschool.org/pics/header_logo.png",
+   "logoNote": "wordmark block \"meet the MET high school\" on blue/magenta tilted panel, 800x307 (content 800x293, ~2.7:1 - slightly over the 2.4 guide; no square mark found; the Big Picture Learning logo on the site is the network's, not MET's)",
+   "evidence": [
+    "own-zip:02905",
+    "phone (401) 752-2600 on page = input",
+    "RIDE lists www.themethighschool.org (metcenter.org is down)"
+   ],
+   "source": "agent"
+  },
   "4400004": {
    "district": "Davies Career and Tech",
    "state": "RI",
    "domain": "daviestech.org",
    "url": "https://daviestech.org/",
    "colors": {
-    "primary": "#c6b481",
-    "secondary": "#a8986b"
+    "primary": "#221e1f",
+    "secondary": "#b8a265"
    },
-   "logo": "https://media.brand.dev/1a56da6d-b44c-4715-8f14-ebb1295b4a53.png",
-   "schools": 1,
+   "logo": "https://files.smartsites.parentsquare.com/5377/img_pd_072920_nrrh4q.png",
+   "logoNote": "mascot: gold/black star with D (Patriots), 1080x1080 (content 1060x935); copies the Dallas Stars mark but the school uses it (header, favicon, MaxPreps)",
    "evidence": [
     "own-zip:02865",
-    "own-area-code:401",
-    "town+postal:Lincoln",
-    "name:davies+career"
+    "phone 401-728-1500 on page",
+    "RIDE lists www.daviestech.org"
    ],
-   "source": "search"
+   "source": "agent"
+  },
+  "4400005": {
+   "district": "Urban Collaborative",
+   "state": "RI",
+   "domain": "ucap.org",
+   "url": "https://ucap.org/",
+   "colors": {
+    "primary": "#df1f38",
+    "secondary": "#808285"
+   },
+   "logo": "https://ucap.org/wp-content/uploads/2019/12/UCAP.jpg",
+   "logoNote": "mark: UCAP with arrow on red/gray/black blocks, 400x360 JPG (content 400x230, 1.7:1)",
+   "evidence": [
+    "own-zip:02903",
+    "phone 401-272-0881 on page = input",
+    "site title The UCAP School (Urban Collaborative Accelerated Program)"
+   ],
+   "source": "agent"
+  },
+  "4400008": {
+   "district": "Beacon Charter School",
+   "state": "RI",
+   "domain": "beaconart.org",
+   "url": "https://www.beaconart.org/",
+   "colors": {
+    "primary": "#10284c",
+    "secondary": "#f39a1e"
+   },
+   "logo": "https://static.wixstatic.com/media/c14a66_6e11cb66095249efa0620db2a7132dd5~mv2.png",
+   "logoNote": "Beacon Charter High School crest (shield), 371x465 transparent",
+   "evidence": [
+    "footer phone (401) 671-6261 matches",
+    "admissions page: 320 Main St Woonsocket"
+   ],
+   "source": "agent"
   },
   "4400015": {
    "district": "Blackstone Valley Prep A RI Mayoral Academy",
@@ -27,17 +79,16 @@
    "domain": "blackstonevalleyprep.org",
    "url": "https://blackstonevalleyprep.org/",
    "colors": {
-    "primary": "#3858e9",
-    "secondary": "#04144c"
+    "primary": "#00144c",
+    "secondary": "#fdb916"
    },
-   "logo": "https://media.brand.dev/8a306cfc-97d2-46f3-a945-07ee8f11ef2c.png",
-   "schools": 3,
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F0692145598bf4d90.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: lockup 3321x984: round anchor \"Pride\" badge + BVP wordmark; crop: mark is on the left (~900px square)",
    "evidence": [
-    "own-zip:02864",
-    "town+postal:Cumberland",
-    "name:blackstone+valley+prep"
+    "own-zip:02864 (Network Office 310 Broad St Cumberland, RI 02864)",
+    "title: A Rhode Island Public Charter School"
    ],
-   "source": "search"
+   "source": "agent"
   },
   "4400017": {
    "district": "The Greene School",
@@ -45,55 +96,68 @@
    "domain": "tgsri.org",
    "url": "https://tgsri.org/",
    "colors": {
-    "primary": "#008848",
-    "secondary": "#51b540"
+    "primary": "#087325",
+    "secondary": "#52a473"
    },
-   "logo": "https://media.brand.dev/fac704b7-2602-472e-9eb8-d468636c3608.png",
-   "schools": 1,
+   "logo": null,
+   "logoNote": "best mark is the round TGS pinecone badge 150x140 (trims to 131px): below 150, fails. Header logo is a pale 429x147 wordmark. Badge URL: https://files.smartsites.parentsquare.com/12585/footer_logo_img_hb31ljj91thjdnpipdn.png",
    "evidence": [
-    "own-zip:02817",
-    "own-area-code:401",
-    "town+postal:West Greenwich",
-    "name:greene"
+    "own-zip:02817 (94 John Potter Road West Greenwich, RI 02817)",
+    "phone (401) 397-8600 matches",
+    "thegreeneschool.org redirects here"
    ],
-   "source": "search"
+   "source": "agent"
+  },
+  "4400018": {
+   "district": "Trinity Academy for the Performing Arts",
+   "state": "RI",
+   "domain": "tapaprovidence.org",
+   "url": "https://www.tapaprovidence.org/",
+   "colors": {
+    "primary": "#2f7660",
+    "secondary": "#f4c61c"
+   },
+   "logo": null,
+   "logoNote": "no logo image on the site (header is plain text); colours from site CSS, low confidence",
+   "evidence": [
+    "own-zip:02903 (275 Westminster Street, Providence RI 02903)",
+    "phone 401-432-7881 matches"
+   ],
+   "source": "agent"
   },
   "4400019": {
    "district": "Rhode Island Nurses Institute Middle College",
    "state": "RI",
-   "domain": "nursesmc.org",
-   "url": "https://nursesmc.org/",
+   "domain": "rinimc.org",
+   "url": "https://rinimc.org/",
    "colors": {
-    "primary": "#f2582f",
-    "secondary": "#274f67"
+    "primary": "#2c738e",
+    "secondary": "#d45c3a"
    },
-   "logo": "https://media.brand.dev/b3c3efd3-2964-456e-bc4c-e9f2d89517bb.png",
-   "schools": 1,
+   "logo": "https://rinimc.org/images/Logo/Crest.png",
+   "logoNote": "crest/shield (flame, microscope, book), 612x792 (content 533x568)",
    "evidence": [
-    "own-area-code:401",
-    "town+postal:Providence",
-    "name:rhode+island+nurses+institute+middle+college"
+    "phone (401) 680-4900 on page = input",
+    "RIDE: Providence, RI 02903, www.rinimc.org"
    ],
-   "source": "search"
+   "source": "agent"
   },
   "4400021": {
    "district": "Achievement First Rhode Island",
    "state": "RI",
-   "domain": "afprovidencehigh.org",
-   "url": "https://www.afprovidencehigh.org/",
+   "domain": "achievementfirst.org",
+   "url": "https://www.achievementfirst.org/schools/rhode-island/",
    "colors": {
-    "primary": "#cc0001",
-    "secondary": "#ca3532"
+    "primary": "#0076be",
+    "secondary": "#53a2d2"
    },
-   "logo": "https://media.brand.dev/bdd3af7f-0cd5-42c0-b8f7-fd87fbf5b87e.png",
-   "schools": 3,
+   "logo": "https://www.achievementfirst.org/wp-content/uploads/2026/03/cropped-favicon-270x270.png",
+   "logoNote": "AF apple-check brand mark (not a CMS favicon; it is the network logo cropped square), 270x270",
    "evidence": [
-    "own-zip:02907",
-    "own-area-code:401",
-    "town+postal:Providence",
-    "name:achievement+first+rhode+island"
+    "RI schools page lists AF Providence High 206 Elmwood Ave, Providence Mayoral Middle 370 Hartford Ave, Iluminar Middle 85 Garfield Ave Cranston",
+    "multi-state CMO site (CT/NY/RI); RI section is this LEA"
    ],
-   "source": "search"
+   "source": "agent"
   },
   "4400024": {
    "district": "Sheila Skip Nowell Leadership Academy",
@@ -101,18 +165,17 @@
    "domain": "nowellacademy.org",
    "url": "https://www.nowellacademy.org/",
    "colors": {
-    "primary": "#953b52",
-    "secondary": "#fca46d"
+    "primary": "#983f53",
+    "secondary": "#e8a14a"
    },
-   "logo": "https://media.brand.dev/f2a13eee-2ecd-4ae7-9874-3906ac18c886.png",
-   "schools": 1,
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F120558399dc8f73f.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: lockup 692x189 on maroon: crop: mark is on the left (orange sunburst ~150-180px); served as WebP",
    "evidence": [
     "own-zip:02903",
-    "own-area-code:401",
-    "town+postal:Providence",
-    "name:sheila+skip+nowell+leadership"
+    "phone (401) 751-0405 on page = input",
+    "RIDE lists www.nowellacademy.org"
    ],
-   "source": "search"
+   "source": "agent"
   },
   "4400025": {
    "district": "Village Green Virtual",
@@ -120,17 +183,50 @@
    "domain": "vgonline.org",
    "url": "https://vgonline.org/",
    "colors": {
-    "primary": "#11533e",
-    "secondary": "#42721b"
+    "primary": "#04390c",
+    "secondary": "#85ba1d"
    },
-   "logo": "https://media.brand.dev/a8a278bb-1ac2-48d6-ad3c-546f80d9ba59.png",
-   "schools": 1,
+   "logo": "https://img1.wsimg.com/isteam/ip/2cb820d7-1238-476d-adea-6ddf85e0e0b4/VGCS_Logo_26-27.png",
+   "logoNote": "Village Green round badge (city skyline over green field), 1024x1024",
    "evidence": [
-    "own-zip:02903",
-    "town+postal:Providence",
-    "name:village+green"
+    "own-zip:02903 / Weybosset St Providence, Rhode Island on homepage",
+    "vgvirtual.org redirects here"
    ],
-   "source": "search"
+   "source": "agent"
+  },
+  "4400030": {
+   "district": "Barrington",
+   "state": "RI",
+   "domain": "barringtonschools.org",
+   "url": "https://www.barringtonschools.org/",
+   "colors": {
+    "primary": "#022c66",
+    "secondary": "#c8880a"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F411b0b9739906ef9.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: Barrington Eagles: navy eagle with gold B, district site header logo (Apptegy), 301x301; same mark on the MS and HS pages",
+   "evidence": [
+    "RIDE: Barrington, RI 02806, (401) 245-5000, barringtonschools.org",
+    "search: 283 County Road, Barrington RI 02806"
+   ],
+   "source": "agent"
+  },
+  "4400031": {
+   "district": "Highlander",
+   "state": "RI",
+   "domain": "highlandercharter.org",
+   "url": "https://www.highlandercharter.org/",
+   "colors": {
+    "primary": "#e61b39",
+    "secondary": "#6d6e71"
+   },
+   "logo": "https://www.highlandercharter.org/wp-content/uploads/2020/04/cropped-hcsicon.png",
+   "logoNote": "monogram badge: red circle of H letters (site icon original), 512x512 (content 481x483); not a WP default icon",
+   "evidence": [
+    "phone 401.247.3585 on page = input",
+    "RIDE: Warren, RI 02885, www.highlandercharter.org"
+   ],
+   "source": "agent"
   },
   "4400032": {
    "district": "Paul Cuffee Charter Sch",
@@ -138,18 +234,16 @@
    "domain": "paulcuffee.org",
    "url": "https://www.paulcuffee.org/",
    "colors": {
-    "primary": "#3286b8",
-    "secondary": "#d6e8ef"
+    "primary": "#0073bc",
+    "secondary": "#3c95cc"
    },
-   "logo": "https://media.brand.dev/86afe131-cda4-494a-ac0d-56894cd268ed.jpg",
-   "schools": 2,
+   "logo": null,
+   "logoNote": "logo is a 405x239 wordmark lockup with a tiny wave/shell mark on top (~70px): too small to crop, fails. URL: https://www.paulcuffee.org/wp-content/themes/responsive/TEMP/logo.jpg",
    "evidence": [
-    "own-zip:02909",
-    "own-area-code:401",
-    "town+postal:Providence",
-    "name:paul+cuffee"
+    "own-zip:02907/02909 (Upper School 544 Elmwood Ave, Middle School 30 Barton St)",
+    "phones 453-2711, 781-2727 match"
    ],
-   "source": "search"
+   "source": "agent"
   },
   "4400036": {
    "district": "Blackstone Academy",
@@ -157,18 +251,52 @@
    "domain": "blackstoneacademy.org",
    "url": "https://www.blackstoneacademy.org/",
    "colors": {
-    "primary": "#00887b",
-    "secondary": "#6b6b6b"
+    "primary": "#181818",
+    "secondary": "#2b5672"
    },
-   "logo": "https://media.brand.dev/0d06b133-dc10-4cb5-837e-5e2ebc04ef0a.png",
-   "schools": 1,
+   "logo": "https://static.wixstatic.com/media/5544d6_756104cc700942e6a602b12c465d7621~mv2.png",
+   "logoNote": "emblem (city skyline with Blackstone Academy in a banner), black/white, 197x199 Wix original",
    "evidence": [
     "own-zip:02860",
-    "own-area-code:401",
-    "town+postal:Pawtucket",
-    "name:blackstone"
+    "phone (401) 726-1750 on page",
+    "title: Blackstone Academy Charter School | Pawtucket, Rhode Island",
+    "RIDE lists www.blackstoneacademy.org"
    ],
-   "source": "search"
+   "source": "agent"
+  },
+  "4400037": {
+   "district": "Charette Charter",
+   "state": "RI",
+   "domain": "charettepvd.org",
+   "url": "https://www.charettepvd.org/",
+   "colors": {
+    "primary": "#132a4c",
+    "secondary": "#71a971"
+   },
+   "logo": null,
+   "logoNote": "only logo is a 300x99 lockup (geometric C mark ~99px + wordmark) and a 115px icon fragment: below 150px, fails. URL: https://static.wixstatic.com/media/bda271_2fb184acc55847a98f02423ed8d7a9f2~mv2.png",
+   "evidence": [
+    "footer phone 401-270-1183 matches",
+    "RIDE LEA directory lists www.charettepvd.org, 335 Westminster St Providence 02903"
+   ],
+   "source": "agent"
+  },
+  "4400039": {
+   "district": "Providence Preparatory Charter",
+   "state": "RI",
+   "domain": "pvdprep.org",
+   "url": "https://www.pvdprep.org/",
+   "colors": {
+    "primary": "#1a2827",
+    "secondary": "#00a59b"
+   },
+   "logo": "https://images.squarespace-cdn.com/content/v1/5e7d0cf4664af1615ab22352/82870588-6dd5-4299-8a7c-90f8d95219a4/83_1205202342_PVDPREP_P_icon_RGB.png",
+   "logoNote": "PVD Prep \"P\" monogram icon (dark + teal), 2400x2400 (served as WebP despite .png name)",
+   "evidence": [
+    "own-zip:02907 (155 Harrison St Providence RI 02907, matches RIDE)",
+    "site phone 900-1900 differs from input admin line 400-2748"
+   ],
+   "source": "agent"
   },
   "4400065": {
    "district": "Bristol Warren",
@@ -176,17 +304,16 @@
    "domain": "bwrsd.org",
    "url": "https://www.bwrsd.org/",
    "colors": {
-    "primary": "#59077d",
-    "secondary": "#5c5c5c"
+    "primary": "#410d50",
+    "secondary": "#454444"
    },
-   "logo": "https://media.brand.dev/09be4ce7-2390-4d31-8ee9-9493baab612a.png",
-   "schools": 2,
+   "logo": null,
+   "logoNote": "district site serves a bot challenge to scripts, so its header logo could not be read (Cloudflare 403); colours from Mt. Hope Huskies mascot",
    "evidence": [
-    "own-zip:02885",
-    "own-area-code:401",
-    "town+postal:Warren"
+    "RIDE: Warren, RI 02885, (401) 253-4000, www.bwrsd.org",
+    "search: 151 State Street, Bristol RI 02809"
    ],
-   "source": "search"
+   "source": "agent"
   },
   "4400090": {
    "district": "Burrillville",
@@ -194,18 +321,32 @@
    "domain": "bsd-ri.net",
    "url": "https://www.bsd-ri.net/",
    "colors": {
-    "primary": "#232244",
-    "secondary": "#6358f2"
+    "primary": "#022c66",
+    "secondary": "#c8880a"
    },
-   "logo": "https://media.brand.dev/30347b32-2e9b-40b1-a664-14ee7fe0ad63.png",
-   "schools": 2,
+   "logo": null,
+   "logoNote": "Google Sites page; header images on lh7-us.googleusercontent.com refuse direct download (403), no district mark obtainable. HS Broncos mascot from MaxPreps in schoolLogos",
    "evidence": [
-    "own-zip:02830",
-    "own-area-code:401",
-    "town+postal:Harrisville",
-    "name:burrillville"
+    "own-zip:02830 (2300 Broncos Highway, Harrisville, RI 02830)"
    ],
-   "source": "search"
+   "source": "agent"
+  },
+  "4400120": {
+   "district": "Central Falls",
+   "state": "RI",
+   "domain": "cfschools.net",
+   "url": "https://www.cfschools.net/",
+   "colors": {
+    "primary": "#cc0022",
+    "secondary": "#022c66"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F7ac6e877b3379fe7.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: Central Falls School District circular seal (open book + sunrise, 'Excellence - Equity - Empowerment' ring), from the district's own Apptegy logo slot / og:image; site now readable. 2400x2400, content 2253x2253",
+   "evidence": [
+    "RIDE: Central Falls, RI 02863, (401) 727-7700, www.cfschools.net",
+    "search: 934 Dexter Street, Central Falls RI 02863"
+   ],
+   "source": "agent"
   },
   "4400150": {
    "district": "Chariho",
@@ -213,19 +354,17 @@
    "domain": "chariho.k12.ri.us",
    "url": "https://www.chariho.k12.ri.us/",
    "colors": {
-    "primary": "#254f1a",
-    "secondary": "#eebb58"
+    "primary": "#00824b",
+    "secondary": "#246054"
    },
-   "logo": "https://media.brand.dev/a165f586-14fa-47b1-b012-94301fbe91d8.png",
-   "schools": 3,
+   "logo": null,
+   "logoNote": "no usable mark: SharpSchool template logo.png returns 404, favicon 16px, MaxPreps Chargers mascot only 131x129; colours from Chargers (green) via MaxPreps",
    "evidence": [
-    "k12-state-domain",
     "own-zip:02894",
-    "own-area-code:401",
-    "town+postal:Wood River Junction",
-    "name:chariho"
+    "phone 401-364-7575 on page",
+    "RIDE lists www.chariho.k12.ri.us"
    ],
-   "source": "pattern"
+   "source": "agent"
   },
   "4400210": {
    "district": "Coventry",
@@ -233,16 +372,16 @@
    "domain": "coventryschools.net",
    "url": "https://www.coventryschools.net/",
    "colors": {
-    "primary": "#000000",
-    "secondary": "#6e5a49"
+    "primary": "#990000",
+    "secondary": "#000000"
    },
-   "logo": "https://media.brand.dev/fe3de0f1-7bfd-48cf-88db-f87aebc47c08.png",
-   "schools": 3,
+   "logo": null,
+   "logoNote": "site behind Cloudflare challenge (403 to curl/WebFetch), could not read logo. HS mascot (red C on black square, Chicago-Bears style) from MaxPreps in schoolLogos",
    "evidence": [
-    "own-zip:02816",
-    "own-area-code:401"
+    "RIDE LEA directory (orgid 50): Coventry Public Schools, 1675 Flat River Rd, Coventry RI 02816, website www.coventryschools.net",
+    "not verified on-site (blocked); coventrypublicschools.org also exists in search results but unverified, possibly Coventry CT"
    ],
-   "source": "pattern"
+   "source": "agent"
   },
   "4400240": {
    "district": "Cranston",
@@ -250,17 +389,17 @@
    "domain": "cpsed.net",
    "url": "https://www.cpsed.net/",
    "colors": {
-    "primary": "#fabd14",
-    "secondary": "#3c4ca4"
+    "primary": "#3d4ea1",
+    "secondary": "#001271"
    },
-   "logo": "https://media.brand.dev/9dee8155-1ef0-4cd8-8a5b-bcb1e02cebf4.png",
-   "schools": 8,
+   "logo": null,
+   "logoNote": "district mark is a mortarboard hat (hat_logo.png 99x52; apple-touch 180 with 130x69 content) - too small and a generic cap icon; HS mascots in schoolLogos",
    "evidence": [
     "own-zip:02910",
-    "own-area-code:401",
-    "town+postal:Cranston"
+    "phone (401) 270-8000 on page",
+    "RIDE lists www.cpsed.net"
    ],
-   "source": "search"
+   "source": "agent"
   },
   "4400270": {
    "district": "Cumberland",
@@ -268,17 +407,15 @@
    "domain": "cumberlandschools.org",
    "url": "https://cumberlandschools.org/",
    "colors": {
-    "primary": "#00489d",
-    "secondary": "#3a3cae"
+    "primary": "#10119f",
+    "secondary": "#022c66"
    },
-   "logo": "https://media.brand.dev/3b01a418-cb62-410f-9dd2-62d01b60cb62.png",
-   "schools": 3,
+   "logo": "https://cumberlandscho.wpengine.com/wp-content/uploads/2019/04/CSDLogo.png",
+   "logoNote": "Cumberland School Department seal (state outline, villages ring), 504x502",
    "evidence": [
-    "own-zip:02864",
-    "own-area-code:401",
-    "town+postal:Cumberland"
+    "own-zip:02864 (2602 Mendon Road, Cumberland, RI 02864)"
    ],
-   "source": "pattern"
+   "source": "agent"
   },
   "4400300": {
    "district": "East Greenwich",
@@ -286,35 +423,51 @@
    "domain": "egsd.net",
    "url": "https://www.egsd.net/",
    "colors": {
-    "primary": "#000000",
-    "secondary": "#8e181d"
+    "primary": "#5e121a",
+    "secondary": "#000000"
    },
-   "logo": "https://media.brand.dev/bfbe89d9-e15d-4695-b035-91430dcefe62.png",
-   "schools": 2,
+   "logo": null,
+   "logoNote": "site behind Cloudflare challenge, logo not readable. EGHS Avengers knight from MaxPreps in schoolLogos",
    "evidence": [
-    "own-zip:02818",
-    "own-area-code:401",
-    "town+postal:East Greenwich"
+    "RIDE LEA directory (orgid 56) lists egsd.net, 111 Peirce St East Greenwich",
+    "search results show Archie R. Cole MS and EGHS on egsd.net; not verified on-site (blocked)"
    ],
-   "source": "search"
+   "source": "agent"
   },
   "4400330": {
    "district": "East Providence",
    "state": "RI",
    "domain": "epschoolsri.org",
-   "url": "https://epschoolsri.org/",
+   "url": "https://www.epschoolsri.org/",
    "colors": {
     "primary": "#c01c2b",
-    "secondary": "#d4949c"
+    "secondary": "#131111"
    },
-   "logo": "https://media.brand.dev/8da0aeb9-c75d-448a-8ad9-15d957294da9.png",
-   "schools": 4,
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F6a79fe1d324dc064.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: lockup 3000x639: crop: mark is on the left (red EP circle monogram ~639px), wordmark East Providence School Department to the right",
    "evidence": [
     "own-zip:02914",
-    "own-area-code:401",
-    "town+postal:East Providence"
+    "phone (401)383-2224 on page = RIDE",
+    "RIDE lists www.epschoolsri.com which redirects to epschoolsri.org"
    ],
-   "source": "search"
+   "source": "agent"
+  },
+  "4400360": {
+   "district": "Exeter-West Greenwich",
+   "state": "RI",
+   "domain": "ewgrsd.org",
+   "url": "https://www.ewgrsd.org/",
+   "colors": {
+    "primary": "#cc0022",
+    "secondary": "#222222"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2Fa10a2a9ef8764eb6.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: Exeter-West Greenwich Regional School District circular crest (red/black heraldic shield with knights' helm, red ring text), district Apptegy logo slot / og:image; 603x584",
+   "evidence": [
+    "RIDE: West Greenwich, RI 02817, (401) 397-5125, www.ewgrsd.org",
+    "search: 940 Nooseneck Hill Road, West Greenwich RI 02817"
+   ],
+   "source": "agent"
   },
   "4400420": {
    "district": "Foster-Glocester",
@@ -322,18 +475,16 @@
    "domain": "fg.k12.ri.us",
    "url": "https://www.fg.k12.ri.us/",
    "colors": {
-    "primary": "#007a53",
-    "secondary": "#3d8659"
+    "primary": "#127439",
+    "secondary": "#000000"
    },
-   "logo": "https://media.brand.dev/3f15fd42-96cb-440a-ba8c-0b8fdef35dd2.png",
-   "schools": 2,
+   "logo": "https://cdnsm5-ss11.sharpschool.com/UserFiles/Servers/Server_88046/Image/PonagansetSchoolsChieftainGreen.png",
+   "logoNote": "Ponaganset Schools Chieftains round seal (Native American head), 300x302",
    "evidence": [
-    "k12-state-domain",
-    "own-zip:02857",
-    "own-area-code:401",
-    "name:foster+glocester"
+    "own-zip:02857 (91 Anan Wade Road, Glocester, RI 02857)",
+    "phone (401) 710-7500 matches"
    ],
-   "source": "search"
+   "source": "agent"
   },
   "4400510": {
    "district": "Jamestown",
@@ -342,34 +493,32 @@
    "url": "https://www.jamestownschools.org/",
    "colors": {
     "primary": "#000000",
-    "secondary": "#a7a8a8"
+    "secondary": "#555555"
    },
-   "logo": "https://media.brand.dev/66d1ccba-c404-4d7b-92ec-5275a51bcbf9.png",
-   "schools": 1,
+   "logo": null,
+   "logoNote": "only mark is apple-touch-icon (howling wolf over Newport bridge, black circle) 180x180, trims to 124px: below 150, fails. URL: https://www.jamestownschools.org/apple-touch-icon.png. Colours: black from the mark, grey secondary is a placeholder (site has no brand CSS colour)",
    "evidence": [
-    "own-zip:02835",
-    "own-area-code:401",
-    "town+postal:Jamestown"
+    "own-zip:02835 (76 Melrose Ave, Jamestown, RI 02835)"
    ],
-   "source": "pattern"
+   "source": "agent"
   },
   "4400540": {
    "district": "Johnston",
    "state": "RI",
    "domain": "johnstonschools.org",
-   "url": "https://johnstonschools.org/",
+   "url": "https://www.johnstonschools.org/",
    "colors": {
-    "primary": "#9fdcf8",
-    "secondary": "#bed3e0"
+    "primary": "#062247",
+    "secondary": "#9fdcf8"
    },
-   "logo": "https://media.brand.dev/80614e52-91d5-4618-9cd5-6e87b9bf25ad.png",
-   "schools": 2,
+   "logo": null,
+   "logoNote": "district seal (JPS, Johnston RI est. 1895) only exists at 98x100 (header_logo_img_7b7fii3b13617cpheam.png) - under 150px; HS panther in schoolLogos",
    "evidence": [
     "own-zip:02919",
-    "own-area-code:401",
-    "town+postal:Johnston"
+    "phone 401-233-1900 on page = RIDE",
+    "RIDE lists www.johnstonschools.org"
    ],
-   "source": "pattern"
+   "source": "agent"
   },
   "4400570": {
    "district": "Lincoln",
@@ -377,16 +526,33 @@
    "domain": "lincolnps.org",
    "url": "https://www.lincolnps.org/",
    "colors": {
-    "primary": "#1c1564",
-    "secondary": "#2f1239"
+    "primary": "#cc0033",
+    "secondary": "#00234c"
    },
-   "logo": "https://media.brand.dev/bc5e6378-6221-41eb-b847-667babf7ea0a.png",
-   "schools": 2,
+   "logo": null,
+   "logoNote": "site behind Cloudflare challenge, logo not readable. LSHS Lions from MaxPreps in schoolLogos",
    "evidence": [
-    "own-zip:02865",
-    "own-area-code:401"
+    "RIDE LEA directory (orgid 67): 135 Old River Road Lincoln RI 02865, lincolnps.org",
+    "not verified on-site (blocked)"
    ],
-   "source": "pattern"
+   "source": "agent"
+  },
+  "4400630": {
+   "district": "Middletown",
+   "state": "RI",
+   "domain": "mpsri.net",
+   "url": "https://www.mpsri.net/",
+   "colors": {
+    "primary": "#0033c9",
+    "secondary": "#6699cc"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F52484ae3cdc0b4d6.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: blue block M over a wave, Middletown Public Schools header logo on mpsri.net (also Gaudet MS /o/jgms page), 1130x1002, transparent",
+   "evidence": [
+    "RIDE LEA directory (orgid 70): 26 Oliphant Lane Middletown RI 02842, mpsri.net",
+    "not verified on-site (blocked)"
+   ],
+   "source": "agent"
   },
   "4400660": {
    "district": "Narragansett",
@@ -394,17 +560,51 @@
    "domain": "nssk12.org",
    "url": "https://www.nssk12.org/",
    "colors": {
-    "primary": "#ffffff",
-    "secondary": "#c4585a"
+    "primary": "#e13a3e",
+    "secondary": "#6d6e71"
    },
-   "logo": "https://media.brand.dev/31251592-4cb4-4c38-9bbe-d928d0ddcdef.svg",
-   "schools": 2,
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F7bc81efbdd45478c.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: stacked lockup 1500x1500: crop: mark is on the top (red N with sail/pennant); wordmark Narragansett School System below. apple-touch-icon has the N alone but only 141x118 after trim",
    "evidence": [
     "own-zip:02882",
-    "own-area-code:401",
-    "town+postal:Narragansett"
+    "phone 401-792-9450 on page = RIDE",
+    "RIDE lists www.nssk12.org"
    ],
-   "source": "search"
+   "source": "agent"
+  },
+  "4400720": {
+   "district": "Newport",
+   "state": "RI",
+   "domain": "npsri.net",
+   "url": "https://www.npsri.net/",
+   "colors": {
+    "primary": "#cc0022",
+    "secondary": "#222222"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F1b9e75596428f831.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: Newport Public Schools 'One Newport' mark: big N in circle with sailing ship, arched name above. District Apptegy logo slot / og:image (site now readable). Black on transparent; 1118x1147, content 1020x1109. Covers Thompson MS, career centre, Rogers HS",
+   "evidence": [
+    "RIDE directory: www.npsri.net, 15 Wickham Rd Newport RI 02840, (401) 847-2100 (matches input phone)",
+    "not verified on-site (blocked)"
+   ],
+   "source": "agent"
+  },
+  "4400750": {
+   "district": "North Kingstown",
+   "state": "RI",
+   "domain": "nksd.net",
+   "url": "https://www.nksd.net/",
+   "colors": {
+    "primary": "#1a1a1a",
+    "secondary": "#c4b357"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F86b7b55c51282b8f.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: NK lighthouse lockup 'North Kingstown School Department', 288x212, busy; both MS have their own marks",
+   "evidence": [
+    "RIDE: North Kingstown, RI 02852, (401) 268-6403, www.nksd.net",
+    "search: nksd.net about-us gives 100 Romano Vineyard Way, North Kingstown RI 02852"
+   ],
+   "source": "agent"
   },
   "4400780": {
    "district": "North Providence",
@@ -412,17 +612,16 @@
    "domain": "nprovschools.org",
    "url": "https://nprovschools.org/",
    "colors": {
-    "primary": "#3858e9",
-    "secondary": "#1b5a9c"
+    "primary": "#08509e",
+    "secondary": "#ffcb0e"
    },
-   "logo": "https://media.brand.dev/bdb97684-57b9-43bc-ae39-41d41f7bd109.png",
-   "schools": 3,
+   "logo": "https://nprovschools.org/wp-content/uploads/2024/04/cropped-Emblem-npsd_Transparent.png",
+   "logoNote": "North Providence Public Schools round emblem with NP monogram, 293x289",
    "evidence": [
-    "own-zip:02904",
-    "own-area-code:401",
-    "town+postal:North Providence"
+    "own-zip:02904/02911 (1820 Mineral Spring Ave)",
+    "phones 233-1120/1150/1170 match"
    ],
-   "source": "search"
+   "source": "agent"
   },
   "4400810": {
    "district": "North Smithfield",
@@ -430,17 +629,17 @@
    "domain": "nsps.us",
    "url": "https://www.nsps.us/",
    "colors": {
-    "primary": "#006a41",
-    "secondary": null
+    "primary": "#1d643c",
+    "secondary": "#c8880a"
    },
-   "logo": "https://media.brand.dev/0e7d2563-a166-4f70-b60a-d9e1d7a9efb9.png",
-   "schools": 2,
+   "logo": null,
+   "logoNote": "only mark is ns-logo-banner_2.png 867x102 lockup; the NS mark in it is ~100px, under 150; HS Viking mascot in schoolLogos",
    "evidence": [
-    "own-zip:02896",
-    "own-area-code:401",
-    "town+postal:North Smithfield"
+    "phone (401) 769-5492 on page = RIDE",
+    "ZIP 02876 (Slatersville village of North Smithfield) on page",
+    "RIDE lists https://www.nsps.us/"
    ],
-   "source": "pattern"
+   "source": "agent"
   },
   "4400840": {
    "district": "Pawtucket",
@@ -448,17 +647,34 @@
    "domain": "psdri.net",
    "url": "https://www.psdri.net/",
    "colors": {
-    "primary": "#f35424",
-    "secondary": "#0470a9"
+    "primary": "#0055a7",
+    "secondary": "#f15523"
    },
-   "logo": "https://media.brand.dev/f854f644-6957-44c7-b8f6-0b413bceeb49.png",
-   "schools": 6,
+   "logo": "https://www.psdri.net/wp-content/uploads/2022/06/cropped-cropped-Pawtucket-Logo-2.png",
+   "logoNote": "mark: blue P with orange gear and teal waves (district site icon, not WP default), 512x512. Alt: round \"All In, All Year, All Pawtucket\" seal 1444x1436 at /wp-content/uploads/2022/06/All-IN-PSD-Logo-e1756227630682.png",
    "evidence": [
     "own-zip:02860",
-    "own-area-code:401",
-    "town+postal:Pawtucket"
+    "phone 401.729.6300 on page = RIDE",
+    "RIDE lists www.psdri.net"
    ],
-   "source": "search"
+   "source": "agent"
+  },
+  "4400870": {
+   "district": "Portsmouth",
+   "state": "RI",
+   "domain": "portsmouthschoolsri.org",
+   "url": "https://www.portsmouthschoolsri.org/",
+   "colors": {
+    "primary": "#001b4d",
+    "secondary": "#cc0022"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2Fbc1bbc4b278a3ee1.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: Portsmouth School Department lighthouse mark (dark red tower, navy light beams/waves), district Apptegy logo slot / og:image; site now readable. 775x959 (0.81:1)",
+   "evidence": [
+    "search: Portsmouth School Department, 29 Middle Road, Portsmouth, RI 02871 on portsmouthschoolsri.org",
+    "not verified on-site (blocked)"
+   ],
+   "source": "agent"
   },
   "4400900": {
    "district": "Providence",
@@ -466,17 +682,50 @@
    "domain": "providenceschools.org",
    "url": "https://www.providenceschools.org/",
    "colors": {
-    "primary": "#cf1e46",
-    "secondary": "#dc8ca4"
+    "primary": "#d90b45",
+    "secondary": "#231f20"
    },
-   "logo": "https://media.brand.dev/0e81c6c2-7c68-4575-82cb-4a332af1cd18.png",
-   "schools": 17,
+   "logo": null,
+   "logoNote": "district site serves a bot challenge to scripts, so its header logo could not be read (Cloudflare 403); colours unknown, left null rather than guessed; Central and Classical mascots in schoolLogos",
    "evidence": [
-    "own-zip:02903",
-    "own-area-code:401",
-    "town+postal:Providence"
+    "RIDE: Providence, RI 02903, (401) 456-9211, providenceschools.org",
+    "colours from gap-pass logo"
    ],
-   "source": "pattern"
+   "source": "agent"
+  },
+  "4400960": {
+   "district": "Scituate",
+   "state": "RI",
+   "domain": "scituateschoolsri.net",
+   "url": "https://www.scituateschoolsri.net/",
+   "colors": {
+    "primary": "#002b33",
+    "secondary": "#335566"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2Fa6831c20ac2f03f9.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: Town of Scituate RI seal (blue ring, yellow/red shield): it is the Scituate School Department's own site logo / og:image, so the district uses it as its mark. 500x500, content 486x485",
+   "evidence": [
+    "staff email and Google Sites pages on scituateschoolsri.net give Box 188, North Scituate, RI 02857; RIDE lists hs.scituateschoolsri.net",
+    "not verified on-site (blocked)"
+   ],
+   "source": "agent"
+  },
+  "4400990": {
+   "district": "Smithfield",
+   "state": "RI",
+   "domain": "smithfield-ps.org",
+   "url": "https://www.smithfield-ps.org/",
+   "colors": {
+    "primary": "#096539",
+    "secondary": "#c8880a"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F7982e8375a6b69a5.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: green shield with white tree, Smithfield Public Schools mark (same tree as the header wordmark), image on smithfield-ps.org, 300x300",
+   "evidence": [
+    "RIDE LEA directory (orgid 83): 49 Farnum Pike Smithfield RI 02917, www.smithfield-ps.org",
+    "not verified on-site (blocked)"
+   ],
+   "source": "agent"
   },
   "4401020": {
    "district": "South Kingstown",
@@ -484,18 +733,66 @@
    "domain": "skschools.net",
    "url": "https://www.skschools.net/",
    "colors": {
-    "primary": "#232967",
-    "secondary": "#434884"
+    "primary": "#252b70",
+    "secondary": "#9295b7"
    },
-   "logo": "https://media.brand.dev/7f1855a9-7c4d-440b-87e5-cf3ea05845e8.png",
-   "schools": 2,
+   "logo": "https://cdnsm5-ss9.sharpschool.com/UserFiles/Servers/Server_59359/Image/District/logo.png",
+   "logoNote": "seal: SK with anchor, \"South Kingstown School District, Wakefield, Rhode Island\", 2048x2048, navy only (secondary is its light tint)",
    "evidence": [
     "own-zip:02879",
-    "own-area-code:401",
-    "town+postal:Wakefield",
-    "name:south+kingstown"
+    "phone 401-360-1300 on page = RIDE",
+    "RIDE lists www.skschools.net"
    ],
-   "source": "search"
+   "source": "agent"
+  },
+  "4401050": {
+   "district": "Tiverton",
+   "state": "RI",
+   "domain": "tivertonschools.org",
+   "url": "https://www.tivertonschools.org/",
+   "colors": {
+    "primary": "#8f0018",
+    "secondary": null
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F1f9d3c184dea428d.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: maroon/gold block T with 'TIVERTON', district header logo on tivertonschools.org, 1200x1200 transparent",
+   "evidence": [
+    "RIDE: Tiverton, RI 02878, (401) 624-8475, www.tivertonschools.org"
+   ],
+   "source": "agent"
+  },
+  "4401110": {
+   "district": "Warwick",
+   "state": "RI",
+   "domain": "warwickschools.org",
+   "url": "https://www.warwickschools.org/",
+   "colors": {
+    "primary": "#e31e27",
+    "secondary": "#3b4d98"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F0bc967666952e33d.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: round seal 'Warwick Public Schools, Light the Way' with red/white lighthouse, image on warwickschools.org home, 2000x2000 transparent. Covers Warwick Career and Tech (its page uses the district logo). Colours: lighthouse red and seal ring blue sampled from the district seal",
+   "evidence": [
+    "RIDE: Warwick, RI 02889, (401) 734-3100, https://www.warwickschools.org",
+    "colours from gap-pass logo"
+   ],
+   "source": "agent"
+  },
+  "4401140": {
+   "district": "West Warwick",
+   "state": "RI",
+   "domain": "westwarwickpublicschools.com",
+   "url": "https://www.westwarwickpublicschools.com/",
+   "colors": {
+    "primary": "#ff6930",
+    "secondary": "#000000"
+   },
+   "logo": null,
+   "logoNote": "Google Sites page; header images on lh7-us.googleusercontent.com refuse direct download (403). WWHS Wizards from MaxPreps in schoolLogos",
+   "evidence": [
+    "own-zip:02893 (Duffy Building 10 Harris Avenue West Warwick, RI 02893)"
+   ],
+   "source": "agent"
   },
   "4401170": {
    "district": "Westerly",
@@ -503,16 +800,16 @@
    "domain": "wpsri.org",
    "url": "https://www.wpsri.org/",
    "colors": {
-    "primary": "#1e2768",
-    "secondary": "#7c7c7c"
+    "primary": "#2e3758",
+    "secondary": null
    },
-   "logo": "https://media.brand.dev/f17730ec-dbde-48d2-be64-1916addcd29f.png",
-   "schools": 2,
+   "logo": null,
+   "logoNote": "district site serves a bot challenge to scripts, so its header logo could not be read (Cloudflare 403); MaxPreps Bulldogs mascot is only 142x142; primary from that mascot, secondary unknown. Older domain westerly.k12.ri.us still used for email",
    "evidence": [
-    "own-zip:02891",
-    "own-area-code:401"
+    "RIDE: Westerly, RI 02891, (401) 315-1500, https://www.wpsri.org/",
+    "search: wpsri.org accessibility statement gives support@westerly.k12.ri.us"
    ],
-   "source": "pattern"
+   "source": "agent"
   },
   "4401200": {
    "district": "Woonsocket",
@@ -520,36 +817,36 @@
    "domain": "woonsocketschools.com",
    "url": "https://www.woonsocketschools.com/",
    "colors": {
-    "primary": "#893e40",
-    "secondary": "#59161d"
+    "primary": "#44050e",
+    "secondary": "#4caac9"
    },
-   "logo": "https://media.brand.dev/c3af939f-7600-4504-a3a2-e63e037cd8fa.png",
-   "schools": 4,
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F57081ff62df09379.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: maroon Woonsocket 'W' (MaxPreps original, 1016x850 on white). Same W is the district's own mark: it heads the Woonsocket Education Department website banner (woonsocketschools.com background-images/151230672.png, where it overlaps a town photo so cannot be cropped). Covers both middle schools and the career centre",
    "evidence": [
-    "own-zip:02895",
-    "own-area-code:401",
-    "town+postal:Woonsocket"
+    "own-zip:02895 (108 High Street, Woonsocket, RI 02895)"
    ],
-   "source": "pattern"
+   "source": "agent"
   },
   "4401201": {
    "district": "Excel Academy Rhode Island",
    "state": "RI",
    "domain": "excelacademy.org",
-   "url": "https://www.excelacademy.org/",
+   "url": "https://www.excelacademy.org/excel-academy-rhode-island/",
    "colors": {
-    "primary": "#ffc91b",
-    "secondary": "#1c2c54"
+    "primary": "#182e58",
+    "secondary": "#ffc91a"
    },
-   "logo": "https://media.brand.dev/2272633b-e34a-4c40-a5dd-a2c0ac4bf5a6.svg",
-   "schools": 1,
+   "logo": "https://www.excelacademy.org/wp-content/uploads/cropped-excel-shield.png",
+   "logoNote": "Excel shield (navy/gold quartered), 512x512",
    "evidence": [
-    "own-zip:02911",
-    "own-area-code:401",
-    "town+postal:North Providence",
-    "name:excel+rhode+island"
+    "own-zip:02911 (622 Woonasquatucket Ave North Providence, RI 02911)",
+    "phone (401) 680-6086 matches",
+    "network site (East Boston/Chelsea MA + RI); RI page is this LEA"
    ],
-   "source": "search"
+   "source": "agent"
   }
+ },
+ "unresolved": {
+  "4401202": "no domain or colours"
  }
 }

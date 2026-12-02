@@ -1,0 +1,886 @@
+{
+ "state": "RI",
+ "minPx": 100,
+ "schools": {
+  "achievement-firs-ri": {
+   "logo": "https://www.achievementfirst.org/wp-content/uploads/2026/03/cropped-favicon-270x270.png",
+   "issues": [],
+   "w": 260,
+   "h": 260,
+   "aspect": 1.0
+  },
+  "af-iluminar-mayo-ri": {
+   "logo": "https://www.achievementfirst.org/wp-content/uploads/2026/03/cropped-favicon-270x270.png",
+   "issues": [],
+   "w": 260,
+   "h": 260,
+   "aspect": 1.0
+  },
+  "af-providence-ma-ri": {
+   "logo": "https://www.achievementfirst.org/wp-content/uploads/2026/03/cropped-favicon-270x270.png",
+   "issues": [],
+   "w": 260,
+   "h": 260,
+   "aspect": 1.0
+  },
+  "alan-shawn-feins-ri": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2Finitials%2Falan-shawn-feins-ri.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "apprenticeship-e-ri": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2Fe4efa56f5c104709.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 450,
+   "h": 450,
+   "aspect": 1.0
+  },
+  "archie-r-cole-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2Finitials%2Farchie-r-cole-ms.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 514,
+   "h": 514,
+   "aspect": 1.0
+  },
+  "aventure-academy": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2Finitials%2Faventure-academy.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "barrington-hs-ri": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F22589fb596c51218.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 236,
+   "h": 284,
+   "aspect": 0.83
+  },
+  "barrington-ms-ri": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F411b0b9739906ef9.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 236,
+   "h": 284,
+   "aspect": 0.83
+  },
+  "beacon-charter": {
+   "logo": "https://static.wixstatic.com/media/c14a66_6e11cb66095249efa0620db2a7132dd5~mv2.png",
+   "issues": [],
+   "w": 345,
+   "h": 436,
+   "aspect": 0.79
+  },
+  "birchwood-ms": {
+   "logo": "https://nprovschools.org/wp-content/uploads/2024/04/cropped-Emblem-npsd_Transparent.png",
+   "issues": [],
+   "w": 283,
+   "h": 285,
+   "aspect": 0.99
+  },
+  "blackston-centra-ri": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F0692145598bf4d90.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 900,
+   "h": 831,
+   "aspect": 1.08
+  },
+  "blackston-lincol-ri": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F0692145598bf4d90.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 900,
+   "h": 831,
+   "aspect": 1.08
+  },
+  "blackstone-acad-ch": {
+   "logo": "https://static.wixstatic.com/media/5544d6_756104cc700942e6a602b12c465d7621~mv2.png",
+   "issues": [],
+   "w": 197,
+   "h": 199,
+   "aspect": 0.99
+  },
+  "blackstone-valle-ri": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F0692145598bf4d90.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 900,
+   "h": 831,
+   "aspect": 1.08
+  },
+  "bridge-academy-ri": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2Finitials%2Fbridge-academy-ri.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "broad-rock-ms": {
+   "logo": "https://cdnsm5-ss9.sharpschool.com/UserFiles/Servers/Server_59359/Image/District/logo.png",
+   "issues": [],
+   "w": 2048,
+   "h": 2048,
+   "aspect": 1.0
+  },
+  "burrillville-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2Ffcc2f3d47d0364e5.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 194,
+   "h": 222,
+   "aspect": 0.87
+  },
+  "burrillville-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F6e38c7f8125bcb57.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 456,
+   "h": 471,
+   "aspect": 0.97
+  },
+  "calcutt-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F7ac6e877b3379fe7.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 2253,
+   "h": 2251,
+   "aspect": 1.0
+  },
+  "central-falls-sr-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F6eff5985c7d31732.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 429,
+   "h": 414,
+   "aspect": 1.04
+  },
+  "central-hs-ri": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2Fa7d7185f4537b03f.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 372,
+   "h": 330,
+   "aspect": 1.13
+  },
+  "charette-charter": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2Finitials%2Fcharette-charter.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "chariho-career-t-ri": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2Finitials%2Fchariho-career-t-ri.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 514,
+   "h": 514,
+   "aspect": 1.0
+  },
+  "chariho-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2Finitials%2Fchariho-hs.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 514,
+   "h": 514,
+   "aspect": 1.0
+  },
+  "chariho-reg-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2Finitials%2Fchariho-reg-ms.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 514,
+   "h": 514,
+   "aspect": 1.0
+  },
+  "charles-shea-hs": {
+   "logo": "https://www.psdri.net/wp-content/uploads/2022/06/cropped-cropped-Pawtucket-Logo-2.png",
+   "issues": [],
+   "w": 512,
+   "h": 512,
+   "aspect": 1.0
+  },
+  "classical-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2Fe5d89be34852952d.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 463,
+   "h": 460,
+   "aspect": 1.01
+  },
+  "coventry-hs-ri": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F5aba97e80480111b.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 1024,
+   "h": 1024,
+   "aspect": 1.0,
+   "fill": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Ffill%2F5dab3035c4f2eb36.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd"
+  },
+  "cranston-career-ri": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F52bbed97a154eb21.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 215,
+   "h": 212,
+   "aspect": 1.01
+  },
+  "cranston-high-e": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F6cf96868dff46e9f.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 632,
+   "h": 382,
+   "aspect": 1.65
+  },
+  "cranston-high-w": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2Fbd511f2d3b81efbb.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 635,
+   "h": 876,
+   "aspect": 0.72
+  },
+  "cumberland-hs-ri": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F0e057a1ee64e63f0.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 292,
+   "h": 354,
+   "aspect": 0.82
+  },
+  "davies-career-te-ri": {
+   "logo": "https://files.smartsites.parentsquare.com/5377/img_pd_072920_nrrh4q.png",
+   "issues": [],
+   "w": 1053,
+   "h": 928,
+   "aspect": 1.13
+  },
+  "davisville-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F9ff7ab81ae395c9f.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 941,
+   "h": 1388,
+   "aspect": 0.68
+  },
+  "dr-edward-ricci": {
+   "logo": "https://nprovschools.org/wp-content/uploads/2024/04/cropped-Emblem-npsd_Transparent.png",
+   "issues": [],
+   "w": 283,
+   "h": 285,
+   "aspect": 0.99
+  },
+  "dr-jorge-alvarez-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2Finitials%2Fdr-jorge-alvarez-hs.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "e-cubed-academy": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2Finitials%2Fe-cubed-academy.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "e-greenwich-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F41783f77ac0e16f1.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 586,
+   "h": 809,
+   "aspect": 0.72
+  },
+  "e-providence-car-ri": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F6a79fe1d324dc064.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 640,
+   "h": 639,
+   "aspect": 1.0
+  },
+  "e-providence-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F6a79fe1d324dc064.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 640,
+   "h": 639,
+   "aspect": 1.0
+  },
+  "edward-martin-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F6a79fe1d324dc064.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 640,
+   "h": 639,
+   "aspect": 1.0
+  },
+  "esek-hopkins-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2Finitials%2Fesek-hopkins-ms.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "excel-acad-rhode-ri": {
+   "logo": "https://www.excelacademy.org/wp-content/uploads/cropped-excel-shield.png",
+   "issues": [],
+   "w": 512,
+   "h": 512,
+   "aspect": 1.0
+  },
+  "exeter-gr-west-g-ri": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2Fa10a2a9ef8764eb6.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 603,
+   "h": 584,
+   "aspect": 1.03
+  },
+  "exeter-greenwich-ri": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2Fab04dcb3699f074a.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 544,
+   "h": 499,
+   "aspect": 1.09
+  },
+  "founders-academy": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2Fbadd72afdd023ad7.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 1378,
+   "h": 1822,
+   "aspect": 0.76
+  },
+  "frank-thompson-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F1b9e75596428f831.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 1016,
+   "h": 1109,
+   "aspect": 0.92
+  },
+  "gaudet-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F52484ae3cdc0b4d6.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 1105,
+   "h": 976,
+   "aspect": 1.13
+  },
+  "governor-christo-ri": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2Finitials%2Fgovernor-christo-ri.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "greene": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2Finitials%2Fgreene.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "highlander-secon-ri": {
+   "logo": "https://www.highlandercharter.org/wp-content/uploads/2020/04/cropped-hcsicon.png",
+   "issues": [],
+   "w": 477,
+   "h": 479,
+   "aspect": 1.0
+  },
+  "hope-high-school-ri": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2Finitials%2Fhope-high-school-ri.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "hope-highlands-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F8798461e2e61b173.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 213,
+   "h": 169,
+   "aspect": 1.26
+  },
+  "hugh-b-bain-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F539aa6c764634274.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 189,
+   "h": 230,
+   "aspect": 0.82
+  },
+  "jacqueline-walsh": {
+   "logo": "https://www.psdri.net/wp-content/uploads/2022/06/cropped-cropped-Pawtucket-Logo-2.png",
+   "issues": [],
+   "w": 512,
+   "h": 512,
+   "aspect": 1.0
+  },
+  "jamestown-lawn": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2Finitials%2Fjamestown-lawn.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "john-deering-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2Finitials%2Fjohn-deering-ms.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "johnston-shs-ri": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2Fbab06cf7ee4773c1.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 366,
+   "h": 266,
+   "aspect": 1.38
+  },
+  "joseph-jenks-ms": {
+   "logo": "https://www.psdri.net/wp-content/uploads/2022/06/cropped-cropped-Pawtucket-Logo-2.png",
+   "issues": [],
+   "w": 512,
+   "h": 512,
+   "aspect": 1.0
+  },
+  "joseph-mccourt-ms": {
+   "logo": "https://cumberlandscho.wpengine.com/wp-content/uploads/2019/04/CSDLogo.png",
+   "issues": [],
+   "w": 481,
+   "h": 486,
+   "aspect": 0.99
+  },
+  "kickemuit-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2Finitials%2Fkickemuit-ms.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 514,
+   "h": 514,
+   "aspect": 1.0
+  },
+  "lincoln-ms-ri": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2Finitials%2Flincoln-ms-ri.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "lincoln-shs-ri": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2Fc58e3113bcd1c3b7.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 387,
+   "h": 265,
+   "aspect": 1.46
+  },
+  "lyman-b-goff-ms": {
+   "logo": "https://www.psdri.net/wp-content/uploads/2022/06/cropped-cropped-Pawtucket-Logo-2.png",
+   "issues": [],
+   "w": 512,
+   "h": 512,
+   "aspect": 1.0
+  },
+  "metropolitan-car-ri": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2Finitials%2Fmetropolitan-car-ri.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 514,
+   "h": 514,
+   "aspect": 1.0
+  },
+  "middletown-hs-ri": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F5c86738a33bf69fd.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 438,
+   "h": 344,
+   "aspect": 1.27
+  },
+  "mt-hope-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2Fc3f3d032d53034f3.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 531,
+   "h": 455,
+   "aspect": 1.17,
+   "fill": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Ffill%2F95f22c0695864954.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd"
+  },
+  "mt-pleasant-hs-ri": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F9f241302fe5034e1.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 353,
+   "h": 413,
+   "aspect": 0.85
+  },
+  "n-cumberland-ms": {
+   "logo": "https://cumberlandscho.wpengine.com/wp-content/uploads/2019/04/CSDLogo.png",
+   "issues": [],
+   "w": 481,
+   "h": 486,
+   "aspect": 0.99
+  },
+  "n-kingstown-sr-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F1e2fd1d5e3f10782.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 1000,
+   "h": 920,
+   "aspect": 1.09,
+   "fill": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Ffill%2Fe9adfc3af8b519dc.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd"
+  },
+  "n-providence-hs": {
+   "logo": "https://nprovschools.org/wp-content/uploads/2024/04/cropped-Emblem-npsd_Transparent.png",
+   "issues": [],
+   "w": 283,
+   "h": 285,
+   "aspect": 0.99
+  },
+  "n-smitfield-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2Ffce2f9af264545cb.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 378,
+   "h": 400,
+   "aspect": 0.94
+  },
+  "n-smithfield-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2Finitials%2Fn-smithfield-ms.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "narragansett-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F7bc81efbdd45478c.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 998,
+   "h": 825,
+   "aspect": 1.21
+  },
+  "narragansett-pier": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F7bc81efbdd45478c.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 998,
+   "h": 825,
+   "aspect": 1.21
+  },
+  "nathan-bishop-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2Finitials%2Fnathan-bishop-ms.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "nathanael-greene-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2Finitials%2Fnathanael-greene-ms.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "newport-area-car-ri": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F1b9e75596428f831.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 1016,
+   "h": 1109,
+   "aspect": 0.92
+  },
+  "nicholas-ferri-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2Finitials%2Fnicholas-ferri-ms.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "park-view-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F4668454337d21fd7.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 248,
+   "h": 201,
+   "aspect": 1.23
+  },
+  "paul-cuffee-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2Finitials%2Fpaul-cuffee-ms.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 514,
+   "h": 514,
+   "aspect": 1.0
+  },
+  "paul-cuffee-upper": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2Finitials%2Fpaul-cuffee-upper.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 514,
+   "h": 514,
+   "aspect": 1.0
+  },
+  "pilgrim-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F18f01dc6a94b0c7b.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 395,
+   "h": 512,
+   "aspect": 0.77
+  },
+  "ponaganset-hs": {
+   "logo": "https://cdnsm5-ss11.sharpschool.com/UserFiles/Servers/Server_88046/Image/PonagansetSchoolsChieftainGreen.png",
+   "issues": [],
+   "w": 287,
+   "h": 287,
+   "aspect": 1.0
+  },
+  "ponaganset-ms": {
+   "logo": "https://cdnsm5-ss11.sharpschool.com/UserFiles/Servers/Server_88046/Image/PonagansetSchoolsChieftainGreen.png",
+   "issues": [],
+   "w": 287,
+   "h": 287,
+   "aspect": 1.0
+  },
+  "portsmouth-hs-ri": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F35da32a6c9656670.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 500,
+   "h": 500,
+   "aspect": 1.0,
+   "fill": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Ffill%2Fd5728fb9a2eadb3f.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd"
+  },
+  "portsmouth-ms-ri": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2Fbc1bbc4b278a3ee1.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 772,
+   "h": 959,
+   "aspect": 0.81
+  },
+  "providence-caree-ri": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2Finitials%2Fprovidence-caree-ri.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "providence-prep-ch": {
+   "logo": "https://images.squarespace-cdn.com/content/v1/5e7d0cf4664af1615ab22352/82870588-6dd5-4299-8a7c-90f8d95219a4/83_1205202342_PVDPREP_P_icon_RGB.png",
+   "issues": [],
+   "w": 1674,
+   "h": 2108,
+   "aspect": 0.79
+  },
+  "raices-upper-dua-ri": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F7ac6e877b3379fe7.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 2253,
+   "h": 2251,
+   "aspect": 1.0
+  },
+  "reg-career-tech": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2Finitials%2Freg-career-tech.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "rini-middle-college": {
+   "logo": "https://rinimc.org/images/Logo/Crest.png",
+   "issues": [],
+   "w": 531,
+   "h": 565,
+   "aspect": 0.94
+  },
+  "riverside-ms-ri": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F6a79fe1d324dc064.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 640,
+   "h": 639,
+   "aspect": 1.0
+  },
+  "roger-williams-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2Finitials%2Froger-williams-ms.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "rogers-hs-ri": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F1b9e75596428f831.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 1016,
+   "h": 1109,
+   "aspect": 0.92
+  },
+  "s-kingstown-hs": {
+   "logo": "https://cdnsm5-ss9.sharpschool.com/UserFiles/Servers/Server_59359/Image/District/logo.png",
+   "issues": [],
+   "w": 2048,
+   "h": 2048,
+   "aspect": 1.0
+  },
+  "samuel-slater-ms": {
+   "logo": "https://www.psdri.net/wp-content/uploads/2022/06/cropped-cropped-Pawtucket-Logo-2.png",
+   "issues": [],
+   "w": 512,
+   "h": 512,
+   "aspect": 1.0
+  },
+  "scituate-hs-ri": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2Fe2eca0b3b9349182.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 192,
+   "h": 192,
+   "aspect": 1.0
+  },
+  "scituate-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2Fa6831c20ac2f03f9.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 485,
+   "h": 485,
+   "aspect": 1.0
+  },
+  "sheila-skip-nowell": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F120558399dc8f73f.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 170,
+   "h": 189,
+   "aspect": 0.9,
+   "fill": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Ffill%2Fc1af3456d3337368.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd"
+  },
+  "smithfield-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F160d22c4735f194f.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 645,
+   "h": 930,
+   "aspect": 0.69
+  },
+  "times2-mhs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2Finitials%2Ftimes2-mhs.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "tiverton-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F66ed32b3a2766761.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 957,
+   "h": 1087,
+   "aspect": 0.88
+  },
+  "tiverton-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F72fa3a02aa07fe9a.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 1130,
+   "h": 1131,
+   "aspect": 1.0
+  },
+  "toll-gate-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F9c23bf3aa0c5e677.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 393,
+   "h": 505,
+   "aspect": 0.78
+  },
+  "trinity-acad-per-ri": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2Finitials%2Ftrinity-acad-per-ri.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "urban-collaborat-ri": {
+   "logo": "https://ucap.org/wp-content/uploads/2019/12/UCAP.jpg",
+   "issues": [],
+   "w": 388,
+   "h": 215,
+   "aspect": 1.8
+  },
+  "village-green-vi-ri": {
+   "logo": "https://img1.wsimg.com/isteam/ip/2cb820d7-1238-476d-adea-6ddf85e0e0b4/VGCS_Logo_26-27.png",
+   "issues": [],
+   "w": 879,
+   "h": 873,
+   "aspect": 1.01
+  },
+  "vincent-gallaghe-ri": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2Fdf9fa6531c675ca1.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 738,
+   "h": 738,
+   "aspect": 1.0
+  },
+  "w-cooley-acad-in-ri": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2Finitials%2Fw-cooley-acad-in-ri.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "warwick-career-t-ri": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F0bc967666952e33d.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 1954,
+   "h": 1933,
+   "aspect": 1.01
+  },
+  "warwick-veterans-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F96fe2dee852c81ef.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 2251,
+   "h": 2269,
+   "aspect": 0.99
+  },
+  "west-broadway-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2Finitials%2Fwest-broadway-ms.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 600,
+   "h": 600,
+   "aspect": 1.0
+  },
+  "west-warwick-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2Fff042ca97cd6e2b7.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 684,
+   "h": 491,
+   "aspect": 1.39
+  },
+  "westerly-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2Finitials%2Fwesterly-hs.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 514,
+   "h": 514,
+   "aspect": 1.0
+  },
+  "westerly-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2Finitials%2Fwesterly-ms.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 514,
+   "h": 514,
+   "aspect": 1.0
+  },
+  "western-hills-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F758ba0fca0dcc07f.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 138,
+   "h": 212,
+   "aspect": 0.65
+  },
+  "wickford-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F43d7ff52411287e1.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 878,
+   "h": 851,
+   "aspect": 1.03
+  },
+  "william-tolman-hs": {
+   "logo": "https://www.psdri.net/wp-content/uploads/2022/06/cropped-cropped-Pawtucket-Logo-2.png",
+   "issues": [],
+   "w": 512,
+   "h": 512,
+   "aspect": 1.0
+  },
+  "winman-ms": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F593e3148a99f3305.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 200,
+   "h": 204,
+   "aspect": 0.98
+  },
+  "woonsocke-woonso-ri": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F57081ff62df09379.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 744,
+   "h": 620,
+   "aspect": 1.2
+  },
+  "woonsocket-caree-ri": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F57081ff62df09379.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 744,
+   "h": 620,
+   "aspect": 1.2
+  },
+  "woonsocket-hs": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F57081ff62df09379.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 744,
+   "h": 620,
+   "aspect": 1.2
+  },
+  "woonsocket-middl-ri": {
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fri%2F57081ff62df09379.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "issues": [],
+   "w": 744,
+   "h": 620,
+   "aspect": 1.2
+  }
+ }
+}
