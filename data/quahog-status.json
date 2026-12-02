@@ -1,6 +1,6 @@
 {
  "school": "quahog",
- "snapshotAt": "2026-12-01 18:54 UTC",
+ "snapshotAt": "2026-12-02 17:08 UTC",
  "records": [
   {
    "slug": "1-lt-charles-whi-ma",
@@ -300,6 +300,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "alan-shawn-feins-ri",
+   "name": "Alan Shawn Feinstein Middle School of Coventry",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Coventry",
+   "districtId": "4400210",
+   "state": "RI",
+   "sis": "Aspen/X2"
+  },
+  {
    "slug": "albert-grice-ms",
    "name": "Albert E Grice Middle School",
    "conferenceCard": true,
@@ -584,6 +595,28 @@
    "districtId": "3401470",
    "state": "NJ",
    "sis": null
+  },
+  {
+   "slug": "apprenticeship-e-ri",
+   "name": "Apprenticeship Exploration School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Cranston",
+   "districtId": "4400240",
+   "state": "RI",
+   "sis": "Aspen/X2"
+  },
+  {
+   "slug": "archie-r-cole-ms",
+   "name": "Archie R. Cole MS",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "East Greenwich",
+   "districtId": "4400300",
+   "state": "RI",
+   "sis": "Aspen/X2"
   },
   {
    "slug": "arlington-high-ma",
@@ -883,6 +916,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "aventure-academy",
+   "name": "Aventure Academy",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Providence",
+   "districtId": "4400900",
+   "state": "RI",
+   "sis": "Skyward"
+  },
+  {
    "slug": "avon-high-school",
    "name": "Avon High School",
    "conferenceCard": true,
@@ -1015,6 +1059,28 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "barrington-hs-ri",
+   "name": "Barrington High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Barrington",
+   "districtId": "4400030",
+   "state": "RI",
+   "sis": "Aspen/X2"
+  },
+  {
+   "slug": "barrington-ms-ri",
+   "name": "Barrington Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Barrington",
+   "districtId": "4400030",
+   "state": "RI",
+   "sis": "Aspen/X2"
+  },
+  {
    "slug": "bartlett-hs-ma",
    "name": "Bartlett High School",
    "conferenceCard": true,
@@ -1100,6 +1166,17 @@
    "district": "Baystate Academy Charter Public School",
    "districtId": "2500550",
    "state": "MA",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "beacon-charter",
+   "name": "BEACON Charter School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Beacon Charter School",
+   "districtId": "4400008",
+   "state": "RI",
    "sis": "PowerSchool"
   },
   {
@@ -1532,6 +1609,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "birchwood-ms",
+   "name": "Birchwood Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "North Providence",
+   "districtId": "4400780",
+   "state": "RI",
+   "sis": "Skyward"
+  },
+  {
    "slug": "black-river-ms",
    "name": "Black River Middle School",
    "conferenceCard": true,
@@ -1543,6 +1631,28 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "blackston-lincol-ri",
+   "name": "Blackstone Valley Prep Upper Elementary",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Blackstone Valley Prep A RI Mayoral Academy",
+   "districtId": "4400015",
+   "state": "RI",
+   "sis": null
+  },
+  {
+   "slug": "blackstone-acad-ch",
+   "name": "Blackstone Academy Charter",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Blackstone Academy",
+   "districtId": "4400036",
+   "state": "RI",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "blackstone-millv-ma",
    "name": "Blackstone Millville RHS",
    "conferenceCard": true,
@@ -1551,6 +1661,17 @@
    "district": "Blackstone-Millville",
    "districtId": "2502715",
    "state": "MA",
+   "sis": null
+  },
+  {
+   "slug": "blackstone-valle-ri",
+   "name": "Blackstone Valley Prep High",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Blackstone Valley Prep A RI Mayoral Academy",
+   "districtId": "4400015",
+   "state": "RI",
    "sis": null
   },
   {
@@ -1895,6 +2016,17 @@
    "sis": null
   },
   {
+   "slug": "bridge-academy-ri",
+   "name": "Bridge Academy",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Providence",
+   "districtId": "4400900",
+   "state": "RI",
+   "sis": "Skyward"
+  },
+  {
    "slug": "bridge-at-aces",
    "name": "The Bridge at ACES",
    "conferenceCard": true,
@@ -2069,6 +2201,17 @@
    "districtId": "2509870",
    "state": "MA",
    "sis": "Aspen/X2"
+  },
+  {
+   "slug": "broad-rock-ms",
+   "name": "Broad Rock Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "South Kingstown",
+   "districtId": "4401020",
+   "state": "RI",
+   "sis": "Skyward"
   },
   {
    "slug": "broadview-ms",
@@ -2357,6 +2500,28 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "burrillville-hs",
+   "name": "Burrillville High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Burrillville",
+   "districtId": "4400090",
+   "state": "RI",
+   "sis": "Skyward"
+  },
+  {
+   "slug": "burrillville-ms",
+   "name": "Burrillville Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Burrillville",
+   "districtId": "4400090",
+   "state": "RI",
+   "sis": "Skyward"
+  },
+  {
    "slug": "butler-hs-nj",
    "name": "Butler High School",
    "conferenceCard": true,
@@ -2388,6 +2553,17 @@
    "districtId": "3402550",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "calcutt-ms",
+   "name": "Calcutt Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Central Falls",
+   "districtId": "4400120",
+   "state": "RI",
+   "sis": null
   },
   {
    "slug": "cambridge-rindge-ma",
@@ -2731,6 +2907,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "central-falls-sr-hs",
+   "name": "Central Falls Sr High",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Central Falls",
+   "districtId": "4400120",
+   "state": "RI",
+   "sis": null
+  },
+  {
    "slug": "central-hs-ct",
    "name": "Central High School",
    "conferenceCard": true,
@@ -2751,6 +2938,17 @@
    "districtId": "3411340",
    "state": "NJ",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "central-hs-ri",
+   "name": "Central High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Providence",
+   "districtId": "4400900",
+   "state": "RI",
+   "sis": "Skyward"
   },
   {
    "slug": "central-m-parsip-nj",
@@ -2819,6 +3017,50 @@
    "sis": "Infinite Campus"
   },
   {
+   "slug": "charette-charter",
+   "name": "Charette Charter School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Charette Charter",
+   "districtId": "4400037",
+   "state": "RI",
+   "sis": null
+  },
+  {
+   "slug": "chariho-career-t-ri",
+   "name": "Chariho Career and Tech Center",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Chariho",
+   "districtId": "4400150",
+   "state": "RI",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "chariho-hs",
+   "name": "Chariho High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Chariho",
+   "districtId": "4400150",
+   "state": "RI",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "chariho-reg-ms",
+   "name": "Chariho Regional Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Chariho",
+   "districtId": "4400150",
+   "state": "RI",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "charles-dewolf-ms",
    "name": "Charles DeWolf Middle School",
    "conferenceCard": true,
@@ -2872,6 +3114,17 @@
    "districtId": "2513290",
    "state": "MA",
    "sis": "Aspen/X2"
+  },
+  {
+   "slug": "charles-shea-hs",
+   "name": "Charles E. Shea High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Pawtucket",
+   "districtId": "4400840",
+   "state": "RI",
+   "sis": "PowerSchool"
   },
   {
    "slug": "charlestown-hs",
@@ -3246,6 +3499,17 @@
    "districtId": "2507110",
    "state": "MA",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "classical-hs",
+   "name": "Classical High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Providence",
+   "districtId": "4400900",
+   "state": "RI",
+   "sis": "Skyward"
   },
   {
    "slug": "classical-magnet",
@@ -3721,6 +3985,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "coventry-hs-ri",
+   "name": "Coventry High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Coventry",
+   "districtId": "4400210",
+   "state": "RI",
+   "sis": "Aspen/X2"
+  },
+  {
    "slug": "cranford-hs",
    "name": "Cranford High School",
    "conferenceCard": true,
@@ -3730,6 +4005,28 @@
    "districtId": "3403570",
    "state": "NJ",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "cranston-high-e",
+   "name": "Cranston High School East",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Cranston",
+   "districtId": "4400240",
+   "state": "RI",
+   "sis": "Aspen/X2"
+  },
+  {
+   "slug": "cranston-high-w",
+   "name": "Cranston High School West",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Cranston",
+   "districtId": "4400240",
+   "state": "RI",
+   "sis": "Aspen/X2"
   },
   {
    "slug": "creative-arts-hs",
@@ -3862,6 +4159,17 @@
    "districtId": "3403610",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "cumberland-hs-ri",
+   "name": "Cumberland High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Cumberland",
+   "districtId": "4400270",
+   "state": "RI",
+   "sis": "Aspen/X2"
   },
   {
    "slug": "cumberland-reg-hs",
@@ -4038,6 +4346,28 @@
    "districtId": "0904440",
    "state": "CT",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "davies-career-te-ri",
+   "name": "Davies Career-Tech High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Davies Career and Tech",
+   "districtId": "4400004",
+   "state": "RI",
+   "sis": null
+  },
+  {
+   "slug": "davisville-ms",
+   "name": "Davisville Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "North Kingstown",
+   "districtId": "4400750",
+   "state": "RI",
+   "sis": "Aspen/X2"
   },
   {
    "slug": "dearborn-6-12-st-ma",
@@ -4392,6 +4722,28 @@
    "sis": "Genesis"
   },
   {
+   "slug": "dr-edward-ricci",
+   "name": "Dr. Edward Ricci School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "North Providence",
+   "districtId": "4400780",
+   "state": "RI",
+   "sis": "Skyward"
+  },
+  {
+   "slug": "dr-jorge-alvarez-hs",
+   "name": "Dr. Jorge Alvarez HS",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Providence",
+   "districtId": "4400900",
+   "state": "RI",
+   "sis": "Skyward"
+  },
+  {
    "slug": "dr-kevin-hurley-ms",
    "name": "Dr. Kevin M. Hurley Middle School",
    "conferenceCard": true,
@@ -4645,6 +4997,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "e-cubed-academy",
+   "name": "E-Cubed Academy",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Providence",
+   "districtId": "4400900",
+   "state": "RI",
+   "sis": "Skyward"
+  },
+  {
    "slug": "e-goodwin-tech-hs",
    "name": "E. C. Goodwin Technical High School",
    "conferenceCard": true,
@@ -4654,6 +5017,17 @@
    "districtId": "0900002",
    "state": "CT",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "e-greenwich-hs",
+   "name": "East Greenwich High",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "East Greenwich",
+   "districtId": "4400300",
+   "state": "RI",
+   "sis": "Aspen/X2"
   },
   {
    "slug": "e-o-smith-hs",
@@ -4676,6 +5050,28 @@
    "districtId": "3404230",
    "state": "NJ",
    "sis": null
+  },
+  {
+   "slug": "e-providence-car-ri",
+   "name": "East Providence Career Tech",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "East Providence",
+   "districtId": "4400330",
+   "state": "RI",
+   "sis": "Skyward"
+  },
+  {
+   "slug": "e-providence-hs",
+   "name": "East Providence High",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "East Providence",
+   "districtId": "4400330",
+   "state": "RI",
+   "sis": "Skyward"
   },
   {
    "slug": "e-w-thurston-ms",
@@ -5030,6 +5426,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "edward-martin-ms",
+   "name": "Edward Martin Middle",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "East Providence",
+   "districtId": "4400330",
+   "state": "RI",
+   "sis": "Skyward"
+  },
+  {
    "slug": "egg-harbor-city-nj",
    "name": "Egg Harbor City Community School",
    "conferenceCard": true,
@@ -5272,6 +5679,17 @@
    "sis": null
   },
   {
+   "slug": "esek-hopkins-ms",
+   "name": "Esek Hopkins Middle",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Providence",
+   "districtId": "4400900",
+   "state": "RI",
+   "sis": "Skyward"
+  },
+  {
    "slug": "essex-academy",
    "name": "Essex Campus Academy",
    "conferenceCard": true,
@@ -5404,6 +5822,17 @@
    "sis": null
   },
   {
+   "slug": "excel-acad-rhode-ri",
+   "name": "Excel Academy Rhode Island",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Excel Academy Rhode Island",
+   "districtId": "4401201",
+   "state": "RI",
+   "sis": null
+  },
+  {
    "slug": "excel-hs",
    "name": "Excel High School",
    "conferenceCard": true,
@@ -5413,6 +5842,28 @@
    "districtId": "2502790",
    "state": "MA",
    "sis": "Aspen/X2"
+  },
+  {
+   "slug": "exeter-gr-west-g-ri",
+   "name": "Exeter-West Greenwich Regional Junior High",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Exeter-West Greenwich",
+   "districtId": "4400360",
+   "state": "RI",
+   "sis": null
+  },
+  {
+   "slug": "exeter-greenwich-ri",
+   "name": "Exeter-West Greenwich Regional High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Exeter-West Greenwich",
+   "districtId": "4400360",
+   "state": "RI",
+   "sis": null
   },
   {
    "slug": "explorations",
@@ -5767,6 +6218,17 @@
    "sis": "RealTime"
   },
   {
+   "slug": "frank-thompson-ms",
+   "name": "Frank E. Thompson Middle",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Newport",
+   "districtId": "4400720",
+   "state": "RI",
+   "sis": null
+  },
+  {
    "slug": "frank-ward-strong",
    "name": "Frank Ward Strong School",
    "conferenceCard": true,
@@ -6097,6 +6559,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "gaudet-ms",
+   "name": "Gaudet Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Middletown",
+   "districtId": "4400630",
+   "state": "RI",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "george-g-white",
    "name": "George G White",
    "conferenceCard": true,
@@ -6381,6 +6854,17 @@
    "districtId": "3411520",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "governor-christo-ri",
+   "name": "Governor Christopher DelSesto",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Providence",
+   "districtId": "4400900",
+   "state": "RI",
+   "sis": "Skyward"
   },
   {
    "slug": "governor-livings-nj",
@@ -7714,6 +8198,28 @@
    "sis": null
   },
   {
+   "slug": "hope-high-school-ri",
+   "name": "Hope High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Providence",
+   "districtId": "4400900",
+   "state": "RI",
+   "sis": "Skyward"
+  },
+  {
+   "slug": "hope-highlands-ms",
+   "name": "Hope Highlands Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Cranston",
+   "districtId": "4400240",
+   "state": "RI",
+   "sis": "Aspen/X2"
+  },
+  {
    "slug": "hopedale-jr-sr-hs",
    "name": "Hopedale Jr Sr High",
    "conferenceCard": true,
@@ -7866,6 +8372,17 @@
    "districtId": "3413140",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "hugh-b-bain-ms",
+   "name": "Hugh B. Bain Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Cranston",
+   "districtId": "4400240",
+   "state": "RI",
+   "sis": "Aspen/X2"
   },
   {
    "slug": "hull-high",
@@ -8176,6 +8693,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "jacqueline-walsh",
+   "name": "Jacqueline M. Walsh School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Pawtucket",
+   "districtId": "4400840",
+   "state": "RI",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "james-caldwell-hs",
    "name": "James Caldwell High School",
    "conferenceCard": true,
@@ -8253,6 +8781,17 @@
    "sis": "Aspen/X2"
   },
   {
+   "slug": "jamestown-lawn",
+   "name": "Jamestown School-Lawn",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Jamestown",
+   "districtId": "4400510",
+   "state": "RI",
+   "sis": "Aspen/X2"
+  },
+  {
    "slug": "janis-dismus-ms",
    "name": "Janis E. Dismus Middle School",
    "conferenceCard": true,
@@ -8317,6 +8856,17 @@
    "districtId": "3404230",
    "state": "NJ",
    "sis": null
+  },
+  {
+   "slug": "john-deering-ms",
+   "name": "John F. Deering Middle",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "West Warwick",
+   "districtId": "4401140",
+   "state": "RI",
+   "sis": "Aspen/X2"
   },
   {
    "slug": "john-duggan-acad",
@@ -8616,6 +9166,17 @@
    "sis": null
   },
   {
+   "slug": "johnston-shs-ri",
+   "name": "Johnston Senior High",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Johnston",
+   "districtId": "4400540",
+   "state": "RI",
+   "sis": "Aspen/X2"
+  },
+  {
    "slug": "jonas-clarke-ms",
    "name": "Jonas Clarke Middle",
    "conferenceCard": true,
@@ -8756,6 +9317,17 @@
    "district": "Milford School District",
    "districtId": "0902520",
    "state": "CT",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "joseph-jenks-ms",
+   "name": "Joseph Jenks Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Pawtucket",
+   "districtId": "4400840",
+   "state": "RI",
    "sis": "PowerSchool"
   },
   {
@@ -8900,6 +9472,17 @@
    "districtId": "3407950",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "kickemuit-ms",
+   "name": "Kickemuit Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Bristol Warren",
+   "districtId": "4400065",
+   "state": "RI",
+   "sis": "Aspen/X2"
   },
   {
    "slug": "kiley-academy",
@@ -9551,6 +10134,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "lincoln-ms-ri",
+   "name": "Lincoln Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Lincoln",
+   "districtId": "4400570",
+   "state": "RI",
+   "sis": "Skyward"
+  },
+  {
    "slug": "lincoln-roosevelt",
    "name": "Lincoln/Roosevelt School",
    "conferenceCard": true,
@@ -9560,6 +10154,17 @@
    "districtId": "3414340",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "lincoln-shs-ri",
+   "name": "Lincoln Senior High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Lincoln",
+   "districtId": "4400570",
+   "state": "RI",
+   "sis": "Skyward"
   },
   {
    "slug": "lincoln-sudbury-ma",
@@ -9835,6 +10440,17 @@
    "districtId": "2508310",
    "state": "MA",
    "sis": null
+  },
+  {
+   "slug": "lyman-b-goff-ms",
+   "name": "Lyman B. Goff Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Pawtucket",
+   "districtId": "4400840",
+   "state": "RI",
+   "sis": "PowerSchool"
   },
   {
    "slug": "lyman-hall-hs",
@@ -10926,6 +11542,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "metropolitan-car-ri",
+   "name": "Metropolitan Career Tech Ctr",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "MET Career and Tech",
+   "districtId": "4400003",
+   "state": "RI",
+   "sis": null
+  },
+  {
    "slug": "metuchen-hs",
    "name": "Metuchen High School",
    "conferenceCard": true,
@@ -11055,6 +11682,17 @@
    "district": "Middletown School District",
    "districtId": "0902490",
    "state": "CT",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "middletown-hs-ri",
+   "name": "Middletown High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Middletown",
+   "districtId": "4400630",
+   "state": "RI",
    "sis": "PowerSchool"
   },
   {
@@ -11608,6 +12246,28 @@
    "sis": null
   },
   {
+   "slug": "mt-hope-hs",
+   "name": "Mt. Hope High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Bristol Warren",
+   "districtId": "4400065",
+   "state": "RI",
+   "sis": "Aspen/X2"
+  },
+  {
+   "slug": "mt-pleasant-hs-ri",
+   "name": "Mount Pleasant High",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Providence",
+   "districtId": "4400900",
+   "state": "RI",
+   "sis": "Skyward"
+  },
+  {
    "slug": "mt-pleasant-ms-nj",
    "name": "Mount Pleasant Middle School",
    "conferenceCard": true,
@@ -11751,6 +12411,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "n-cumberland-ms",
+   "name": "North Cumberland Middle",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Cumberland",
+   "districtId": "4400270",
+   "state": "RI",
+   "sis": "Aspen/X2"
+  },
+  {
    "slug": "n-hanover-townsh-nj",
    "name": "North Hanover Township Upper Elementary School",
    "conferenceCard": true,
@@ -11771,6 +12442,17 @@
    "districtId": "3411610",
    "state": "NJ",
    "sis": null
+  },
+  {
+   "slug": "n-kingstown-sr-hs",
+   "name": "North Kingstown Sr. High",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "North Kingstown",
+   "districtId": "4400750",
+   "state": "RI",
+   "sis": "Aspen/X2"
   },
   {
    "slug": "n-middlesex-reg",
@@ -11806,6 +12488,39 @@
    "sis": null
   },
   {
+   "slug": "n-providence-hs",
+   "name": "North Providence High",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "North Providence",
+   "districtId": "4400780",
+   "state": "RI",
+   "sis": "Skyward"
+  },
+  {
+   "slug": "n-smitfield-hs",
+   "name": "North Smitfield HS",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "North Smithfield",
+   "districtId": "4400810",
+   "state": "RI",
+   "sis": "Infinite Campus"
+  },
+  {
+   "slug": "n-smithfield-ms",
+   "name": "North Smithfield MS",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "North Smithfield",
+   "districtId": "4400810",
+   "state": "RI",
+   "sis": "Infinite Campus"
+  },
+  {
    "slug": "nantucket-high",
    "name": "Nantucket High",
    "conferenceCard": true,
@@ -11815,6 +12530,17 @@
    "districtId": "2508250",
    "state": "MA",
    "sis": null
+  },
+  {
+   "slug": "narragansett-pier",
+   "name": "Narragansett Pier School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Narragansett",
+   "districtId": "4400660",
+   "state": "RI",
+   "sis": "PowerSchool"
   },
   {
    "slug": "nashoba-regional",
@@ -11837,6 +12563,17 @@
    "districtId": "2508320",
    "state": "MA",
    "sis": null
+  },
+  {
+   "slug": "nathan-bishop-ms",
+   "name": "Nathan Bishop Middle",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Providence",
+   "districtId": "4400900",
+   "state": "RI",
+   "sis": "Skyward"
   },
   {
    "slug": "nathan-hale-ms-ct",
@@ -11870,6 +12607,17 @@
    "districtId": "0901200",
    "state": "CT",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "nathanael-greene-ms",
+   "name": "Nathanael Greene Middle",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Providence",
+   "districtId": "4400900",
+   "state": "RI",
+   "sis": "Skyward"
   },
   {
    "slug": "natick-high",
@@ -12257,6 +13005,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "newport-area-car-ri",
+   "name": "Newport Area Career Tech Ctr",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Newport",
+   "districtId": "4400720",
+   "state": "RI",
+   "sis": null
+  },
+  {
    "slug": "newton-hs-nj",
    "name": "Newton High School",
    "conferenceCard": true,
@@ -12298,6 +13057,17 @@
    "district": "Somerville",
    "districtId": "2510890",
    "state": "MA",
+   "sis": "Aspen/X2"
+  },
+  {
+   "slug": "nicholas-ferri-ms",
+   "name": "Nicholas A. Ferri Middle",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Johnston",
+   "districtId": "4400540",
+   "state": "RI",
    "sis": "Aspen/X2"
   },
   {
@@ -13159,6 +13929,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "park-view-ms",
+   "name": "Park View Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Cranston",
+   "districtId": "4400240",
+   "state": "RI",
+   "sis": "Aspen/X2"
+  },
+  {
    "slug": "parsippany-hills-hs",
    "name": "Parsippany Hills High School",
    "conferenceCard": true,
@@ -13333,6 +14114,17 @@
    "districtId": "3404710",
    "state": "NJ",
    "sis": null
+  },
+  {
+   "slug": "paul-cuffee-ms",
+   "name": "Paul Cuffee Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Paul Cuffee Charter Sch",
+   "districtId": "4400032",
+   "state": "RI",
+   "sis": "Skyward"
   },
   {
    "slug": "paul-r-baird-ms",
@@ -13607,6 +14399,17 @@
    "district": "Rutherford School District",
    "districtId": "3414460",
    "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "pilgrim-hs",
+   "name": "Pilgrim High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Warwick",
+   "districtId": "4401110",
+   "state": "RI",
    "sis": null
   },
   {
@@ -13962,6 +14765,17 @@
    "sis": "OnCourse"
   },
   {
+   "slug": "ponaganset-hs",
+   "name": "Ponaganset High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Foster-Glocester",
+   "districtId": "4400420",
+   "state": "RI",
+   "sis": null
+  },
+  {
    "slug": "pond-road-ms",
    "name": "Pond Road Middle School",
    "conferenceCard": true,
@@ -14004,6 +14818,28 @@
    "districtId": "0903390",
    "state": "CT",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "portsmouth-hs-ri",
+   "name": "Portsmouth High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Portsmouth",
+   "districtId": "4400870",
+   "state": "RI",
+   "sis": "Aspen/X2"
+  },
+  {
+   "slug": "portsmouth-ms-ri",
+   "name": "Portsmouth Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Portsmouth",
+   "districtId": "4400870",
+   "state": "RI",
+   "sis": "Aspen/X2"
   },
   {
    "slug": "preston-plains",
@@ -14058,6 +14894,28 @@
    "district": "Prospect Park Public School District",
    "districtId": "3413470",
    "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "providence-caree-ri",
+   "name": "Providence Career Technical",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Providence",
+   "districtId": "4400900",
+   "state": "RI",
+   "sis": "Skyward"
+  },
+  {
+   "slug": "providence-prep-ch",
+   "name": "Providence Preparatory Charter School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Providence Preparatory Charter",
+   "districtId": "4400039",
+   "state": "RI",
    "sis": null
   },
   {
@@ -14556,6 +15414,17 @@
    "sis": "Aspen/X2"
   },
   {
+   "slug": "rini-middle-college",
+   "name": "RINI Middle College",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rhode Island Nurses Institute Middle College",
+   "districtId": "4400019",
+   "state": "RI",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "rippowam-ms",
    "name": "Rippowam Middle School",
    "conferenceCard": true,
@@ -14609,6 +15478,17 @@
    "districtId": "3414010",
    "state": "NJ",
    "sis": null
+  },
+  {
+   "slug": "riverside-ms-ri",
+   "name": "Riverside Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "East Providence",
+   "districtId": "4400330",
+   "state": "RI",
+   "sis": "Skyward"
   },
   {
    "slug": "robbinsville-hs-nj",
@@ -14752,6 +15632,28 @@
    "districtId": "2511130",
    "state": "MA",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "roger-williams-ms",
+   "name": "Roger Williams Middle",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Providence",
+   "districtId": "4400900",
+   "state": "RI",
+   "sis": "Skyward"
+  },
+  {
+   "slug": "rogers-hs-ri",
+   "name": "Rogers High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Newport",
+   "districtId": "4400720",
+   "state": "RI",
+   "sis": null
   },
   {
    "slug": "rogers-park-ms",
@@ -14985,6 +15887,17 @@
    "sis": null
   },
   {
+   "slug": "s-kingstown-hs",
+   "name": "South Kingstown High",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "South Kingstown",
+   "districtId": "4401020",
+   "state": "RI",
+   "sis": "Skyward"
+  },
+  {
    "slug": "s-plainfield-hs",
    "name": "South Plainfield High School",
    "conferenceCard": true,
@@ -15115,6 +16028,17 @@
    "districtId": "3412930",
    "state": "NJ",
    "sis": "Infinite Campus"
+  },
+  {
+   "slug": "samuel-slater-ms",
+   "name": "Samuel Slater Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Pawtucket",
+   "districtId": "4400840",
+   "state": "RI",
+   "sis": "PowerSchool"
   },
   {
    "slug": "samuel-yellin-es",
@@ -15632,6 +16556,17 @@
    "districtId": "2508860",
    "state": "MA",
    "sis": null
+  },
+  {
+   "slug": "smithfield-hs",
+   "name": "Smithfield High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Smithfield",
+   "districtId": "4400990",
+   "state": "RI",
+   "sis": "Infinite Campus"
   },
   {
    "slug": "snowden-intl-hs",
@@ -16976,6 +17911,17 @@
    "sis": "OnCourse"
   },
   {
+   "slug": "times2-mhs",
+   "name": "Times2 Middle/High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Providence",
+   "districtId": "4400900",
+   "state": "RI",
+   "sis": "Skyward"
+  },
+  {
    "slug": "timothy-edwards",
    "name": "Timothy Edwards School",
    "conferenceCard": true,
@@ -16996,6 +17942,39 @@
    "districtId": "3416200",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "tiverton-hs",
+   "name": "Tiverton High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Tiverton",
+   "districtId": "4401050",
+   "state": "RI",
+   "sis": "Aspen/X2"
+  },
+  {
+   "slug": "tiverton-ms",
+   "name": "Tiverton Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Tiverton",
+   "districtId": "4401050",
+   "state": "RI",
+   "sis": "Aspen/X2"
+  },
+  {
+   "slug": "toll-gate-hs",
+   "name": "Toll Gate High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Warwick",
+   "districtId": "4401110",
+   "state": "RI",
+   "sis": null
   },
   {
    "slug": "tolland-hs",
@@ -17161,6 +18140,17 @@
    "districtId": "2511735",
    "state": "MA",
    "sis": null
+  },
+  {
+   "slug": "trinity-acad-per-ri",
+   "name": "Trinity Academy for the Performing Arts",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Trinity Academy for the Performing Arts",
+   "districtId": "4400018",
+   "state": "RI",
+   "sis": "Skyward"
   },
   {
    "slug": "trinity-day-acad",
@@ -17581,6 +18571,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "village-green-vi-ri",
+   "name": "Village Green Virtual",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Village Green Virtual",
+   "districtId": "4400025",
+   "state": "RI",
+   "sis": null
+  },
+  {
    "slug": "village-school-ma",
    "name": "Village School",
    "conferenceCard": true,
@@ -17601,6 +18602,17 @@
    "districtId": "0900002",
    "state": "CT",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "vincent-gallaghe-ri",
+   "name": "Vincent J. Gallagher Middle",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Smithfield",
+   "districtId": "4400990",
+   "state": "RI",
+   "sis": "Infinite Campus"
   },
   {
    "slug": "vineland-shs",
@@ -17656,6 +18668,17 @@
    "districtId": "2512420",
    "state": "MA",
    "sis": null
+  },
+  {
+   "slug": "w-cooley-acad-in-ri",
+   "name": "William B. Cooley High School & Academy of International Studies",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Providence",
+   "districtId": "4400900",
+   "state": "RI",
+   "sis": "Skyward"
   },
   {
    "slug": "w-du-bois-reg-ms",
@@ -18043,6 +19066,28 @@
    "sis": "Genesis"
   },
   {
+   "slug": "warwick-career-t-ri",
+   "name": "Warwick Career and Tech Center",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Warwick",
+   "districtId": "4401110",
+   "state": "RI",
+   "sis": null
+  },
+  {
+   "slug": "warwick-veterans-ms",
+   "name": "Warwick Veterans Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Warwick",
+   "districtId": "4401110",
+   "state": "RI",
+   "sis": null
+  },
+  {
    "slug": "washington-ms-ct",
    "name": "Washington Middle School",
    "conferenceCard": true,
@@ -18263,6 +19308,17 @@
    "sis": null
   },
   {
+   "slug": "west-broadway-ms",
+   "name": "West Broadway Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Providence",
+   "districtId": "4400900",
+   "state": "RI",
+   "sis": "Skyward"
+  },
+  {
    "slug": "west-brook-ms",
    "name": "West Brook Middle School",
    "conferenceCard": true,
@@ -18406,6 +19462,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "west-warwick-hs",
+   "name": "West Warwick High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "West Warwick",
+   "districtId": "4401140",
+   "state": "RI",
+   "sis": "Aspen/X2"
+  },
+  {
    "slug": "westampton-towns-nj",
    "name": "Westampton Township Middle School",
    "conferenceCard": true,
@@ -18448,6 +19515,39 @@
    "districtId": "0904980",
    "state": "CT",
    "sis": null
+  },
+  {
+   "slug": "westerly-hs",
+   "name": "Westerly High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Westerly",
+   "districtId": "4401170",
+   "state": "RI",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "westerly-ms",
+   "name": "Westerly Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Westerly",
+   "districtId": "4401170",
+   "state": "RI",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "western-hills-ms",
+   "name": "Western Hills Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Cranston",
+   "districtId": "4400240",
+   "state": "RI",
+   "sis": "Aspen/X2"
   },
   {
    "slug": "western-ms-ct",
@@ -18747,6 +19847,17 @@
    "sis": null
   },
   {
+   "slug": "wickford-ms",
+   "name": "Wickford Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "North Kingstown",
+   "districtId": "4400750",
+   "state": "RI",
+   "sis": "Aspen/X2"
+  },
+  {
    "slug": "wilbraham-middle",
    "name": "Wilbraham Middle",
    "conferenceCard": true,
@@ -18888,6 +19999,17 @@
    "districtId": "3406360",
    "state": "NJ",
    "sis": "RealTime"
+  },
+  {
+   "slug": "william-tolman-hs",
+   "name": "William E. Tolman High",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Pawtucket",
+   "districtId": "4400840",
+   "state": "RI",
+   "sis": "PowerSchool"
   },
   {
    "slug": "williamstown-hs-nj",
@@ -19041,6 +20163,17 @@
    "district": "Windsor Locks School District",
    "districtId": "0905250",
    "state": "CT",
+   "sis": null
+  },
+  {
+   "slug": "winman-ms",
+   "name": "Winman Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Warwick",
+   "districtId": "4401110",
+   "state": "RI",
    "sis": null
   },
   {
@@ -19284,6 +20417,50 @@
    "districtId": "3418330",
    "state": "NJ",
    "sis": null
+  },
+  {
+   "slug": "woonsocke-woonso-ri",
+   "name": "Woonsocket Middle School at Villa Nova",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Woonsocket",
+   "districtId": "4401200",
+   "state": "RI",
+   "sis": "Skyward"
+  },
+  {
+   "slug": "woonsocket-caree-ri",
+   "name": "Woonsocket Area Career and Technical Center",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Woonsocket",
+   "districtId": "4401200",
+   "state": "RI",
+   "sis": "Skyward"
+  },
+  {
+   "slug": "woonsocket-hs",
+   "name": "Woonsocket High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Woonsocket",
+   "districtId": "4401200",
+   "state": "RI",
+   "sis": "Skyward"
+  },
+  {
+   "slug": "woonsocket-middl-ri",
+   "name": "Woonsocket Middle at Hamlet",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Woonsocket",
+   "districtId": "4401200",
+   "state": "RI",
+   "sis": "Skyward"
   },
   {
    "slug": "worcester-altern-ma",
