@@ -46,6 +46,15 @@ Then `node scripts/promote-districts.js <ST>` (twice around the gate, so discs l
 **Logo gap pass:** every district the gate still blocks goes to a second, focused
 logo agent pass (SVG, crop, per-school mascots). Don't stop at the first pass.
 
+**A middle school must not print its high school's mascot.** Agents often return the
+high school's MaxPreps mascot as the district logo, or copy it onto the middle school.
+Before the gate, move such a district logo onto the high school(s) only and drop any
+middle-school copy, so the middle school gets its own mark from the gap pass or an
+initials badge. A combined middle/high school (same building: same CCD phone as the high
+school, or "Middle High" / "Jr.-Sr." in the name) keeps the shared mascot. Watch
+`<ST>-logo-overrides.json`: `apply_logo_picks.py` merges into it, so a stale copy from an
+earlier pass survives a re-merge (NH, 2026-12-03).
+
 Initials badges (`initials_logo.py`) go LAST: any later `apply_logo_picks.py` run
 rewrites `<ST>-logo-overrides.json` and drops them. Re-run initials after it, then the
 gate with `--upload` (without it the tile discs are never published and cards fail).
@@ -77,7 +86,14 @@ rather than printing an empty badge.
 
 **Check every card by eye** before quahog (agents with contact sheets): wrong logo,
 empty badge, wrong photo, unreadable text. Fix the data (blocked logos, photo review
-flags, holds), not just the card.
+flags, holds), not just the card. A card held for a clipped, washed-out or stock-looking
+badge, or a middle school showing its high school's mark, usually just needs an initials
+badge: `initials_logo.py <ST> --slugs a,b` (then promote, gate, promote, re-render those
+with `make-conference-cards.js --slugs`).
+
+**Names:** the CCD adds suffixes such as "(H)", "(M)", "(Elem)", "(High School)" to tell
+one building's two records apart. Strip them through `data/national/name-fixes.json` and
+`scripts/fix-truncated-names.js` before rendering; two cards with the same name are fine.
 
 ## 5. Quahog (moov-print)
 Back up (`backup_quahog.py`), check no Storage or record collisions, upload the PNGs to

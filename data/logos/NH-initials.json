@@ -1,0 +1,455 @@
+{
+ "note": "Schools given a generated initials badge as a last resort (scripts/card/initials_logo.py).",
+ "schools": {
+  "acad-sci-design-nh": {
+   "initials": "ASD",
+   "name": "Academy for Science and Design Charter School",
+   "primary": "#2b3a4a",
+   "secondary": "#7cb342",
+   "why": [
+    "card-check"
+   ]
+  },
+  "acad-sci-nashua-nh": {
+   "initials": "ASD",
+   "name": "Academy for Science and Design Charter School",
+   "primary": "#2b3a4a",
+   "secondary": "#7cb342",
+   "why": [
+    "card-check"
+   ]
+  },
+  "arts-acad-new-ha-nh": {
+   "initials": "AAN",
+   "name": "Arts Academy of New Hampshire Chartered Public High School",
+   "primary": "#73308a",
+   "secondary": "#515151",
+   "why": [
+    "gate"
+   ]
+  },
+  "bedford-hs-nh": {
+   "initials": "B",
+   "name": "Bedford High School",
+   "primary": "#1e1e77",
+   "secondary": "#9494bb",
+   "why": [
+    "gate"
+   ]
+  },
+  "belmont-ms-nh": {
+   "initials": "B",
+   "name": "Belmont Middle School",
+   "primary": "#8e0411",
+   "secondary": "#000000",
+   "why": [
+    "gate"
+   ]
+  },
+  "brentwood-acad": {
+   "initials": "BA",
+   "name": "Brentwood Academy",
+   "primary": "#4b2e83",
+   "secondary": "#1d3f8f",
+   "why": [
+    "gate"
+   ]
+  },
+  "brian-mccarthy-ms": {
+   "initials": "BSM",
+   "name": "Brian S. McCarthy Middle School",
+   "primary": "#4b2e83",
+   "secondary": "#1d3f8f",
+   "why": [
+    "gate"
+   ]
+  },
+  "captain-samuel-d-nh": {
+   "initials": "CSD",
+   "name": "Captain Samuel Douglass Academy",
+   "primary": "#002860",
+   "secondary": "#afaab3",
+   "why": [
+    "gate"
+   ]
+  },
+  "crescent-lake": {
+   "initials": "CL",
+   "name": "Crescent Lake School",
+   "primary": "#016132",
+   "secondary": "#999999",
+   "why": [
+    "gate"
+   ]
+  },
+  "csi-charter": {
+   "initials": "CC",
+   "name": "CSI Charter School",
+   "primary": "#800000",
+   "secondary": "#5c0000",
+   "why": [
+    "gate"
+   ]
+  },
+  "david-cawley-ms": {
+   "initials": "DRC",
+   "name": "David R. Cawley Middle School",
+   "primary": "#68935e",
+   "secondary": "#e21f26",
+   "why": [
+    "card-check"
+   ]
+  },
+  "dover-ms-nh": {
+   "initials": "D",
+   "name": "Dover Middle School",
+   "primary": "#004d1d",
+   "secondary": "#2a5e49",
+   "why": [
+    "card-check"
+   ]
+  },
+  "epping-ms": {
+   "initials": "E",
+   "name": "Epping Middle School",
+   "primary": "#1a406d",
+   "secondary": "#034cb2",
+   "why": [
+    "missing"
+   ]
+  },
+  "fairgrounds-ms": {
+   "initials": "F",
+   "name": "Fairgrounds Middle School",
+   "primary": "#4b2e83",
+   "secondary": "#1d3f8f",
+   "why": [
+    "gate"
+   ]
+  },
+  "frances-richmond": {
+   "initials": "FCR",
+   "name": "Frances C. Richmond School",
+   "primary": "#660033",
+   "secondary": "#24000f",
+   "why": [
+    "gate"
+   ]
+  },
+  "haverhill-cooper-nh": {
+   "initials": "HC",
+   "name": "Haverhill Cooperative Middle School",
+   "primary": "#0000f8",
+   "secondary": "#121064",
+   "why": [
+    "gate"
+   ]
+  },
+  "hollis-brookline-ms": {
+   "initials": "HB",
+   "name": "Hollis-Brookline Middle School",
+   "primary": "#002860",
+   "secondary": "#afaab3",
+   "why": [
+    "missing"
+   ]
+  },
+  "hollis-upper-es": {
+   "initials": "H",
+   "name": "Hollis Upper Elementary School",
+   "primary": "#002860",
+   "secondary": "#afaab3",
+   "why": [
+    "gate"
+   ]
+  },
+  "hudson-memorial": {
+   "initials": "HM",
+   "name": "Hudson Memorial School",
+   "primary": "#285090",
+   "secondary": "#006838",
+   "why": [
+    "gate"
+   ]
+  },
+  "iber-holmes-gove-ms": {
+   "initials": "IHG",
+   "name": "Iber Holmes Gove Middle School",
+   "primary": "#004818",
+   "secondary": "#000000",
+   "why": [
+    "gate"
+   ]
+  },
+  "inter-lakes-hs": {
+   "initials": "IL",
+   "name": "Inter-Lakes High School",
+   "primary": "#1d5693",
+   "secondary": "#c90b2d",
+   "why": [
+    "card-check"
+   ]
+  },
+  "james-mastricola-nh": {
+   "initials": "JM",
+   "name": "James Mastricola Upper Elementary School",
+   "primary": "#1b3a6b",
+   "secondary": "#a7a9ac",
+   "why": [
+    "gate"
+   ]
+  },
+  "kearsarge-reg-ms": {
+   "initials": "KR",
+   "name": "Kearsarge Regional Middle School",
+   "primary": "#2b2c5c",
+   "secondary": "#e6e092",
+   "why": [
+    "missing"
+   ]
+  },
+  "keene-hs": {
+   "initials": "K",
+   "name": "Keene High School",
+   "primary": "#010202",
+   "secondary": "#ff6600",
+   "why": [
+    "gate"
+   ]
+  },
+  "keene-ms": {
+   "initials": "K",
+   "name": "Keene Middle School",
+   "primary": "#010202",
+   "secondary": "#ff6600",
+   "why": [
+    "gate"
+   ]
+  },
+  "kingswood-reg-ms": {
+   "initials": "KR",
+   "name": "Kingswood Regional Middle School",
+   "primary": "#016132",
+   "secondary": "#999999",
+   "why": [
+    "missing"
+   ]
+  },
+  "lebanon-ms-nh": {
+   "initials": "L",
+   "name": "Lebanon Middle School",
+   "primary": "#500006",
+   "secondary": "#fae636",
+   "why": [
+    "gate"
+   ]
+  },
+  "lisbon-reg-hs": {
+   "initials": "LR",
+   "name": "Lisbon Regional School (High)",
+   "primary": "#000000",
+   "secondary": "#b9ae75",
+   "why": [
+    "gate"
+   ]
+  },
+  "lisbon-reg-ms": {
+   "initials": "LR",
+   "name": "Lisbon Regional School (Middle)",
+   "primary": "#000000",
+   "secondary": "#b9ae75",
+   "why": [
+    "gate"
+   ]
+  },
+  "londonderry-ms": {
+   "initials": "L",
+   "name": "Londonderry Middle School",
+   "primary": "#0b3d91",
+   "secondary": "#c8102e",
+   "why": [
+    "gate"
+   ]
+  },
+  "londonderry-shs": {
+   "initials": "L",
+   "name": "Londonderry Senior High School",
+   "primary": "#0b3d91",
+   "secondary": "#c8102e",
+   "why": [
+    "card-check"
+   ]
+  },
+  "making-comm-conn-nh": {
+   "initials": "MCC",
+   "name": "Making Community Connections Charter School - Monadnock",
+   "primary": "#124467",
+   "secondary": "#2498e8",
+   "why": [
+    "card-check"
+   ]
+  },
+  "mckelvie-is": {
+   "initials": "M",
+   "name": "McKelvie Intermediate School",
+   "primary": "#1e1e77",
+   "secondary": "#9494bb",
+   "why": [
+    "gate"
+   ]
+  },
+  "merrimack-ms": {
+   "initials": "M",
+   "name": "Merrimack Middle School",
+   "primary": "#1b3a6b",
+   "secondary": "#a7a9ac",
+   "why": [
+    "gate"
+   ]
+  },
+  "merrimack-valley-ms": {
+   "initials": "MV",
+   "name": "Merrimack Valley Middle School",
+   "primary": "#0b1f4b",
+   "secondary": "#9b1b1b",
+   "why": [
+    "gate"
+   ]
+  },
+  "monadnock-reg-ms": {
+   "initials": "MR",
+   "name": "Monadnock Regional Middle School",
+   "primary": "#007a33",
+   "secondary": "#1d1d1b",
+   "why": [
+    "gate"
+   ]
+  },
+  "n-country-ch-acad-h": {
+   "initials": "NCC",
+   "name": "North Country Charter Academy (H)",
+   "primary": "#1e6b4f",
+   "secondary": "#1d1d1b",
+   "why": [
+    "gate"
+   ]
+  },
+  "n-country-ch-acad-m": {
+   "initials": "NCC",
+   "name": "North Country Charter Academy (M)",
+   "primary": "#1e6b4f",
+   "secondary": "#1d1d1b",
+   "why": [
+    "gate"
+   ]
+  },
+  "newfound-mem-ms": {
+   "initials": "NM",
+   "name": "Newfound Memorial Middle School",
+   "primary": "#1f4d2b",
+   "secondary": "#1d1d1b",
+   "why": [
+    "gate"
+   ]
+  },
+  "next-charter": {
+   "initials": "NC",
+   "name": "Next Charter School",
+   "primary": "#0b3d7a",
+   "secondary": "#f26a21",
+   "why": [
+    "card-check"
+   ]
+  },
+  "nute-high-school": {
+   "initials": "N",
+   "name": "Nute High School",
+   "primary": "#5b4a8b",
+   "secondary": "#c8880a",
+   "why": [
+    "card-check"
+   ]
+  },
+  "nute-jhs": {
+   "initials": "N",
+   "name": "Nute Junior High School",
+   "primary": "#5b4a8b",
+   "secondary": "#c8880a",
+   "why": [
+    "card-check"
+   ]
+  },
+  "oyster-river-ms": {
+   "initials": "OR",
+   "name": "Oyster River Middle School",
+   "primary": "#1a5fb4",
+   "secondary": "#0b2a5b",
+   "why": [
+    "gate"
+   ]
+  },
+  "pennichuck-ms": {
+   "initials": "P",
+   "name": "Pennichuck Middle School",
+   "primary": "#4b2e83",
+   "secondary": "#1d3f8f",
+   "why": [
+    "gate"
+   ]
+  },
+  "ross-a-lurgio-ms": {
+   "initials": "RL",
+   "name": "Ross A. Lurgio Middle School",
+   "primary": "#1e1e77",
+   "secondary": "#9494bb",
+   "why": [
+    "gate"
+   ]
+  },
+  "seabrook-ms": {
+   "initials": "S",
+   "name": "Seabrook Middle School",
+   "primary": "#1a0f4d",
+   "secondary": "#a8c0d8",
+   "why": [
+    "gate"
+   ]
+  },
+  "somersworth-ms": {
+   "initials": "S",
+   "name": "Somersworth Middle School",
+   "primary": "#4890c0",
+   "secondary": "#5a2d0c",
+   "why": [
+    "gate"
+   ]
+  },
+  "timberlane-reg-ms": {
+   "initials": "TR",
+   "name": "Timberlane Regional Middle School",
+   "primary": "#780000",
+   "secondary": "#000000",
+   "why": [
+    "gate"
+   ]
+  },
+  "weare-ms": {
+   "initials": "W",
+   "name": "Weare Middle School",
+   "primary": "#1b1b3a",
+   "secondary": "#483078",
+   "why": [
+    "gate"
+   ]
+  },
+  "woodbury-school": {
+   "initials": "W",
+   "name": "Woodbury School",
+   "primary": "#1860c0",
+   "secondary": "#006090",
+   "why": [
+    "gate"
+   ]
+  }
+ }
+}

@@ -83,6 +83,9 @@ def badge(text, primary, secondary, size=600):
 def main():
     st = sys.argv[1].upper()
     dry = "--dry-run" in sys.argv
+    # --slugs a,b: badges for schools the card check rejected (clipped crop, stock-looking
+    # mark, a high school's mascot on a middle school) even though the gate passed them.
+    only = set(sys.argv[sys.argv.index("--slugs") + 1].split(",")) if "--slugs" in sys.argv else None
     qa = json.loads((ROOT / f"data/logos/{st}.json").read_text())["schools"]
     hand = json.loads((ROOT / "data/schools.json").read_text())
     promoted = json.loads((ROOT / "data/schools-district.json").read_text())["schools"]
@@ -90,7 +93,11 @@ def main():
     picks = {}
     for slug, r in qa.items():
         issues = set(r.get("issues", []))
-        if not issues or not issues <= FIXABLE:
+        if only is not None:
+            if slug not in only:
+                continue
+            issues = issues or {"card-check"}
+        elif not issues or not issues <= FIXABLE:
             continue
         rec = hand.get(r.get("hand")) if r.get("hand") else promoted.get(slug)
         colors = (rec or {}).get("colors") or {}
@@ -122,9 +129,13 @@ def main():
                                  f"?alt=media&token={TOKEN}")
     ov["overrides"] = dict(sorted(ov["overrides"].items()))
     ov_f.write_text(json.dumps(ov, indent=1) + "\n")
-    (ROOT / f"data/logos/{st}-initials.json").write_text(json.dumps(
+    ini_f = ROOT / f"data/logos/{st}-initials.json"
+    prev = json.loads(ini_f.read_text())["schools"] if ini_f.exists() else {}
+    # Merge: a later run (or a --slugs run) must not drop badges an earlier run made.
+    keep = {s: p for s, p in prev.items() if "initials%2F" + s + ".png" in ov["overrides"].get(s, "")}
+    ini_f.write_text(json.dumps(
         {"note": "Schools given a generated initials badge as a last resort (scripts/card/initials_logo.py).",
-         "schools": picks}, indent=1) + "\n")
+         "schools": dict(sorted({**keep, **picks}.items()))}, indent=1) + "\n")
     print(f"published {len(picks)} badges to public/school-logos/{st.lower()}/initials/")
 
 
