@@ -1,0 +1,1828 @@
+{
+ "state": "NH",
+ "note": "Branded by research agents from the districts' own sites (scripts/merge-agent-districts.js); every logo still goes through scripts/card/logo_qa.py.",
+ "districts": {
+  "3300003": {
+   "district": "John Stark Regional School District",
+   "state": "NH",
+   "domain": "sau24.org",
+   "url": "https://www.sau24.org/",
+   "colors": {
+    "primary": "#1c256f",
+    "secondary": "#c80000"
+   },
+   "logo": "https://image.maxpreps.io/school-mascot/b/b/0/bb04a8b3-c0af-405a-9a9d-236830651072.gif?version=637063816800000000&format=png",
+   "logoNote": "John Stark Generals 'JS' monogram, MaxPreps 408x400. SAU 24 lockup (272x114) too small/wide",
+   "evidence": [
+    "own-zip:03281",
+    "own-phone:529-7675",
+    "title 'School Administrative Unit 24'"
+   ],
+   "source": "agent"
+  },
+  "3300017": {
+   "district": "Exeter Region Cooperative School District",
+   "state": "NH",
+   "domain": "sau16.org",
+   "url": "https://www.sau16.org/en-US",
+   "colors": {
+    "primary": "#233e75",
+    "secondary": "#44b0cc"
+   },
+   "logo": "https://cdn.schoolblocks.com/organizations/d2e0719b-2e84-48f9-9483-97ce54f055fa/d2e0719b-2e84-48f9-9483-97ce54f055fa_favicon_17569086533646169.png",
+   "logoNote": "SAU 16 \"We Are 16\" circular mark (black), 1442x1442; Exeter HS Blue Hawk in schoolLogos (MaxPreps 512x512)",
+   "evidence": [
+    "own-zip:03833",
+    "own-phone:(603) 775-8400",
+    "footer: 30 Linden St, Exeter, NH 03833"
+   ],
+   "source": "agent"
+  },
+  "3300030": {
+   "district": "North Country Charter Academy",
+   "state": "NH",
+   "domain": "northcountrycharteracademy.com",
+   "url": "https://www.northcountrycharteracademy.com/",
+   "colors": {
+    "primary": "#1e6b4f",
+    "secondary": "#1d1d1b"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fnh%2F714226fe1730cab8.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: North Country Academy lockup from the school's own site header, 1460x649; the compass-rose badge on the left (~590x590) is the mark, wordmark to its right. Serves both H and M records (same school).",
+   "evidence": [
+    "own-zip:03561 and own phone (603)444-1535 on homepage"
+   ],
+   "source": "agent"
+  },
+  "3300035": {
+   "district": "Gorham Randolph Shelburne Cooperative School District",
+   "state": "NH",
+   "domain": "sau20.org",
+   "url": "https://www.sau20.org/",
+   "colors": {
+    "primary": "#163a64",
+    "secondary": "#60b0e8"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fnh%2Fa1a2f55e3387ff08.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: SAU 20 circular mountain badge + wordmark lockup 884x269; crop: mark is on the left (badge ~198px)",
+   "evidence": [
+    "own-zip:03581 on page",
+    "title 'School Administrative Unit 20'"
+   ],
+   "source": "agent"
+  },
+  "3300040": {
+   "district": "Academy for Science and Design Charter School",
+   "state": "NH",
+   "domain": "asdnh.org",
+   "url": "https://www.asdnh.org/",
+   "colors": {
+    "primary": "#2b3a4a",
+    "secondary": "#7cb342"
+   },
+   "logo": "https://www.asdnh.org/images/logo/apple-touch-icon.png",
+   "logoNote": "atom mark from ASD logo (apple-touch-icon), 180x180 (trim 165x174); full lockup https://www.asdnh.org/images/asd-logo-tighter.png is 4.3:1",
+   "evidence": [
+    "own-zip:03063",
+    "own-phone:(603)595-4705",
+    "footer: 9 Townsend West, Nashua, NH 03063"
+   ],
+   "source": "agent"
+  },
+  "3300041": {
+   "district": "CSI Charter School",
+   "state": "NH",
+   "domain": "csicharterschool.org",
+   "url": "https://www.csicharterschool.org/",
+   "colors": {
+    "primary": "#800000",
+    "secondary": "#5c0000"
+   },
+   "logo": null,
+   "logoNote": "Google Sites page with no logo or mark of any kind; colours are the site theme maroon (low confidence)",
+   "evidence": [
+    "About Us page: \"state funded public chartered high school located in Penacook NH\"",
+    "name match CSI Charter School"
+   ],
+   "source": "agent"
+  },
+  "3300043": {
+   "district": "Ledyard Charter School",
+   "state": "NH",
+   "domain": "ledyardcharterschool.com",
+   "url": "https://www.ledyardcharterschool.com/",
+   "colors": {
+    "primary": "#2a486a",
+    "secondary": "#0b2238"
+   },
+   "logo": "https://static.wixstatic.com/media/8d7321_c5c857d6075749d1a10d2f7f5c2e7aa6~mv2.png",
+   "logoNote": "circular badge: river through open book, 'LEDYARD CHARTER SCHOOL', 591x595 Wix original (site icon)",
+   "evidence": [
+    "own-zip:03766",
+    "own-phone:727-4772",
+    "old site ledyardcharterschool.org links 'Visit Our New Website' to ledyardcharterschool.com"
+   ],
+   "source": "agent"
+  },
+  "3300048": {
+   "district": "Great Bay Charter School",
+   "state": "NH",
+   "domain": "greatbaycharterschool.org",
+   "url": "https://greatbaycharterschool.org/",
+   "colors": {
+    "primary": "#003080",
+    "secondary": "#c8a048"
+   },
+   "logo": "https://greatbaycharterschool.org/wp-content/uploads/2024/04/cropped-gbcs-logo-424.png",
+   "logoNote": "tree-in-hands mark over 'Great Bay Charter School' wordmark, 512x512 (trim 402x333); crop: mark is on top",
+   "evidence": [
+    "own-zip:03833",
+    "own-phone:519-9003"
+   ],
+   "source": "agent"
+  },
+  "3300049": {
+   "district": "Prospect Mountain JMA School District",
+   "state": "NH",
+   "domain": "pmhs.pmsau.nh.gov",
+   "url": "https://www.pmhs.pmsau.nh.gov/o/pmhs",
+   "colors": {
+    "primary": "#3a1f4d",
+    "secondary": "#8a8a8a"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fnh%2F933d0a2765d772d1.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: lockup 3351x300 \"The Prospect Mountain Schools\": crop: mark is on the left (mountain mark ~503x290). MaxPreps Timberwolves image is a boys-soccer variant, rejected",
+   "evidence": [
+    "SAU office footer 252 Suncook Valley Rd, Alton, NH 03809",
+    "Wikipedia + NHIAA list pmhs.pmsau.org; old pmhschool.com now redirects to pmhs.pmsau.org",
+    "pmhs.pmsau.org 301 -> pmhs.pmsau.nh.gov"
+   ],
+   "source": "agent"
+  },
+  "3300616": {
+   "district": "Milton School District",
+   "state": "NH",
+   "domain": "nhsau64.gov",
+   "url": "https://www.nhsau64.gov/",
+   "colors": {
+    "primary": "#5b4a8b",
+    "secondary": "#c8880a"
+   },
+   "logo": null,
+   "logoNote": "site behind a JS \"Client Challenge\" (blocked); Nute ram head (lavender on pale lavender square, MaxPreps 548x432) in schoolLogos for both Nute entries. Colours from MaxPreps record (purple/gold)",
+   "evidence": [
+    "search: nhsau64.gov pages give \"Milton School District SAU 64, 20 School Street, Milton, NH 03851\" (own zip)",
+    "site hosts Nute Middle High School pages (/o/nmhs/)"
+   ],
+   "source": "agent"
+  },
+  "3301470": {
+   "district": "Amherst School District",
+   "state": "NH",
+   "domain": "sau39.org",
+   "url": "https://www.sau39.org/",
+   "colors": {
+    "primary": "#aa1e2d",
+    "secondary": "#1f1f1f"
+   },
+   "logo": "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQeAy3QlSLgev6pRYCS6bWZeOtFd9pFQXVxuoiwQ7qCM81m3dW-aOgpS4jpKhhi4DP6y4yABx7CG9msGKsEsHf9CVep0cuTQ52UPcaTkB5u98JJ1qArFFZ7HQ04mk3osmu0yg0BaRCZs8-Ek0MjEXWaVHwaQseK6pQ_xyfpTmfGkMxooJr9JzxgyJCInD8s=w16383",
+   "logoNote": "Amherst Middle School \"A\" with hawk (og:image of ams.sau39.org), 1834x1785 (trim 1430x1315). Google Sites image URL (sitesv-images-rt) - may expire, re-host when pulling",
+   "evidence": [
+    "own-zip:03031",
+    "own-phone:(603)673-8944 on ams.sau39.org",
+    "SAU 39 footer: 1 School Street, Amherst, NH 03031",
+    "SAU site lists Amherst School Board"
+   ],
+   "source": "agent"
+  },
+  "3301650": {
+   "district": "Barrington School District",
+   "state": "NH",
+   "domain": "sau74.org",
+   "url": "https://www.sau74.org/",
+   "colors": {
+    "primary": "#556b2f",
+    "secondary": "#f2c94c"
+   },
+   "logo": "https://cdnsm5-ss19.sharpschool.com/UserFiles/Servers/Server_811787/Image/logo/District%20Logo%202022-11-16%20transparent.png",
+   "logoNote": "circular seal (tree, \"Giving students roots and wings\"), 163x177 (trim 150x153, borderline); yellow-background version at Templates/favicon/apple-touch-icon.png 180x180",
+   "evidence": [
+    "own-zip:03825",
+    "footer: 572 Calef Highway, Barrington, NH 03825",
+    "title: Barrington School District"
+   ],
+   "source": "agent"
+  },
+  "3301740": {
+   "district": "Bedford School District",
+   "state": "NH",
+   "domain": "sites.google.com/bedfordnhk12.net/sau-25-bedford-school-district",
+   "url": "https://sites.google.com/bedfordnhk12.net/sau-25-bedford-school-district/home",
+   "colors": {
+    "primary": "#1e1e77",
+    "secondary": "#9494bb"
+   },
+   "logo": "https://sites.google.com/sitesv-images-rt/APXyLQeZuSi7n3YSHj2DyBNQKUtINx2xIuou9rphvaApMptrjbCqddUqeHHcbkTDbJFBPrzteeof7aWhCZVHjT37txQ7xEuXLbBFK7Ex2y2dDFGNAbNZiybjVrb9YTi9PtjMPUDCq4pkodADiqaupBjt7JKyGjBg4HxQ-9pMObqkXePXdvdvgCTMH4ibd1FtPxg=w16383",
+   "logoNote": "Bedford School District seal (\"A Community of Learners\", family figures, laurels, banner), 1061x1125 navy. Google Sites image URL - may expire, re-host when pulling. MaxPreps Bedford bulldog is only 123px (fails)",
+   "evidence": [
+    "own-zip:03110",
+    "page: Bedford School District, 103 County Road, Bedford, NH 03110",
+    "old domain sau25.net no longer responds; district Google Site on its own bedfordnhk12.net Workspace domain"
+   ],
+   "source": "agent"
+  },
+  "3301860": {
+   "district": "Berlin School District",
+   "state": "NH",
+   "domain": "sau3.org",
+   "url": "https://www.sau3.org/",
+   "colors": {
+    "primary": "#cd0304",
+    "secondary": "#070707"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/14224/logo/15633/Berlin__NH_logo_template_300.png",
+   "logoNote": "Berlin Public Schools climber/mountain mark, 1200x1200 (trim 832x1106), black only; BMHS Mountaineer \"M\" circle in schoolLogos (1200x1200)",
+   "evidence": [
+    "own-zip:03570",
+    "own-phone:603-752-4122",
+    "footer: 193 Pine Street, Berlin NH 03570",
+    "sau3.org is behind a JS challenge; content read from the same Apptegy site at berlinpublicschoolsnh.sites.thrillshare.com"
+   ],
+   "source": "agent"
+  },
+  "3301950": {
+   "district": "Bow School District",
+   "state": "NH",
+   "domain": "sau67nh.gov",
+   "url": "https://www.sau67nh.gov/en-US",
+   "colors": {
+    "primary": "#0b1d6f",
+    "secondary": "#ffcf00"
+   },
+   "logo": "https://cdn.schoolblocks.com/organizations/ad670f56-765d-4be1-b87a-ee46f1b97517/ad670f56-765d-4be1-b87a-ee46f1b97517_favicon_17417169204514217.png",
+   "logoNote": "SAU 67 leaf mark (navy/gold), 862x862 (trim 574x851); shared Bow & Dunbarton SAU mark; Bow HS falcon in schoolLogos (MaxPreps 566x400, word+mascot)",
+   "evidence": [
+    "own-zip:03304",
+    "footer: 55 Falcon Way, Bow, NH 03304",
+    "title: Bow & Dunbarton School Districts",
+    "sau67.org redirects here"
+   ],
+   "source": "agent"
+  },
+  "3302070": {
+   "district": "Brookline School District",
+   "state": "NH",
+   "domain": "sau41.org",
+   "url": "https://www.sau41.org/",
+   "colors": {
+    "primary": "#002860",
+    "secondary": "#afaab3"
+   },
+   "logo": null,
+   "logoNote": "Colours: SAU 41 / Hollis-Brookline navy and silver as already used for hollis-brookline-hs/ms in schools-district.json (not re-checked against sau41.org CSS: Cloudflare). No logo: sau41.org is behind Cloudflare and no CSDA mark found elsewhere.",
+   "evidence": [
+    "Brookline town site (brooklinenh.gov 'Schools - SAU 41 Office') lists Office of the Superintendent, 4 Lund Lane, Hollis NH 03049, (603) 324-5999, www.sau41.org",
+    "SAU 41 = Hollis SD + Brookline SD feeding Hollis Brookline Coop (sau41.org content)",
+    "Captain Samuel Douglass Academy: 24 Townsend Hill Rd, Brookline NH 03033, (603) 673-0122, grades 4-6; older directory lists its site under sites.sau41.org/brooklineschools/"
+   ],
+   "source": "agent"
+  },
+  "3302340": {
+   "district": "Claremont School District",
+   "state": "NH",
+   "domain": "sau6.org",
+   "url": "https://www.sau6.org/",
+   "colors": {
+    "primary": "#c3302d",
+    "secondary": "#282b30"
+   },
+   "logo": "https://files.smartsites.parentsquare.com/6591/New%20SAU%20Logo%20for%20Claremont%20%28post%20unity%20seperation%29%20-%20TRANSPARENT_1784201806.png",
+   "logoNote": "SAU6 Claremont laurel/book crest, 944x1115 (trim 788x974); Stevens HS cardinal in schoolLogos (copies Arizona Cardinals mark)",
+   "evidence": [
+    "own-zip:03743",
+    "own-phone:(603) 543-4250",
+    "footer: 165 Broad Street, Claremont, NH 03743"
+   ],
+   "source": "agent"
+  },
+  "3302400": {
+   "district": "Colebrook School District",
+   "state": "NH",
+   "domain": "sau7.org",
+   "url": "https://www.sau7.org/en-US",
+   "colors": {
+    "primary": "#056775",
+    "secondary": "#94c066"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fnh%2Ff1c8ecb9f5d33640.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: SAU7 lockup 1100x295; crop: mark is on the left (mountains/sun), wordmark \"SAU7\" on right",
+   "evidence": [
+    "own-zip:03576",
+    "footer: 21 Academy St, Colebrook, NH 03576",
+    "page lists Colebrook Academy & Elementary School, 27 Dumont St, Colebrook NH 03576"
+   ],
+   "source": "agent"
+  },
+  "3302460": {
+   "district": "Concord School District",
+   "state": "NH",
+   "domain": "sau8.org",
+   "url": "https://www.sau8.org/",
+   "colors": {
+    "primary": "#085bab",
+    "secondary": "#007137"
+   },
+   "logo": null,
+   "logoNote": "district mark is a wordmark only (\"CONCORD School District\" with swoosh, 814x300, 3:1) - fails; Concord HS seal used in schoolLogos (300x300 from chs.sau8.org header)",
+   "evidence": [
+    "own-zip:03301",
+    "footer: 38 Liberty St, Concord, NH 03301",
+    "title: Concord School District"
+   ],
+   "source": "agent"
+  },
+  "3302480": {
+   "district": "Contoocook Valley School District",
+   "state": "NH",
+   "domain": "conval.edu",
+   "url": "https://www.conval.edu/en-US",
+   "colors": {
+    "primary": "#282b70",
+    "secondary": "#f0d24a"
+   },
+   "logo": "https://cdn.schoolblocks.com/organizations/94a3e9a2-d5cc-4b2b-9f56-6d57cc0bd67e/771inw-ConVal%20School%20District%202023.png",
+   "logoNote": "circular CV seal, 940x940",
+   "evidence": [
+    "own-zip:03458",
+    "footer: 106 Hancock Rd, Peterborough, NH 03458",
+    "title: Contoocook Valley School District"
+   ],
+   "source": "agent"
+  },
+  "3302490": {
+   "district": "Conway School District",
+   "state": "NH",
+   "domain": "sau9.org",
+   "url": "https://www.sau9.org/",
+   "colors": {
+    "primary": "#2d2b27",
+    "secondary": "#efbb42"
+   },
+   "logo": "https://files.smartsites.parentsquare.com/10271/header_logo_img_m7l7tgig55mf5dnmfcd.png",
+   "logoNote": "circular SAU#9 seal (mountains, eagle), 155x155 (just over minimum)",
+   "evidence": [
+    "own-zip:03818",
+    "footer: 176A Main Street, Conway, NH 03818"
+   ],
+   "source": "agent"
+  },
+  "3302610": {
+   "district": "Derry Cooperative School District",
+   "state": "NH",
+   "domain": "sau10.nh.gov",
+   "url": "https://www.sau10.nh.gov/",
+   "colors": {
+    "primary": "#0000fe",
+    "secondary": "#5a5afe"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fnh%2Fba31b731998ff9db.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: DC monogram lockup 8333x2275 JPG; crop: mark is on the left (blue circle \"DC\"), wordmark right",
+   "evidence": [
+    "own-zip:03038",
+    "footer: 28 South Main Street, Derry, NH 03038",
+    "title: Derry Cooperative School District",
+    "sau10.org redirects here"
+   ],
+   "source": "agent"
+  },
+  "3302640": {
+   "district": "Dover School District",
+   "state": "NH",
+   "domain": "sau11.nh.gov",
+   "url": "https://www.sau11.nh.gov/",
+   "colors": {
+    "primary": "#004d1d",
+    "secondary": "#2a5e49"
+   },
+   "logo": "https://www.sau11.nh.gov/pics/header_logo.png",
+   "logoNote": "Dover Green Wave wave+wordmark, 194x106 (aspect 1.83; small but over 150)",
+   "evidence": [
+    "own-zip:03820",
+    "footer: 61 Locust Street, Suite 409, Dover, NH 03820",
+    "dover.k12.nh.us redirects here"
+   ],
+   "source": "agent"
+  },
+  "3302670": {
+   "district": "Dresden School District",
+   "state": "NH",
+   "domain": "sau70.org",
+   "url": "https://www.sau70.org/",
+   "colors": {
+    "primary": "#660033",
+    "secondary": "#24000f"
+   },
+   "logo": null,
+   "logoNote": "sau70.org is behind Cloudflare (403 to curl and WebFetch), so no district mark could be viewed; Hanover HS mascot from MaxPreps (346x346 bear) in schoolLogos - MaxPreps lists Hanover as \"Bears\" though the school is widely known as the Marauders: check by eye",
+   "evidence": [
+    "own-zip:03755 (SAU 70, 41 Lebanon Street, Hanover, NH 03755 per search/SAU documents)",
+    "search: sau70.org pages for Dresden/Hanover High/Richmond Middle (hhs.sau70.org, rms.sau70.org)"
+   ],
+   "source": "agent"
+  },
+  "3302880": {
+   "district": "Epping School District",
+   "state": "NH",
+   "domain": "sau14.org",
+   "url": "https://www.sau14.org/",
+   "colors": {
+    "primary": "#1a406d",
+    "secondary": "#034cb2"
+   },
+   "logo": null,
+   "logoNote": "district compass-rose lockup only 267x93 (mark ~91px) - too small; Epping Blue Devil (MaxPreps 504x504) in schoolLogos for the middle-high school",
+   "evidence": [
+    "own-zip:03042",
+    "footer: 213 Main Street, Epping, NH 03042",
+    "title: Epping School District"
+   ],
+   "source": "agent"
+  },
+  "3302990": {
+   "district": "Fall Mountain Regional School District",
+   "state": "NH",
+   "domain": "sau60.org",
+   "url": "https://www.sau60.org/",
+   "colors": {
+    "primary": "#8c1b36",
+    "secondary": "#4d202c"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/12990/logo/14563/combinedlogoe.png",
+   "logoNote": "FMRSD shield seal, 220x260 (trim 217x252); FMRHS wildcat in schoolLogos (MaxPreps 313x313, trim 262x184)",
+   "evidence": [
+    "own-zip:03602",
+    "own-phone:603-835-0006",
+    "footer: 122 NH Route 12A, Langdon, New Hampshire 03602",
+    "sau60.org is behind a JS challenge; content read from the same Apptegy site at sau60nh.sites.thrillshare.com"
+   ],
+   "source": "agent"
+  },
+  "3303000": {
+   "district": "Farmington School District",
+   "state": "NH",
+   "domain": "sau61.org",
+   "url": "https://www.sau61.org/",
+   "colors": {
+    "primary": "#d8731e",
+    "secondary": "#040302"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fnh%2Fa513f9c19e0b4976.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: Farmington tiger head, SAU 61 site header logo; PNG 684x166 canvas, mark trims to 172x166 (transparent padding to the right - trim before use). Downloads fine as image/png (earlier 'unreadable' did not reproduce). Bigger alternative with wordmark: https://assets-rst7.rschooltoday.com/rst7files/uploads/sites/1643/2026/06/farmingtonseniorhighschool_bigteams.gif (300x300, tiger above 'FARMINGTON TIGERS', crop-top) from farmingtonathletics.org.",
+   "evidence": [
+    "own-zip:03835",
+    "footer: 35 School Street, Farmington, NH 03835",
+    "title: Farmington School District (SAU61)"
+   ],
+   "source": "agent"
+  },
+  "3303090": {
+   "district": "Franklin School District",
+   "state": "NH",
+   "domain": "sau18.nh.gov",
+   "url": "https://www.sau18.nh.gov/",
+   "colors": {
+    "primary": "#0e36a1",
+    "secondary": "#c8880a"
+   },
+   "logo": null,
+   "logoNote": "sau18.nh.gov (Apptegy) is behind a JS challenge and its thrillshare alias was not found, so no district mark could be viewed; Franklin HS Golden Tornadoes (MaxPreps 418x360, word arc + mascot) in schoolLogos",
+   "evidence": [
+    "own-zip:03235 (SAU #18, 119 Central St, Franklin, NH 03235 per indexed site pages)",
+    "sau18.org redirects to sau18.nh.gov",
+    "title: Franklin Schools SAU #18"
+   ],
+   "source": "agent"
+  },
+  "3303180": {
+   "district": "Gilford School District",
+   "state": "NH",
+   "domain": "sau73nh.gov",
+   "url": "https://www.sau73nh.gov/en-US",
+   "colors": {
+    "primary": "#173877",
+    "secondary": "#c8880a"
+   },
+   "logo": "https://cdn.schoolblocks.com/organizations/3d126112-3bd6-4313-a900-580a770b58b3/3d126112-3bd6-4313-a900-580a770b58b3_icon_17023192332562525.png",
+   "logoNote": "Gilford School District crest (lake/mountain, book, SAU 73), 1080x1080",
+   "evidence": [
+    "own-zip:03249",
+    "footer: 2 Belknap Mountain Rd, Gilford, NH 03249",
+    "title: Gilford School District"
+   ],
+   "source": "agent"
+  },
+  "3303240": {
+   "district": "Goffstown School District",
+   "state": "NH",
+   "domain": "sau19.org",
+   "url": "https://www.goffstown.k12.nh.us/",
+   "colors": {
+    "primary": "#560c1b",
+    "secondary": "#8b5862"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fnh%2Fe5c3ee33565a09ca.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: SAU 19 seal + 'SAU #19' wordmark lockup 867x200; crop: mark is on the left (seal ~190px). Goffstown HS Grizzlies 'G' mascot given in schoolLogos",
+   "evidence": [
+    "goffstown.k12.nh.us redirects to sau19.org page titled 'Goffstown School District'",
+    "own-zip:03045 on page"
+   ],
+   "source": "agent"
+  },
+  "3303271": {
+   "district": "Virtual Learning Academy Charter School",
+   "state": "NH",
+   "domain": "vlacs.org",
+   "url": "https://vlacs.org/",
+   "colors": {
+    "primary": "#0275b6",
+    "secondary": "#f39a1b"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fnh%2F24aa064707db0464.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: VLACS own check-mark brand icon (not a CMS favicon), 512x512; full logo is SVG",
+   "evidence": [
+    "603-778-2500 on homepage"
+   ],
+   "source": "agent"
+  },
+  "3303287": {
+   "district": "Robert Frost Charter School",
+   "state": "NH",
+   "domain": "rfpcs.org",
+   "url": "https://www.rfpcs.org/",
+   "colors": {
+    "primary": "#1e4d2b",
+    "secondary": "#6b9a3a"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fnh%2F08613394e848c861.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: lockup 1512x303 (road/book mark + \"Robert Frost Chartered Public School\"): crop: mark is on the left (~367x303)",
+   "evidence": [
+    "contact page: 603-356-6332, PO Box 1038 Conway, NH 03818",
+    "robertfrostcharterschool.org redirects to rfpcs.org"
+   ],
+   "source": "agent"
+  },
+  "3303289": {
+   "district": "Making Community Connections Charter School",
+   "state": "NH",
+   "domain": "mc2school.org",
+   "url": "https://mc2school.org/",
+   "colors": {
+    "primary": "#124467",
+    "secondary": "#2498e8"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fnh%2F295e6cdf1224554a.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: lockup, black on transparent, 591x214 webp (trim 573x199); crop: mark is on the left (circular sunburst/network mark ~199px); full lockup aspect 2.88",
+   "evidence": [
+    "own-zip:03431 on homepage",
+    "title \"Public Charter School in Keene, NH\""
+   ],
+   "source": "agent"
+  },
+  "3303291": {
+   "district": "Next Charter School",
+   "state": "NH",
+   "domain": "nextcharterschool.org",
+   "url": "https://nextcharterschool.org/",
+   "colors": {
+    "primary": "#0b3d7a",
+    "secondary": "#f26a21"
+   },
+   "logo": "https://nextcharterschool.org/wp-content/uploads/2020/09/cropped-Ico-File-192x192.png",
+   "logoNote": "icon: open blue door (the door from the \"Next\" logo), 192x192 PNG, trim 92x170 (aspect 1.85). Full logo.png is only 149x100 with a thin wordmark. Weak but it is the school's own mark",
+   "evidence": [
+    "own-zip:03038 and own phone (603)437-6398 on homepage",
+    "title \"Home - Next Charter School\""
+   ],
+   "source": "agent"
+  },
+  "3303296": {
+   "district": "Arts Academy of New Hampshire Chartered Public High School",
+   "state": "NH",
+   "domain": "artsacademynh.org",
+   "url": "https://www.artsacademynh.org/",
+   "colors": {
+    "primary": "#73308a",
+    "secondary": "#515151"
+   },
+   "logo": "https://www.artsacademynh.org/uploads/5/0/2/5/50251835/web-logo-24-purple-bottom-spr.png",
+   "logoNote": "block lockup (purple \"ARTS\" box, \"Academy of New Hampshire\" beneath), 281x100, aspect 2.86 - over the 2.4 guide, review; no other mark found",
+   "evidence": [
+    "own-zip:03079",
+    "page: 19 Keewaydin Dr, Salem, NH 03079"
+   ],
+   "source": "agent"
+  },
+  "3303298": {
+   "district": "The Founders Academy Charter School",
+   "state": "NH",
+   "domain": "thefoundersacademy.org",
+   "url": "https://www.thefoundersacademy.org/",
+   "colors": {
+    "primary": "#303060",
+    "secondary": "#6b0f0f"
+   },
+   "logo": "https://cdnsm5-ss8.sharpschool.com/UserFiles/Servers/Server_1207585/Image/Founders-Logo2.png",
+   "logoNote": "round crest, 500x488",
+   "evidence": [
+    "(603) 952-4705 and 03103 on homepage"
+   ],
+   "source": "agent"
+  },
+  "3303301": {
+   "district": "Compass Classical Academy Charter School",
+   "state": "NH",
+   "domain": "compassclassicalacademy.com",
+   "url": "https://compassclassicalacademy.com/",
+   "colors": {
+    "primary": "#54819e",
+    "secondary": "#b13d30"
+   },
+   "logo": "https://compassclassicalacademy.com/wp-content/uploads/2025/08/CCA-Logo-Revised-simple.png",
+   "logoNote": "compass-rose roundel, 1080x1080",
+   "evidence": [
+    "own-zip:03276",
+    "own-phone:(603)729-3370 (tel: links)",
+    "page: 5 Elm Street, Northfield, NH 03276",
+    "read via WebFetch (curl to homepage timed out)"
+   ],
+   "source": "agent"
+  },
+  "3303308": {
+   "district": "Kreiva Academy Public Charter School",
+   "state": "NH",
+   "domain": "kreiva.org",
+   "url": "https://www.kreiva.org/",
+   "colors": {
+    "primary": "#302038",
+    "secondary": "#40a098"
+   },
+   "logo": "https://static.wixstatic.com/media/030666_d1cfa47eeb1e4e6cb13f459f11388844~mv2.png",
+   "logoNote": "three interlocking rings mark (teal/plum/grey), 1105x1097 Wix original",
+   "evidence": [
+    "own-zip:03104",
+    "own-phone:232-7974"
+   ],
+   "source": "agent"
+  },
+  "3303315": {
+   "district": "Spark Academy of Advanced Technologies",
+   "state": "NH",
+   "domain": "sparkacademynh.org",
+   "url": "https://www.sparkacademynh.org/",
+   "colors": {
+    "primary": "#2b5672",
+    "secondary": "#ff0426"
+   },
+   "logo": "https://static.wixstatic.com/media/8a997e_70f547df63e0448ba7eced328248c53d~mv2.png",
+   "logoNote": "\"SPARK Academy\" stacked wordmark with sunburst, 1728x1028 (1.7:1), WHITE on transparent: needs a dark badge background. Weak; second look advised",
+   "evidence": [
+    "footer Manchester, NH 03102",
+    "site phone (603) 945-9151 differs from CCD 316-1170"
+   ],
+   "source": "agent"
+  },
+  "3303318": {
+   "district": "Gathering Waters Charter School",
+   "state": "NH",
+   "domain": "gatheringwaterscharter.org",
+   "url": "https://www.gatheringwaterscharter.org/",
+   "colors": {
+    "primary": "#5b86a4",
+    "secondary": "#93b9ca"
+   },
+   "logo": "https://images.squarespace-cdn.com/content/v1/692cbc17a0bded05192abe9e/aee20329-513f-440b-8c09-7f696b7c6a10/LogoStacked.png",
+   "logoNote": "stacked logo (water-swirl mark over name), 1006x1003",
+   "evidence": [
+    "own-zip:03431",
+    "own-phone:(603) 733-8969",
+    "footer: 31 Washington Street, Keene, NH 03431"
+   ],
+   "source": "agent"
+  },
+  "3303330": {
+   "district": "Governor Wentworth Regional School District",
+   "state": "NH",
+   "domain": "gwrsd.org",
+   "url": "https://www.gwrsd.org/",
+   "colors": {
+    "primary": "#016132",
+    "secondary": "#999999"
+   },
+   "logo": null,
+   "logoNote": "[moved to high school only: a middle school must not print the HS mascot] Kingswood Knights knight-helmet mascot from MaxPreps 486x486 (trim 438x373). gwrsd.org is behind a Cloudflare challenge so the district header logo could not be read; colours from mascot",
+   "evidence": [
+    "site blocked to fetchers (Cloudflare); search snippets from gwrsd.org pages give '140 Pine Hill Road, Wolfeboro Falls, NH 03896, (603) 569-1658'",
+    "Wolfeboro + NH matches input town"
+   ],
+   "source": "agent"
+  },
+  "3303480": {
+   "district": "Hampstead School District",
+   "state": "NH",
+   "domain": "hampsteadschools.net",
+   "url": "https://www.hampsteadschools.net/",
+   "colors": {
+    "primary": "#053963",
+    "secondary": "#f04848"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/15460/logo/16426/Hampstead_logo_web.png",
+   "logoNote": "apple with 'H' monogram over open book, 378x350",
+   "evidence": [
+    "hampsteadschools.net serves an Apptegy bot challenge; read via its Apptegy mirror hampsteadnh.sites.thrillshare.com which links www.hampsteadschools.net",
+    "own-zip:03841",
+    "own-phone:329-6743"
+   ],
+   "source": "agent"
+  },
+  "3303510": {
+   "district": "Hampton School District",
+   "state": "NH",
+   "domain": "sau90.org",
+   "url": "https://www.sau90.org/",
+   "colors": {
+    "primary": "#1477c2",
+    "secondary": "#f89820"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/6556/logo/7781/logo_sau90.png",
+   "logoNote": "Hampton School District SAU 90 circular seal, 2180x2168",
+   "evidence": [
+    "sau90.org serves an Apptegy bot challenge; read via mirror hamptonsau90nh.sites.thrillshare.com (title 'Hampton School District SAU 90', links www.sau90.org)",
+    "own-zip:03842",
+    "SAU phone 926-4560"
+   ],
+   "source": "agent"
+  },
+  "3303660": {
+   "district": "Haverhill Cooperative School District",
+   "state": "NH",
+   "domain": "sau23.org",
+   "url": "https://www.sau23.org/",
+   "colors": {
+    "primary": "#0000f8",
+    "secondary": "#121064"
+   },
+   "logo": null,
+   "logoNote": "SAU 23 og:image lockup 586x182: black phoenix mark + 'SAU 23 EMPOWERING ALL'; crop: mark is on the left (~175px). Woodsville HS Engineers mascot in schoolLogos",
+   "evidence": [
+    "own-zip:03774 on page",
+    "title 'SAU 23'"
+   ],
+   "source": "agent"
+  },
+  "3303750": {
+   "district": "Hillsboro-Deering Cooperative School District",
+   "state": "NH",
+   "domain": "sau34.org",
+   "url": "https://sau34.org/en-US",
+   "colors": {
+    "primary": "#980b1a",
+    "secondary": "#333c4e"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fnh%2F5f09c4f42f4123a3.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: SAU #34 lockup 1500x310: small round seal + wordmark; crop: mark is on the left (~258px). HD Hillcats paw in schoolLogos is the stronger mark",
+   "evidence": [
+    "hdsd.org redirects to sau34.org",
+    "own-zip:03244",
+    "own-phone:464-1130",
+    "own-phone:464-1120"
+   ],
+   "source": "agent"
+  },
+  "3303780": {
+   "district": "Hinsdale School District",
+   "state": "NH",
+   "domain": "hnhsd.org",
+   "url": "https://www.hnhsd.org/",
+   "colors": {
+    "primary": "#0e4586",
+    "secondary": "#567daa"
+   },
+   "logo": "https://www.hnhsd.org/~hmhs/wp-content/uploads/2023/03/newPacer-1.jpg",
+   "logoNote": "Hinsdale Pacers horse mascot from the Middle/High School site, JPG 281x274; district home page has no logo",
+   "evidence": [
+    "title 'Hinsdale School District - Hinsdale, NH (SAU 92)'",
+    "own-zip:03451",
+    "SAU phone 336-5728 (input 336-5984 not on home page)"
+   ],
+   "source": "agent"
+  },
+  "3303840": {
+   "district": "Hollis School District",
+   "state": "NH",
+   "domain": "sau41.org",
+   "url": "https://www.sau41.org/",
+   "colors": {
+    "primary": "#002860",
+    "secondary": "#afaab3"
+   },
+   "logo": null,
+   "logoNote": "no logo: sau41.org is behind a Cloudflare challenge and Hollis Upper Elementary has no MaxPreps mascot; the HB Cavaliers mark belongs to the coop district, not Hollis SD. Colours borrowed from SAU 41 / HB (unverified against site CSS)",
+   "evidence": [
+    "site blocked to fetchers (Cloudflare); search snippets from sau41.org give '4 Lund Lane, Hollis, NH 03049' and list Hollis Upper Elementary",
+    "own-zip:03049 (via snippet)"
+   ],
+   "source": "agent"
+  },
+  "3303850": {
+   "district": "Hollis-Brookline Cooperative School District",
+   "state": "NH",
+   "domain": "sau41.org",
+   "url": "https://www.sau41.org/",
+   "colors": {
+    "primary": "#002860",
+    "secondary": "#afaab3"
+   },
+   "logo": null,
+   "logoNote": "[moved to high school only: a middle school must not print the HS mascot] Hollis-Brookline Cavaliers 'HB' oval with crossed sabres, MaxPreps 182x124 (aspect 1.47). sau41.org is behind a Cloudflare challenge so the SAU mark could not be read; colours from mascot",
+   "evidence": [
+    "site blocked to fetchers (Cloudflare); search snippets from sau41.org give SAU 41 office '4 Lund Lane, Hollis, NH 03049'",
+    "own-zip:03049 (via snippet)"
+   ],
+   "source": "agent"
+  },
+  "3303870": {
+   "district": "Hooksett School District",
+   "state": "NH",
+   "domain": "sau15.net",
+   "url": "https://hooksett.sau15.net/",
+   "colors": {
+    "primary": "#68935e",
+    "secondary": "#e21f26"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fnh%2Ff3f46dd9902f9fbb.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: green tree mark with white knockout 'SAU 15 Hooksett' text to its right, 234x175; tree alone trims to 140x175. crop: mark is on the left. Same tree used by Cawley MS",
+   "evidence": [
+    "title 'Hooksett School District'",
+    "own-zip:03106",
+    "own-phone:518-5047"
+   ],
+   "source": "agent"
+  },
+  "3303900": {
+   "district": "Hopkinton School District",
+   "state": "NH",
+   "domain": "hopkintonschools.org",
+   "url": "https://www.hopkintonschools.org/en-US",
+   "colors": {
+    "primary": "#0f5b30",
+    "secondary": "#05110a"
+   },
+   "logo": "https://cdn.schoolblocks.com/organizations/6a412efe-e16a-4e30-9a8c-c503c6b4dcdd/6a412efe-e16a-4e30-9a8c-c503c6b4dcdd_logo_17256453235412645.png",
+   "logoNote": "Hopkinton Hawks 'H' with hawk over 'HOPKINTON HAWKS' text, 301x387",
+   "evidence": [
+    "own-zip:03229",
+    "own-phone:746-4167",
+    "own-phone:746-4195"
+   ],
+   "source": "agent"
+  },
+  "3303930": {
+   "district": "Hudson School District",
+   "state": "NH",
+   "domain": "sau81.org",
+   "url": "https://www.sau81.org/",
+   "colors": {
+    "primary": "#285090",
+    "secondary": "#006838"
+   },
+   "logo": null,
+   "logoNote": "[moved to high school only: a middle school must not print the HS mascot] Alvirne Broncos horse-head mascot, MaxPreps 400x371. The Hudson SD seal (hudson-logo.jpg lockup, seal only 95px; favicon 144px) is too small, so the HS mascot stands in; colours from district seal",
+   "evidence": [
+    "title 'Hudson School District SAU81'",
+    "own-zip:03051"
+   ],
+   "source": "agent"
+  },
+  "3303960": {
+   "district": "Inter-Lakes Cooperative School District",
+   "state": "NH",
+   "domain": "interlakes.org",
+   "url": "https://www.interlakes.org/",
+   "colors": {
+    "primary": "#1d5693",
+    "secondary": "#c90b2d"
+   },
+   "logo": "https://image.maxpreps.io/school-mascot/a/6/7/a6781bde-83b2-4360-b87a-7c378e8a4eba.gif?version=637063816800000000&format=png",
+   "logoNote": "Inter-Lakes 'IL' monogram, MaxPreps 408x400. interlakes.org is behind a Cloudflare challenge so the header logo could not be read",
+   "evidence": [
+    "site blocked to fetchers (Cloudflare); search snippets from interlakes.org give '103 Main Street, Meredith, NH 03253' and ILMHS '1 Laker Lane, Meredith', 603-279-6162",
+    "own-zip:03253, own-phone:279-6162 (via snippet)"
+   ],
+   "source": "agent"
+  },
+  "3304030": {
+   "district": "Jaffrey-Rindge Cooperative School District",
+   "state": "NH",
+   "domain": "sau47.org",
+   "url": "https://www.sau47.org/",
+   "colors": {
+    "primary": "#72281f",
+    "secondary": "#f5b564"
+   },
+   "logo": "https://image.maxpreps.io/school-mascot/6/6/9/6690f239-ada6-4b58-8eea-2529f006ae2a.gif?version=638750569918837070&format=png",
+   "logoNote": "Conant oriole over 'CONANT' wordmark, MaxPreps 363x363 (trim 299x132); crop: mark is on top. District 'JR' monogram exists but is only 100x100 (SAU 47 100 px.png)",
+   "evidence": [
+    "title 'Jaffrey-Rindge Cooperative School District'",
+    "own-zip:03452",
+    "own-phone:532-8122"
+   ],
+   "source": "agent"
+  },
+  "3304040": {
+   "district": "Kearsarge Regional School District",
+   "state": "NH",
+   "domain": "kearsarge.org",
+   "url": "https://www.kearsarge.org/",
+   "colors": {
+    "primary": "#2b2c5c",
+    "secondary": "#e6e092"
+   },
+   "logo": null,
+   "logoNote": "[moved to high school only: a middle school must not print the HS mascot] Kearsarge cougar over 'KEARSARGE' banner, MaxPreps 500x313 (trim 400x278). kearsarge.org is behind a Cloudflare challenge",
+   "evidence": [
+    "site blocked to fetchers (Cloudflare); search snippets from kearsarge.org give KRHS '457 North Road, North Sutton, NH 03260', 603-927-4261 and KRMS 603-927-2100",
+    "own-zip:03260, own-phone:927-4261, 927-2100 (via snippet)"
+   ],
+   "source": "agent"
+  },
+  "3304050": {
+   "district": "Keene School District",
+   "state": "NH",
+   "domain": "sau29.org",
+   "url": "https://www.sau29.org/",
+   "colors": {
+    "primary": "#010202",
+    "secondary": "#ff6600"
+   },
+   "logo": null,
+   "logoNote": "[moved to high school only: a middle school must not print the HS mascot] Keene Blackbirds bird head, MaxPreps 385x385 (trim 333x185). sau29.org is behind a Cloudflare challenge",
+   "evidence": [
+    "site blocked to fetchers (Cloudflare); search snippets from sau29.org give SAU 29 '193 Maple Avenue, Keene, NH 03431'",
+    "own-zip:03431 (via snippet)"
+   ],
+   "source": "agent"
+  },
+  "3304140": {
+   "district": "Laconia School District",
+   "state": "NH",
+   "domain": "laconiaschools.org",
+   "url": "https://www.laconiaschools.org/",
+   "colors": {
+    "primary": "#cc0022",
+    "secondary": "#737272"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fnh%2F8ea357116a1e1cf7.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: Laconia School District logo: maroon 'L' in a ring lettered 'Laconia School District' / 'Ensuring success with every student, every day, in every way', feathers hanging left; 304x284 PNG from sau30.org (the district's current site). JUDGEMENT CALL: it is the district's own mark, but reuses the Sachems L-and-feathers motif.",
+   "evidence": [
+    "site blocked to fetchers (Cloudflare); search snippets from laconiaschools.org give SAU 30 '39 Harvard Street, Laconia, NH 03246'",
+    "own-zip:03246 (via snippet)"
+   ],
+   "source": "agent"
+  },
+  "3304230": {
+   "district": "Lebanon School District",
+   "state": "NH",
+   "domain": "sau88.net",
+   "url": "https://www.sau88.net/",
+   "colors": {
+    "primary": "#500006",
+    "secondary": "#fae636"
+   },
+   "logo": null,
+   "logoNote": "[moved to high school only: a middle school must not print the HS mascot] Lebanon Raiders block 'L', MaxPreps 408x400. sau88.net is behind a Cloudflare challenge",
+   "evidence": [
+    "site blocked to fetchers (Cloudflare); search snippets from sau88.net: 'Lebanon School District', '20 Seminary Hill, West Lebanon, NH 03784', lists Lebanon High and Lebanon Middle"
+   ],
+   "source": "agent"
+  },
+  "3304260": {
+   "district": "Lincoln-Woodstock Cooperative School District",
+   "state": "NH",
+   "domain": "lin-wood.org",
+   "url": "https://www.lin-wood.org/",
+   "colors": {
+    "primary": "#000000",
+    "secondary": "#a13336"
+   },
+   "logo": "https://image.maxpreps.io/school-mascot/4/6/4/464a981d-7e5f-465f-9927-48df1b8d113f.gif?version=638751325190666950&format=png",
+   "logoNote": "Lin-Wood Lumberjacks circular badge (lumberjack with axes, 'SINCE 1962'), MaxPreps 261x261 (trim 224x184). lin-wood.org is behind a Cloudflare challenge",
+   "evidence": [
+    "site blocked to fetchers (Cloudflare); search snippets from lin-wood.org give '72 Linwood Drive, Lincoln, NH 03251, (603) 745-2214'",
+    "own-zip:03251, own-phone:745-2214 (via snippet)"
+   ],
+   "source": "agent"
+  },
+  "3304290": {
+   "district": "Lisbon Regional School District",
+   "state": "NH",
+   "domain": "lisbon.k12.nh.us",
+   "url": "https://www.lisbon.k12.nh.us/",
+   "colors": {
+    "primary": "#000000",
+    "secondary": "#b9ae75"
+   },
+   "logo": null,
+   "logoNote": "no logo: lisbon.k12.nh.us is behind a Cloudflare challenge; MaxPreps Panthers mark is a 157x49 'LRS' wordmark (fails size and aspect). Colours from that mark, unverified",
+   "evidence": [
+    "site blocked to fetchers (Cloudflare); search snippets from lisbon.k12.nh.us give '25 Highland Avenue, Lisbon, NH 03585', 603-838-6672 and 603-838-5506",
+    "own-zip:03585, own-phone:838-5506 (via snippet)"
+   ],
+   "source": "agent"
+  },
+  "3304350": {
+   "district": "Litchfield School District",
+   "state": "NH",
+   "domain": "litchfieldsd.org",
+   "url": "https://www.litchfieldsd.org/",
+   "colors": {
+    "primary": "#981818",
+    "secondary": "#2860b0"
+   },
+   "logo": "https://www.litchfieldsd.org/sysimages/footer_logo.png",
+   "logoNote": "district mark: stylised figures (red/blue/orange) with stars and grad cap over 'Litchfield School District', 184x309 (trim 142x301, aspect 2.1). Campbell HS cougar on MaxPreps is only 108px",
+   "evidence": [
+    "own-zip:03052",
+    "own-phone:546-0300"
+   ],
+   "source": "agent"
+  },
+  "3304380": {
+   "district": "Littleton School District",
+   "state": "NH",
+   "domain": "sau84.org",
+   "url": "https://www.sau84.org/",
+   "colors": {
+    "primary": "#721011",
+    "secondary": "#a38b8b"
+   },
+   "logo": "https://www.sau84.org/pics/school_logo.png",
+   "logoNote": "'SAU 84 Littleton School District' text over NH state silhouette, 308x190 (aspect 1.65); text-heavy. Littleton HS Crusader helmet in schoolLogos",
+   "evidence": [
+    "title 'Littleton School District SAU 84'",
+    "own-zip:03561"
+   ],
+   "source": "agent"
+  },
+  "3304410": {
+   "district": "Londonderry School District",
+   "state": "NH",
+   "domain": "londonderry.org",
+   "url": "https://www.londonderry.org/",
+   "colors": {
+    "primary": "#0b3d91",
+    "secondary": "#c8102e"
+   },
+   "logo": null,
+   "logoNote": "district site is Google Sites; its header/og images are restricted googleusercontent URLs that return 403 to direct download, so no fetchable district mark. HS mascot (Lancer knight on horse, MaxPreps 458x458, trim 349x395) given in schoolLogos",
+   "evidence": [
+    "own-zip:03053 on homepage",
+    "title \"Londonderry School District\"",
+    "Aspen links nh-londonderry.myfollett.com"
+   ],
+   "source": "agent"
+  },
+  "3304590": {
+   "district": "Manchester School District",
+   "state": "NH",
+   "domain": "mansd.org",
+   "url": "https://www.mansd.org/",
+   "colors": {
+    "primary": "#003366",
+    "secondary": "#c8102e"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fnh%2Fdd00402c62a60b87.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: Manchester School District seal (schoolhouse M in a ring), reversed white on maroon, 773x773, from mansd.org homepage (site now readable). Maroon field is the seal's own reversed colourway; the header copy of the same seal is only 130x131",
+   "evidence": [
+    "search: mansd.org/page/district-office-information gives 20 Hecker Street, Manchester, NH 03102 (own zip)",
+    "manchesternh.gov School District page links mansd.org (SAU 37)"
+   ],
+   "source": "agent"
+  },
+  "3304670": {
+   "district": "Mascenic Regional School District",
+   "state": "NH",
+   "domain": "mascenic.org",
+   "url": "https://www.mascenic.org/",
+   "colors": {
+    "primary": "#1d3f8f",
+    "secondary": "#c8102e"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fnh%2F91f3da7f73cf8cb3.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: Mascenic Regional School District mark: four walking figures over 'MRSD' and district name, black on transparent, 1154x966, mascenic.org header logo (site now readable)",
+   "evidence": [
+    "NH DOE form lists http://www.mascenic.org/ as the district web address",
+    "district office 16 School St, Greenville NH 03048 (SAU 87); HS 175 Turnpike Rd New Ipswich 03071"
+   ],
+   "source": "agent"
+  },
+  "3304680": {
+   "district": "Mascoma Valley Regional School District",
+   "state": "NH",
+   "domain": "mascomaschools.org",
+   "url": "https://www.mascomaschools.org/",
+   "colors": {
+    "primary": "#4b0f8f",
+    "secondary": "#f2c200"
+   },
+   "logo": "https://cdnsm5-ss19.sharpschool.com/UserFiles/Servers/Server_27296946/Image/logo-outline.png",
+   "logoNote": "monogram: white block \"M\" on purple rounded tile with gold swoosh, 1575x1575 PNG (trim 1528x1548). Same mark is the site apple-touch-icon",
+   "evidence": [
+    "district SharpSchool site mvrsd.ss19.sharpschool.com footer: \"Mascoma Valley Regional School District - SAU 62, 547 US Route 4, Enfield, NH 03748, (603) 632-5563\"",
+    "it links school subsites ces./evs./irs.mascomaschools.org; www.mascomaschools.org is Cloudflare-blocked so the root could not be fetched"
+   ],
+   "source": "agent"
+  },
+  "3304740": {
+   "district": "Merrimack School District",
+   "state": "NH",
+   "domain": "sau26.org",
+   "url": "https://www.sau26.org/",
+   "colors": {
+    "primary": "#1b3a6b",
+    "secondary": "#a7a9ac"
+   },
+   "logo": null,
+   "logoNote": "site behind Cloudflare challenge (curl/WebFetch 403); HS mark (navy M with crossed tomahawks, MaxPreps 674x378, trim 358x289) in schoolLogos",
+   "evidence": [
+    "NHIAA lists Merrimack HS page sau26.org/mhs, 38 McElwain St, Merrimack NH 03054 (own zip), 603-424-6204 (own phone)",
+    "board agendas use @sau26.org addresses"
+   ],
+   "source": "agent"
+  },
+  "3304760": {
+   "district": "Merrimack Valley School District",
+   "state": "NH",
+   "domain": "mvsdpride.org",
+   "url": "https://www.mvsdpride.org/",
+   "colors": {
+    "primary": "#0b1f4b",
+    "secondary": "#9b1b1b"
+   },
+   "logo": null,
+   "logoNote": "district site is Google Sites; images are restricted googleusercontent URLs (403 on direct download). HS seal (Merrimack Valley High School, navy/red, MaxPreps 512x512) in schoolLogos",
+   "evidence": [
+    "own-zip:03303 on homepage",
+    "title \"MVSD - It's a matter of PRIDE!\""
+   ],
+   "source": "agent"
+  },
+  "3304830": {
+   "district": "Milford School District",
+   "state": "NH",
+   "domain": "milfordk12.org",
+   "url": "https://www.milfordk12.org/",
+   "colors": {
+    "primary": "#1f3a6e",
+    "secondary": "#5b7fa6"
+   },
+   "logo": "https://3.files.edl.io/bbe6/26/05/19/161036-fb2cd4a9-bc6e-4f2d-af17-e50ce4b4e180.png",
+   "logoNote": "district mark: open book with figure and mortarboard over \"MILFORD SCHOOL DISTRICT\", navy on white, 618x800 PNG (trim 502x500, square). Apple-touch-icon version is only 126px after trim",
+   "evidence": [
+    "own-zip:03055 on homepage",
+    "title \"Milford School District\" (SAU 40)"
+   ],
+   "source": "agent"
+  },
+  "3304890": {
+   "district": "Monadnock Regional School District",
+   "state": "NH",
+   "domain": "mrsd.org",
+   "url": "https://www.mrsd.org/",
+   "colors": {
+    "primary": "#007a33",
+    "secondary": "#1d1d1b"
+   },
+   "logo": null,
+   "logoNote": "site behind Cloudflare challenge (blocked); HS husky head (green, MaxPreps 1024x768, trim 993x761) in schoolLogos",
+   "evidence": [
+    "search: mrsd.org election-results page and HS subsite mrmhs.mrsd.org; district/SAU 93 office 600 Old Homestead Hwy, Swanzey NH 03446 (own zip)"
+   ],
+   "source": "agent"
+  },
+  "3304960": {
+   "district": "Moultonborough School District",
+   "state": "NH",
+   "domain": "sau45.org",
+   "url": "https://www.sau45.org/",
+   "colors": {
+    "primary": "#902312",
+    "secondary": "#191919"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fnh%2F7adf323dc6035fd9.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: lockup 1430x310: crop: mark is on the left (circular panther badge ~300px) beside \"MOULTONBOROUGH SCHOOL DISTRICT SAU#45\" wordmark",
+   "evidence": [
+    "own-zip:03254 and own phone (603)476-5517 on homepage",
+    "title \"SAU 45 - Superintendent's Office\""
+   ],
+   "source": "agent"
+  },
+  "3304980": {
+   "district": "Nashua School District",
+   "state": "NH",
+   "domain": "nashua.edu",
+   "url": "https://www.nashua.edu/",
+   "colors": {
+    "primary": "#4b2e83",
+    "secondary": "#1d3f8f"
+   },
+   "logo": null,
+   "logoNote": "site behind Cloudflare challenge (blocked); HS marks in schoolLogos: North block \"T\" (Titans; MaxPreps 216x216, trim 184x205; MaxPreps record mislabels the mascot as Panthers) and South purple \"N\" with panther (MaxPreps 486x486, trim 346x298). Colours low confidence",
+   "evidence": [
+    "search: nashua.edu page gives \"Nashua School District, 141 Ledge Street, Nashua, NH 03060, 603-966-1000\" (own zip)"
+   ],
+   "source": "agent"
+  },
+  "3305220": {
+   "district": "Newfound Area School District",
+   "state": "NH",
+   "domain": "sau4.org",
+   "url": "https://www.sau4.org/",
+   "colors": {
+    "primary": "#1f4d2b",
+    "secondary": "#1d1d1b"
+   },
+   "logo": null,
+   "logoNote": "SAU site is Google Sites; images are restricted googleusercontent URLs (403 on direct download). HS bear head (green/black, MaxPreps 452x377) in schoolLogos",
+   "evidence": [
+    "own-zip:03222 on homepage",
+    "title \"SAU 4\"; nrhs.sau4.org is the HS subsite"
+   ],
+   "source": "agent"
+  },
+  "3305280": {
+   "district": "Newmarket School District",
+   "state": "NH",
+   "domain": "newmarket.k12.nh.us",
+   "url": "https://www.newmarket.k12.nh.us/",
+   "colors": {
+    "primary": "#7a0019",
+    "secondary": "#0b1f3a"
+   },
+   "logo": "https://image.maxpreps.io/school-mascot/e/0/c/e0cb55b1-9707-4b96-ae3f-86f38fb102e7.gif?version=638751374654280460&format=png",
+   "logoNote": "mascot: red mule head over \"NEWMARKET\" (MaxPreps 327x327, trim 291x255). District crest \"N\" exists but only 78x80 (footer) / 81px in header lockup, too small. Newmarket Jr.-Sr. High is the only secondary school",
+   "evidence": [
+    "own-zip:03857 and own phone (603)659-3271 on homepage",
+    "title \"Newmarket School District\""
+   ],
+   "source": "agent"
+  },
+  "3305310": {
+   "district": "Newport School District",
+   "state": "NH",
+   "domain": "sau43.nh.gov",
+   "url": "https://www.sau43.nh.gov/",
+   "colors": {
+    "primary": "#e06b00",
+    "secondary": "#1d1d1b"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fnh%2F63b369bd3ff24ec3.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: Newport tiger head, 1200x1200 (trim 1112x1150), the header logo of the district site sau43.nh.gov AND of both the Newport Middle School and Newport High School subsites, so it is the district-wide mark",
+   "evidence": [
+    "search: sau43.nh.gov pages give \"Newport School District, 86 N. Main Street, Newport, NH 03773\" (own zip); www.sau43.org redirects there"
+   ],
+   "source": "agent"
+  },
+  "3305400": {
+   "district": "Northumberland School District",
+   "state": "NH",
+   "domain": "sau58.org",
+   "url": "https://www.sau58.org/",
+   "colors": {
+    "primary": "#600165",
+    "secondary": "#646464"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fnh%2F7bc684872c428b24.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: SAU 58 seal 'Northumberland Stark Stratford' (covered bridge and mountains), 500x500, header logo of sau58.org and of its Groveton High School subsite (/o/ghs). Colours from the Groveton HS subsite theme (purple #600165, grey #646464)",
+   "evidence": [
+    "sau58.org (Apptegy) lists Groveton High School, Groveton Elementary, Stark Village School, Stratford Public School as its schools",
+    "address on site: 15 Preble Street Groveton, NH 03582",
+    "phones on site: 603-636-1619, 603-636-1806, fax 603-636-6102",
+    "links grovetoneagles.com and grovetonhs.getalma.com"
+   ],
+   "source": "agent"
+  },
+  "3305520": {
+   "district": "Oyster River Coop School District",
+   "state": "NH",
+   "domain": "orcsd.org",
+   "url": "https://www.orcsd.org/",
+   "colors": {
+    "primary": "#1a5fb4",
+    "secondary": "#0b2a5b"
+   },
+   "logo": null,
+   "logoNote": "district seal exists but only 144px (apple-touch, trim 114) and 113px tall in header lockup, below 150. HS seal \"Oyster River High School, Home of the Bobcats\" (MaxPreps 410x410) in schoolLogos",
+   "evidence": [
+    "own-zip:03824 and own phone (603)868-2375 on homepage",
+    "title \"Welcome to Oyster River Cooperative School District\""
+   ],
+   "source": "agent"
+  },
+  "3305550": {
+   "district": "Pelham School District",
+   "state": "NH",
+   "domain": "pelhamsd.org",
+   "url": "https://www.pelhamsd.org/",
+   "colors": {
+    "primary": "#1f3a93",
+    "secondary": "#737272"
+   },
+   "logo": "https://www.pelhamsd.org/sysimages/LogoHeader.png",
+   "logoNote": "district logo: blue \"P\" made of figures + \"Pelham School District\" + tagline, 165x125 PNG (aspect 1.32). Small and contains silhouette figures (it is the district's own mark, not stock); HS python (MaxPreps 242x242) in schoolLogos",
+   "evidence": [
+    "own-zip:03076 on homepage",
+    "title \"Pelham School District\"",
+    "PowerSchool link pelhamsd.powerschool.com"
+   ],
+   "source": "agent"
+  },
+  "3305580": {
+   "district": "Pembroke School District",
+   "state": "NH",
+   "domain": "sau53.org",
+   "url": "https://sau.sau53.org/",
+   "colors": {
+    "primary": "#7a1fae",
+    "secondary": "#1f7a3a"
+   },
+   "logo": "https://cdn.schoolblocks.com/organizations/d8ebd77e-aaba-494a-82e0-eb03601cbe25/d8ebd77e-aaba-494a-82e0-eb03601cbe25_logo_16945320592696106.png",
+   "logoNote": "SAU 53 mark: multicoloured figures with stars + \"SAU 53\", 530x310 (trim 443x292, aspect 1.52); generic SAU mark used by the SAU. Pembroke Academy Spartan head (MaxPreps 300x300) in schoolLogos",
+   "evidence": [
+    "own-zip:03275 on homepage",
+    "title \"Home - School Administrative Unit 53\""
+   ],
+   "source": "agent"
+  },
+  "3305700": {
+   "district": "Pittsburg School District",
+   "state": "NH",
+   "domain": "sau7.org",
+   "url": "https://www.sau7.org/",
+   "colors": {
+    "primary": "#7a1426",
+    "secondary": "#056775"
+   },
+   "logo": "https://image.maxpreps.io/school-mascot/c/7/1/c7151872-b937-4ff2-aef4-61d8c717954e.gif?version=638751390362098050&format=png",
+   "logoNote": "mascot: black paw print with \"PANTHERS\" (MaxPreps 300x300, trim 248x277). SAU 7 logo is a 3.77:1 lockup with a generic mountains mark; Pittsburg School is the district's only school",
+   "evidence": [
+    "own-zip:03592 and own phone (603)538-6536 on SAU 7 homepage",
+    "title \"Home - School Administrative Unit 7\""
+   ],
+   "source": "agent"
+  },
+  "3305730": {
+   "district": "Pittsfield School District",
+   "state": "NH",
+   "domain": "sau51.org",
+   "url": "https://sau51.org/",
+   "colors": {
+    "primary": "#a80000",
+    "secondary": "#22356e"
+   },
+   "logo": "https://sau51.org/wp-content/uploads/2026/07/sau51-icon-300x300.png",
+   "logoNote": "district icon: red figures with orbit swoosh (the mark from the \"Pittsfield School District\" lockup), 300x300 PNG, trim 300x206 (aspect 1.46). HS Panthers (MaxPreps 368x368) in schoolLogos",
+   "evidence": [
+    "own-zip:03263 on homepage",
+    "title \"Pittsfield New Hampshire School District - SAU #51\""
+   ],
+   "source": "agent"
+  },
+  "3305820": {
+   "district": "Portsmouth School District",
+   "state": "NH",
+   "domain": "portsmouthnh.gov",
+   "url": "https://www.portsmouthnh.gov/school",
+   "colors": {
+    "primary": "#6b1e2e",
+    "secondary": "#b89a5a"
+   },
+   "logo": "https://www.portsmouthnh.gov/sites/default/files/deparment-seals/school-seal_0.png",
+   "logoNote": "seal: \"Portsmouth School Department, Portsmouth N.H., 1790\" with clipper ship, black on white, 231x231 PNG (trim 218x218). HS Clippers \"C\" (MaxPreps 442x442) in schoolLogos",
+   "evidence": [
+    "own-zip:03801 on page",
+    "www.cityofportsmouth.com/school redirects here; the School Department is a city department with no separate domain (judgement call: municipal domain, but it is the district's official site)"
+   ],
+   "source": "agent"
+  },
+  "3305830": {
+   "district": "Profile School District",
+   "state": "NH",
+   "domain": "sau35.org",
+   "url": "https://www.sau35.org/",
+   "colors": {
+    "primary": "#0a1f44",
+    "secondary": "#c8102e"
+   },
+   "logo": "https://image.maxpreps.io/school-mascot/6/0/e/60ea427d-0e3b-4321-83ab-4a48d0df6a3d.gif?version=638387457600000000&format=png",
+   "logoNote": "mascot: navy/red \"P\" with stars (Profile Patriots, MaxPreps 517x517). SAU 35 logo is a 2.77:1 \"SAU 35\" wordmark with mountains, shared with other districts; Profile Jr/Sr High is the district's only secondary school",
+   "evidence": [
+    "own-zip:03574 on homepage",
+    "title \"Home - White Mountains School Administrative Unit\""
+   ],
+   "source": "agent"
+  },
+  "3305880": {
+   "district": "Raymond School District",
+   "state": "NH",
+   "domain": "sau33.com",
+   "url": "https://www.sau33.com/",
+   "colors": {
+    "primary": "#004818",
+    "secondary": "#000000"
+   },
+   "logo": null,
+   "logoNote": "[moved to high school only: a middle school must not print the HS mascot] Raymond HS Rams mascot (MaxPreps), 1024x1024 roundel; district site is Cloudflare-blocked so its own header mark was not checked",
+   "evidence": [
+    "district doc lists superintendent email domain sau33.com and office 43 Harriman Hill Rd, Raymond NH 03077",
+    "directory listings: sau33.com/raymond-high-school",
+    "site returns 403 to fetchers: not read directly"
+   ],
+   "source": "agent"
+  },
+  "3305940": {
+   "district": "Rochester School District",
+   "state": "NH",
+   "domain": "rochesterschools.com",
+   "url": "https://www.rochesterschools.com/",
+   "colors": {
+    "primary": "#a1001a",
+    "secondary": "#333333"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/7213/logo/8426/Rochester_School_Department_Logo.png",
+   "logoNote": "seal \"Rochester Schools est. 1751\" with building, 220x220 (199 trimmed)",
+   "evidence": [
+    "phone (603) 332-3678 and Rochester, NH 03867 on site (read via Apptegy alias rochesterpublicschoolsnh.sites.thrillshare.com)"
+   ],
+   "source": "agent"
+  },
+  "3306030": {
+   "district": "Rye School District",
+   "state": "NH",
+   "domain": "sau50.org",
+   "url": "https://sau50.org/en-US",
+   "colors": {
+    "primary": "#0d3049",
+    "secondary": "#1e76b5"
+   },
+   "logo": "https://cdn.schoolblocks.com/organizations/32bfca09-8390-4f0b-bc2d-c425b4ea9011/32bfca09-8390-4f0b-bc2d-c425b4ea9011_top_nav_logo_1774797162516291.png",
+   "logoNote": "SAU 50 seal (Greenland/New Castle/Newington/Rye), 1031x1024",
+   "evidence": [
+    "Rye NH 03870 and (603) 964-5591 on homepage"
+   ],
+   "source": "agent"
+  },
+  "3306060": {
+   "district": "Salem School District",
+   "state": "NH",
+   "domain": "sau57.org",
+   "url": "https://www.sau57.org/",
+   "colors": {
+    "primary": "#1860c0",
+    "secondary": "#006090"
+   },
+   "logo": null,
+   "logoNote": "[moved to high school only: a middle school must not print the HS mascot] Salem HS Blue Devil mascot (MaxPreps) 225x225, 180 trimmed. District seal on site is only 100x100. NOTE salemk12.org is Salem MA, rejected",
+   "evidence": [
+    "Salem, NH 03079 on homepage",
+    "title \"Salem School District\""
+   ],
+   "source": "agent"
+  },
+  "3306080": {
+   "district": "Sanborn Regional School District",
+   "state": "NH",
+   "domain": "sau17.net",
+   "url": "https://www.sau17.net/",
+   "colors": {
+    "primary": "#000446",
+    "secondary": "#7890a8"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/34343/logo/37422/logo_Sanborn_web.png",
+   "logoNote": "district seal \"Located in Kingston & Newton, New Hampshire\", 1200x1200",
+   "evidence": [
+    "Kingston, NH 03848 and (603) 642-xxxx on site (read via Apptegy alias sanbornregionalsdnh.sites.thrillshare.com)",
+    "WebFetch of sau17.net title \"Home | Sanborn Regional School District\""
+   ],
+   "source": "agent"
+  },
+  "3306150": {
+   "district": "Seabrook School District",
+   "state": "NH",
+   "domain": "sau21.nh.gov",
+   "url": "https://www.sau21.nh.gov/sms",
+   "colors": {
+    "primary": "#1a0f4d",
+    "secondary": "#a8c0d8"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fnh%2F57b2a6a41ad5a25c.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: Seabrook Middle School banner 1015x284 on its navy field; the ram head + 'SMS' mark is x 19-248 (about 230x260) with a clean gap before the 'SEABROOK MIDDLE SCHOOL / GRADES 5-8' text at x 287",
+   "evidence": [
+    "Seabrook MS page: (603) 474-9221, 256 Walton Rd, Seabrook, NH 03874",
+    "sau21.org redirects/old domain"
+   ],
+   "source": "agent"
+  },
+  "3306180": {
+   "district": "Shaker Regional School District",
+   "state": "NH",
+   "domain": "sau80.org",
+   "url": "https://www.sau80.org/",
+   "colors": {
+    "primary": "#8e0411",
+    "secondary": "#000000"
+   },
+   "logo": null,
+   "logoNote": "[moved to high school only: a middle school must not print the HS mascot] Belmont HS Red Raiders mascot (MaxPreps) 1024x1016, trimmed 327x754 (tall, 2.3:1). Shaker site shows no square district mark",
+   "evidence": [
+    "title \"Shaker Regional School District\"",
+    "603-267-xxxx phones and Belmont/Canterbury school links (bhs.sau80.org, bms.sau80.org)"
+   ],
+   "source": "agent"
+  },
+  "3306240": {
+   "district": "Somersworth School District",
+   "state": "NH",
+   "domain": "sau56.org",
+   "url": "https://www.sau56.org/",
+   "colors": {
+    "primary": "#4890c0",
+    "secondary": "#5a2d0c"
+   },
+   "logo": null,
+   "logoNote": "only mark is \"SAU56 Together We Grow\" lockup 197x79 (tree too small to crop); MaxPreps Toppers image is a low-res torn-paper panther that does not match the Hilltoppers name, rejected",
+   "evidence": [
+    "Somersworth, NH 03878 and 603-692 phones on homepage",
+    "links to highschool.sau56.org and middleschool.sau56.org"
+   ],
+   "source": "agent"
+  },
+  "3306260": {
+   "district": "Souhegan Cooperative School District",
+   "state": "NH",
+   "domain": "sau39.org",
+   "url": "https://www.sau39.org/",
+   "colors": {
+    "primary": "#4a0e2a",
+    "secondary": "#f0c000"
+   },
+   "logo": "https://image.maxpreps.io/school-mascot/f/3/8/f38a0f51-15e6-46d7-bbf7-029d576f9a35.gif?format=png",
+   "logoNote": "Souhegan Sabers mascot (MaxPreps) 1024x1024, trimmed 928x630",
+   "evidence": [
+    "SAU 39 homepage: (603)673-2690, Amherst NH 03031",
+    "links to Souhegan Cooperative School Board and SHS site sites.google.com/sau39.org/shs"
+   ],
+   "source": "agent"
+  },
+  "3306540": {
+   "district": "Sunapee School District",
+   "state": "NH",
+   "domain": "sau85.org",
+   "url": "https://www.sau85.org/",
+   "colors": {
+    "primary": "#006030",
+    "secondary": "#494949"
+   },
+   "logo": "https://image.maxpreps.io/school-mascot/0/9/3/09339db8-9a32-4cdf-8975-19a768910b67.gif?format=png",
+   "logoNote": "Sunapee Lakers \"S\" mascot (MaxPreps) 225x225, trimmed 155x209; SAU 85 header logo.png 404s on CDN",
+   "evidence": [
+    "Sunapee, NH 03782 and 603-763-5615 on homepage"
+   ],
+   "source": "agent"
+  },
+  "3306720": {
+   "district": "Timberlane Regional School District",
+   "state": "NH",
+   "domain": "timberlane.net",
+   "url": "https://www.timberlane.net/",
+   "colors": {
+    "primary": "#780000",
+    "secondary": "#000000"
+   },
+   "logo": null,
+   "logoNote": "[moved to high school only: a middle school must not print the HS mascot] Timberlane Owls mascot (MaxPreps) 334x334; district site Cloudflare-blocked so header mark not checked",
+   "evidence": [
+    "search: timberlane.net/about, Plaistow NH, Atkinson/Danville/Plaistow/Sandown; site 403 to fetchers, not read directly"
+   ],
+   "source": "agent"
+  },
+  "3306930": {
+   "district": "Weare School District",
+   "state": "NH",
+   "domain": "sau24.org",
+   "url": "https://www.sau24.org/schools/wearemiddleschool-net/index",
+   "colors": {
+    "primary": "#1b1b3a",
+    "secondary": "#483078"
+   },
+   "logo": null,
+   "logoNote": "WMS panther lockup is 337x89 (mark ~89px) and SAU 24 lockup 272x114 (mark ~114px), both under 150; SAU 24 favicon 144px",
+   "evidence": [
+    "SAU 24 homepage: Weare, NH 03281 and 529-7555",
+    "Weare Middle School page on sau24.org"
+   ],
+   "source": "agent"
+  },
+  "3307050": {
+   "district": "White Mountains Regional School District",
+   "state": "NH",
+   "domain": "sau36.org",
+   "url": "https://www.sau36.org/",
+   "colors": {
+    "primary": "#144260",
+    "secondary": "#3060c0"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/6481/logo/7589/logo_whitemountains.png",
+   "logoNote": "district seal (NH outline), 503x503",
+   "evidence": [
+    "Whitefield, New Hampshire 03598 and 603-837 phones (read via Apptegy alias whitemountainsrsdnh.sites.thrillshare.com)",
+    "sau36.org title \"White Mountains Regional School District\""
+   ],
+   "source": "agent"
+  },
+  "3307115": {
+   "district": "Wilton-Lyndeborough Cooperative School District",
+   "state": "NH",
+   "domain": "sau63.org",
+   "url": "https://www.sau63.org/",
+   "colors": {
+    "primary": "#780000",
+    "secondary": "#000000"
+   },
+   "logo": "https://image.maxpreps.io/school-mascot/f/d/5/fd58e59f-0073-400a-bfad-09e612eaf358.gif?format=png",
+   "logoNote": "Wilton-Lyndeborough Warriors headdress mascot (MaxPreps) 466x466 (raw 800x466), trimmed 283x451; Native imagery, second look",
+   "evidence": [
+    "wiltonnh.gov schools page links \"SAU 63 Website\"; directory lists sau63.org/domain/18 for the HS; site 403 to fetchers, not read directly"
+   ],
+   "source": "agent"
+  },
+  "3307170": {
+   "district": "Windham School District",
+   "state": "NH",
+   "domain": "windhamsd.org",
+   "url": "https://www.windhamsd.org/",
+   "colors": {
+    "primary": "#00351b",
+    "secondary": "#8a8a8a"
+   },
+   "logo": "https://cdnsm5-ss18.sharpschool.com/UserFiles/Servers/Server_27316100/Templates/favicon/apple-touch-icon.png",
+   "logoNote": "round \"W Windham School District\" monogram, apple-touch-icon 180x180 (header WSD-Logo.png same art at 125px)",
+   "evidence": [
+    "03087 and 603-845-155x on homepage"
+   ],
+   "source": "agent"
+  },
+  "3307230": {
+   "district": "Winnacunnet Cooperative School District",
+   "state": "NH",
+   "domain": "winnacunnet.org",
+   "url": "https://www.winnacunnet.org/",
+   "colors": {
+    "primary": "#0033cc",
+    "secondary": "#909090"
+   },
+   "logo": "https://image.maxpreps.io/school-mascot/c/5/e/c5e9ba25-6a29-4aed-9b49-b43072009197.gif?format=png",
+   "logoNote": "Winnacunnet Warriors Native-profile mascot (MaxPreps) 400x400; Native imagery, second look; own site Cloudflare-blocked",
+   "evidence": [
+    "SAU 21 site (Hampton NH 03842) links winnacunnet.powerschool.com; winnacunnet.org 403 to fetchers, not read directly"
+   ],
+   "source": "agent"
+  },
+  "3307300": {
+   "district": "Winnisquam Regional School District",
+   "state": "NH",
+   "domain": "wrsdsau59.org",
+   "url": "https://wrsdsau59.org/en-US",
+   "colors": {
+    "primary": "#003963",
+    "secondary": "#0090c0"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fnh%2F69ab04694e5df0a8.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: WRSD lockup 870x186: the round blue 'W' badge is x ~15-190, full height 186; its three gold stars run onto the wordmark, so cut at x ~190 (stars lost). The middle school's own mark below separates cleanly and is preferred for WRMS",
+   "evidence": [
+    "Tilton, NH 03276 and (603) 286 phones on homepage"
+   ],
+   "source": "agent"
+  },
+  "3307330": {
+   "district": "Coe-Brown Northwood Academy School District",
+   "state": "NH",
+   "domain": "coebrown.org",
+   "url": "https://www.coebrown.org/",
+   "colors": {
+    "primary": "#cc0022",
+    "secondary": "#121312"
+   },
+   "logo": "https://image.maxpreps.io/school-mascot/4/9/0/490ff719-f8e3-4cd5-970a-921d1db88d1d.gif?version=635618359800000000&format=png",
+   "logoNote": "CBNA bear mascot with \"CBNA\" letters (MaxPreps), 402x400. Site crests https://coebrown.org/wp-content/themes/kadence-cbna-child/assets/images/crestredblack(shadow).png and /wp-content/uploads/2023/05/bear-school-crest.png exist but are behind Cloudflare and could not be viewed",
+   "evidence": [
+    "own-zip:03261",
+    "own-phone:603-942-5531",
+    "page: 907 First NH Turnpike, Northwood, NH 03261",
+    "site behind Cloudflare, read via WebFetch; coebrownacademy.com is a parked domain"
+   ],
+   "source": "agent"
+  },
+  "3307360": {
+   "district": "Pinkerton Academy School District",
+   "state": "NH",
+   "domain": "pinkertonacademy.org",
+   "url": "https://www.pinkertonacademy.org/",
+   "colors": {
+    "primary": "#a6192e",
+    "secondary": "#1d1d1b"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fnh%2Fc00b7cdfb8db36d1.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: athletics mark: astronaut with \"PA\" flag over red \"Astros\" script (MaxPreps 400x400). Academy's own clock-tower mark is only 65x155 as raster (apple-touch-icon) or SVG at /uploads/images/icons/pinkerton-logo.svg",
+   "evidence": [
+    "own-zip:03038 and own phone (603)437-5200 on homepage",
+    "private academy serving as Derry public HS (per brief)"
+   ],
+   "source": "agent"
+  },
+  "3399965": {
+   "district": "Pemi-Baker Regional School District",
+   "state": "NH",
+   "domain": "sau48.org",
+   "url": "https://www.sau48.org/",
+   "colors": {
+    "primary": "#1b2f5e",
+    "secondary": "#1d1d1b"
+   },
+   "logo": "https://image.maxpreps.io/school-mascot/f/6/3/f63bf8be-38c1-4a81-a1a4-8f15b8cba042.gif?version=637031889600000000&format=png",
+   "logoNote": "HS mascot: bobcat head with \"PLYMOUTH / PRIDE / TRADITION / BOBCATS\" (MaxPreps 400x400, trim 397x329). SAU 48 site is Google Sites (restricted images); Plymouth Regional HS is the district's only school in input",
+   "evidence": [
+    "www.sau48.org redirects to sites.google.com/pemibaker.org/sau48; own-zip:03264 on page",
+    "title \"SAU48 District Office\""
+   ],
+   "source": "agent"
+  },
+  "3399975": {
+   "district": "River View Chartered Public School",
+   "state": "NH",
+   "domain": "riverviewcps.org",
+   "url": "https://riverviewcps.org/",
+   "colors": {
+    "primary": "#28203b",
+    "secondary": "#ca8628"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fnh%2Ff0b5c858d11f9ecb.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: River View Chartered Public School round badge (orange schoolhouse over blue waves, 'RIVER VIEW / CHARTERED PUBLIC SCHOOL' arched around), 512x512 (trim 488x440), the school's own site icon. Colours sampled from the badge: navy #28203b, orange #ca8628",
+   "evidence": [
+    "riverviewcps.org title 'River View Chartered Public School', describes a 9-12 alternative education chartered public school in Claremont, NH",
+    "address on site: 169 Main Street, Claremont, NH 03743",
+    "phones on site: (603) 543-4217 / (603) 372-7601"
+   ],
+   "source": "agent"
+  },
+  "3399976": {
+   "district": "Benjamin Franklin Academy Chartered Public School",
+   "state": "NH",
+   "domain": "bfacs.org",
+   "url": "https://bfacs.org/",
+   "colors": {
+    "primary": "#07346f",
+    "secondary": "#68122b"
+   },
+   "logo": "https://images.squarespace-cdn.com/content/v1/65649f9f5069552e09a897bb/64ae8a9e-a24e-4b56-b1d0-a63b343949ed/BFA+Crest.png",
+   "logoNote": "circular BFA crest (shield, \"Established 2023\"), 1181x1181 (served as WebP from Squarespace CDN)",
+   "evidence": [
+    "own-zip:03307",
+    "own-phone:603-325-7688",
+    "page: 157 Chichester Rd, Loudon, NH 03307",
+    "bfanh.org 302-redirects to bfacs.org; site behind Cloudflare, read via WebFetch"
+   ],
+   "source": "agent"
+  },
+  "3399978": {
+   "district": "Synergy Academy Chartered Public School",
+   "state": "NH",
+   "domain": "synergynh.org",
+   "url": "https://www.synergynh.org/",
+   "colors": {
+    "primary": "#052652",
+    "secondary": "#cd884e"
+   },
+   "logo": "https://static.wixstatic.com/media/75196f_1cfc960063904149b2041b3963ef6cdc~mv2.png",
+   "logoNote": "round badge (lightbulb, book, NH outline), 1563x1563",
+   "evidence": [
+    "603-856-7067 and Concord, NH 03301 on homepage"
+   ],
+   "source": "agent"
+  }
+ },
+ "unresolved": {
+  "3302070": "Brookline School District (SAU 41, likely sau41.org per brooklinenh.gov; SAU office 4 Lund Lane, Hollis NH 03049). sau41.org is behind Cloudflare (403 to curl and WebFetch) and the Brookline school Google Sites need sign-in, so no colours or logo could be read or checked",
+  "3305400": "Northumberland (SAU 58, Groveton): candidate sau58.org is behind a JS \"Client Challenge\" and no search result ties it to Groveton/03582, so the domain is unverified. If verified later: Groveton HS eagle \"GHS\" mark is MaxPreps https://image.maxpreps.io/school-mascot/9/d/4/9d4d3c63-bf6e-44fe-a884-79d9e33f4b11.gif?version=638751276481231290&format=png (276x276), colours purple/grey",
+  "3399975": "River View Chartered Public School (Claremont): riverviewcharterschool.org is a South Carolina school (beaufortsc PowerSchool links); directory-listed riverviewcps.org does not resolve; no other official site found"
+ }
+}

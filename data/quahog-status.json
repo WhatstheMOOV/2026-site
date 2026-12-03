@@ -1,6 +1,6 @@
 {
  "school": "quahog",
- "snapshotAt": "2026-12-02 17:08 UTC",
+ "snapshotAt": "2026-12-03 19:18 UTC",
  "records": [
   {
    "slug": "1-lt-charles-whi-ma",
@@ -12,6 +12,17 @@
    "districtId": "2507320",
    "state": "MA",
    "sis": null
+  },
+  {
+   "slug": "a-crosby-kennett-ms",
+   "name": "A. Crosby Kennett Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Conway School District",
+   "districtId": "3302490",
+   "state": "NH",
+   "sis": "PowerSchool"
   },
   {
    "slug": "a-prince-tech-hs",
@@ -201,6 +212,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "acad-sci-design-nh",
+   "name": "Academy for Science and Design Charter School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Academy for Science and Design Charter School",
+   "districtId": "3300040",
+   "state": "NH",
+   "sis": null
+  },
+  {
    "slug": "acad-sci-innovation",
    "name": "Academy of Science and Innovation",
    "conferenceCard": true,
@@ -210,6 +232,17 @@
    "districtId": "0900700",
    "state": "CT",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "acad-sci-nashua-nh",
+   "name": "Academy for Science and Design Charter School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Academy for Science and Design Charter School",
+   "districtId": "3300040",
+   "state": "NH",
+   "sis": null
   },
   {
    "slug": "acad-urban-leade-nj",
@@ -410,6 +443,17 @@
    "sis": "Infinite Campus"
   },
   {
+   "slug": "alvirne-hs",
+   "name": "Alvirne High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Hudson School District",
+   "districtId": "3303930",
+   "state": "NH",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "american-history-hs",
    "name": "American History High School",
    "conferenceCard": true,
@@ -452,6 +496,17 @@
    "districtId": "2501860",
    "state": "MA",
    "sis": null
+  },
+  {
+   "slug": "amherst-ms-nh",
+   "name": "Amherst Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Amherst School District",
+   "districtId": "3301470",
+   "state": "NH",
+   "sis": "PowerSchool"
   },
   {
    "slug": "amherst-reg-hs",
@@ -1070,6 +1125,17 @@
    "sis": "Aspen/X2"
   },
   {
+   "slug": "barrington-ms-nh",
+   "name": "Barrington Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Barrington School District",
+   "districtId": "3301650",
+   "state": "NH",
+   "sis": null
+  },
+  {
    "slug": "barrington-ms-ri",
    "name": "Barrington Middle School",
    "conferenceCard": true,
@@ -1189,6 +1255,17 @@
    "districtId": "2502400",
    "state": "MA",
    "sis": null
+  },
+  {
+   "slug": "bedford-hs-nh",
+   "name": "Bedford High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Bedford School District",
+   "districtId": "3301740",
+   "state": "NH",
+   "sis": "PowerSchool"
   },
   {
    "slug": "bedford-ms-ct",
@@ -1312,6 +1389,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "belmont-hs-nh",
+   "name": "Belmont High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Shaker Regional School District",
+   "districtId": "3306180",
+   "state": "NH",
+   "sis": null
+  },
+  {
    "slug": "belmont-ms-ma",
    "name": "Belmont Middle School",
    "conferenceCard": true,
@@ -1321,6 +1409,17 @@
    "districtId": "2502490",
    "state": "MA",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "belmont-ms-nh",
+   "name": "Belmont Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Shaker Regional School District",
+   "districtId": "3306180",
+   "state": "NH",
+   "sis": null
   },
   {
    "slug": "belvidere-hs-nj",
@@ -1345,6 +1444,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "benjamin-frankli-nh",
+   "name": "Benjamin Franklin Academy Chartered Public School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Benjamin Franklin Academy Chartered Public School",
+   "districtId": "3399976",
+   "state": "NH",
+   "sis": null
+  },
+  {
    "slug": "benjamin-friedma-ma",
    "name": "Benjamin Friedman Middle",
    "conferenceCard": true,
@@ -1354,6 +1464,17 @@
    "districtId": "2511520",
    "state": "MA",
    "sis": "SchoolBrains"
+  },
+  {
+   "slug": "benjamin-loudon-nh",
+   "name": "Benjamin Franklin Academy Chartered Public School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Benjamin Franklin Academy Chartered Public School",
+   "districtId": "3399976",
+   "state": "NH",
+   "sis": null
   },
   {
    "slug": "benjamin-ridgew-nj",
@@ -1485,6 +1606,28 @@
    "district": "Berlin School District",
    "districtId": "0900210",
    "state": "CT",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "berlin-ms",
+   "name": "Berlin Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Berlin School District",
+   "districtId": "3301860",
+   "state": "NH",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "berlin-shs",
+   "name": "Berlin Senior High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Berlin School District",
+   "districtId": "3301860",
+   "state": "NH",
    "sis": "PowerSchool"
   },
   {
@@ -1928,6 +2071,28 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "bow-high-school",
+   "name": "Bow High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Bow School District",
+   "districtId": "3301950",
+   "state": "NH",
+   "sis": null
+  },
+  {
+   "slug": "boynton-ms-nh",
+   "name": "Boynton Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Mascenic Regional School District",
+   "districtId": "3304670",
+   "state": "NH",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "braintree-high",
    "name": "Braintree High",
    "conferenceCard": true,
@@ -1970,6 +2135,28 @@
    "districtId": "2507110",
    "state": "MA",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "brentwood-acad",
+   "name": "Brentwood Academy",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Nashua School District",
+   "districtId": "3304980",
+   "state": "NH",
+   "sis": "Aspen/X2"
+  },
+  {
+   "slug": "brian-mccarthy-ms",
+   "name": "Brian S. McCarthy Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Nashua School District",
+   "districtId": "3304980",
+   "state": "NH",
+   "sis": "Aspen/X2"
   },
   {
    "slug": "briarcliff-ms-nj",
@@ -2324,6 +2511,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "bud-carlson-acad",
+   "name": "Bud Carlson Academy",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rochester School District",
+   "districtId": "3305940",
+   "state": "NH",
+   "sis": "Infinite Campus"
+  },
+  {
    "slug": "buena-reg-hs",
    "name": "Buena Regional High School",
    "conferenceCard": true,
@@ -2643,6 +2841,17 @@
    "sis": "Aspen/X2"
   },
   {
+   "slug": "campbell-hs-nh",
+   "name": "Campbell High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Litchfield School District",
+   "districtId": "3304350",
+   "state": "NH",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "canton-hs-ct",
    "name": "Canton High School",
    "conferenceCard": true,
@@ -2718,6 +2927,17 @@
    "districtId": "0900960",
    "state": "CT",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "captain-samuel-d-nh",
+   "name": "Captain Samuel Douglass Academy",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Brookline School District",
+   "districtId": "3302070",
+   "state": "NH",
+   "sis": null
   },
   {
    "slug": "career-academy",
@@ -3138,6 +3358,17 @@
    "sis": "Aspen/X2"
   },
   {
+   "slug": "charlestown-ms-nh",
+   "name": "Charlestown Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Fall Mountain Regional School District",
+   "districtId": "3302990",
+   "state": "NH",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "charlton-ms",
    "name": "Charlton Middle School",
    "conferenceCard": true,
@@ -3468,6 +3699,17 @@
    "sis": "Infinite Campus"
   },
   {
+   "slug": "claremont-ms",
+   "name": "Claremont Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Claremont School District",
+   "districtId": "3302340",
+   "state": "NH",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "clark-avenue",
    "name": "Clark Avenue School",
    "conferenceCard": true,
@@ -3644,6 +3886,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "coe-brown-northw-nh",
+   "name": "Coe-Brown Northwood Academy",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Coe-Brown Northwood Academy School District",
+   "districtId": "3307330",
+   "state": "NH",
+   "sis": "Infinite Campus"
+  },
+  {
    "slug": "coginchaug-reg-hs",
    "name": "Coginchaug Regional High School",
    "conferenceCard": true,
@@ -3686,6 +3939,17 @@
    "districtId": "2503510",
    "state": "MA",
    "sis": "Aspen/X2"
+  },
+  {
+   "slug": "colebrook-acad-e-nh",
+   "name": "Colebrook Academy and Elementary School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Colebrook School District",
+   "districtId": "3302400",
+   "state": "NH",
+   "sis": null
   },
   {
    "slug": "coleytown-ms",
@@ -3842,6 +4106,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "compass-classica-nh",
+   "name": "Compass Classical Academy Charter School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Compass Classical Academy Charter School",
+   "districtId": "3303301",
+   "state": "NH",
+   "sis": null
+  },
+  {
    "slug": "conackamack-ms",
    "name": "Conackamack Middle School",
    "conferenceCard": true,
@@ -3851,6 +4126,17 @@
    "districtId": "3413050",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "conant-middle-hi-nh",
+   "name": "Conant Middle High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Jaffrey-Rindge Cooperative School District",
+   "districtId": "3304030",
+   "state": "NH",
+   "sis": null
   },
   {
    "slug": "conard-hs",
@@ -3873,6 +4159,17 @@
    "districtId": "2503870",
    "state": "MA",
    "sis": "Aspen/X2"
+  },
+  {
+   "slug": "concord-hs-nh",
+   "name": "Concord High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Concord School District",
+   "districtId": "3302460",
+   "state": "NH",
+   "sis": "PowerSchool"
   },
   {
    "slug": "concord-middle-ma",
@@ -3919,6 +4216,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "conval-reg-hs",
+   "name": "Conval Regional High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Contoocook Valley School District",
+   "districtId": "3302480",
+   "state": "NH",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "cooperative-high-ct",
    "name": "Cooperative High School - Inter-District Magnet",
    "conferenceCard": true,
@@ -3927,6 +4235,17 @@
    "district": "New Haven School District",
    "districtId": "0902790",
    "state": "CT",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "cooperative-ms",
+   "name": "Cooperative Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Exeter Region Cooperative School District",
+   "districtId": "3300017",
+   "state": "NH",
    "sis": "PowerSchool"
   },
   {
@@ -4040,6 +4359,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "crescent-lake",
+   "name": "Crescent Lake School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Governor Wentworth Regional School District",
+   "districtId": "3303330",
+   "state": "NH",
+   "sis": null
+  },
+  {
    "slug": "cresskill-hs",
    "name": "Cresskill High School",
    "conferenceCard": true,
@@ -4126,6 +4456,17 @@
    "districtId": "3415210",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "csi-charter",
+   "name": "CSI Charter School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "CSI Charter School",
+   "districtId": "3300041",
+   "state": "NH",
+   "sis": null
   },
   {
    "slug": "ctr-global-studies",
@@ -4227,6 +4568,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "daisy-bronson-jhs",
+   "name": "Daisy Bronson Junior High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Littleton School District",
+   "districtId": "3304380",
+   "state": "NH",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "danbury-hs-ct",
    "name": "Danbury High School",
    "conferenceCard": true,
@@ -4313,6 +4665,17 @@
    "districtId": "3407920",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "david-cawley-ms",
+   "name": "David R. Cawley Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Hooksett School District",
+   "districtId": "3303870",
+   "state": "NH",
+   "sis": "PowerSchool"
   },
   {
    "slug": "david-e-owens-ms",
@@ -4667,6 +5030,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "dover-ms-nh",
+   "name": "Dover Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Dover School District",
+   "districtId": "3302640",
+   "state": "NH",
+   "sis": "Infinite Campus"
+  },
+  {
    "slug": "dover-ms-nj",
    "name": "Dover Middle School",
    "conferenceCard": true,
@@ -4698,6 +5072,17 @@
    "districtId": "2504290",
    "state": "MA",
    "sis": "Aspen/X2"
+  },
+  {
+   "slug": "dover-shs",
+   "name": "Dover Senior High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Dover School District",
+   "districtId": "3302640",
+   "state": "NH",
+   "sis": "Infinite Campus"
   },
   {
    "slug": "dr-an-wang",
@@ -5657,6 +6042,28 @@
    "sis": "Aspen/X2"
   },
   {
+   "slug": "epping-hs",
+   "name": "Epping High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Epping School District",
+   "districtId": "3302880",
+   "state": "NH",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "epping-ms",
+   "name": "Epping Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Epping School District",
+   "districtId": "3302880",
+   "state": "NH",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "eric-s-smith-ms",
    "name": "Eric S. Smith Middle School",
    "conferenceCard": true,
@@ -5866,6 +6273,17 @@
    "sis": null
   },
   {
+   "slug": "exeter-hs",
+   "name": "Exeter High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Exeter Region Cooperative School District",
+   "districtId": "3300017",
+   "state": "NH",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "explorations",
    "name": "Explorations",
    "conferenceCard": true,
@@ -5954,6 +6372,17 @@
    "sis": "Infinite Campus"
   },
   {
+   "slug": "fairgrounds-ms",
+   "name": "Fairgrounds Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Nashua School District",
+   "districtId": "3304980",
+   "state": "NH",
+   "sis": "Aspen/X2"
+  },
+  {
    "slug": "fairhaven-high",
    "name": "Fairhaven High",
    "conferenceCard": true,
@@ -5962,6 +6391,17 @@
    "district": "Fairhaven",
    "districtId": "2504800",
    "state": "MA",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "fall-mountain-re-nh",
+   "name": "Fall Mountain Regional High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Fall Mountain Regional School District",
+   "districtId": "3302990",
+   "state": "NH",
    "sis": "PowerSchool"
   },
   {
@@ -5984,6 +6424,17 @@
    "district": "Farmington School District",
    "districtId": "0901560",
    "state": "CT",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "farmington-shs",
+   "name": "Farmington Senior High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Farmington School District",
+   "districtId": "3303000",
+   "state": "NH",
    "sis": "PowerSchool"
   },
   {
@@ -6119,6 +6570,28 @@
    "sis": "Genesis"
   },
   {
+   "slug": "founders-acad-ch-e",
+   "name": "The Founders Academy Charter School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "The Founders Academy Charter School",
+   "districtId": "3303298",
+   "state": "NH",
+   "sis": null
+  },
+  {
+   "slug": "founders-acad-ch-h",
+   "name": "The Founders Academy Charter School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "The Founders Academy Charter School",
+   "districtId": "3303298",
+   "state": "NH",
+   "sis": null
+  },
+  {
    "slug": "four-rivers-ch",
    "name": "Four Rivers Charter Public School",
    "conferenceCard": true,
@@ -6172,6 +6645,17 @@
    "districtId": "3404890",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "frances-richmond",
+   "name": "Frances C. Richmond School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Dresden School District",
+   "districtId": "3302670",
+   "state": "NH",
+   "sis": null
   },
   {
    "slug": "francis-maloney-hs",
@@ -6273,6 +6757,17 @@
    "sis": null
   },
   {
+   "slug": "franklin-hs-nh",
+   "name": "Franklin High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Franklin School District",
+   "districtId": "3303090",
+   "state": "NH",
+   "sis": null
+  },
+  {
    "slug": "franklin-hs-nj",
    "name": "Franklin High School",
    "conferenceCard": true,
@@ -6293,6 +6788,17 @@
    "districtId": "3405490",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "franklin-ms-nh",
+   "name": "Franklin Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Franklin School District",
+   "districtId": "3303090",
+   "state": "NH",
+   "sis": null
   },
   {
    "slug": "franklin-somers-nj",
@@ -6559,6 +7065,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "gathering-waters-nh",
+   "name": "Gathering Waters Charter School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Gathering Waters Charter School",
+   "districtId": "3303318",
+   "state": "NH",
+   "sis": null
+  },
+  {
    "slug": "gaudet-ms",
    "name": "Gaudet Middle School",
    "conferenceCard": true,
@@ -6655,6 +7172,17 @@
    "district": "The Gilbert School District",
    "districtId": "0905372",
    "state": "CT",
+   "sis": null
+  },
+  {
+   "slug": "gilbert-hood-ms",
+   "name": "Gilbert H. Hood Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Derry Cooperative School District",
+   "districtId": "3302610",
+   "state": "NH",
    "sis": null
   },
   {
@@ -6834,6 +7362,17 @@
    "sis": null
   },
   {
+   "slug": "goffstown-hs",
+   "name": "Goffstown High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Goffstown School District",
+   "districtId": "3303240",
+   "state": "NH",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "goodrich-academy",
    "name": "Goodrich Academy",
    "conferenceCard": true,
@@ -6843,6 +7382,28 @@
    "districtId": "2504890",
    "state": "MA",
    "sis": "Aspen/X2"
+  },
+  {
+   "slug": "gorham-hs-nh",
+   "name": "Gorham High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Gorham Randolph Shelburne Cooperative School District",
+   "districtId": "3300035",
+   "state": "NH",
+   "sis": null
+  },
+  {
+   "slug": "gorham-ms-nh",
+   "name": "Gorham Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Gorham Randolph Shelburne Cooperative School District",
+   "districtId": "3300035",
+   "state": "NH",
+   "sis": null
   },
   {
    "slug": "gould-mountain-es",
@@ -6997,6 +7558,39 @@
    "districtId": "3416290",
    "state": "NJ",
    "sis": null
+  },
+  {
+   "slug": "great-bay-ch-h",
+   "name": "Great Bay Charter School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Great Bay Charter School",
+   "districtId": "3300048",
+   "state": "NH",
+   "sis": null
+  },
+  {
+   "slug": "great-bay-ch-m",
+   "name": "Great Bay Charter School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Great Bay Charter School",
+   "districtId": "3300048",
+   "state": "NH",
+   "sis": null
+  },
+  {
+   "slug": "great-brook",
+   "name": "Great Brook School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Contoocook Valley School District",
+   "districtId": "3302480",
+   "state": "NH",
+   "sis": "PowerSchool"
   },
   {
    "slug": "great-falls-ms",
@@ -7173,6 +7767,28 @@
    "districtId": "3402580",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "groveton-high-ms",
+   "name": "Groveton High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Northumberland School District",
+   "districtId": "3305400",
+   "state": "NH",
+   "sis": null
+  },
+  {
+   "slug": "groveton-hs",
+   "name": "Groveton High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Northumberland School District",
+   "districtId": "3305400",
+   "state": "NH",
+   "sis": null
   },
   {
    "slug": "guilmette-ms",
@@ -7494,6 +8110,28 @@
    "sis": null
   },
   {
+   "slug": "hampton-academy",
+   "name": "Hampton Academy",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Hampton School District",
+   "districtId": "3303510",
+   "state": "NH",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "hanover-hs",
+   "name": "Hanover High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Dresden School District",
+   "districtId": "3302670",
+   "state": "NH",
+   "sis": null
+  },
+  {
    "slug": "hanover-park-hs",
    "name": "Hanover Park High School",
    "conferenceCard": true,
@@ -7659,6 +8297,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "haverhill-cooper-nh",
+   "name": "Haverhill Cooperative Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Haverhill Cooperative School District",
+   "districtId": "3303660",
+   "state": "NH",
+   "sis": null
+  },
+  {
    "slug": "haverhill-high",
    "name": "Haverhill High",
    "conferenceCard": true,
@@ -7758,6 +8407,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "henry-mclaughlin-nh",
+   "name": "Henry J. McLaughlin Jr. Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Manchester School District",
+   "districtId": "3304590",
+   "state": "NH",
+   "sis": "Aspen/X2"
+  },
+  {
    "slug": "henry-robinson-ms",
    "name": "Henry J Robinson Middle",
    "conferenceCard": true,
@@ -7789,6 +8449,17 @@
    "districtId": "3416740",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "henry-wilson-mem",
+   "name": "Henry Wilson Memorial School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Farmington School District",
+   "districtId": "3303000",
+   "state": "NH",
+   "sis": "PowerSchool"
   },
   {
    "slug": "herbert-hoover-m-nj",
@@ -8000,6 +8671,28 @@
    "sis": "Infinite Campus"
   },
   {
+   "slug": "hillsboro-deerin-nh",
+   "name": "Hillsboro-Deering High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Hillsboro-Deering Cooperative School District",
+   "districtId": "3303750",
+   "state": "NH",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "hillsboro-hillsb-nh",
+   "name": "Hillsboro-Deering Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Hillsboro-Deering Cooperative School District",
+   "districtId": "3303750",
+   "state": "NH",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "hillsborough-hs-nj",
    "name": "Hillsborough High School",
    "conferenceCard": true,
@@ -8055,6 +8748,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "hillside-ms-nh",
+   "name": "Hillside Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Manchester School District",
+   "districtId": "3304590",
+   "state": "NH",
+   "sis": "Aspen/X2"
+  },
+  {
    "slug": "hingham-high",
    "name": "Hingham High",
    "conferenceCard": true,
@@ -8064,6 +8768,28 @@
    "districtId": "2506090",
    "state": "MA",
    "sis": "Aspen/X2"
+  },
+  {
+   "slug": "hinsdale-hs-nh",
+   "name": "Hinsdale High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Hinsdale School District",
+   "districtId": "3303780",
+   "state": "NH",
+   "sis": null
+  },
+  {
+   "slug": "hinsdale-mhs",
+   "name": "Hinsdale Middle High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Hinsdale School District",
+   "districtId": "3303780",
+   "state": "NH",
+   "sis": null
   },
   {
    "slug": "hoboken-hs",
@@ -8097,6 +8823,39 @@
    "districtId": "3413950",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "hollis-brookline-hs",
+   "name": "Hollis-Brookline High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Hollis-Brookline Cooperative School District",
+   "districtId": "3303850",
+   "state": "NH",
+   "sis": null
+  },
+  {
+   "slug": "hollis-brookline-ms",
+   "name": "Hollis-Brookline Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Hollis-Brookline Cooperative School District",
+   "districtId": "3303850",
+   "state": "NH",
+   "sis": null
+  },
+  {
+   "slug": "hollis-upper-es",
+   "name": "Hollis Upper Elementary School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Hollis School District",
+   "districtId": "3303840",
+   "state": "NH",
+   "sis": null
   },
   {
    "slug": "holliston-high",
@@ -8264,6 +9023,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "hopkinton-hs",
+   "name": "Hopkinton High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Hopkinton School District",
+   "districtId": "3303900",
+   "state": "NH",
+   "sis": null
+  },
+  {
    "slug": "hopkinton-ms-ma",
    "name": "Hopkinton Middle School",
    "conferenceCard": true,
@@ -8273,6 +9043,17 @@
    "districtId": "2506330",
    "state": "MA",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "hopkinton-ms-nh",
+   "name": "Hopkinton Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Hopkinton School District",
+   "districtId": "3303900",
+   "state": "NH",
+   "sis": null
   },
   {
    "slug": "horace-mann",
@@ -8374,6 +9155,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "hudson-memorial",
+   "name": "Hudson Memorial School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Hudson School District",
+   "districtId": "3303930",
+   "state": "NH",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "hugh-b-bain-ms",
    "name": "Hugh B. Bain Middle School",
    "conferenceCard": true,
@@ -8426,6 +9218,17 @@
    "district": "Hunterdon County Vocational School District",
    "districtId": "3400050",
    "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "iber-holmes-gove-ms",
+   "name": "Iber Holmes Gove Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Raymond School District",
+   "districtId": "3305880",
+   "state": "NH",
    "sis": null
   },
   {
@@ -8484,6 +9287,17 @@
    "sis": null
   },
   {
+   "slug": "indian-river",
+   "name": "Indian River School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Mascoma Valley Regional School District",
+   "districtId": "3304680",
+   "state": "NH",
+   "sis": null
+  },
+  {
    "slug": "infinity-institute",
    "name": "Infinity Institute",
    "conferenceCard": true,
@@ -8514,6 +9328,28 @@
    "district": "Innovation Academy Charter",
    "districtId": "2500025",
    "state": "MA",
+   "sis": null
+  },
+  {
+   "slug": "inter-lakes-hs",
+   "name": "Inter-Lakes High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Inter-Lakes Cooperative School District",
+   "districtId": "3303960",
+   "state": "NH",
+   "sis": null
+  },
+  {
+   "slug": "inter-lakes-ms",
+   "name": "Inter-Lakes Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Inter-Lakes Cooperative School District",
+   "districtId": "3303960",
+   "state": "NH",
    "sis": null
   },
   {
@@ -8756,6 +9592,17 @@
    "district": "New Haven School District",
    "districtId": "0902790",
    "state": "CT",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "james-mastricola-nh",
+   "name": "James Mastricola Upper Elementary School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Merrimack School District",
+   "districtId": "3304740",
+   "state": "NH",
    "sis": "PowerSchool"
   },
   {
@@ -9100,6 +9947,17 @@
    "sis": null
   },
   {
+   "slug": "john-stark-reg-hs",
+   "name": "John Stark Regional High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "John Stark Regional School District",
+   "districtId": "3300003",
+   "state": "NH",
+   "sis": null
+  },
+  {
    "slug": "john-stevens-hs",
    "name": "John P. Stevens High School",
    "conferenceCard": true,
@@ -9419,6 +10277,50 @@
    "sis": "Genesis"
   },
   {
+   "slug": "kearsarge-reg-hs",
+   "name": "Kearsarge Regional High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Kearsarge Regional School District",
+   "districtId": "3304040",
+   "state": "NH",
+   "sis": null
+  },
+  {
+   "slug": "kearsarge-reg-ms",
+   "name": "Kearsarge Regional Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Kearsarge Regional School District",
+   "districtId": "3304040",
+   "state": "NH",
+   "sis": null
+  },
+  {
+   "slug": "keene-hs",
+   "name": "Keene High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Keene School District",
+   "districtId": "3304050",
+   "state": "NH",
+   "sis": null
+  },
+  {
+   "slug": "keene-ms",
+   "name": "Keene Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Keene School District",
+   "districtId": "3304050",
+   "state": "NH",
+   "sis": null
+  },
+  {
    "slug": "keith-ms",
    "name": "Keith Middle School",
    "conferenceCard": true,
@@ -9450,6 +10352,17 @@
    "districtId": "3416020",
    "state": "NJ",
    "sis": null
+  },
+  {
+   "slug": "kennett-hs-nh",
+   "name": "Kennett High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Conway School District",
+   "districtId": "3302490",
+   "state": "NH",
+   "sis": "PowerSchool"
   },
   {
    "slug": "keough-mem-acad",
@@ -9584,6 +10497,28 @@
    "sis": null
   },
   {
+   "slug": "kingswood-reg-hs",
+   "name": "Kingswood Regional High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Governor Wentworth Regional School District",
+   "districtId": "3303330",
+   "state": "NH",
+   "sis": null
+  },
+  {
+   "slug": "kingswood-reg-ms",
+   "name": "Kingswood Regional Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Governor Wentworth Regional School District",
+   "districtId": "3303330",
+   "state": "NH",
+   "sis": null
+  },
+  {
    "slug": "kinnelon-hs",
    "name": "Kinnelon High School",
    "conferenceCard": true,
@@ -9639,6 +10574,28 @@
    "sis": null
   },
   {
+   "slug": "kreiva-ac-manche-nh",
+   "name": "Kreiva Academy Public Charter School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Kreiva Academy Public Charter School",
+   "districtId": "3303308",
+   "state": "NH",
+   "sis": null
+  },
+  {
+   "slug": "kreiva-acad-publ-nh",
+   "name": "Kreiva Academy Public Charter School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Kreiva Academy Public Charter School",
+   "districtId": "3303308",
+   "state": "NH",
+   "sis": null
+  },
+  {
    "slug": "lacey-township-hs",
    "name": "Lacey Township High School",
    "conferenceCard": true,
@@ -9659,6 +10616,28 @@
    "districtId": "3408100",
    "state": "NJ",
    "sis": null
+  },
+  {
+   "slug": "laconia-hs",
+   "name": "Laconia High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Laconia School District",
+   "districtId": "3304140",
+   "state": "NH",
+   "sis": "Synergy"
+  },
+  {
+   "slug": "laconia-ms",
+   "name": "Laconia Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Laconia School District",
+   "districtId": "3304140",
+   "state": "NH",
+   "sis": "Synergy"
   },
   {
    "slug": "lake-riviera-ms",
@@ -9837,6 +10816,17 @@
    "sis": null
   },
   {
+   "slug": "lebanon-hs-nh",
+   "name": "Lebanon High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Lebanon School District",
+   "districtId": "3304230",
+   "state": "NH",
+   "sis": null
+  },
+  {
    "slug": "lebanon-ms-ct",
    "name": "Lebanon Middle School",
    "conferenceCard": true,
@@ -9848,6 +10838,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "lebanon-ms-nh",
+   "name": "Lebanon Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Lebanon School District",
+   "districtId": "3304230",
+   "state": "NH",
+   "sis": null
+  },
+  {
    "slug": "leblanc-therapeu-ma",
    "name": "Leblanc Therapeutic Day School",
    "conferenceCard": true,
@@ -9857,6 +10858,17 @@
    "districtId": "2507020",
    "state": "MA",
    "sis": "Aspen/X2"
+  },
+  {
+   "slug": "ledyard-charter",
+   "name": "Ledyard Charter School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Ledyard Charter School",
+   "districtId": "3300043",
+   "state": "NH",
+   "sis": null
   },
   {
    "slug": "ledyard-hs",
@@ -10079,6 +11091,28 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "lin-wood-hs",
+   "name": "Lin-Wood Public School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Lincoln-Woodstock Cooperative School District",
+   "districtId": "3304260",
+   "state": "NH",
+   "sis": null
+  },
+  {
+   "slug": "lin-wood-ms",
+   "name": "Lin-Wood Public School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Lincoln-Woodstock Cooperative School District",
+   "districtId": "3304260",
+   "state": "NH",
+   "sis": null
+  },
+  {
    "slug": "lincoln-hs-nj",
    "name": "Lincoln High School",
    "conferenceCard": true,
@@ -10211,6 +11245,39 @@
    "sis": "Genesis"
   },
   {
+   "slug": "lisbon-reg-hs",
+   "name": "Lisbon Regional School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Lisbon Regional School District",
+   "districtId": "3304290",
+   "state": "NH",
+   "sis": null
+  },
+  {
+   "slug": "lisbon-reg-ms",
+   "name": "Lisbon Regional School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Lisbon Regional School District",
+   "districtId": "3304290",
+   "state": "NH",
+   "sis": null
+  },
+  {
+   "slug": "litchfield-ms-nh",
+   "name": "Litchfield Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Litchfield School District",
+   "districtId": "3304350",
+   "state": "NH",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "little-falls-tow-nj",
    "name": "Little Falls Township Public School # 1",
    "conferenceCard": true,
@@ -10231,6 +11298,17 @@
    "districtId": "2506960",
    "state": "MA",
    "sis": "Aspen/X2"
+  },
+  {
+   "slug": "littleton-hs-nh",
+   "name": "Littleton High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Littleton School District",
+   "districtId": "3304380",
+   "state": "NH",
+   "sis": "PowerSchool"
   },
   {
    "slug": "littleton-ms",
@@ -10286,6 +11364,17 @@
    "districtId": "3408880",
    "state": "NJ",
    "sis": null
+  },
+  {
+   "slug": "londonderry-shs",
+   "name": "Londonderry Senior High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Londonderry School District",
+   "districtId": "3304410",
+   "state": "NH",
+   "sis": "Aspen/X2"
   },
   {
    "slug": "long-branch-hs",
@@ -10684,6 +11773,17 @@
    "sis": "Infinite Campus"
   },
   {
+   "slug": "making-comm-conn-nh",
+   "name": "Making Community Connections Charter School - Monadnock",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Making Community Connections Charter School",
+   "districtId": "3303289",
+   "state": "NH",
+   "sis": null
+  },
+  {
    "slug": "malcolm-nettingh-nj",
    "name": "Malcolm E Nettingham Middle School",
    "conferenceCard": true,
@@ -10772,6 +11872,17 @@
    "sis": null
   },
   {
+   "slug": "manchester-centr-nh",
+   "name": "Manchester Central High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Manchester School District",
+   "districtId": "3304590",
+   "state": "NH",
+   "sis": "Aspen/X2"
+  },
+  {
    "slug": "manchester-essex-ma",
    "name": "Manchester Essex Regional High School",
    "conferenceCard": true,
@@ -10794,6 +11905,28 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "manchester-mem-hs",
+   "name": "Manchester Memorial High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Manchester School District",
+   "districtId": "3304590",
+   "state": "NH",
+   "sis": "Aspen/X2"
+  },
+  {
+   "slug": "manchester-techn-nh",
+   "name": "Manchester School of Technology",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Manchester School District",
+   "districtId": "3304590",
+   "state": "NH",
+   "sis": "Aspen/X2"
+  },
+  {
    "slug": "manchester-towns-nj",
    "name": "Manchester Township High School",
    "conferenceCard": true,
@@ -10803,6 +11936,17 @@
    "districtId": "3409450",
    "state": "NJ",
    "sis": null
+  },
+  {
+   "slug": "manchester-w-hs",
+   "name": "Manchester West High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Manchester School District",
+   "districtId": "3304590",
+   "state": "NH",
+   "sis": "Aspen/X2"
   },
   {
    "slug": "mansfield-high-ma",
@@ -10858,6 +12002,17 @@
    "districtId": "3409660",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "maple-street-es",
+   "name": "Maple Street Elementary School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Hopkinton School District",
+   "districtId": "3303900",
+   "state": "NH",
+   "sis": null
   },
   {
    "slug": "maplewood-ms-nj",
@@ -11113,6 +12268,28 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "mascenic-reg-hs",
+   "name": "Mascenic Regional High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Mascenic Regional School District",
+   "districtId": "3304670",
+   "state": "NH",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "mascoma-valley-r-nh",
+   "name": "Mascoma Valley Regional High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Mascoma Valley Regional School District",
+   "districtId": "3304680",
+   "state": "NH",
+   "sis": null
+  },
+  {
    "slug": "masconomet-reg-hs",
    "name": "Masconomet Regional High School",
    "conferenceCard": true,
@@ -11242,6 +12419,17 @@
    "district": "Hartford School District",
    "districtId": "0901920",
    "state": "CT",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "mckelvie-is",
+   "name": "McKelvie Intermediate School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Bedford School District",
+   "districtId": "3301740",
+   "state": "NH",
    "sis": "PowerSchool"
   },
   {
@@ -11520,6 +12708,50 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "merrimack-hs",
+   "name": "Merrimack High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Merrimack School District",
+   "districtId": "3304740",
+   "state": "NH",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "merrimack-ms",
+   "name": "Merrimack Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Merrimack School District",
+   "districtId": "3304740",
+   "state": "NH",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "merrimack-valley-hs",
+   "name": "Merrimack Valley High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Merrimack Valley School District",
+   "districtId": "3304760",
+   "state": "NH",
+   "sis": null
+  },
+  {
+   "slug": "merrimack-valley-ms",
+   "name": "Merrimack Valley Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Merrimack Valley School District",
+   "districtId": "3304760",
+   "state": "NH",
+   "sis": null
+  },
+  {
    "slug": "methuen-high",
    "name": "Methuen High",
    "conferenceCard": true,
@@ -11584,6 +12816,17 @@
    "districtId": "0904830",
    "state": "CT",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "middle-at-parksi-nh",
+   "name": "Middle School at Parkside",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Manchester School District",
+   "districtId": "3304590",
+   "state": "NH",
+   "sis": "Aspen/X2"
   },
   {
    "slug": "middle-plainville",
@@ -11727,6 +12970,28 @@
    "districtId": "2507860",
    "state": "MA",
    "sis": "Aspen/X2"
+  },
+  {
+   "slug": "milford-hs-nh",
+   "name": "Milford High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Milford School District",
+   "districtId": "3304830",
+   "state": "NH",
+   "sis": "Infinite Campus"
+  },
+  {
+   "slug": "milford-ms",
+   "name": "Milford Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Milford School District",
+   "districtId": "3304830",
+   "state": "NH",
+   "sis": "Infinite Campus"
   },
   {
    "slug": "mill-pond-school",
@@ -11880,6 +13145,28 @@
    "district": "Mohawk Trail",
    "districtId": "2507990",
    "state": "MA",
+   "sis": null
+  },
+  {
+   "slug": "monadnock-reg-hs",
+   "name": "Monadnock Regional High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Monadnock Regional School District",
+   "districtId": "3304890",
+   "state": "NH",
+   "sis": null
+  },
+  {
+   "slug": "monadnock-reg-ms",
+   "name": "Monadnock Regional Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Monadnock Regional School District",
+   "districtId": "3304890",
+   "state": "NH",
    "sis": null
   },
   {
@@ -12169,6 +13456,28 @@
    "sis": "Aspen/X2"
   },
   {
+   "slug": "moultonborough-acad",
+   "name": "Moultonborough Academy",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Moultonborough School District",
+   "districtId": "3304960",
+   "state": "NH",
+   "sis": null
+  },
+  {
+   "slug": "moultonborough-m-nh",
+   "name": "Moultonborough Middle Level",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Moultonborough School District",
+   "districtId": "3304960",
+   "state": "NH",
+   "sis": null
+  },
+  {
    "slug": "mount-arlington",
    "name": "Mount Arlington Public School",
    "conferenceCard": true,
@@ -12211,6 +13520,17 @@
    "districtId": "3411010",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "mountain-view-ms-nh",
+   "name": "Mountain View Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Goffstown School District",
+   "districtId": "3303240",
+   "state": "NH",
+   "sis": "PowerSchool"
   },
   {
    "slug": "mountain-view-nj",
@@ -12411,6 +13731,28 @@
    "sis": "Genesis"
   },
   {
+   "slug": "n-country-ch-acad-h",
+   "name": "North Country Charter Academy",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "North Country Charter Academy",
+   "districtId": "3300030",
+   "state": "NH",
+   "sis": null
+  },
+  {
+   "slug": "n-country-ch-acad-m",
+   "name": "North Country Charter Academy",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "North Country Charter Academy",
+   "districtId": "3300030",
+   "state": "NH",
+   "sis": null
+  },
+  {
    "slug": "n-cumberland-ms",
    "name": "North Cumberland Middle",
    "conferenceCard": true,
@@ -12563,6 +13905,28 @@
    "districtId": "2508320",
    "state": "MA",
    "sis": null
+  },
+  {
+   "slug": "nashua-high-n",
+   "name": "Nashua High School North",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Nashua School District",
+   "districtId": "3304980",
+   "state": "NH",
+   "sis": "Aspen/X2"
+  },
+  {
+   "slug": "nashua-high-s",
+   "name": "Nashua High School South",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Nashua School District",
+   "districtId": "3304980",
+   "state": "NH",
+   "sis": "Aspen/X2"
   },
   {
    "slug": "nathan-bishop-ms",
@@ -12994,6 +14358,28 @@
    "sis": "Infinite Campus"
   },
   {
+   "slug": "newfound-mem-ms",
+   "name": "Newfound Memorial Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Newfound Area School District",
+   "districtId": "3305220",
+   "state": "NH",
+   "sis": null
+  },
+  {
+   "slug": "newfound-reg-hs",
+   "name": "Newfound Regional High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Newfound Area School District",
+   "districtId": "3305220",
+   "state": "NH",
+   "sis": null
+  },
+  {
    "slug": "newington-hs",
    "name": "Newington High School",
    "conferenceCard": true,
@@ -13005,6 +14391,28 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "newmarket-jr-sr-hs",
+   "name": "Newmarket Jr.-Sr. High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Newmarket School District",
+   "districtId": "3305280",
+   "state": "NH",
+   "sis": "Infinite Campus"
+  },
+  {
+   "slug": "newmarket-jr-sr-nh",
+   "name": "Newmarket Jr.-Sr. High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Newmarket School District",
+   "districtId": "3305280",
+   "state": "NH",
+   "sis": "Infinite Campus"
+  },
+  {
    "slug": "newport-area-car-ri",
    "name": "Newport Area Career Tech Ctr",
    "conferenceCard": true,
@@ -13013,6 +14421,50 @@
    "district": "Newport",
    "districtId": "4400720",
    "state": "RI",
+   "sis": null
+  },
+  {
+   "slug": "newport-middle-h-nh",
+   "name": "Newport Middle High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Newport School District",
+   "districtId": "3305310",
+   "state": "NH",
+   "sis": null
+  },
+  {
+   "slug": "newport-ms-nh",
+   "name": "Newport Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Newport School District",
+   "districtId": "3305310",
+   "state": "NH",
+   "sis": null
+  },
+  {
+   "slug": "newport-soar-hs",
+   "name": "Newport SOAR High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Newport School District",
+   "districtId": "3305310",
+   "state": "NH",
+   "sis": null
+  },
+  {
+   "slug": "newport-soar-ms",
+   "name": "Newport SOAR Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Newport School District",
+   "districtId": "3305310",
+   "state": "NH",
    "sis": null
   },
   {
@@ -13047,6 +14499,17 @@
    "districtId": "0902910",
    "state": "CT",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "next-charter",
+   "name": "Next Charter School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Next Charter School",
+   "districtId": "3303291",
+   "state": "NH",
+   "sis": null
   },
   {
    "slug": "next-wave-jhs",
@@ -13456,6 +14919,28 @@
    "sis": "Aspen/X2"
   },
   {
+   "slug": "nute-high-school",
+   "name": "Nute High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Milton School District",
+   "districtId": "3300616",
+   "state": "NH",
+   "sis": null
+  },
+  {
+   "slug": "nute-jhs",
+   "name": "Nute Junior High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Milton School District",
+   "districtId": "3300616",
+   "state": "NH",
+   "sis": null
+  },
+  {
    "slug": "nutley-hs",
    "name": "Nutley High School",
    "conferenceCard": true,
@@ -13841,6 +15326,28 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "oyster-river-hs",
+   "name": "Oyster River High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Oyster River Coop School District",
+   "districtId": "3305520",
+   "state": "NH",
+   "sis": null
+  },
+  {
+   "slug": "oyster-river-ms",
+   "name": "Oyster River Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Oyster River Coop School District",
+   "districtId": "3305520",
+   "state": "NH",
+   "sis": null
+  },
+  {
    "slug": "p-tech-norwalk",
    "name": "P-TECH Norwalk",
    "conferenceCard": true,
@@ -14182,6 +15689,17 @@
    "sis": "RealTime"
   },
   {
+   "slug": "pelham-hs-nh",
+   "name": "Pelham High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Pelham School District",
+   "districtId": "3305550",
+   "state": "NH",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "pemberton-townsh-nj",
    "name": "Pemberton Township High School",
    "conferenceCard": true,
@@ -14193,6 +15711,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "pembroke-academy",
+   "name": "Pembroke Academy",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Pembroke School District",
+   "districtId": "3305580",
+   "state": "NH",
+   "sis": null
+  },
+  {
    "slug": "pembroke-comm-ms",
    "name": "Pembroke Community Middle School",
    "conferenceCard": true,
@@ -14202,6 +15731,17 @@
    "districtId": "2509420",
    "state": "MA",
    "sis": null
+  },
+  {
+   "slug": "pennichuck-ms",
+   "name": "Pennichuck Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Nashua School District",
+   "districtId": "3304980",
+   "state": "NH",
+   "sis": "Aspen/X2"
   },
   {
    "slug": "penns-grove-hs",
@@ -14457,6 +15997,17 @@
    "sis": "OnCourse"
   },
   {
+   "slug": "pinkerton-acad",
+   "name": "Pinkerton Academy",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Pinkerton Academy School District",
+   "districtId": "3307360",
+   "state": "NH",
+   "sis": "Aspen/X2"
+  },
+  {
    "slug": "pinnacle-acad-hs",
    "name": "Pinnacle Academy High School",
    "conferenceCard": true,
@@ -14523,6 +16074,17 @@
    "sis": null
   },
   {
+   "slug": "pittsburg-hs-nh",
+   "name": "Pittsburg School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Pittsburg School District",
+   "districtId": "3305700",
+   "state": "NH",
+   "sis": null
+  },
+  {
    "slug": "pittsfield-high",
    "name": "Pittsfield High",
    "conferenceCard": true,
@@ -14532,6 +16094,28 @@
    "districtId": "2509630",
    "state": "MA",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "pittsfield-hs-nh",
+   "name": "Pittsfield High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Pittsfield School District",
+   "districtId": "3305730",
+   "state": "NH",
+   "sis": null
+  },
+  {
+   "slug": "pittsfield-ms",
+   "name": "Pittsfield Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Pittsfield School District",
+   "districtId": "3305730",
+   "state": "NH",
+   "sis": null
   },
   {
    "slug": "plainfield-acad-nj",
@@ -14677,6 +16261,17 @@
    "sis": "Aspen/X2"
   },
   {
+   "slug": "plymouth-reg-hs",
+   "name": "Plymouth Regional High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Pemi-Baker Regional School District",
+   "districtId": "3399965",
+   "state": "NH",
+   "sis": null
+  },
+  {
    "slug": "plymouth-s-hs",
    "name": "Plymouth South High",
    "conferenceCard": true,
@@ -14820,6 +16415,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "portsmouth-hs-nh",
+   "name": "Portsmouth High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Portsmouth School District",
+   "districtId": "3305820",
+   "state": "NH",
+   "sis": null
+  },
+  {
    "slug": "portsmouth-hs-ri",
    "name": "Portsmouth High School",
    "conferenceCard": true,
@@ -14829,6 +16435,17 @@
    "districtId": "4400870",
    "state": "RI",
    "sis": "Aspen/X2"
+  },
+  {
+   "slug": "portsmouth-ms-nh",
+   "name": "Portsmouth Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Portsmouth School District",
+   "districtId": "3305820",
+   "state": "NH",
+   "sis": null
   },
   {
    "slug": "portsmouth-ms-ri",
@@ -14883,6 +16500,39 @@
    "district": "Topsfield",
    "districtId": "2511670",
    "state": "MA",
+   "sis": null
+  },
+  {
+   "slug": "profile-jhs",
+   "name": "Profile Junior High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Profile School District",
+   "districtId": "3305830",
+   "state": "NH",
+   "sis": null
+  },
+  {
+   "slug": "profile-shs",
+   "name": "Profile Senior High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Profile School District",
+   "districtId": "3305830",
+   "state": "NH",
+   "sis": null
+  },
+  {
+   "slug": "prospect-mountai-nh",
+   "name": "Prospect Mountain High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Prospect Mountain JMA School District",
+   "districtId": "3300049",
+   "state": "NH",
    "sis": null
   },
   {
@@ -15148,6 +16798,17 @@
    "districtId": "3413680",
    "state": "NJ",
    "sis": "RealTime"
+  },
+  {
+   "slug": "raymond-hs-nh",
+   "name": "Raymond High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Raymond School District",
+   "districtId": "3305880",
+   "state": "NH",
+   "sis": null
   },
   {
    "slug": "raymond-kershaw",
@@ -15469,6 +17130,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "river-view-chart-nh",
+   "name": "River View Chartered Public School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "River View Chartered Public School",
+   "districtId": "3399975",
+   "state": "NH",
+   "sis": null
+  },
+  {
    "slug": "riverside-ms-nj",
    "name": "Riverside Middle School",
    "conferenceCard": true,
@@ -15535,6 +17207,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "robert-frost-ch-h",
+   "name": "Robert Frost Charter School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Robert Frost Charter School",
+   "districtId": "3303287",
+   "state": "NH",
+   "sis": null
+  },
+  {
    "slug": "robert-horbelt-es",
    "name": "Robert L. Horbelt Elementary School",
    "conferenceCard": true,
@@ -15588,6 +17271,17 @@
    "districtId": "0903537",
    "state": "CT",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "rochester-ms-nh",
+   "name": "Rochester Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rochester School District",
+   "districtId": "3305940",
+   "state": "NH",
+   "sis": "Infinite Campus"
   },
   {
    "slug": "rockland-shs",
@@ -15821,6 +17515,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "rundlett-ms",
+   "name": "Rundlett Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Concord School District",
+   "districtId": "3302460",
+   "state": "NH",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "rupert-a-nock-ms",
    "name": "Rupert A Nock Middle",
    "conferenceCard": true,
@@ -15863,6 +17568,17 @@
    "districtId": "3414460",
    "state": "NJ",
    "sis": null
+  },
+  {
+   "slug": "rye-jhs",
+   "name": "Rye Junior High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rye School District",
+   "districtId": "3306030",
+   "state": "NH",
+   "sis": "PowerSchool"
   },
   {
    "slug": "s-brunswick-hs-nj",
@@ -15975,6 +17691,17 @@
    "sis": "Infinite Campus"
   },
   {
+   "slug": "salem-hs-nh",
+   "name": "Salem High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Salem School District",
+   "districtId": "3306060",
+   "state": "NH",
+   "sis": "Infinite Campus"
+  },
+  {
    "slug": "salem-hs-nj",
    "name": "Salem High School",
    "conferenceCard": true,
@@ -16050,6 +17777,28 @@
    "districtId": "3415870",
    "state": "NJ",
    "sis": null
+  },
+  {
+   "slug": "sanborn-reg-hs",
+   "name": "Sanborn Regional High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Sanborn Regional School District",
+   "districtId": "3306080",
+   "state": "NH",
+   "sis": "Alma"
+  },
+  {
+   "slug": "sanborn-reg-ms",
+   "name": "Sanborn Regional Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Sanborn Regional School District",
+   "districtId": "3306080",
+   "state": "NH",
+   "sis": "Alma"
   },
   {
    "slug": "sandman-cons",
@@ -16247,6 +17996,17 @@
    "district": "Ridgefield School District",
    "districtId": "0903810",
    "state": "CT",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "seabrook-ms",
+   "name": "Seabrook Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Seabrook School District",
+   "districtId": "3306150",
+   "state": "NH",
    "sis": "PowerSchool"
   },
   {
@@ -16657,6 +18417,28 @@
    "sis": null
   },
   {
+   "slug": "somersworth-hs",
+   "name": "Somersworth High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Somersworth School District",
+   "districtId": "3306240",
+   "state": "NH",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "somersworth-ms",
+   "name": "Somersworth Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Somersworth School District",
+   "districtId": "3306240",
+   "state": "NH",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "somerville-high",
    "name": "Somerville High",
    "conferenceCard": true,
@@ -16688,6 +18470,17 @@
    "districtId": "3415090",
    "state": "NJ",
    "sis": "RealTime"
+  },
+  {
+   "slug": "souhegan-coop-hs",
+   "name": "Souhegan Coop High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Souhegan Cooperative School District",
+   "districtId": "3306260",
+   "state": "NH",
+   "sis": null
   },
   {
    "slug": "sound-school",
@@ -16732,6 +18525,17 @@
    "districtId": "2513230",
    "state": "MA",
    "sis": "Infinite Campus"
+  },
+  {
+   "slug": "south-meadow",
+   "name": "South Meadow School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Contoocook Valley School District",
+   "districtId": "3302480",
+   "state": "NH",
+   "sis": "PowerSchool"
   },
   {
    "slug": "south-ms-braint-ma",
@@ -16866,6 +18670,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "southside-ms-nh",
+   "name": "Southside Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Manchester School District",
+   "districtId": "3304590",
+   "state": "NH",
+   "sis": "Aspen/X2"
+  },
+  {
    "slug": "southwick-reg",
    "name": "Southwick Regional School",
    "conferenceCard": true,
@@ -16874,6 +18689,17 @@
    "district": "Southwick-Tolland-Granville Regional School District",
    "districtId": "2500013",
    "state": "MA",
+   "sis": null
+  },
+  {
+   "slug": "spark-acad-advan-nh",
+   "name": "Spark Academy of Advanced Technologies Charter School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Spark Academy of Advanced Technologies",
+   "districtId": "3303315",
+   "state": "NH",
    "sis": null
   },
   {
@@ -16897,6 +18723,17 @@
    "districtId": "3415510",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "spaulding-hs",
+   "name": "Spaulding High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rochester School District",
+   "districtId": "3305940",
+   "state": "NH",
+   "sis": "Infinite Campus"
   },
   {
    "slug": "sport-medical-sc-ct",
@@ -17141,6 +18978,17 @@
    "sis": null
   },
   {
+   "slug": "stevens-hs",
+   "name": "Stevens High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Claremont School District",
+   "districtId": "3302340",
+   "state": "NH",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "stewartsville-ms",
    "name": "Stewartsville Middle School",
    "conferenceCard": true,
@@ -17306,6 +19154,28 @@
    "sis": "Genesis"
   },
   {
+   "slug": "sunapee-mhs",
+   "name": "Sunapee Middle High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Sunapee School District",
+   "districtId": "3306540",
+   "state": "NH",
+   "sis": null
+  },
+  {
+   "slug": "sunapee-sr-hs",
+   "name": "Sunapee Sr. High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Sunapee School District",
+   "districtId": "3306540",
+   "state": "NH",
+   "sis": null
+  },
+  {
    "slug": "sunset-ridge-ms-ct",
    "name": "Sunset Ridge Middle School",
    "conferenceCard": true,
@@ -17403,6 +19273,17 @@
    "districtId": "0904890",
    "state": "CT",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "synergy-acad-cha-nh",
+   "name": "Synergy Academy Chartered Public School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Synergy Academy Chartered Public School",
+   "districtId": "3399978",
+   "state": "NH",
+   "sis": null
   },
   {
    "slug": "t-harrington-ms",
@@ -18571,6 +20452,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "vilas-es",
+   "name": "Vilas Elementary School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Fall Mountain Regional School District",
+   "districtId": "3302990",
+   "state": "NH",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "village-green-vi-ri",
    "name": "Village Green Virtual",
    "conferenceCard": true,
@@ -18624,6 +20516,17 @@
    "districtId": "3416800",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "virtual-learning-nh",
+   "name": "Virtual Learning Academy Charter School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Virtual Learning Academy Charter School",
+   "districtId": "3303271",
+   "state": "NH",
+   "sis": null
   },
   {
    "slug": "von-e-mauger-ms",
@@ -18711,6 +20614,17 @@
    "district": "West Morris Regional High School District",
    "districtId": "3417550",
    "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "w-running-brook-is",
+   "name": "West Running Brook Intermediate School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Derry Cooperative School District",
+   "districtId": "3302610",
+   "state": "NH",
    "sis": null
   },
   {
@@ -18855,6 +20769,17 @@
    "districtId": "3416920",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "walpole-es",
+   "name": "Walpole Elementary School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Fall Mountain Regional School District",
+   "districtId": "3302990",
+   "state": "NH",
+   "sis": "PowerSchool"
   },
   {
    "slug": "walpole-high",
@@ -19240,6 +21165,17 @@
    "districtId": "3417280",
    "state": "NJ",
    "sis": "OnCourse"
+  },
+  {
+   "slug": "weare-ms",
+   "name": "Weare Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Weare School District",
+   "districtId": "3306930",
+   "state": "NH",
+   "sis": null
   },
   {
    "slug": "weaver-hs-ct",
@@ -19803,6 +21739,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "white-mountains-nh",
+   "name": "White Mountains Regional High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "White Mountains Regional School District",
+   "districtId": "3307050",
+   "state": "NH",
+   "sis": null
+  },
+  {
    "slug": "whitin-intermediate",
    "name": "Whitin Intermediate",
    "conferenceCard": true,
@@ -20100,6 +22047,28 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "wilton-lyndeboro-ms",
+   "name": "Wilton-Lyndeboro Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Wilton-Lyndeborough Cooperative School District",
+   "districtId": "3307115",
+   "state": "NH",
+   "sis": null
+  },
+  {
+   "slug": "wilton-lyndeboro-nh",
+   "name": "Wilton-Lyndeboro Senior High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Wilton-Lyndeborough Cooperative School District",
+   "districtId": "3307115",
+   "state": "NH",
+   "sis": null
+  },
+  {
    "slug": "winchester-hs-ma",
    "name": "Winchester High School",
    "conferenceCard": true,
@@ -20111,6 +22080,17 @@
    "sis": "Aspen/X2"
   },
   {
+   "slug": "windham-center",
+   "name": "Windham Center School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Windham School District",
+   "districtId": "3307170",
+   "state": "NH",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "windham-hs-ct",
    "name": "Windham High School",
    "conferenceCard": true,
@@ -20119,6 +22099,17 @@
    "district": "Windham School District",
    "districtId": "0905190",
    "state": "CT",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "windham-hs-nh",
+   "name": "Windham High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Windham School District",
+   "districtId": "3307170",
+   "state": "NH",
    "sis": "PowerSchool"
   },
   {
@@ -20174,6 +22165,39 @@
    "district": "Warwick",
    "districtId": "4401110",
    "state": "RI",
+   "sis": null
+  },
+  {
+   "slug": "winnacunnet-hs",
+   "name": "Winnacunnet High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Winnacunnet Cooperative School District",
+   "districtId": "3307230",
+   "state": "NH",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "winnisquam-reg-hs",
+   "name": "Winnisquam Regional High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Winnisquam Regional School District",
+   "districtId": "3307300",
+   "state": "NH",
+   "sis": null
+  },
+  {
+   "slug": "winnisquam-reg-ms",
+   "name": "Winnisquam Regional Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Winnisquam Regional School District",
+   "districtId": "3307300",
+   "state": "NH",
    "sis": null
   },
   {
@@ -20342,6 +22366,17 @@
    "sis": null
   },
   {
+   "slug": "woodbury-school",
+   "name": "Woodbury School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Salem School District",
+   "districtId": "3306060",
+   "state": "NH",
+   "sis": "Infinite Campus"
+  },
+  {
    "slug": "woodcliff-ms",
    "name": "Woodcliff Middle School",
    "conferenceCard": true,
@@ -20416,6 +22451,17 @@
    "district": "Woodstown-Pilesgrove Regional School District",
    "districtId": "3418330",
    "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "woodsville-hs",
+   "name": "Woodsville High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Haverhill Cooperative School District",
+   "districtId": "3303660",
+   "state": "NH",
    "sis": null
   },
   {
