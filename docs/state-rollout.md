@@ -76,6 +76,9 @@ gate with `--upload` (without it the tile discs are never published and cards fa
    for schools still without a photo: one aerial or skyline photo of the school's town,
    chosen by eye, recorded as `kind: town-aerial`.
 6. Never work around a paywall (HTTP 402) to download an image; pick another.
+   Wikimedia answers bursts of full-size downloads with HTTP 429: use the Commons
+   thumbnail of the same file (`/commons/thumb/<a>/<ab>/<File>/1280px-<File>`) instead
+   (VT, 2026-12-04).
 7. `node scripts/upload-photos.js <ST>` publishes approved photos only.
 
 ## 4. Cards
@@ -90,6 +93,15 @@ flags, holds), not just the card. A card held for a clipped, washed-out or stock
 badge, or a middle school showing its high school's mark, usually just needs an initials
 badge: `initials_logo.py <ST> --slugs a,b` (then promote, gate, promote, re-render those
 with `make-conference-cards.js --slugs`).
+
+**Re-picked photos render stale.** A school's published photo keeps the same URL
+(`school-bg/<slug>.jpg`) when it is replaced, and `render_card.py` caches downloads by
+URL in `$TMPDIR/id_card_generator_cache/` (sha1 of the URL). After re-picking a photo,
+delete that school's cache entry before re-rendering, and look at the new card.
+
+A logo on an opaque white square (a JPG seal, a header lockup) shows its corners
+outside the badge circle: make the background transparent and cut out the mark
+(Hartford's tree, Stafford's seal in VT).
 
 **Names:** the CCD adds suffixes such as "(H)", "(M)", "(Elem)", "(High School)" to tell
 one building's two records apart. Strip them through `data/national/name-fixes.json` and

@@ -1,6 +1,6 @@
 {
  "school": "quahog",
- "snapshotAt": "2026-12-03 19:18 UTC",
+ "snapshotAt": "2026-12-04 17:09 UTC",
  "records": [
   {
    "slug": "1-lt-charles-whi-ma",
@@ -344,6 +344,17 @@
    "sis": "Aspen/X2"
   },
   {
+   "slug": "albert-d-lawton",
+   "name": "Albert D. Lawton School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Essex Westford Educational Community Unified Union SD #51",
+   "districtId": "5000395",
+   "state": "VT",
+   "sis": null
+  },
+  {
    "slug": "albert-grice-ms",
    "name": "Albert E Grice Middle School",
    "conferenceCard": true,
@@ -683,6 +694,17 @@
    "districtId": "2501980",
    "state": "MA",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "arlington-mem",
+   "name": "Arlington Memorial",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Arlington School District",
+   "districtId": "5001830",
+   "state": "VT",
+   "sis": "Infinite Campus"
   },
   {
    "slug": "arlington-ms-ma",
@@ -1376,6 +1398,39 @@
    "districtId": "2502460",
    "state": "MA",
    "sis": null
+  },
+  {
+   "slug": "bellows-falls-un-vt",
+   "name": "Bellows Falls Union High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Bellows Falls Union High School District #27",
+   "districtId": "5008246",
+   "state": "VT",
+   "sis": null
+  },
+  {
+   "slug": "bellows-fr-saint-vt",
+   "name": "Bellows Free Academy St. Albans",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Maple Run Unified Union School District #57",
+   "districtId": "5000399",
+   "state": "VT",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "bellows-free-aca-vt",
+   "name": "Bellows Free Academy Fairfax",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Fairfax School District",
+   "districtId": "5003930",
+   "state": "VT",
+   "sis": "PowerSchool"
   },
   {
    "slug": "belmont-high-ma",
@@ -2126,6 +2181,28 @@
    "sis": "Infinite Campus"
   },
   {
+   "slug": "brattleboro-area-ms",
+   "name": "Brattleboro Area Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Windham Southeast Unified Union School District #96",
+   "districtId": "5000431",
+   "state": "VT",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "brattleboro-unio-vt",
+   "name": "Brattleboro Union High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Windham Southeast Unified Union School District #96",
+   "districtId": "5000431",
+   "state": "VT",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "breed-ms",
    "name": "Breed Middle School",
    "conferenceCard": true,
@@ -2500,6 +2577,17 @@
    "sis": null
   },
   {
+   "slug": "browns-river-ms",
+   "name": "Browns River Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Mount Mansfield Unified Union School District #401",
+   "districtId": "5000443",
+   "state": "VT",
+   "sis": null
+  },
+  {
    "slug": "brownstone-is",
    "name": "Brownstone Intermediate School",
    "conferenceCard": true,
@@ -2652,6 +2740,28 @@
    "districtId": "2503240",
    "state": "MA",
    "sis": null
+  },
+  {
+   "slug": "burlington-hs-vt",
+   "name": "Burlington High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Burlington School District",
+   "districtId": "5002820",
+   "state": "VT",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "burlington-tech-ctr",
+   "name": "Burlington Technical Center",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Burlington School District",
+   "districtId": "5002820",
+   "state": "VT",
+   "sis": "PowerSchool"
   },
   {
    "slug": "burlington-towns-nj",
@@ -2830,6 +2940,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "camels-hump-ms",
+   "name": "Camels Hump Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Mount Mansfield Unified Union School District #401",
+   "districtId": "5000443",
+   "state": "VT",
+   "sis": null
+  },
+  {
    "slug": "cameron-ms",
    "name": "Cameron Middle School",
    "conferenceCard": true,
@@ -2850,6 +2971,17 @@
    "districtId": "3304350",
    "state": "NH",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "canaan-high-cte-vt",
+   "name": "Canaan High School CTE Program",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Canaan School District",
+   "districtId": "5002940",
+   "state": "VT",
+   "sis": null
   },
   {
    "slug": "canton-hs-ct",
@@ -3226,6 +3358,17 @@
    "sis": "RealTime"
   },
   {
+   "slug": "central-vermont-vt",
+   "name": "Central Vermont Career Center",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Central Vermont Career Center",
+   "districtId": "5099962",
+   "state": "VT",
+   "sis": null
+  },
+  {
    "slug": "champion-hs-ma",
    "name": "Champion High School",
    "conferenceCard": true,
@@ -3235,6 +3378,17 @@
    "districtId": "2503090",
    "state": "MA",
    "sis": "Infinite Campus"
+  },
+  {
+   "slug": "champlain-valley-vt",
+   "name": "Champlain Valley Union High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Champlain Valley Unified Union School District #56",
+   "districtId": "5000396",
+   "state": "VT",
+   "sis": "PowerSchool"
   },
   {
    "slug": "charette-charter",
@@ -3941,6 +4095,39 @@
    "sis": "Aspen/X2"
   },
   {
+   "slug": "colchester-hs",
+   "name": "Colchester High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Colchester School District",
+   "districtId": "5003240",
+   "state": "VT",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "colchester-ms",
+   "name": "Colchester Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Colchester School District",
+   "districtId": "5003240",
+   "state": "VT",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "cold-hollow-care-vt",
+   "name": "Cold Hollow Career Center",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Enosburgh-Richford Unified Union School District #88",
+   "districtId": "5000444",
+   "state": "VT",
+   "sis": null
+  },
+  {
    "slug": "colebrook-acad-e-nh",
    "name": "Colebrook Academy and Elementary School",
    "conferenceCard": true,
@@ -4436,6 +4623,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "crossett-brook-ms",
+   "name": "Crossett Brook Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Harwood Unified Union School District #60",
+   "districtId": "5000403",
+   "state": "VT",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "crossroads-n-ms",
    "name": "Crossroads North Middle School",
    "conferenceCard": true,
@@ -4489,6 +4687,17 @@
    "districtId": "2506780",
    "state": "MA",
    "sis": "Aspen/X2"
+  },
+  {
+   "slug": "ctr-technology-e-vt",
+   "name": "The Center for Technology - Essex",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Essex Westford Educational Community Unified Union SD #51",
+   "districtId": "5000395",
+   "state": "VT",
+   "sis": null
   },
   {
    "slug": "cumberland-co-te-nj",
@@ -5800,6 +6009,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "edmunds-ms",
+   "name": "Edmunds Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Burlington School District",
+   "districtId": "5002820",
+   "state": "VT",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "edward-johnstone-ms",
    "name": "Edward Johnstone Middle School",
    "conferenceCard": true,
@@ -6031,6 +6251,17 @@
    "sis": "Aspen/X2"
   },
   {
+   "slug": "enosburg-falls-mhs",
+   "name": "Enosburg Falls Middle/High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Enosburgh-Richford Unified Union School District #88",
+   "districtId": "5000444",
+   "state": "VT",
+   "sis": null
+  },
+  {
    "slug": "ephraim-curtis-ms",
    "name": "Ephraim Curtis Middle",
    "conferenceCard": true,
@@ -6149,6 +6380,28 @@
    "district": "Essex Regional Educational Services Commission",
    "districtId": "3480300",
    "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "essex-hs-vt",
+   "name": "Essex High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Essex Westford Educational Community Unified Union SD #51",
+   "districtId": "5000395",
+   "state": "VT",
+   "sis": null
+  },
+  {
+   "slug": "essex-ms",
+   "name": "Essex Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Essex Westford Educational Community Unified Union SD #51",
+   "districtId": "5000395",
+   "state": "VT",
    "sis": null
   },
   {
@@ -6328,6 +6581,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "fair-haven-union-vt",
+   "name": "Fair Haven Union Middle and High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Slate Valley Unified Union School District #62",
+   "districtId": "5000440",
+   "state": "VT",
+   "sis": null
+  },
+  {
    "slug": "fair-lawn-hs",
    "name": "Fair Lawn High School",
    "conferenceCard": true,
@@ -6479,6 +6743,17 @@
    "district": "Montvale Board of Education School District",
    "districtId": "3410620",
    "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "first-branch-ms",
+   "name": "First Branch Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "First Branch Unified School District #82",
+   "districtId": "5000429",
+   "state": "VT",
    "sis": null
   },
   {
@@ -6832,6 +7107,17 @@
    "districtId": "2502790",
    "state": "MA",
    "sis": "Aspen/X2"
+  },
+  {
+   "slug": "frederick-tuttle-ms",
+   "name": "Frederick H. Tuttle Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "South Burlington School District",
+   "districtId": "5007470",
+   "state": "VT",
+   "sis": "PowerSchool"
   },
   {
    "slug": "freehold-borough-hs",
@@ -7670,6 +7956,28 @@
    "sis": "Genesis"
   },
   {
+   "slug": "green-mountain-t-vt",
+   "name": "Green Mountain Technology and Career Center",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Lamoille North Modified Union School District #058B",
+   "districtId": "5000397",
+   "state": "VT",
+   "sis": null
+  },
+  {
+   "slug": "green-mountain-u-vt",
+   "name": "Green Mountain Union High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Green Mountain Unified School District #77",
+   "districtId": "5000427",
+   "state": "VT",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "greenfield-high-ma",
    "name": "Greenfield High",
    "conferenceCard": true,
@@ -8231,6 +8539,28 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "hartford-area-ca-vt",
+   "name": "Hartford Area Career & Technology Center",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Hartford School District",
+   "districtId": "5004590",
+   "state": "VT",
+   "sis": "Infinite Campus"
+  },
+  {
+   "slug": "hartford-hs-vt",
+   "name": "Hartford High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Hartford School District",
+   "districtId": "5004590",
+   "state": "VT",
+   "sis": "Infinite Campus"
+  },
+  {
    "slug": "hartford-magnet-ct",
    "name": "Hartford Magnet Trinity College Academy",
    "conferenceCard": true,
@@ -8240,6 +8570,17 @@
    "districtId": "0901920",
    "state": "CT",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "hartford-mem-ms",
+   "name": "Hartford Memorial Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Hartford School District",
+   "districtId": "5004590",
+   "state": "VT",
+   "sis": "Infinite Campus"
   },
   {
    "slug": "hartford-public-hs",
@@ -8262,6 +8603,17 @@
    "districtId": "3410950",
    "state": "NJ",
    "sis": null
+  },
+  {
+   "slug": "harwood-union-mhs",
+   "name": "Harwood Union Middle/High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Harwood Unified Union School District #60",
+   "districtId": "5000403",
+   "state": "VT",
+   "sis": "PowerSchool"
   },
   {
    "slug": "hasbrouck-hasbro-nj",
@@ -8328,6 +8680,17 @@
    "districtId": "3406990",
    "state": "NJ",
    "sis": null
+  },
+  {
+   "slug": "hazen-union-hs",
+   "name": "Hazen Union High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Hazen Union High School District #26",
+   "districtId": "5008243",
+   "state": "VT",
+   "sis": "PowerSchool"
   },
   {
    "slug": "hazlet-ms",
@@ -10640,6 +11003,17 @@
    "sis": "Synergy"
   },
   {
+   "slug": "lake-region-unio-vt",
+   "name": "Lake Region Union High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Lake Region Union High School District #24",
+   "districtId": "5005050",
+   "state": "VT",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "lake-riviera-ms",
    "name": "Lake Riviera Middle School",
    "conferenceCard": true,
@@ -10726,6 +11100,28 @@
    "districtId": "3416400",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "lamoille-union-hs",
+   "name": "Lamoille Union High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Lamoille North Modified Union School District #058B",
+   "districtId": "5000397",
+   "state": "VT",
+   "sis": null
+  },
+  {
+   "slug": "lamoille-union-ms",
+   "name": "Lamoille Union Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Lamoille North Modified Union School District #058B",
+   "districtId": "5000397",
+   "state": "VT",
+   "sis": null
   },
   {
    "slug": "laura-lee-therap-ma",
@@ -10901,6 +11297,17 @@
    "district": "Lee",
    "districtId": "2506690",
    "state": "MA",
+   "sis": null
+  },
+  {
+   "slug": "leland-gray-unio-vt",
+   "name": "Leland & Gray Union Middle & High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "West River Valley Union Education District #72B",
+   "districtId": "5000432",
+   "state": "VT",
    "sis": null
   },
   {
@@ -11542,6 +11949,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "lyman-c-hunt-ms",
+   "name": "Lyman C. Hunt Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Burlington School District",
+   "districtId": "5002820",
+   "state": "VT",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "lyman-hall-hs",
    "name": "Lyman Hall High School",
    "conferenceCard": true,
@@ -11760,6 +12178,17 @@
    "districtId": "3409330",
    "state": "NJ",
    "sis": "RealTime"
+  },
+  {
+   "slug": "main-street-ms-vt",
+   "name": "Main Street Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Montpelier Roxbury Unified Union School District #71",
+   "districtId": "5000410",
+   "state": "VT",
+   "sis": "PowerSchool"
   },
   {
    "slug": "mainland-reg-hs",
@@ -12884,6 +13313,28 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "middlebury-union-hs",
+   "name": "Middlebury Union High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Addison Central Unified Union School District #55",
+   "districtId": "5000402",
+   "state": "VT",
+   "sis": null
+  },
+  {
+   "slug": "middlebury-union-ms",
+   "name": "Middlebury Union Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Addison Central Unified Union School District #55",
+   "districtId": "5000402",
+   "state": "VT",
+   "sis": null
+  },
+  {
    "slug": "middlesex-ms",
    "name": "Middlesex Middle School",
    "conferenceCard": true,
@@ -13005,6 +13456,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "mill-river-union-hs",
+   "name": "Mill River Union High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Mill River Unified Union School District #52",
+   "districtId": "5000393",
+   "state": "VT",
+   "sis": null
+  },
+  {
    "slug": "millburn-hs",
    "name": "Millburn High School",
    "conferenceCard": true,
@@ -13104,6 +13566,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "milton-shs",
+   "name": "Milton Senior High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Milton School District",
+   "districtId": "5005610",
+   "state": "VT",
+   "sis": null
+  },
+  {
    "slug": "minnechaug-reg-hs",
    "name": "Minnechaug Regional High",
    "conferenceCard": true,
@@ -13135,6 +13608,17 @@
    "districtId": "2507680",
    "state": "MA",
    "sis": null
+  },
+  {
+   "slug": "missisquoi-valle-vt",
+   "name": "Missisquoi Valley Union High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Missisquoi Valley School District #89",
+   "districtId": "5000433",
+   "state": "VT",
+   "sis": "PowerSchool"
   },
   {
    "slug": "mohawk-trail-reg",
@@ -13311,6 +13795,17 @@
    "districtId": "3410590",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "montpelier-hs-vt",
+   "name": "Montpelier High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Montpelier Roxbury Unified Union School District #71",
+   "districtId": "5000410",
+   "state": "VT",
+   "sis": "PowerSchool"
   },
   {
    "slug": "montville-hs",
@@ -13555,6 +14050,39 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "mt-abraham-union-hs",
+   "name": "Mt. Abraham Union High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Mt. Abraham Unified School District #61",
+   "districtId": "5000425",
+   "state": "VT",
+   "sis": null
+  },
+  {
+   "slug": "mt-anthony-sr-un-vt",
+   "name": "Mt. Anthony Senior Union High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Mount Anthony Union High School District #14",
+   "districtId": "5005810",
+   "state": "VT",
+   "sis": "Infinite Campus"
+  },
+  {
+   "slug": "mt-anthony-union-ms",
+   "name": "Mt. Anthony Union Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Mount Anthony Union High School District #14",
+   "districtId": "5005810",
+   "state": "VT",
+   "sis": "Infinite Campus"
+  },
+  {
    "slug": "mt-greylock-reg-hs",
    "name": "Mt Greylock Regional High",
    "conferenceCard": true,
@@ -13575,6 +14103,17 @@
    "districtId": "4400065",
    "state": "RI",
    "sis": "Aspen/X2"
+  },
+  {
+   "slug": "mt-mansfield-uni-vt",
+   "name": "Mt. Mansfield Union High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Mount Mansfield Unified Union School District #401",
+   "districtId": "5000443",
+   "state": "VT",
+   "sis": null
   },
   {
    "slug": "mt-pleasant-hs-ri",
@@ -13731,6 +14270,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "n-country-career-vt",
+   "name": "North Country Career Center",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "North Country Union High School District",
+   "districtId": "5009600",
+   "state": "VT",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "n-country-ch-acad-h",
    "name": "North Country Charter Academy",
    "conferenceCard": true,
@@ -13751,6 +14301,28 @@
    "districtId": "3300030",
    "state": "NH",
    "sis": null
+  },
+  {
+   "slug": "n-country-union-hs",
+   "name": "North Country Union High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "North Country Union High School District",
+   "districtId": "5009600",
+   "state": "VT",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "n-country-union-jhs",
+   "name": "North Country Union Junior High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "North Country Union Junior High School District",
+   "districtId": "5009570",
+   "state": "VT",
+   "sis": "PowerSchool"
   },
   {
    "slug": "n-cumberland-ms",
@@ -14809,6 +15381,17 @@
    "sis": null
   },
   {
+   "slug": "northfield-mhs",
+   "name": "Northfield Middle/High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Paine Mountain Union School District #68",
+   "districtId": "5000408",
+   "state": "VT",
+   "sis": null
+  },
+  {
    "slug": "northwestern-reg-hs",
    "name": "Northwestern Regional High School",
    "conferenceCard": true,
@@ -14950,6 +15533,17 @@
    "districtId": "3411880",
    "state": "NJ",
    "sis": "RealTime"
+  },
+  {
+   "slug": "nw-tech-ctr",
+   "name": "Northwest Technical Center",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Maple Run Unified Union School District #57",
+   "districtId": "5000399",
+   "state": "VT",
+   "sis": "PowerSchool"
   },
   {
    "slug": "o-bryant-math-sci",
@@ -15249,6 +15843,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "otter-valley-uni-vt",
+   "name": "Otter Valley Union High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Otter Valley Unified Union School District #53",
+   "districtId": "5000392",
+   "state": "VT",
+   "sis": null
+  },
+  {
    "slug": "ottoson-middle",
    "name": "Ottoson Middle",
    "conferenceCard": true,
@@ -15280,6 +15885,17 @@
    "districtId": "2502040",
    "state": "MA",
    "sis": "Infinite Campus"
+  },
+  {
+   "slug": "oxbow-union-hs",
+   "name": "Oxbow Union High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Oxbow Unified Union School District #91",
+   "districtId": "5000437",
+   "state": "VT",
+   "sis": null
   },
   {
    "slug": "oxford-high",
@@ -15601,6 +16217,17 @@
    "sis": "OnCourse"
   },
   {
+   "slug": "patricia-hannafo-vt",
+   "name": "Patricia A. Hannaford Career Center",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Patricia Hannaford Career Center",
+   "districtId": "5000021",
+   "state": "VT",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "patrick-healy-ms",
    "name": "Patrick F. Healy Middle School",
    "conferenceCard": true,
@@ -15819,6 +16446,28 @@
    "districtId": "2509450",
    "state": "MA",
    "sis": "Infinite Campus"
+  },
+  {
+   "slug": "peoples-acad-ms",
+   "name": "Peoples Academy Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Elmore-Morristown Unified Union School District #90",
+   "districtId": "5000448",
+   "state": "VT",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "peoples-academy",
+   "name": "Peoples Academy",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Elmore-Morristown Unified Union School District #90",
+   "districtId": "5000448",
+   "state": "VT",
+   "sis": "PowerSchool"
   },
   {
    "slug": "pequannock-towns-nj",
@@ -16459,6 +17108,17 @@
    "sis": "Aspen/X2"
   },
   {
+   "slug": "poultney-hs",
+   "name": "Poultney High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Quarry Valley Unified Union School District #70",
+   "districtId": "5000411",
+   "state": "VT",
+   "sis": "Infinite Campus"
+  },
+  {
    "slug": "preston-plains",
    "name": "Preston Plains School",
    "conferenceCard": true,
@@ -16503,6 +17163,17 @@
    "sis": null
   },
   {
+   "slug": "proctor-jr-shs",
+   "name": "Proctor Junior/Senior High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Quarry Valley Unified Union School District #70",
+   "districtId": "5000411",
+   "state": "VT",
+   "sis": "Infinite Campus"
+  },
+  {
    "slug": "profile-jhs",
    "name": "Profile Junior High School",
    "conferenceCard": true,
@@ -16544,6 +17215,17 @@
    "district": "Prospect Park Public School District",
    "districtId": "3413470",
    "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "prosper-valley",
+   "name": "Prosper Valley School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Mountain Views Unified Union School District #76",
+   "districtId": "5000450",
+   "state": "VT",
    "sis": null
   },
   {
@@ -16789,6 +17471,28 @@
    "sis": "Genesis"
   },
   {
+   "slug": "randolph-tech-ca-vt",
+   "name": "Randolph Technical Career Center",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Orange Southwest Unified Union School District #59",
+   "districtId": "5000400",
+   "state": "VT",
+   "sis": null
+  },
+  {
+   "slug": "randolph-union-hs",
+   "name": "Randolph Union High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Orange Southwest Unified Union School District #59",
+   "districtId": "5000400",
+   "state": "VT",
+   "sis": null
+  },
+  {
    "slug": "raritan-hs",
    "name": "Raritan High School",
    "conferenceCard": true,
@@ -16998,6 +17702,17 @@
    "sis": null
   },
   {
+   "slug": "richford-jr-shs",
+   "name": "Richford Junior/Senior High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Enosburgh-Richford Unified Union School District #88",
+   "districtId": "5000444",
+   "state": "VT",
+   "sis": null
+  },
+  {
    "slug": "ridge-hs",
    "name": "Ridge High School",
    "conferenceCard": true,
@@ -17108,6 +17823,28 @@
    "sis": null
   },
   {
+   "slug": "rivendell-acad",
+   "name": "Rivendell Academy",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rivendell Interstate School District",
+   "districtId": "5000024",
+   "state": "VT",
+   "sis": null
+  },
+  {
+   "slug": "river-bend-caree-vt",
+   "name": "River Bend Career & Technical Center",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Oxbow Unified Union School District #91",
+   "districtId": "5000437",
+   "state": "VT",
+   "sis": null
+  },
+  {
    "slug": "river-dell-ms",
    "name": "River Dell Middle School",
    "conferenceCard": true,
@@ -17128,6 +17865,17 @@
    "districtId": "3412260",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "river-valley-tec-vt",
+   "name": "River Valley Technical Center",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "River Valley Technical Center",
+   "districtId": "5000371",
+   "state": "VT",
+   "sis": null
   },
   {
    "slug": "river-view-chart-nh",
@@ -17161,6 +17909,17 @@
    "districtId": "4400330",
    "state": "RI",
    "sis": "Skyward"
+  },
+  {
+   "slug": "riverside-ms-vt",
+   "name": "Riverside Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Springfield School District",
+   "districtId": "5007530",
+   "state": "VT",
+   "sis": "PowerSchool"
   },
   {
    "slug": "robbinsville-hs-nj",
@@ -17570,6 +18329,28 @@
    "sis": null
   },
   {
+   "slug": "rutland-ms-vt",
+   "name": "Rutland Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rutland City School District",
+   "districtId": "5007050",
+   "state": "VT",
+   "sis": null
+  },
+  {
+   "slug": "rutland-shs",
+   "name": "Rutland Senior High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rutland City School District",
+   "districtId": "5007050",
+   "state": "VT",
+   "sis": null
+  },
+  {
    "slug": "rye-jhs",
    "name": "Rye Junior High School",
    "conferenceCard": true,
@@ -17590,6 +18371,17 @@
    "districtId": "3415210",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "s-burlington-hs",
+   "name": "South Burlington High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "South Burlington School District",
+   "districtId": "5007470",
+   "state": "VT",
+   "sis": "PowerSchool"
   },
   {
    "slug": "s-hunterdon-reg-hs",
@@ -18681,6 +19473,17 @@
    "sis": "Aspen/X2"
   },
   {
+   "slug": "southwest-tech",
+   "name": "Southwest Tech",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Southwest Tech",
+   "districtId": "5000022",
+   "state": "VT",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "southwick-reg",
    "name": "Southwick Regional School",
    "conferenceCard": true,
@@ -18734,6 +19537,17 @@
    "districtId": "3305940",
    "state": "NH",
    "sis": "Infinite Campus"
+  },
+  {
+   "slug": "spaulding-union-hs",
+   "name": "Spaulding Union High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Barre Unified Union School District #97",
+   "districtId": "5000445",
+   "state": "VT",
+   "sis": null
   },
   {
    "slug": "sport-medical-sc-ct",
@@ -18810,6 +19624,17 @@
    "district": "Springfield",
    "districtId": "2511130",
    "state": "MA",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "springfield-hs-vt",
+   "name": "Springfield High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Springfield School District",
+   "districtId": "5007530",
+   "state": "VT",
    "sis": "PowerSchool"
   },
   {
@@ -18921,6 +19746,17 @@
    "districtId": "0904290",
    "state": "CT",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "stafford-tech-ctr",
+   "name": "Stafford Technical Center",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rutland City School District",
+   "districtId": "5007050",
+   "state": "VT",
+   "sis": null
   },
   {
    "slug": "stamford-hs",
@@ -19074,6 +19910,28 @@
    "district": "Stoughton",
    "districtId": "2511250",
    "state": "MA",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "stowe-hs",
+   "name": "Stowe High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Stowe Town School District",
+   "districtId": "5007800",
+   "state": "VT",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "stowe-ms",
+   "name": "Stowe Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Stowe Town School District",
+   "districtId": "5007800",
+   "state": "VT",
    "sis": "PowerSchool"
   },
   {
@@ -20100,6 +20958,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "twin-valley-mhs",
+   "name": "Twin Valley Middle High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Twin Valley Unified School District #75",
+   "districtId": "5000418",
+   "state": "VT",
+   "sis": null
+  },
+  {
    "slug": "tyngsborough-hs",
    "name": "Tyngsborough High School",
    "conferenceCard": true,
@@ -20131,6 +21000,17 @@
    "districtId": "0905280",
    "state": "CT",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "u-32-middle-hs",
+   "name": "U-32 Middle & High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Washington Central Unified Union School District #92",
+   "districtId": "5000439",
+   "state": "VT",
+   "sis": null
   },
   {
    "slug": "union-avenue-ms",
@@ -20383,6 +21263,28 @@
    "district": "Ventnor City School District",
    "districtId": "3416680",
    "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "vergennes-union-hs",
+   "name": "Vergennes Union High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Addison Northwest Unified Union School District #54",
+   "districtId": "5000398",
+   "state": "VT",
+   "sis": null
+  },
+  {
+   "slug": "vergennes-union-ms",
+   "name": "Vergennes Union Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Addison Northwest Unified Union School District #54",
+   "districtId": "5000398",
+   "state": "VT",
    "sis": null
   },
   {
@@ -21750,6 +22652,28 @@
    "sis": null
   },
   {
+   "slug": "white-riv-bethel-vt",
+   "name": "White River Valley Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "White River Unified School District #79",
+   "districtId": "5000426",
+   "state": "VT",
+   "sis": null
+  },
+  {
+   "slug": "white-river-vall-vt",
+   "name": "White River Valley High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "White River Unified School District #79",
+   "districtId": "5000426",
+   "state": "VT",
+   "sis": null
+  },
+  {
    "slug": "whitin-intermediate",
    "name": "Whitin Intermediate",
    "conferenceCard": true,
@@ -21970,6 +22894,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "williamstown-mhs",
+   "name": "Williamstown Middle/High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Paine Mountain Union School District #68",
+   "districtId": "5000408",
+   "state": "VT",
+   "sis": null
+  },
+  {
    "slug": "williamstown-ms",
    "name": "Williamstown Middle School",
    "conferenceCard": true,
@@ -22124,6 +23059,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "windham-reg-care-vt",
+   "name": "Windham Regional Career Center",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Windham Southeast Unified Union School District #96",
+   "districtId": "5000431",
+   "state": "VT",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "windham-tech-hs",
    "name": "Windham Technical High School",
    "conferenceCard": true,
@@ -22199,6 +23145,28 @@
    "districtId": "3307300",
    "state": "NH",
    "sis": null
+  },
+  {
+   "slug": "winooski-hs",
+   "name": "Winooski High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Winooski Incorporated School District",
+   "districtId": "5009360",
+   "state": "VT",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "winooski-ms",
+   "name": "Winooski Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Winooski Incorporated School District",
+   "districtId": "5009360",
+   "state": "VT",
+   "sis": "PowerSchool"
   },
   {
    "slug": "winslow-township-hs",
@@ -22430,6 +23398,17 @@
    "districtId": "0905373",
    "state": "CT",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "woodstock-union-mhs",
+   "name": "Woodstock Union Middle/High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Mountain Views Unified Union School District #76",
+   "districtId": "5000450",
+   "state": "VT",
+   "sis": null
   },
   {
    "slug": "woodstown-hs",
