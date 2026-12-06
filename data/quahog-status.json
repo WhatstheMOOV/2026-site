@@ -1,6 +1,6 @@
 {
  "school": "quahog",
- "snapshotAt": "2026-12-04 17:09 UTC",
+ "snapshotAt": "2026-12-06 17:34 UTC",
  "records": [
   {
    "slug": "1-lt-charles-whi-ma",
@@ -663,6 +663,17 @@
    "sis": null
   },
   {
+   "slug": "appoquinimink-hs",
+   "name": "Appoquinimink High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Appoquinimink School District",
+   "districtId": "1000080",
+   "state": "DE",
+   "sis": null
+  },
+  {
    "slug": "apprenticeship-e-ri",
    "name": "Apprenticeship Exploration School",
    "conferenceCard": true,
@@ -1266,6 +1277,28 @@
    "districtId": "4400008",
    "state": "RI",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "beacon-ms",
+   "name": "Beacon Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Cape Henlopen School District",
+   "districtId": "1000170",
+   "state": "DE",
+   "sis": null
+  },
+  {
+   "slug": "bedford-gunning-ms",
+   "name": "Bedford (Gunning) Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Colonial School District",
+   "districtId": "1000230",
+   "state": "DE",
+   "sis": null
   },
   {
    "slug": "bedford-high",
@@ -2170,6 +2203,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "brandywine-hs",
+   "name": "Brandywine High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Brandywine School District",
+   "districtId": "1001240",
+   "state": "DE",
+   "sis": "Infinite Campus"
+  },
+  {
    "slug": "branford-hs-ct",
    "name": "Branford High School",
    "conferenceCard": true,
@@ -2863,6 +2907,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "caesar-rodney-hs",
+   "name": "Caesar Rodney High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Caesar Rodney School District",
+   "districtId": "1000180",
+   "state": "DE",
+   "sis": null
+  },
+  {
    "slug": "calcutt-ms",
    "name": "Calcutt Middle School",
    "conferenceCard": true,
@@ -2872,6 +2927,17 @@
    "districtId": "4400120",
    "state": "RI",
    "sis": null
+  },
+  {
+   "slug": "calloway-cab-arts",
+   "name": "Calloway (Cab) School of the Arts",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Red Clay Consolidated School District",
+   "districtId": "1001300",
+   "state": "DE",
+   "sis": "Infinite Campus"
   },
   {
    "slug": "cambridge-rindge-ma",
@@ -3006,6 +3072,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "cantwells-bridge-ms",
+   "name": "Cantwells Bridge Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Appoquinimink School District",
+   "districtId": "1000080",
+   "state": "DE",
+   "sis": null
+  },
+  {
    "slug": "cape-cod-lightho-ma",
    "name": "Cape Cod Lighthouse Charter School",
    "conferenceCard": true,
@@ -3025,6 +3102,17 @@
    "district": "Cape Cod Regional Vocational Technical",
    "districtId": "2503310",
    "state": "MA",
+   "sis": null
+  },
+  {
+   "slug": "cape-henlopen-hs",
+   "name": "Cape Henlopen High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Cape Henlopen School District",
+   "districtId": "1000170",
+   "state": "DE",
    "sis": null
   },
   {
@@ -3366,6 +3454,17 @@
    "district": "Central Vermont Career Center",
    "districtId": "5099962",
    "state": "VT",
+   "sis": null
+  },
+  {
+   "slug": "ch-wilmington",
+   "name": "Charter School of Wilmington",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Charter School of Wilmington",
+   "districtId": "1000004",
+   "state": "DE",
    "sis": null
   },
   {
@@ -3721,6 +3820,17 @@
    "sis": "SchoolBrains"
   },
   {
+   "slug": "chipman-w-t-ms",
+   "name": "Chipman (W.T.) Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Lake Forest School District",
+   "districtId": "1000790",
+   "state": "DE",
+   "sis": "Infinite Campus"
+  },
+  {
    "slug": "chippens-hill-ms",
    "name": "Chippens Hill Middle School",
    "conferenceCard": true,
@@ -3763,6 +3873,17 @@
    "districtId": "3407740",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "christiana-hs",
+   "name": "Christiana High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Christina School District",
+   "districtId": "1000200",
+   "state": "DE",
+   "sis": "Infinite Campus"
   },
   {
    "slug": "christopher-colu-nj",
@@ -3928,6 +4049,17 @@
    "districtId": "3403180",
    "state": "NJ",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "clayton-is",
+   "name": "Clayton Intermediate School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Smyrna School District",
+   "districtId": "1001620",
+   "state": "DE",
+   "sis": null
   },
   {
    "slug": "clayton-ms",
@@ -4348,6 +4480,17 @@
    "sis": "Aspen/X2"
   },
   {
+   "slug": "concord-hs-de",
+   "name": "Concord High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Brandywine School District",
+   "districtId": "1001240",
+   "state": "DE",
+   "sis": "Infinite Campus"
+  },
+  {
    "slug": "concord-hs-nh",
    "name": "Concord High School",
    "conferenceCard": true,
@@ -4379,6 +4522,17 @@
    "districtId": "0901260",
    "state": "CT",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "conrad-science",
+   "name": "Conrad Schools of Science",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Red Clay Consolidated School District",
+   "districtId": "1001300",
+   "state": "DE",
+   "sis": "Infinite Campus"
   },
   {
    "slug": "consentino-ms",
@@ -4986,6 +5140,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "delaware-militar-de",
+   "name": "Delaware Military Academy",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Delaware Military Academy",
+   "districtId": "1000016",
+   "state": "DE",
+   "sis": null
+  },
+  {
    "slug": "delaware-valley-nj",
    "name": "Delaware Valley Regional High School",
    "conferenceCard": true,
@@ -4995,6 +5160,39 @@
    "districtId": "3403750",
    "state": "NJ",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "delcastle-tech-hs",
+   "name": "Delcastle Technical High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "New Castle County Vocational-Technical School District",
+   "districtId": "1001280",
+   "state": "DE",
+   "sis": "Infinite Campus"
+  },
+  {
+   "slug": "delmar-hs",
+   "name": "Delmar High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Delmar School District",
+   "districtId": "1000270",
+   "state": "DE",
+   "sis": "Infinite Campus"
+  },
+  {
+   "slug": "delmar-ms",
+   "name": "Delmar Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Delmar School District",
+   "districtId": "1000270",
+   "state": "DE",
+   "sis": "Infinite Campus"
   },
   {
    "slug": "delran-hs",
@@ -5118,6 +5316,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "dickinson-john",
+   "name": "Dickinson (John) School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Red Clay Consolidated School District",
+   "districtId": "1001300",
+   "state": "DE",
+   "sis": "Infinite Campus"
+  },
+  {
    "slug": "dighton-ms",
    "name": "Dighton Middle School",
    "conferenceCard": true,
@@ -5225,6 +5434,17 @@
    "district": "Douglas",
    "districtId": "2504230",
    "state": "MA",
+   "sis": null
+  },
+  {
+   "slug": "dover-hs-de",
+   "name": "Dover High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Capital School District",
+   "districtId": "1000190",
+   "state": "DE",
    "sis": null
   },
   {
@@ -5481,6 +5701,39 @@
    "sis": "Genesis"
   },
   {
+   "slug": "dupont-alexis-hs",
+   "name": "DuPont (Alexis I.) High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Red Clay Consolidated School District",
+   "districtId": "1001300",
+   "state": "DE",
+   "sis": "Infinite Campus"
+  },
+  {
+   "slug": "dupont-alexis-ms",
+   "name": "DuPont (Alexis I.) Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Red Clay Consolidated School District",
+   "districtId": "1001300",
+   "state": "DE",
+   "sis": "Infinite Campus"
+  },
+  {
+   "slug": "dupont-h-b-ms",
+   "name": "DuPont (H.B.) Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Red Clay Consolidated School District",
+   "districtId": "1001300",
+   "state": "DE",
+   "sis": "Infinite Campus"
+  },
+  {
    "slug": "dupont-middle",
    "name": "Dupont Middle",
    "conferenceCard": true,
@@ -5490,6 +5743,17 @@
    "districtId": "2503660",
    "state": "MA",
    "sis": "SchoolBrains"
+  },
+  {
+   "slug": "dupont-pierre-ms",
+   "name": "DuPont (Pierre S.) Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Brandywine School District",
+   "districtId": "1001240",
+   "state": "DE",
+   "sis": "Infinite Campus"
   },
   {
    "slug": "duxbury-high",
@@ -5699,6 +5963,17 @@
    "districtId": "2509630",
    "state": "MA",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "early-college-at-de",
+   "name": "Early College School at Del State",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Early College High School at Del State",
+   "districtId": "1000055",
+   "state": "DE",
+   "sis": "Infinite Campus"
   },
   {
    "slug": "east-boston-hs",
@@ -6757,6 +7032,17 @@
    "sis": null
   },
   {
+   "slug": "first-state-mili-de",
+   "name": "First State Military Academy",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "First State Military Academy",
+   "districtId": "1000057",
+   "state": "DE",
+   "sis": "Infinite Campus"
+  },
+  {
    "slug": "fitchburg-high",
    "name": "Fitchburg High",
    "conferenceCard": true,
@@ -7087,6 +7373,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "fred-fifer-iii-ms",
+   "name": "Fred Fifer III Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Caesar Rodney School District",
+   "districtId": "1000180",
+   "state": "DE",
+   "sis": null
+  },
+  {
    "slug": "frederick-hartne-ma",
    "name": "Frederick W. Hartnett Middle School",
    "conferenceCard": true,
@@ -7107,6 +7404,17 @@
    "districtId": "2502790",
    "state": "MA",
    "sis": "Aspen/X2"
+  },
+  {
+   "slug": "frederick-thomas-ms",
+   "name": "Frederick D Thomas Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Cape Henlopen School District",
+   "districtId": "1000170",
+   "state": "DE",
+   "sis": null
   },
   {
    "slug": "frederick-tuttle-ms",
@@ -7162,6 +7470,17 @@
    "districtId": "2505070",
    "state": "MA",
    "sis": "Aspen/X2"
+  },
+  {
+   "slug": "freire-charter",
+   "name": "Freire Charter School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Freire Charter School Wilmington",
+   "districtId": "1000059",
+   "state": "DE",
+   "sis": null
   },
   {
    "slug": "frelinghuysen-ms",
@@ -7373,6 +7692,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "gauger-cobbs-ms",
+   "name": "Gauger-Cobbs Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Christina School District",
+   "districtId": "1000200",
+   "state": "DE",
+   "sis": "Infinite Campus"
+  },
+  {
    "slug": "george-g-white",
    "name": "George G White",
    "conferenceCard": true,
@@ -7415,6 +7745,17 @@
    "districtId": "2505220",
    "state": "MA",
    "sis": "Aspen/X2"
+  },
+  {
+   "slug": "georgetown-ms-de",
+   "name": "Georgetown Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Indian River School District",
+   "districtId": "1000680",
+   "state": "DE",
+   "sis": null
   },
   {
    "slug": "georgetown-ms-ma",
@@ -7481,6 +7822,17 @@
    "districtId": "3404920",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "glasgow-hs-de",
+   "name": "Glasgow High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Christina School District",
+   "districtId": "1000200",
+   "state": "DE",
+   "sis": "Infinite Campus"
   },
   {
    "slug": "glassboro-hs",
@@ -7909,6 +8261,17 @@
    "district": "Great Oaks Charter School District",
    "districtId": "0900219",
    "state": "CT",
+   "sis": null
+  },
+  {
+   "slug": "great-oaks-ch-de",
+   "name": "Great Oaks Charter School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Great Oaks Charter School",
+   "districtId": "1000062",
+   "state": "DE",
    "sis": null
   },
   {
@@ -9166,6 +9529,17 @@
    "sis": null
   },
   {
+   "slug": "hodgson-paul-voc-de",
+   "name": "Hodgson (Paul M.) Vocational Technical High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "New Castle County Vocational-Technical School District",
+   "districtId": "1001280",
+   "state": "DE",
+   "sis": "Infinite Campus"
+  },
+  {
    "slug": "holbrook-mhs",
    "name": "Holbrook Middle High School",
    "conferenceCard": true,
@@ -9441,6 +9815,17 @@
    "sis": null
   },
   {
+   "slug": "howard-high-tech-de",
+   "name": "Howard High School of Technology",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "New Castle County Vocational-Technical School District",
+   "districtId": "1001280",
+   "state": "DE",
+   "sis": "Infinite Campus"
+  },
+  {
    "slug": "howard-phifer-ms",
    "name": "Howard M. Phifer Middle School",
    "conferenceCard": true,
@@ -9658,6 +10043,17 @@
    "district": "Mascoma Valley Regional School District",
    "districtId": "3304680",
    "state": "NH",
+   "sis": null
+  },
+  {
+   "slug": "indian-river-hs-de",
+   "name": "Indian River High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Indian River School District",
+   "districtId": "1000680",
+   "state": "DE",
    "sis": null
   },
   {
@@ -10904,6 +11300,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "kirk-george-v-ms",
+   "name": "Kirk (George V.) Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Christina School District",
+   "districtId": "1000200",
+   "state": "DE",
+   "sis": "Infinite Campus"
+  },
+  {
    "slug": "kittatinny-reg-hs",
    "name": "Kittatinny Regional High School",
    "conferenceCard": true,
@@ -11001,6 +11408,17 @@
    "districtId": "3304140",
    "state": "NH",
    "sis": "Synergy"
+  },
+  {
+   "slug": "lake-forest-hs-de",
+   "name": "Lake Forest High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Lake Forest School District",
+   "districtId": "1000790",
+   "state": "DE",
+   "sis": "Infinite Campus"
   },
   {
    "slug": "lake-region-unio-vt",
@@ -11133,6 +11551,28 @@
    "districtId": "2507020",
    "state": "MA",
    "sis": "Aspen/X2"
+  },
+  {
+   "slug": "laurel-ms-de",
+   "name": "Laurel Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Laurel School District",
+   "districtId": "1000810",
+   "state": "DE",
+   "sis": "Infinite Campus"
+  },
+  {
+   "slug": "laurel-shs",
+   "name": "Laurel Senior High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Laurel School District",
+   "districtId": "1000810",
+   "state": "DE",
+   "sis": "Infinite Campus"
   },
   {
    "slug": "lawrence",
@@ -12554,6 +12994,17 @@
    "sis": null
   },
   {
+   "slug": "mariner-ms-de",
+   "name": "Mariner Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Cape Henlopen School District",
+   "districtId": "1000170",
+   "state": "DE",
+   "sis": null
+  },
+  {
    "slug": "mark-sheehan-hs",
    "name": "Mark T. Sheehan High School",
    "conferenceCard": true,
@@ -12840,6 +13291,17 @@
    "sis": "Aspen/X2"
   },
   {
+   "slug": "mccullough-calvi-de",
+   "name": "McCullough (Calvin R. ) Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Colonial School District",
+   "districtId": "1000230",
+   "state": "DE",
+   "sis": null
+  },
+  {
    "slug": "mcdonough-ms-ct",
    "name": "McDonough Middle School",
    "conferenceCard": true,
@@ -12849,6 +13311,17 @@
    "districtId": "0901920",
    "state": "CT",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "mckean-thomas-hs",
+   "name": "McKean (Thomas) High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Red Clay Consolidated School District",
+   "districtId": "1001300",
+   "state": "DE",
+   "sis": "Infinite Campus"
   },
   {
    "slug": "mckelvie-is",
@@ -13137,6 +13610,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "meredith-everett-ms",
+   "name": "Meredith (Everett) Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Appoquinimink School District",
+   "districtId": "1000080",
+   "state": "DE",
+   "sis": null
+  },
+  {
    "slug": "merrimack-hs",
    "name": "Merrimack High School",
    "conferenceCard": true,
@@ -13256,6 +13740,28 @@
    "districtId": "3304590",
    "state": "NH",
    "sis": "Aspen/X2"
+  },
+  {
+   "slug": "middle-excellence",
+   "name": "Middle School of Excellence",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Capital School District",
+   "districtId": "1000190",
+   "state": "DE",
+   "sis": null
+  },
+  {
+   "slug": "middle-innovation",
+   "name": "Middle School of Innovation",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Capital School District",
+   "districtId": "1000190",
+   "state": "DE",
+   "sis": null
   },
   {
    "slug": "middle-plainville",
@@ -13379,6 +13885,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "middletown-hs-de",
+   "name": "Middletown High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Appoquinimink School District",
+   "districtId": "1000080",
+   "state": "DE",
+   "sis": null
+  },
+  {
    "slug": "middletown-hs-ri",
    "name": "Middletown High School",
    "conferenceCard": true,
@@ -13410,6 +13927,17 @@
    "districtId": "2505670",
    "state": "MA",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "milford-central-de",
+   "name": "Milford Central Academy",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Milford School District",
+   "districtId": "1001080",
+   "state": "DE",
+   "sis": null
   },
   {
    "slug": "milford-high-ma",
@@ -13830,6 +14358,17 @@
    "sis": null
   },
   {
+   "slug": "moore-john-bassett",
+   "name": "Moore (John Bassett) School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Smyrna School District",
+   "districtId": "1001620",
+   "state": "DE",
+   "sis": null
+  },
+  {
    "slug": "moorestown-hs",
    "name": "Moorestown High School",
    "conferenceCard": true,
@@ -14114,6 +14653,17 @@
    "districtId": "5000443",
    "state": "VT",
    "sis": null
+  },
+  {
+   "slug": "mt-pleasant-hs-de",
+   "name": "Mount Pleasant High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Brandywine School District",
+   "districtId": "1001240",
+   "state": "DE",
+   "sis": "Infinite Campus"
   },
   {
    "slug": "mt-pleasant-hs-ri",
@@ -14895,6 +15445,17 @@
    "districtId": "3411340",
    "state": "NJ",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "newark-hs-de",
+   "name": "Newark High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Christina School District",
+   "districtId": "1000200",
+   "state": "DE",
+   "sis": "Infinite Campus"
   },
   {
    "slug": "newark-voc-hs",
@@ -15689,6 +16250,17 @@
    "sis": "RealTime"
   },
   {
+   "slug": "odessa-hs-de",
+   "name": "Odessa High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Appoquinimink School District",
+   "districtId": "1000080",
+   "state": "DE",
+   "sis": null
+  },
+  {
    "slug": "ohrenberger",
    "name": "Ohrenberger School",
    "conferenceCard": true,
@@ -16360,6 +16932,17 @@
    "sis": null
   },
   {
+   "slug": "penn-william-hs",
+   "name": "Penn (William) High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Colonial School District",
+   "districtId": "1000230",
+   "state": "DE",
+   "sis": null
+  },
+  {
    "slug": "pennichuck-ms",
    "name": "Pennichuck Middle School",
    "conferenceCard": true,
@@ -16987,6 +17570,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "polytech-hs",
+   "name": "POLYTECH High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "POLYTECH School District",
+   "districtId": "1000750",
+   "state": "DE",
+   "sis": "Infinite Campus"
+  },
+  {
    "slug": "pomperaug-reg-hs",
    "name": "Pomperaug Regional High School",
    "conferenceCard": true,
@@ -17537,6 +18131,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "read-george-ms",
+   "name": "Read (George) Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Colonial School District",
+   "districtId": "1000230",
+   "state": "DE",
+   "sis": null
+  },
+  {
    "slug": "reading-fleming-is",
    "name": "Reading-Fleming Intermediate School",
    "conferenceCard": true,
@@ -17590,6 +18195,17 @@
    "districtId": "3413750",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "redding-louis-ms",
+   "name": "Redding (Louis L.) Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Appoquinimink School District",
+   "districtId": "1000080",
+   "state": "DE",
+   "sis": null
   },
   {
    "slug": "reed-is",
@@ -18802,6 +19418,28 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "seaford-ms-de",
+   "name": "Seaford Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Seaford School District",
+   "districtId": "1001530",
+   "state": "DE",
+   "sis": "Infinite Campus"
+  },
+  {
+   "slug": "seaford-shs-de",
+   "name": "Seaford Senior High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Seaford School District",
+   "districtId": "1001530",
+   "state": "DE",
+   "sis": "Infinite Campus"
+  },
+  {
    "slug": "secaucus-hs",
    "name": "Secaucus High School",
    "conferenceCard": true,
@@ -18978,6 +19616,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "shue-medill-ms",
+   "name": "Shue-Medill Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Christina School District",
+   "districtId": "1000200",
+   "state": "DE",
+   "sis": "Infinite Campus"
+  },
+  {
    "slug": "silas-deane-ms",
    "name": "Silas Deane Middle School",
    "conferenceCard": true,
@@ -19042,6 +19691,17 @@
    "districtId": "2506780",
    "state": "MA",
    "sis": "Aspen/X2"
+  },
+  {
+   "slug": "skyline-ms",
+   "name": "Skyline Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Red Clay Consolidated School District",
+   "districtId": "1001300",
+   "state": "DE",
+   "sis": "Infinite Campus"
   },
   {
    "slug": "slade-ms",
@@ -19119,6 +19779,28 @@
    "districtId": "4400990",
    "state": "RI",
    "sis": "Infinite Campus"
+  },
+  {
+   "slug": "smyrna-hs-de",
+   "name": "Smyrna High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Smyrna School District",
+   "districtId": "1001620",
+   "state": "DE",
+   "sis": null
+  },
+  {
+   "slug": "smyrna-ms-de",
+   "name": "Smyrna Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Smyrna School District",
+   "districtId": "1001620",
+   "state": "DE",
+   "sis": null
   },
   {
    "slug": "snowden-intl-hs",
@@ -19583,6 +20265,17 @@
    "sis": null
   },
   {
+   "slug": "springer-ms",
+   "name": "Springer Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Brandywine School District",
+   "districtId": "1001240",
+   "state": "DE",
+   "sis": "Infinite Campus"
+  },
+  {
    "slug": "springfie-spring-ma",
    "name": "Springfield Public Day Middle School",
    "conferenceCard": true,
@@ -19704,6 +20397,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "st-georges-tech-hs",
+   "name": "St. Georges Technical High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "New Castle County Vocational-Technical School District",
+   "districtId": "1001280",
+   "state": "DE",
+   "sis": "Infinite Campus"
+  },
+  {
    "slug": "stacy-middle",
    "name": "Stacy Middle",
    "conferenceCard": true,
@@ -19768,6 +20472,17 @@
    "districtId": "0904320",
    "state": "CT",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "stanton-ms-de",
+   "name": "Stanton Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Red Clay Consolidated School District",
+   "districtId": "1001300",
+   "state": "DE",
+   "sis": "Infinite Campus"
   },
   {
    "slug": "staples-hs",
@@ -20056,6 +20771,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "sussex-central-h-de",
+   "name": "Sussex Central High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Indian River School District",
+   "districtId": "1000680",
+   "state": "DE",
+   "sis": null
+  },
+  {
    "slug": "sussex-co-tech",
    "name": "Sussex County Technical School",
    "conferenceCard": true,
@@ -20087,6 +20813,17 @@
    "districtId": "3415960",
    "state": "NJ",
    "sis": null
+  },
+  {
+   "slug": "sussex-tech-hs",
+   "name": "Sussex Technical High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Sussex Technical School District",
+   "districtId": "1001680",
+   "state": "DE",
+   "sis": "Infinite Campus"
   },
   {
    "slug": "sutton-ms",
@@ -20186,6 +20923,17 @@
    "districtId": "2504830",
    "state": "MA",
    "sis": "Aspen/X2"
+  },
+  {
+   "slug": "talley-ms",
+   "name": "Talley Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Brandywine School District",
+   "districtId": "1001240",
+   "state": "DE",
+   "sis": "Infinite Campus"
   },
   {
    "slug": "tantasqua-reg-jr-hs",
@@ -22003,6 +22751,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "waters-alfred-ms",
+   "name": "Waters (Alfred G.) Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Appoquinimink School District",
+   "districtId": "1000080",
+   "state": "DE",
+   "sis": null
+  },
+  {
    "slug": "watertown-high-ma",
    "name": "Watertown High",
    "conferenceCard": true,
@@ -23290,6 +24049,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "woodbridge-hs-de",
+   "name": "Woodbridge High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Woodbridge School District",
+   "districtId": "1001850",
+   "state": "DE",
+   "sis": null
+  },
+  {
    "slug": "woodbridge-hs-nj",
    "name": "Woodbridge High School",
    "conferenceCard": true,
@@ -23299,6 +24069,17 @@
    "districtId": "3418120",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "woodbridge-ms-de",
+   "name": "Woodbridge Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Woodbridge School District",
+   "districtId": "1001850",
+   "state": "DE",
+   "sis": null
   },
   {
    "slug": "woodbridge-ms-nj",

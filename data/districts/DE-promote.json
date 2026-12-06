@@ -1,0 +1,443 @@
+{
+ "state": "DE",
+ "note": "Branded by research agents from the districts' own sites (scripts/merge-agent-districts.js); every logo still goes through scripts/card/logo_qa.py.",
+ "districts": {
+  "1000004": {
+   "district": "Charter School of Wilmington",
+   "state": "DE",
+   "domain": "charterschool.org",
+   "url": "https://www.charterschool.org/",
+   "colors": {
+    "primary": "#003087",
+    "secondary": "#305291"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fde%2Facdd965c72f2d419.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: crop: mark is on the left (navy hexagon 'CS W' monogram, ~181px tall) beside wordmark and 30th-anniversary badge; lockup 1048x198. Favicon of the hexagon is only 32px",
+   "evidence": [
+    "own-zip:19807 (100 N. DuPont Road, Wilmington, DE 19807)",
+    "phone:(302)651-2727",
+    "colours from site CSS"
+   ],
+   "source": "agent"
+  },
+  "1000005": {
+   "district": "Positive Outcomes Charter School",
+   "state": "DE",
+   "domain": "positiveoutcomescs.org",
+   "url": "https://www.positiveoutcomescs.org/",
+   "colors": {
+    "primary": "#f4d213",
+    "secondary": "#000000"
+   },
+   "logo": "https://www.positiveoutcomescs.org/pics/header_logo.png",
+   "logoNote": "mascot: black howling wolf on a yellow moon circle, 157x158 PNG (just over the 150px floor).",
+   "evidence": [
+    "own-zip:19934 in footer (3337 S. DuPont Highway, Camden, DE)",
+    "own-phone:(302)697-8805 in footer",
+    "site listed in DE DOE annual reports"
+   ],
+   "source": "agent"
+  },
+  "1000016": {
+   "district": "Delaware Military Academy",
+   "state": "DE",
+   "domain": "demilacad.org",
+   "url": "https://demilacad.org/",
+   "colors": {
+    "primary": "#09223e",
+    "secondary": "#d4b98b"
+   },
+   "logo": "https://demilacad.org/wp-content/uploads/2021/03/DMA-Single-Bar-Anchor-Seal.png",
+   "logoNote": "round anchor seal 'DMA', navy and gold, 557x557 (site header logo); og:image is the double-bar variant 587x587",
+   "evidence": [
+    "own-zip:19804 (112 Middleboro Road, Wilmington, DE 19804 on About page)",
+    "phone:(302)998-0745",
+    "colours from the seal (theme CSS is template default)"
+   ],
+   "source": "agent"
+  },
+  "1000055": {
+   "district": "Early College High School at Del State",
+   "state": "DE",
+   "domain": "echs.desu.edu",
+   "url": "https://www.echs.desu.edu/",
+   "colors": {
+    "primary": "#da291c",
+    "secondary": "#044574"
+   },
+   "logo": null,
+   "logoNote": "no square mark: site logo is the 'ECS @DSU' wordmark only (406x75, ~5.5:1); only other marks are a 32px favicon and a hornet mascot inside recruitment flyers, both rejected.",
+   "evidence": [
+    "own-zip:19901 on homepage (6x)",
+    "Dover DE footer",
+    "school's own subdomain of Delaware State University (desu.edu), Apptegy site id 7203"
+   ],
+   "source": "agent"
+  },
+  "1000057": {
+   "district": "First State Military Academy",
+   "state": "DE",
+   "domain": "fsmilitary.org",
+   "url": "https://www.fsmilitary.org/",
+   "colors": {
+    "primary": "#202c6a",
+    "secondary": "#d5232b"
+   },
+   "logo": "https://www.fsmilitary.org/pics/header-logo.png",
+   "logoNote": "stars-and-stripes shield, 148x182 (trim 145x179); district-logo.png is a USMC JROTC emblem (128px), not used",
+   "evidence": [
+    "own-zip:19938 (355 W. Duck Creek Rd., Clayton, DE 19938)",
+    "phone:(302)223-2150",
+    "site read via WebFetch (curl gets 503)",
+    "colours from the shield"
+   ],
+   "source": "agent"
+  },
+  "1000059": {
+   "district": "Freire Charter School Wilmington",
+   "state": "DE",
+   "domain": "freireschools.org",
+   "url": "https://www.freireschools.org/fcsw",
+   "colors": {
+    "primary": "#5fb8e7",
+    "secondary": "#231f20"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fde%2F0c1c72f9f3680b9b.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: dragon mark cut from the vertical lockup",
+   "evidence": [
+    "freirewilmington.org redirects to freireschools.org/fcsw",
+    "own-zip:19801 (201 W 14th Street, Wilmington, DE 19801) on page",
+    "302-407 phone matches input"
+   ],
+   "source": "agent"
+  },
+  "1000062": {
+   "district": "Great Oaks Charter School",
+   "state": "DE",
+   "domain": "greatoakswilm.org",
+   "url": "https://greatoakswilm.org/",
+   "colors": {
+    "primary": "#268cc8",
+    "secondary": "#e99e2c"
+   },
+   "logo": "https://greatoakswilm.org/wp-content/uploads/2020/12/cropped-ms-icon-310x310-1.png",
+   "logoNote": "site icon: two leaves (blue and orange), the Great Oaks mark, 512x512 (trim 401x309). Header logo GO-WIL-Logo.png is a white wordmark 428x96, unsuitable",
+   "evidence": [
+    "own-zip:19801 (1200 N. French St. 6th Floor, Wilmington, DE 19801)",
+    "wilmington.greatoakscharter.org redirects here; greatoakscharter.org now redirects to an unrelated NY tutoring nonprofit (gofellows.org), rejected",
+    "phone on site is (302) 660-4790, not the CCD (302)332-6110"
+   ],
+   "source": "agent"
+  },
+  "1000080": {
+   "district": "Appoquinimink School District",
+   "state": "DE",
+   "domain": "apposchooldistrict.com",
+   "url": "https://www.apposchooldistrict.com/",
+   "colors": {
+    "primary": "#76980d",
+    "secondary": "#ce132b"
+   },
+   "logo": "https://www.apposchooldistrict.com/ourpages/auto/2026/10/29/44166392/asd_namecrest.jpg",
+   "logoNote": "circular name-crest: green apple globe in coloured hands, district name around it, JPG on white, 1000x1000 (trim 816x853). Header logo /pics/header_logo.png is the same apple mark but only 99x125",
+   "evidence": [
+    "phone:(302)376-4128 on homepage",
+    "313 South Fifth Street, Odessa, DE 19730 in footer",
+    "colours read from the logo (site HTML blocked to curl; read via WebFetch)"
+   ],
+   "source": "agent"
+  },
+  "1000170": {
+   "district": "Cape Henlopen School District",
+   "state": "DE",
+   "domain": "capehenlopenschools.com",
+   "url": "https://www.capehenlopenschools.com/",
+   "colors": {
+    "primary": "#60b0e0",
+    "secondary": "#e0b020"
+   },
+   "logo": null,
+   "logoNote": "No Cape Henlopen SD district mark on an unchallenged host (Wikipedia only has building photos). High school's Viking below; middle schools (Beacon, F.D. Thomas, Mariner) have no own mark found (NFHS shows only generated text logos) so they get initials.",
+   "evidence": "Delaware DOE Explore DE Schools district page (explore.education.delaware.gov/districts/district_17/) and Beacon MS page link https://www.capehenlopenschools.com/; MaxPreps Cape Henlopen HS record links capehenlopenschools.com.",
+   "source": "agent"
+  },
+  "1000180": {
+   "district": "Caesar Rodney School District",
+   "state": "DE",
+   "domain": "crk12.org",
+   "url": "https://crk12.org/",
+   "colors": {
+    "primary": "#1f1a80",
+    "secondary": "#f2b700"
+   },
+   "logo": null,
+   "logoNote": "No district-specific mark found off crk12.org (challenged); Wikipedia district page has no logo. The Rider is the high school's mascot, so used only for CRHS. Middle schools omitted (sites on crk12.org, not on MaxPreps).",
+   "evidence": "Wikipedia Caesar Rodney High School infobox: website crhs.crk12.org, 239 Old North Road, Camden 19934; first-pass search snippets give district office 7 Front St, Wyoming DE 19934. MaxPreps CRHS ZIP 19934.",
+   "source": "agent"
+  },
+  "1000190": {
+   "district": "Capital School District",
+   "state": "DE",
+   "domain": "capital.k12.de.us",
+   "url": "https://capital.k12.de.us/",
+   "colors": {
+    "primary": "#3b5ba5",
+    "secondary": "#0a0a85"
+   },
+   "logo": null,
+   "logoNote": "Capital School District logo from Wikipedia: Senator (colonial figure) head in a ring above 'CAPITAL SCHOOL DISTRICT' wordmark, 322x222; the mark is the top ~60% (small, ~130px tall after crop). District mark, so fine for middle schools too.",
+   "evidence": "Wikipedia Capital School District infobox (official site capital.k12.de.us); Dover HS infobox cites the district's SharpSchool profile page, 1 Dover High Drive, Dover 19904.",
+   "source": "agent"
+  },
+  "1000200": {
+   "district": "Christina School District",
+   "state": "DE",
+   "domain": "christinak12.org",
+   "url": "https://christinak12.org/",
+   "colors": {
+    "primary": "#1f4ea1",
+    "secondary": "#000000"
+   },
+   "logo": null,
+   "logoNote": "District mark is a 'Christina School District' wordmark only (per its brand kit); christinak12.org and every school sub-site are behind the Cloudflare challenge, so no seal/mark readable. High schools get MaxPreps mascots; middle schools omitted (sites challenged, not on MaxPreps).",
+   "evidence": "Wikipedia infoboxes for Glasgow HS and Newark HS link glasgow.christinak12.org / newark.christinak12.org; search snippets from christinak12.org (Brand & Identity page, schools directory). MaxPreps lists Newark HS at 750 E Delaware Ave 19711 and Glasgow at ZIP 19702.",
+   "source": "agent"
+  },
+  "1000230": {
+   "district": "Colonial School District",
+   "state": "DE",
+   "domain": "colonialschooldistrict.org",
+   "url": "https://www.colonialschooldistrict.org/",
+   "colors": {
+    "primary": "#cc0022",
+    "secondary": "#222222"
+   },
+   "logo": null,
+   "logoNote": "No Colonial SD district mark on an unchallenged host. William Penn's Colonial below. Middle schools: George Read is the Golden Knights and McCullough/Gunning Bedford unknown, but no image of any of them is reachable off the challenged colonialschooldistrict.org, so they get initials.",
+   "evidence": "Delaware DOE Explore DE Schools district page (explore.education.delaware.gov/districts/district_34/) links http://www.colonialschooldistrict.org/; search snippets of the domain show 'Main: 302-323-2700' and George Read's (302) 323-2760.",
+   "source": "agent"
+  },
+  "1000270": {
+   "district": "Delmar School District",
+   "state": "DE",
+   "domain": "delmar.k12.de.us",
+   "url": "https://www.delmar.k12.de.us/",
+   "colors": {
+    "primary": "#0a2071",
+    "secondary": "#fe7f00"
+   },
+   "logo": "https://www.delmar.k12.de.us/pics/footer_logo.png",
+   "logoNote": "round district emblem (navy/orange, 'Delaware / Delmar School District / Maryland'), 183x192 on navy square-ish backing; header_logo.png is the same at 180x180",
+   "evidence": [
+    "own-zip:19940 (200 N. 8th Street, Delmar, DE 19940)",
+    "phone:(302)846-9544",
+    "site read via WebFetch (curl gets 503)",
+    "colours from the emblem"
+   ],
+   "source": "agent"
+  },
+  "1000680": {
+   "district": "Indian River School District",
+   "state": "DE",
+   "domain": "irsd.net",
+   "url": "https://www.irsd.net/",
+   "colors": {
+    "primary": "#144281",
+    "secondary": "#ecb11d"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fde%2Fde-indian-river-seal.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "district seal cut out of its blue tile",
+   "evidence": [
+    "own-zip:19975 (31 Hosier St, Selbyville, DE 19975 in footer)",
+    "own-zip:19966 (Millsboro meetings)",
+    "colours from site CSS (#144281 nav, #ecb11d accent)"
+   ],
+   "source": "agent"
+  },
+  "1000750": {
+   "district": "POLYTECH School District",
+   "state": "DE",
+   "domain": "polytechpanthers.com",
+   "url": "https://www.polytechpanthers.com/",
+   "colors": {
+    "primary": "#d41526",
+    "secondary": "#000000"
+   },
+   "logo": "https://www.polytechpanthers.com/pics/footer_logo.png",
+   "logoNote": "circular badge 'POLYTECH HIGH SCHOOL' around a block P, red/white/black, 193x192 PNG. District has one school, so the HS badge is the district mark.",
+   "evidence": [
+    "own-zip:19980 in footer (823 Walnut Shade Rd, Woodside, DE)",
+    "own-phone:(302)697-3255 in footer"
+   ],
+   "source": "agent"
+  },
+  "1000790": {
+   "district": "Lake Forest School District",
+   "state": "DE",
+   "domain": "lf.k12.de.us",
+   "url": "https://lf.k12.de.us/",
+   "colors": {
+    "primary": "#13294b",
+    "secondary": "#7bafd4"
+   },
+   "logo": null,
+   "logoNote": "the header Spartan is the high school mascot: Lake Forest HS only; Chipman MS gets initials",
+   "evidence": [
+    "own-zip:19943 on homepage",
+    "302-284 phones (Felton exchange) on homepage",
+    "k12.de.us domain",
+    "site CSS --ss-header-background-color #13294B, nav hover #7BAFD4"
+   ],
+   "source": "agent"
+  },
+  "1000810": {
+   "district": "Laurel School District",
+   "state": "DE",
+   "domain": "laurelschooldistrict.org",
+   "url": "https://www.laurelschooldistrict.org/",
+   "colors": {
+    "primary": "#d50600",
+    "secondary": "#494949"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/33548/logo/36552/Laurel-School-District_-DE.png",
+   "logoNote": "crest with bulldog and laurel wreath, 'Laurel School District' ribbon, 323x276 (trim 307x260)",
+   "evidence": [
+    "own-zip:19956 (1160 S. Central Ave, Laurel, DE 19956)",
+    "laurel.k12.de.us CNAMEs to www.laurelschooldistrict.org",
+    "colours from site CSS"
+   ],
+   "source": "agent"
+  },
+  "1001080": {
+   "district": "Milford School District",
+   "state": "DE",
+   "domain": "milfordschooldistrict.org",
+   "url": "https://www.milfordschooldistrict.org/",
+   "colors": {
+    "primary": "#8f0018",
+    "secondary": "#c8880a"
+   },
+   "logo": null,
+   "logoNote": "No Milford SD district mark on an unchallenged host (Wikipedia has only the Milford High School oval wordmark). Milford Central Academy: no own mark found; must not take the Buccaneer, gets initials.",
+   "evidence": "Delaware DOE Explore DE Schools district page (explore.education.delaware.gov/districts/district_18/) links https://milfordschooldistrict.org/; MaxPreps Milford HS record links milfordhs.milfordschooldistrict.org.",
+   "source": "agent"
+  },
+  "1001240": {
+   "district": "Brandywine School District",
+   "state": "DE",
+   "domain": "brandywineschools.org",
+   "url": "https://www.brandywineschools.org/",
+   "colors": {
+    "primary": "#034cb2",
+    "secondary": "#c0c0c0"
+   },
+   "logo": null,
+   "logoNote": "No true Brandywine SD district mark on an unchallenged host (Wikipedia/Commons have none; brandywineschools.org and its school sub-sites are challenged). High-school mascots below; middle schools left for initials badges.",
+   "evidence": "Delaware DOE Explore DE Schools district page (explore.education.delaware.gov/districts/district_31/) links https://www.brandywineschools.org/; MaxPreps records for Brandywine HS and Mount Pleasant HS give brandywine./mphs.brandywineschools.org.",
+   "source": "agent"
+  },
+  "1001280": {
+   "district": "New Castle County Vocational-Technical School District",
+   "state": "DE",
+   "domain": "nccvt.k12.de.us",
+   "url": "https://www.nccvotech.com/",
+   "colors": {
+    "primary": "#0055a5",
+    "secondary": "#b9a033"
+   },
+   "logo": "https://www.nccvotech.com/apple-touch-icon.png",
+   "logoNote": "district seal (lamp of learning, 'Vocational Technical School District New Castle County Delaware'), apple-touch-icon 180x180, no margin. Not the Adult Ed 'AED' seal on the homepage",
+   "evidence": [
+    "own-zip:19804 (1417 Newport Rd, Wilmington, DE 19804 in footer)",
+    "nccvt.k12.de.us redirects to www.nccvotech.com",
+    "colours from the seal (site CSS is generic teal template)"
+   ],
+   "source": "agent"
+  },
+  "1001300": {
+   "district": "Red Clay Consolidated School District",
+   "state": "DE",
+   "domain": "redclayschools.com",
+   "url": "https://www.redclayschools.com/",
+   "colors": {
+    "primary": "#034cb2",
+    "secondary": "#c8880a"
+   },
+   "logo": null,
+   "logoNote": "No true Red Clay district seal on any unchallenged host (Wikipedia has none, Commons none; redclayschools.com and every *.redclayschools.com school sub-site is Cloudflare-challenged). School mascots given below for the high schools; middle schools left for initials badges.",
+   "evidence": "Delaware DOE Explore DE Schools district page (explore.education.delaware.gov/districts/district_32/) links https://www.redclayschools.com/; search snippets show school sub-sites aihs/hb/stanton.redclayschools.com.",
+   "source": "agent"
+  },
+  "1001530": {
+   "district": "Seaford School District",
+   "state": "DE",
+   "domain": "seafordbluejays.org",
+   "url": "https://www.seafordbluejays.org/",
+   "colors": {
+    "primary": "#093176",
+    "secondary": "#f4c60d"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/29694/logo/32507/Seaford_Bird_Logo.png",
+   "logoNote": "mascot mark: blue jay head forming a 'J', 1179x575 (trim 1149x545, aspect 2.1:1); district's own site logo",
+   "evidence": [
+    "own-zip:19973 (390 North Market St. Ext., Seaford, DE 19973)",
+    "phone:(302)629-4587",
+    "colours from site CSS"
+   ],
+   "source": "agent"
+  },
+  "1001620": {
+   "district": "Smyrna School District",
+   "state": "DE",
+   "domain": "smyrna.k12.de.us",
+   "url": "https://smyrna.k12.de.us/",
+   "colors": {
+    "primary": "#d81818",
+    "secondary": "#000000"
+   },
+   "logo": null,
+   "logoNote": "No district mark found off smyrna.k12.de.us (challenged); Wikipedia district page has no logo. Smyrna HS seal from Wikimedia; middle/intermediate schools omitted (no own mark found; must not reuse HS).",
+   "evidence": "Wikipedia Smyrna School District infobox (official site smyrna.k12.de.us); Smyrna HS infobox 500 Duck Creek Parkway 19977; MaxPreps Smyrna Eagles ZIP 19977.",
+   "source": "agent"
+  },
+  "1001680": {
+   "district": "Sussex Technical School District",
+   "state": "DE",
+   "domain": "sussexvt.org",
+   "url": "https://www.sussexvt.org/",
+   "colors": {
+    "primary": "#0a0a0a",
+    "secondary": "#bcbdc0"
+   },
+   "logo": "https://www.sussexvt.org/wp-content/uploads/2023/07/Logo-Simple-BW-1-copy-1.png",
+   "logoNote": "black-and-white 'SUSSEX TECH' with raven head, 900x566 (trim 881x558, aspect 1.6). Alternative: raven head alone (site icon) https://www.sussexvt.org/wp-content/uploads/2023/07/cropped-flipbook-logo.png 512x512",
+   "evidence": [
+    "own-zip:19947 (17099 County Seat Hwy, Georgetown, DE 19947)",
+    "phone:(302)856-0961",
+    "old sussexvt.k12.de.us does not respond",
+    "colours from site CSS (black/silver; logo is monochrome)"
+   ],
+   "source": "agent"
+  },
+  "1001850": {
+   "district": "Woodbridge School District",
+   "state": "DE",
+   "domain": "woodbridgeblueraiders.com",
+   "url": "https://woodbridgeblueraiders.com/",
+   "colors": {
+    "primary": "#00007a",
+    "secondary": "#a8a8a8"
+   },
+   "logo": null,
+   "logoNote": "Woodbridge Blue Raiders 'School District' crest (Raider head under WOODBRIDGE BLUE RAIDERS banner), the district site's header logo, 1115x934, transparent PNG. True district mark, so covers the middle school.",
+   "evidence": "Loaded directly (not challenged; wsd.k12.de.us is dead): title 'Woodbridge School District | Home', ZIP 19933, phone (302) 337-7990; /o/whs page shows (302) 232-3333 and 19950, matching the input. Wikipedia Woodbridge HS infobox links woodbridgeblueraiders.com/o/whs.",
+   "source": "agent"
+  }
+ },
+ "unresolved": {
+  "1001851": {
+   "district": "Bryan Allen Stevenson School of Excellence",
+   "note": "Closed: Delaware DOE revoked the charter effective July 1, 2026 (news.delaware.gov 'BASSE Charter to close in June'; DOE decision letter March 2026). No live site, no logo."
+  }
+ }
+}
