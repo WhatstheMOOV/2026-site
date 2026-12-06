@@ -99,6 +99,17 @@ with `make-conference-cards.js --slugs`).
 URL in `$TMPDIR/id_card_generator_cache/` (sha1 of the URL). After re-picking a photo,
 delete that school's cache entry before re-rendering, and look at the new card.
 
+**A card can render without its photo** when the download fails mid-run (DE, Mount
+Pleasant: plain gradient, no error). Before quahog, check every published photo URL has
+an entry in the render cache, and re-render any that don't. On a slow connection, shrink
+cached photos to <= 1600px before `upload-photos.js` (cards never need more), and re-run
+`make-conference-cards.js` until `failed` is empty.
+
+**Districts behind Cloudflare** (most of Delaware's big districts): verify the domain
+from search snippets, the state DOE directory and Wikipedia; take each high school's
+own mascot from MaxPreps/NFHS/Wikipedia; expect their middle schools to need initials.
+Never get around the challenge.
+
 A logo on an opaque white square (a JPG seal, a header lockup) shows its corners
 outside the badge circle: make the background transparent and cut out the mark
 (Hartford's tree, Stafford's seal in VT).

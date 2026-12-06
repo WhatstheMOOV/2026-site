@@ -1,0 +1,284 @@
+{
+ "note": "Schools given a generated initials badge as a last resort (scripts/card/initials_logo.py).",
+ "schools": {
+  "beacon-ms": {
+   "initials": "B",
+   "name": "Beacon Middle School",
+   "primary": "#60b0e0",
+   "secondary": "#e0b020",
+   "why": [
+    "missing"
+   ]
+  },
+  "bedford-gunning-ms": {
+   "initials": "BG",
+   "name": "Bedford (Gunning) Middle School",
+   "primary": "#cc0022",
+   "secondary": "#222222",
+   "why": [
+    "missing"
+   ]
+  },
+  "chipman-w-t-ms": {
+   "initials": "CWT",
+   "name": "Chipman (W.T.) Middle School",
+   "primary": "#13294b",
+   "secondary": "#7bafd4",
+   "why": [
+    "missing"
+   ]
+  },
+  "clayton-is": {
+   "initials": "C",
+   "name": "Clayton Intermediate School",
+   "primary": "#d81818",
+   "secondary": "#000000",
+   "why": [
+    "missing"
+   ]
+  },
+  "dover-air-force-de": {
+   "initials": "DAF",
+   "name": "Dover Air Force Base Middle School",
+   "primary": "#1f1a80",
+   "secondary": "#f2b700",
+   "why": [
+    "missing"
+   ]
+  },
+  "dupont-alexis-ms": {
+   "initials": "DAI",
+   "name": "DuPont (Alexis I.) Middle School",
+   "primary": "#034cb2",
+   "secondary": "#c8880a",
+   "why": [
+    "missing"
+   ]
+  },
+  "dupont-h-b-ms": {
+   "initials": "DHB",
+   "name": "DuPont (H.B.) Middle School",
+   "primary": "#034cb2",
+   "secondary": "#c8880a",
+   "why": [
+    "missing"
+   ]
+  },
+  "dupont-pierre-ms": {
+   "initials": "DPS",
+   "name": "DuPont (Pierre S.) Middle School",
+   "primary": "#034cb2",
+   "secondary": "#c0c0c0",
+   "why": [
+    "missing"
+   ]
+  },
+  "early-college-at-de": {
+   "initials": "ECD",
+   "name": "Early College School at Del State",
+   "primary": "#da291c",
+   "secondary": "#044574",
+   "why": [
+    "missing"
+   ]
+  },
+  "f-niel-postlethw-de": {
+   "initials": "FNP",
+   "name": "F. Niel Postlethwait Middle School",
+   "primary": "#1f1a80",
+   "secondary": "#f2b700",
+   "why": [
+    "missing"
+   ]
+  },
+  "fred-fifer-iii-ms": {
+   "initials": "FFI",
+   "name": "Fred Fifer III Middle School",
+   "primary": "#1f1a80",
+   "secondary": "#f2b700",
+   "why": [
+    "missing"
+   ]
+  },
+  "frederick-thomas-ms": {
+   "initials": "FDT",
+   "name": "Frederick D Thomas Middle School",
+   "primary": "#60b0e0",
+   "secondary": "#e0b020",
+   "why": [
+    "missing"
+   ]
+  },
+  "gauger-cobbs-ms": {
+   "initials": "GC",
+   "name": "Gauger-Cobbs Middle School",
+   "primary": "#1f4ea1",
+   "secondary": "#000000",
+   "why": [
+    "missing"
+   ]
+  },
+  "kirk-george-v-ms": {
+   "initials": "KGV",
+   "name": "Kirk (George V.) Middle School",
+   "primary": "#1f4ea1",
+   "secondary": "#000000",
+   "why": [
+    "missing"
+   ]
+  },
+  "magnolia-ms-de": {
+   "initials": "M",
+   "name": "Magnolia Middle School",
+   "primary": "#1f1a80",
+   "secondary": "#f2b700",
+   "why": [
+    "missing"
+   ]
+  },
+  "mariner-ms-de": {
+   "initials": "M",
+   "name": "Mariner Middle School",
+   "primary": "#60b0e0",
+   "secondary": "#e0b020",
+   "why": [
+    "missing"
+   ]
+  },
+  "mccullough-calvi-de": {
+   "initials": "MCR",
+   "name": "McCullough (Calvin R. ) Middle School",
+   "primary": "#cc0022",
+   "secondary": "#222222",
+   "why": [
+    "missing"
+   ]
+  },
+  "middle-excellence": {
+   "initials": "E",
+   "name": "Middle School of Excellence",
+   "primary": "#3b5ba5",
+   "secondary": "#0a0a85",
+   "why": [
+    "missing"
+   ]
+  },
+  "middle-innovation": {
+   "initials": "I",
+   "name": "Middle School of Innovation",
+   "primary": "#3b5ba5",
+   "secondary": "#0a0a85",
+   "why": [
+    "missing"
+   ]
+  },
+  "milford-central-de": {
+   "initials": "MCA",
+   "name": "Milford Central Academy",
+   "primary": "#8f0018",
+   "secondary": "#c8880a",
+   "why": [
+    "missing"
+   ]
+  },
+  "milford-shs": {
+   "initials": "M",
+   "name": "Milford Senior High School",
+   "primary": "#8f0018",
+   "secondary": "#c8880a",
+   "why": [
+    "missing"
+   ]
+  },
+  "moore-john-bassett": {
+   "initials": "MJB",
+   "name": "Moore (John Bassett) School",
+   "primary": "#d81818",
+   "secondary": "#000000",
+   "why": [
+    "missing"
+   ]
+  },
+  "read-george-ms": {
+   "initials": "RG",
+   "name": "Read (George) Middle School",
+   "primary": "#cc0022",
+   "secondary": "#222222",
+   "why": [
+    "missing"
+   ]
+  },
+  "shue-medill-ms": {
+   "initials": "SM",
+   "name": "Shue-Medill Middle School",
+   "primary": "#1f4ea1",
+   "secondary": "#000000",
+   "why": [
+    "missing"
+   ]
+  },
+  "skyline-ms": {
+   "initials": "S",
+   "name": "Skyline Middle School",
+   "primary": "#034cb2",
+   "secondary": "#c8880a",
+   "why": [
+    "missing"
+   ]
+  },
+  "smyrna-ms-de": {
+   "initials": "S",
+   "name": "Smyrna Middle School",
+   "primary": "#d81818",
+   "secondary": "#000000",
+   "why": [
+    "missing"
+   ]
+  },
+  "springer-ms": {
+   "initials": "S",
+   "name": "Springer Middle School",
+   "primary": "#034cb2",
+   "secondary": "#c0c0c0",
+   "why": [
+    "missing"
+   ]
+  },
+  "stanton-ms-de": {
+   "initials": "S",
+   "name": "Stanton Middle School",
+   "primary": "#034cb2",
+   "secondary": "#c8880a",
+   "why": [
+    "missing"
+   ]
+  },
+  "talley-ms": {
+   "initials": "T",
+   "name": "Talley Middle School",
+   "primary": "#034cb2",
+   "secondary": "#c0c0c0",
+   "why": [
+    "missing"
+   ]
+  },
+  "william-henry-ms": {
+   "initials": "WH",
+   "name": "William Henry Middle School",
+   "primary": "#3b5ba5",
+   "secondary": "#0a0a85",
+   "why": [
+    "missing"
+   ]
+  },
+  "woodbridge-ms-de": {
+   "initials": "W",
+   "name": "Woodbridge Middle School",
+   "primary": "#00007a",
+   "secondary": "#a8a8a8",
+   "why": [
+    "missing"
+   ]
+  }
+ }
+}
