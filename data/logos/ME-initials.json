@@ -1,0 +1,401 @@
+{
+ "note": "Schools given a generated initials badge as a last resort (scripts/card/initials_logo.py).",
+ "schools": {
+  "auburn-ms-me": {
+   "initials": "A",
+   "name": "Auburn Middle School",
+   "primary": "#4a0a0a",
+   "secondary": "#300000",
+   "why": [
+    "missing"
+   ]
+  },
+  "bath-ms-me": {
+   "initials": "B",
+   "name": "Bath Middle School",
+   "primary": "#336699",
+   "secondary": "#333399",
+   "why": [
+    "missing"
+   ]
+  },
+  "biddeford-ms": {
+   "initials": "B",
+   "name": "Biddeford Middle School",
+   "primary": "#ff4f03",
+   "secondary": "#662e80",
+   "why": [
+    "missing"
+   ]
+  },
+  "bruce-whittier-ms": {
+   "initials": "BMW",
+   "name": "Bruce M Whittier Middle School",
+   "primary": "#004890",
+   "secondary": "#f0d830",
+   "why": [
+    "missing"
+   ]
+  },
+  "brunswick-jr-hs": {
+   "initials": "B",
+   "name": "Brunswick Jr High School",
+   "primary": "#f75d1a",
+   "secondary": "#33363a",
+   "why": [
+    "missing"
+   ]
+  },
+  "carrabec-hs": {
+   "initials": "C",
+   "name": "Carrabec High School",
+   "primary": "#004800",
+   "secondary": "#1a1a1a",
+   "why": [
+    "missing"
+   ]
+  },
+  "central-ms-me": {
+   "initials": "C",
+   "name": "Central Middle School",
+   "primary": "#843434",
+   "secondary": "#434343",
+   "why": [
+    "missing"
+   ]
+  },
+  "falmouth-ms": {
+   "initials": "F",
+   "name": "Falmouth Middle School",
+   "primary": "#003366",
+   "secondary": "#ffcc33",
+   "why": [
+    "missing"
+   ]
+  },
+  "freeport-ms-me": {
+   "initials": "F",
+   "name": "Freeport Middle School",
+   "primary": "#660000",
+   "secondary": "#990000",
+   "why": [
+    "missing"
+   ]
+  },
+  "gardiner-reg-ms": {
+   "initials": "GR",
+   "name": "Gardiner Regional Middle School",
+   "primary": "#ce4b00",
+   "secondary": "#000000",
+   "why": [
+    "missing"
+   ]
+  },
+  "gorham-ms-me": {
+   "initials": "G",
+   "name": "Gorham Middle School",
+   "primary": "#590109",
+   "secondary": "#000000",
+   "why": [
+    "card-check"
+   ]
+  },
+  "gray-new-gl-gray-me": {
+   "initials": "GNG",
+   "name": "Gray-New Gloucester Middle School",
+   "primary": "#003e7e",
+   "secondary": "#d11241",
+   "why": [
+    "missing"
+   ]
+  },
+  "hermon-ms": {
+   "initials": "H",
+   "name": "Hermon Middle School",
+   "primary": "#284a70",
+   "secondary": "#090909",
+   "why": [
+    "missing"
+   ]
+  },
+  "james-f-doughty": {
+   "initials": "JFD",
+   "name": "James F. Doughty School",
+   "primary": "#c41e3a",
+   "secondary": "#282836",
+   "why": [
+    "card-check"
+   ]
+  },
+  "jonesport-beals-hs": {
+   "initials": "JB",
+   "name": "Jonesport-Beals High School",
+   "primary": "#241779",
+   "secondary": "#3829d4",
+   "why": [
+    "missing"
+   ]
+  },
+  "jordan-small-ms": {
+   "initials": "JS",
+   "name": "Jordan-Small Middle School",
+   "primary": "#256578",
+   "secondary": "#6f6e70",
+   "why": [
+    "missing"
+   ]
+  },
+  "kennebunk-hs": {
+   "initials": "K",
+   "name": "Kennebunk High School",
+   "primary": "#0018f0",
+   "secondary": "#000060",
+   "why": [
+    "card-check"
+   ]
+  },
+  "leonard-ms-me": {
+   "initials": "L",
+   "name": "Leonard Middle School",
+   "primary": "#235937",
+   "secondary": "#003a69",
+   "why": [
+    "wide"
+   ]
+  },
+  "lisbon-hs-me": {
+   "initials": "L",
+   "name": "Lisbon High School",
+   "primary": "#222222",
+   "secondary": "#800000",
+   "why": [
+    "missing"
+   ]
+  },
+  "maine-arts-acad": {
+   "initials": "MAA",
+   "name": "Maine Arts Academy School",
+   "primary": "#3850a3",
+   "secondary": "#046a38",
+   "why": [
+    "missing"
+   ]
+  },
+  "marshwood-ms": {
+   "initials": "M",
+   "name": "Marshwood Middle School",
+   "primary": "#660099",
+   "secondary": "#000000",
+   "why": [
+    "missing"
+   ]
+  },
+  "massabesic-ms": {
+   "initials": "M",
+   "name": "Massabesic Middle School",
+   "primary": "#295938",
+   "secondary": "#fcc841",
+   "why": [
+    "missing"
+   ]
+  },
+  "medomak-ms": {
+   "initials": "M",
+   "name": "Medomak Middle School",
+   "primary": "#3f5a74",
+   "secondary": "#2b87e0",
+   "why": [
+    "missing"
+   ]
+  },
+  "middle-kennebunks": {
+   "initials": "K",
+   "name": "Middle School of the Kennebunks",
+   "primary": "#0018f0",
+   "secondary": "#000060",
+   "why": [
+    "missing"
+   ]
+  },
+  "mt-ararat-ms": {
+   "initials": "MA",
+   "name": "Mt Ararat Middle School",
+   "primary": "#034cb2",
+   "secondary": "#cc0022",
+   "why": [
+    "missing"
+   ]
+  },
+  "mt-view-ms": {
+   "initials": "MV",
+   "name": "Mt View Middle School",
+   "primary": "#098834",
+   "secondary": "#363636",
+   "why": [
+    "missing"
+   ]
+  },
+  "noble-ms": {
+   "initials": "N",
+   "name": "Noble Middle School",
+   "primary": "#4d0d19",
+   "secondary": "#000000",
+   "why": [
+    "missing"
+   ]
+  },
+  "philip-w-sugg-ms": {
+   "initials": "PWS",
+   "name": "Philip W Sugg Middle School",
+   "primary": "#222222",
+   "secondary": "#800000",
+   "why": [
+    "missing"
+   ]
+  },
+  "reeds-brook-ms": {
+   "initials": "RB",
+   "name": "Reeds Brook Middle School",
+   "primary": "#663399",
+   "secondary": "#996699",
+   "why": [
+    "missing"
+   ]
+  },
+  "samuel-wagner-ms": {
+   "initials": "SLW",
+   "name": "Samuel L Wagner Middle School",
+   "primary": "#663399",
+   "secondary": "#996699",
+   "why": [
+    "missing"
+   ]
+  },
+  "scarborough-ms": {
+   "initials": "S",
+   "name": "Scarborough Middle School",
+   "primary": "#c03030",
+   "secondary": "#606060",
+   "why": [
+    "missing"
+   ]
+  },
+  "shapleigh-school": {
+   "initials": "S",
+   "name": "Shapleigh School",
+   "primary": "#182c93",
+   "secondary": "#ccd599",
+   "why": [
+    "missing"
+   ]
+  },
+  "skowhegan-area-ms": {
+   "initials": "SA",
+   "name": "Skowhegan Area Middle School",
+   "primary": "#f36407",
+   "secondary": "#000000",
+   "why": [
+    "missing"
+   ]
+  },
+  "spruce-mountain-ms": {
+   "initials": "SM",
+   "name": "Spruce Mountain Middle School",
+   "primary": "#065709",
+   "secondary": "#000000",
+   "why": [
+    "missing"
+   ]
+  },
+  "sumner-mem-hs": {
+   "initials": "SM",
+   "name": "Sumner Memorial High School",
+   "primary": "#000090",
+   "secondary": "#9090c0",
+   "why": [
+    "wide"
+   ]
+  },
+  "sumner-middle-sch": {
+   "initials": "SS",
+   "name": "Sumner Middle Sch",
+   "primary": "#000090",
+   "secondary": "#9090c0",
+   "why": [
+    "wide"
+   ]
+  },
+  "t-kelly-dirigo-ms": {
+   "initials": "TWK",
+   "name": "T W Kelly Dirigo Middle School",
+   "primary": "#020080",
+   "secondary": "#000000",
+   "why": [
+    "missing"
+   ]
+  },
+  "troy-a-howard-ms": {
+   "initials": "TH",
+   "name": "Troy A Howard Middle School",
+   "primary": "#003965",
+   "secondary": "#f4be00",
+   "why": [
+    "missing"
+   ]
+  },
+  "waterville-jhs": {
+   "initials": "W",
+   "name": "Waterville Junior High School",
+   "primary": "#660066",
+   "secondary": "#330033",
+   "why": [
+    "missing"
+   ]
+  },
+  "waterville-shs": {
+   "initials": "W",
+   "name": "Waterville Senior High School",
+   "primary": "#660066",
+   "secondary": "#330033",
+   "why": [
+    "missing"
+   ]
+  },
+  "william-s-cohen": {
+   "initials": "WSC",
+   "name": "William S. Cohen School",
+   "primary": "#c41e3a",
+   "secondary": "#282836",
+   "why": [
+    "card-check"
+   ]
+  },
+  "windham-ms-me": {
+   "initials": "W",
+   "name": "Windham Middle School",
+   "primary": "#256578",
+   "secondary": "#6f6e70",
+   "why": [
+    "missing"
+   ]
+  },
+  "winslow-jhs-me": {
+   "initials": "W",
+   "name": "Winslow Junior High School",
+   "primary": "#000000",
+   "secondary": "#ff9900",
+   "why": [
+    "missing"
+   ]
+  },
+  "winthrop-ms-me": {
+   "initials": "W",
+   "name": "Winthrop Middle School",
+   "primary": "#34472e",
+   "secondary": "#fdff1e",
+   "why": [
+    "missing"
+   ]
+  }
+ }
+}

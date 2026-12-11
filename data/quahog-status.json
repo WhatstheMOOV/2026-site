@@ -1,6 +1,6 @@
 {
  "school": "quahog",
- "snapshotAt": "2026-12-06 17:34 UTC",
+ "snapshotAt": "2026-12-11 14:40 UTC",
  "records": [
   {
    "slug": "1-lt-charles-whi-ma",
@@ -949,6 +949,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "auburn-ms-me",
+   "name": "Auburn Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Auburn Public Schools",
+   "districtId": "2302610",
+   "state": "ME",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "auburn-shs-ma",
    "name": "Auburn Senior High",
    "conferenceCard": true,
@@ -1092,6 +1103,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "bangor-hs-me",
+   "name": "Bangor High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Bangor Public Schools",
+   "districtId": "2302820",
+   "state": "ME",
+   "sis": "Infinite Campus"
+  },
+  {
    "slug": "barack-obama-gre-nj",
    "name": "The Barack Obama Green Charter School",
    "conferenceCard": true,
@@ -1200,6 +1222,28 @@
    "districtId": "0900450",
    "state": "CT",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "bath-ms-me",
+   "name": "Bath Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 01 - Lkrsu",
+   "districtId": "2314772",
+   "state": "ME",
+   "sis": null
+  },
+  {
+   "slug": "baxter-acad-tech-me",
+   "name": "Baxter Academy for Technology and Science",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Baxter Academy for Technology and Science",
+   "districtId": "2314812",
+   "state": "ME",
+   "sis": null
   },
   {
    "slug": "bay-path-reg-voc-ma",
@@ -1354,6 +1398,17 @@
    "districtId": "2502430",
    "state": "MA",
    "sis": null
+  },
+  {
+   "slug": "belfast-area-hs",
+   "name": "Belfast Area High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 71",
+   "districtId": "2314822",
+   "state": "ME",
+   "sis": "Infinite Campus"
   },
   {
    "slug": "belhaven-ms",
@@ -1807,6 +1862,28 @@
    "sis": "Aspen/X2"
   },
   {
+   "slug": "biddeford-hs",
+   "name": "Biddeford High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Biddeford Public Schools",
+   "districtId": "2303150",
+   "state": "ME",
+   "sis": "Infinite Campus"
+  },
+  {
+   "slug": "biddeford-ms",
+   "name": "Biddeford Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Biddeford Public Schools",
+   "districtId": "2303150",
+   "state": "ME",
+   "sis": "Infinite Campus"
+  },
+  {
    "slug": "billerica-mem-hs",
    "name": "Billerica Memorial High School",
    "conferenceCard": true,
@@ -1994,6 +2071,28 @@
    "sis": null
   },
   {
+   "slug": "bonny-eagle-hs",
+   "name": "Bonny Eagle High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 06/Msad 06",
+   "districtId": "2311790",
+   "state": "ME",
+   "sis": null
+  },
+  {
+   "slug": "bonny-eagle-ms",
+   "name": "Bonny Eagle Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 06/Msad 06",
+   "districtId": "2311790",
+   "state": "ME",
+   "sis": null
+  },
+  {
    "slug": "boonton-hs",
    "name": "Boonton High School",
    "conferenceCard": true,
@@ -2003,6 +2102,17 @@
    "districtId": "3401950",
    "state": "NJ",
    "sis": null
+  },
+  {
+   "slug": "boothbay-region-hs",
+   "name": "Boothbay Region High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Boothbay-Boothbay Hbr CSD",
+   "districtId": "2303290",
+   "state": "ME",
+   "sis": "PowerSchool"
   },
   {
    "slug": "bordentown-reg-hs",
@@ -2267,6 +2377,17 @@
    "districtId": "3304980",
    "state": "NH",
    "sis": "Aspen/X2"
+  },
+  {
+   "slug": "brewer-hs",
+   "name": "Brewer High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Brewer Public Schools",
+   "districtId": "2303510",
+   "state": "ME",
+   "sis": "Infinite Campus"
   },
   {
    "slug": "brian-mccarthy-ms",
@@ -2643,6 +2764,72 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "bruce-whittier-ms",
+   "name": "Bruce M Whittier Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 16",
+   "districtId": "2314775",
+   "state": "ME",
+   "sis": "Infinite Campus"
+  },
+  {
+   "slug": "brunswick-hs-me",
+   "name": "Brunswick High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Brunswick Public Schools",
+   "districtId": "2303780",
+   "state": "ME",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "brunswick-jr-hs",
+   "name": "Brunswick Jr High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Brunswick Public Schools",
+   "districtId": "2303780",
+   "state": "ME",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "buckfield-jr-sr-hs",
+   "name": "Buckfield Jr-Sr High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 10",
+   "districtId": "2314795",
+   "state": "ME",
+   "sis": null
+  },
+  {
+   "slug": "bucksport-hs",
+   "name": "Bucksport High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 25",
+   "districtId": "2314796",
+   "state": "ME",
+   "sis": null
+  },
+  {
+   "slug": "bucksport-ms",
+   "name": "Bucksport Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 25",
+   "districtId": "2314796",
+   "state": "ME",
+   "sis": null
+  },
+  {
    "slug": "bud-carlson-acad",
    "name": "Bud Carlson Academy",
    "conferenceCard": true,
@@ -2918,6 +3105,17 @@
    "sis": null
   },
   {
+   "slug": "calais-mhs",
+   "name": "Calais Middle/High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Calais Public Schools",
+   "districtId": "2303870",
+   "state": "ME",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "calcutt-ms",
    "name": "Calcutt Middle School",
    "conferenceCard": true,
@@ -2995,6 +3193,17 @@
    "sis": null
   },
   {
+   "slug": "camden-hills-reg-s",
+   "name": "Camden Hills Regional High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Five Town CSD",
+   "districtId": "2300053",
+   "state": "ME",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "camden-hs",
    "name": "Camden High School",
    "conferenceCard": true,
@@ -3004,6 +3213,17 @@
    "districtId": "3402640",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "camden-rockport-ms",
+   "name": "Camden-Rockport Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 28/Msad 28",
+   "districtId": "2311130",
+   "state": "ME",
+   "sis": "PowerSchool"
   },
   {
    "slug": "camels-hump-ms",
@@ -3105,6 +3325,28 @@
    "sis": null
   },
   {
+   "slug": "cape-elizabeth-hs",
+   "name": "Cape Elizabeth High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Cape Elizabeth Public Schools",
+   "districtId": "2303930",
+   "state": "ME",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "cape-elizabeth-ms",
+   "name": "Cape Elizabeth Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Cape Elizabeth Public Schools",
+   "districtId": "2303930",
+   "state": "ME",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "cape-henlopen-hs",
    "name": "Cape Henlopen High School",
    "conferenceCard": true,
@@ -3182,6 +3424,17 @@
    "sis": null
   },
   {
+   "slug": "caribou-hs",
+   "name": "Caribou High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 39",
+   "districtId": "2314794",
+   "state": "ME",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "carl-h-kumpf",
    "name": "Carl H. Kumpf School",
    "conferenceCard": true,
@@ -3235,6 +3488,17 @@
    "districtId": "0900330",
    "state": "CT",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "carrabec-hs",
+   "name": "Carrabec High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 74/Msad 74",
+   "districtId": "2314767",
+   "state": "ME",
+   "sis": null
   },
   {
    "slug": "carrigan-5-6-is",
@@ -3303,6 +3567,17 @@
    "sis": null
   },
   {
+   "slug": "casco-bay-hs",
+   "name": "Casco Bay High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Portland Public Schools",
+   "districtId": "2309930",
+   "state": "ME",
+   "sis": "Infinite Campus"
+  },
+  {
    "slug": "catherine-mcgee-ms",
    "name": "Catherine M. McGee Middle School",
    "conferenceCard": true,
@@ -3347,6 +3622,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "central-aroostoo-me",
+   "name": "Central Aroostook Jr-Sr High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 42/Msad 42",
+   "districtId": "2311610",
+   "state": "ME",
+   "sis": null
+  },
+  {
    "slug": "central-falls-sr-hs",
    "name": "Central Falls Sr High",
    "conferenceCard": true,
@@ -3367,6 +3653,17 @@
    "districtId": "0900450",
    "state": "CT",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "central-hs-me",
+   "name": "Central High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 64/Msad 64",
+   "districtId": "2314440",
+   "state": "ME",
+   "sis": null
   },
   {
    "slug": "central-hs-nj",
@@ -3422,6 +3719,17 @@
    "districtId": "0901710",
    "state": "CT",
    "sis": "Aspen/X2"
+  },
+  {
+   "slug": "central-ms-me",
+   "name": "Central Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 64/Msad 64",
+   "districtId": "2314440",
+   "state": "ME",
+   "sis": null
   },
   {
    "slug": "central-reg-hs",
@@ -3818,6 +4126,17 @@
    "districtId": "2503660",
    "state": "MA",
    "sis": "SchoolBrains"
+  },
+  {
+   "slug": "china-ms",
+   "name": "China Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 18",
+   "districtId": "2314779",
+   "state": "ME",
+   "sis": null
   },
   {
    "slug": "chipman-w-t-ms",
@@ -4568,6 +4887,28 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "cony",
+   "name": "Cony",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Augusta Public Schools",
+   "districtId": "2302640",
+   "state": "ME",
+   "sis": "Web2School"
+  },
+  {
+   "slug": "cony-ms",
+   "name": "Cony Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Augusta Public Schools",
+   "districtId": "2302640",
+   "state": "ME",
+   "sis": "Web2School"
+  },
+  {
    "slug": "cooperative-high-ct",
    "name": "Cooperative High School - Inter-District Magnet",
    "conferenceCard": true,
@@ -4891,7 +5232,7 @@
    "name": "Curtis-Tufts",
    "conferenceCard": true,
    "hasTapUrl": true,
-   "printedAt": null,
+   "printedAt": "2026-12-09",
    "district": "Medford",
    "districtId": "2507560",
    "state": "MA",
@@ -5096,6 +5437,17 @@
    "sis": "Aspen/X2"
   },
   {
+   "slug": "day-mountain-reg-ms",
+   "name": "Day Mountain Regional Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 58/Msad 58",
+   "districtId": "2314300",
+   "state": "ME",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "dearborn-6-12-st-ma",
    "name": "Dearborn 6-12 STEM Academy",
    "conferenceCard": true,
@@ -5129,6 +5481,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "deer-isle-stonin-me",
+   "name": "Deer Isle-Stonington High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Deer Isle-Stonington CSD",
+   "districtId": "2304895",
+   "state": "ME",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "deerfield-es",
    "name": "Deerfield Elementary School",
    "conferenceCard": true,
@@ -5138,6 +5501,17 @@
    "districtId": "3411040",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "deering-hs",
+   "name": "Deering High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Portland Public Schools",
+   "districtId": "2309930",
+   "state": "ME",
+   "sis": "Infinite Campus"
   },
   {
    "slug": "delaware-militar-de",
@@ -5316,6 +5690,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "dexter-reg-hs",
+   "name": "Dexter Regional High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Msad 46",
+   "districtId": "2314530",
+   "state": "ME",
+   "sis": null
+  },
+  {
    "slug": "dickinson-john",
    "name": "Dickinson (John) School",
    "conferenceCard": true,
@@ -5358,6 +5743,17 @@
    "districtId": "2505485",
    "state": "MA",
    "sis": "Aspen/X2"
+  },
+  {
+   "slug": "dirigo-hs",
+   "name": "Dirigo High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 56",
+   "districtId": "2314833",
+   "state": "ME",
+   "sis": null
   },
   {
    "slug": "dodd-ms",
@@ -6185,6 +6581,17 @@
    "sis": null
   },
   {
+   "slug": "easton-jr-sr-hig-me",
+   "name": "Easton Junior-Senior High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Easton Public Schools",
+   "districtId": "2305310",
+   "state": "ME",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "easton-ms",
    "name": "Easton Middle School",
    "conferenceCard": true,
@@ -6216,6 +6623,17 @@
    "districtId": "3412690",
    "state": "NJ",
    "sis": "Infinite Campus"
+  },
+  {
+   "slug": "ecology-learning-me",
+   "name": "Ecology Learning Ctr",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Ecology Learning Center",
+   "districtId": "2314841",
+   "state": "ME",
+   "sis": null
   },
   {
    "slug": "edgar-ms",
@@ -6304,6 +6722,17 @@
    "districtId": "3416800",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "edward-little-hs",
+   "name": "Edward Little High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Auburn Public Schools",
+   "districtId": "2302610",
+   "state": "ME",
+   "sis": "PowerSchool"
   },
   {
    "slug": "edward-martin-ms",
@@ -6446,6 +6875,17 @@
    "district": "Ellington School District",
    "districtId": "0901440",
    "state": "CT",
+   "sis": "Infinite Campus"
+  },
+  {
+   "slug": "ellsworth-hs",
+   "name": "Ellsworth High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Ellsworth Public Schools",
+   "districtId": "2305500",
+   "state": "ME",
    "sis": "Infinite Campus"
   },
   {
@@ -6955,6 +7395,28 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "falmouth-hs",
+   "name": "Falmouth High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Falmouth Public Schools",
+   "districtId": "2305670",
+   "state": "ME",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "falmouth-ms",
+   "name": "Falmouth Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Falmouth Public Schools",
+   "districtId": "2305670",
+   "state": "ME",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "farmington-hs-ct",
    "name": "Farmington High School",
    "conferenceCard": true,
@@ -7263,6 +7725,17 @@
    "sis": "RealTime"
   },
   {
+   "slug": "frank-harrison-ms",
+   "name": "Frank H Harrison Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Yarmouth Schools",
+   "districtId": "2314100",
+   "state": "ME",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "frank-thompson-ms",
    "name": "Frank E. Thompson Middle",
    "conferenceCard": true,
@@ -7461,6 +7934,28 @@
    "sis": "Genesis"
   },
   {
+   "slug": "freeport-hs-me",
+   "name": "Freeport High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 05",
+   "districtId": "2314789",
+   "state": "ME",
+   "sis": null
+  },
+  {
+   "slug": "freeport-ms-me",
+   "name": "Freeport Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 05",
+   "districtId": "2314789",
+   "state": "ME",
+   "sis": null
+  },
+  {
    "slug": "freetown-lakevil-ma",
    "name": "Freetown-Lakeville Middle School",
    "conferenceCard": true,
@@ -7503,6 +7998,28 @@
    "districtId": "2505100",
    "state": "MA",
    "sis": null
+  },
+  {
+   "slug": "ft-fairfield-mhs",
+   "name": "Fort Fairfield Middle/High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 86/Msad 20",
+   "districtId": "2310890",
+   "state": "ME",
+   "sis": null
+  },
+  {
+   "slug": "ft-kent-comm-hs",
+   "name": "Fort Kent Community High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Msad 27",
+   "districtId": "2311100",
+   "state": "ME",
+   "sis": "PowerSchool"
   },
   {
    "slug": "full-circle-hs",
@@ -7558,6 +8075,28 @@
    "districtId": "2511910",
    "state": "MA",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "gardiner-area-hs",
+   "name": "Gardiner Area High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 11/Msad 11",
+   "districtId": "2310590",
+   "state": "ME",
+   "sis": null
+  },
+  {
+   "slug": "gardiner-reg-ms",
+   "name": "Gardiner Regional Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 11/Msad 11",
+   "districtId": "2310590",
+   "state": "ME",
+   "sis": null
   },
   {
    "slug": "gardner-acad-lea-ma",
@@ -8022,6 +8561,17 @@
    "sis": "Aspen/X2"
   },
   {
+   "slug": "gorham-hs-me",
+   "name": "Gorham High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Gorham Public Schools",
+   "districtId": "2306060",
+   "state": "ME",
+   "sis": "Infinite Campus"
+  },
+  {
    "slug": "gorham-hs-nh",
    "name": "Gorham High School",
    "conferenceCard": true,
@@ -8031,6 +8581,17 @@
    "districtId": "3300035",
    "state": "NH",
    "sis": null
+  },
+  {
+   "slug": "gorham-ms-me",
+   "name": "Gorham Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Gorham Public Schools",
+   "districtId": "2306060",
+   "state": "ME",
+   "sis": "Infinite Campus"
   },
   {
    "slug": "gorham-ms-nh",
@@ -8198,6 +8759,28 @@
    "sis": null
   },
   {
+   "slug": "gray-new-gl-gray-me",
+   "name": "Gray-New Gloucester Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 15/Msad 15",
+   "districtId": "2310710",
+   "state": "ME",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "gray-new-glouces-me",
+   "name": "Gray-New Gloucester High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 15/Msad 15",
+   "districtId": "2310710",
+   "state": "ME",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "great-bay-ch-h",
    "name": "Great Bay Charter School",
    "conferenceCard": true,
@@ -8305,6 +8888,28 @@
    "district": "Capitol Region Education Council",
    "districtId": "0900700",
    "state": "CT",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "greely-hs",
+   "name": "Greely High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 51/Msad 51",
+   "districtId": "2314240",
+   "state": "ME",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "greely-ms",
+   "name": "Greely Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 51/Msad 51",
+   "districtId": "2314240",
+   "state": "ME",
    "sis": "PowerSchool"
   },
   {
@@ -8627,6 +9232,17 @@
    "sis": null
   },
   {
+   "slug": "hall-dale-middle-hs",
+   "name": "Hall-Dale Middle and High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 02",
+   "districtId": "2314776",
+   "state": "ME",
+   "sis": "Infinite Campus"
+  },
+  {
    "slug": "hall-high-school",
    "name": "Hall High School",
    "conferenceCard": true,
@@ -8757,6 +9373,17 @@
    "districtId": "3406570",
    "state": "NJ",
    "sis": "RealTime"
+  },
+  {
+   "slug": "hampden-academy",
+   "name": "Hampden Academy",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 22",
+   "districtId": "2314815",
+   "state": "ME",
+   "sis": null
   },
   {
    "slug": "hampden-ch-sci",
@@ -9208,6 +9835,39 @@
    "districtId": "3408820",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "hermon-hs",
+   "name": "Hermon High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Hermon Public Schools",
+   "districtId": "2306510",
+   "state": "ME",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "hermon-ms",
+   "name": "Hermon Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Hermon Public Schools",
+   "districtId": "2306510",
+   "state": "ME",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "hichborn-ms",
+   "name": "Hichborn Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 31/Msad 31",
+   "districtId": "2311250",
+   "state": "ME",
+   "sis": null
   },
   {
    "slug": "higginson-lewis-8",
@@ -9804,6 +10464,28 @@
    "sis": null
   },
   {
+   "slug": "houlton-hs",
+   "name": "Houlton High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 29/Msad 29",
+   "districtId": "2311160",
+   "state": "ME",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "houlton-jhs",
+   "name": "Houlton Junior High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 29/Msad 29",
+   "districtId": "2311160",
+   "state": "ME",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "housatonic-valle-ct",
    "name": "Housatonic Valley Regional High School",
    "conferenceCard": true,
@@ -10319,6 +11001,17 @@
    "districtId": "3418000",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "james-f-doughty",
+   "name": "James F. Doughty School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Bangor Public Schools",
+   "districtId": "2302820",
+   "state": "ME",
+   "sis": "Infinite Campus"
   },
   {
    "slug": "james-ferris-hs",
@@ -10838,6 +11531,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "jonesport-beals-hs",
+   "name": "Jonesport-Beals High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Moosabec CSD",
+   "districtId": "2308400",
+   "state": "ME",
+   "sis": null
+  },
+  {
    "slug": "jordan-road-es",
    "name": "Jordan Road Elementary School",
    "conferenceCard": true,
@@ -11003,6 +11707,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "katahdin-mhs",
+   "name": "Katahdin Middle/High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 89",
+   "districtId": "2314838",
+   "state": "ME",
+   "sis": null
+  },
+  {
    "slug": "kathryn-stoklosa-ms",
    "name": "Kathryn P. Stoklosa Middle School",
    "conferenceCard": true,
@@ -11102,6 +11817,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "kennebunk-hs",
+   "name": "Kennebunk High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 21",
+   "districtId": "2314773",
+   "state": "ME",
+   "sis": null
+  },
+  {
    "slug": "kenneth-olson-ms",
    "name": "Kenneth R. Olson Middle School",
    "conferenceCard": true,
@@ -11199,6 +11925,17 @@
    "districtId": "0902070",
    "state": "CT",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "king-ms",
+   "name": "King Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Portland Public Schools",
+   "districtId": "2309930",
+   "state": "ME",
+   "sis": "Infinite Campus"
   },
   {
    "slug": "king-philip-ms-ct",
@@ -11421,6 +12158,28 @@
    "sis": "Infinite Campus"
   },
   {
+   "slug": "lake-region-hs-me",
+   "name": "Lake Region High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 61/Msad 61",
+   "districtId": "2314210",
+   "state": "ME",
+   "sis": "Infinite Campus"
+  },
+  {
+   "slug": "lake-region-ms",
+   "name": "Lake Region Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 61/Msad 61",
+   "districtId": "2314210",
+   "state": "ME",
+   "sis": "Infinite Campus"
+  },
+  {
    "slug": "lake-region-unio-vt",
    "name": "Lake Region Union High School",
    "conferenceCard": true,
@@ -11597,6 +12356,17 @@
    "sis": null
   },
   {
+   "slug": "lawrence-hs-me",
+   "name": "Lawrence High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 49/Msad 49",
+   "districtId": "2314330",
+   "state": "ME",
+   "sis": "Infinite Campus"
+  },
+  {
    "slug": "lawrence-hs-nj",
    "name": "Lawrence High School",
    "conferenceCard": true,
@@ -11617,6 +12387,17 @@
    "districtId": "3408400",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "lawrence-jr-hs",
+   "name": "Lawrence Jr High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 49/Msad 49",
+   "districtId": "2314330",
+   "state": "ME",
+   "sis": "Infinite Campus"
   },
   {
    "slug": "lawrence-ms",
@@ -11649,6 +12430,17 @@
    "district": "LEAD Charter School",
    "districtId": "3400788",
    "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "leavitt-area-hs",
+   "name": "Leavitt Area High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 52/Msad 52",
+   "districtId": "2314160",
+   "state": "ME",
    "sis": null
   },
   {
@@ -11839,6 +12631,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "leonard-ms-me",
+   "name": "Leonard Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 34",
+   "districtId": "2314782",
+   "state": "ME",
+   "sis": "Infinite Campus"
+  },
+  {
    "slug": "leonia-hs",
    "name": "Leonia High School",
    "conferenceCard": true,
@@ -11881,6 +12684,28 @@
    "districtId": "0903520",
    "state": "CT",
    "sis": null
+  },
+  {
+   "slug": "lewiston-hs-me",
+   "name": "Lewiston High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Lewiston Public Schools",
+   "districtId": "2307320",
+   "state": "ME",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "lewiston-ms",
+   "name": "Lewiston Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Lewiston Public Schools",
+   "districtId": "2307320",
+   "state": "ME",
+   "sis": "PowerSchool"
   },
   {
    "slug": "lexington-high-ma",
@@ -12015,6 +12840,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "lincoln-ms-me",
+   "name": "Lincoln Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Portland Public Schools",
+   "districtId": "2309930",
+   "state": "ME",
+   "sis": "Infinite Campus"
+  },
+  {
    "slug": "lincoln-ms-ri",
    "name": "Lincoln Middle School",
    "conferenceCard": true,
@@ -12090,6 +12926,17 @@
    "districtId": "3411490",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "lisbon-hs-me",
+   "name": "Lisbon High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Lisbon Public Schools",
+   "districtId": "2307530",
+   "state": "ME",
+   "sis": "PowerSchool"
   },
   {
    "slug": "lisbon-reg-hs",
@@ -12290,6 +13137,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "loranger-mem",
+   "name": "Loranger Memorial School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 23",
+   "districtId": "2314784",
+   "state": "ME",
+   "sis": null
+  },
+  {
    "slug": "lowell-high-ma",
    "name": "Lowell High",
    "conferenceCard": true,
@@ -12422,6 +13280,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "lyman-moore-ms",
+   "name": "Lyman Moore Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Portland Public Schools",
+   "districtId": "2309930",
+   "state": "ME",
+   "sis": "Infinite Campus"
+  },
+  {
    "slug": "lyme-old-lyme-hs",
    "name": "Lyme-Old Lyme High School",
    "conferenceCard": true,
@@ -12543,6 +13412,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "machias-mem-hs",
+   "name": "Machias Memorial High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Machias Public Schools",
+   "districtId": "2307710",
+   "state": "ME",
+   "sis": null
+  },
+  {
    "slug": "macopin-ms",
    "name": "Macopin Middle School",
    "conferenceCard": true,
@@ -12552,6 +13432,17 @@
    "districtId": "3417520",
    "state": "NJ",
    "sis": null
+  },
+  {
+   "slug": "madawaska-mhs",
+   "name": "Madawaska Middle/High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Madawaska Public Schools",
+   "districtId": "2307800",
+   "state": "ME",
+   "sis": "PowerSchool"
   },
   {
    "slug": "madeleine-dugger-ma",
@@ -12574,6 +13465,17 @@
    "districtId": "3409240",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "madison-jr-sr-hs",
+   "name": "Madison Jr/Sr High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 59/Msad 59",
+   "districtId": "2314560",
+   "state": "ME",
+   "sis": null
   },
   {
    "slug": "madison-junior",
@@ -12629,6 +13531,28 @@
    "districtId": "5000410",
    "state": "VT",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "maine-acad-natur-me",
+   "name": "Maine Academy of Natural Sciences",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Maine Academy of Natural Sciences",
+   "districtId": "2314808",
+   "state": "ME",
+   "sis": null
+  },
+  {
+   "slug": "maine-arts-acad",
+   "name": "Maine Arts Academy School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Maine Arts Academy",
+   "districtId": "2314832",
+   "state": "ME",
+   "sis": null
   },
   {
    "slug": "mainland-reg-hs",
@@ -12895,6 +13819,28 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "maranacoo-readfi-me",
+   "name": "Maranacook Community Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 38",
+   "districtId": "2314788",
+   "state": "ME",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "maranacook-comm-me",
+   "name": "Maranacook Community High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 38",
+   "districtId": "2314788",
+   "state": "ME",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "marblehead-comm-ch",
    "name": "Marblehead Community Charter Public School",
    "conferenceCard": true,
@@ -13115,6 +14061,28 @@
    "sis": null
   },
   {
+   "slug": "marshwood-hs",
+   "name": "Marshwood High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 35/Msad 35",
+   "districtId": "2311370",
+   "state": "ME",
+   "sis": "Infinite Campus"
+  },
+  {
+   "slug": "marshwood-ms",
+   "name": "Marshwood Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 35/Msad 35",
+   "districtId": "2311370",
+   "state": "ME",
+   "sis": "Infinite Campus"
+  },
+  {
    "slug": "martha-vineyard-ma",
    "name": "Martha's Vineyard Regional High",
    "conferenceCard": true,
@@ -13203,6 +14171,28 @@
    "sis": null
   },
   {
+   "slug": "massabesic-hs",
+   "name": "Massabesic High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 57/Msad 57",
+   "districtId": "2314670",
+   "state": "ME",
+   "sis": null
+  },
+  {
+   "slug": "massabesic-ms",
+   "name": "Massabesic Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 57/Msad 57",
+   "districtId": "2314670",
+   "state": "ME",
+   "sis": null
+  },
+  {
    "slug": "masuk-hs",
    "name": "Masuk High School",
    "conferenceCard": true,
@@ -13234,6 +14224,28 @@
    "districtId": "3409750",
    "state": "NJ",
    "sis": null
+  },
+  {
+   "slug": "mattanawcook-acad",
+   "name": "Mattanawcook Academy",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 67",
+   "districtId": "2314777",
+   "state": "ME",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "mattanawcook-jr-hs",
+   "name": "Mattanawcook Jr High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 67",
+   "districtId": "2314777",
+   "state": "ME",
+   "sis": "PowerSchool"
   },
   {
    "slug": "matthew-kuss-ms",
@@ -13390,6 +14402,28 @@
    "sis": "Genesis"
   },
   {
+   "slug": "medomak-ms",
+   "name": "Medomak Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 40/Msad 40",
+   "districtId": "2311550",
+   "state": "ME",
+   "sis": "Infinite Campus"
+  },
+  {
+   "slug": "medomak-valley-hs",
+   "name": "Medomak Valley High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 40/Msad 40",
+   "districtId": "2311550",
+   "state": "ME",
+   "sis": "Infinite Campus"
+  },
+  {
    "slug": "medway-high",
    "name": "Medway High",
    "conferenceCard": true,
@@ -13410,6 +14444,17 @@
    "districtId": "2507590",
    "state": "MA",
    "sis": "Infinite Campus"
+  },
+  {
+   "slug": "medway-ms",
+   "name": "Medway Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Medway Public Schools",
+   "districtId": "2308160",
+   "state": "ME",
+   "sis": "PowerSchool"
   },
   {
    "slug": "melrose-high-ma",
@@ -13665,6 +14710,28 @@
    "sis": null
   },
   {
+   "slug": "messalonskee-hs",
+   "name": "Messalonskee High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 18",
+   "districtId": "2314779",
+   "state": "ME",
+   "sis": null
+  },
+  {
+   "slug": "messalonskee-ms",
+   "name": "Messalonskee Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 18",
+   "districtId": "2314779",
+   "state": "ME",
+   "sis": null
+  },
+  {
    "slug": "methuen-high",
    "name": "Methuen High",
    "conferenceCard": true,
@@ -13761,6 +14828,17 @@
    "district": "Capital School District",
    "districtId": "1000190",
    "state": "DE",
+   "sis": null
+  },
+  {
+   "slug": "middle-kennebunks",
+   "name": "Middle School of the Kennebunks",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 21",
+   "districtId": "2314773",
+   "state": "ME",
    "sis": null
   },
   {
@@ -14182,6 +15260,17 @@
    "sis": null
   },
   {
+   "slug": "monmouth-academy",
+   "name": "Monmouth Academy",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 02",
+   "districtId": "2314776",
+   "state": "ME",
+   "sis": "Infinite Campus"
+  },
+  {
    "slug": "monmouth-co-acad-nj",
    "name": "Monmouth County Academy of Allied Health and Science",
    "conferenceCard": true,
@@ -14468,6 +15557,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "morse-hs",
+   "name": "Morse High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 01 - Lkrsu",
+   "districtId": "2314772",
+   "state": "ME",
+   "sis": null
+  },
+  {
    "slug": "morse-pond",
    "name": "Morse Pond School",
    "conferenceCard": true,
@@ -14556,6 +15656,28 @@
    "sis": "Genesis"
   },
   {
+   "slug": "mountain-valley-hs",
+   "name": "Mountain Valley High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 10",
+   "districtId": "2314795",
+   "state": "ME",
+   "sis": null
+  },
+  {
+   "slug": "mountain-valley-ms",
+   "name": "Mountain Valley Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 10",
+   "districtId": "2314795",
+   "state": "ME",
+   "sis": null
+  },
+  {
    "slug": "mountain-view-ms-nh",
    "name": "Mountain View Middle School",
    "conferenceCard": true,
@@ -14600,6 +15722,17 @@
    "sis": null
   },
   {
+   "slug": "mt-abram-reg-hs",
+   "name": "Mt Abram Regional High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 58/Msad 58",
+   "districtId": "2314300",
+   "state": "ME",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "mt-anthony-sr-un-vt",
    "name": "Mt. Anthony Senior Union High School",
    "conferenceCard": true,
@@ -14620,6 +15753,61 @@
    "districtId": "5005810",
    "state": "VT",
    "sis": "Infinite Campus"
+  },
+  {
+   "slug": "mt-ararat-hs",
+   "name": "Mt Ararat High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 75/Msad 75",
+   "districtId": "2314768",
+   "state": "ME",
+   "sis": null
+  },
+  {
+   "slug": "mt-ararat-ms",
+   "name": "Mt Ararat Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 75/Msad 75",
+   "districtId": "2314768",
+   "state": "ME",
+   "sis": null
+  },
+  {
+   "slug": "mt-blue-hs",
+   "name": "Mt Blue High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 09",
+   "districtId": "2314809",
+   "state": "ME",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "mt-blue-ms",
+   "name": "Mt Blue Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 09",
+   "districtId": "2314809",
+   "state": "ME",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "mt-desert-island-hs",
+   "name": "Mt Desert Island High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Mt Desert CSD",
+   "districtId": "2308500",
+   "state": "ME",
+   "sis": "PowerSchool"
   },
   {
    "slug": "mt-greylock-reg-hs",
@@ -14686,6 +15874,28 @@
    "districtId": "3408820",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "mt-view-hs",
+   "name": "Mt View High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 03/Msad 03",
+   "districtId": "2311520",
+   "state": "ME",
+   "sis": "Infinite Campus"
+  },
+  {
+   "slug": "mt-view-ms",
+   "name": "Mt View Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 03/Msad 03",
+   "districtId": "2311520",
+   "state": "ME",
+   "sis": "Infinite Campus"
   },
   {
    "slug": "mullica-township-ms",
@@ -15004,6 +16214,17 @@
    "district": "Narragansett",
    "districtId": "4400660",
    "state": "RI",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "narraguagus-hs",
+   "name": "Narraguagus High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 37/Msad 37",
+   "districtId": "2311430",
+   "state": "ME",
    "sis": "PowerSchool"
   },
   {
@@ -15689,6 +16910,39 @@
    "sis": "Aspen/X2"
   },
   {
+   "slug": "noble-hs-me",
+   "name": "Noble High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 60/Msad 60",
+   "districtId": "2314700",
+   "state": "ME",
+   "sis": "Infinite Campus"
+  },
+  {
+   "slug": "nokomis-reg-hs",
+   "name": "Nokomis Regional High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 19",
+   "districtId": "2314785",
+   "state": "ME",
+   "sis": "Infinite Campus"
+  },
+  {
+   "slug": "nokomis-reg-ms",
+   "name": "Nokomis Regional Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 19",
+   "districtId": "2314785",
+   "state": "ME",
+   "sis": "Infinite Campus"
+  },
+  {
    "slug": "nonnewaug-hs",
    "name": "Nonnewaug High School",
    "conferenceCard": true,
@@ -16129,6 +17383,28 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "oak-hill-hs-me",
+   "name": "Oak Hill High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 04",
+   "districtId": "2314783",
+   "state": "ME",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "oak-hill-ms-me",
+   "name": "Oak Hill Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 04",
+   "districtId": "2314783",
+   "state": "ME",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "oak-ms",
    "name": "Oak Middle School",
    "conferenceCard": true,
@@ -16239,6 +17515,28 @@
    "sis": "Genesis"
   },
   {
+   "slug": "oceanside-hs",
+   "name": "Oceanside High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 13",
+   "districtId": "2314787",
+   "state": "ME",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "oceanside-ms",
+   "name": "Oceanside Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 13",
+   "districtId": "2314787",
+   "state": "ME",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "ocvts-grunin-per-nj",
    "name": "OCVTS Grunin Performing Arts Academy",
    "conferenceCard": true,
@@ -16305,6 +17603,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "old-orchard-beac-me",
+   "name": "Old Orchard Beach High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 23",
+   "districtId": "2314784",
+   "state": "ME",
+   "sis": null
+  },
+  {
    "slug": "old-roche-mattap-ma",
    "name": "Old Rochester Regional Jr High",
    "conferenceCard": true,
@@ -16347,6 +17656,17 @@
    "districtId": "0903180",
    "state": "CT",
    "sis": null
+  },
+  {
+   "slug": "old-town-hs",
+   "name": "Old Town High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 34",
+   "districtId": "2314782",
+   "state": "ME",
+   "sis": "Infinite Campus"
   },
   {
    "slug": "oliver-ames-high",
@@ -16404,6 +17724,28 @@
    "sis": "Genesis"
   },
   {
+   "slug": "orono-hs",
+   "name": "Orono High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 26",
+   "districtId": "2314778",
+   "state": "ME",
+   "sis": null
+  },
+  {
+   "slug": "orono-ms",
+   "name": "Orono Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 26",
+   "districtId": "2314778",
+   "state": "ME",
+   "sis": null
+  },
+  {
    "slug": "orville-platt-hs",
    "name": "Orville H. Platt High School",
    "conferenceCard": true,
@@ -16459,6 +17801,17 @@
    "sis": "Infinite Campus"
   },
   {
+   "slug": "overman-academy",
+   "name": "Overman Academy",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Community Regional Charter School",
+   "districtId": "2314807",
+   "state": "ME",
+   "sis": null
+  },
+  {
    "slug": "oxbow-union-hs",
    "name": "Oxbow Union High School",
    "conferenceCard": true,
@@ -16479,6 +17832,28 @@
    "districtId": "2509270",
    "state": "MA",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "oxford-hills-com-me",
+   "name": "Oxford Hills Comprehensive High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 17/Msad 17",
+   "districtId": "2310770",
+   "state": "ME",
+   "sis": "Infinite Campus"
+  },
+  {
+   "slug": "oxford-hills-ms",
+   "name": "Oxford Hills Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 17/Msad 17",
+   "districtId": "2310770",
+   "state": "ME",
+   "sis": "Infinite Campus"
   },
   {
    "slug": "oxford-hs-ct",
@@ -17009,6 +18384,28 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "penobscot-valley-hs",
+   "name": "Penobscot Valley High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 31/Msad 31",
+   "districtId": "2311250",
+   "state": "ME",
+   "sis": null
+  },
+  {
+   "slug": "penquis-valley-mhs",
+   "name": "Penquis Valley Middle/High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 41/Msad 41",
+   "districtId": "2311580",
+   "state": "ME",
+   "sis": null
+  },
+  {
    "slug": "pentucket-reg-ms",
    "name": "Pentucket Regional Middle",
    "conferenceCard": true,
@@ -17106,6 +18503,17 @@
    "districtId": "3410080",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "philip-w-sugg-ms",
+   "name": "Philip W Sugg Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Lisbon Public Schools",
+   "districtId": "2307530",
+   "state": "ME",
+   "sis": "PowerSchool"
   },
   {
    "slug": "phillipsburg-hs-nj",
@@ -17271,6 +18679,17 @@
    "districtId": "2509600",
    "state": "MA",
    "sis": null
+  },
+  {
+   "slug": "piscataquis-comm-me",
+   "name": "Piscataquis Community Secondary School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 80/Msad 04",
+   "districtId": "2311730",
+   "state": "ME",
+   "sis": "PowerSchool"
   },
   {
    "slug": "piscataway-magnet",
@@ -17647,6 +19066,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "portland-hs-me",
+   "name": "Portland High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Portland Public Schools",
+   "districtId": "2309930",
+   "state": "ME",
+   "sis": "Infinite Campus"
+  },
+  {
    "slug": "portland-ms-ct",
    "name": "Portland Middle School",
    "conferenceCard": true,
@@ -17711,6 +19141,28 @@
    "districtId": "5000411",
    "state": "VT",
    "sis": "Infinite Campus"
+  },
+  {
+   "slug": "presque-isle-hs",
+   "name": "Presque Isle High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 79/Msad 01",
+   "districtId": "2310860",
+   "state": "ME",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "presque-isle-ms",
+   "name": "Presque Isle Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 79/Msad 01",
+   "districtId": "2310860",
+   "state": "ME",
+   "sis": "PowerSchool"
   },
   {
    "slug": "preston-plains",
@@ -18219,6 +19671,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "reeds-brook-ms",
+   "name": "Reeds Brook Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 22",
+   "districtId": "2314815",
+   "state": "ME",
+   "sis": null
+  },
+  {
    "slug": "reg-achievement-nj",
    "name": "Regional Achievement Academy",
    "conferenceCard": true,
@@ -18327,6 +19790,28 @@
    "districtId": "5000444",
    "state": "VT",
    "sis": null
+  },
+  {
+   "slug": "richmond-hs-me",
+   "name": "Richmond High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Richmond Public Schools",
+   "districtId": "2314844",
+   "state": "ME",
+   "sis": "Infinite Campus"
+  },
+  {
+   "slug": "richmond-ms-me",
+   "name": "Richmond Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Richmond Public Schools",
+   "districtId": "2314844",
+   "state": "ME",
+   "sis": "Infinite Campus"
   },
   {
    "slug": "ridge-hs",
@@ -18624,6 +20109,17 @@
    "districtId": "2508880",
    "state": "MA",
    "sis": null
+  },
+  {
+   "slug": "robert-traip-acad",
+   "name": "Robert W Traip Academy",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Kittery Public Schools",
+   "districtId": "2307140",
+   "state": "ME",
+   "sis": "Infinite Campus"
   },
   {
    "slug": "roberta-doering",
@@ -19044,6 +20540,28 @@
    "sis": null
   },
   {
+   "slug": "s-portland-hs",
+   "name": "South Portland High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "South Portland Public Schools",
+   "districtId": "2312330",
+   "state": "ME",
+   "sis": "Infinite Campus"
+  },
+  {
+   "slug": "s-portland-ms",
+   "name": "South Portland Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "South Portland Public Schools",
+   "districtId": "2312330",
+   "state": "ME",
+   "sis": "Infinite Campus"
+  },
+  {
    "slug": "s-shore-voc-tech-hs",
    "name": "South Shore Vocational Technical High",
    "conferenceCard": true,
@@ -19053,6 +20571,39 @@
    "districtId": "2510930",
    "state": "MA",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "saco-ms",
+   "name": "Saco Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Saco Public Schools",
+   "districtId": "2310380",
+   "state": "ME",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "sacopee-valley-h-me",
+   "name": "Sacopee Valley High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 55/Msad 55",
+   "districtId": "2314190",
+   "state": "ME",
+   "sis": "Infinite Campus"
+  },
+  {
+   "slug": "sacopee-valley-ms",
+   "name": "Sacopee Valley Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 55/Msad 55",
+   "districtId": "2314190",
+   "state": "ME",
+   "sis": "Infinite Campus"
   },
   {
    "slug": "sage-park-ms",
@@ -19176,6 +20727,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "samuel-wagner-ms",
+   "name": "Samuel L Wagner Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 22",
+   "districtId": "2314815",
+   "state": "ME",
+   "sis": null
+  },
+  {
    "slug": "samuel-yellin-es",
    "name": "Samuel S. Yellin Elementary School",
    "conferenceCard": true,
@@ -19229,6 +20791,28 @@
    "districtId": "2510470",
    "state": "MA",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "sanford-hs",
+   "name": "Sanford High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Sanford Public Schools",
+   "districtId": "2310500",
+   "state": "ME",
+   "sis": "Infinite Campus"
+  },
+  {
+   "slug": "sanford-ms-me",
+   "name": "Sanford Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Sanford Public Schools",
+   "districtId": "2310500",
+   "state": "ME",
+   "sis": "Infinite Campus"
   },
   {
    "slug": "sarah-gibbons-ms",
@@ -19297,6 +20881,28 @@
    "sis": "OnCourse"
   },
   {
+   "slug": "scarborough-hs",
+   "name": "Scarborough High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Scarborough Public Schools",
+   "districtId": "2310530",
+   "state": "ME",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "scarborough-ms",
+   "name": "Scarborough Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Scarborough Public Schools",
+   "districtId": "2310530",
+   "state": "ME",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "schaghticoke-ms",
    "name": "Schaghticoke Middle School",
    "conferenceCard": true,
@@ -19305,6 +20911,17 @@
    "district": "New Milford School District",
    "districtId": "0902850",
    "state": "CT",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "schenck-hs",
+   "name": "Schenck High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "East Millinocket Public Schools",
+   "districtId": "2305280",
+   "state": "ME",
    "sis": "PowerSchool"
   },
   {
@@ -19407,6 +21024,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "se-do-mo-cha-ms",
+   "name": "Se Do Mo Cha Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 68/Msad 68",
+   "districtId": "2314761",
+   "state": "ME",
+   "sis": null
+  },
+  {
    "slug": "seabrook-ms",
    "name": "Seabrook Middle School",
    "conferenceCard": true,
@@ -19437,6 +21065,28 @@
    "district": "Seaford School District",
    "districtId": "1001530",
    "state": "DE",
+   "sis": "Infinite Campus"
+  },
+  {
+   "slug": "searsport-hs",
+   "name": "Searsport District High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 20",
+   "districtId": "2314791",
+   "state": "ME",
+   "sis": "Infinite Campus"
+  },
+  {
+   "slug": "searsport-ms",
+   "name": "Searsport District Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 20",
+   "districtId": "2314791",
+   "state": "ME",
    "sis": "Infinite Campus"
   },
   {
@@ -19517,6 +21167,17 @@
    "sis": "Genesis"
   },
   {
+   "slug": "shapleigh-school",
+   "name": "Shapleigh School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Kittery Public Schools",
+   "districtId": "2307140",
+   "state": "ME",
+   "sis": "Infinite Campus"
+  },
+  {
    "slug": "sharon-high",
    "name": "Sharon High",
    "conferenceCard": true,
@@ -19547,6 +21208,17 @@
    "district": "Shawsheen Valley Regional Vocational Technical",
    "districtId": "2510615",
    "state": "MA",
+   "sis": null
+  },
+  {
+   "slug": "shead-hs",
+   "name": "Shead High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Eastport Public Schools",
+   "districtId": "2305360",
+   "state": "ME",
    "sis": null
   },
   {
@@ -19679,6 +21351,28 @@
    "district": "Sizer School: A North Central Charter Essential",
    "districtId": "2500073",
    "state": "MA",
+   "sis": null
+  },
+  {
+   "slug": "skowhegan-area-hs",
+   "name": "Skowhegan Area High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 54/Msad 54",
+   "districtId": "2314590",
+   "state": "ME",
+   "sis": null
+  },
+  {
+   "slug": "skowhegan-area-ms",
+   "name": "Skowhegan Area Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 54/Msad 54",
+   "districtId": "2314590",
+   "state": "ME",
    "sis": null
   },
   {
@@ -20397,6 +22091,28 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "spruce-mountain-hs",
+   "name": "Spruce Mountain High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 73",
+   "districtId": "2314805",
+   "state": "ME",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "spruce-mountain-ms",
+   "name": "Spruce Mountain Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 73",
+   "districtId": "2314805",
+   "state": "ME",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "st-georges-tech-hs",
    "name": "St. Georges Technical High School",
    "conferenceCard": true,
@@ -20493,6 +22209,17 @@
    "district": "Westport School District",
    "districtId": "0905040",
    "state": "CT",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "stearns-jr-sr-hs",
+   "name": "Stearns Jr-Sr High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Millinocket Public Schools",
+   "districtId": "2308280",
+   "state": "ME",
    "sis": "PowerSchool"
   },
   {
@@ -20727,6 +22454,28 @@
    "sis": "Genesis"
   },
   {
+   "slug": "sumner-mem-hs",
+   "name": "Sumner Memorial High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 24",
+   "districtId": "2314790",
+   "state": "ME",
+   "sis": "Infinite Campus"
+  },
+  {
+   "slug": "sumner-middle-sch",
+   "name": "Sumner Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 24",
+   "districtId": "2314790",
+   "state": "ME",
+   "sis": "Infinite Campus"
+  },
+  {
    "slug": "sunapee-mhs",
    "name": "Sunapee Middle High School",
    "conferenceCard": true,
@@ -20892,6 +22641,17 @@
    "sis": null
   },
   {
+   "slug": "t-kelly-dirigo-ms",
+   "name": "T.W. Kelly Dirigo Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 56",
+   "districtId": "2314833",
+   "state": "ME",
+   "sis": null
+  },
+  {
    "slug": "taconic-high",
    "name": "Taconic High",
    "conferenceCard": true,
@@ -21043,6 +22803,28 @@
    "district": "Newark Public School District",
    "districtId": "3411340",
    "state": "NJ",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "telstar-hs",
+   "name": "Telstar High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 44/Msad 44",
+   "districtId": "2311670",
+   "state": "ME",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "telstar-ms",
+   "name": "Telstar Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 44/Msad 44",
+   "districtId": "2311670",
+   "state": "ME",
    "sis": "PowerSchool"
   },
   {
@@ -21651,6 +23433,17 @@
    "sis": "Aspen/X2"
   },
   {
+   "slug": "tripp-ms",
+   "name": "Tripp Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 52/Msad 52",
+   "districtId": "2314160",
+   "state": "ME",
+   "sis": null
+  },
+  {
    "slug": "triton-reg-hs-ma",
    "name": "Triton Regional High School",
    "conferenceCard": true,
@@ -21682,6 +23475,17 @@
    "districtId": "2511740",
    "state": "MA",
    "sis": null
+  },
+  {
+   "slug": "troy-a-howard-ms",
+   "name": "Troy A Howard Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 71",
+   "districtId": "2314822",
+   "state": "ME",
+   "sis": "Infinite Campus"
   },
   {
    "slug": "trumbull-hs",
@@ -21968,6 +23772,17 @@
    "districtId": "3403870",
    "state": "NJ",
    "sis": "Genesis"
+  },
+  {
+   "slug": "van-buren-second-me",
+   "name": "Van Buren District Secondary School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 88/Msad 24",
+   "districtId": "2311010",
+   "state": "ME",
+   "sis": null
   },
   {
    "slug": "van-sickle-acad",
@@ -22663,6 +24478,17 @@
    "sis": null
   },
   {
+   "slug": "washburn-hs-me",
+   "name": "Washburn District High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 45/Msad 45",
+   "districtId": "2311700",
+   "state": "ME",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "washington-ms-ct",
    "name": "Washington Middle School",
    "conferenceCard": true,
@@ -22784,6 +24610,28 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "waterville-jhs",
+   "name": "Waterville Junior High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Waterville Public Schools",
+   "districtId": "2313350",
+   "state": "ME",
+   "sis": "Infinite Campus"
+  },
+  {
+   "slug": "waterville-shs",
+   "name": "Waterville Senior High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Waterville Public Schools",
+   "districtId": "2313350",
+   "state": "ME",
+   "sis": "Infinite Campus"
+  },
+  {
    "slug": "wayland-hs-ma",
    "name": "Wayland High School",
    "conferenceCard": true,
@@ -22892,6 +24740,28 @@
    "districtId": "2512270",
    "state": "MA",
    "sis": "PowerSchool"
+  },
+  {
+   "slug": "wells-hs-me",
+   "name": "Wells High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Wells-Ogunquit CSD",
+   "districtId": "2313490",
+   "state": "ME",
+   "sis": "Infinite Campus"
+  },
+  {
+   "slug": "wells-jhs",
+   "name": "Wells Junior High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Wells-Ogunquit CSD",
+   "districtId": "2313490",
+   "state": "ME",
+   "sis": "Infinite Campus"
   },
   {
    "slug": "west-amwell",
@@ -23103,6 +24973,17 @@
    "sis": null
   },
   {
+   "slug": "westbrook-hs-me",
+   "name": "Westbrook High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Westbrook Public Schools",
+   "districtId": "2313560",
+   "state": "ME",
+   "sis": "Infinite Campus"
+  },
+  {
    "slug": "westbrook-ms-ct",
    "name": "Westbrook Middle School",
    "conferenceCard": true,
@@ -23112,6 +24993,17 @@
    "districtId": "0904980",
    "state": "CT",
    "sis": null
+  },
+  {
+   "slug": "westbrook-ms-me",
+   "name": "Westbrook Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Westbrook Public Schools",
+   "districtId": "2313560",
+   "state": "ME",
+   "sis": "Infinite Campus"
   },
   {
    "slug": "westerly-hs",
@@ -23631,6 +25523,17 @@
    "sis": "RealTime"
   },
   {
+   "slug": "william-s-cohen",
+   "name": "William S. Cohen School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Bangor Public Schools",
+   "districtId": "2302820",
+   "state": "ME",
+   "sis": "Infinite Campus"
+  },
+  {
    "slug": "william-tolman-hs",
    "name": "William E. Tolman High",
    "conferenceCard": true,
@@ -23796,6 +25699,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "windham-hs-me",
+   "name": "Windham High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 14",
+   "districtId": "2314793",
+   "state": "ME",
+   "sis": "Infinite Campus"
+  },
+  {
    "slug": "windham-hs-nh",
    "name": "Windham High School",
    "conferenceCard": true,
@@ -23928,6 +25842,28 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "winslow-hs-me",
+   "name": "Winslow High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Winslow Schools",
+   "districtId": "2313860",
+   "state": "ME",
+   "sis": "Infinite Campus"
+  },
+  {
+   "slug": "winslow-jhs-me",
+   "name": "Winslow Junior High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Winslow Schools",
+   "districtId": "2313860",
+   "state": "ME",
+   "sis": "Infinite Campus"
+  },
+  {
    "slug": "winslow-township-hs",
    "name": "Winslow Township High School",
    "conferenceCard": true,
@@ -23972,6 +25908,17 @@
    "sis": "PowerSchool"
   },
   {
+   "slug": "winthrop-hs-me",
+   "name": "Winthrop High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Winthrop Public Schools",
+   "districtId": "2313970",
+   "state": "ME",
+   "sis": "PowerSchool"
+  },
+  {
    "slug": "winthrop-ms-ma",
    "name": "Winthrop Middle School",
    "conferenceCard": true,
@@ -23980,6 +25927,39 @@
    "district": "Winthrop",
    "districtId": "2513170",
    "state": "MA",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "winthrop-ms-me",
+   "name": "Winthrop Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Winthrop Public Schools",
+   "districtId": "2313970",
+   "state": "ME",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "wiscasset-mhs",
+   "name": "Wiscasset Middle/High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Wiscasset Public Schools",
+   "districtId": "2313980",
+   "state": "ME",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "wisdom-mhs",
+   "name": "Wisdom Middle High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Rsu 33/Msad 33",
+   "districtId": "2311310",
+   "state": "ME",
    "sis": "PowerSchool"
   },
   {
@@ -24134,6 +26114,17 @@
    "district": "Woodcliff Lake School District",
    "districtId": "3418210",
    "state": "NJ",
+   "sis": null
+  },
+  {
+   "slug": "woodland-jr-sr-hs",
+   "name": "Woodland Jr-Sr High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Baileyville Public Schools",
+   "districtId": "2302730",
+   "state": "ME",
    "sis": null
   },
   {
@@ -24300,6 +26291,39 @@
    "districtId": "2513230",
    "state": "MA",
    "sis": "Infinite Campus"
+  },
+  {
+   "slug": "yarmouth-hs",
+   "name": "Yarmouth High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "Yarmouth Schools",
+   "districtId": "2314100",
+   "state": "ME",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "york-high-school-me",
+   "name": "York High School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "York Public Schools",
+   "districtId": "2314130",
+   "state": "ME",
+   "sis": "PowerSchool"
+  },
+  {
+   "slug": "york-ms-me",
+   "name": "York Middle School",
+   "conferenceCard": true,
+   "hasTapUrl": true,
+   "printedAt": null,
+   "district": "York Public Schools",
+   "districtId": "2314130",
+   "state": "ME",
+   "sis": "PowerSchool"
   },
   {
    "slug": "young-men-s-acad",

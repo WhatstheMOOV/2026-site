@@ -1,0 +1,1980 @@
+{
+ "state": "ME",
+ "note": "Branded by research agents from the districts' own sites (scripts/merge-agent-districts.js); every logo still goes through scripts/card/logo_qa.py.",
+ "districts": {
+  "2300053": {
+   "district": "Five Town CSD",
+   "state": "ME",
+   "domain": "fivetowns.net",
+   "url": "https://www.fivetowns.net/",
+   "colors": {
+    "primary": "#d2232a",
+    "secondary": "#303030"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/29811/logo/32624/DualDistrict_logo_web.png",
+   "logoNote": "ship-wheel seal \"Five Town CSD / MSAD 28\", 1200x1194, WHITE on transparent - needs a coloured backing",
+   "evidence": [
+    "Camden Hills Regional High School and Camden Rockport schools on homepage",
+    "shared AOS site of Five Town CSD + MSAD 28"
+   ],
+   "source": "agent"
+  },
+  "2302610": {
+   "district": "Auburn Public Schools",
+   "state": "ME",
+   "domain": "auburnschl.edu",
+   "url": "https://www.auburnschl.edu/",
+   "colors": {
+    "primary": "#4a0a0a",
+    "secondary": "#300000"
+   },
+   "logo": null,
+   "logoNote": "site behind Cloudflare challenge; district logo not readable; Edward Little \"Red Eddie\" mascot (MaxPreps, 305x305, trims to 141x303) for Edward Little HS only; colours from that mascot (maroon), flag",
+   "evidence": [
+    "search: auburnschl.edu = Auburn School Department, 60 Court St, Auburn ME 04210",
+    "homepage returns Cloudflare challenge (not bypassed)"
+   ],
+   "source": "agent"
+  },
+  "2302640": {
+   "district": "Augusta Public Schools",
+   "state": "ME",
+   "domain": "augustaschools.org",
+   "url": "https://www.augustaschools.org/",
+   "colors": {
+    "primary": "#23238c",
+    "secondary": "#e71515"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/19012/logo/20350/Augusta_Public_Schools__ME_logo_template_300.png",
+   "logoNote": "seal \"Augusta School Department, Augusta, Maine\", 1115x1117",
+   "evidence": [
+    "own-zip:04330",
+    "seal reads Augusta, Maine"
+   ],
+   "source": "agent"
+  },
+  "2302730": {
+   "district": "Baileyville Public Schools",
+   "state": "ME",
+   "domain": "su107.org",
+   "url": "https://sites.google.com/su107.org/aos90/WHS",
+   "colors": {
+    "primary": "#330099",
+    "secondary": "#cc9933"
+   },
+   "logo": null,
+   "logoNote": "AOS 90 Google Site has no fetchable logo; Woodland Dragons from MaxPreps (1024x962) in schoolLogos (Jr-Sr school, one building)",
+   "evidence": [
+    "zip 04694 on the AOS 90 Woodland Jr-Sr High page",
+    "directory lists this page as the school website"
+   ],
+   "source": "agent"
+  },
+  "2302820": {
+   "district": "Bangor Public Schools",
+   "state": "ME",
+   "domain": "bangorschools.net",
+   "url": "https://www.bangorschools.net/",
+   "colors": {
+    "primary": "#c41e3a",
+    "secondary": "#282836"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/18070/logo/19190/logo_template_300h.png",
+   "logoNote": "two-line wordmark \"Bangor / School Department\", 1154x531 (2.2:1); no square district mark exists on the site (school logos are wordmarks too) - weak in a circle",
+   "evidence": [
+    "own-zip:04401",
+    "footer: 73 Harlow Street, Bangor, ME 04401"
+   ],
+   "source": "agent"
+  },
+  "2303150": {
+   "district": "Biddeford Public Schools",
+   "state": "ME",
+   "domain": "biddefordschools.me",
+   "url": "https://www.biddefordschools.me/",
+   "colors": {
+    "primary": "#ff4f03",
+    "secondary": "#662e80"
+   },
+   "logo": null,
+   "logoNote": "District logo is a long wordmark \"Biddeford Schools\" (1550x262, 5.9:1) with a 32px paw favicon only; BHS tiger from MaxPreps (200x200) in schoolLogos; middle school has only a wordmark",
+   "evidence": [
+    "own-zip:04005 on homepage",
+    "Apptegy site"
+   ],
+   "source": "agent"
+  },
+  "2303290": {
+   "district": "Boothbay-Boothbay Hbr CSD",
+   "state": "ME",
+   "domain": "aos98schools.org",
+   "url": "https://www.aos98schools.org/",
+   "colors": {
+    "primary": "#1f5477",
+    "secondary": "#80a4d9"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/912/logo/1614/District_Logo_First.png",
+   "logoNote": "AOS 98 ship seal (navy circle), 736x728; AOS 98 central-office site covers Boothbay-Boothbay Harbor CSD",
+   "evidence": [
+    "own-zip:04538",
+    "own phone",
+    "Boothbay Harbor on page"
+   ],
+   "source": "agent"
+  },
+  "2303510": {
+   "district": "Brewer Public Schools",
+   "state": "ME",
+   "domain": "breweredu.org",
+   "url": "https://www.breweredu.org/",
+   "colors": {
+    "primary": "#f66d05",
+    "secondary": "#000000"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/2027/logo/2403/B_Circle.png",
+   "logoNote": "orange B with witch silhouette (Brewer Witches), 673x669",
+   "evidence": [
+    "own-zip:04412",
+    "own-phone: 989-4140",
+    "Brewer Community School listed"
+   ],
+   "source": "agent"
+  },
+  "2303780": {
+   "district": "Brunswick Public Schools",
+   "state": "ME",
+   "domain": "brunswicksd.org",
+   "url": "https://www.brunswicksd.org/",
+   "colors": {
+    "primary": "#f75d1a",
+    "secondary": "#33363a"
+   },
+   "logo": null,
+   "logoNote": "district header logo is the Brunswick HS Dragon \"B\" (file bhs_logo.png, 1208x1386) -> used only as Brunswick High School schoolLogo, not district logo; Jr High gets none",
+   "evidence": [
+    "own-zip:04011",
+    "2 own phones on page",
+    "title: Brunswick School Department"
+   ],
+   "source": "agent"
+  },
+  "2303870": {
+   "district": "Calais Public Schools",
+   "state": "ME",
+   "domain": "calaisschools.org",
+   "url": "https://www.calaisschools.org/",
+   "colors": {
+    "primary": "#2a408b",
+    "secondary": "#333333"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/18146/logo/19155/calais_schools_logo.png",
+   "logoNote": "Blue Devil head, 768x845 (district logo; single Middle/High school)",
+   "evidence": [
+    "own-zip:04619",
+    "phone 454-2591"
+   ],
+   "source": "agent"
+  },
+  "2303930": {
+   "district": "Cape Elizabeth Public Schools",
+   "state": "ME",
+   "domain": "cape.k12.me.us",
+   "url": "https://www.cape.k12.me.us/",
+   "colors": {
+    "primary": "#70001c",
+    "secondary": "#fed72c"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/3756/logo/2404/cape_elizabeth_logo.png",
+   "logoNote": "CE monogram (maroon/gold), 847x846",
+   "evidence": [
+    "own-zip:04107",
+    "own-phones: 799-3309, 799-8176"
+   ],
+   "source": "agent"
+  },
+  "2304895": {
+   "district": "Deer Isle-Stonington CSD",
+   "state": "ME",
+   "domain": "dishs.org",
+   "url": "https://www.dishs.org/",
+   "colors": {
+    "primary": "#1b4c92",
+    "secondary": "#212121"
+   },
+   "logo": null,
+   "logoNote": "Google Sites images return 403 to direct fetch; school mascot ship wheel (MaxPreps 973x973) as schoolLogo",
+   "evidence": [
+    "own-zip:04627",
+    "own phone",
+    "Deer Isle on page"
+   ],
+   "source": "agent"
+  },
+  "2305280": {
+   "district": "East Millinocket Public Schools",
+   "state": "ME",
+   "domain": "eastmillinocketschools.org",
+   "url": "https://www.eastmillinocketschools.org/",
+   "colors": {
+    "primary": "#2a8500",
+    "secondary": "#000000"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/9301/file/671580/fddb3c52-3c05-4692-b78a-36ffb47a4939.png",
+   "logoNote": "wolverine head (same mark as in the header lockup), 1114x743",
+   "evidence": [
+    "own-zip:04430"
+   ],
+   "source": "agent"
+  },
+  "2305310": {
+   "district": "Easton Public Schools",
+   "state": "ME",
+   "domain": "eastonschools.org",
+   "url": "https://www.eastonschools.org/",
+   "colors": {
+    "primary": "#1e5cae",
+    "secondary": "#000000"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/2707/logo/616/district_logo.png",
+   "logoNote": "blue bear head (Easton Bears), 1694x1400 (district logo; single Jr-Sr school)",
+   "evidence": [
+    "own-zip:04740",
+    "phone 488-7702"
+   ],
+   "source": "agent"
+  },
+  "2305360": {
+   "district": "Eastport Public Schools",
+   "state": "ME",
+   "domain": "shead.org",
+   "url": "https://www.shead.org/",
+   "colors": {
+    "primary": "#c06030",
+    "secondary": "#000000"
+   },
+   "logo": null,
+   "logoNote": "Squarespace site has no logo image; Shead Tigers tiger head (MaxPreps 225x225, on black) as schoolLogo; colours from that mascot",
+   "evidence": [
+    "own-zip:04631",
+    "own phone",
+    "Eastport on page"
+   ],
+   "source": "agent"
+  },
+  "2305500": {
+   "district": "Ellsworth Public Schools",
+   "state": "ME",
+   "domain": "ellsworthschools.org",
+   "url": "https://www.ellsworthschools.org/",
+   "colors": {
+    "primary": "#740312",
+    "secondary": "#333333"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/1977/logo/1734/ESD_logo_template_300.png",
+   "logoNote": "round seal \"Ellsworth School Department\", 1166x1166",
+   "evidence": [
+    "own-zip:04605",
+    "own-phone: 667-4722"
+   ],
+   "source": "agent"
+  },
+  "2305670": {
+   "district": "Falmouth Public Schools",
+   "state": "ME",
+   "domain": "falmouthschools.org",
+   "url": "https://falmouthschools.org/",
+   "colors": {
+    "primary": "#003366",
+    "secondary": "#ffcc33"
+   },
+   "logo": null,
+   "logoNote": "District site behind Cloudflare bot check (403); Falmouth Navigators badge from MaxPreps (1024x576 navy rectangle with text, weak in a circle) in schoolLogos",
+   "evidence": [
+    "site 403 (Cloudflare)",
+    "directory lists fms.falmouthschools.org for Falmouth Middle School, (207)781-3740, Falmouth ME 04105"
+   ],
+   "source": "agent"
+  },
+  "2306060": {
+   "district": "Gorham Public Schools",
+   "state": "ME",
+   "domain": "gorhamschools.org",
+   "url": "https://www.gorhamschools.org/",
+   "colors": {
+    "primary": "#590109",
+    "secondary": "#000000"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/22669/logo/25482/Gorham_School_District_ME_Logo.png",
+   "logoNote": "district mark: maroon figures/graduation caps, 1200x868 (1.4:1)",
+   "evidence": [
+    "own-zip:04038",
+    "2 own phones",
+    "title: Gorham School District"
+   ],
+   "source": "agent"
+  },
+  "2306510": {
+   "district": "Hermon Public Schools",
+   "state": "ME",
+   "domain": "hermon.net",
+   "url": "https://www.hermon.net/",
+   "colors": {
+    "primary": "#284a70",
+    "secondary": "#090909"
+   },
+   "logo": null,
+   "logoNote": "district logo was the high school mascot: high school only; middle school gets its own mark or initials",
+   "evidence": [
+    "own-zip:04401",
+    "own-phones: 848-4027, 848-4070"
+   ],
+   "source": "agent"
+  },
+  "2307140": {
+   "district": "Kittery Public Schools",
+   "state": "ME",
+   "domain": "kitteryschools.com",
+   "url": "https://www.kitteryschools.com/",
+   "colors": {
+    "primary": "#182c93",
+    "secondary": "#ccd599"
+   },
+   "logo": null,
+   "logoNote": "Google Sites page with only building photos, no district mark; Traip Rangers \"T\" from MaxPreps (469x456) in schoolLogos",
+   "evidence": [
+    "own-zip:03904",
+    "phone 439-1121 and 475-1334 on homepage"
+   ],
+   "source": "agent"
+  },
+  "2307320": {
+   "district": "Lewiston Public Schools",
+   "state": "ME",
+   "domain": "lewistonpublicschools.org",
+   "url": "https://lewistonpublicschools.org/",
+   "colors": {
+    "primary": "#0651b3",
+    "secondary": "#032857"
+   },
+   "logo": "https://cdn.schoolblocks.com/organizations/26330bb7-289d-4fec-83f0-5a6dd3744ff3/26330bb7-289d-4fec-83f0-5a6dd3744ff3_favicon_17187314056653595.png",
+   "logoNote": "district seal (Lewiston Public Schools shield in blue ring), 512x512 site icon original from SchoolBlocks CDN",
+   "evidence": [
+    "own-zip:04240",
+    "own phone",
+    "theme-color #0651b3"
+   ],
+   "source": "agent"
+  },
+  "2307530": {
+   "district": "Lisbon Public Schools",
+   "state": "ME",
+   "domain": "lisbonschoolsme.org",
+   "url": "https://www.lisbonschoolsme.org/",
+   "colors": {
+    "primary": "#222222",
+    "secondary": "#800000"
+   },
+   "logo": null,
+   "logoNote": "no passing logo: site header is a 152x32 greyhound strip (4.75:1) and MaxPreps has the same 152x32 strip; colours from MaxPreps schoolColor + greyhound outline, low confidence",
+   "evidence": [
+    "\"Lisbon School Department\" title",
+    "page text: Lisbon and Lisbon Falls on the Androscoggin",
+    "own-phone prefix 353-"
+   ],
+   "source": "agent"
+  },
+  "2307710": {
+   "district": "Machias Public Schools",
+   "state": "ME",
+   "domain": "aos96.org",
+   "url": "https://www.aos96.org/",
+   "colors": {
+    "primary": "#306a85",
+    "secondary": "#254940"
+   },
+   "logo": "https://static.wixstatic.com/media/41581f_abd37de373d04d8b8a59785c9b934de1~mv2.png",
+   "logoNote": "AOS 96 circular emblem (compass, pines, water), 250x250 original (trim 186x191). AOS 96 central-office site serving Machias",
+   "evidence": [
+    "own-zip:04654",
+    "phone 255-3812"
+   ],
+   "source": "agent"
+  },
+  "2307800": {
+   "district": "Madawaska Public Schools",
+   "state": "ME",
+   "domain": "madawaskaschools.org",
+   "url": "https://www.madawaskaschools.org/",
+   "colors": {
+    "primary": "#2f478b",
+    "secondary": "#a2acb0"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/32891/logo/35950/Madawaska_Logo.png",
+   "logoNote": "Owls mascot (district header logo), 1140x728 (1.6:1); only secondary school is combined Middle/High",
+   "evidence": [
+    "own-zip:04756",
+    "own phone",
+    "Madawaska on page"
+   ],
+   "source": "agent"
+  },
+  "2308160": {
+   "district": "Medway Public Schools",
+   "state": "ME",
+   "domain": "medwayms.org",
+   "url": "https://www.medwayms.org/",
+   "colors": {
+    "primary": "#500000",
+    "secondary": "#1a1a1a"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fme%2Fme-medway-husky.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "husky cut from the right of the Medway MS header lockup",
+   "evidence": [
+    "page text: Medway, Maine",
+    "Medway School Board; AOS 66 PowerSchool link",
+    "medwayschools.org is Medway MA - rejected"
+   ],
+   "source": "agent"
+  },
+  "2308280": {
+   "district": "Millinocket Public Schools",
+   "state": "ME",
+   "domain": "millinocketschools.org",
+   "url": "https://www.millinocketschools.org/",
+   "colors": {
+    "primary": "#0504aa",
+    "secondary": "#056839"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/17845/logo/18787/Millinocket_Logo2.png",
+   "logoNote": "circular emblem (Katahdin mountain, pines), 1155x1155",
+   "evidence": [
+    "own-zip:04462",
+    "phone 723-6430"
+   ],
+   "source": "agent"
+  },
+  "2308400": {
+   "district": "Moosabec CSD",
+   "state": "ME",
+   "domain": "jonesportbealshs.org",
+   "url": "https://www.jonesportbealshs.org/",
+   "colors": {
+    "primary": "#241779",
+    "secondary": "#3829d4"
+   },
+   "logo": null,
+   "logoNote": "site logo is an 84x80 crown (too small); MaxPreps Royals is a 134px script wordmark (too small) - no acceptable logo",
+   "evidence": [
+    "own-zip:04649",
+    "own phone",
+    "title: Jonesport-Beals High School - Jonesport, Maine | Moosabec CSD"
+   ],
+   "source": "agent"
+  },
+  "2308500": {
+   "district": "Mt Desert CSD",
+   "state": "ME",
+   "domain": "mdirss.org",
+   "url": "https://www.mdirss.org/",
+   "colors": {
+    "primary": "#002f37",
+    "secondary": "#096767"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/20389/logo/23203/MDIRSS-logo.png",
+   "logoNote": "round seal \"Mount Desert Island Regional School System\" with island map, 494x494 (AOS 91 site, MDI HS is its high school)",
+   "evidence": [
+    "own-zip:04609"
+   ],
+   "source": "agent"
+  },
+  "2309930": {
+   "district": "Portland Public Schools",
+   "state": "ME",
+   "domain": "portlandschools.org",
+   "url": "https://www.portlandschools.org/",
+   "colors": {
+    "primary": "#0C2034",
+    "secondary": "#487088"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fme%2F7da229ce3b3e2acd.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: district seal: navy schooner inside a blue ring, 'PORTLAND PUBLIC SCHOOLS / prepared & empowered', white background, 180x180 (Wikipedia non-free logo, 2018). True district mark, OK for the middle schools. Colours were measured from this logo: navy schooner #0C2034, steel-blue ring #487088.",
+   "evidence": [
+    "Maine DOT grant file, 2023 Portland Public Schools letter: letterhead 353 Cumberland Avenue, Portland, ME 04101, portlandschools.org (https://www.maine.gov/mdot/grants/libbytown/docs/2023/Portland%20Schools%20LOS.pdf, from search snippet)",
+    "maine.hometownlocator.com district listing for NCES 2309930 gives the same address and site",
+    "Wikipedia 'Portland Public Schools (Maine)' infobox logo file (en.wikipedia File:Portland Public Schools (Maine) logo 2018.jpg)",
+    "the site itself returns a Cloudflare 403, so it was not loaded"
+   ],
+   "source": "agent"
+  },
+  "2310380": {
+   "district": "Saco Public Schools",
+   "state": "ME",
+   "domain": "sacoschools.org",
+   "url": "https://www.sacoschools.org/",
+   "colors": {
+    "primary": "#0a315e",
+    "secondary": "#8bafb3"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fme%2F5eaf39bddfbdec9d.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: Saco Schools swirl mark (the ring/swirl from the \"Saco Schools\" wordmark) as a standalone white swirl on a navy gradient square, 3151x3151, posted on the Saco Middle School site (sacoschools.org/o/sms) - district brand mark, not a mascot",
+   "evidence": [
+    "own-zip:04072 on homepage"
+   ],
+   "source": "agent"
+  },
+  "2310500": {
+   "district": "Sanford Public Schools",
+   "state": "ME",
+   "domain": "sanford.org",
+   "url": "https://www.sanford.org/",
+   "colors": {
+    "primary": "#9b0405",
+    "secondary": "#000000"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/2070/logo/2777/Sanford_Public_Schools__ME_logo_template_300.png",
+   "logoNote": "Sanford Spartans circular seal (red helmet, ring text), 1075x1132",
+   "evidence": [
+    "own-zip:04073",
+    "phones 324-4050, 324-3114",
+    "Apptegy data city=Sanford state=Maine; NOTE sanfordschools.org is Sanford, COLORADO (zip 81151) - rejected"
+   ],
+   "source": "agent"
+  },
+  "2310530": {
+   "district": "Scarborough Public Schools",
+   "state": "ME",
+   "domain": "scarboroughschools.org",
+   "url": "https://www.scarboroughschools.org/",
+   "colors": {
+    "primary": "#c03030",
+    "secondary": "#606060"
+   },
+   "logo": null,
+   "logoNote": "site behind Cloudflare challenge; district logo not readable; Red Storm mascot (MaxPreps 400x400) for Scarborough HS only; colours from that mascot, flag",
+   "evidence": [
+    "search: scarboroughschools.org, central office 259 US Route 1 Scarborough ME 04074",
+    "homepage returns Cloudflare challenge (not bypassed)"
+   ],
+   "source": "agent"
+  },
+  "2310590": {
+   "district": "Rsu 11/Msad 11",
+   "state": "ME",
+   "domain": "msad11.org",
+   "url": "https://www.msad11.org/",
+   "colors": {
+    "primary": "#ce4b00",
+    "secondary": "#000000"
+   },
+   "logo": null,
+   "logoNote": "district logo was the high school mascot: high school only; middle school gets its own mark or initials",
+   "evidence": [
+    "own-zip:04345",
+    "Gardiner, Pittston, Randolph, West Gardiner ME in meta"
+   ],
+   "source": "agent"
+  },
+  "2310650": {
+   "district": "Rsu 83/Msad 13",
+   "state": "ME",
+   "domain": "sad13.org",
+   "url": "https://www.sad13.org/",
+   "colors": {
+    "primary": "#3030a8",
+    "secondary": "#909090"
+   },
+   "logo": "https://static.wixstatic.com/media/1f3d41_35a1b184311b46bbaded888eedfe59f5~mv2.png",
+   "logoNote": "Cavalier head over V (Upper Kennebec Valley), 216x285 Wix original; district has one combined Middle/Senior HS",
+   "evidence": [
+    "own-zip:04920",
+    "own phone",
+    "Bingham on page"
+   ],
+   "source": "agent"
+  },
+  "2310710": {
+   "district": "Rsu 15/Msad 15",
+   "state": "ME",
+   "domain": "msad15.org",
+   "url": "https://msad15.org/",
+   "colors": {
+    "primary": "#003e7e",
+    "secondary": "#d11241"
+   },
+   "logo": null,
+   "logoNote": "Only a horizontal lockup (seal on the left + MSAD15 wordmark), best size https://msad15.org/wp-content/uploads/2017/07/logo-800px.png 800x151; the cropped seal would be ~142px, just under 150; GNG Patriots from MaxPreps in schoolLogos for the high school",
+   "evidence": [
+    "04039 on msad15.org adult-ed contact page",
+    "Gray-New Gloucester Adult Education in og:description"
+   ],
+   "source": "agent"
+  },
+  "2310770": {
+   "district": "Rsu 17/Msad 17",
+   "state": "ME",
+   "domain": "msad17.org",
+   "url": "https://www.msad17.org/",
+   "colors": {
+    "primary": "#00752b",
+    "secondary": "#c09000"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/4626/logo/1949/MSAD_17__ME_Logo_color2.png",
+   "logoNote": "Oxford Hills seal-style badge (motto ring, lake scene), 1174x1174",
+   "evidence": [
+    "own phones x2",
+    "Paris on page",
+    "title MSAD 17; search: 232 Main St South Paris ME"
+   ],
+   "source": "agent"
+  },
+  "2310860": {
+   "district": "Rsu 79/Msad 01",
+   "state": "ME",
+   "domain": "sad1.org",
+   "url": "https://www.sad1.org/",
+   "colors": {
+    "primary": "#33436c",
+    "secondary": "#2a2e9e"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/11129/logo/12559/MSAD_1_logo_template_300.png",
+   "logoNote": "wildcat head (blue), 1013x758",
+   "evidence": [
+    "own-zip:04769"
+   ],
+   "source": "agent"
+  },
+  "2310890": {
+   "district": "Rsu 86/Msad 20",
+   "state": "ME",
+   "domain": "msad20.org",
+   "url": "https://www.msad20.org/",
+   "colors": {
+    "primary": "#d87818",
+    "secondary": "#000000"
+   },
+   "logo": "https://files.smartsites.parentsquare.com/13236/_variants/contain-1440w/header_logo_img_up1ujd82mvg33kloifp.png",
+   "logoNote": "tiger head mascot (Fort Fairfield Tigers), 438x441; district is effectively one 6-12 building so shared mark is fine",
+   "evidence": [
+    "own-zip:04742",
+    "footer: High School Dr, Suite B, Fort Fairfield, Me 04742"
+   ],
+   "source": "agent"
+  },
+  "2310980": {
+   "district": "Rsu 87/Msad 23",
+   "state": "ME",
+   "domain": "rsu87.org",
+   "url": "https://www.rsu87.org/",
+   "colors": {
+    "primary": "#04005b",
+    "secondary": "#90c4ee"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/5739/logo/2742/RSU_87_Logo.png",
+   "logoNote": "circular seal (RSU 87, Maine map, Carmel Levant), 288x288",
+   "evidence": [
+    "own-zip:04419 on homepage"
+   ],
+   "source": "agent"
+  },
+  "2311010": {
+   "district": "Rsu 88/Msad 24",
+   "state": "ME",
+   "domain": "msad24.org",
+   "url": "https://www.msad24.org/",
+   "colors": {
+    "primary": "#003060",
+    "secondary": "#007bbf"
+   },
+   "logo": null,
+   "logoNote": "Google Sites images return 403 to direct fetch; Van Buren Crusaders knight helmet (MaxPreps 767x767) as schoolLogo",
+   "evidence": [
+    "own-zip:04785",
+    "own phone",
+    "Van Buren on page"
+   ],
+   "source": "agent"
+  },
+  "2311100": {
+   "district": "Msad 27",
+   "state": "ME",
+   "domain": "sad27.org",
+   "url": "https://www.sad27.org/",
+   "colors": {
+    "primary": "#268948",
+    "secondary": "#000000"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/33020/logo/36132/MSAD_27_Logo.png",
+   "logoNote": "circular district logo with green Warrior helmet, 1182x1187 (district logo, but the warrior is the Fort Kent Warriors mascot; middle school will print it too)",
+   "evidence": [
+    "own-zip:04743 on homepage",
+    "84 Pleasant St, Fort Kent ME"
+   ],
+   "source": "agent"
+  },
+  "2311130": {
+   "district": "Rsu 28/Msad 28",
+   "state": "ME",
+   "domain": "fivetowns.net",
+   "url": "https://www.fivetowns.net/",
+   "colors": {
+    "primary": "#d2232a",
+    "secondary": "#303030"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/29811/logo/32624/DualDistrict_logo_web.png",
+   "logoNote": "same dual-district seal as Five Town CSD (\"Five Town CSD / MSAD 28\"), white on transparent",
+   "evidence": [
+    "shared AOS site of Five Town CSD + MSAD 28; Camden Rockport schools listed"
+   ],
+   "source": "agent"
+  },
+  "2311160": {
+   "district": "Rsu 29/Msad 29",
+   "state": "ME",
+   "domain": "rsu29.org",
+   "url": "https://rsu29.org/",
+   "colors": {
+    "primary": "#d9534f",
+    "secondary": "#221e1f"
+   },
+   "logo": "https://files.smartsites.parentsquare.com/11905/_variants/contain-1440w/header_logo_img_6185c1hb8f083egmjai.png",
+   "logoNote": "black-and-white oval landscape emblem (sunrise, road, fields), 1185x760 (1.6:1); colours from site CSS (red buttons, near-black bars) - red is bootstrap default red, second look",
+   "evidence": [
+    "own-zip:04730",
+    "Houlton on page",
+    "title RSU 29"
+   ],
+   "source": "agent"
+  },
+  "2311220": {
+   "district": "Rsu 30/Msad 30",
+   "state": "ME",
+   "domain": "msad30.org",
+   "url": "https://www.msad30.org/",
+   "colors": {
+    "primary": "#1d6b92",
+    "secondary": "#3a4692"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/19792/logo/22309/MSAD_30_logo.png",
+   "logoNote": "circular district logo (MSAD 30, figures, \"Safe-Respect-Responsible\"), 1200x1200",
+   "evidence": [
+    "own-zip:04455 on homepage"
+   ],
+   "source": "agent"
+  },
+  "2311250": {
+   "district": "Rsu 31/Msad 31",
+   "state": "ME",
+   "domain": "sau31.org",
+   "url": "https://www.sau31.org/",
+   "colors": {
+    "primary": "#355e3b",
+    "secondary": "#2d2d2d"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/19003/logo/20404/MSAD_31.png",
+   "logoNote": "circular badge \"MSAD 31\" with town names, 780x780",
+   "evidence": [
+    "own-zip:04448",
+    "footer: 23 Cross St, Howland, ME 04448"
+   ],
+   "source": "agent"
+  },
+  "2311310": {
+   "district": "Rsu 33/Msad 33",
+   "state": "ME",
+   "domain": "msad33.org",
+   "url": "https://www.msad33.org/",
+   "colors": {
+    "primary": "#4f7328",
+    "secondary": "#ede073"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/32892/logo/35957/MSAD_33_Logo_2_.png",
+   "logoNote": "Wisdom Pioneers frontiersman mascot (district header logo), 1200x1200; one combined Middle/High school",
+   "evidence": [
+    "own-zip:04772",
+    "own phone",
+    "St. Agatha, ME on page"
+   ],
+   "source": "agent"
+  },
+  "2311370": {
+   "district": "Rsu 35/Msad 35",
+   "state": "ME",
+   "domain": "rsu35.org",
+   "url": "https://www.rsu35.org/",
+   "colors": {
+    "primary": "#660099",
+    "secondary": "#000000"
+   },
+   "logo": null,
+   "logoNote": "district logo was the high school mascot: high school only; middle school gets its own mark or initials",
+   "evidence": [
+    "own-zip:03908 and 03903",
+    "phones 384-4500, 439-1399"
+   ],
+   "source": "agent"
+  },
+  "2311430": {
+   "district": "Rsu 37/Msad 37",
+   "state": "ME",
+   "domain": "msad37.org",
+   "url": "https://www.msad37.org/",
+   "colors": {
+    "primary": "#247dac",
+    "secondary": "#26ad60"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/2644/logo/558/MSAD37_district.png",
+   "logoNote": "circle badge \"M.S.A.D. #37 Harrington, Maine\", 371x313",
+   "evidence": [
+    "own-zip:04643",
+    "own-phone: 483-2746"
+   ],
+   "source": "agent"
+  },
+  "2311520": {
+   "district": "Rsu 03/Msad 03",
+   "state": "ME",
+   "domain": "rsu3.org",
+   "url": "https://www.rsu3.org/",
+   "colors": {
+    "primary": "#098834",
+    "secondary": "#363636"
+   },
+   "logo": null,
+   "logoNote": "only district mark is \"RSU#3\" wordmark (4.5:1); Mount View mustang (MaxPreps 252x229) for Mt View High School only; middle school gets none",
+   "evidence": [
+    "own-zip:04986",
+    "2 own phones",
+    "Thorndike on page"
+   ],
+   "source": "agent"
+  },
+  "2311550": {
+   "district": "Rsu 40/Msad 40",
+   "state": "ME",
+   "domain": "rsu40.org",
+   "url": "https://rsu40.org/",
+   "colors": {
+    "primary": "#3f5a74",
+    "secondary": "#2b87e0"
+   },
+   "logo": null,
+   "logoNote": "no district logo image (text-only header); Medomak Valley HS mascot from MaxPreps given for the HS only",
+   "evidence": [
+    "msad40.org redirects to rsu40.org",
+    "topbar: 1070 Heald Highway, Union, Maine 04862 (RSU 40 central office)",
+    "Medomak schools listed"
+   ],
+   "source": "agent"
+  },
+  "2311580": {
+   "district": "Rsu 41/Msad 41",
+   "state": "ME",
+   "domain": "msad41.us",
+   "url": "https://www.msad41.us/",
+   "colors": {
+    "primary": "#384279",
+    "secondary": "#cb2c31"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/30997/logo/33814/MSAD_41_Logo.png",
+   "logoNote": "circular district logo (MSAD 41, Brownville, LaGrange, Milo), 1200x1200",
+   "evidence": [
+    "own-zip:04463 on homepage"
+   ],
+   "source": "agent"
+  },
+  "2311610": {
+   "district": "Rsu 42/Msad 42",
+   "state": "ME",
+   "domain": "msad42.org",
+   "url": "https://msad42.org/",
+   "colors": {
+    "primary": "#002147",
+    "secondary": "#000078"
+   },
+   "logo": "https://msad42.org/assets/images/favicon.png",
+   "logoNote": "Panther head in navy circle, 180x180 site icon (header is 428x70 panther+wordmark); one combined Jr-Sr HS",
+   "evidence": [
+    "own-zip:04758",
+    "own phone",
+    "Mars Hill on page"
+   ],
+   "source": "agent"
+  },
+  "2311670": {
+   "district": "Rsu 44/Msad 44",
+   "state": "ME",
+   "domain": "sad44.org",
+   "url": "https://www.sad44.org/",
+   "colors": {
+    "primary": "#0a2b60",
+    "secondary": "#fcc004"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/7148/logo/8350/Main_Logo_web.png",
+   "logoNote": "circular district seal (Bethel, Greenwood, Newry, Woodstock; MSAD 44 est. 1968), 576x576",
+   "evidence": [
+    "own-zip:04217",
+    "phone 824-2136"
+   ],
+   "source": "agent"
+  },
+  "2311700": {
+   "district": "Rsu 45/Msad 45",
+   "state": "ME",
+   "domain": "msad45.net",
+   "url": "https://www.msad45.net/",
+   "colors": {
+    "primary": "#1946a7",
+    "secondary": "#eef00d"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/7024/logo/8256/Beaver_Logo.png",
+   "logoNote": "Beavers mascot, 643x467 (district logo; only school is Washburn District HS)",
+   "evidence": [
+    "own-zip:04786",
+    "Perham, Wade, Washburn"
+   ],
+   "source": "agent"
+  },
+  "2311730": {
+   "district": "Rsu 80/Msad 04",
+   "state": "ME",
+   "domain": "sad4.org",
+   "url": "https://www.sad4.org/",
+   "colors": {
+    "primary": "#1a02ab",
+    "secondary": "#fce607"
+   },
+   "logo": null,
+   "logoNote": "District logo is a long \"MSAD 4\" banner (1405x211); favicon only 32px; Piscataquis Pirates from MaxPreps (211x211, trim 173x211) in schoolLogos (7-12 school)",
+   "evidence": [
+    "own-zip:04443",
+    "phone 876-3444 central office"
+   ],
+   "source": "agent"
+  },
+  "2311790": {
+   "district": "Rsu 06/Msad 06",
+   "state": "ME",
+   "domain": "bonnyeagle.org",
+   "url": "https://bonnyeagle.org/",
+   "colors": {
+    "primary": "#096412",
+    "secondary": "#06450d"
+   },
+   "logo": "https://cdn.schoolblocks.com/organizations/539336d2-6fd8-4dbf-8781-cdc50e99f42d/539336d2-6fd8-4dbf-8781-cdc50e99f42d_logo_17139922456230502.png",
+   "logoNote": "Bonny Eagle School District MSAD 6 circular seal (piper), 1167x1078 trims 883x883; seal is black-and-white",
+   "evidence": [
+    "own-zip:04084",
+    "own-zip:04093",
+    "2 own phones",
+    "theme-color #096412"
+   ],
+   "source": "agent"
+  },
+  "2312330": {
+   "district": "South Portland Public Schools",
+   "state": "ME",
+   "domain": "spsd.org",
+   "url": "https://www.spsd.org/",
+   "colors": {
+    "primary": "#840100",
+    "secondary": "#b09d8b"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/14619/logo/15943/logo_template_300.png",
+   "logoNote": "lighthouse mark (maroon), 722x1108 portrait 1:1.5",
+   "evidence": [
+    "own-zip:04106",
+    "own-phones: 767-3266, 773-5629"
+   ],
+   "source": "agent"
+  },
+  "2313350": {
+   "district": "Waterville Public Schools",
+   "state": "ME",
+   "domain": "wtvl.aos92.org",
+   "url": "https://wtvl.aos92.org/",
+   "colors": {
+    "primary": "#660066",
+    "secondary": "#330033"
+   },
+   "logo": null,
+   "logoNote": "Google Sites district page; its images are not publicly fetchable and the only mascot found (MaxPreps panther) is 138x138, under 150px. Colours from that panther (purple), low confidence",
+   "evidence": [
+    "zip 04901 and (207)873-4281 on page",
+    "title Waterville Public Schools",
+    "wtvl.k12.me.us redirects here"
+   ],
+   "source": "agent"
+  },
+  "2313490": {
+   "district": "Wells-Ogunquit CSD",
+   "state": "ME",
+   "domain": "k12wocsd.net",
+   "url": "https://k12wocsd.net/",
+   "colors": {
+    "primary": "#a90707",
+    "secondary": "#0c0c0c"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fme%2Fme-wells-seal.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "district seal cut out of its black square",
+   "evidence": [
+    "own-zip:04090",
+    "2 own phones",
+    "title Wells-Ogunquit CSD; search confirms k12wocsd.net"
+   ],
+   "source": "agent"
+  },
+  "2313560": {
+   "district": "Westbrook Public Schools",
+   "state": "ME",
+   "domain": "westbrookschools.org",
+   "url": "https://www.westbrookschools.org/",
+   "colors": {
+    "primary": "#06265f",
+    "secondary": "#1b4f9c"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/11325/logo/12850/westbrook.png",
+   "logoNote": "seal \"One Promise\", 160x158 (152 trimmed) - just over the 150px floor",
+   "evidence": [
+    "own-zip:04092"
+   ],
+   "source": "agent"
+  },
+  "2313860": {
+   "district": "Winslow Schools",
+   "state": "ME",
+   "domain": "winslowk12.org",
+   "url": "https://winslow.aos92.org/",
+   "colors": {
+    "primary": "#000000",
+    "secondary": "#ff9900"
+   },
+   "logo": null,
+   "logoNote": "Google Sites district page, images not publicly fetchable; Winslow Black Raiders knight from MaxPreps (829x829, orange background) in schoolLogos",
+   "evidence": [
+    "zip 04901, phones 872-1960, 872-1973, 872-1990 on page",
+    "winslowk12.org redirects to winslow.aos92.org"
+   ],
+   "source": "agent"
+  },
+  "2313970": {
+   "district": "Winthrop Public Schools",
+   "state": "ME",
+   "domain": "winthropschools.org",
+   "url": "https://www.winthropschools.org/",
+   "colors": {
+    "primary": "#34472e",
+    "secondary": "#fdff1e"
+   },
+   "logo": null,
+   "logoNote": "district logo was the high school mascot: high school only; middle school gets its own mark or initials",
+   "evidence": [
+    "own-zip:04364",
+    "Winthrop on page"
+   ],
+   "source": "agent"
+  },
+  "2313980": {
+   "district": "Wiscasset Public Schools",
+   "state": "ME",
+   "domain": "wiscassetschools.org",
+   "url": "https://www.wiscassetschools.org/",
+   "colors": {
+    "primary": "#c80c00",
+    "secondary": "#000000"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/1844/logo/1451/Logo-01.png",
+   "logoNote": "Wolverine head (district header logo), 433x433 trims 421x312; one combined Middle/High school",
+   "evidence": [
+    "own-zip:04578",
+    "Wiscasset on page",
+    "title Wiscasset School Department"
+   ],
+   "source": "agent"
+  },
+  "2314100": {
+   "district": "Yarmouth Schools",
+   "state": "ME",
+   "domain": "yarmouthschools.org",
+   "url": "https://www.yarmouthschools.org/",
+   "colors": {
+    "primary": "#0a2955",
+    "secondary": "#38619c"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/1119/logo/1742/yarmouth_logo.png",
+   "logoNote": "seal \"Yarmouth School Department, Yarmouth, ME\" with ship, 2875x2867",
+   "evidence": [
+    "own-zip:04096",
+    "own-phones: 846-2499, 846-5535"
+   ],
+   "source": "agent"
+  },
+  "2314130": {
+   "district": "York Public Schools",
+   "state": "ME",
+   "domain": "yorkschools.org",
+   "url": "https://www.yorkschools.org/",
+   "colors": {
+    "primary": "#006494",
+    "secondary": "#4ec5dd"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/13344/logo/14876/York_Logo.png",
+   "logoNote": "circular district seal with blue \"Y\" (York School Department), 1054x1052",
+   "evidence": [
+    "own-zip:03909 on homepage"
+   ],
+   "source": "agent"
+  },
+  "2314160": {
+   "district": "Rsu 52/Msad 52",
+   "state": "ME",
+   "domain": "msad52.org",
+   "url": "https://msad52.org/",
+   "colors": {
+    "primary": "#266d1e",
+    "secondary": "#1d5317"
+   },
+   "logo": "https://cdn.schoolblocks.com/organizations/2bb54d04-6b8d-49f5-b43a-13a886d970f5/2bb54d04-6b8d-49f5-b43a-13a886d970f5_favicon_17762531036096802.png",
+   "logoNote": "district circular mark (green hills and river), 1000x1000 site icon original; header is white wordmark only",
+   "evidence": [
+    "own-zip:04282",
+    "Turner on page",
+    "theme-color #266d1e"
+   ],
+   "source": "agent"
+  },
+  "2314190": {
+   "district": "Rsu 55/Msad 55",
+   "state": "ME",
+   "domain": "sad55.org",
+   "url": "https://sad55.org/",
+   "colors": {
+    "primary": "#0060a8",
+    "secondary": "#4890c0"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fme%2F77f3978ac0cd5eef.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: Sacopee Valley SV seal, explicit left cut",
+   "evidence": [
+    "own-zip:04041"
+   ],
+   "source": "agent"
+  },
+  "2314210": {
+   "district": "Rsu 61/Msad 61",
+   "state": "ME",
+   "domain": "lakeregionschools.org",
+   "url": "https://www.lakeregionschools.org/",
+   "colors": {
+    "primary": "#0e2252",
+    "secondary": "#4c6291"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fme%2F83b3e1c446b8b998.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: lockup 1450x310: crop: mark is on the left (circular sailboat mark ~290px) beside \"Lake Region Schools\" wordmark",
+   "evidence": [
+    "own-zip:04055 and 04009",
+    "phones 693-6221, 647-8403"
+   ],
+   "source": "agent"
+  },
+  "2314240": {
+   "district": "Rsu 51/Msad 51",
+   "state": "ME",
+   "domain": "msad51.org",
+   "url": "https://www.msad51.org/",
+   "colors": {
+    "primary": "#901818",
+    "secondary": "#333333"
+   },
+   "logo": "https://www.msad51.org/apple-touch-icon.png",
+   "logoNote": "Cumberland-North Yarmouth MSAD 51 seal (maroon cupola), apple-touch-icon 180x180 trims to 150x149 - just meets 150px; header copy is only 134px",
+   "evidence": [
+    "own-zip:04021",
+    "Cumberland on page"
+   ],
+   "source": "agent"
+  },
+  "2314300": {
+   "district": "Rsu 58/Msad 58",
+   "state": "ME",
+   "domain": "msad58.org",
+   "url": "https://www.msad58.org/",
+   "colors": {
+    "primary": "#0c4575",
+    "secondary": "#fdcf0e"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/29295/logo/32108/MSAD58_logo.png",
+   "logoNote": "shield with mountains \"MSAD58\", 1059x1146",
+   "evidence": [
+    "own-zip:04983"
+   ],
+   "source": "agent"
+  },
+  "2314330": {
+   "district": "Rsu 49/Msad 49",
+   "state": "ME",
+   "domain": "msad49.org",
+   "url": "https://www.msad49.org/",
+   "colors": {
+    "primary": "#005596",
+    "secondary": "#212121"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/2460/logo/1865/msad49.png",
+   "logoNote": "circular district seal with bulldog (Albion, Benton, Clinton, Fairfield), 876x876",
+   "evidence": [
+    "own-zip:04937",
+    "phone 453-4200"
+   ],
+   "source": "agent"
+  },
+  "2314440": {
+   "district": "Rsu 64/Msad 64",
+   "state": "ME",
+   "domain": "rsu64schools.org",
+   "url": "https://www.rsu64schools.org/",
+   "colors": {
+    "primary": "#843434",
+    "secondary": "#434343"
+   },
+   "logo": null,
+   "logoNote": "only district mark is \"RSU 64\" wordmark with town line (3.1:1); Central HS Red Devils (MaxPreps 961x961) for Central High School only; middle school gets none",
+   "evidence": [
+    "own-zip:04427",
+    "Corinth on page",
+    "title RSU 64"
+   ],
+   "source": "agent"
+  },
+  "2314530": {
+   "district": "Msad 46",
+   "state": "ME",
+   "domain": "aos94.org",
+   "url": "https://www.aos94.org/",
+   "colors": {
+    "primary": "#c00000",
+    "secondary": "#313131"
+   },
+   "logo": null,
+   "logoNote": "AOS 94 (MSAD 46 + Harmony + Athens) site logo is a small \"AOS #94\" wordmark 193x40; Dexter Tigers from MaxPreps (425x409) in schoolLogos",
+   "evidence": [
+    "own-zip:04930",
+    "phones 924-5536, 924-6000",
+    "AOS 94 is the central office for MSAD 46"
+   ],
+   "source": "agent"
+  },
+  "2314560": {
+   "district": "Rsu 59/Msad 59",
+   "state": "ME",
+   "domain": "msad59.org",
+   "url": "https://www.msad59.org/",
+   "colors": {
+    "primary": "#1818c0",
+    "secondary": "#0f99d4"
+   },
+   "logo": "https://irp.cdn-website.com/7ec31396/dms3rep/multi/opt/MSAD59---District-Logo-1920w.jpg",
+   "logoNote": "MSAD59 district crest (bulldog over shield), 450x550 JPG",
+   "evidence": [
+    "own-zip:04950",
+    "own phone",
+    "title: Madison Public Schools | Madison, ME"
+   ],
+   "source": "agent"
+  },
+  "2314590": {
+   "district": "Rsu 54/Msad 54",
+   "state": "ME",
+   "domain": "msad54.org",
+   "url": "https://www.msad54.org/",
+   "colors": {
+    "primary": "#f36407",
+    "secondary": "#000000"
+   },
+   "logo": null,
+   "logoNote": "district logo was the high school mascot: high school only; middle school gets its own mark or initials",
+   "evidence": [
+    "own-zip:04976"
+   ],
+   "source": "agent"
+  },
+  "2314670": {
+   "district": "Rsu 57/Msad 57",
+   "state": "ME",
+   "domain": "rsu57.org",
+   "url": "https://www.rsu57.org/",
+   "colors": {
+    "primary": "#295938",
+    "secondary": "#fcc841"
+   },
+   "logo": null,
+   "logoNote": "district logo was the high school mascot: high school only; middle school gets its own mark or initials",
+   "evidence": [
+    "own-zip:04087 and 04030",
+    "phones 247-3141, 247-6121"
+   ],
+   "source": "agent"
+  },
+  "2314700": {
+   "district": "Rsu 60/Msad 60",
+   "state": "ME",
+   "domain": "rsu60.org",
+   "url": "https://www.rsu60.org/",
+   "colors": {
+    "primary": "#4d0d19",
+    "secondary": "#000000"
+   },
+   "logo": null,
+   "logoNote": "district logo was the high school mascot: high school only; middle school gets its own mark or initials",
+   "evidence": [
+    "own-zip:03906",
+    "own-zip:03901",
+    "2 own phones",
+    "msad60.org redirects to rsu60.org"
+   ],
+   "source": "agent"
+  },
+  "2314761": {
+   "district": "Rsu 68/Msad 68",
+   "state": "ME",
+   "domain": "sedomocha.org",
+   "url": "https://www.sedomocha.org/",
+   "colors": {
+    "primary": "#7f1519",
+    "secondary": "#363636"
+   },
+   "logo": "https://3.files.edl.io/eadc/26/11/29/001547-98e55f30-3f6d-4a47-bd3f-bafba9bd8fd1.jpg",
+   "logoNote": "maroon shield \"SeDoMoCha RSU #68 Building the Future\", 800x800 jpg (trim 480x490)",
+   "evidence": [
+    "own-zip:04426 on homepage",
+    "title RSU 68"
+   ],
+   "source": "agent"
+  },
+  "2314767": {
+   "district": "Rsu 74/Msad 74",
+   "state": "ME",
+   "domain": "carrabec.org",
+   "url": "https://www.carrabec.org/",
+   "colors": {
+    "primary": "#004800",
+    "secondary": "#1a1a1a"
+   },
+   "logo": "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQfnbnAtnuqO_vlvoMVrP_GpUJBC_w_AF_m9yz9TFOWIK4s8nrhQqBgjtEQzc4az3HdntJfXaVx1WfulYCa6oXhTb5D-BE2Nt98blSJ6hLylo5Ff2Q0shfF-IKjWprLYrMQKvT8G0_HjhYy2Hb9NfXm3Iwin0DA5wGdKF2UwvADJe_XkxBqpRubV1pQtUbg=w16383",
+   "logoNote": "\"RSU #74\" chrome/green badge, 228x112 (2:1); Google Sites URL may expire - download promptly",
+   "evidence": [
+    "own-zip:04958",
+    "North Anson, ME",
+    "Proudly Serving Anson, Embden, New Portland & Solon"
+   ],
+   "source": "agent"
+  },
+  "2314768": {
+   "district": "Rsu 75/Msad 75",
+   "state": "ME",
+   "domain": "link75.org",
+   "url": "https://www.link75.org/",
+   "colors": {
+    "primary": "#034cb2",
+    "secondary": "#cc0022"
+   },
+   "logo": null,
+   "logoNote": "site behind a Cloudflare challenge, not viewed; no district logo. Colours are Mt Ararat HS MaxPreps colours (low confidence). Mt Ararat HS eagle mascot (MaxPreps, on black box) given for the HS only; Mt Ararat MS gets nothing",
+   "evidence": [
+    "search snippet: link75.org/about/title-ix gives 50 Republic Avenue, Topsham, Maine 04086",
+    "state RFQ doc lists www.link75.org for MSAD 75, Topsham 04086"
+   ],
+   "source": "agent"
+  },
+  "2314772": {
+   "district": "Rsu 01 - Lkrsu",
+   "state": "ME",
+   "domain": "rsu1.org",
+   "url": "https://rsu1.org/",
+   "colors": {
+    "primary": "#336699",
+    "secondary": "#333399"
+   },
+   "logo": null,
+   "logoNote": "District site behind Cloudflare bot check (403); Morse \"M\" from MaxPreps (792x612) in schoolLogos",
+   "evidence": [
+    "site 403 (Cloudflare)",
+    "Wikipedia + search: Morse HS site mhs.rsu1.org, (207)443-8250, Bath ME 04530; RSU 1 office 34 Wing Farm Pkwy, Bath"
+   ],
+   "source": "agent"
+  },
+  "2314773": {
+   "district": "Rsu 21",
+   "state": "ME",
+   "domain": "rsu21.net",
+   "url": "https://www.rsu21.net/",
+   "colors": {
+    "primary": "#0018f0",
+    "secondary": "#000060"
+   },
+   "logo": null,
+   "logoNote": "site behind Cloudflare challenge; district logo not readable; Kennebunk Rams \"K SPORTS\" athletics lockup (MaxPreps 224x224) for Kennebunk HS only - includes the word SPORTS, second look",
+   "evidence": [
+    "search: rsu21.net board pages, RSU 21 = Arundel/Kennebunk/Kennebunkport",
+    "homepage returns Cloudflare challenge (not bypassed)"
+   ],
+   "source": "agent"
+  },
+  "2314775": {
+   "district": "Rsu 16",
+   "state": "ME",
+   "domain": "rsu16.org",
+   "url": "https://www.rsu16.org/",
+   "colors": {
+    "primary": "#004890",
+    "secondary": "#f0d830"
+   },
+   "logo": null,
+   "logoNote": "district seal exists only at 144px (apple-touch, 136 trimmed) and ~116px inside the 620x116 Central Office lockup - below 150px. Poland Regional HS Knights from MaxPreps given for the HS only",
+   "evidence": [
+    "own-zip:04274",
+    "own-phones: 998-3462, 998-5400"
+   ],
+   "source": "agent"
+  },
+  "2314776": {
+   "district": "Rsu 02",
+   "state": "ME",
+   "domain": "kidsrsu.org",
+   "url": "https://kidsrsu.org/",
+   "colors": {
+    "primary": "#177fc5",
+    "secondary": "#12528b"
+   },
+   "logo": null,
+   "logoNote": "District mark is a faint horizontal lockup \"Kennebec Intra-District Schools, RSU2\" (1450x310), no usable square mark; Hall-Dale bulldog (195x139) and Monmouth Academy mustang (216x200) from MaxPreps in schoolLogos",
+   "evidence": [
+    "7 Reed Street, Hallowell, ME 04347 in footer",
+    "Monmouth content on homepage"
+   ],
+   "source": "agent"
+  },
+  "2314777": {
+   "district": "Rsu 67",
+   "state": "ME",
+   "domain": "rsu67.org",
+   "url": "https://www.rsu67.org/",
+   "colors": {
+    "primary": "#800000",
+    "secondary": "#222222"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/2491/logo/5892/logo_rsu67.png",
+   "logoNote": "Regional School Unit 67 laurel seal, 780x780",
+   "evidence": [
+    "own-zip:04457",
+    "2 own phones",
+    "Lincoln on page"
+   ],
+   "source": "agent"
+  },
+  "2314778": {
+   "district": "Rsu 26",
+   "state": "ME",
+   "domain": "rsu26.org",
+   "url": "https://www.rsu26.org/",
+   "colors": {
+    "primary": "#a81818",
+    "secondary": "#000000"
+   },
+   "logo": "https://cdnsm5-ss12.sharpschool.com/UserFiles/Servers/Server_11943938/Image/Homepage%20Banner/Screen%20Shot%202022-08-23%20at%202.24.48%20PM.png",
+   "logoNote": "\"Red Riots\" script wordmark on a black panel, 784x452 (1.7:1); it is the site's \"School Logo\" image but a screenshot - judgement call",
+   "evidence": [
+    "own-zip:04473"
+   ],
+   "source": "agent"
+  },
+  "2314779": {
+   "district": "Rsu 18",
+   "state": "ME",
+   "domain": "rsu18.org",
+   "url": "https://rsu18.org/",
+   "colors": {
+    "primary": "#aa2531",
+    "secondary": "#333333"
+   },
+   "logo": "https://rsu18.org/wp-content/themes/rsu18-district/img/district-logo.png",
+   "logoNote": "RSU 18 red oval emblem \"Engage Create RSU18 Strengthen\", 400x303 (trim 368x271)",
+   "evidence": [
+    "own-zip:04963 on homepage",
+    "theme CSS #aa2531"
+   ],
+   "source": "agent"
+  },
+  "2314782": {
+   "district": "Rsu 34",
+   "state": "ME",
+   "domain": "rsu34.org",
+   "url": "https://www.rsu34.org/",
+   "colors": {
+    "primary": "#235937",
+    "secondary": "#003a69"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/1900/logo/5782/RSU_Logo_Styleguide__1_-2.png",
+   "logoNote": "\"RSU34\" wordmark with stars and arch, 1621x656 (2.47:1, just over the 2.4 guide - check); alternative for OTHS: Old Town Coyotes from MaxPreps in schoolLogos (copies the Arizona Coyotes mark)",
+   "evidence": [
+    "own-zip:04468",
+    "phones 827-3900, 827-3910"
+   ],
+   "source": "agent"
+  },
+  "2314783": {
+   "district": "Rsu 04",
+   "state": "ME",
+   "domain": "rsu4.org",
+   "url": "https://www.rsu4.org/",
+   "colors": {
+    "primary": "#233354",
+    "secondary": "#c01f25"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/14140/logo/15602/rsu_4_logo.png",
+   "logoNote": "RSU 4 Litchfield-Wales-Sabattus tree seal, 1178x1179",
+   "evidence": [
+    "own-zip:04280",
+    "2 own phones",
+    "Wales+Sabattus on page"
+   ],
+   "source": "agent"
+  },
+  "2314784": {
+   "district": "Rsu 23",
+   "state": "ME",
+   "domain": "rsu23.org",
+   "url": "https://rsu23.org/",
+   "colors": {
+    "primary": "#183090",
+    "secondary": "#30a8c0"
+   },
+   "logo": "https://rsu23.org/wp-content/uploads/2018/03/rsu23_logo.png",
+   "logoNote": "circular badge \"Old Orchard Beach Schools RSU 23\" with gull and waves, 1637x1492",
+   "evidence": [
+    "own-zip:04064"
+   ],
+   "source": "agent"
+  },
+  "2314785": {
+   "district": "Rsu 19",
+   "state": "ME",
+   "domain": "rsu19.org",
+   "url": "https://www.rsu19.org/",
+   "colors": {
+    "primary": "#5a0f12",
+    "secondary": "#222222"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/1111/logo/2460/RSU__19.png",
+   "logoNote": "circular district seal with member-town map (Regional School Unit No. 19, est. 2009), 1663x1641",
+   "evidence": [
+    "own-zip:04953",
+    "phones 368-4354, 355-3600, 368-5091"
+   ],
+   "source": "agent"
+  },
+  "2314787": {
+   "district": "Rsu 13",
+   "state": "ME",
+   "domain": "rsu13.org",
+   "url": "https://www.rsu13.org/",
+   "colors": {
+    "primary": "#003078",
+    "secondary": "#006018"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fme%2Fec966b543da31f1a.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: crop: mark is on the left (spruce trees over water) of \"RSU 13 Regional School Unit 13\" lockup, 561x205 (2.9:1) - weak mark, second look; Oceanside compass mascot (MaxPreps 400x400) for Oceanside HS only",
+   "evidence": [
+    "own-zip:04841",
+    "2 own phones",
+    "Rockland+Thomaston on page"
+   ],
+   "source": "agent"
+  },
+  "2314788": {
+   "district": "Rsu 38",
+   "state": "ME",
+   "domain": "maranacook.org",
+   "url": "https://www.maranacook.org/",
+   "colors": {
+    "primary": "#1f1f1f",
+    "secondary": "#ca9d67"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fme%2F6edb38c9f633bdb9.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: RSU 38 / Maranacook district mark: three gold pines over gold waves on a dark charcoal square (from the Maranacook Community Middle School page), 1242x1146. This is the district mark, not the Black Bears mascot, so it is OK for the middle school. It is the same mark as the current wide white-on-transparent logo, but already on a dark square.",
+   "evidence": [
+    "own-zip:04355",
+    "own-phones: 685-3128, 685-4923"
+   ],
+   "source": "agent"
+  },
+  "2314789": {
+   "district": "Rsu 05",
+   "state": "ME",
+   "domain": "rsu5.org",
+   "url": "https://www.rsu5.org/",
+   "colors": {
+    "primary": "#660000",
+    "secondary": "#990000"
+   },
+   "logo": null,
+   "logoNote": "District site behind Cloudflare bot check (403); Freeport Falcons \"F\" from MaxPreps (469x456) in schoolLogos",
+   "evidence": [
+    "site 403 (Cloudflare)",
+    "search snippet of rsu5.org homepage (Supt. Tom Gray, RSU 5 Freeport/Durham/Pownal)",
+    "directory: 17 West Street, Freeport ME 04032"
+   ],
+   "source": "agent"
+  },
+  "2314790": {
+   "district": "Rsu 24",
+   "state": "ME",
+   "domain": "rsu24.org",
+   "url": "https://www.rsu24.org/",
+   "colors": {
+    "primary": "#000090",
+    "secondary": "#9090c0"
+   },
+   "logo": null,
+   "logoNote": "district header image is a coastal landscape photo in an oval - rejected; Sumner Tigers \"SM[tiger]HS\" lockup (MaxPreps 315x315, trims 292x109) - crop: tiger head is in the middle; HS and middle share campus and phone (207)422-3510 so both get it",
+   "evidence": [
+    "own-zip:04664",
+    "own phone",
+    "Sullivan on page; smhs.rsu24.org = Charles M. Sumner Learning Campus"
+   ],
+   "source": "agent"
+  },
+  "2314791": {
+   "district": "Rsu 20",
+   "state": "ME",
+   "domain": "rsu20.org",
+   "url": "https://www.rsu20.org/",
+   "colors": {
+    "primary": "#103356",
+    "secondary": "#cc992f"
+   },
+   "logo": "https://www.rsu20.org/pics/header_logo.png",
+   "logoNote": "anchor seal \"Anchored in Community RSU 20\", 156x156 (just over floor)",
+   "evidence": [
+    "own-zip:04974"
+   ],
+   "source": "agent"
+  },
+  "2314793": {
+   "district": "Rsu 14",
+   "state": "ME",
+   "domain": "rsu14.org",
+   "url": "https://www.rsu14.org/",
+   "colors": {
+    "primary": "#256578",
+    "secondary": "#6f6e70"
+   },
+   "logo": null,
+   "logoNote": "only mark is an \"RSU14\" wordmark + core-beliefs hexagon lockup (900x379, 3.8:1), no square mark; Windham HS eagle from MaxPreps for Windham High School only",
+   "evidence": [
+    "own-zip:04062",
+    "title: Windham Raymond School District RSU14",
+    "towns Windham+Raymond on page"
+   ],
+   "source": "agent"
+  },
+  "2314794": {
+   "district": "Rsu 39",
+   "state": "ME",
+   "domain": "rsu39.org",
+   "url": "https://www.rsu39.org/",
+   "colors": {
+    "primary": "#6e140f",
+    "secondary": "#74243f"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/7086/logo/8300/RSU39_simple.png",
+   "logoNote": "Maine outline with the RSU 39 area filled maroon and a star, 960x960 (trim 599x806); district-specific but reads as a map - check",
+   "evidence": [
+    "own-zip:04736",
+    "phone 493-4260"
+   ],
+   "source": "agent"
+  },
+  "2314795": {
+   "district": "Rsu 10",
+   "state": "ME",
+   "domain": "rsu10.org",
+   "url": "https://www.rsu10.org/",
+   "colors": {
+    "primary": "#014b34",
+    "secondary": "#146fae"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/3185/logo/6188/logo-rsu10.png",
+   "logoNote": "oval landscape emblem (mountains/river), 1072x784",
+   "evidence": [
+    "own-zips:04220,04276,04257",
+    "own-phones: 336-2151, 364-4547, 364-7926"
+   ],
+   "source": "agent"
+  },
+  "2314796": {
+   "district": "Rsu 25",
+   "state": "ME",
+   "domain": "rsu25.org",
+   "url": "https://www.rsu25.org/",
+   "colors": {
+    "primary": "#3d195b",
+    "secondary": "#efc904"
+   },
+   "logo": "https://cdnsm5-ss16.sharpschool.com/UserFiles/Servers/Server_17166882/Image/assets/District-Logo.png",
+   "logoNote": "oval district emblem (Regional School Unit 25, Golden Bucks buck, Bucksport bridge; Bucksport/Prospect/Orland/Verona Island), 390x214",
+   "evidence": [
+    "own-zip:04416 on homepage"
+   ],
+   "source": "agent"
+  },
+  "2314805": {
+   "district": "Rsu 73",
+   "state": "ME",
+   "domain": "rsu73.org",
+   "url": "https://www.rsu73.org/",
+   "colors": {
+    "primary": "#065709",
+    "secondary": "#000000"
+   },
+   "logo": null,
+   "logoNote": "district logo was the high school mascot: high school only; middle school gets its own mark or initials",
+   "evidence": [
+    "Maine + Jay-exchange phone (207)897-6722 on page",
+    "title Regional School Unit 73",
+    "rsu73.com redirects to rsu73.org"
+   ],
+   "source": "agent"
+  },
+  "2314807": {
+   "district": "Community Regional Charter School",
+   "state": "ME",
+   "domain": "crcsme.org",
+   "url": "https://crcsme.org/",
+   "colors": {
+    "primary": "#191e73",
+    "secondary": "#f4c43b"
+   },
+   "logo": "https://crcsme.org/wp-content/uploads/2025/06/crcs-logo-black-transparent.webp",
+   "logoNote": "Community Regional Charter School round seal (black), 451x451 WebP; colours from site CSS vars",
+   "evidence": [
+    "own-zip:04976",
+    "Skowhegan on page"
+   ],
+   "source": "agent"
+  },
+  "2314808": {
+   "district": "Maine Academy of Natural Sciences",
+   "state": "ME",
+   "domain": "maineacademy.org",
+   "url": "https://maineacademy.org/",
+   "colors": {
+    "primary": "#306030",
+    "secondary": "#d8d890"
+   },
+   "logo": "https://maineacademy.org/wp-content/uploads/2023/12/cropped-cropped-74032BA0-FEEE-484C-A283-1CC976515024-180x180.png",
+   "logoNote": "round tree emblem \"Maine Academy of Natural Sciences est. 2012\", 180x180 site icon (172x169 trimmed); header version is 269x120 lockup",
+   "evidence": [
+    "own-zip:04944",
+    "Hinckley, Maine in title"
+   ],
+   "source": "agent"
+  },
+  "2314809": {
+   "district": "Rsu 09",
+   "state": "ME",
+   "domain": "mtbluersd.org",
+   "url": "https://www.mtbluersd.org/",
+   "colors": {
+    "primary": "#1b1b4b",
+    "secondary": "#c8880a"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fme%2F95035ad8070c97ac.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: MB serif monogram (apple-touch-icon), 180x180 file, 176x79 trimmed (2.2:1); header logo is a long SVG wordmark. Mt Blue HS cougar from MaxPreps for the HS",
+   "evidence": [
+    "own-zip:04938",
+    "top bar: Farmington, ME 04938"
+   ],
+   "source": "agent"
+  },
+  "2314812": {
+   "district": "Baxter Academy for Technology and Science",
+   "state": "ME",
+   "domain": "baxter-academy.org",
+   "url": "https://baxter-academy.org/",
+   "colors": {
+    "primary": "#333896",
+    "secondary": "#7a6c62"
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fme%2F57f8e822aac9e3ea.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: lockup 720x660: crop: mark is on the top (square \"BA\" periodic-table tile) above \"Baxter Academy for Technology and Science\" wordmark",
+   "evidence": [
+    "own-zip:04101",
+    "phone 699-5500"
+   ],
+   "source": "agent"
+  },
+  "2314815": {
+   "district": "Rsu 22",
+   "state": "ME",
+   "domain": "rsu22.us",
+   "url": "https://www.rsu22.us/",
+   "colors": {
+    "primary": "#663399",
+    "secondary": "#996699"
+   },
+   "logo": null,
+   "logoNote": "District site behind Cloudflare bot check (403), no district mark retrievable; Hampden Academy mascot from MaxPreps in schoolLogos",
+   "evidence": [
+    "site 403 (Cloudflare); search snippet of rsu22.us homepage names Hampden, Newburgh, Winterport, Frankfort",
+    "directory lists 24 Main Road North, Hampden ME 04444",
+    "Wikipedia: ha.rsu22.us is Hampden Academy site"
+   ],
+   "source": "agent"
+  },
+  "2314819": {
+   "district": "Maine Connections Academy",
+   "state": "ME",
+   "domain": "connectionsacademy.com",
+   "url": "https://www.connectionsacademy.com/maine-virtual-school/",
+   "colors": {
+    "primary": "#0d004d",
+    "secondary": null
+   },
+   "logo": "https://firebasestorage.googleapis.com/v0/b/whatsthemoov-app.appspot.com/o/public%2Fschool-logos%2Fme%2F181a3e2dcecec3fa.png?alt=media&token=f7150f52-3c80-4bc1-9e66-551b7409a7cd",
+   "logoNote": "gap pass: Official Maine Connections Academy SVG lockup from connectionsacademy.com/maine-virtual-school (viewBox 141x40, navy #0D004D). The circular figure mark is the left 40x40 of the lockup: rasterise, then crop left. Equivalent raster: our existing firebase PNG, 1600x454.",
+   "evidence": [
+    "own-zip:04106",
+    "South Portland, ME on page",
+    "school page on vendor (Pearson Connections Academy) domain"
+   ],
+   "source": "agent"
+  },
+  "2314821": {
+   "district": "Maine Virtual Academy",
+   "state": "ME",
+   "domain": "meva.k12.com",
+   "url": "https://meva.k12.com/",
+   "colors": {
+    "primary": "#30a860",
+    "secondary": "#48c0d8"
+   },
+   "logo": "https://meva.k12.com/wp-content/uploads/sites/70/2024/02/meva_favicon.png",
+   "logoNote": "three-tree mark (school's own, not K12 vendor), 300x300 (250x285 trimmed)",
+   "evidence": [
+    "own-zip:04330",
+    "page: Augusta, ME, East Chestnut St",
+    "mainevirtualacademy.org (per 2024 renewal) is behind a Cloudflare challenge; meva.k12.com is the school's public site"
+   ],
+   "source": "agent"
+  },
+  "2314822": {
+   "district": "Rsu 71",
+   "state": "ME",
+   "domain": "rsu71.org",
+   "url": "https://www.rsu71.org/",
+   "colors": {
+    "primary": "#003965",
+    "secondary": "#f4be00"
+   },
+   "logo": "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQcFoV9X0OQiYfn93WYb5f2v5qFUNIjDwypo64S96Kw8U33rmrLpi5ZDC9oUeFIFsJmqNWHhGUIRd2xNQO9HuDrHN6FUjaBUUXZiI6WD1qWTW_lVZsDL67dWmB5yG_Ato0H5t-chzNVlXxD_ahAc0BY3zgGTRdP_=w1280",
+   "logoNote": "circular district seal (navy/gold paw, Regional School Unit 71, Belfast Belmont Morrill Searsmont Swanville), 200x200 from the Google Sites header (googleusercontent URL; save a copy, it may expire)",
+   "evidence": [
+    "zip 04915 and (207)338-1960 on page"
+   ],
+   "source": "agent"
+  },
+  "2314832": {
+   "district": "Maine Arts Academy",
+   "state": "ME",
+   "domain": "maineartsacademy.org",
+   "url": "https://www.maineartsacademy.org/",
+   "colors": {
+    "primary": "#3850a3",
+    "secondary": "#046a38"
+   },
+   "logo": null,
+   "logoNote": "Only a \"Maine Arts Academy\" wordmark (1409x400, 3.5:1; also 300x85); no square mark",
+   "evidence": [
+    "own-zip:04330",
+    "phone 480-7917"
+   ],
+   "source": "agent"
+  },
+  "2314833": {
+   "district": "Rsu 56",
+   "state": "ME",
+   "domain": "rsu56.org",
+   "url": "https://www.rsu56.org/",
+   "colors": {
+    "primary": "#020080",
+    "secondary": "#000000"
+   },
+   "logo": null,
+   "logoNote": "district logo was the high school mascot: high school only; middle school gets its own mark or initials",
+   "evidence": [
+    "own-zip:04224",
+    "2 own phones",
+    "Dixfield on page"
+   ],
+   "source": "agent"
+  },
+  "2314838": {
+   "district": "Rsu 89",
+   "state": "ME",
+   "domain": "rsu89.org",
+   "url": "https://www.rsu89.org/",
+   "colors": {
+    "primary": "#db0400",
+    "secondary": "#000000"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/6311/logo/7403/district_logo.png",
+   "logoNote": "Katahdin cougar head (red), 1401x1400; one combined Middle/High school",
+   "evidence": [
+    "own-zip:04777",
+    "own phone",
+    "title: Katahdin Schools"
+   ],
+   "source": "agent"
+  },
+  "2314841": {
+   "district": "Ecology Learning Center",
+   "state": "ME",
+   "domain": "ecologylearningcenter.org",
+   "url": "https://www.ecologylearningcenter.org/",
+   "colors": {
+    "primary": "#60b000",
+    "secondary": "#503020"
+   },
+   "logo": "https://static.wixstatic.com/media/7e3414_60be153c01f14a2595fcfcbc43f9c12e~mv2.jpg",
+   "logoNote": "seed/leaf mark used as the custom site icon (not the Wix default), 400x400 JPG with light background",
+   "evidence": [
+    "own-zip:04988",
+    "own-phone: 230-9275"
+   ],
+   "source": "agent"
+  },
+  "2314844": {
+   "district": "Richmond Public Schools",
+   "state": "ME",
+   "domain": "richmondpk12.org",
+   "url": "https://www.richmondpk12.org/",
+   "colors": {
+    "primary": "#800000",
+    "secondary": "#000000"
+   },
+   "logo": "https://cmsv2-assets.apptegy.net/uploads/15531/logo/16509/Richmond_Schools__8_.png",
+   "logoNote": "circular badge \"Richmond Schools - Building Excellence\" with bobcat R, 486x486",
+   "evidence": [
+    "own-zip:04357",
+    "own-phones: 737-4348 and others",
+    "footer: Richmond School Department, P.O. Box 248, Richmond (withdrew from RSU 2 in 2023)"
+   ],
+   "source": "agent"
+  }
+ },
+ "unresolved": {
+  "2300049": "mssm.org is the school site per Wikipedia/NAIS, but it is behind a Cloudflare bot check (403), so no on-site Maine signal, logo or colours could be read; no MaxPreps page",
+  "2300050": "youth detention facility, no card",
+  "2314470": "rsu63.org (named by Wikipedia/search) is behind a Cloudflare challenge; no Maine signal could be read from the site itself, no logo or colours; only school is Holbrook (middle), so no HS mascot fallback",
+  "2314610": "no domain or colours",
+  "2314762": "msad70.org returns 403 Forbidden to every fetch and no search result confirms it (a 2009 listing says msad70.net); domain unverified. Hodgdon Hawks mascot exists on MaxPreps: https://image.maxpreps.io/school-mascot/4/2/6/4260336b-cd10-45a8-b413-035876186025.gif?version=637611624600000000&width=1024&height=1024&format=png"
+ }
+}

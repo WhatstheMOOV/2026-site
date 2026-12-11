@@ -114,6 +114,17 @@ A logo on an opaque white square (a JPG seal, a header lockup) shows its corners
 outside the badge circle: make the background transparent and cut out the mark
 (Hartford's tree, Stafford's seal in VT).
 
+**A district-wide mascot is still the high school's** (ME, 2026-12-11): Marshwood, Noble,
+Massabesic, Dirigo and others put the high school mascot in the district header. Agents
+keep it as the district logo because "the district uses it", which prints it on the
+middle school too. Before the gate, list every district with a middle school whose logo
+note says mascot/athletics and move that logo onto the high school(s) only. Expect most
+of those middle schools to end on initials badges.
+
+Homes.com image CDNs answer automated downloads with 403 and Seacoastonline with 402:
+choosers should skip them up front. `apply_logo_picks.py` crops only left or top; a mark on
+the right of a lockup (Medway's husky) is cut by hand and uploaded.
+
 **Names:** the CCD adds suffixes such as "(H)", "(M)", "(Elem)", "(High School)" to tell
 one building's two records apart. Strip them through `data/national/name-fixes.json` and
 `scripts/fix-truncated-names.js` before rendering; two cards with the same name are fine.
